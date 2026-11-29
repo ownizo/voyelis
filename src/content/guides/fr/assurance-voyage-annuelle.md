@@ -8,6 +8,16 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
+updatedDate: 2026-11-29
+ctaLabel: "Comparer les assurances voyage annuelles"
+compare:
+  purpose: annual
+related: [credit-card, cost, how-to-compare, extend-abroad]
+sources:
+  - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Combien de voyages couvre un contrat annuel ?
     a: En général un nombre illimité de voyages dans l’année, à condition que chacun reste dans la durée maximale prévue par le contrat.
@@ -50,3 +60,19 @@ Le plus simple est de comparer : sur Voyelis, sélectionnez **Multivoyages annue
 Les cartes haut de gamme offrent souvent une forme de couverture à l’année, mais seulement si le voyage est payé avec la carte et généralement avec des plafonds plus bas. Un contrat annuel vous couvre quel que soit le moyen de paiement. Voir notre [guide carte bancaire](/fr/guides/assurance-voyage-carte-bancaire).
 
 [Comparer les assurances annuelles](/fr/comparer?purpose=annual).
+
+## Voyage unique ou contrat annuel : le comparatif
+
+| | Contrat voyage unique | Contrat annuel multivoyage |
+| --- | --- | --- |
+| Pour qui | Un ou deux voyages par an, ou un long voyage | Trois voyages ou plus par an, week-ends compris |
+| Durée | Tout le voyage, souvent jusqu’à plusieurs mois | Chaque voyage plafonné (souvent 30 à 90 jours) |
+| Annulation | Montant fixé pour ce voyage | Un plafond par voyage, parfois plus bas |
+| Zone | Choisie selon la destination | Choisie une fois : incluez les États-Unis si besoin |
+| Limites d’âge | En général plus larges | Souvent plus strictes pour les seniors |
+
+Pour un long voyage dépassant la durée maximale du contrat annuel — voir notre [page assurance long séjour](product:long-stay) — ou un seul voyage par an, le contrat voyage unique reste le meilleur choix.
+
+## À lire aussi
+
+Comparez l’option annuelle avec [l’assurance de la carte bancaire](key:credit-card), découvrez [ce qui fait le prix](key:cost) et notre méthode pour [comparer les contrats](key:how-to-compare).

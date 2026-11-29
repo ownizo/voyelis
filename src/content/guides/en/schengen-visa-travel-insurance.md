@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 3
+updatedDate: 2026-11-29
+ctaLabel: "Compare Schengen visa insurance"
+compare:
+  purpose: schengen
+related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
+sources:
+  - title: "EU — Visa Code, Regulation (EC) No 810/2009 (Article 15: travel medical insurance)"
+    url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
+  - title: "European Commission — ETIAS"
+    url: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en
 faqs:
   - q: Do I need travel insurance if I do not need a visa?
     a: Visa-exempt visitors are not asked for insurance at the border under the common rules, but healthcare in Europe is expensive for non-residents. Insurance is strongly recommended.
@@ -58,3 +68,7 @@ Tip: if your travel dates may change, choose dates that match your flight bookin
 The €30,000 minimum is a legal floor, not a recommendation. A long hospital stay in Western Europe can exceed it. If the price difference is small, prefer higher medical limits and repatriation at actual cost.
 
 [Compare Schengen visa insurance](/compare?purpose=schengen).
+
+## Related guides
+
+See also [€30,000 or €50,000?](key:schengen-30k-50k), [family applications](key:schengen-family) and [what happens if your visa is refused](key:schengen-refused).

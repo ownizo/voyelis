@@ -8,6 +8,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 2
+updatedDate: 2026-11-29
+ctaLabel: "Comparar pólizas con cobertura de cancelación"
+compare:
+  cancellation: true
+related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
+sources:
+  - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "UE — Derechos en viajes combinados (Tu Europa)"
+    url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm
 faqs:
   - q: ¿Puedo contratar el seguro de cancelación después de reservar?
     a: Sí, pero cuanto antes mejor. Muchas aseguradoras exigen contratarlo en un plazo determinado tras la reserva, y un motivo que ya existía al contratar nunca está cubierto.
@@ -69,3 +79,7 @@ Antes de contratar, comprueba si tu **tarjeta de crédito** ya incluye cancelaci
 3. Envía facturas, gastos de cancelación y justificantes a la aseguradora dentro del plazo de tus condiciones.
 
 [Compara coberturas de cancelación](/es/comparar?purpose=cancellation).
+
+## Sigue leyendo
+
+Elige el nivel adecuado con [causas tasadas o justificadas](key:cancellation-reasons) y [cancelación por cualquier motivo](key:cfar), y revisa [cuándo contratar](key:when-to-buy).

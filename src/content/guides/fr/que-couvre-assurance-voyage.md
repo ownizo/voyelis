@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 7
 featured: true
 order: 1
+updatedDate: 2026-11-29
+ctaLabel: "Comparer les garanties des assurances voyage"
+related: [medical-cover, evacuation-repatriation, cancellation, how-to-compare]
+sources:
+  - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: "L’assurance voyage est-elle utile ?"
     a: "Pour la plupart des voyages, oui. Elle coûte une petite fraction du voyage, alors qu’une hospitalisation ou un rapatriement à l’étranger peut coûter des dizaines de milliers d’euros. Hors d’Europe, en particulier aux États-Unis, au Canada ou au Japon, partir sans assurance est un vrai risque financier."
@@ -80,3 +88,7 @@ C’est pourquoi chaque offre sur Voyelis renvoie à son **IPID** (document d’
 4. Comparez ensuite les prix.
 
 [Comparez les assurances pour votre voyage](/fr/comparer) — classées d’abord par couverture médicale.
+
+## À lire aussi
+
+Pour aller plus loin : [quel plafond de frais médicaux](key:medical-cover), [rapatriement et évacuation](key:evacuation-repatriation), [l’assurance annulation](key:cancellation) et notre méthode pour [comparer les contrats](key:how-to-compare).

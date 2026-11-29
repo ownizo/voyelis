@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 7
 featured: false
 order: 9
+updatedDate: 2026-11-29
+ctaLabel: "Comparar pólizas con cobertura de cancelación"
+compare:
+  cancellation: true
+related: [cancellation-reasons, cancellation, fear-of-travelling, when-to-buy]
+sources:
+  - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "NAIC (US insurance regulators) — Travel insurance: background and CFAR"
+    url: https://content.naic.org/insurance-topics/travel-insurance
 faqs:
   - q: "¿La cancelación por cualquier motivo devuelve el 100 % del viaje?"
     a: "No. El CFAR suele reembolsar entre el 50 % y el 75 % de los gastos prepagados no reembolsables asegurados. Solo la cobertura de cancelación clásica, por un motivo cubierto, puede llegar al 100 %."
@@ -70,3 +80,11 @@ El CFAR está muy extendido en el mercado norteamericano y es menos habitual en 
 En Voyelis, cada oferta indica cómo funciona la cancelación: **«Motivos tasados»** o **«Cualquier motivo justificado»**. Revisa en el IPID y en las condiciones la franquicia, el plazo de contratación y las exclusiones.
 
 [Compara coberturas de cancelación](/es/comparar?purpose=cancellation).
+
+## Disponibilidad, plazos y porcentajes que debes verificar
+
+La cobertura CFAR es sobre todo habitual en pólizas para residentes en EE. UU., como opción. Condiciones típicas allí: contratarla poco después del primer pago del viaje (a menudo 10 a 21 días), asegurar todo el coste no reembolsable, cancelar al menos 48 horas antes de la salida y recuperar solo una parte —normalmente entre el 50 % y el 75 %—. En los mercados europeos la verdadera cancelación «sin causa» es menos frecuente; es más habitual la cancelación por «cualquier causa justificada», explicada en nuestra guía [causas tasadas o justificadas](key:cancellation-reasons).
+
+Son valores orientativos, no universales. Antes de contratar, revisa en el IPID y las condiciones el plazo de contratación, el porcentaje reembolsado, el plazo antes de la salida y si tu país de residencia es elegible.
+
+Si te preocupa un acontecimiento concreto, lee [cancelar un viaje por miedo](key:fear-of-travelling).

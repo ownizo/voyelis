@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 2
+updatedDate: 2026-11-29
+ctaLabel: "Tarife mit Reiserücktritt vergleichen"
+compare:
+  cancellation: true
+related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
+sources:
+  - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "EU — Rechte bei Pauschalreisen (Ihr Europa)"
+    url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_de.htm
 faqs:
   - q: Kann ich die Reiserücktrittsversicherung nach der Buchung abschließen?
     a: Ja, aber so früh wie möglich. Viele Versicherer verlangen den Abschluss innerhalb einer bestimmten Frist nach der Buchung, und ein Grund, der beim Abschluss schon bestand, ist nie versichert.
@@ -70,3 +80,7 @@ Prüfen Sie vorher, ob Ihre **Kreditkarte** schon einen Rücktrittsschutz enthä
 3. Senden Sie Rechnungen, Stornogebühren und Nachweise fristgerecht an den Versicherer.
 
 [Reiserücktrittsschutz für Ihre Reise vergleichen](/de/vergleich?purpose=cancellation).
+
+## Weiterlesen
+
+Den passenden Umfang finden: [benannte Gründe oder jeder begründete Anlass](key:cancellation-reasons) und [Storno ohne Grund](key:cfar); außerdem: [wann abschließen](key:when-to-buy).

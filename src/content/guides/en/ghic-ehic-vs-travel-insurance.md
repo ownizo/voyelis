@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 6
+updatedDate: 2026-11-29
+ctaLabel: "Compare travel medical insurance"
+related: [medical-cover, what-it-covers, evacuation-repatriation]
+sources:
+  - title: "European Commission — European Health Insurance Card"
+    url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en
+  - title: "GOV.UK — Foreign travel insurance"
+    url: https://www.gov.uk/guidance/foreign-travel-insurance
 faqs:
   - q: Is the GHIC free?
     a: Yes. The UK Global Health Insurance Card is free from the official NHS website. Beware of websites that charge a fee to apply for you.
@@ -47,3 +55,7 @@ The best approach is to carry **your card and a travel insurance policy**. The c
 4. In an emergency, ask the assistance company where to go: a public hospital (where the card is valid) or a private one (where only insurance helps).
 
 [Compare travel insurance for Europe](/compare).
+
+## Related guides
+
+Choose the limit with [how much medical cover you need](key:medical-cover) and read about [repatriation](key:evacuation-repatriation), which the cards never pay.

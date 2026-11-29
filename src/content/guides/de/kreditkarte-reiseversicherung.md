@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
+updatedDate: 2026-11-29
+ctaLabel: "Eigenständige Reiseversicherung vergleichen"
+related: [annual, what-it-covers, medical-cover, two-policies]
+sources:
+  - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"
+    url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885
 faqs:
   - q: Muss ich die Reise mit der Karte bezahlen?
     a: Meistens ja – zumindest einen Teil der Reise, oft die Flüge oder die Pauschalreise. Die genaue Bedingung steht in den Versicherungsbedingungen Ihrer Karte.
@@ -66,3 +74,7 @@ Laden Sie die **Versicherungsbedingungen** bei Ihrer Bank herunter und suchen Si
 Ist der Krankenschutz Ihrer Karte solide, kann eine **reine Reiserücktrittsversicherung** die Lücke schließen; sonst ist eine Komplettpolice die einfachste Lösung.
 
 [Policen für Ihre Reise vergleichen](/de/vergleich).
+
+## Weiterlesen
+
+Vergleichen Sie mit einer [Jahresreiseversicherung](key:annual), prüfen Sie [die nötige Krankenschutzsumme](key:medical-cover) und ob [zwei Versicherungen](key:two-policies) möglich sind.

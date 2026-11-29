@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 10
+updatedDate: 2026-11-29
+ctaLabel: "Compare cancellation cover"
+compare:
+  cancellation: true
+related: [cfar, cancellation, cancellation-only-vs-full, fear-of-travelling]
+sources:
+  - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "EU — Package travel rights (Your Europe)"
+    url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm
 faqs:
   - q: "What is a \"named reason\" in cancellation insurance?"
     a: "A reason listed one by one in the policy, such as serious illness, accident, death of a close relative, damage to your home or redundancy. If your reason is not on the list, the claim is refused."
@@ -67,3 +77,7 @@ No reason and no proof are required, but the refund is **partial** — usually 5
 On Voyelis, each offer shows **"Listed reasons"** or **"Any justified reason"** next to the cancellation cover, and links to the IPID and general conditions so you can check the details.
 
 [Compare cancellation cover](/compare?purpose=cancellation).
+
+## Related guides
+
+Next steps: [cancel for any reason](key:cfar), [cancellation only or full cover?](key:cancellation-only-vs-full) and [cancelling out of fear](key:fear-of-travelling).

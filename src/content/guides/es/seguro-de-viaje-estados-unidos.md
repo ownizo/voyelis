@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 4
+updatedDate: 2026-11-29
+ctaLabel: "Comparar seguros de viaje para Estados Unidos"
+compare:
+  destinations: [US]
+related: [medical-cover, evacuation-repatriation, accident-hospital, rental-car]
+sources:
+  - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje"
+    url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx
+  - title: "U.S. Customs and Border Protection — ESTA (official)"
+    url: https://esta.cbp.dhs.gov/
 faqs:
   - q: ¿Es obligatorio el seguro de viaje para Estados Unidos?
     a: No. Ni la ESTA ni el visado de turista lo exigen. Pero los hospitales estadounidenses cobran el coste completo a los no residentes, así que viajar sin un límite médico alto es un gran riesgo económico.
@@ -55,3 +65,18 @@ Las tarjetas premium suelen incluir seguro de viaje, pero sus límites y condici
 3. No firmes compromisos de pago sin hablar antes con la asistencia.
 
 [Compara seguros para Estados Unidos](/es/comparar?destinations=US).
+
+## Nueva York y otras ciudades caras
+
+Nueva York, Boston, San Francisco y Los Ángeles concentran muchos de los hospitales más caros del país. Un visitante que acude a urgencias en Manhattan paga como paciente privado: el hospital, los médicos, las pruebas de imagen y la ambulancia pueden facturar por separado, a veces semanas después de volver.
+
+- **Elige el ámbito correcto.** Muchas pólizas tarifican aparte «todo el mundo, incluidos EE. UU. y Canadá». Una póliza «Europa» o «mundo excepto EE. UU.» no pagará en Nueva York, ni siquiera en una escala.
+- **Prefiere límites muy altos o ilimitados.** En Estados Unidos, un solo ingreso con cirugía puede agotar un límite modesto.
+- **Llama a la asistencia.** Puede indicarte un hospital concertado o un centro de urgent care para problemas leves y emitir una garantía de pago.
+- **Guarda todas las facturas y el desglose.** Los hospitales estadounidenses emiten varias facturas; la aseguradora necesita todas.
+
+No existe un «seguro para Nueva York»: lo que necesitas es una póliza cuyo ámbito y límites sean adecuados para Estados Unidos.
+
+## Sigue leyendo
+
+Consulta [cuánta cobertura médica necesitas](key:medical-cover), [qué pasa si te hospitalizan en el extranjero](key:accident-hospital) y, si conduces, [accidentes con coche de alquiler](key:rental-car).

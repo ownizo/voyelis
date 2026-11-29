@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 8
+updatedDate: 2026-11-29
+ctaLabel: "See prices for your trip"
+related: [cheapest-vs-best, how-to-compare, annual, worth-it]
+sources:
+  - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "GOV.UK — Foreign travel insurance"
+    url: https://www.gov.uk/guidance/foreign-travel-insurance
 faqs:
   - q: Why is travel insurance for the USA more expensive?
     a: Because medical care and repatriation from North America are much more expensive, insurers price the risk accordingly.
@@ -58,3 +66,7 @@ Higher medical limits, repatriation at actual cost, no excess or options (advent
 On Voyelis, offers are ranked by **medical cover first**; switch to sorting by price once you have shortlisted the policies that protect you properly.
 
 [See real prices for your trip](/compare).
+
+## Related guides
+
+Before choosing on price, read [cheapest vs best](key:cheapest-vs-best), [is travel insurance worth it?](key:worth-it) and how an [annual policy](key:annual) changes the maths.

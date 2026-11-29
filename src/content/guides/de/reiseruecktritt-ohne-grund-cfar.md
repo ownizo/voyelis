@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 7
 featured: false
 order: 9
+updatedDate: 2026-11-29
+ctaLabel: "Tarife mit Reiserücktritt vergleichen"
+compare:
+  cancellation: true
+related: [cancellation-reasons, cancellation, fear-of-travelling, when-to-buy]
+sources:
+  - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "NAIC (US insurance regulators) — Travel insurance: background and CFAR"
+    url: https://content.naic.org/insurance-topics/travel-insurance
 faqs:
   - q: "Erstattet „Cancel for any reason“ 100 % der Reisekosten?"
     a: "Nein. CFAR erstattet meist 50 % bis 75 % der versicherten, nicht erstattungsfähigen Kosten. Nur der klassische Rücktrittsschutz kann bei einem versicherten Grund bis zu 100 % zahlen."
@@ -70,3 +80,11 @@ CFAR ist vor allem auf dem nordamerikanischen Markt verbreitet. In Europa bieten
 Auf Voyelis zeigt jedes Angebot, wie der Rücktrittsschutz funktioniert: **„Genannte Gründe“** oder **„Jeder begründete Anlass“**. Prüfen Sie im IPID und in den Bedingungen Selbstbeteiligung, Abschlussfrist und Ausschlüsse.
 
 [Reiserücktrittsschutz vergleichen](/de/vergleich?purpose=cancellation).
+
+## Verfügbarkeit, Fristen und Prozentsätze prüfen
+
+CFAR ist vor allem bei Tarifen für in den USA Wohnhafte verbreitet, als optionaler Zusatz. Typische Bedingungen dort: Abschluss kurz nach der ersten Reisezahlung (oft 10 bis 21 Tage), Versicherung der gesamten nicht erstattbaren Kosten, Stornierung mindestens 48 Stunden vor Abreise und Erstattung nur eines Teils – häufig 50 % bis 75 %. Auf europäischen Märkten ist echter „Storno ohne Grund“-Schutz seltener; öfter gibt es Reiserücktritt aus „jedem begründeten Anlass“, erklärt in unserem Ratgeber [benannte Gründe oder jeder begründete Anlass](key:cancellation-reasons).
+
+Diese Werte sind typisch, nicht allgemeingültig. Prüfen Sie vor Abschluss im IPID und in den Bedingungen die Abschlussfrist, den Erstattungssatz, die Frist vor Abreise und ob Ihr Wohnsitzland zugelassen ist.
+
+Geht es Ihnen um ein bestimmtes Ereignis, lesen Sie [Reise aus Angst stornieren](key:fear-of-travelling).

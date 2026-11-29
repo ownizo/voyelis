@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 3
+updatedDate: 2026-11-29
+ctaLabel: "Schengen-Visum-Versicherung vergleichen"
+compare:
+  purpose: schengen
+related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
+sources:
+  - title: "EU — Visakodex, Verordnung (EG) Nr. 810/2009 (Art. 15: Reisekrankenversicherung)"
+    url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
+  - title: "Europäische Kommission — ETIAS (engl.)"
+    url: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en
 faqs:
   - q: Brauche ich eine Versicherung, wenn ich kein Visum brauche?
     a: Visumfreie Reisende müssen nach den gemeinsamen Regeln an der Grenze keine Versicherung vorweisen. Medizinische Versorgung ist für Nicht-Ansässige in Europa aber teuer – eine Versicherung ist dringend zu empfehlen.
@@ -58,3 +68,7 @@ Konsulate prüfen außerdem, ob der Nachweis jeden Reisenden namentlich nennt so
 30.000 € sind eine gesetzliche Untergrenze, keine Empfehlung. Ein längerer Krankenhausaufenthalt in Westeuropa kann diese Summe übersteigen. Ist der Preisunterschied gering, wählen Sie höhere Summen und Rücktransport nach tatsächlichen Kosten.
 
 [Schengen-Visum-Versicherungen vergleichen](/de/vergleich?purpose=schengen).
+
+## Weiterlesen
+
+Siehe auch [30.000 oder 50.000 €?](key:schengen-30k-50k), [Familienanträge](key:schengen-family) und [was bei einer Visumablehnung passiert](key:schengen-refused).

@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 7
 featured: true
 order: 1
+updatedDate: 2026-11-29
+ctaLabel: "Reiseversicherungen nach Leistungen vergleichen"
+related: [medical-cover, evacuation-repatriation, cancellation, how-to-compare]
+sources:
+  - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"
+    url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885
 faqs:
   - q: Lohnt sich eine Reiseversicherung?
     a: Für die meisten Reisen ja. Die Police kostet nur einen Bruchteil der Reise, ein Krankenhausaufenthalt oder ein Rücktransport im Ausland dagegen schnell zehntausende Euro. Außerhalb Europas, besonders in den USA, Kanada oder Japan, ist eine Reise ohne Versicherung ein erhebliches finanzielles Risiko.
@@ -80,3 +88,7 @@ Deshalb verlinkt jedes Angebot auf Voyelis das **IPID** (das standardisierte Pro
 4. Erst dann vergleichen Sie die Preise.
 
 [Jetzt Policen für Ihre Reise vergleichen](/de/vergleich) – sortiert nach Krankenschutz.
+
+## Weiterlesen
+
+Mehr dazu: [wie viel Auslandskrankenschutz sinnvoll ist](key:medical-cover), [Rücktransport und Evakuierung](key:evacuation-repatriation), [Reiserücktritt](key:cancellation) und unsere Methode zum [Tarifvergleich](key:how-to-compare).

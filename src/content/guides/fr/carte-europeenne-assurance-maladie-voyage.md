@@ -9,6 +9,14 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 6
+updatedDate: 2026-11-29
+ctaLabel: "Comparer les assurances frais médicaux à l’étranger"
+related: [medical-cover, what-it-covers, evacuation-repatriation]
+sources:
+  - title: "Commission européenne — Carte européenne d’assurance maladie"
+    url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_fr
+  - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Comment obtenir la CEAM ?
     a: Elle est gratuite et se demande auprès de votre caisse d’Assurance maladie, notamment depuis votre compte ameli. Pensez à la commander quelques semaines avant le départ et à vérifier sa date de validité.
@@ -47,3 +55,7 @@ L’idéal est de partir avec **la CEAM et une assurance voyage**. La carte peut
 4. En cas d’urgence, demandez à l’assistance où aller : hôpital public (CEAM valable) ou clinique privée (seule l’assurance vous aide).
 
 [Comparer les assurances voyage pour l’Europe](/fr/comparer).
+
+## À lire aussi
+
+Choisissez le plafond avec [quel plafond de frais médicaux](key:medical-cover) et lisez notre guide du [rapatriement](key:evacuation-repatriation), que la carte ne paie jamais.

@@ -8,6 +8,16 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
+updatedDate: 2026-11-29
+ctaLabel: "Compare annual multi-trip policies"
+compare:
+  purpose: annual
+related: [credit-card, cost, how-to-compare, extend-abroad]
+sources:
+  - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "GOV.UK — Foreign travel insurance"
+    url: https://www.gov.uk/guidance/foreign-travel-insurance
 faqs:
   - q: How many trips does an annual policy cover?
     a: Usually an unlimited number of trips during the year, as long as each trip stays within the maximum duration set by the policy.
@@ -50,3 +60,19 @@ The easiest way to decide is to compare: on Voyelis, select **Annual multi-trip*
 Premium credit cards often include a form of annual cover, but only when the trip is paid with the card and usually with lower limits. An annual policy covers you whatever the means of payment. See our [credit card guide](/guides/credit-card-travel-insurance).
 
 [Compare annual travel insurance](/compare?purpose=annual).
+
+## Single trip vs annual: side by side
+
+| | Single-trip policy | Annual multi-trip policy |
+| --- | --- | --- |
+| Best for | One or two trips a year, or one long trip | Three or more trips a year, including short breaks |
+| Trip length | The whole trip, often up to several months | Each trip capped (often 30 to 90 days) |
+| Cancellation | Insured amount set for that trip | One limit per trip, sometimes lower than single-trip cover |
+| Territory | Chosen for the destination | Chosen once — include the USA if you might go |
+| Age limits | Usually wider | Often stricter for older travellers |
+
+A single-trip policy remains the better choice for a long journey beyond the annual policy's maximum days — see our [long-stay travel insurance page](product:long-stay) — or if you travel only once a year.
+
+## Related guides
+
+Compare the annual option with [credit card cover](key:credit-card), read [what drives the price](key:cost) and our method for [comparing policies](key:how-to-compare).

@@ -8,6 +8,16 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
+updatedDate: 2026-11-29
+ctaLabel: "Jahresreiseversicherungen vergleichen"
+compare:
+  purpose: annual
+related: [credit-card, cost, how-to-compare, extend-abroad]
+sources:
+  - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"
+    url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885
 faqs:
   - q: Wie viele Reisen deckt eine Jahrespolice ab?
     a: Meist beliebig viele Reisen im Jahr, solange jede einzelne die maximale Reisedauer der Police nicht überschreitet.
@@ -50,3 +60,19 @@ Am einfachsten entscheiden Sie per Vergleich: Wählen Sie auf Voyelis **Jahresre
 Premium-Kreditkarten enthalten oft einen Jahresschutz, aber meist nur, wenn die Reise mit der Karte bezahlt wurde, und mit niedrigeren Summen. Eine Jahrespolice gilt unabhängig vom Zahlungsmittel. Mehr im [Kreditkarten-Ratgeber](/de/ratgeber/kreditkarte-reiseversicherung).
 
 [Jahresreiseversicherungen vergleichen](/de/vergleich?purpose=annual).
+
+## Einzelreise oder Jahresvertrag im Vergleich
+
+| | Einzelreiseversicherung | Jahresreiseversicherung |
+| --- | --- | --- |
+| Geeignet für | Ein bis zwei Reisen im Jahr oder eine lange Reise | Ab drei Reisen im Jahr, auch Kurztrips |
+| Reisedauer | Die gesamte Reise, oft bis zu mehreren Monaten | Jede Reise begrenzt (oft 30 bis 90 Tage) |
+| Reiserücktritt | Summe für genau diese Reise | Eine Summe pro Reise, manchmal niedriger |
+| Geltungsbereich | Passend zum Reiseziel | Einmal gewählt – USA einschließen, wenn möglich |
+| Altersgrenzen | Meist großzügiger | Für ältere Reisende oft strenger |
+
+Für eine lange Reise über die Höchstdauer des Jahresvertrags hinaus – siehe unsere [Seite zur Langzeit-Reiseversicherung](product:long-stay) – oder bei nur einer Reise im Jahr bleibt der Einzelvertrag die bessere Wahl.
+
+## Weiterlesen
+
+Vergleichen Sie den Jahresvertrag mit dem [Schutz der Kreditkarte](key:credit-card), lesen Sie, [wovon der Preis abhängt](key:cost), und unsere Methode zum [Tarifvergleich](key:how-to-compare).

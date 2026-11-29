@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
+updatedDate: 2026-11-29
+ctaLabel: "Comparer une assurance voyage dédiée"
+related: [annual, what-it-covers, medical-cover, two-policies]
+sources:
+  - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Faut-il payer le voyage avec la carte pour être couvert ?
     a: Dans la plupart des cas, oui — au moins une partie du voyage, souvent les billets ou le séjour. La condition exacte figure dans la notice d’assurance de votre carte.
@@ -66,3 +74,7 @@ Téléchargez la **notice d’assurance** auprès de votre banque et cherchez :
 Si la couverture médicale de votre carte est solide, une **assurance annulation seule** peut combler le manque ; sinon, un contrat complet est la solution la plus simple.
 
 [Comparer les assurances pour votre voyage](/fr/comparer).
+
+## À lire aussi
+
+Comparez avec un [contrat annuel](key:annual), vérifiez [le plafond de frais médicaux nécessaire](key:medical-cover) et si l’on peut [cumuler deux assurances](key:two-policies).

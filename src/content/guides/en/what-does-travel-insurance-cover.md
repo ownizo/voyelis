@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 7
 featured: true
 order: 1
+updatedDate: 2026-11-29
+ctaLabel: "Compare travel insurance cover"
+related: [medical-cover, evacuation-repatriation, cancellation, how-to-compare]
+sources:
+  - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "GOV.UK — Foreign travel insurance"
+    url: https://www.gov.uk/guidance/foreign-travel-insurance
 faqs:
   - q: Is travel insurance worth it?
     a: For most trips, yes. The policy costs a small fraction of the trip, while a hospital stay or a medical repatriation abroad can cost tens of thousands. Outside Europe, especially in the United States, Canada or Japan, travelling uninsured is a serious financial risk.
@@ -82,3 +90,7 @@ That is why every offer on Voyelis links to its **IPID** (the standard product i
 4. Only then compare prices.
 
 You can [compare policies for your trip](/compare) — offers are ranked by medical cover first.
+
+## Related guides
+
+Go further with [how much medical cover you need](key:medical-cover), [evacuation and repatriation](key:evacuation-repatriation), [trip cancellation](key:cancellation) and our method to [compare policies](key:how-to-compare).

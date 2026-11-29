@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 2
+updatedDate: 2026-11-29
+ctaLabel: "Comparer les contrats avec garantie annulation"
+compare:
+  cancellation: true
+related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
+sources:
+  - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "UE — Droits des voyages à forfait (L’Europe est à vous)"
+    url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm
 faqs:
   - q: Peut-on souscrire une assurance annulation après la réservation ?
     a: Oui, mais le plus tôt possible. De nombreux assureurs exigent une souscription dans un délai donné après la réservation, et un motif déjà connu au moment de la souscription n’est jamais couvert.
@@ -70,3 +80,7 @@ Avant d’acheter, vérifiez si votre **carte bancaire** inclut déjà une garan
 3. Envoyez factures, frais d’annulation et justificatifs à l’assureur dans le délai prévu.
 
 [Comparer les garanties annulation](/fr/comparer?purpose=cancellation).
+
+## À lire aussi
+
+Choisissez le bon niveau avec [motifs garantis ou toutes causes justifiées](key:cancellation-reasons) et [l’annulation sans motif](key:cfar), et vérifiez [quand souscrire](key:when-to-buy).

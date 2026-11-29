@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
+updatedDate: 2026-11-29
+ctaLabel: "Comparar un seguro de viaje específico"
+related: [annual, what-it-covers, medical-cover, two-policies]
+sources:
+  - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "OCU — Seguros de asistencia en viajes"
+    url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Tengo que pagar el viaje con la tarjeta para estar cubierto?
     a: En la mayoría de los casos, sí — al menos una parte del viaje, a menudo los vuelos o el paquete. La condición exacta está en el condicionado del seguro de tu tarjeta.
@@ -66,3 +74,7 @@ Descarga el **condicionado del seguro** desde tu banco y busca:
 Si la cobertura médica de tu tarjeta es sólida, un seguro **solo de cancelación** puede cubrir el hueco; si no, una póliza completa es lo más sencillo.
 
 [Compara seguros para tu viaje](/es/comparar).
+
+## Sigue leyendo
+
+Compara con una [póliza anual](key:annual), revisa [cuánta cobertura médica necesitas](key:medical-cover) y si puedes [tener dos seguros](key:two-policies).
