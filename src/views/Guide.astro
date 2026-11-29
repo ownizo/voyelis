@@ -8,6 +8,7 @@ import { LOCALE_META, guidePath, pagePath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug } from '../lib/content';
 import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
 import { SITE } from '../site';
+import { compareHref } from '../lib/markdown';
 
 interface Props {
     post: CollectionEntry<'guides'>;
@@ -21,10 +22,11 @@ const g = ui.guides;
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const self = guidePath(locale, guideSlug(post));
-const related = (await guidesFor(locale))
-    .filter((p) => p.id !== post.id)
-    .sort((a, b) => Number(b.data.category === post.data.category) - Number(a.data.category === post.data.category))
-    .slice(0, 3);
+// "Keep reading": guides chosen in the frontmatter first, then the same category.
+const all = (await guidesFor(locale)).filter((p) => p.id !== post.id);
+const picked = post.data.related.map((k) => all.find((p) => p.data.translationKey === k)).filter((p): p is (typeof all)[number] => !!p);
+const related = [...picked, ...all.filter((p) => !picked.includes(p) && p.data.category === post.data.category), ...all.filter((p) => !picked.includes(p) && p.data.category !== post.data.category)].slice(0, 3);
+const a = ui.article;
 
 const dateFmt = new Intl.DateTimeFormat(LOCALE_META[locale].intl, { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
@@ -36,7 +38,8 @@ const articleLd = {
     dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
     inLanguage: LOCALE_META[locale].htmlLang,
     mainEntityOfPage: absoluteUrl(self),
-    author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    author: { '@type': 'Organization', name: a.author, url: SITE.url },
+    ...(post.data.sources.length ? { citation: post.data.sources.map((s) => s.url) } : {}),
     publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/brand/logo.png` } },
     articleSection: g.categories[post.data.category]
 };
@@ -47,18 +50,19 @@ const crumbs = breadcrumbLd([
 ]);
 ---
 
-<Layout locale={locale} title={post.data.seoTitle ?? post.data.title} description={post.data.description} type="article" alternates={{ ...alternates, [locale]: self }} jsonLd={[articleLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]}>
+<Layout locale={locale} title={post.data.seoTitle ?? post.data.title} description={post.data.description} type="article" alternates={{ ...alternates, [locale]: self }} jsonLd={[articleLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]} page={{ type: 'guide', slug: post.data.translationKey, category: post.data.category }}>
     <article>
         <header class="horizon">
             <div class="container-vy pb-10 pt-10 sm:pb-12 sm:pt-20">
                 <nav class="text-sm text-ink-soft" aria-label="Breadcrumb">
                     <a href={pagePath('guides', locale)} class="hover:text-lagoon-deep">{g.eyebrow}</a>
                     <span class="mx-2">/</span>
-                    <span>{g.categories[post.data.category]}</span>
+                    <a href={`${pagePath('guides', locale)}?category=${post.data.category}`} class="hover:text-lagoon-deep">{g.categories[post.data.category]}</a>
                 </nav>
                 <h1 class="mt-6 max-w-4xl !text-[2.1rem] sm:!text-[3.3rem]">{post.data.title}</h1>
                 <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">{post.data.description}</p>
                 <p class="mt-6 text-sm text-ink/50">
+                    {a.author} · {post.data.updatedDate ? a.reviewed : a.published}
                     <time datetime={(post.data.updatedDate ?? post.data.pubDate).toISOString()}>{dateFmt.format(post.data.updatedDate ?? post.data.pubDate)}</time> · {post.data.readingTime}
                     {g.minRead}
                 </p>
@@ -88,6 +92,31 @@ const crumbs = breadcrumbLd([
                         </section>
                     )
                 }
+                {
+                    post.data.sources.length > 0 && (
+                        <section class="mt-14" aria-labelledby="sources">
+                            <h2 id="sources" class="text-xl">
+                                {a.sources}
+                            </h2>
+                            <ul class="mt-4 list-disc space-y-2 pl-6 text-[15px] text-ink-soft marker:text-coral">
+                                {post.data.sources.map((src) => (
+                                    <li>
+                                        <a href={src.url} target="_blank" rel="noopener" class="font-semibold text-lagoon-deep underline decoration-lagoon/40 underline-offset-4">
+                                            {src.title}
+                                        </a>
+                                    </li>
+                                ))}
+                            </ul>
+                            <p class="mt-4 text-sm text-ink/60">{a.sourcesNote}</p>
+                        </section>
+                    )
+                }
+                <aside class="mt-12 rounded-3xl border border-ink/10 bg-white/70 p-6 text-sm leading-relaxed text-ink-soft">
+                    <p class="font-bold text-ink">{a.disclosureTitle}</p>
+                    <p class="mt-2">
+                        {a.disclosureText} <a href={pagePath('about', locale)} class="font-semibold text-lagoon-deep underline">{a.disclosureLink}</a>
+                    </p>
+                </aside>
             </div>
             <aside class="hidden lg:block">
                 <div class="sticky top-28 space-y-6">
@@ -110,7 +139,7 @@ const crumbs = breadcrumbLd([
                     <div class="rounded-3xl bg-ink p-6 text-paper">
                         <p class="font-bold">{ui.cta.asideTitle}</p>
                         <p class="mt-2 text-sm text-paper/70">{ui.cta.asideText}</p>
-                        <a href={pagePath('compare', locale)} class="btn-cta mt-5 w-full">{ui.cta.button}</a>
+                        <a href={compareHref(locale, post.data.compare)} data-cta="aside" class="btn-cta mt-5 w-full">{ui.cta.button}</a>
                     </div>
                 </div>
             </aside>

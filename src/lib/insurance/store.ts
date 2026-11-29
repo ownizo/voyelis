@@ -50,3 +50,15 @@ export function newReference(): string {
     const rand = Math.random().toString(36).slice(2, 6).toUpperCase().padEnd(4, '0');
     return `VY-${date}-${rand}`;
 }
+
+/** All records of a store whose key starts with `prefix` (used by the monthly report). */
+export async function listRecords<T>(name: 'quotes' | 'sales', prefix?: string): Promise<{ key: string; value: T }[]> {
+    const st = store(name === 'quotes' ? QUOTES : SALES);
+    const { blobs } = await st.list(prefix ? { prefix } : undefined);
+    const out: { key: string; value: T }[] = [];
+    for (const b of blobs) {
+        const value = (await st.get(b.key, { type: 'json' })) as T | null;
+        if (value) out.push({ key: b.key, value });
+    }
+    return out;
+}

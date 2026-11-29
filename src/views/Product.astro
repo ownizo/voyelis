@@ -1,0 +1,136 @@
+---
+// Commercial page: one traveller profile, with editorial content and the comparator embedded and prefilled.
+import { render, type CollectionEntry } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { t } from '../i18n/ui';
+import { pagePath, productPath, type Locale } from '../i18n/routes';
+import { guidesFor, productSlug } from '../lib/content';
+import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
+import { SITE } from '../site';
+
+interface Props {
+    post: CollectionEntry<'products'>;
+    alternates: Partial<Record<Locale, string>>;
+}
+const { post, alternates } = Astro.props;
+const locale = post.data.lang as Locale;
+const ui = t(locale);
+const g = ui.guides;
+const p = ui.insurance;
+const a = ui.article;
+const { Content } = await render(post);
+const self = productPath(locale, productSlug(post));
+const guides = await guidesFor(locale);
+const related = post.data.related.map((k) => guides.find((x) => x.data.translationKey === k)).filter((x): x is (typeof guides)[number] => !!x).slice(0, 6);
+const crumbs = breadcrumbLd([
+    [g.breadcrumbHome, pagePath('home', locale)],
+    [p.eyebrow, pagePath('insurance', locale)],
+    [post.data.label, self]
+]);
+const pageLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: post.data.title,
+    description: post.data.description,
+    url: absoluteUrl(self),
+    inLanguage: locale,
+    dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }
+};
+---
+
+<Layout
+    locale={locale}
+    title={post.data.seoTitle ?? post.data.title}
+    description={post.data.description}
+    alternates={{ ...alternates, [locale]: self }}
+    jsonLd={[pageLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]}
+    page={{ type: 'product', slug: post.data.translationKey, category: 'product' }}
+>
+    <header class="horizon">
+        <div class="container-vy pb-10 pt-10 sm:pb-12 sm:pt-20">
+            <nav class="text-sm text-ink-soft" aria-label="Breadcrumb">
+                <a href={pagePath('home', locale)} class="hover:text-lagoon-deep">{g.breadcrumbHome}</a>
+                <span class="mx-2">/</span>
+                <a href={pagePath('insurance', locale)} class="hover:text-lagoon-deep">{p.eyebrow}</a>
+                <span class="mx-2">/</span>
+                <span aria-current="page">{post.data.label}</span>
+            </nav>
+            <h1 class="mt-6 max-w-4xl !text-[2.1rem] sm:!text-[3.3rem]">{post.data.title}</h1>
+            <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">{post.data.description}</p>
+            <a href="#compare-form" data-cta="hero" class="btn-cta mt-8 px-8 py-4 text-base">{post.data.ctaLabel ?? ui.cta.button}</a>
+        </div>
+    </header>
+
+    <div class="container-vy">
+        <div class="prose-vy max-w-[760px]"><Content /></div>
+    </div>
+
+    <section id="compare-form" class="container-vy mt-20 max-w-4xl scroll-mt-24" aria-labelledby="compare-title">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-lagoon-deep">{p.formEyebrow}</p>
+        <h2 id="compare-title" class="mt-3 text-3xl">{p.formTitle}</h2>
+        <p class="mt-3 max-w-2xl text-ink-soft">{p.formIntro}</p>
+        <div class="mt-8"><QuoteForm locale={locale} defaults={post.data.compare ?? {}} /></div>
+    </section>
+
+    <div class="container-vy mt-16 max-w-[760px]">
+        {
+            post.data.faqs.length > 0 && (
+                <section aria-labelledby="faq">
+                    <h2 id="faq" class="text-2xl">
+                        {g.faq}
+                    </h2>
+                    <div class="mt-6 divide-y divide-ink/10 border-y border-ink/10">
+                        {post.data.faqs.map(({ q, a: ans }) => (
+                            <details class="group py-5">
+                                <summary class="flex cursor-pointer list-none items-center justify-between gap-6 font-bold">
+                                    {q}
+                                    <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-ink/15 transition group-open:rotate-45">+</span>
+                                </summary>
+                                <p class="mt-3 leading-relaxed text-ink-soft">{ans}</p>
+                            </details>
+                        ))}
+                    </div>
+                </section>
+            )
+        }
+        {
+            post.data.sources.length > 0 && (
+                <section class="mt-14" aria-labelledby="sources">
+                    <h2 id="sources" class="text-xl">
+                        {a.sources}
+                    </h2>
+                    <ul class="mt-4 list-disc space-y-2 pl-6 text-[15px] text-ink-soft marker:text-coral">
+                        {post.data.sources.map((src) => (
+                            <li>
+                                <a href={src.url} target="_blank" rel="noopener" class="font-semibold text-lagoon-deep underline decoration-lagoon/40 underline-offset-4">
+                                    {src.title}
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                    <p class="mt-4 text-sm text-ink/60">{a.sourcesNote}</p>
+                </section>
+            )
+        }
+        <aside class="mt-12 rounded-3xl border border-ink/10 bg-white/70 p-6 text-sm leading-relaxed text-ink-soft">
+            <p class="font-bold text-ink">{a.disclosureTitle}</p>
+            <p class="mt-2">{a.disclosureText} <a href={pagePath('about', locale)} class="font-semibold text-lagoon-deep underline">{a.disclosureLink}</a></p>
+        </aside>
+    </div>
+
+    {
+        related.length > 0 && (
+            <section class="container-vy mt-24">
+                <h2 class="text-2xl">{p.guidesTitle}</h2>
+                <div class="mt-8 grid gap-5 md:grid-cols-3">
+                    {related.map((r) => (
+                        <ArticleCard post={r} />
+                    ))}
+                </div>
+            </section>
+        )
+    }
+</Layout>

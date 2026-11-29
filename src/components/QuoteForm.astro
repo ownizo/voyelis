@@ -6,8 +6,10 @@ import { LOCALE_META, pagePath, type Locale } from '../i18n/routes';
 
 interface Props {
     locale: Locale;
+    /** Prefill used when the URL has no parameters (commercial pages): same keys as the URL parameters. */
+    defaults?: { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean };
 }
-const { locale } = Astro.props;
+const { locale, defaults = {} } = Astro.props;
 const ui = t(locale);
 const f = ui.form;
 const intl = LOCALE_META[locale].intl;
@@ -27,6 +29,7 @@ const TABS = ['leisure', 'annual', 'schengen', 'cancellation'] as const;
 const clientConfig = {
     locale,
     intl,
+    defaults,
     f: {
         remove: f.remove,
         traveller: f.traveller,
@@ -52,7 +55,7 @@ const clientConfig = {
 };
 ---
 
-<form id="quote-form" class="card relative space-y-8 bg-white p-6 shadow-[0_30px_70px_-40px_rgba(13,27,42,0.45)] sm:p-10" novalidate data-config={JSON.stringify(clientConfig)}>
+<form id="quote-form" class="card relative scroll-mt-28 space-y-8 bg-white p-6 shadow-[0_30px_70px_-40px_rgba(13,27,42,0.45)] sm:p-10" novalidate data-config={JSON.stringify(clientConfig)}>
     <fieldset class="space-y-5">
         <legend class="mb-4 flex items-center gap-3 text-lg font-bold">
             <span class="flex h-8 w-8 items-center justify-center rounded-full bg-lagoon text-sm text-white">1</span>
@@ -197,7 +200,7 @@ const clientConfig = {
 
     const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
     const form = $<HTMLFormElement>('quote-form');
-    const config = JSON.parse(form.dataset.config!) as { locale: string; intl: string; f: Strings };
+    const config = JSON.parse(form.dataset.config!) as { locale: string; intl: string; defaults?: { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean }; f: Strings };
     const S = config.f;
     const travellersBox = $('travellers');
     const cancel = $<HTMLInputElement>('cancellation');
@@ -276,8 +279,14 @@ const clientConfig = {
         travellersBox.appendChild(wrap);
     }
 
-    // Prefill from links (?purpose=annual, ?destinations=US,CA, ?residence=GB, ?travellers=2, ?cancellation=1)
+    // Prefill from links (?purpose=annual, ?destinations=US,CA, ?residence=GB, ?travellers=2, ?cancellation=1, ?extreme=1)
     const params = new URLSearchParams(location.search);
+    // Page defaults (commercial pages) apply only to keys absent from the URL.
+    const D = config.defaults ?? {};
+    if (!params.has('destinations') && D.destinations?.length) params.set('destinations', D.destinations.join(','));
+    if (!params.has('purpose') && D.purpose) params.set('purpose', D.purpose);
+    if (!params.has('cancellation') && D.cancellation) params.set('cancellation', '1');
+    if (!params.has('extreme') && D.extreme) params.set('extreme', '1');
     const today = new Date().toISOString().slice(0, 10);
     const count = Math.min(Math.max(Number(params.get('travellers')) || 1, 1), 10);
     for (let i = 0; i < count; i++) addTraveller();
@@ -290,6 +299,7 @@ const clientConfig = {
     const resParam = (params.get('residence') ?? '').toUpperCase();
     if (resParam && byCode.has(resParam)) residence.value = resParam;
     if (params.get('cancellation') === '1') cancel.checked = true;
+    if (params.get('extreme') === '1') $<HTMLInputElement>('extremeSports').checked = true;
     for (const k of ['departureDate', 'returnDate']) (form.elements.namedItem(k) as HTMLInputElement).min = today;
     (form.elements.namedItem('tripBookedDate') as HTMLInputElement).max = today;
     $('add-traveller').addEventListener('click', () => travellersBox.children.length < 50 && addTraveller());
@@ -453,6 +463,9 @@ const clientConfig = {
             const res = await fetch('/api/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ reference, offerId: Number(btn.dataset.offer) }) });
             const data = await res.json();
             if (!data.ok) throw new Error(S.errors[data.error] ?? S.openError);
+            // A click to the partner is not a sale: purchases are only recorded from the HelloSafe webhook.
+            const chosen = offers.find((o) => o.offerId === Number(btn.dataset.offer));
+            (window as any).vyTrack?.('outbound_purchase_click', { insurer: chosen?.insurer, value: chosen?.price.amount, currency: chosen?.price.currency });
             window.location.href = data.url;
         } catch (err) {
             alert((err as Error).message || S.openError);
@@ -484,6 +497,11 @@ const clientConfig = {
 
         const fd = new FormData(form);
         const source: Record<string, string> = { page: location.pathname };
+        // Article that sent the visitor to the comparator (same-origin referrer path only, no query string).
+        try {
+            const ref = document.referrer ? new URL(document.referrer) : null;
+            if (ref && ref.origin === location.origin && ref.pathname !== location.pathname) source.referrer = ref.pathname.slice(0, 200);
+        } catch {}
         for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) source[k] = params.get(k)!;
         const payload = {
             language: config.locale,
@@ -501,6 +519,8 @@ const clientConfig = {
             source
         };
 
+        const track = (window as any).vyTrack as ((e: string, p?: Record<string, unknown>) => void) | undefined;
+        track?.('comparator_start', { purpose: payload.purpose, destinations: destinations.join(','), travellers: payload.travellers.length, cancellation: payload.cancellation });
         submitBtn.disabled = true;
         submitBtn.textContent = S.submitting;
         try {
@@ -512,6 +532,7 @@ const clientConfig = {
             }
 
             reference = data.result.reference;
+            (window as any).vyTrack?.('quote_results', { status: data.result.status, offers: data.result.offers?.length ?? 0, purpose: payload.purpose });
             document.querySelectorAll('[data-ref]').forEach((el) => (el.textContent = reference));
             form.classList.add('hidden');
 

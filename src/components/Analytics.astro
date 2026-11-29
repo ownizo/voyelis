@@ -1,0 +1,56 @@
+---
+// Conversion events → dataLayer (Google Tag Manager, if PUBLIC_GTM_ID is set).
+// Sent only after "Statistics" consent (vy-consent.analytics); without consent nothing is pushed.
+// Events carry language, page type, slug and category, never personal or medical data:
+//   article_view, article_to_comparator_click, comparator_start, quote_results, outbound_purchase_click.
+// Confirmed purchases and commissions are NOT browser events: they come from the HelloSafe webhook
+// (src/pages/api/webhooks/hellosafe.ts) and are reported by /api/report.
+---
+
+<script>
+    type Params = Record<string, unknown>;
+    const body = document.body.dataset;
+    const ctx = { language: document.documentElement.lang, page_type: body.pageType ?? 'page', slug: body.pageSlug ?? '', category: body.pageCategory ?? '' };
+    const queue: [string, Params][] = [];
+
+    function allowed(): boolean {
+        const c = (window as any).vyConsent;
+        if (c) return !!c.analytics;
+        try {
+            return !!JSON.parse(localStorage.getItem('vy-consent') ?? 'null')?.analytics;
+        } catch {
+            return false;
+        }
+    }
+    function push(event: string, params: Params) {
+        const w = window as any;
+        w.dataLayer = w.dataLayer || [];
+        w.dataLayer.push({ event, ...ctx, ...params });
+    }
+    function vyTrack(event: string, params: Params = {}) {
+        if (allowed()) push(event, params);
+        else queue.push([event, params]);
+    }
+    (window as any).vyTrack = vyTrack;
+
+    // Events from before the visitor answered the banner are sent only if they then accept statistics.
+    window.addEventListener('vy:consent', (e) => {
+        const c = (e as CustomEvent).detail;
+        if (c?.analytics) queue.splice(0).forEach(([ev, p]) => push(ev, p));
+        else queue.length = 0;
+    });
+
+    if (ctx.page_type === 'guide' || ctx.page_type === 'product') vyTrack('article_view');
+
+    // Clicks from an article or commercial page to the comparator.
+    const comparePaths = new Set(['/compare', '/de/vergleich', '/fr/comparer', '/es/comparar']);
+    document.addEventListener('click', (e) => {
+        if (ctx.page_type !== 'guide' && ctx.page_type !== 'product') return;
+        const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
+        if (!a) return;
+        const url = new URL(a.href, location.href);
+        const toCompare = url.origin === location.origin && (comparePaths.has(url.pathname) || (url.pathname === location.pathname && url.hash === '#compare-form'));
+        if (!toCompare) return;
+        vyTrack('article_to_comparator_click', { cta_position: a.dataset.cta ?? a.closest('[data-cta]')?.getAttribute('data-cta') ?? 'link', destinations: url.searchParams.get('destinations') ?? '', purpose: url.searchParams.get('purpose') ?? '' });
+    });
+</script>

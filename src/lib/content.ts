@@ -9,3 +9,10 @@ export async function guidesFor(locale: Locale) {
         (a, b) => a.data.order - b.data.order || b.data.pubDate.getTime() - a.data.pubDate.getTime()
     );
 }
+
+/** Slug of a commercial page. */
+export const productSlug = (post: CollectionEntry<'products'>) => post.id.split('/').pop()!;
+
+export async function productsFor(locale: Locale) {
+    return (await getCollection('products', (p) => p.data.lang === locale)).sort((a, b) => a.data.order - b.data.order);
+}

@@ -13,13 +13,17 @@ export const LOCALE_META: Record<Locale, { label: string; short: string; htmlLan
     es: { label: 'Español', short: 'ES', htmlLang: 'es', ogLocale: 'es_ES', intl: 'es-ES' }
 };
 
-export type PageKey = 'home' | 'compare' | 'guides' | 'about' | 'privacy' | 'terms' | 'cookies' | 'notice';
+export type PageKey = 'home' | 'compare' | 'guides' | 'insurance' | 'simulator' | 'about' | 'privacy' | 'terms' | 'cookies' | 'notice';
 
 /** Path (without leading slash) of each page in each language. */
 export const PAGE_PATHS: Record<PageKey, Record<Locale, string>> = {
     home: { en: '', de: 'de', fr: 'fr', es: 'es' },
     compare: { en: 'compare', de: 'de/vergleich', fr: 'fr/comparer', es: 'es/comparar' },
     guides: { en: 'guides', de: 'de/ratgeber', fr: 'fr/guides', es: 'es/guias' },
+    /** Hub of the commercial pages (travel insurance by traveller profile). */
+    insurance: { en: 'travel-insurance', de: 'de/reiseversicherung', fr: 'fr/assurance-voyage', es: 'es/seguro-de-viaje' },
+    /** Informative medical cover simulator. */
+    simulator: { en: 'medical-cover-calculator', de: 'de/krankenschutz-rechner', fr: 'fr/simulateur-frais-medicaux', es: 'es/simulador-cobertura-medica' },
     about: { en: 'about', de: 'de/ueber-uns', fr: 'fr/a-propos', es: 'es/quienes-somos' },
     privacy: { en: 'privacy', de: 'de/datenschutz', fr: 'fr/confidentialite', es: 'es/privacidad' },
     terms: { en: 'terms', de: 'de/agb', fr: 'fr/conditions-generales', es: 'es/condiciones' },
@@ -34,4 +38,9 @@ export function pagePath(key: PageKey, locale: Locale): string {
 
 export function guidePath(locale: Locale, slug: string): string {
     return `${pagePath('guides', locale)}/${slug}`;
+}
+
+/** Commercial page (src/content/products/<lang>/<slug>.md) → /<insurance-path>/<slug>. */
+export function productPath(locale: Locale, slug: string): string {
+    return `${pagePath('insurance', locale)}/${slug}`;
 }
