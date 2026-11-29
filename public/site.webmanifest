@@ -10,7 +10,7 @@
     "display": "standalone",
     "display_override": ["standalone", "minimal-ui"],
     "orientation": "any",
-    "theme_color": "#0F4955",
+    "theme_color": "#05335B",
     "background_color": "#F7F4EE",
     "categories": ["travel", "finance"],
     "icons": [
