@@ -55,8 +55,8 @@ const config = {
             <fieldset>
                 <legend class="field-label">{s.activities}</legend>
                 <div class="mt-2 space-y-2 text-sm">
-                    <label class="flex items-center gap-3"><input type="radio" name="sim-act" value="0" checked class="h-5 w-5 accent-[#0E7C7B]" /> {s.activitiesNone}</label>
-                    <label class="flex items-center gap-3"><input type="radio" name="sim-act" value="1" class="h-5 w-5 accent-[#0E7C7B]" /> {s.activitiesAdventure}</label>
+                    <label class="flex items-center gap-3"><input type="radio" name="sim-act" value="0" checked class="h-5 w-5 accent-[#05335B]" /> {s.activitiesNone}</label>
+                    <label class="flex items-center gap-3"><input type="radio" name="sim-act" value="1" class="h-5 w-5 accent-[#05335B]" /> {s.activitiesAdventure}</label>
                 </div>
             </fieldset>
             <fieldset>
@@ -76,7 +76,7 @@ const config = {
                     }
                 </div>
             </fieldset>
-            <p id="sim-error" class="hidden rounded-xl bg-coral/10 p-3 text-sm text-coral-deep" role="alert"></p>
+            <p id="sim-error" class="hidden rounded-xl bg-danger/10 p-3 text-sm text-danger" role="alert"></p>
             <button type="submit" class="btn-cta w-full py-4">{s.submit}</button>
         </form>
 
