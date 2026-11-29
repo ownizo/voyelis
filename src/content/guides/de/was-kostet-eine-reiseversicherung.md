@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 8
+updatedDate: 2026-11-29
+ctaLabel: "Preise für Ihre Reise ansehen"
+related: [cheapest-vs-best, how-to-compare, annual, worth-it]
+sources:
+  - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"
+    url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885
 faqs:
   - q: Warum ist die Reiseversicherung für die USA teurer?
     a: Weil medizinische Behandlung und Rücktransport aus Nordamerika deutlich teurer sind; das kalkulieren die Versicherer ein.
@@ -58,3 +66,7 @@ Höhere Summen, Rücktransport nach tatsächlichen Kosten, keine Selbstbeteiligu
 Auf Voyelis sind Angebote **zuerst nach Krankenschutz** sortiert; wechseln Sie zur Preissortierung, wenn Sie die Policen mit gutem Schutz in die engere Wahl genommen haben.
 
 [Echte Preise für Ihre Reise ansehen](/de/vergleich).
+
+## Weiterlesen
+
+Bevor Sie nach Preis entscheiden: [günstigste oder beste Reiseversicherung](key:cheapest-vs-best), [lohnt sich eine Reiseversicherung?](key:worth-it) und wie eine [Jahresreiseversicherung](key:annual) die Rechnung ändert.

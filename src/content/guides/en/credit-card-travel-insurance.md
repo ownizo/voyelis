@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
+updatedDate: 2026-11-29
+ctaLabel: "Compare a dedicated travel policy"
+related: [annual, what-it-covers, medical-cover, two-policies]
+sources:
+  - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "GOV.UK — Foreign travel insurance"
+    url: https://www.gov.uk/guidance/foreign-travel-insurance
 faqs:
   - q: Do I have to pay the trip with my card to be covered?
     a: In most cases, yes — at least part of the trip, often the flights or the whole package. Check your card's insurance notice for the exact condition.
@@ -66,3 +74,7 @@ Download the **insurance notice** from your bank and look for:
 If your card's medical cover is solid, a **cancellation-only** policy can fill the gap; if it is not, a full policy is the simplest solution.
 
 [Compare policies for your trip](/compare).
+
+## Related guides
+
+Compare with an [annual policy](key:annual), check [how much medical cover you need](key:medical-cover) and whether you can [hold two policies](key:two-policies).

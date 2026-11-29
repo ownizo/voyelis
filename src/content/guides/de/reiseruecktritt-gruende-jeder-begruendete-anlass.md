@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 10
+updatedDate: 2026-11-29
+ctaLabel: "Reiserücktrittsschutz vergleichen"
+compare:
+  cancellation: true
+related: [cfar, cancellation, cancellation-only-vs-full, fear-of-travelling]
+sources:
+  - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "EU — Rechte bei Pauschalreisen (Ihr Europa)"
+    url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_de.htm
 faqs:
   - q: "Was sind „genannte Gründe“?"
     a: "Gründe, die die Police einzeln aufzählt, etwa schwere Krankheit, Unfall, Tod eines nahen Angehörigen, Schaden an der Wohnung oder Jobverlust. Steht Ihr Grund nicht auf der Liste, wird nicht gezahlt."
@@ -67,3 +77,7 @@ Weder Grund noch Nachweis sind nötig, aber die Erstattung ist **teilweise** –
 Auf Voyelis zeigt jedes Angebot beim Rücktrittsschutz **„Genannte Gründe“** oder **„Jeder begründete Anlass“** und verlinkt IPID und Bedingungen.
 
 [Reiserücktrittsschutz vergleichen](/de/vergleich?purpose=cancellation).
+
+## Weiterlesen
+
+Weiter: [Storno ohne Grund](key:cfar), [nur Reiserücktritt oder Komplettschutz?](key:cancellation-only-vs-full) und [Stornieren aus Angst](key:fear-of-travelling).

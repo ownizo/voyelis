@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 3
+updatedDate: 2026-11-29
+ctaLabel: "Comparar seguros para el visado Schengen"
+compare:
+  purpose: schengen
+related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
+sources:
+  - title: "UE — Código de visados, Reglamento (CE) n.º 810/2009 (art. 15: seguro médico de viaje)"
+    url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
+  - title: "Comisión Europea — ETIAS (en inglés)"
+    url: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en
 faqs:
   - q: ¿Necesito seguro si mi país está exento de visado?
     a: Según las normas comunes, a los viajeros exentos de visado no se les exige seguro en la frontera, pero la atención médica en Europa es cara para los no residentes. Se recomienda encarecidamente contratarlo.
@@ -58,3 +68,7 @@ Los consulados comprueban además que el certificado nombre a cada viajero e ind
 Los 30.000 € son un mínimo legal, no una recomendación. Una hospitalización larga en Europa occidental puede superarlo. Si la diferencia de precio es pequeña, elige límites más altos y repatriación a coste real.
 
 [Compara seguros para el visado Schengen](/es/comparar?purpose=schengen).
+
+## Sigue leyendo
+
+Consulta también [¿30.000 € o 50.000 €?](key:schengen-30k-50k), [solicitudes familiares](key:schengen-family) y [qué pasa si te deniegan el visado](key:schengen-refused).

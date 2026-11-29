@@ -9,6 +9,14 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 6
+updatedDate: 2026-11-29
+ctaLabel: "Comparar seguros médicos de viaje"
+related: [medical-cover, what-it-covers, evacuation-repatriation]
+sources:
+  - title: "Comisión Europea — Tarjeta Sanitaria Europea"
+    url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es
+  - title: "OCU — Seguros de asistencia en viajes"
+    url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Cómo se pide la Tarjeta Sanitaria Europea?
     a: Es gratuita y en España se solicita a la Seguridad Social, por internet o en sus oficinas. Pídela con antelación y comprueba su fecha de caducidad antes de viajar.
@@ -47,3 +55,7 @@ Lo ideal es viajar con **la TSE y un seguro de viaje**. La tarjeta puede reducir
 4. En una urgencia, pregunta a la asistencia a dónde ir: hospital público (vale la TSE) o clínica privada (solo te ayuda el seguro).
 
 [Compara seguros de viaje para Europa](/es/comparar).
+
+## Sigue leyendo
+
+Elige el límite con [cuánta cobertura médica necesitas](key:medical-cover) y lee sobre la [repatriación](key:evacuation-repatriation), que la tarjeta nunca paga.

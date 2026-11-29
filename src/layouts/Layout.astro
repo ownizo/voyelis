@@ -7,6 +7,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieBanner from '../components/CookieBanner.astro';
 import VisitTracker from '../components/VisitTracker.astro';
+import Analytics from '../components/Analytics.astro';
 import LangSuggest from '../components/LangSuggest.astro';
 import MobileCta from '../components/MobileCta.astro';
 import { SITE, OPERATOR, PARTNER } from '../site';
@@ -23,9 +24,11 @@ interface Props {
     type?: 'website' | 'article';
     jsonLd?: Record<string, unknown> | Record<string, unknown>[];
     noindex?: boolean;
+    /** Context sent with the analytics events (src/components/Analytics.astro). */
+    page?: { type: 'guide' | 'product' | 'page'; slug?: string; category?: string };
 }
 
-const { locale, title, description, alternates, type = 'website', jsonLd, noindex = false } = Astro.props;
+const { locale, title, description, alternates, type = 'website', jsonLd, noindex = false, page } = Astro.props;
 const ui = t(locale);
 const meta = LOCALE_META[locale];
 const selfPath = alternates[locale] ?? '/';
@@ -125,7 +128,7 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
 
         {ldBlocks.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
     </head>
-    <body class="flex min-h-screen flex-col" data-partner={PARTNER.name}>
+    <body class="flex min-h-screen flex-col" data-partner={PARTNER.name} data-page-type={page?.type ?? 'page'} data-page-slug={page?.slug} data-page-category={page?.category}>
         <a href="#content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper"
             >{ui.meta.skip}</a
         >
@@ -135,6 +138,7 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
         <Footer locale={locale} />
         <MobileCta locale={locale} />
         <CookieBanner locale={locale} />
+        <Analytics />
         <VisitTracker />
     </body>
 </html>

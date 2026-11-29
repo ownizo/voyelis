@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 7
 featured: false
 order: 9
+updatedDate: 2026-11-29
+ctaLabel: "Compare policies with cancellation cover"
+compare:
+  cancellation: true
+related: [cancellation-reasons, cancellation, fear-of-travelling, when-to-buy]
+sources:
+  - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "NAIC (US insurance regulators) — Travel insurance: background and CFAR"
+    url: https://content.naic.org/insurance-topics/travel-insurance
 faqs:
   - q: "Does cancel for any reason refund 100% of my trip?"
     a: "No. CFAR usually refunds between 50% and 75% of the prepaid, non-refundable costs you insured. Only standard cancellation cover, for a covered reason, can refund up to 100%."
@@ -70,3 +80,11 @@ CFAR is widespread in the North American market and rarer in Europe, where insur
 On Voyelis, each offer shows how cancellation works: **"Listed reasons"** or **"Any justified reason"**. Always open the IPID and the general conditions to check the excess, the purchase deadline and the reasons excluded.
 
 [Compare cancellation cover for your trip](/compare?purpose=cancellation).
+
+## Availability, deadlines and percentages to verify
+
+CFAR is most common on policies sold to US residents, where it is an optional upgrade. Typical conditions there are: buying it within a short period after your first trip payment (often 10 to 21 days), insuring the full non-refundable cost, cancelling at least 48 hours before departure, and receiving only part of the cost back — commonly 50% to 75%. In European markets true "any reason" cover is rarer; you will more often find "any justified reason" cancellation, explained in our guide to [named reasons vs any justified reason](key:cancellation-reasons).
+
+These figures are typical, not universal. Before you buy, read the policy's IPID and conditions for the purchase deadline, the reimbursement percentage, the cut-off before departure and whether your country of residence is eligible.
+
+If your worry is a specific event, read [cancelling a trip because you are afraid to travel](key:fear-of-travelling).

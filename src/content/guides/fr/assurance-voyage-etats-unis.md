@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 4
+updatedDate: 2026-11-29
+ctaLabel: "Comparer les assurances voyage pour les États-Unis"
+compare:
+  destinations: [US]
+related: [medical-cover, evacuation-repatriation, accident-hospital, rental-car]
+sources:
+  - title: "France Diplomatie — Conseils aux voyageurs"
+    url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/
+  - title: "U.S. Customs and Border Protection — ESTA (official)"
+    url: https://esta.cbp.dhs.gov/
 faqs:
   - q: "L’assurance voyage est-elle obligatoire pour les États-Unis ?"
     a: "Non. Ni l’ESTA ni le visa touristique ne l’exigent. Mais les hôpitaux américains facturent tout aux non-résidents : partir sans plafond médical élevé est un risque financier majeur."
@@ -55,3 +65,18 @@ Les cartes haut de gamme incluent souvent une assurance voyage, mais leurs plafo
 3. Ne signez aucun engagement de paiement sans avoir parlé à l’assistance.
 
 [Comparer les assurances pour les États-Unis](/fr/comparer?destinations=US).
+
+## New York et les autres villes chères
+
+New York, Boston, San Francisco et Los Angeles concentrent une grande partie des hôpitaux les plus chers du pays. Un visiteur admis aux urgences à Manhattan est facturé comme patient sans assurance locale : l’hôpital, les médecins, l’imagerie et l’ambulance peuvent envoyer chacun leur facture, parfois des semaines après le retour.
+
+- **Choisissez la bonne zone.** Beaucoup de contrats tarifient à part la zone « monde entier, États-Unis et Canada inclus ». Un contrat « Europe » ou « monde hors États-Unis » ne paiera pas à New York, même pour une escale.
+- **Privilégiez des plafonds très élevés ou illimités.** Aux États-Unis, une seule hospitalisation avec intervention peut épuiser un plafond modeste.
+- **Appelez l’assistance.** Elle peut vous orienter vers un hôpital du réseau ou un centre d’urgent care pour les petits problèmes, et émettre une prise en charge.
+- **Gardez toutes les factures et le relevé détaillé.** Les hôpitaux américains émettent plusieurs factures ; l’assureur a besoin de chacune.
+
+Il n’existe pas d’« assurance New York » : il faut un contrat dont la zone et les plafonds conviennent aux États-Unis.
+
+## À lire aussi
+
+Voir [quel plafond de frais médicaux choisir](key:medical-cover), [que se passe-t-il en cas d’hospitalisation à l’étranger](key:accident-hospital) et, si vous conduisez, [l’accident avec une voiture de location](key:rental-car).

@@ -3,22 +3,28 @@ import netlify from '@astrojs/netlify';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { readdirSync, readFileSync } from 'node:fs';
-import { LOCALES, LOCALE_META, PAGE_PATHS, guidePath, type Locale } from './src/i18n/routes';
+import { LOCALES, LOCALE_META, PAGE_PATHS, guidePath, productPath, type Locale } from './src/i18n/routes';
+import { remarkKeyLinks, rehypeContextualCta } from './src/lib/markdown';
 
 const SITE = 'https://voyelis.com';
 
 // Guides: last update (for <lastmod>) and the URL of each translation (for hreflang).
 type Guide = { lang: Locale; path: string; key: string; date?: string };
 const guides: Guide[] = [];
-for (const lang of LOCALES) {
-    for (const f of readdirSync(`./src/content/guides/${lang}`).filter((f) => f.endsWith('.md'))) {
-        const fm = readFileSync(`./src/content/guides/${lang}/${f}`, 'utf8');
-        guides.push({
-            lang,
-            path: guidePath(lang, f.replace(/\.md$/, '')),
-            key: fm.match(/^translationKey:\s*(\S+)/m)?.[1] ?? f,
-            date: fm.match(/^updatedDate:\s*(\S+)/m)?.[1] ?? fm.match(/^pubDate:\s*(\S+)/m)?.[1]
-        });
+for (const [kind, toPath] of [
+    ['guides', guidePath],
+    ['products', productPath]
+] as const) {
+    for (const lang of LOCALES) {
+        for (const f of readdirSync(`./src/content/${kind}/${lang}`).filter((f) => f.endsWith('.md'))) {
+            const fm = readFileSync(`./src/content/${kind}/${lang}/${f}`, 'utf8');
+            guides.push({
+                lang,
+                path: toPath(lang, f.replace(/\.md$/, '')),
+                key: `${kind}:${fm.match(/^translationKey:\s*['"]?([^'"\s]+)/m)?.[1] ?? f}`,
+                date: fm.match(/^updatedDate:\s*(\S+)/m)?.[1] ?? fm.match(/^pubDate:\s*(\S+)/m)?.[1]
+            });
+        }
     }
 }
 
@@ -46,6 +52,10 @@ export default defineConfig({
     build: { format: 'file' },
     vite: {
         plugins: [tailwindcss()]
+    },
+    markdown: {
+        remarkPlugins: [remarkKeyLinks],
+        rehypePlugins: [rehypeContextualCta]
     },
     integrations: [
         sitemap({

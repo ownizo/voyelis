@@ -8,6 +8,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 2
+updatedDate: 2026-11-29
+ctaLabel: "Compare policies with cancellation cover"
+compare:
+  cancellation: true
+related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
+sources:
+  - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "EU — Package travel rights (Your Europe)"
+    url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm
 faqs:
   - q: Can I buy cancellation insurance after booking?
     a: Yes, but buy it as early as possible. Many insurers require purchase within a set number of days after booking for full cover, and a reason that already existed when you bought the policy is never covered.
@@ -71,3 +81,7 @@ Before buying, check whether your **credit card** already includes cancellation 
 3. Send the invoices, the cancellation fees and the evidence to the insurer within the deadline in your conditions.
 
 [Compare cancellation cover for your trip](/compare?purpose=cancellation).
+
+## Related guides
+
+Choose the right level with [named reasons vs any justified reason](key:cancellation-reasons) and [cancel for any reason](key:cfar), and check [when to buy](key:when-to-buy).

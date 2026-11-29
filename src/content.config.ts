@@ -1,11 +1,32 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { TRIP_PURPOSES } from './lib/insurance/types';
 
 const lang = z.enum(['en', 'de', 'fr', 'es']);
 
+/**
+ * Comparator prefill used by the contextual CTAs. Only parameters the compare form really reads
+ * (src/components/QuoteForm.astro): destinations (ISO codes), purpose, cancellation, extreme.
+ */
+const compare = z
+    .object({
+        destinations: z.array(z.string().regex(/^[A-Z]{2}$/)).max(5).optional(),
+        purpose: z.enum(TRIP_PURPOSES).optional(),
+        cancellation: z.boolean().optional(),
+        extreme: z.boolean().optional()
+    })
+    .optional();
+
+/** Primary sources (official sites, regulations, contractual documentation) shown under the article. */
+const sources = z.array(z.object({ title: z.string(), url: z.url() })).default([]);
+
+const faqs = z.array(z.object({ q: z.string(), a: z.string() })).default([]);
+
 // Guides: src/content/guides/<lang>/<slug>.md → /<guides-path>/<slug>
 // `translationKey` links the versions of the same guide in different languages (hreflang).
+// Internal links can be written as [text](key:<translationKey>), [text](product:<key>) or [text](page:<PageKey>):
+// they are resolved to the localised URL at build time (src/lib/links.ts).
 const guides = defineCollection({
     loader: glob({ pattern: '**/*.md', base: './src/content/guides' }),
     schema: z.object({
@@ -15,13 +36,42 @@ const guides = defineCollection({
         /** Short title for Google (max. 60 characters); the H1 keeps `title`. */
         seoTitle: z.string().max(60).optional(),
         description: z.string().max(200),
-        category: z.enum(['essentials', 'cancellation', 'destinations', 'medical', 'trip-types']),
+        category: z.enum(['essentials', 'cancellation', 'destinations', 'medical', 'trip-types', 'claims', 'buying', 'visas']),
         pubDate: z.coerce.date(),
         updatedDate: z.coerce.date().optional(),
         readingTime: z.number().int(),
         featured: z.boolean().default(false),
         order: z.number().int().default(100),
-        faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([])
+        /** Label of the contextual CTA, e.g. "Compare travel insurance for Japan". */
+        ctaLabel: z.string().optional(),
+        compare,
+        /** translationKeys of guides to suggest first under "Keep reading". */
+        related: z.array(z.string()).default([]),
+        sources,
+        faqs
+    })
+});
+
+// Commercial pages: src/content/products/<lang>/<slug>.md → /<insurance-path>/<slug>
+// One page per traveller profile, with the comparator embedded and prefilled.
+const products = defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/products' }),
+    schema: z.object({
+        lang,
+        translationKey: z.string(),
+        title: z.string(),
+        seoTitle: z.string().max(60).optional(),
+        description: z.string().max(200),
+        /** Short name used in cards and navigation ("Family", "Seniors"…). */
+        label: z.string(),
+        pubDate: z.coerce.date(),
+        updatedDate: z.coerce.date().optional(),
+        order: z.number().int().default(100),
+        ctaLabel: z.string().optional(),
+        compare,
+        related: z.array(z.string()).default([]),
+        sources,
+        faqs
     })
 });
 
@@ -36,4 +86,4 @@ const legal = defineCollection({
     })
 });
 
-export const collections = { guides, legal };
+export const collections = { guides, products, legal };

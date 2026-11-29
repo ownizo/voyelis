@@ -8,6 +8,14 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 8
+updatedDate: 2026-11-29
+ctaLabel: "Voir les tarifs pour votre voyage"
+related: [cheapest-vs-best, how-to-compare, annual, worth-it]
+sources:
+  - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Pourquoi l’assurance voyage est-elle plus chère pour les États-Unis ?
     a: Parce que les soins et le rapatriement depuis l’Amérique du Nord coûtent beaucoup plus cher ; les assureurs en tiennent compte.
@@ -58,3 +66,7 @@ Des plafonds plus élevés, le rapatriement aux frais réels, l’absence de fra
 Sur Voyelis, les offres sont classées **d’abord par couverture médicale** ; passez au tri par prix une fois votre sélection de contrats bien protecteurs faite.
 
 [Voir les prix réels pour votre voyage](/fr/comparer).
+
+## À lire aussi
+
+Avant de choisir sur le prix, lisez [moins chère ou meilleure ?](key:cheapest-vs-best), [l’assurance voyage est-elle utile ?](key:worth-it) et comment un [contrat annuel](key:annual) change le calcul.

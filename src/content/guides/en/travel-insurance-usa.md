@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 4
+updatedDate: 2026-11-29
+ctaLabel: "Compare travel insurance for the USA"
+compare:
+  destinations: [US]
+related: [medical-cover, evacuation-repatriation, accident-hospital, rental-car]
+sources:
+  - title: "GOV.UK — USA travel advice: health"
+    url: https://www.gov.uk/foreign-travel-advice/usa/health
+  - title: "U.S. Customs and Border Protection — ESTA (official)"
+    url: https://esta.cbp.dhs.gov/
 faqs:
   - q: Is travel insurance mandatory for the USA?
     a: No. Neither the ESTA nor a tourist visa requires it. But US hospitals charge non-residents in full, so travelling without high medical cover is a major financial risk.
@@ -55,3 +65,18 @@ Premium cards often include travel insurance, but medical limits and conditions 
 3. Do not sign payment commitments without speaking to the assistance company.
 
 [Compare travel insurance for the USA](/compare?destinations=US).
+
+## New York and other high-cost cities
+
+New York, Boston, San Francisco and Los Angeles concentrate many of the most expensive hospitals in the country. A visitor who goes to a Manhattan emergency room is billed as a self-paying patient: the hospital, the doctors, the imaging and the ambulance can each send a separate invoice, sometimes weeks after you return home.
+
+- **Choose the right territory.** Many policies price "worldwide including the USA and Canada" separately. A Europe-only or "worldwide excluding USA" policy will not pay in New York, even for a stopover.
+- **Prefer very high or unlimited medical limits.** In the United States a modest limit can be exhausted by a single admission with surgery.
+- **Use the assistance line.** It can direct you to an in-network hospital or an urgent care centre for minor problems, and arrange a guarantee of payment.
+- **Keep every bill and the itemised statement.** US hospitals issue several invoices; the insurer needs all of them.
+
+New York is covered by the same policy as the rest of the country: there is no separate "New York insurance", only a policy whose territory and limits are adequate for the USA.
+
+## Related guides
+
+Read [how much medical cover you need](key:medical-cover), [what happens if you are hospitalised abroad](key:accident-hospital) and, if you drive, [rental car accidents](key:rental-car).

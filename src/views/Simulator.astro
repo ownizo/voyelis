@@ -1,0 +1,152 @@
+---
+// Informative medical cover simulator: destination, duration, age, activities and preference → indicative
+// medical expenses limit to look for, with the factors behind it, and a link to the comparator.
+// Runs entirely in the browser: nothing is sent or stored. Not a medical recommendation nor a guarantee.
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { t } from '../i18n/ui';
+import { LOCALES, LOCALE_META, pagePath, type Locale } from '../i18n/routes';
+import { countries } from '../lib/countries';
+import { breadcrumbLd } from '../lib/seo';
+
+interface Props {
+    locale: Locale;
+}
+const { locale } = Astro.props;
+const ui = t(locale);
+const s = ui.simulator;
+const intl = LOCALE_META[locale].intl;
+const list = countries(intl);
+const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('simulator', l)]));
+const crumbs = breadcrumbLd([
+    [ui.guides.breadcrumbHome, pagePath('home', locale)],
+    [s.eyebrow, pagePath('simulator', locale)]
+]);
+const money = (v: number) => new Intl.NumberFormat(intl, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(v);
+const config = {
+    compare: pagePath('compare', locale),
+    levels: [money(100000), money(300000), money(500000), money(1000000), s.unlimited],
+    f: { high: s.f_high, mid: s.f_mid, eu: s.f_eu, remote: s.f_remote, age: s.f_age, long: s.f_long, adventure: s.f_adventure, max: s.f_max },
+    err: s.errDestination
+};
+---
+
+<Layout locale={locale} title={s.seoTitle} description={s.description} alternates={alternates} jsonLd={crumbs}>
+    <PageHeader eyebrow={s.eyebrow} title={s.h1} accent={s.accent} intro={s.intro} />
+    <section class="container-vy grid max-w-5xl gap-8 lg:grid-cols-[1.1fr_1fr]">
+        <form id="sim-form" class="card space-y-5 bg-white" novalidate data-config={JSON.stringify(config)}>
+            <div>
+                <label class="field-label" for="sim-dest">{s.destination}</label>
+                <select class="field" id="sim-dest" required>
+                    <option value="" selected disabled>{s.destinationPick}</option>
+                    {list.map((c) => <option value={c.code}>{c.name}</option>)}
+                </select>
+            </div>
+            <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                    <label class="field-label" for="sim-days">{s.duration}</label>
+                    <input class="field" id="sim-days" type="number" inputmode="numeric" min="1" max="730" value="14" required />
+                </div>
+                <div>
+                    <label class="field-label" for="sim-age">{s.age}</label>
+                    <input class="field" id="sim-age" type="number" inputmode="numeric" min="0" max="110" value="40" required />
+                </div>
+            </div>
+            <fieldset>
+                <legend class="field-label">{s.activities}</legend>
+                <div class="mt-2 space-y-2 text-sm">
+                    <label class="flex items-center gap-3"><input type="radio" name="sim-act" value="0" checked class="h-5 w-5 accent-[#0E7C7B]" /> {s.activitiesNone}</label>
+                    <label class="flex items-center gap-3"><input type="radio" name="sim-act" value="1" class="h-5 w-5 accent-[#0E7C7B]" /> {s.activitiesAdventure}</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend class="field-label">{s.preference}</legend>
+                <div class="mt-2 flex flex-wrap gap-2 text-sm">
+                    {
+                        [
+                            ['-1', s.prefEssential],
+                            ['0', s.prefBalanced],
+                            ['1', s.prefMaximum]
+                        ].map(([v, label]) => (
+                            <label class="flex cursor-pointer items-center gap-2 rounded-full border border-ink/15 px-4 py-2 has-[:checked]:border-ink has-[:checked]:bg-ink has-[:checked]:text-paper">
+                                <input type="radio" name="sim-pref" value={v} checked={v === '0'} class="sr-only" />
+                                {label}
+                            </label>
+                        ))
+                    }
+                </div>
+            </fieldset>
+            <p id="sim-error" class="hidden rounded-xl bg-coral/10 p-3 text-sm text-coral-deep" role="alert"></p>
+            <button type="submit" class="btn-cta w-full py-4">{s.submit}</button>
+        </form>
+
+        <div id="sim-result" class="hidden rounded-3xl bg-ink p-7 text-paper sm:p-9" aria-live="polite" tabindex="-1">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-peach">{s.resultTitle}</p>
+            <p class="mt-4 text-paper/75">{s.resultIntro}</p>
+            <p id="sim-level" class="mt-2 font-serif text-4xl text-paper"></p>
+            <p class="mt-4 text-sm leading-relaxed text-paper/75">{s.repatriation}</p>
+            <p class="mt-6 font-bold">{s.factorsTitle}</p>
+            <ul id="sim-factors" class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-paper/80"></ul>
+            <a id="sim-compare" href={pagePath('compare', locale)} data-cta="simulator" class="btn-cta mt-8 w-full py-4">{s.compare}</a>
+        </div>
+    </section>
+    <p class="container-vy mt-8 max-w-5xl text-xs leading-relaxed text-ink/55">{s.disclaimer}</p>
+</Layout>
+
+<script>
+    const form = document.getElementById('sim-form') as HTMLFormElement;
+    const C = JSON.parse(form.dataset.config!) as { compare: string; levels: string[]; f: Record<string, string>; err: string };
+    // Cost groups (general factors, not prices): EHIC/GHIC area, very high cost, high cost, remote/island.
+    const EU = new Set('AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO CH GB'.split(' '));
+    const VERY_HIGH = new Set('US CA PR VI GU AS MP UM BM'.split(' '));
+    const HIGH = new Set('JP SG HK MO AU NZ AE QA KW BH SA IL KR TW BS KY'.split(' '));
+    const REMOTE = new Set('MV PF FJ NP BT SC MU CK WS TO VU SB PG KI MH FM PW NR TV GL FK NC WF ST CV KM AQ'.split(' '));
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const dest = $<HTMLSelectElement>('sim-dest').value;
+        const err = $('sim-error');
+        if (!dest) {
+            err.textContent = C.err;
+            err.classList.remove('hidden');
+            $('sim-dest').focus();
+            return;
+        }
+        err.classList.add('hidden');
+        const days = Math.max(1, Number($<HTMLInputElement>('sim-days').value) || 1);
+        const age = Math.max(0, Number($<HTMLInputElement>('sim-age').value) || 0);
+        const adventure = (form.querySelector<HTMLInputElement>('input[name="sim-act"]:checked')?.value ?? '0') === '1';
+        const pref = Number(form.querySelector<HTMLInputElement>('input[name="sim-pref"]:checked')?.value ?? '0');
+
+        const factors: string[] = [];
+        let level = 1;
+        if (VERY_HIGH.has(dest)) (level = 3), factors.push(C.f.high);
+        else if (HIGH.has(dest)) (level = 2), factors.push(C.f.mid);
+        else if (EU.has(dest)) (level = 0), factors.push(C.f.eu);
+        else factors.push(C.f.mid);
+        if (REMOTE.has(dest)) level++, factors.push(C.f.remote);
+        if (age >= 65) level++, factors.push(C.f.age);
+        if (adventure) level++, factors.push(C.f.adventure);
+        if (days > 60) factors.push(C.f.long);
+        if (pref > 0) factors.push(C.f.max);
+        level = Math.min(4, Math.max(0, level + pref));
+
+        $('sim-level').textContent = C.levels[level];
+        $('sim-factors').innerHTML = '';
+        for (const f of factors) {
+            const li = document.createElement('li');
+            li.textContent = f;
+            $('sim-factors').appendChild(li);
+        }
+        const q = new URLSearchParams({ destinations: dest });
+        if (adventure) q.set('extreme', '1');
+        if (days > 90) q.set('purpose', 'nomad');
+        $<HTMLAnchorElement>('sim-compare').href = `${C.compare}?${q.toString()}`;
+        const box = $('sim-result');
+        box.classList.remove('hidden');
+        box.focus({ preventScroll: true });
+        box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        (window as any).vyTrack?.('simulator_result', { destinations: dest, level });
+    });
+</script>

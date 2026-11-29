@@ -9,6 +9,14 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 6
+updatedDate: 2026-11-29
+ctaLabel: "Auslandsreisekrankenversicherung vergleichen"
+related: [medical-cover, what-it-covers, evacuation-repatriation]
+sources:
+  - title: "Europäische Kommission — Europäische Krankenversicherungskarte"
+    url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_de
+  - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"
+    url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885
 faqs:
   - q: Zahlt die gesetzliche Krankenkasse den Rücktransport aus dem Ausland?
     a: Nein. Der medizinisch notwendige Rücktransport nach Deutschland ist keine Leistung der gesetzlichen Krankenversicherung. Dafür brauchen Sie eine Auslandsreisekrankenversicherung.
@@ -50,3 +58,7 @@ Am besten reisen Sie mit **Gesundheitskarte und Reiseversicherung**. Die Karte k
 3. Fragen Sie im Notfall den Assistance-Dienst, wohin Sie gehen sollen: öffentliches Krankenhaus (EHIC gültig) oder Privatklinik (nur die Versicherung hilft).
 
 [Reiseversicherungen für Europa vergleichen](/de/vergleich).
+
+## Weiterlesen
+
+Die passende Summe finden Sie unter [wie viel Auslandskrankenschutz](key:medical-cover); lesen Sie auch zum [Rücktransport](key:evacuation-repatriation), den die Karte nie zahlt.

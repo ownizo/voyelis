@@ -208,3 +208,22 @@
         @apply rounded bg-shell px-1.5 py-0.5 text-[0.9em];
     }
 }
+
+/* Contextual CTA inserted in guides by src/lib/markdown.ts */
+@layer components {
+    .prose-vy .cta-inline {
+        @apply my-10 flex flex-col gap-4 rounded-3xl border border-lagoon/25 bg-mist/70 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7;
+    }
+    .prose-vy .cta-inline p {
+        @apply m-0 text-[15px] leading-relaxed;
+    }
+    .prose-vy .cta-inline strong {
+        @apply block text-base text-ink;
+    }
+    .prose-vy .cta-inline a.btn-cta {
+        @apply shrink-0 text-white no-underline hover:text-white;
+    }
+    .prose-vy .sources-note {
+        @apply text-sm;
+    }
+}

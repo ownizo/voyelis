@@ -4,9 +4,9 @@ import PageHeader from '../components/PageHeader.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { t } from '../i18n/ui';
-import { LOCALES, pagePath, type Locale } from '../i18n/routes';
-import { guidesFor } from '../lib/content';
-import { breadcrumbLd } from '../lib/seo';
+import { LOCALES, pagePath, guidePath, type Locale } from '../i18n/routes';
+import { guidesFor, guideSlug } from '../lib/content';
+import { absoluteUrl, breadcrumbLd } from '../lib/seo';
 
 interface Props {
     locale: Locale;
@@ -15,19 +15,26 @@ const { locale } = Astro.props;
 const ui = t(locale);
 const g = ui.guides;
 const posts = await guidesFor(locale);
-const used = [...new Set(posts.map((p) => p.data.category))];
+const ORDER = ['essentials', 'destinations', 'medical', 'trip-types', 'cancellation', 'claims', 'buying', 'visas'] as const;
+const used = ORDER.filter((c) => posts.some((p) => p.data.category === c));
+const count = (c: string) => posts.filter((p) => p.data.category === c).length;
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('guides', l)]));
+const listLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: posts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: absoluteUrl(guidePath(locale, guideSlug(p))), name: p.data.title }))
+};
 const crumbs = breadcrumbLd([
     [g.breadcrumbHome, pagePath('home', locale)],
     [g.eyebrow, pagePath('guides', locale)]
 ]);
 ---
 
-<Layout locale={locale} title={g.title} description={g.description} alternates={alternates} jsonLd={crumbs}>
+<Layout locale={locale} title={g.title} description={g.description} alternates={alternates} jsonLd={[crumbs, listLd]}>
     <PageHeader eyebrow={g.eyebrow} title={g.h1} accent={g.accent} intro={g.intro}>
         <div class="mt-8 flex flex-wrap gap-2" role="group">
             <button type="button" data-filter="" class="filter rounded-full border border-ink bg-ink px-4 py-2 text-sm font-semibold text-paper">{g.all}</button>
-            {used.map((c) => <button type="button" data-filter={c} class="filter rounded-full border border-ink/15 px-4 py-2 text-sm font-semibold">{g.categories[c]}</button>)}
+            {used.map((c) => <button type="button" data-filter={c} class="filter rounded-full border border-ink/15 px-4 py-2 text-sm font-semibold">{g.categories[c]} <span class="opacity-60">({count(c)})</span></button>)}
         </div>
     </PageHeader>
 
@@ -48,17 +55,29 @@ const crumbs = breadcrumbLd([
 
 <script>
     const buttons = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+    function select(b: HTMLButtonElement) {
+        const f = b.dataset.filter;
+        buttons.forEach((x) => {
+            const on = x === b;
+            x.classList.toggle('bg-ink', on);
+            x.classList.toggle('text-paper', on);
+            x.classList.toggle('border-ink', on);
+            x.classList.toggle('border-ink/15', !on);
+            x.setAttribute('aria-pressed', String(on));
+        });
+        document.querySelectorAll<HTMLElement>('[data-category]').forEach((el) => el.classList.toggle('hidden', !!f && el.dataset.category !== f));
+    }
     buttons.forEach((b) =>
         b.addEventListener('click', () => {
-            const f = b.dataset.filter;
-            buttons.forEach((x) => {
-                const on = x === b;
-                x.classList.toggle('bg-ink', on);
-                x.classList.toggle('text-paper', on);
-                x.classList.toggle('border-ink', on);
-                x.classList.toggle('border-ink/15', !on);
-            });
-            document.querySelectorAll<HTMLElement>('[data-category]').forEach((el) => el.classList.toggle('hidden', !!f && el.dataset.category !== f));
+            select(b);
+            const url = new URL(location.href);
+            if (b.dataset.filter) url.searchParams.set('category', b.dataset.filter);
+            else url.searchParams.delete('category');
+            history.replaceState(null, '', url);
         })
     );
+    // ?category=claims preselects a category (links from the guides' breadcrumb).
+    const initial = new URLSearchParams(location.search).get('category');
+    const initialBtn = initial && Array.from(buttons).find((b) => b.dataset.filter === initial);
+    if (initialBtn) select(initialBtn);
 </script>

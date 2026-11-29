@@ -8,6 +8,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 3
+updatedDate: 2026-11-29
+ctaLabel: "Comparer les assurances visa Schengen"
+compare:
+  purpose: schengen
+related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
+sources:
+  - title: "UE — Code des visas, règlement (CE) n° 810/2009 (art. 15 : assurance maladie en voyage)"
+    url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
+  - title: "Commission européenne — ETIAS (en anglais)"
+    url: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en
 faqs:
   - q: Faut-il une assurance si je n’ai pas besoin de visa ?
     a: Les voyageurs exemptés de visa ne doivent pas présenter d’assurance à la frontière selon les règles communes, mais les soins en Europe coûtent cher aux non-résidents. L’assurance reste fortement recommandée.
@@ -57,3 +67,7 @@ Les consulats vérifient aussi que l’attestation mentionne chaque voyageur, le
 Les 30 000 € sont un plancher légal, pas une recommandation. Une longue hospitalisation en Europe de l’Ouest peut dépasser ce montant. Si l’écart de prix est faible, préférez des plafonds plus élevés et un rapatriement aux frais réels.
 
 [Comparer les assurances visa Schengen](/fr/comparer?purpose=schengen).
+
+## À lire aussi
+
+Voir aussi [30 000 € ou 50 000 € ?](key:schengen-30k-50k), [les demandes en famille](key:schengen-family) et [que faire en cas de refus de visa](key:schengen-refused).

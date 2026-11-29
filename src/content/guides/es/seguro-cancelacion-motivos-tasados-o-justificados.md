@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 10
+updatedDate: 2026-11-29
+ctaLabel: "Comparar coberturas de cancelación"
+compare:
+  cancellation: true
+related: [cfar, cancellation, cancellation-only-vs-full, fear-of-travelling]
+sources:
+  - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "UE — Derechos en viajes combinados (Tu Europa)"
+    url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm
 faqs:
   - q: "¿Qué son los «motivos tasados»?"
     a: "Motivos enumerados uno a uno en la póliza: enfermedad grave, accidente, fallecimiento de un familiar cercano, daños en la vivienda, despido… Si tu motivo no está en la lista, se rechaza."
@@ -67,3 +77,7 @@ No hace falta motivo ni justificante, pero el reembolso es **parcial** —normal
 En Voyelis, cada oferta muestra **«Motivos tasados»** o **«Cualquier motivo justificado»** en la cancelación, con enlace al IPID y a las condiciones.
 
 [Compara coberturas de cancelación](/es/comparar?purpose=cancellation).
+
+## Sigue leyendo
+
+Siguientes pasos: [cancelación por cualquier motivo](key:cfar), [¿solo cancelación o completo?](key:cancellation-only-vs-full) y [cancelar por miedo](key:fear-of-travelling).

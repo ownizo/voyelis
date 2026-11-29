@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 10
+updatedDate: 2026-11-29
+ctaLabel: "Comparer les garanties annulation"
+compare:
+  cancellation: true
+related: [cfar, cancellation, cancellation-only-vs-full, fear-of-travelling]
+sources:
+  - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "UE — Droits des voyages à forfait (L’Europe est à vous)"
+    url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm
 faqs:
   - q: "Qu’est-ce qu’un « motif garanti » ?"
     a: "Un motif énuméré dans le contrat : maladie grave, accident, décès d’un proche, dommages au domicile, licenciement… Si votre motif n’y figure pas, la demande est refusée."
@@ -67,3 +77,7 @@ Ni motif ni justificatif, mais un remboursement **partiel** — en général 50 
 Sur Voyelis, chaque offre affiche **« Motifs listés »** ou **« Tout motif justifié »** pour l’annulation, avec un lien vers l’IPID et les conditions générales.
 
 [Comparer les garanties annulation](/fr/comparer?purpose=cancellation).
+
+## À lire aussi
+
+Pour la suite : [l’annulation sans motif](key:cfar), [annulation seule ou multirisque ?](key:cancellation-only-vs-full) et [annuler par peur](key:fear-of-travelling).

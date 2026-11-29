@@ -1,9 +1,10 @@
 // Content of /llms.txt and /llms-full.txt (llmstxt.org): a plain-text map of the site for AI assistants and AI search engines.
 import { getCollection } from 'astro:content';
 import { SITE, OPERATOR, PARTNER } from '../site';
-import { LOCALES, LOCALE_META, pagePath, guidePath, type Locale } from '../i18n/routes';
+import { LOCALES, LOCALE_META, pagePath, guidePath, productPath, type Locale } from '../i18n/routes';
+import { resolveHref } from './links';
 import { UI_STRINGS } from '../i18n/ui';
-import { guidesFor, guideSlug } from './content';
+import { guidesFor, guideSlug, productsFor, productSlug } from './content';
 
 const url = (path: string) => (path === '/' ? `${SITE.url}/` : `${SITE.url}${path}`);
 
@@ -27,12 +28,24 @@ function header(): string[] {
     ];
 }
 
+/** Key links ([x](key:japan)) and root-relative links become absolute URLs so they work out of context. */
+const absolutise = (body: string, locale: Locale) =>
+    body
+        .trim()
+        .replace(/\]\(((?:key|product|page):[^)\s]+)\)/g, (_, href) => `](${url(resolveHref(href, locale))})`)
+        .replace(/\]\(\//g, `](${SITE.url}/`);
+
 async function pages(locale: Locale, full: boolean): Promise<string[]> {
     const ui = UI_STRINGS[locale];
     const out = [`## ${LOCALE_META[locale].label} (${LOCALE_META[locale].htmlLang})`, ''];
     out.push(`- [${ui.compare.title}](${url(pagePath('compare', locale))}): ${ui.compare.description}`);
     out.push(`- [${ui.guides.title}](${url(pagePath('guides', locale))}): ${ui.guides.description}`);
+    out.push(`- [${ui.simulator.title}](${url(pagePath('simulator', locale))}): ${ui.simulator.description}`);
     out.push(`- [${ui.about.title}](${url(pagePath('about', locale))}): ${ui.about.description}`);
+    out.push('');
+    out.push(`### ${ui.insurance.title}`, '');
+    const products = await productsFor(locale);
+    for (const p of products) out.push(`- [${p.data.title}](${url(productPath(locale, productSlug(p)))}): ${p.data.description}`);
     out.push('');
     out.push(`### ${ui.guides.eyebrow}`, '');
     const posts = await guidesFor(locale);
@@ -48,7 +61,7 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     for (const g of posts) {
         out.push(`---`, '', `# ${g.data.title}`, '', `Source: ${url(guidePath(locale, guideSlug(g)))}`, '', g.data.description, '');
         // Internal links become absolute so they still work out of context.
-        out.push((g.body ?? '').trim().replace(/\]\(\//g, `](${SITE.url}/`), '');
+        out.push(absolutise(g.body ?? '', locale), '');
         if (g.data.faqs.length) {
             out.push(`## ${ui.guides.faq}`, '');
             for (const { q, a } of g.data.faqs) out.push(`**${q}**`, '', a, '');

@@ -9,6 +9,16 @@ pubDate: 2026-11-27
 readingTime: 7
 featured: false
 order: 9
+updatedDate: 2026-11-29
+ctaLabel: "Comparer les contrats avec garantie annulation"
+compare:
+  cancellation: true
+related: [cancellation-reasons, cancellation, fear-of-travelling, when-to-buy]
+sources:
+  - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
+  - title: "NAIC (US insurance regulators) — Travel insurance: background and CFAR"
+    url: https://content.naic.org/insurance-topics/travel-insurance
 faqs:
   - q: "L’annulation sans motif rembourse-t-elle 100 % du voyage ?"
     a: "Non. Le « cancel for any reason » rembourse en général 50 % à 75 % des frais prépayés non remboursables assurés. Seule une garantie annulation classique, pour un motif couvert, peut rembourser jusqu’à 100 %."
@@ -70,3 +80,11 @@ Le CFAR est surtout répandu sur le marché nord-américain. En Europe, les assu
 Sur Voyelis, chaque offre indique le fonctionnement de l’annulation : **« Motifs listés »** ou **« Tout motif justifié »**. Vérifiez dans l’IPID et les conditions générales la franchise, le délai de souscription et les exclusions.
 
 [Comparer les garanties annulation](/fr/comparer?purpose=cancellation).
+
+## Disponibilité, délais et pourcentages à vérifier
+
+La garantie « Cancel For Any Reason » est surtout répandue dans les contrats vendus aux résidents américains, en option. Conditions habituelles : souscription peu après le premier paiement du voyage (souvent 10 à 21 jours), assurance de la totalité du coût non remboursable, annulation au moins 48 heures avant le départ et remboursement partiel — couramment 50 % à 75 %. Sur les marchés européens, une vraie annulation « sans motif » est plus rare ; on trouve plus souvent l’annulation « toutes causes justifiées », expliquée dans notre guide [motifs garantis ou toutes causes justifiées](key:cancellation-reasons).
+
+Ces valeurs sont indicatives, pas universelles. Avant de souscrire, lisez l’IPID et les conditions : délai de souscription, pourcentage remboursé, délai avant le départ et éligibilité de votre pays de résidence.
+
+Si vous craignez un événement précis, lisez [annuler un voyage par peur](key:fear-of-travelling).
