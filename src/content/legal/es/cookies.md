@@ -25,7 +25,7 @@ Para saber cuántas personas visitan el sitio y de dónde llegan, cada página v
 
 ## Contenidos y sitios de terceros
 
-Los iconos de las ofertas se cargan desde servidores de HelloSafe, que reciben tu dirección IP para poder mostrarlos. Cuando eliges una oferta y pasas a la plataforma de HelloSafe, se aplican las cookies y la política de cookies de HelloSafe.
+El widget de comparación se carga desde servidores de HelloSafe (hellosafe.com y atlas.hellosafe.com), que reciben tu dirección IP y pueden usar las cookies o el almacenamiento local necesarios para la comparación y la contratación, según la política de cookies de HelloSafe.
 
 ## Cómo gestionarlas
 

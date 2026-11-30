@@ -44,7 +44,7 @@ Deshalb verlangen viele Policen mehr, wenn die USA oder Kanada zu den Reiseziele
 - **Direktabrechnung:** Der Versicherer sollte direkt mit dem Krankenhaus abrechnen.
 - **Privathaftpflicht:** wichtig in einem Land mit hohen Schadenersatzsummen, besonders wenn Sie Auto fahren oder Sportausrüstung mieten.
 
-Auf Voyelis geben Sie die **Vereinigten Staaten** als Reiseziel an – die Angebote werden automatisch nach der Krankenkosten-Summe sortiert.
+Auf Voyelis geben Sie die **Vereinigten Staaten** als Reiseziel an – sortieren Sie die Angebote nach Leistung, um die höchsten Krankenkosten-Summen zuerst zu sehen.
 
 ## Was Sie in den Bedingungen prüfen sollten
 

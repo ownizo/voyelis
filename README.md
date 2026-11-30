@@ -2,13 +2,13 @@
 
 **Go further. Fully covered.** — voyelis.com
 
-Digital marketing and comparison platform for travel insurance, in **English, German, French and Spanish**. Voyelis does not sell insurance: offers come in real time from the HelloSafe Atlas API and the purchase happens on HelloSafe (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
+Digital marketing and comparison platform for travel insurance, in **English, German, French and Spanish**. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
 
 Languages are limited to those supported by the HelloSafe subscription funnel (26 languages, no Chinese or Hebrew).
 
 ## Stack
 
-Astro 6 (static pages + Netlify Functions for the API), Tailwind CSS 4, Netlify Blobs.
+Astro 6 (static pages + Netlify Functions for the sales webhook and report), Tailwind CSS 4, Netlify Blobs.
 
 ```bash
 npm install
@@ -26,7 +26,8 @@ npm run build
 | `src/views/` | Page templates (home, compare, guides, guide, about, legal) |
 | `src/content/guides/<lang>/` | Guides (Markdown). `translationKey` links translations for hreflang |
 | `src/content/legal/<lang>/` | Privacy policy, terms, cookie policy, legal notice |
-| `src/lib/insurance/` | HelloSafe Atlas integration (see `docs/hellosafe-api.md`) |
+| `src/components/QuoteForm.astro` | HelloSafe comparison widget (ref, language, residence, trip type, events) |
+| `src/lib/insurance/` | HelloSafe sales webhook (signature, storage, email) |
 | `src/site.ts` | Brand, operator (Ownizo) and partner (HelloSafe) details |
 
 ## Adding a guide
@@ -35,4 +36,4 @@ Create `src/content/guides/<lang>/<slug>.md` with the frontmatter used by the ex
 
 ## Deploy
 
-Netlify detects Astro automatically (build `npm run build`, publish `dist`). Set the environment variables listed in `.env.example`, and see `docs/hellosafe-api.md` to activate the API.
+Netlify detects Astro automatically (build `npm run build`, publish `dist`). Set the environment variables listed in `.env.example` (only the sales webhook, notifications and report need them).

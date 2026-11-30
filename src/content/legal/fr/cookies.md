@@ -25,7 +25,7 @@ Pour savoir combien de personnes visitent le site et d’où elles viennent, cha
 
 ## Contenus et sites tiers
 
-Les icônes des offres sont chargées depuis les serveurs de HelloSafe, qui reçoivent votre adresse IP pour les afficher. Lorsque vous choisissez une offre et passez sur la plateforme HelloSafe, les cookies et la politique cookies de HelloSafe s’appliquent.
+Le widget de comparaison est chargé depuis les serveurs de HelloSafe (hellosafe.com et atlas.hellosafe.com), qui reçoivent votre adresse IP et peuvent utiliser les cookies ou le stockage local nécessaires à la comparaison et à la souscription, selon la politique cookies de HelloSafe.
 
 ## Gérer les cookies
 

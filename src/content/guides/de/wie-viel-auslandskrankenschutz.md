@@ -56,4 +56,4 @@ Eine hohe Summe ist nur so gut wie:
 
 ## Fazit
 
-Wählen Sie die Summe für den schlimmsten realistischen Tag, nicht für den Durchschnitt. Auf Voyelis sind die Angebote standardmäßig nach Krankheitskosten sortiert – die Abwägung mit dem Preis sehen Sie sofort.
+Wählen Sie die Summe für den schlimmsten realistischen Tag, nicht für den Durchschnitt. Auf Voyelis sortieren Sie die Angebote nach Leistung – die Abwägung mit dem Preis sehen Sie sofort.

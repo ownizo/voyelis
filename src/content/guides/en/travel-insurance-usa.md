@@ -45,7 +45,7 @@ That is why many policies charge more when the USA or Canada is among the destin
 - **Direct billing:** the insurer should pay the hospital directly.
 - **Personal liability:** important in a country with high compensation awards, especially if you drive or rent sports equipment.
 
-On Voyelis, add the **United States** as a destination and offers are automatically sorted by their medical limit.
+On Voyelis, add the **United States** as a destination and sort the offers by cover to see the highest medical limits first.
 
 ## What to check in the conditions
 

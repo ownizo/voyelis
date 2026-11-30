@@ -55,4 +55,4 @@ faqs:
 
 ## À retenir
 
-La meilleure assurance pour vous est le contrat le moins cher qui paie ce dont vous auriez réellement besoin. Sur Voyelis, les offres sont classées d’abord par frais médicaux pour voir ce compromis d’un coup d’œil.
+La meilleure assurance pour vous est le contrat le moins cher qui paie ce dont vous auriez réellement besoin. Sur Voyelis, triez les offres par garanties pour voir ce compromis d’un coup d’œil.

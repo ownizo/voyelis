@@ -21,7 +21,7 @@ Unsere Ratgeber und sonstigen Inhalte sind allgemeine Informationen. Sie stellen
 
 Die gezeigten Policen verkauft die **HELLO SAFE SAS** („HelloSafe“), RCS Rennes 883 069 593, Sitz: 5 allée de la Grande Treille, 35200 Rennes, Frankreich, ein in Frankreich bei ORIAS unter Nr. 21008038 registrierter Versicherungsmakler (überprüfbar auf [orias.fr](https://www.orias.fr)).
 
-Wenn Sie ein Angebot wählen und auf „Diese Police wählen“ klicken, werden Sie auf die Plattform von HelloSafe weitergeleitet. Dort erhalten Sie die vorvertraglichen Informationen, schließen die Versicherung ab und bezahlen sie; das Vertragsverhältnis richtet sich nach den Bedingungen und der Datenschutzerklärung von HelloSafe. Der Versicherungsvertrag kommt zwischen Ihnen und dem im Angebot genannten Versicherer zustande, vermittelt durch HelloSafe. Fragen zu Abschluss, Vertrag, Änderungen, Kündigungen oder Schadensfällen richten Sie bitte an HelloSafe oder den Versicherer.
+Vergleich und Abschluss erfolgen im auf der Website eingebundenen HelloSafe-Widget, das auf der Plattform von HelloSafe läuft. Dort erhalten Sie die vorvertraglichen Informationen, schließen die Versicherung ab und bezahlen sie; das Vertragsverhältnis richtet sich nach den Bedingungen und der Datenschutzerklärung von HelloSafe. Der Versicherungsvertrag kommt zwischen Ihnen und dem im Angebot genannten Versicherer zustande, vermittelt durch HelloSafe. Fragen zu Abschluss, Vertrag, Änderungen, Kündigungen oder Schadensfällen richten Sie bitte an HelloSafe oder den Versicherer.
 
 ## 4. Angebote, Preise und Marktabdeckung
 
@@ -31,9 +31,9 @@ Wenn Sie ein Angebot wählen und auf „Diese Police wählen“ klicken, werden 
 - Der Vergleich umfasst nur die Angebote, die HelloSafe für die angegebene Reise bereitstellt. **Er umfasst nicht alle Reiseversicherungen am Markt.**
 - Die Leistungsübersicht auf der Website ist vereinfacht. Im Zweifel gelten die Vertragsunterlagen (IPID, Allgemeine und Besondere Bedingungen).
 
-## 5. Wie wir Angebote sortieren
+## 5. Wie die Angebote geordnet werden
 
-Sie können die Angebote nach **Krankenschutz** (Versicherungssumme für Krankheitskosten im Ausland, von hoch nach niedrig; bei Gleichstand nach Preis) oder nach **Preis** (aufsteigend) sortieren. Standard ist die Sortierung nach Krankenschutz. Keine Position ist bezahlt oder wird durch unsere Vergütung beeinflusst.
+Der Vergleich wird von HelloSafe in einem auf der Website eingebundenen Widget bereitgestellt. Standardmäßig sind die Angebote nach **Preis** geordnet und lassen sich nach **Leistung** sortieren. Voyelis legt die Reihenfolge nicht fest und beeinflusst sie nicht; unsere Vergütung hat darauf keinen Einfluss.
 
 ## 6. Unsere Vergütung
 

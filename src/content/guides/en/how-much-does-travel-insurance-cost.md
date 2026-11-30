@@ -63,7 +63,7 @@ Higher medical limits, repatriation at actual cost, no excess or options (advent
 - **Repatriation** at actual cost.
 - **Declaring activities and conditions** — an undeclared risk can cost you the whole claim.
 
-On Voyelis, offers are ranked by **medical cover first**; switch to sorting by price once you have shortlisted the policies that protect you properly.
+On Voyelis, sort the offers by **cover first**; switch to sorting by price once you have shortlisted the policies that protect you properly.
 
 [See real prices for your trip](/compare).
 

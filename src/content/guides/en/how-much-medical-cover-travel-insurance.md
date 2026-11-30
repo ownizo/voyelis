@@ -56,4 +56,4 @@ A high medical limit is only as good as:
 
 ## Bottom line
 
-Choose the medical limit for your worst realistic day, not your average one. On Voyelis, offers are sorted by medical limit by default so you can see the trade-off with price immediately.
+Choose the medical limit for your worst realistic day, not your average one. On Voyelis, sort the offers by cover to see the trade-off with price immediately.

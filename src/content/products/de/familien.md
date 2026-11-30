@@ -51,4 +51,4 @@ Die Europäische Krankenversicherungskarte hilft in Europa jedem Familienmitglie
 
 ## So vergleichen Sie
 
-Geben Sie im Formular unten das Alter jedes Reisenden an: Preis und Annahme hängen davon ab. Die Angebote sind standardmäßig nach Krankenschutz sortiert; öffnen Sie IPID und Bedingungen vor dem Abschluss. Voyelis verkauft keine Versicherungen: Die Tarife verkauft HelloSafe.
+Geben Sie im Formular unten das Alter jedes Reisenden an: Preis und Annahme hängen davon ab. Vergleichen Sie zuerst den Krankenschutz; öffnen Sie IPID und Bedingungen vor dem Abschluss. Voyelis verkauft keine Versicherungen: Die Tarife verkauft HelloSafe.

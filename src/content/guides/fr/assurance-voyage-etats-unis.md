@@ -45,7 +45,7 @@ C’est pourquoi de nombreux contrats sont plus chers lorsque les États-Unis ou
 - **Paiement direct :** l’assureur doit régler directement l’hôpital.
 - **Responsabilité civile :** importante dans un pays aux indemnisations élevées, surtout si vous conduisez ou louez du matériel de sport.
 
-Sur Voyelis, ajoutez les **États-Unis** comme destination : les offres sont automatiquement classées selon leur plafond médical.
+Sur Voyelis, ajoutez les **États-Unis** comme destination : triez les offres par garanties pour voir d’abord les plafonds médicaux les plus élevés.
 
 ## À vérifier dans les conditions
 

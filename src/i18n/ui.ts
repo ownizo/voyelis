@@ -11,7 +11,7 @@ const en = {
     },
     brand: {
         slogan: 'Go further. Fully covered.',
-        tagline: 'The travel insurance comparison that ranks by protection, not by price.'
+        tagline: 'The travel insurance comparison that puts protection before price.'
     },
     nav: { compare: 'Compare', guides: 'Guides', about: 'About us', insurance: 'Travel insurance', simulator: 'Medical cover calculator', cta: 'Compare insurance', menu: 'Open menu', language: 'Language' },
     langSuggest: { text: 'This page is also available in English.', go: 'Switch', dismiss: 'Dismiss' },
@@ -19,7 +19,7 @@ const en = {
         eyebrow: 'Travel insurance comparison',
         title: 'Go further.',
         accent: 'Fully covered.',
-        intro: 'Compare travel insurance from several insurers in a few clicks. We rank every offer by its medical cover first — because the cheapest policy is worth nothing if it fails you in a hospital abroad.',
+        intro: 'Compare travel insurance from several insurers in a few clicks. Compare medical cover first, not just price — because the cheapest policy is worth nothing if it fails you in a hospital abroad.',
         trust: ['Free and no personal details', 'Real-time prices from several insurers', 'Policy documents shown with every offer'],
         formTitle: 'Where are you going?',
         stepsEyebrow: 'How it works',
@@ -27,14 +27,14 @@ const en = {
         stepsAccent: 'no paperwork',
         steps: [
             ['Describe your trip', 'Destination, dates, ages of the travellers and, if you like, the cost of the trip for cancellation cover.'],
-            ['Compare the cover', 'Offers arrive in seconds, ranked by medical cover. Repatriation, cancellation, baggage and liability side by side.'],
+            ['Compare the cover', 'Offers arrive in seconds and you can sort them by cover. Repatriation, cancellation, baggage and liability side by side.'],
             ['Buy with HelloSafe', 'Choose an offer and complete the purchase on HelloSafe, the licensed broker that sells the policy.']
         ],
         whyEyebrow: 'Protection first',
         whyTitle: 'A travel policy is only as good as',
         whyAccent: 'the day you need it',
         why: [
-            ['Medical cover before price', 'A hospital stay in the United States, Canada or Japan can cost more than the trip itself. Our default ranking puts the highest medical limits on top.'],
+            ['Medical cover before price', 'A hospital stay in the United States, Canada or Japan can cost more than the trip itself. Sort the offers by cover to see the highest medical limits first.'],
             ['Repatriation that actually works', 'Emergency transport home is often the biggest single cost. We show whether it is covered at actual cost or capped.'],
             ['Every exclusion in the open', 'Each offer links to its product information document (IPID) and general conditions before you decide.']
         ],
@@ -68,7 +68,7 @@ const en = {
         faqs: [
             ['Does Voyelis sell insurance?', 'No. Voyelis is a digital marketing and comparison platform. The policies are sold by HelloSafe (HELLO SAFE SAS), an insurance broker registered in France with ORIAS no. 21008038. The purchase, payment and customer service take place on the HelloSafe platform.'],
             ['Is the comparison free?', 'Yes. Comparing is free and we do not ask for your name, email or phone number. The price you see is the price you pay on HelloSafe.'],
-            ['How are the offers ranked?', 'By default, by the medical expenses limit, from highest to lowest; ties are ordered by price. You can re-sort by price at any time. No position is paid for.'],
+            ['How are the offers ordered?', 'The comparison is provided by HelloSafe. Offers are listed by price by default and you can sort them by cover at any time. Voyelis does not influence the order.'],
             ['Can I buy insurance if I have already left?', 'Some insurers accept travellers who are already abroad, usually with a waiting period. Enter your real dates and the comparison will only show offers that accept them.'],
             ['Who do I contact if I need to make a claim?', 'Your insurer or its assistance company, using the details in your policy documents. HelloSafe can help with questions about your purchase.']
         ]
@@ -78,7 +78,7 @@ const en = {
         text: 'Tell us where you are going, when and with whom, and compare the cover available for your trip.',
         button: 'Compare insurance',
         asideTitle: 'Travelling soon?',
-        asideText: 'See the policies available for your trip, ranked by medical cover.'
+        asideText: 'See the policies available for your trip and compare their medical cover.'
     },
     compare: {
         title: 'Compare travel insurance',
@@ -86,113 +86,9 @@ const en = {
         eyebrow: 'Compare',
         h1: 'Compare travel insurance',
         accent: 'in real time',
-        intro: 'Enter your trip details to see the policies available, ranked by medical cover. No name, email or phone number needed.'
+        intro: 'Enter your trip details to see the policies available and compare their medical cover, not just the price. Quote and purchase happen right here, through HelloSafe.'
     },
-    form: {
-        step1: 'Your trip',
-        step2: 'Who is travelling',
-        step3: 'Cancellation',
-        residence: 'Country of residence',
-        residencePick: 'Choose the country where you live',
-        featured: 'Popular',
-        allCountries: 'All countries',
-        schengenHint: 'Schengen visa insurance is for people who live outside the Schengen Area and must show it at the consulate or at the border.',
-        destinations: 'Destination country(ies)',
-        destPlaceholder: 'Type and choose a country',
-        add: 'Add',
-        remove: 'Remove',
-        departure: 'Departure',
-        return: 'Return',
-        purpose: 'Type of trip',
-        agesHint: 'Enter the age of each traveller on the departure date.',
-        traveller: 'Traveller',
-        years: 'age',
-        addTraveller: '+ Add traveller',
-        extreme: 'We will do adventure sports (skiing, diving, high-altitude trekking…)',
-        cancelTitle: 'I want cancellation cover',
-        cancelText: 'Refund of costs already paid if you have to cancel for a covered reason (illness, accident, death of a relative and more).',
-        tripPrice: 'Total trip cost',
-        tripPricePh: 'e.g. 4800, for the whole group',
-        bookedDate: 'Booking date',
-        privacy: 'Free comparison, no personal details. Your trip details are sent to HelloSafe to calculate prices.',
-        privacyLink: 'Privacy',
-        submit: 'See policies',
-        submitting: 'Comparing policies…',
-        errDestination: 'Add at least one destination country.',
-        errGeneric: 'Something went wrong. Please try again in a moment.',
-        noneTitle: 'No offers right now',
-        noneText: 'We could not get offers for this trip at the moment. Try changing the dates, destinations or options, or try again in a few minutes.',
-        editTrip: 'Change trip details',
-        sandbox: 'TEST MODE — fictitious prices and insurers (sandbox key). Do not proceed to payment.',
-        resultsTitle: 'policies for your trip',
-        reference: 'Reference',
-        travellers: 'traveller(s)',
-        sortBy: 'Sort by',
-        sortProtection: 'Medical cover',
-        sortPrice: 'Price',
-        insurer: 'Insurer',
-        from: 'From',
-        total: 'Total price',
-        forAll: 'for all travellers',
-        choose: 'Choose this policy',
-        opening: 'Opening HelloSafe…',
-        openError: 'We could not open the purchase page.',
-        ipid: 'Product information (IPID)',
-        conditions: 'General conditions',
-        disclaimer:
-            'Offers and prices are provided in real time by HelloSafe (HELLO SAFE SAS, insurance broker registered in France with ORIAS no. 21008038), which sells these policies; purchase and payment take place on the HelloSafe platform. Voyelis does not sell insurance and is paid by HelloSafe for each policy purchased. The comparison does not cover every policy on the market. Read the IPID and general conditions before buying.',
-        termsLink: 'Terms',
-        purposes: {
-            leisure: 'Holiday and leisure',
-            business: 'Work or business',
-            annual: 'Annual multi-trip',
-            schengen: 'Schengen visa (trip to Europe)',
-            cancellation: 'Cancellation only',
-            study: 'Study or internship',
-            'working-holiday': 'Working holiday visa',
-            cruise: 'Cruise',
-            nomad: 'Digital nomad / long stay',
-            expat: 'Expatriation',
-            'au-pair': 'Au pair',
-            humanitarian: 'Humanitarian mission / volunteering'
-        },
-        tabs: { leisure: 'Holiday', annual: 'Annual', schengen: 'Schengen visa', cancellation: 'Cancellation only' },
-        guarantees: {
-            hospitalFeesAbroad: 'Medical expenses abroad',
-            rapatriationAssistance: 'Repatriation',
-            directBilling: 'Direct payment to hospital',
-            cancelTrip: 'Cancellation',
-            earlyReturn: 'Early return',
-            privateRc: 'Personal liability',
-            suitcaseInsurance: 'Baggage',
-            preExistingConditions: 'Pre-existing conditions',
-            extremeSports: 'Extreme sports'
-        },
-        g: {
-            upTo: 'Up to',
-            included: 'Included',
-            unlimited: 'Unlimited',
-            actual: 'Actual costs',
-            perDay: '/ day',
-            ticket: 'Return ticket',
-            tripPrice: 'Up to the trip cost',
-            reasons: 'Listed reasons',
-            anyReason: 'Any justified reason',
-            notIncluded: 'Not included',
-            seeConditions: 'See conditions'
-        },
-        errors: {
-            residence: 'Choose your country of residence.',
-            destinations: 'Add at least one destination country.',
-            departureDate: 'Check the departure date — it cannot be in the past.',
-            returnDate: 'The return date must be on or after the departure date.',
-            travellers: 'Check the age of each traveller.',
-            tripPrice: 'Enter the total trip cost for cancellation cover.',
-            expired: 'This quote has expired. Please compare again.',
-            unavailable: 'Online purchase is temporarily unavailable.',
-            offerGone: 'This offer is no longer available. Please refresh the comparison.'
-        }
-    },
+    widgetCredit: 'Travel insurance comparison provided by',
     guides: {
         title: 'Travel insurance guides',
         description: 'Practical guides to travel insurance: what it covers, cancellation, Schengen visa, the United States, annual policies, credit cards and costs.',
@@ -218,11 +114,11 @@ const en = {
         intro: 'Voyelis was born from a simple conviction: a travel policy is only worth the assistance you get on the day you need it. That is why we put protection before price.',
         p1: 'Voyelis is a <strong>digital marketing and information platform</strong> for travel insurance, run by {operator}, part of the Ownizo group. We publish practical guides and let you compare the cover and prices of several insurers on a single page, in English, German, French and Spanish.',
         p2: '<strong>We do not sell insurance.</strong> The policies shown are sold by {partnerLegal} ("{partner}"), an insurance broker registered in France with ORIAS no. {orias}. When you choose an offer, the purchase, payment and customer service take place on the {partner} platform, and your contract is with the insurer named in the offer.',
-        p3: 'We are paid by {partner} for each policy purchased through the site. This never changes the ranking: by default offers are sorted by medical cover, and you can re-sort them by price.',
+        p3: 'We are paid by {partner} for each policy purchased through the site. This never changes the order: the comparison is provided by HelloSafe, and you can sort offers by price or by cover.',
         cards: [
             ['Independent information', 'Guides on cover, destinations and cancellation, written to help you compare.'],
             ['Several insurers', 'Offers from several insurers, made available by HelloSafe.'],
-            ['Protection first', 'Offers ranked by medical cover, with the IPID and conditions in plain sight.'],
+            ['Protection first', 'Medical cover compared side by side, with the IPID and conditions in plain sight.'],
             ['Sold by HelloSafe', 'Purchase, payment and after-sales support on the HelloSafe platform.']
         ],
         contactTitle: 'Contact',
@@ -275,7 +171,7 @@ const en = {
         sources: 'Sources and further reading',
         sourcesNote: 'Rules and prices change: always check the official source and the policy documents (IPID and conditions) before you travel.',
         disclosureTitle: 'How Voyelis is paid',
-        disclosureText: 'Voyelis does not sell insurance. Offers come in real time from HelloSafe, which sells the policies and pays us a commission for each policy bought through the site. The comparison shows the offers HelloSafe makes available for your trip, not every policy on the market. Offers are ranked by medical cover by default; no position is paid for.',
+        disclosureText: 'Voyelis does not sell insurance. Offers come in real time from HelloSafe, which sells the policies and pays us a commission for each policy bought through the site. The comparison shows the offers HelloSafe makes available for your trip, not every policy on the market. You can sort offers by price or by cover; Voyelis does not influence the order.',
         disclosureLink: 'About Voyelis'
     },
     insurance: {
@@ -288,7 +184,7 @@ const en = {
         cardCta: 'See and compare',
         formEyebrow: 'Live comparison',
         formTitle: 'Compare offers for this profile',
-        formIntro: 'The form is prefilled for this profile. Add your destination, dates and ages to see the offers available, ranked by medical cover.',
+        formIntro: 'The comparison opens on the right trip type for this profile where available. Add your destination, dates and ages to see the offers and compare their medical cover.',
         guidesTitle: 'Related guides'
     },
     simulator: {
@@ -344,7 +240,7 @@ const de: UI = {
     },
     brand: {
         slogan: 'Weiter reisen. Rundum geschützt.',
-        tagline: 'Der Reiseversicherungsvergleich, der nach Schutz sortiert – nicht nach Preis.'
+        tagline: 'Der Reiseversicherungsvergleich, bei dem Schutz vor Preis kommt.'
     },
     nav: { compare: 'Vergleich', guides: 'Ratgeber', about: 'Über uns', insurance: 'Reiseversicherung', simulator: 'Krankenschutz-Rechner', cta: 'Jetzt vergleichen', menu: 'Menü öffnen', language: 'Sprache' },
     langSuggest: { text: 'Diese Seite gibt es auch auf Deutsch.', go: 'Wechseln', dismiss: 'Schließen' },
@@ -352,7 +248,7 @@ const de: UI = {
         eyebrow: 'Reiseversicherungsvergleich',
         title: 'Weiter reisen.',
         accent: 'Rundum geschützt.',
-        intro: 'Vergleichen Sie Reiseversicherungen mehrerer Versicherer mit wenigen Klicks. Wir sortieren jedes Angebot zuerst nach dem Krankenschutz – denn die günstigste Police nützt nichts, wenn sie im Krankenhaus im Ausland versagt.',
+        intro: 'Vergleichen Sie Reiseversicherungen mehrerer Versicherer mit wenigen Klicks. Vergleichen Sie zuerst den Krankenschutz, nicht nur den Preis – denn die günstigste Police nützt nichts, wenn sie im Krankenhaus im Ausland versagt.',
         trust: ['Kostenlos und ohne persönliche Daten', 'Echtzeitpreise mehrerer Versicherer', 'Vertragsunterlagen bei jedem Angebot'],
         formTitle: 'Wohin geht die Reise?',
         stepsEyebrow: 'So funktioniert es',
@@ -360,14 +256,14 @@ const de: UI = {
         stepsAccent: 'kein Papierkram',
         steps: [
             ['Reise beschreiben', 'Reiseziel, Daten, Alter der Reisenden und auf Wunsch die Reisekosten für den Rücktrittsschutz.'],
-            ['Leistungen vergleichen', 'Die Angebote kommen in Sekunden, sortiert nach Krankenschutz. Rücktransport, Storno, Gepäck und Haftpflicht im direkten Vergleich.'],
+            ['Leistungen vergleichen', 'Die Angebote kommen in Sekunden und lassen sich nach Leistung sortieren. Rücktransport, Storno, Gepäck und Haftpflicht im direkten Vergleich.'],
             ['Bei HelloSafe abschließen', 'Angebot wählen und den Abschluss bei HelloSafe erledigen, dem zugelassenen Makler, der die Police verkauft.']
         ],
         whyEyebrow: 'Schutz zuerst',
         whyTitle: 'Eine Reiseversicherung ist nur so gut wie',
         whyAccent: 'der Tag, an dem Sie sie brauchen',
         why: [
-            ['Krankenschutz vor Preis', 'Ein Krankenhausaufenthalt in den USA, Kanada oder Japan kann mehr kosten als die ganze Reise. Unsere Standardsortierung zeigt die höchsten Krankenkosten-Summen zuerst.'],
+            ['Krankenschutz vor Preis', 'Ein Krankenhausaufenthalt in den USA, Kanada oder Japan kann mehr kosten als die ganze Reise. Sortieren Sie nach Leistung, um die höchsten Krankenkosten-Summen zuerst zu sehen.'],
             ['Rücktransport, der wirklich greift', 'Der medizinische Rücktransport ist oft der größte Einzelposten. Wir zeigen, ob er nach tatsächlichen Kosten oder nur bis zu einer Grenze gedeckt ist.'],
             ['Alle Ausschlüsse offen', 'Jedes Angebot verlinkt das Produktinformationsblatt (IPID) und die Versicherungsbedingungen – bevor Sie entscheiden.']
         ],
@@ -401,7 +297,7 @@ const de: UI = {
         faqs: [
             ['Verkauft Voyelis Versicherungen?', 'Nein. Voyelis ist eine digitale Marketing- und Vergleichsplattform. Die Policen verkauft HelloSafe (HELLO SAFE SAS), ein in Frankreich bei ORIAS unter Nr. 21008038 registrierter Versicherungsmakler. Abschluss, Zahlung und Kundenservice erfolgen auf der Plattform von HelloSafe.'],
             ['Ist der Vergleich kostenlos?', 'Ja. Der Vergleich ist kostenlos, und wir fragen weder nach Name noch nach E-Mail oder Telefonnummer. Der angezeigte Preis ist der Preis, den Sie bei HelloSafe zahlen.'],
-            ['Wie werden die Angebote sortiert?', 'Standardmäßig nach der Versicherungssumme für Krankheitskosten, von hoch nach niedrig; bei Gleichstand nach Preis. Sie können jederzeit nach Preis sortieren. Keine Position ist bezahlt.'],
+            ['Wie werden die Angebote sortiert?', 'Der Vergleich wird von HelloSafe bereitgestellt. Standardmäßig sind die Angebote nach Preis geordnet; Sie können sie jederzeit nach Leistung sortieren. Voyelis hat keinen Einfluss auf die Reihenfolge.'],
             ['Kann ich mich auch noch versichern, wenn ich schon unterwegs bin?', 'Einige Versicherer akzeptieren Reisende, die bereits im Ausland sind, meist mit einer Wartezeit. Geben Sie Ihre tatsächlichen Daten ein; der Vergleich zeigt nur passende Angebote.'],
             ['An wen wende ich mich im Schadensfall?', 'An Ihren Versicherer oder dessen Assistance-Dienst, mit den Kontaktdaten aus Ihren Vertragsunterlagen. Bei Fragen zum Abschluss hilft HelloSafe.']
         ]
@@ -411,7 +307,7 @@ const de: UI = {
         text: 'Sagen Sie uns, wohin, wann und mit wem Sie reisen, und vergleichen Sie die verfügbaren Leistungen für Ihre Reise.',
         button: 'Jetzt vergleichen',
         asideTitle: 'Bald unterwegs?',
-        asideText: 'Sehen Sie die verfügbaren Policen für Ihre Reise, sortiert nach Krankenschutz.'
+        asideText: 'Sehen Sie die verfügbaren Policen für Ihre Reise und vergleichen Sie den Krankenschutz.'
     },
     compare: {
         title: 'Reiseversicherung vergleichen',
@@ -419,113 +315,9 @@ const de: UI = {
         eyebrow: 'Vergleich',
         h1: 'Reiseversicherungen vergleichen',
         accent: 'in Echtzeit',
-        intro: 'Geben Sie Ihre Reisedaten ein und sehen Sie die verfügbaren Policen, sortiert nach Krankenschutz. Ohne Name, E-Mail oder Telefonnummer.'
+        intro: 'Geben Sie Ihre Reisedaten ein, sehen Sie die verfügbaren Policen und vergleichen Sie den Krankenschutz, nicht nur den Preis. Angebot und Abschluss erfolgen direkt hier, über HelloSafe.'
     },
-    form: {
-        step1: 'Ihre Reise',
-        step2: 'Wer reist mit',
-        step3: 'Reiserücktritt',
-        residence: 'Wohnsitzland',
-        residencePick: 'Land Ihres Wohnsitzes wählen',
-        featured: 'Häufig gewählt',
-        allCountries: 'Alle Länder',
-        schengenHint: 'Die Schengen-Visum-Versicherung richtet sich an Personen mit Wohnsitz außerhalb des Schengen-Raums, die sie beim Konsulat oder an der Grenze vorlegen müssen.',
-        destinations: 'Reiseziel(e)',
-        destPlaceholder: 'Land eingeben und auswählen',
-        add: 'Hinzufügen',
-        remove: 'Entfernen',
-        departure: 'Abreise',
-        return: 'Rückreise',
-        purpose: 'Art der Reise',
-        agesHint: 'Geben Sie das Alter jedes Reisenden am Abreisetag an.',
-        traveller: 'Reisende(r)',
-        years: 'Alter',
-        addTraveller: '+ Reisende hinzufügen',
-        extreme: 'Wir planen Abenteuersport (Ski, Tauchen, Höhentrekking …)',
-        cancelTitle: 'Ich möchte einen Reiserücktrittsschutz',
-        cancelText: 'Erstattung bereits bezahlter Kosten, wenn Sie aus einem versicherten Grund stornieren müssen (Krankheit, Unfall, Todesfall in der Familie u. a.).',
-        tripPrice: 'Gesamtpreis der Reise',
-        tripPricePh: 'z. B. 4800, für die ganze Gruppe',
-        bookedDate: 'Buchungsdatum',
-        privacy: 'Kostenloser Vergleich ohne persönliche Daten. Ihre Reisedaten werden zur Preisberechnung an HelloSafe übermittelt.',
-        privacyLink: 'Datenschutz',
-        submit: 'Policen anzeigen',
-        submitting: 'Policen werden verglichen …',
-        errDestination: 'Fügen Sie mindestens ein Reiseziel hinzu.',
-        errGeneric: 'Etwas ist schiefgelaufen. Bitte versuchen Sie es gleich noch einmal.',
-        noneTitle: 'Derzeit keine Angebote',
-        noneText: 'Für diese Reise konnten wir gerade keine Angebote abrufen. Ändern Sie Daten, Reiseziele oder Optionen oder versuchen Sie es in einigen Minuten erneut.',
-        editTrip: 'Reisedaten ändern',
-        sandbox: 'TESTMODUS — fiktive Preise und Versicherer (Sandbox-Schlüssel). Nicht bis zur Zahlung fortfahren.',
-        resultsTitle: 'Policen für Ihre Reise',
-        reference: 'Referenz',
-        travellers: 'Reisende',
-        sortBy: 'Sortieren nach',
-        sortProtection: 'Krankenschutz',
-        sortPrice: 'Preis',
-        insurer: 'Versicherer',
-        from: 'Ab',
-        total: 'Gesamtpreis',
-        forAll: 'für alle Reisenden',
-        choose: 'Diese Police wählen',
-        opening: 'HelloSafe wird geöffnet …',
-        openError: 'Die Abschlussseite konnte nicht geöffnet werden.',
-        ipid: 'Produktinformationsblatt (IPID)',
-        conditions: 'Versicherungsbedingungen',
-        disclaimer:
-            'Angebote und Preise stellt HelloSafe (HELLO SAFE SAS, in Frankreich bei ORIAS unter Nr. 21008038 registrierter Versicherungsmakler) in Echtzeit bereit; HelloSafe verkauft diese Policen, Abschluss und Zahlung erfolgen auf der HelloSafe-Plattform. Voyelis verkauft keine Versicherungen und erhält von HelloSafe eine Vergütung für jede abgeschlossene Police. Der Vergleich umfasst nicht alle Policen am Markt. Lesen Sie vor dem Abschluss das IPID und die Versicherungsbedingungen.',
-        termsLink: 'AGB',
-        purposes: {
-            leisure: 'Urlaub und Freizeit',
-            business: 'Arbeit oder Geschäftsreise',
-            annual: 'Jahresreiseversicherung',
-            schengen: 'Schengen-Visum (Reise nach Europa)',
-            cancellation: 'Nur Reiserücktritt',
-            study: 'Studium oder Praktikum',
-            'working-holiday': 'Working-Holiday-Visum',
-            cruise: 'Kreuzfahrt',
-            nomad: 'Digitaler Nomade / Langzeitaufenthalt',
-            expat: 'Auswanderung / Expat',
-            'au-pair': 'Au-pair',
-            humanitarian: 'Humanitärer Einsatz / Freiwilligendienst'
-        },
-        tabs: { leisure: 'Urlaub', annual: 'Jahrespolice', schengen: 'Schengen-Visum', cancellation: 'Nur Storno' },
-        guarantees: {
-            hospitalFeesAbroad: 'Krankheitskosten im Ausland',
-            rapatriationAssistance: 'Rücktransport',
-            directBilling: 'Direktabrechnung mit dem Krankenhaus',
-            cancelTrip: 'Reiserücktritt',
-            earlyReturn: 'Reiseabbruch',
-            privateRc: 'Privathaftpflicht',
-            suitcaseInsurance: 'Gepäck',
-            preExistingConditions: 'Vorerkrankungen',
-            extremeSports: 'Extremsport'
-        },
-        g: {
-            upTo: 'Bis',
-            included: 'Inklusive',
-            unlimited: 'Unbegrenzt',
-            actual: 'Tatsächliche Kosten',
-            perDay: '/ Tag',
-            ticket: 'Rückflugticket',
-            tripPrice: 'Bis zum Reisepreis',
-            reasons: 'Genannte Gründe',
-            anyReason: 'Jeder begründete Anlass',
-            notIncluded: 'Nicht enthalten',
-            seeConditions: 'Siehe Bedingungen'
-        },
-        errors: {
-            residence: 'Wählen Sie Ihr Wohnsitzland.',
-            destinations: 'Fügen Sie mindestens ein Reiseziel hinzu.',
-            departureDate: 'Prüfen Sie das Abreisedatum – es darf nicht in der Vergangenheit liegen.',
-            returnDate: 'Das Rückreisedatum muss am oder nach dem Abreisedatum liegen.',
-            travellers: 'Prüfen Sie das Alter aller Reisenden.',
-            tripPrice: 'Geben Sie den Gesamtpreis der Reise für den Rücktrittsschutz an.',
-            expired: 'Dieses Angebot ist abgelaufen. Bitte vergleichen Sie erneut.',
-            unavailable: 'Der Online-Abschluss ist vorübergehend nicht verfügbar.',
-            offerGone: 'Dieses Angebot ist nicht mehr verfügbar. Bitte aktualisieren Sie den Vergleich.'
-        }
-    },
+    widgetCredit: 'Reiseversicherungsvergleich bereitgestellt von',
     guides: {
         title: 'Ratgeber Reiseversicherung',
         description: 'Praktische Ratgeber zur Reiseversicherung: Leistungen, Reiserücktritt, Schengen-Visum, USA, Jahrespolicen, Kreditkarten und Kosten.',
@@ -551,11 +343,11 @@ const de: UI = {
         intro: 'Voyelis entstand aus einer einfachen Überzeugung: Eine Reiseversicherung ist nur so viel wert wie die Hilfe an dem Tag, an dem Sie sie brauchen. Darum stellen wir Schutz vor Preis.',
         p1: 'Voyelis ist eine <strong>digitale Marketing- und Informationsplattform</strong> für Reiseversicherungen, betrieben von {operator}, Teil der Ownizo-Gruppe. Wir veröffentlichen praktische Ratgeber und ermöglichen den Vergleich von Leistungen und Preisen mehrerer Versicherer auf einer Seite – auf Englisch, Deutsch, Französisch und Spanisch.',
         p2: '<strong>Wir verkaufen keine Versicherungen.</strong> Die gezeigten Policen verkauft {partnerLegal} („{partner}“), ein in Frankreich bei ORIAS unter Nr. {orias} registrierter Versicherungsmakler. Wenn Sie ein Angebot wählen, erfolgen Abschluss, Zahlung und Kundenservice auf der Plattform von {partner}; Ihr Vertrag besteht mit dem im Angebot genannten Versicherer.',
-        p3: 'Wir erhalten von {partner} eine Vergütung für jede über die Website abgeschlossene Police. Das ändert die Sortierung nie: Standardmäßig sind die Angebote nach Krankenschutz sortiert, und Sie können nach Preis umsortieren.',
+        p3: 'Wir erhalten von {partner} eine Vergütung für jede über die Website abgeschlossene Police. Das ändert die Reihenfolge nie: Der Vergleich wird von HelloSafe bereitgestellt, und Sie können nach Preis oder nach Leistung sortieren.',
         cards: [
             ['Unabhängige Information', 'Ratgeber zu Leistungen, Reisezielen und Reiserücktritt – geschrieben, um beim Vergleich zu helfen.'],
             ['Mehrere Versicherer', 'Angebote mehrerer Versicherer, bereitgestellt von HelloSafe.'],
-            ['Schutz zuerst', 'Angebote sortiert nach Krankenschutz, IPID und Bedingungen immer sichtbar.'],
+            ['Schutz zuerst', 'Krankenschutz im direkten Vergleich, IPID und Bedingungen immer sichtbar.'],
             ['Verkauf durch HelloSafe', 'Abschluss, Zahlung und Betreuung nach dem Kauf auf der HelloSafe-Plattform.']
         ],
         contactTitle: 'Kontakt',
@@ -608,7 +400,7 @@ const de: UI = {
         sources: 'Quellen und weiterführende Informationen',
         sourcesNote: 'Regeln und Preise ändern sich: Prüfen Sie vor der Reise immer die offizielle Quelle und die Vertragsunterlagen (IPID und Bedingungen).',
         disclosureTitle: 'Wie Voyelis bezahlt wird',
-        disclosureText: 'Voyelis verkauft keine Versicherungen. Die Angebote kommen in Echtzeit von HelloSafe, das die Policen verkauft und uns für jede über die Website abgeschlossene Police eine Provision zahlt. Der Vergleich zeigt die Angebote, die HelloSafe für Ihre Reise bereitstellt, nicht den gesamten Markt. Standardmäßig wird nach Krankenschutz sortiert; keine Position ist gekauft.',
+        disclosureText: 'Voyelis verkauft keine Versicherungen. Die Angebote kommen in Echtzeit von HelloSafe, das die Policen verkauft und uns für jede über die Website abgeschlossene Police eine Provision zahlt. Der Vergleich zeigt die Angebote, die HelloSafe für Ihre Reise bereitstellt, nicht den gesamten Markt. Sie können nach Preis oder nach Leistung sortieren; Voyelis hat keinen Einfluss auf die Reihenfolge.',
         disclosureLink: 'Über Voyelis'
     },
     insurance: {
@@ -621,7 +413,7 @@ const de: UI = {
         cardCta: 'Ansehen und vergleichen',
         formEyebrow: 'Live-Vergleich',
         formTitle: 'Angebote für dieses Profil vergleichen',
-        formIntro: 'Das Formular ist für dieses Profil vorausgefüllt. Ergänzen Sie Reiseziel, Daten und Alter, um die verfügbaren Angebote nach Krankenschutz sortiert zu sehen.',
+        formIntro: 'Der Vergleich öffnet, wo möglich, mit der passenden Reiseart für dieses Profil. Ergänzen Sie Reiseziel, Daten und Alter, um die Angebote zu sehen und den Krankenschutz zu vergleichen.',
         guidesTitle: 'Passende Ratgeber'
     },
     simulator: {
@@ -675,7 +467,7 @@ const fr: UI = {
     },
     brand: {
         slogan: 'Partez loin. Partez couvert.',
-        tagline: 'Le comparateur d’assurances voyage qui classe par protection, pas par prix.'
+        tagline: 'Le comparateur d’assurances voyage qui place la protection avant le prix.'
     },
     nav: { compare: 'Comparer', guides: 'Guides', about: 'À propos', insurance: 'Assurance voyage', simulator: 'Simulateur frais médicaux', cta: 'Comparer les assurances', menu: 'Ouvrir le menu', language: 'Langue' },
     langSuggest: { text: 'Cette page existe aussi en français.', go: 'Changer', dismiss: 'Fermer' },
@@ -683,7 +475,7 @@ const fr: UI = {
         eyebrow: 'Comparateur d’assurance voyage',
         title: 'Partez loin.',
         accent: 'Partez couvert.',
-        intro: 'Comparez les assurances voyage de plusieurs assureurs en quelques clics. Nous classons chaque offre d’abord selon sa couverture médicale — car le contrat le moins cher ne vaut rien s’il vous lâche dans un hôpital à l’étranger.',
+        intro: 'Comparez les assurances voyage de plusieurs assureurs en quelques clics. Comparez d’abord la couverture médicale, pas seulement le prix — car le contrat le moins cher ne vaut rien s’il vous lâche dans un hôpital à l’étranger.',
         trust: ['Gratuit et sans données personnelles', 'Prix en temps réel de plusieurs assureurs', 'Documents contractuels avec chaque offre'],
         formTitle: 'Où partez-vous ?',
         stepsEyebrow: 'Comment ça marche',
@@ -691,7 +483,7 @@ const fr: UI = {
         stepsAccent: 'zéro paperasse',
         steps: [
             ['Décrivez votre voyage', 'Destination, dates, âge des voyageurs et, si vous le souhaitez, le prix du voyage pour la garantie annulation.'],
-            ['Comparez les garanties', 'Les offres arrivent en quelques secondes, classées par couverture médicale. Rapatriement, annulation, bagages et responsabilité civile côte à côte.'],
+            ['Comparez les garanties', 'Les offres arrivent en quelques secondes et peuvent être triées par garanties. Rapatriement, annulation, bagages et responsabilité civile côte à côte.'],
             ['Souscrivez avec HelloSafe', 'Choisissez une offre et finalisez la souscription chez HelloSafe, le courtier agréé qui vend le contrat.']
         ],
         whyEyebrow: 'La protection d’abord',
@@ -732,7 +524,7 @@ const fr: UI = {
         faqs: [
             ['Voyelis vend-il des assurances ?', 'Non. Voyelis est une plateforme de marketing digital et de comparaison. Les contrats sont vendus par HelloSafe (HELLO SAFE SAS), courtier en assurance immatriculé à l’ORIAS sous le n° 21008038. La souscription, le paiement et le service client ont lieu sur la plateforme HelloSafe.'],
             ['La comparaison est-elle gratuite ?', 'Oui. Comparer est gratuit et nous ne demandons ni nom, ni e-mail, ni téléphone. Le prix affiché est celui que vous payez chez HelloSafe.'],
-            ['Comment les offres sont-elles classées ?', 'Par défaut, selon le plafond des frais médicaux, du plus élevé au plus bas ; à égalité, par prix. Vous pouvez trier par prix à tout moment. Aucune position n’est payée.'],
+            ['Comment les offres sont-elles classées ?', 'Le comparateur est fourni par HelloSafe. Par défaut, les offres sont affichées par prix et vous pouvez les trier par garanties à tout moment. Voyelis n’influence pas l’ordre.'],
             ['Puis-je m’assurer si je suis déjà parti ?', 'Certains assureurs acceptent les voyageurs déjà à l’étranger, généralement avec un délai de carence. Indiquez vos dates réelles : la comparaison n’affichera que les offres compatibles.'],
             ['Qui contacter en cas de sinistre ?', 'Votre assureur ou sa société d’assistance, avec les coordonnées figurant dans vos documents contractuels. HelloSafe peut vous aider pour toute question sur votre souscription.']
         ]
@@ -742,7 +534,7 @@ const fr: UI = {
         text: 'Indiquez où, quand et avec qui vous partez, et comparez les garanties disponibles pour votre voyage.',
         button: 'Comparer les assurances',
         asideTitle: 'Vous partez bientôt ?',
-        asideText: 'Découvrez les contrats disponibles pour votre voyage, classés par couverture médicale.'
+        asideText: 'Découvrez les contrats disponibles pour votre voyage et comparez leur couverture médicale.'
     },
     compare: {
         title: 'Comparer les assurances voyage',
@@ -750,113 +542,9 @@ const fr: UI = {
         eyebrow: 'Comparer',
         h1: 'Comparez les assurances voyage',
         accent: 'en temps réel',
-        intro: 'Renseignez votre voyage pour voir les contrats disponibles, classés par couverture médicale. Ni nom, ni e-mail, ni téléphone.'
+        intro: 'Renseignez votre voyage pour voir les contrats disponibles et comparer leur couverture médicale, pas seulement le prix. Devis et souscription se font ici même, via HelloSafe.'
     },
-    form: {
-        step1: 'Votre voyage',
-        step2: 'Qui voyage',
-        step3: 'Annulation',
-        residence: 'Pays de résidence',
-        residencePick: 'Choisissez votre pays de résidence',
-        featured: 'Les plus choisis',
-        allCountries: 'Tous les pays',
-        schengenHint: 'L’assurance visa Schengen s’adresse aux personnes qui résident hors de l’espace Schengen et doivent la présenter au consulat ou à la frontière.',
-        destinations: 'Pays de destination',
-        destPlaceholder: 'Tapez puis choisissez un pays',
-        add: 'Ajouter',
-        remove: 'Retirer',
-        departure: 'Départ',
-        return: 'Retour',
-        purpose: 'Type de voyage',
-        agesHint: 'Indiquez l’âge de chaque voyageur à la date de départ.',
-        traveller: 'Voyageur',
-        years: 'âge',
-        addTraveller: '+ Ajouter un voyageur',
-        extreme: 'Nous pratiquerons des sports d’aventure (ski, plongée, trek en altitude…)',
-        cancelTitle: 'Je souhaite une garantie annulation',
-        cancelText: 'Remboursement des frais déjà payés si vous devez annuler pour un motif couvert (maladie, accident, décès d’un proche, etc.).',
-        tripPrice: 'Prix total du voyage',
-        tripPricePh: 'ex. 4800, pour tout le groupe',
-        bookedDate: 'Date de réservation',
-        privacy: 'Comparaison gratuite, sans données personnelles. Les données du voyage sont transmises à HelloSafe pour calculer les prix.',
-        privacyLink: 'Confidentialité',
-        submit: 'Voir les assurances',
-        submitting: 'Comparaison en cours…',
-        errDestination: 'Ajoutez au moins un pays de destination.',
-        errGeneric: 'Une erreur s’est produite. Réessayez dans un instant.',
-        noneTitle: 'Aucune offre pour le moment',
-        noneText: 'Nous n’avons pas pu obtenir d’offres pour ce voyage. Modifiez les dates, les destinations ou les options, ou réessayez dans quelques minutes.',
-        editTrip: 'Modifier le voyage',
-        sandbox: 'MODE TEST — prix et assureurs fictifs (clé sandbox). Ne pas aller jusqu’au paiement.',
-        resultsTitle: 'assurances pour votre voyage',
-        reference: 'Référence',
-        travellers: 'voyageur(s)',
-        sortBy: 'Trier par',
-        sortProtection: 'Couverture médicale',
-        sortPrice: 'Prix',
-        insurer: 'Assureur',
-        from: 'À partir de',
-        total: 'Prix total',
-        forAll: 'pour tous les voyageurs',
-        choose: 'Choisir cette assurance',
-        opening: 'Ouverture de HelloSafe…',
-        openError: 'Impossible d’ouvrir la page de souscription.',
-        ipid: 'Document d’information (IPID)',
-        conditions: 'Conditions générales',
-        disclaimer:
-            'Offres et prix fournis en temps réel par HelloSafe (HELLO SAFE SAS, courtier en assurance immatriculé à l’ORIAS sous le n° 21008038), qui commercialise ces contrats ; la souscription et le paiement se font sur la plateforme HelloSafe. Voyelis ne vend pas d’assurance et est rémunéré par HelloSafe pour chaque contrat souscrit. La comparaison ne couvre pas l’ensemble des contrats du marché. Lisez l’IPID et les conditions générales avant de souscrire.',
-        termsLink: 'Conditions',
-        purposes: {
-            leisure: 'Vacances et loisirs',
-            business: 'Travail ou affaires',
-            annual: 'Multivoyages annuelle',
-            schengen: 'Visa Schengen (voyage en Europe)',
-            cancellation: 'Annulation seule',
-            study: 'Études ou stage',
-            'working-holiday': 'Visa vacances-travail (PVT)',
-            cruise: 'Croisière',
-            nomad: 'Nomade digital / long séjour',
-            expat: 'Expatriation',
-            'au-pair': 'Au pair',
-            humanitarian: 'Mission humanitaire / bénévolat'
-        },
-        tabs: { leisure: 'Vacances', annual: 'Annuelle', schengen: 'Visa Schengen', cancellation: 'Annulation seule' },
-        guarantees: {
-            hospitalFeesAbroad: 'Frais médicaux à l’étranger',
-            rapatriationAssistance: 'Rapatriement',
-            directBilling: 'Prise en charge directe à l’hôpital',
-            cancelTrip: 'Annulation',
-            earlyReturn: 'Retour anticipé',
-            privateRc: 'Responsabilité civile',
-            suitcaseInsurance: 'Bagages',
-            preExistingConditions: 'Maladies préexistantes',
-            extremeSports: 'Sports extrêmes'
-        },
-        g: {
-            upTo: 'Jusqu’à',
-            included: 'Inclus',
-            unlimited: 'Illimité',
-            actual: 'Frais réels',
-            perDay: '/ jour',
-            ticket: 'Billet retour',
-            tripPrice: 'Jusqu’au prix du voyage',
-            reasons: 'Motifs listés',
-            anyReason: 'Tout motif justifié',
-            notIncluded: 'Non inclus',
-            seeConditions: 'Voir conditions'
-        },
-        errors: {
-            residence: 'Choisissez votre pays de résidence.',
-            destinations: 'Ajoutez au moins un pays de destination.',
-            departureDate: 'Vérifiez la date de départ — elle ne peut pas être passée.',
-            returnDate: 'La date de retour doit être égale ou postérieure à la date de départ.',
-            travellers: 'Vérifiez l’âge de chaque voyageur.',
-            tripPrice: 'Indiquez le prix total du voyage pour la garantie annulation.',
-            expired: 'Ce devis a expiré. Relancez la comparaison.',
-            unavailable: 'La souscription en ligne est momentanément indisponible.',
-            offerGone: 'Cette offre n’est plus disponible. Actualisez la comparaison.'
-        }
-    },
+    widgetCredit: 'Comparateur d’assurance voyage fourni par',
     guides: {
         title: 'Guides de l’assurance voyage',
         description: 'Guides pratiques sur l’assurance voyage : garanties, annulation, visa Schengen, États-Unis, contrats annuels, cartes bancaires et prix.',
@@ -882,11 +570,11 @@ const fr: UI = {
         intro: 'Voyelis est né d’une conviction simple : une assurance voyage ne vaut que l’assistance reçue le jour où l’on en a besoin. C’est pourquoi nous plaçons la protection avant le prix.',
         p1: 'Voyelis est une <strong>plateforme de marketing digital et d’information</strong> sur l’assurance voyage, exploitée par {operator}, société du groupe Ownizo. Nous publions des guides pratiques et permettons de comparer sur une seule page les garanties et les prix de plusieurs assureurs, en anglais, allemand, français et espagnol.',
         p2: '<strong>Nous ne vendons pas d’assurance.</strong> Les contrats présentés sont commercialisés par {partnerLegal} (« {partner} »), courtier en assurance immatriculé à l’ORIAS sous le n° {orias}. Lorsque vous choisissez une offre, la souscription, le paiement et le service client ont lieu sur la plateforme {partner}, et votre contrat est conclu avec l’assureur indiqué dans l’offre.',
-        p3: 'Nous sommes rémunérés par {partner} pour chaque contrat souscrit via le site. Cela ne modifie jamais le classement : par défaut, les offres sont triées par couverture médicale, et vous pouvez les trier par prix.',
+        p3: 'Nous sommes rémunérés par {partner} pour chaque contrat souscrit via le site. Cela ne modifie jamais l’ordre : le comparateur est fourni par HelloSafe, et vous pouvez trier les offres par prix ou par garanties.',
         cards: [
             ['Information indépendante', 'Des guides sur les garanties, les destinations et l’annulation, écrits pour vous aider à comparer.'],
             ['Plusieurs assureurs', 'Des offres de plusieurs assureurs, mises à disposition par HelloSafe.'],
-            ['La protection d’abord', 'Offres classées par couverture médicale, IPID et conditions toujours visibles.'],
+            ['La protection d’abord', 'Couverture médicale comparée côte à côte, IPID et conditions toujours visibles.'],
             ['Vendu par HelloSafe', 'Souscription, paiement et suivi après-vente sur la plateforme HelloSafe.']
         ],
         contactTitle: 'Contact',
@@ -939,7 +627,7 @@ const fr: UI = {
         sources: 'Sources et pour aller plus loin',
         sourcesNote: 'Les règles et les prix évoluent : vérifiez toujours la source officielle et les documents du contrat (IPID et conditions) avant de partir.',
         disclosureTitle: 'Comment Voyelis est rémunéré',
-        disclosureText: 'Voyelis ne vend pas d’assurance. Les offres proviennent en temps réel de HelloSafe, qui vend les contrats et nous verse une commission pour chaque contrat souscrit via le site. Le comparateur affiche les offres que HelloSafe propose pour votre voyage, pas l’ensemble du marché. Par défaut, les offres sont classées par frais médicaux ; aucune position n’est payée.',
+        disclosureText: 'Voyelis ne vend pas d’assurance. Les offres proviennent en temps réel de HelloSafe, qui vend les contrats et nous verse une commission pour chaque contrat souscrit via le site. Le comparateur affiche les offres que HelloSafe propose pour votre voyage, pas l’ensemble du marché. Vous pouvez trier les offres par prix ou par garanties ; Voyelis n’influence pas l’ordre.',
         disclosureLink: 'À propos de Voyelis'
     },
     insurance: {
@@ -952,7 +640,7 @@ const fr: UI = {
         cardCta: 'Voir et comparer',
         formEyebrow: 'Comparaison en direct',
         formTitle: 'Comparer les offres pour ce profil',
-        formIntro: 'Le formulaire est prérempli pour ce profil. Ajoutez destination, dates et âges pour voir les offres disponibles, classées par frais médicaux.',
+        formIntro: 'Le comparateur s’ouvre, si possible, sur le type de voyage adapté à ce profil. Ajoutez destination, dates et âges pour voir les offres et comparer leur couverture médicale.',
         guidesTitle: 'Guides associés'
     },
     simulator: {
@@ -1006,7 +694,7 @@ const es: UI = {
     },
     brand: {
         slogan: 'Viaja más lejos. Siempre cubierto.',
-        tagline: 'El comparador de seguros de viaje que ordena por protección, no por precio.'
+        tagline: 'El comparador de seguros de viaje que pone la protección por delante del precio.'
     },
     nav: { compare: 'Comparar', guides: 'Guías', about: 'Quiénes somos', insurance: 'Seguro de viaje', simulator: 'Simulador de cobertura médica', cta: 'Comparar seguros', menu: 'Abrir menú', language: 'Idioma' },
     langSuggest: { text: 'Esta página también está en español.', go: 'Cambiar', dismiss: 'Cerrar' },
@@ -1014,7 +702,7 @@ const es: UI = {
         eyebrow: 'Comparador de seguros de viaje',
         title: 'Viaja más lejos.',
         accent: 'Siempre cubierto.',
-        intro: 'Compara seguros de viaje de varias aseguradoras en pocos clics. Ordenamos cada oferta primero por su cobertura médica, porque la póliza más barata no vale nada si te falla en un hospital en el extranjero.',
+        intro: 'Compara seguros de viaje de varias aseguradoras en pocos clics. Compara primero la cobertura médica, no solo el precio, porque la póliza más barata no vale nada si te falla en un hospital en el extranjero.',
         trust: ['Gratis y sin datos personales', 'Precios en tiempo real de varias aseguradoras', 'Documentación de la póliza en cada oferta'],
         formTitle: '¿A dónde viajas?',
         stepsEyebrow: 'Cómo funciona',
@@ -1022,7 +710,7 @@ const es: UI = {
         stepsAccent: 'sin papeleo',
         steps: [
             ['Describe tu viaje', 'Destino, fechas, edad de los viajeros y, si quieres, el coste del viaje para la cobertura de cancelación.'],
-            ['Compara las coberturas', 'Las ofertas llegan en segundos, ordenadas por cobertura médica. Repatriación, cancelación, equipaje y responsabilidad civil, lado a lado.'],
+            ['Compara las coberturas', 'Las ofertas llegan en segundos y puedes ordenarlas por coberturas. Repatriación, cancelación, equipaje y responsabilidad civil, lado a lado.'],
             ['Contrata con HelloSafe', 'Elige una oferta y completa la contratación en HelloSafe, el corredor autorizado que vende la póliza.']
         ],
         whyEyebrow: 'La protección primero',
@@ -1063,7 +751,7 @@ const es: UI = {
         faqs: [
             ['¿Voyelis vende seguros?', 'No. Voyelis es una plataforma de marketing digital y comparación. Las pólizas las vende HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038. La contratación, el pago y la atención al cliente se realizan en la plataforma de HelloSafe.'],
             ['¿La comparación es gratuita?', 'Sí. Comparar es gratis y no pedimos nombre, email ni teléfono. El precio que ves es el que pagas en HelloSafe.'],
-            ['¿Cómo se ordenan las ofertas?', 'Por defecto, por el límite de gastos médicos, de mayor a menor; en caso de empate, por precio. Puedes ordenar por precio cuando quieras. Ninguna posición es de pago.'],
+            ['¿Cómo se ordenan las ofertas?', 'El comparador lo ofrece HelloSafe. Por defecto, las ofertas se muestran por precio y puedes ordenarlas por coberturas cuando quieras. Voyelis no influye en el orden.'],
             ['¿Puedo contratar si ya estoy de viaje?', 'Algunas aseguradoras aceptan viajeros que ya están en el extranjero, normalmente con un periodo de carencia. Indica tus fechas reales y la comparación solo mostrará las ofertas que las admiten.'],
             ['¿A quién acudo si tengo un siniestro?', 'A tu aseguradora o a su compañía de asistencia, con los datos de contacto de la documentación de tu póliza. HelloSafe puede ayudarte con dudas sobre la contratación.']
         ]
@@ -1073,7 +761,7 @@ const es: UI = {
         text: 'Dinos a dónde, cuándo y con quién viajas, y compara las coberturas disponibles para tu viaje.',
         button: 'Comparar seguros',
         asideTitle: '¿Viajas pronto?',
-        asideText: 'Consulta las pólizas disponibles para tu viaje, ordenadas por cobertura médica.'
+        asideText: 'Consulta las pólizas disponibles para tu viaje y compara su cobertura médica.'
     },
     compare: {
         title: 'Comparar seguros de viaje',
@@ -1081,113 +769,9 @@ const es: UI = {
         eyebrow: 'Comparar',
         h1: 'Compara seguros de viaje',
         accent: 'en tiempo real',
-        intro: 'Introduce los datos de tu viaje para ver las pólizas disponibles, ordenadas por cobertura médica. Sin nombre, email ni teléfono.'
+        intro: 'Introduce los datos de tu viaje para ver las pólizas disponibles y comparar su cobertura médica, no solo el precio. La cotización y la contratación se hacen aquí mismo, a través de HelloSafe.'
     },
-    form: {
-        step1: 'Tu viaje',
-        step2: 'Quién viaja',
-        step3: 'Cancelación',
-        residence: 'País de residencia',
-        residencePick: 'Elige el país donde resides',
-        featured: 'Más elegidos',
-        allCountries: 'Todos los países',
-        schengenHint: 'El seguro para visado Schengen está pensado para quien reside fuera del espacio Schengen y debe presentarlo en el consulado o en la frontera.',
-        destinations: 'País(es) de destino',
-        destPlaceholder: 'Escribe y elige un país',
-        add: 'Añadir',
-        remove: 'Quitar',
-        departure: 'Salida',
-        return: 'Regreso',
-        purpose: 'Tipo de viaje',
-        agesHint: 'Indica la edad de cada viajero en la fecha de salida.',
-        traveller: 'Viajero',
-        years: 'edad',
-        addTraveller: '+ Añadir viajero',
-        extreme: 'Practicaremos deportes de aventura (esquí, buceo, trekking en altura…)',
-        cancelTitle: 'Quiero cobertura de cancelación',
-        cancelText: 'Reembolso de los gastos ya pagados si tienes que cancelar por un motivo cubierto (enfermedad, accidente, fallecimiento de un familiar, entre otros).',
-        tripPrice: 'Coste total del viaje',
-        tripPricePh: 'p. ej. 4800, para todo el grupo',
-        bookedDate: 'Fecha de reserva',
-        privacy: 'Comparación gratuita y sin datos personales. Los datos del viaje se envían a HelloSafe para calcular los precios.',
-        privacyLink: 'Privacidad',
-        submit: 'Ver seguros',
-        submitting: 'Comparando seguros…',
-        errDestination: 'Añade al menos un país de destino.',
-        errGeneric: 'Algo ha fallado. Inténtalo de nuevo en un momento.',
-        noneTitle: 'Sin ofertas por ahora',
-        noneText: 'No hemos podido obtener ofertas para este viaje. Prueba a cambiar las fechas, los destinos o las opciones, o inténtalo de nuevo en unos minutos.',
-        editTrip: 'Cambiar los datos del viaje',
-        sandbox: 'MODO DE PRUEBA — precios y aseguradoras ficticios (clave sandbox). No avances hasta el pago.',
-        resultsTitle: 'seguros para tu viaje',
-        reference: 'Referencia',
-        travellers: 'viajero(s)',
-        sortBy: 'Ordenar por',
-        sortProtection: 'Cobertura médica',
-        sortPrice: 'Precio',
-        insurer: 'Aseguradora',
-        from: 'Desde',
-        total: 'Precio total',
-        forAll: 'para todos los viajeros',
-        choose: 'Elegir este seguro',
-        opening: 'Abriendo HelloSafe…',
-        openError: 'No se ha podido abrir la contratación.',
-        ipid: 'Documento de información (IPID)',
-        conditions: 'Condiciones generales',
-        disclaimer:
-            'Ofertas y precios facilitados en tiempo real por HelloSafe (HELLO SAFE SAS, corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038), que comercializa estas pólizas; la contratación y el pago se realizan en la plataforma de HelloSafe. Voyelis no vende seguros y recibe de HelloSafe una remuneración por cada póliza contratada. La comparación no abarca todas las pólizas del mercado. Lee el IPID y las condiciones generales antes de contratar.',
-        termsLink: 'Condiciones',
-        purposes: {
-            leisure: 'Vacaciones y ocio',
-            business: 'Trabajo o negocios',
-            annual: 'Anual multiviaje',
-            schengen: 'Visado Schengen (viaje a Europa)',
-            cancellation: 'Solo cancelación',
-            study: 'Estudios o prácticas',
-            'working-holiday': 'Visado de vacaciones y trabajo',
-            cruise: 'Crucero',
-            nomad: 'Nómada digital / estancia larga',
-            expat: 'Expatriación',
-            'au-pair': 'Au pair',
-            humanitarian: 'Misión humanitaria / voluntariado'
-        },
-        tabs: { leisure: 'Vacaciones', annual: 'Anual', schengen: 'Visado Schengen', cancellation: 'Solo cancelación' },
-        guarantees: {
-            hospitalFeesAbroad: 'Gastos médicos en el extranjero',
-            rapatriationAssistance: 'Repatriación',
-            directBilling: 'Pago directo al hospital',
-            cancelTrip: 'Cancelación',
-            earlyReturn: 'Regreso anticipado',
-            privateRc: 'Responsabilidad civil',
-            suitcaseInsurance: 'Equipaje',
-            preExistingConditions: 'Enfermedades preexistentes',
-            extremeSports: 'Deportes extremos'
-        },
-        g: {
-            upTo: 'Hasta',
-            included: 'Incluido',
-            unlimited: 'Ilimitado',
-            actual: 'Coste real',
-            perDay: '/ día',
-            ticket: 'Billete de vuelta',
-            tripPrice: 'Hasta el coste del viaje',
-            reasons: 'Motivos tasados',
-            anyReason: 'Cualquier motivo justificado',
-            notIncluded: 'No incluido',
-            seeConditions: 'Ver condiciones'
-        },
-        errors: {
-            residence: 'Elige tu país de residencia.',
-            destinations: 'Añade al menos un país de destino.',
-            departureDate: 'Revisa la fecha de salida: no puede haber pasado.',
-            returnDate: 'La fecha de regreso debe ser igual o posterior a la de salida.',
-            travellers: 'Revisa la edad de cada viajero.',
-            tripPrice: 'Indica el coste total del viaje para la cobertura de cancelación.',
-            expired: 'Esta cotización ha caducado. Vuelve a comparar.',
-            unavailable: 'La contratación online no está disponible en este momento.',
-            offerGone: 'Esta oferta ya no está disponible. Actualiza la comparación.'
-        }
-    },
+    widgetCredit: 'Comparador de seguros de viaje ofrecido por',
     guides: {
         title: 'Guías de seguros de viaje',
         description: 'Guías prácticas sobre seguros de viaje: coberturas, cancelación, visado Schengen, Estados Unidos, pólizas anuales, tarjetas de crédito y precios.',
@@ -1213,11 +797,11 @@ const es: UI = {
         intro: 'Voyelis nació de una convicción sencilla: un seguro de viaje solo vale la asistencia que recibes el día que la necesitas. Por eso ponemos la protección por delante del precio.',
         p1: 'Voyelis es una <strong>plataforma de marketing digital e información</strong> sobre seguros de viaje, gestionada por {operator}, empresa del grupo Ownizo. Publicamos guías prácticas y permitimos comparar en una sola página las coberturas y los precios de varias aseguradoras, en inglés, alemán, francés y español.',
         p2: '<strong>No vendemos seguros.</strong> Las pólizas que se muestran las comercializa {partnerLegal} («{partner}»), corredor de seguros inscrito en Francia en el ORIAS con el n.º {orias}. Cuando eliges una oferta, la contratación, el pago y la atención al cliente se realizan en la plataforma de {partner}, y tu contrato es con la aseguradora indicada en la oferta.',
-        p3: 'Recibimos de {partner} una remuneración por cada póliza contratada a través del sitio. Eso nunca cambia el orden: por defecto, las ofertas se ordenan por cobertura médica, y puedes ordenarlas por precio.',
+        p3: 'Recibimos de {partner} una remuneración por cada póliza contratada a través del sitio. Eso nunca cambia el orden: el comparador lo ofrece HelloSafe, y puedes ordenar las ofertas por precio o por coberturas.',
         cards: [
             ['Información independiente', 'Guías sobre coberturas, destinos y cancelación, escritas para ayudarte a comparar.'],
             ['Varias aseguradoras', 'Ofertas de varias aseguradoras, puestas a disposición por HelloSafe.'],
-            ['La protección primero', 'Ofertas ordenadas por cobertura médica, con el IPID y las condiciones a la vista.'],
+            ['La protección primero', 'Cobertura médica comparada lado a lado, con el IPID y las condiciones a la vista.'],
             ['Venta por HelloSafe', 'Contratación, pago y atención posventa en la plataforma de HelloSafe.']
         ],
         contactTitle: 'Contacto',
@@ -1270,7 +854,7 @@ const es: UI = {
         sources: 'Fuentes y más información',
         sourcesNote: 'Las normas y los precios cambian: comprueba siempre la fuente oficial y los documentos de la póliza (IPID y condiciones) antes de viajar.',
         disclosureTitle: 'Cómo se remunera Voyelis',
-        disclosureText: 'Voyelis no vende seguros. Las ofertas llegan en tiempo real de HelloSafe, que vende las pólizas y nos paga una comisión por cada póliza contratada a través del sitio. El comparador muestra las ofertas que HelloSafe pone a disposición para tu viaje, no todo el mercado. Por defecto se ordenan por cobertura médica; ninguna posición es de pago.',
+        disclosureText: 'Voyelis no vende seguros. Las ofertas llegan en tiempo real de HelloSafe, que vende las pólizas y nos paga una comisión por cada póliza contratada a través del sitio. El comparador muestra las ofertas que HelloSafe pone a disposición para tu viaje, no todo el mercado. Puedes ordenarlas por precio o por coberturas; Voyelis no influye en el orden.',
         disclosureLink: 'Quiénes somos'
     },
     insurance: {
@@ -1283,7 +867,7 @@ const es: UI = {
         cardCta: 'Ver y comparar',
         formEyebrow: 'Comparación en directo',
         formTitle: 'Comparar ofertas para este perfil',
-        formIntro: 'El formulario está rellenado para este perfil. Añade destino, fechas y edades para ver las ofertas disponibles, ordenadas por cobertura médica.',
+        formIntro: 'El comparador se abre, cuando es posible, con el tipo de viaje adecuado para este perfil. Añade destino, fechas y edades para ver las ofertas y comparar su cobertura médica.',
         guidesTitle: 'Guías relacionadas'
     },
     simulator: {

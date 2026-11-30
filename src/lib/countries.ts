@@ -18,19 +18,3 @@ export function countries(intlLocale: string): { code: string; name: string }[] 
     }
     return cache.get(intlLocale)!;
 }
-
-// Currency the prices are shown in, derived from the country of residence (default EUR).
-// All of these are among the currencies supported by the HelloSafe Atlas API.
-const CURRENCY_BY_COUNTRY: Record<string, string> = {
-    GB: 'GBP', GG: 'GBP', JE: 'GBP', IM: 'GBP', GI: 'GBP',
-    US: 'USD', PR: 'USD', GU: 'USD', VI: 'USD', AS: 'USD', MP: 'USD', EC: 'USD', SV: 'USD', PA: 'USD',
-    CH: 'CHF', LI: 'CHF',
-    CA: 'CAD', AU: 'AUD', NZ: 'NZD',
-    SE: 'SEK', NO: 'NOK', DK: 'DKK', IS: 'ISK',
-    PL: 'PLN', CZ: 'CZK', HU: 'HUF', RO: 'RON',
-    BR: 'BRL', MX: 'MXN', MA: 'MAD', ZA: 'ZAR', TR: 'TRY', IN: 'INR', HK: 'HKD', SG: 'SGD', AE: 'AED', JP: 'JPY', KR: 'KRW', PH: 'PHP'
-};
-
-export function currencyFor(residence: string): string {
-    return CURRENCY_BY_COUNTRY[residence?.toUpperCase()] ?? 'EUR';
-}

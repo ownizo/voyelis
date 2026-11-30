@@ -21,7 +21,7 @@ Nuestras guías y demás contenidos tienen carácter general e informativo. No c
 
 Las pólizas que se muestran las comercializa **HELLO SAFE SAS** («HelloSafe»), RCS Rennes 883 069 593, con domicilio en 5 allée de la Grande Treille, 35200 Rennes, Francia, corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038 (verificable en [orias.fr](https://www.orias.fr)).
 
-Cuando eliges una oferta y pulsas «Elegir este seguro», se te redirige a la plataforma de HelloSafe. Allí recibes la información precontractual, contratas y pagas, y la relación contractual se rige por las condiciones y la política de privacidad de HelloSafe. El contrato de seguro se celebra entre tú y la aseguradora indicada en la oferta, con la intermediación de HelloSafe. Las dudas sobre la contratación, el contrato, modificaciones, anulaciones o siniestros deben dirigirse a HelloSafe o a la aseguradora.
+La comparación y la contratación se hacen en el widget de HelloSafe integrado en el sitio, que funciona en la plataforma de HelloSafe. Allí recibes la información precontractual, contratas y pagas, y la relación contractual se rige por las condiciones y la política de privacidad de HelloSafe. El contrato de seguro se celebra entre tú y la aseguradora indicada en la oferta, con la intermediación de HelloSafe. Las dudas sobre la contratación, el contrato, modificaciones, anulaciones o siniestros deben dirigirse a HelloSafe o a la aseguradora.
 
 ## 4. Ofertas, precios y cobertura del mercado
 
@@ -31,9 +31,9 @@ Cuando eliges una oferta y pulsas «Elegir este seguro», se te redirige a la pl
 - La comparación solo incluye las ofertas que HelloSafe pone a disposición para el viaje indicado. **No abarca todos los seguros de viaje del mercado.**
 - El resumen de coberturas del sitio está simplificado. En caso de discrepancia, prevalecen los documentos contractuales (IPID, condiciones generales y particulares).
 
-## 5. Cómo ordenamos las ofertas
+## 5. Cómo se ordenan las ofertas
 
-Puedes ordenar las ofertas por **cobertura médica** (límite de gastos médicos en el extranjero, de mayor a menor; en caso de empate, por precio) o por **precio** (de menor a mayor). El orden por cobertura médica es el predeterminado. Ninguna posición es de pago ni está influida por la remuneración que recibimos.
+El comparador lo ofrece HelloSafe en un widget integrado en el sitio. Por defecto, las ofertas se muestran por **precio** y pueden ordenarse por **coberturas**. Voyelis no fija ni influye en el orden, y la remuneración que recibimos no lo afecta.
 
 ## 6. Nuestra remuneración
 

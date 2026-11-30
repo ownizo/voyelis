@@ -55,4 +55,4 @@ faqs:
 
 ## Bottom line
 
-The best travel insurance for you is the cheapest policy that pays what you would actually need. On Voyelis, offers are ranked by medical cover first so you see that trade-off at a glance.
+The best travel insurance for you is the cheapest policy that pays what you would actually need. On Voyelis, sort the offers by cover to see that trade-off at a glance.

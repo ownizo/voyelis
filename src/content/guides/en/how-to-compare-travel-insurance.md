@@ -16,7 +16,7 @@ faqs:
   - q: What is the best travel insurance?
     a: The one whose cover matches your destination, activities, health and trip cost, at a price you accept. A policy that is excellent for a weekend in Lisbon may be unsuitable for a month in the USA.
   - q: How does Voyelis rank policies?
-    a: By default by the medical expenses limit, from highest to lowest, with ties ordered by price. You can sort by price at any time. No position is paid for, and the offers shown are those available through HelloSafe, not the whole market.
+    a: The comparison is provided by HelloSafe. Offers are listed by price by default and you can sort them by cover at any time. Voyelis does not influence the order, and the offers shown are those available through HelloSafe, not the whole market.
   - q: Where do I find the exclusions?
     a: In the IPID (insurance product information document) and the general conditions, linked with each offer. The IPID summarises what is and is not covered on two pages.
 ---
@@ -51,9 +51,9 @@ Destination (including stopovers), dates, ages, activities, health conditions an
 
 Between two policies of equal cover, the cheaper one wins. Between a cheap policy with a low medical limit and a dearer one with high limits, the difference is usually small compared with one night in hospital. See [cheapest vs best](key:cheapest-vs-best).
 
-## How the Voyelis ranking works
+## How the Voyelis comparison works
 
-Offers come in real time from HelloSafe and are sorted by medical cover by default; ties are ordered by price. You can sort by price at any time. Each offer links to its IPID and conditions. Voyelis is paid a commission by HelloSafe for each policy bought; this does not change the order.
+Offers come in real time from HelloSafe, in a comparison embedded on the page. They are listed by price by default; sort them by cover to put the strongest medical limits first. Each offer links to its IPID and conditions. Voyelis is paid a commission by HelloSafe for each policy bought; this has no effect on the order.
 
 ## Bottom line
 
