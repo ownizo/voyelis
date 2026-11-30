@@ -21,7 +21,7 @@ Our guides and other content are general information. They are not advice or a p
 
 The policies shown are sold by **HELLO SAFE SAS** ("HelloSafe"), RCS Rennes 883 069 593, registered office at 5 allée de la Grande Treille, 35200 Rennes, France, an insurance broker registered in France with ORIAS under no. 21008038 (verifiable at [orias.fr](https://www.orias.fr)).
 
-When you choose an offer and click "Choose this policy", you are taken to the HelloSafe platform. That is where you receive the pre-contractual information, buy and pay for the policy, and where the contractual relationship is governed by the HelloSafe terms and privacy policy. The insurance contract is concluded between you and the insurer named in the offer, with HelloSafe acting as broker. Questions about your purchase, the contract, changes, cancellations or claims must be addressed to HelloSafe or to the insurer.
+The comparison and the purchase take place in the HelloSafe widget embedded on the site, which runs on the HelloSafe platform. That is where you receive the pre-contractual information, buy and pay for the policy, and where the contractual relationship is governed by the HelloSafe terms and privacy policy. The insurance contract is concluded between you and the insurer named in the offer, with HelloSafe acting as broker. Questions about your purchase, the contract, changes, cancellations or claims must be addressed to HelloSafe or to the insurer.
 
 ## 4. Offers, prices and market coverage
 
@@ -31,9 +31,9 @@ When you choose an offer and click "Choose this policy", you are taken to the He
 - The comparison only includes offers made available by HelloSafe for the trip you describe. **It does not cover every travel insurance policy on the market.**
 - The summary of cover shown on the site is simplified. In case of any difference, the policy documents (IPID, general and specific conditions) prevail.
 
-## 5. How we rank offers
+## 5. How offers are ordered
 
-You can sort offers by **medical cover** (the medical expenses limit abroad, from highest to lowest; ties are ordered by price) or by **price** (from lowest to highest). Ranking by medical cover is the default. No position is paid for or influenced by the payment we receive.
+The comparison is provided by HelloSafe in a widget embedded on the site. Offers are listed by **price** by default and can be sorted by **cover**. Voyelis does not set or influence the order, and the payment we receive has no effect on it.
 
 ## 6. How we are paid
 

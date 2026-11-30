@@ -51,4 +51,4 @@ La carte européenne d’assurance maladie sert en Europe à chaque membre de la
 
 ## Comment comparer
 
-Indiquez l’âge de chaque voyageur dans le formulaire ci-dessous : le prix et l’éligibilité en dépendent. Les offres sont classées par frais médicaux par défaut ; consultez l’IPID et les conditions avant de souscrire. Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe.
+Indiquez l’âge de chaque voyageur dans le formulaire ci-dessous : le prix et l’éligibilité en dépendent. Comparez d’abord la couverture médicale ; consultez l’IPID et les conditions avant de souscrire. Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe.

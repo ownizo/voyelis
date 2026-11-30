@@ -15,7 +15,7 @@ Voyelis est une plateforme de marketing digital et d’information sur l’assur
 
 ### a) Comparaison d’assurances
 
-Pour afficher des offres, le formulaire ne demande que des **données de voyage** : pays de résidence, pays de destination, dates, type de voyage, âge de chaque voyageur et, si vous le souhaitez, le prix total du voyage, la date de réservation et la pratique de sports d’aventure. Nous ne demandons ni nom, ni e-mail, ni téléphone, ni adresse, ni données de santé.
+La comparaison se fait dans un **widget HelloSafe intégré à la page**. Les données de voyage que vous y saisissez (résidence, destinations, dates, âges et options) sont envoyées directement à HelloSafe, pas à Voyelis ; si vous choisissez une offre, la souscription se fait dans le même widget, sur la plateforme HelloSafe. Voyelis ne reçoit ni ne conserve vos données de voyage, votre nom, vos coordonnées, vos données de paiement ou de santé.
 
 ### b) Données techniques
 
@@ -37,8 +37,8 @@ Voir la [politique cookies](/fr/cookies).
 
 | Finalité | Base légale (RGPD) |
 | --- | --- |
-| Calculer et afficher des offres d’assurance voyage à votre demande | Mesures précontractuelles à votre demande et intérêt légitime à fournir le service demandé (art. 6, par. 1, b) et f)) |
-| Vous rediriger vers la souscription chez HelloSafe et enregistrer la référence de comparaison pour attribuer et facturer notre commission | Intérêt légitime (art. 6, par. 1, f)) |
+| Afficher sur le site le widget de comparaison HelloSafe à votre demande | Intérêt légitime à fournir le service demandé (art. 6, par. 1, f)) |
+| Recevoir de HelloSafe les ventes liées à notre référence pour facturer notre commission | Intérêt légitime (art. 6, par. 1, f)) |
 | Fonctionnement, sécurité et prévention de la fraude | Intérêt légitime (art. 6, par. 1, f)) |
 | Répondre aux messages | Intérêt légitime et mesures à votre demande |
 | Comptage des visites sans cookies ni données identifiantes | Intérêt légitime à mesurer l’audience du site (art. 6, par. 1, f)) |
@@ -47,7 +47,7 @@ Voir la [politique cookies](/fr/cookies).
 
 ## 4. Destinataires
 
-- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, France) : reçoit les données de voyage pour calculer les prix et, si vous choisissez une offre, pour préparer la souscription. Ensuite, les données saisies sur la plateforme HelloSafe (identité, coordonnées, paiement, éventuelles données de santé) sont traitées exclusivement par HelloSafe et les assureurs, selon leurs propres politiques. HelloSafe nous informe des ventes et annulations liées à notre référence (identifiant de vente, assureur, montants et statut), sans données personnelles du voyageur.
+- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, France) : reçoit directement, via le widget intégré au site, les données de voyage que vous saisissez pour calculer les prix et, si vous choisissez une offre, les données nécessaires à la souscription (identité, coordonnées, paiement, éventuelles données de santé). Ces données sont traitées exclusivement par HelloSafe et les assureurs, selon leurs propres politiques. HelloSafe nous informe des ventes et annulations liées à notre référence (identifiant de vente, assureur, montants et statut), sans données personnelles du voyageur.
 - **Prestataires** agissant pour notre compte (sous-traitants) : hébergement et fonctions serveur (Netlify), base de données des statistiques de visite (Supabase), gestion des balises et statistiques avec consentement (Google Tag Manager / Google Analytics, Google Ireland Ltd., uniquement si activé) et e-mails de service (Resend).
 - **Autorités**, lorsque la loi l’exige.
 
@@ -59,7 +59,6 @@ Certains prestataires peuvent traiter des données hors de l’EEE, notamment au
 
 ## 6. Durées de conservation
 
-- Données de comparaison (voyage et référence) : jusqu’à 24 mois, pour attribuer et rapprocher les ventes et commissions avec HelloSafe.
 - Ventes et annulations communiquées par HelloSafe : pendant la durée légale de conservation des pièces comptables (10 ans).
 - E-mails : le temps nécessaire au traitement de la demande, puis jusqu’à 3 ans.
 - Journaux techniques de l’hébergeur : selon les délais du prestataire, généralement courts.
@@ -70,7 +69,7 @@ Vous pouvez demander l’accès, la rectification, l’effacement, la limitation
 
 ## 8. Sécurité
 
-Le site utilise une connexion chiffrée (HTTPS). Nos identifiants d’accès à la plateforme HelloSafe restent sur le serveur et ne sont jamais exposés dans le navigateur.
+Le site utilise une connexion chiffrée (HTTPS). Le widget de comparaison est servi par HelloSafe en HTTPS ; Voyelis ne conserve aucune clé d’accès à la plateforme HelloSafe dans le navigateur.
 
 ## 9. Modifications
 

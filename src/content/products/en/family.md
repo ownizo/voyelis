@@ -51,4 +51,4 @@ The European Health Insurance Card is useful inside Europe for every family memb
 
 ## How to compare
 
-Add every traveller's age in the form below: the price and eligibility depend on it. Offers are ranked by medical cover by default; open the IPID and conditions before you buy. Voyelis does not sell insurance: policies are sold by HelloSafe.
+Add every traveller's age in the form below: the price and eligibility depend on it. Compare their medical cover first; open the IPID and conditions before you buy. Voyelis does not sell insurance: policies are sold by HelloSafe.

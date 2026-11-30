@@ -21,7 +21,7 @@ Nos guides et autres contenus ont un caractère général et informatif. Ils ne 
 
 Les contrats présentés sont commercialisés par **HELLO SAFE SAS** (« HelloSafe »), RCS Rennes 883 069 593, siège social 5 allée de la Grande Treille, 35200 Rennes, France, courtier en assurance immatriculé à l’ORIAS sous le n° 21008038 (vérifiable sur [orias.fr](https://www.orias.fr)).
 
-Lorsque vous choisissez une offre et cliquez sur « Choisir cette assurance », vous êtes redirigé vers la plateforme HelloSafe. C’est là que vous recevez les informations précontractuelles, que vous souscrivez et payez, et que la relation contractuelle est régie par les conditions et la politique de confidentialité de HelloSafe. Le contrat d’assurance est conclu entre vous et l’assureur indiqué dans l’offre, par l’intermédiaire de HelloSafe. Toute question sur la souscription, le contrat, les modifications, les résiliations ou les sinistres doit être adressée à HelloSafe ou à l’assureur.
+La comparaison et la souscription se font dans le widget HelloSafe intégré au site, qui fonctionne sur la plateforme HelloSafe. C’est là que vous recevez les informations précontractuelles, que vous souscrivez et payez, et que la relation contractuelle est régie par les conditions et la politique de confidentialité de HelloSafe. Le contrat d’assurance est conclu entre vous et l’assureur indiqué dans l’offre, par l’intermédiaire de HelloSafe. Toute question sur la souscription, le contrat, les modifications, les résiliations ou les sinistres doit être adressée à HelloSafe ou à l’assureur.
 
 ## 4. Offres, prix et couverture du marché
 
@@ -31,9 +31,9 @@ Lorsque vous choisissez une offre et cliquez sur « Choisir cette assurance », 
 - La comparaison ne porte que sur les offres proposées par HelloSafe pour le voyage indiqué. **Elle ne couvre pas l’ensemble des assurances voyage du marché.**
 - Le résumé des garanties affiché sur le site est simplifié. En cas de divergence, les documents contractuels (IPID, conditions générales et particulières) prévalent.
 
-## 5. Classement des offres
+## 5. Ordre des offres
 
-Vous pouvez trier les offres par **couverture médicale** (plafond des frais médicaux à l’étranger, du plus élevé au plus bas ; à égalité, par prix) ou par **prix** (croissant). Le tri par couverture médicale est appliqué par défaut. Aucune position n’est payée ni influencée par la rémunération que nous percevons.
+Le comparateur est fourni par HelloSafe dans un widget intégré au site. Par défaut, les offres sont affichées par **prix** et peuvent être triées par **garanties**. Voyelis ne fixe ni n’influence l’ordre, et la rémunération que nous percevons n’a aucun effet sur celui-ci.
 
 ## 6. Notre rémunération
 

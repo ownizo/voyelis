@@ -15,7 +15,7 @@ Voyelis ist eine digitale Marketing- und Informationsplattform für Reiseversich
 
 ### a) Versicherungsvergleich
 
-Für die Anzeige von Angeboten fragt das Vergleichsformular nur **Reisedaten** ab: Wohnsitzland, Reiseziele, Reisedaten, Art der Reise, Alter jedes Reisenden und auf Wunsch den Gesamtpreis der Reise, das Buchungsdatum und ob Abenteuersport geplant ist. Wir fragen nicht nach Name, E-Mail, Telefonnummer, Anschrift oder Gesundheitsdaten.
+Der Vergleich läuft in einem **auf der Seite eingebundenen HelloSafe-Widget**. Die Reisedaten, die Sie dort eingeben (Wohnsitz, Reiseziele, Daten, Alter und Optionen), gehen direkt an HelloSafe, nicht an Voyelis; wenn Sie ein Angebot wählen, erfolgt der Abschluss im selben Widget auf der Plattform von HelloSafe. Voyelis erhält und speichert weder Ihre Reisedaten noch Name, Kontaktdaten, Zahlungs- oder Gesundheitsdaten.
 
 ### b) Technische Daten
 
@@ -37,8 +37,8 @@ Siehe [Cookie-Richtlinie](/de/cookies).
 
 | Zweck | Rechtsgrundlage (DSGVO) |
 | --- | --- |
-| Berechnung und Anzeige von Reiseversicherungsangeboten auf Ihre Anfrage | Vorvertragliche Maßnahmen auf Ihre Anfrage und berechtigtes Interesse an der angefragten Leistung (Art. 6 Abs. 1 lit. b und f) |
-| Weiterleitung zum Abschluss bei HelloSafe und Speicherung der Vergleichsreferenz zur Zuordnung und Abrechnung unserer Provision | Berechtigtes Interesse (Art. 6 Abs. 1 lit. f) |
+| Anzeige des HelloSafe-Vergleichswidgets auf der Website auf Ihre Anfrage | Berechtigtes Interesse an der angefragten Leistung (Art. 6 Abs. 1 lit. f) |
+| Empfang der unserer Referenz zugeordneten Verkäufe von HelloSafe zur Abrechnung unserer Provision | Berechtigtes Interesse (Art. 6 Abs. 1 lit. f) |
 | Betrieb, Sicherheit und Betrugsprävention | Berechtigtes Interesse (Art. 6 Abs. 1 lit. f) |
 | Beantwortung von Anfragen | Berechtigtes Interesse und Maßnahmen auf Ihre Anfrage |
 | Cookiefreie Besuchszählung ohne identifizierende Daten | Berechtigtes Interesse an der Reichweitenmessung (Art. 6 Abs. 1 lit. f) |
@@ -47,7 +47,7 @@ Siehe [Cookie-Richtlinie](/de/cookies).
 
 ## 4. Empfänger
 
-- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, Frankreich): erhält die Reisedaten zur Preisberechnung und, wenn Sie ein Angebot wählen, zur Vorbereitung des Abschlusses. Ab dann werden die Daten, die Sie auf der HelloSafe-Plattform eingeben (Identität, Kontaktdaten, Zahlung, ggf. Gesundheitsdaten), ausschließlich von HelloSafe und den Versicherern nach deren Datenschutzerklärungen verarbeitet. HelloSafe teilt uns Verkäufe und Stornierungen zu unserer Referenz mit (Verkaufskennung, Versicherer, Beträge und Status), ohne personenbezogene Daten der Reisenden.
+- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, Frankreich): erhält über das auf der Website eingebundene Widget direkt die von Ihnen eingegebenen Reisedaten zur Preisberechnung und, wenn Sie ein Angebot wählen, die für den Abschluss nötigen Daten (Identität, Kontaktdaten, Zahlung, ggf. Gesundheitsdaten). Diese Daten werden ausschließlich von HelloSafe und den Versicherern nach deren Datenschutzerklärungen verarbeitet. HelloSafe teilt uns Verkäufe und Stornierungen zu unserer Referenz mit (Verkaufskennung, Versicherer, Beträge und Status), ohne personenbezogene Daten der Reisenden.
 - **Dienstleister** in unserem Auftrag (Auftragsverarbeiter): Hosting und Serverfunktionen (Netlify), Datenbank der Besuchsstatistik (Supabase), Tag-Management und Statistik mit Einwilligung (Google Tag Manager / Google Analytics, Google Ireland Ltd., nur wenn aktiviert) und Service-E-Mails (Resend).
 - **Behörden**, soweit gesetzlich vorgeschrieben.
 
@@ -59,8 +59,7 @@ Einige Dienstleister können Daten außerhalb des EWR verarbeiten, insbesondere 
 
 ## 6. Speicherdauer
 
-- Vergleichsdaten (Reisedaten und Referenz): bis zu 24 Monate, zur Zuordnung und Abstimmung von Verkäufen und Provisionen mit HelloSafe.
-- Von HelloSafe gemeldete Verkaufs- und Stornierungsdaten: für die gesetzliche Aufbewahrungsfrist von Buchhaltungsunterlagen (10 Jahre).
+- Von HelloSafe gemeldete Verkäufe und Stornierungen: für die gesetzliche Aufbewahrungsfrist für Buchhaltungsunterlagen (10 Jahre).
 - E-Mails: so lange wie für die Bearbeitung nötig, danach bis zu 3 Jahre.
 - Technische Hosting-Protokolle: nach den Fristen des Anbieters, in der Regel kurz.
 
@@ -70,7 +69,7 @@ Sie können Auskunft, Berichtigung, Löschung, Einschränkung oder Übertragbark
 
 ## 8. Sicherheit
 
-Die Website nutzt eine verschlüsselte Verbindung (HTTPS). Unsere Zugangsdaten zur HelloSafe-Plattform liegen nur auf dem Server und werden nie im Browser offengelegt.
+Die Website nutzt eine verschlüsselte Verbindung (HTTPS). Das Vergleichswidget wird von HelloSafe über HTTPS bereitgestellt; Voyelis hinterlegt keine Zugangsschlüssel zur HelloSafe-Plattform im Browser.
 
 ## 9. Änderungen
 

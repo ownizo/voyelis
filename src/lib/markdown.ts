@@ -30,7 +30,7 @@ export const CTA_TEXT: Record<Locale, { eyebrow: string; label: string; note: st
     en: {
         eyebrow: 'Compare before you go',
         label: 'Compare travel insurance for your trip',
-        note: 'Free, no personal details. Offers ranked by medical cover, with the IPID and conditions of each policy.',
+        note: 'Free. Compare medical cover, not just price, with the IPID and conditions of each policy.',
         mid: 'See which policies include this cover',
         midNote: 'Check the limits, excesses and exclusions side by side before you choose.',
         end: 'Compare policies for your dates',
@@ -40,7 +40,7 @@ export const CTA_TEXT: Record<Locale, { eyebrow: string; label: string; note: st
     de: {
         eyebrow: 'Vor der Reise vergleichen',
         label: 'Reiseversicherungen für Ihre Reise vergleichen',
-        note: 'Kostenlos, ohne persönliche Daten. Angebote nach Krankenschutz sortiert, mit IPID und Bedingungen jedes Tarifs.',
+        note: 'Kostenlos. Krankenschutz vergleichen, nicht nur den Preis – mit IPID und Bedingungen jedes Tarifs.',
         mid: 'Tarife mit dieser Leistung ansehen',
         midNote: 'Summen, Selbstbehalte und Ausschlüsse nebeneinander prüfen, bevor Sie sich entscheiden.',
         end: 'Tarife für Ihre Reisedaten vergleichen',
@@ -50,7 +50,7 @@ export const CTA_TEXT: Record<Locale, { eyebrow: string; label: string; note: st
     fr: {
         eyebrow: 'Comparer avant de partir',
         label: 'Comparer les assurances voyage pour votre séjour',
-        note: 'Gratuit, sans données personnelles. Offres classées par frais médicaux, avec l’IPID et les conditions de chaque contrat.',
+        note: 'Gratuit. Comparez la couverture médicale, pas seulement le prix, avec l’IPID et les conditions de chaque contrat.',
         mid: 'Voir les contrats qui incluent cette garantie',
         midNote: 'Comparez plafonds, franchises et exclusions côte à côte avant de choisir.',
         end: 'Comparer les contrats pour vos dates',
@@ -60,7 +60,7 @@ export const CTA_TEXT: Record<Locale, { eyebrow: string; label: string; note: st
     es: {
         eyebrow: 'Compara antes de viajar',
         label: 'Comparar seguros de viaje para tu viaje',
-        note: 'Gratis y sin datos personales. Ofertas ordenadas por cobertura médica, con el IPID y las condiciones de cada póliza.',
+        note: 'Gratis. Compara la cobertura médica, no solo el precio, con el IPID y las condiciones de cada póliza.',
         mid: 'Ver qué pólizas incluyen esta cobertura',
         midNote: 'Compara límites, franquicias y exclusiones lado a lado antes de elegir.',
         end: 'Comparar pólizas para tus fechas',

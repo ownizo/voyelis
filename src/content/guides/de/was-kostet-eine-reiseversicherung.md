@@ -63,7 +63,7 @@ Höhere Summen, Rücktransport nach tatsächlichen Kosten, keine Selbstbeteiligu
 - **Rücktransport** nach tatsächlichen Kosten.
 - **Angaben zu Aktivitäten und Vorerkrankungen** – ein verschwiegenes Risiko kann die ganze Leistung kosten.
 
-Auf Voyelis sind Angebote **zuerst nach Krankenschutz** sortiert; wechseln Sie zur Preissortierung, wenn Sie die Policen mit gutem Schutz in die engere Wahl genommen haben.
+Sortieren Sie auf Voyelis die Angebote **zuerst nach Leistung**; wechseln Sie zur Preissortierung, wenn Sie die Policen mit gutem Schutz in die engere Wahl genommen haben.
 
 [Echte Preise für Ihre Reise ansehen](/de/vergleich).
 

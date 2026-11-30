@@ -8,23 +8,23 @@
 | --- | --- | --- |
 | `article_view` | Guide or commercial page view | `language`, `page_type`, `slug` (translationKey), `category` |
 | `article_to_comparator_click` | Click from a guide/commercial page to the comparator | + `cta_position` (intro, mid, end, hero, link), `destinations`, `purpose` |
-| `comparator_start` | Comparison form submitted | `purpose`, `destinations` (ISO codes), `travellers` (count), `cancellation` |
-| `quote_results` | Comparison answered | `status`, `offers` (count), `purpose` |
-| `outbound_purchase_click` | Click to the HelloSafe checkout | `insurer`, `value`, `currency` (price shown) |
+| `quote_results` | HelloSafe widget shows prices (`quote_viewed`) | data sent by HelloSafe (number of offers, trip type, currency) + `purpose` |
+| `outbound_purchase_click` | Click on an offer in the widget (`offer_clicked`) | data sent by HelloSafe (insurer, price, position) + `purpose` |
+| `purchase_confirmed` | Sale confirmed in the widget (`sale_confirmed`) | data sent by HelloSafe (value, currency, order number) + `purpose` |
 
-No personal, medical or contact data is sent in any event. An outbound click is **not** a sale.
+The three widget events come from `postMessage` (`hellosafe:embed:event`, origin `https://hellosafe.com`) and are forwarded in `src/components/QuoteForm.astro`. HelloSafe sends no personal data in them.
 
 ## Confirmed purchases and commission
 
-Purchases and commissions are recorded **only** from HelloSafe sale webhooks (`/api/webhooks/hellosafe`, signed), in live mode. The webhook links the sale to the Voyelis quote reference (`clickRef`) and stores the page where the comparison started — the referring article when the visitor came from a guide (`source.referrer`), otherwise the comparator page.
+The reference figures for sales and commission are the HelloSafe sale webhooks (`/api/webhooks/hellosafe`, signed with `ATLAS_WEBHOOK_SECRET`), in live mode. Each one is stored in Netlify Blobs and emailed to `NOTIFY_TO`.
 
 ## Monthly report
 
-`GET /api/report?month=YYYY-MM` with header `Authorization: Bearer <REPORT_TOKEN>` returns, per starting page: comparisons, comparisons with offers, outbound clicks, confirmed and cancelled sales, and commission by currency.
+`GET /api/report?month=YYYY-MM` with header `Authorization: Bearer <REPORT_TOKEN>` returns confirmed and cancelled sales and commission by currency for the month.
 
-## Pending configuration (not done in this release — no access)
+## Pending configuration
 
 - **Netlify env:** set `REPORT_TOKEN` to enable the report; set `PUBLIC_GTM_ID` if GTM is wanted.
-- **GTM container:** create GA4 event tags for the five events above (triggers on the custom event names).
-- **Google Search Console:** verify the `voyelis.com` property and submit `https://voyelis.com/sitemap-index.xml`. Organic clicks, impressions, non-branded traffic and CTR come from Search Console and are not part of `/api/report`; combine both monthly (export Search Console performance by page and join on the URL).
+- **GTM container:** create GA4 event tags for the events above (triggers on the custom event names).
+- **Google Search Console:** verify the `voyelis.com` property and submit `https://voyelis.com/sitemap-index.xml`.
 - **HelloSafe:** confirm the sale webhook is configured to `https://voyelis.com/api/webhooks/hellosafe` with the shared secret.

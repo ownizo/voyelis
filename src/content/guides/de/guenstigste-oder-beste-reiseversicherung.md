@@ -55,4 +55,4 @@ faqs:
 
 ## Fazit
 
-Die beste Reiseversicherung ist der günstigste Tarif, der zahlt, was Sie wirklich bräuchten. Auf Voyelis stehen die Angebote zuerst nach Krankenschutz sortiert – so sehen Sie die Abwägung sofort.
+Die beste Reiseversicherung ist der günstigste Tarif, der zahlt, was Sie wirklich bräuchten. Sortieren Sie auf Voyelis nach Leistung – so sehen Sie die Abwägung sofort.

@@ -15,7 +15,7 @@ Voyelis es una plataforma de marketing digital e información sobre seguros de v
 
 ### a) Comparación de seguros
 
-Para mostrarte ofertas, el formulario solo pide **datos del viaje**: país de residencia, países de destino, fechas, tipo de viaje, edad de cada viajero y, si lo indicas, el coste total del viaje, la fecha de reserva y si practicarás deportes de aventura. No pedimos nombre, email, teléfono, dirección ni datos de salud.
+La comparación se hace en un **widget de HelloSafe integrado en la página**. Los datos del viaje que introduces en él (residencia, destinos, fechas, edades y opciones) se envían directamente a HelloSafe, no a Voyelis; si eliges una oferta, la contratación se hace en el mismo widget, en la plataforma de HelloSafe. Voyelis no recibe ni guarda tus datos del viaje, nombre, datos de contacto, de pago ni de salud.
 
 ### b) Datos técnicos
 
@@ -37,8 +37,8 @@ Consulta la [política de cookies](/es/cookies).
 
 | Finalidad | Base jurídica (RGPD) |
 | --- | --- |
-| Calcular y mostrar ofertas de seguros de viaje a petición tuya | Medidas precontractuales a petición tuya e interés legítimo en prestar el servicio solicitado (art. 6.1.b y f) |
-| Redirigirte a la contratación en HelloSafe y registrar la referencia de la comparación para atribuir y facturar nuestra comisión | Interés legítimo (art. 6.1.f) |
+| Mostrar en el sitio el widget de comparación de HelloSafe a petición tuya | Interés legítimo en prestar el servicio solicitado (art. 6.1.f) |
+| Recibir de HelloSafe las ventas vinculadas a nuestra referencia para facturar nuestra comisión | Interés legítimo (art. 6.1.f) |
 | Funcionamiento, seguridad y prevención del fraude | Interés legítimo (art. 6.1.f) |
 | Responder a mensajes | Interés legítimo y medidas a petición tuya |
 | Recuento de visitas sin cookies ni datos identificativos | Interés legítimo en medir la audiencia del sitio (art. 6.1.f) |
@@ -47,7 +47,7 @@ Consulta la [política de cookies](/es/cookies).
 
 ## 4. Con quién compartimos los datos
 
-- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, Francia): recibe los datos del viaje para calcular los precios y, si eliges una oferta, para preparar la contratación. A partir de ahí, los datos que introduzcas en la plataforma de HelloSafe (identidad, contacto, pago, posibles datos de salud) los tratan exclusivamente HelloSafe y las aseguradoras, según sus propias políticas. HelloSafe nos comunica las ventas y anulaciones vinculadas a nuestra referencia (identificador de venta, aseguradora, importes y estado), sin datos personales del viajero.
+- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, Francia): recibe directamente, a través del widget integrado en el sitio, los datos del viaje que introduces para calcular los precios y, si eliges una oferta, los datos necesarios para la contratación (identidad, contacto, pago, posibles datos de salud). Estos datos los tratan exclusivamente HelloSafe y las aseguradoras, según sus propias políticas. HelloSafe nos comunica las ventas y anulaciones vinculadas a nuestra referencia (identificador de venta, aseguradora, importes y estado), sin datos personales del viajero.
 - **Proveedores de servicios** que actúan por cuenta nuestra (encargados del tratamiento): alojamiento y funciones de servidor (Netlify), base de datos de estadísticas de visitas (Supabase), gestión de etiquetas y estadísticas con consentimiento (Google Tag Manager / Google Analytics, Google Ireland Ltd., solo si se activa) y emails de servicio (Resend).
 - **Autoridades**, cuando la ley lo exija.
 
@@ -59,7 +59,6 @@ Algunos proveedores pueden tratar datos fuera del EEE, en particular en Estados 
 
 ## 6. Plazos de conservación
 
-- Datos de una comparación (viaje y referencia): hasta 24 meses, para atribuir y conciliar ventas y comisiones con HelloSafe.
 - Ventas y anulaciones comunicadas por HelloSafe: durante el plazo legal de conservación de la documentación contable (10 años).
 - Emails: el tiempo necesario para gestionar el asunto y, después, hasta 3 años.
 - Registros técnicos del alojamiento: según los plazos del proveedor, normalmente cortos.
@@ -70,7 +69,7 @@ Puedes solicitar el acceso, la rectificación, la supresión, la limitación o l
 
 ## 8. Seguridad
 
-El sitio utiliza conexión cifrada (HTTPS). Nuestras credenciales de acceso a la plataforma de HelloSafe se guardan solo en el servidor y nunca se exponen en el navegador.
+El sitio utiliza conexión cifrada (HTTPS). El widget de comparación lo sirve HelloSafe por HTTPS; Voyelis no guarda claves de acceso a la plataforma de HelloSafe en el navegador.
 
 ## 9. Cambios
 

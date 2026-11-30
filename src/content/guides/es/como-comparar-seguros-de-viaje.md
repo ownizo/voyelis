@@ -16,7 +16,7 @@ faqs:
   - q: ¿Cuál es el mejor seguro de viaje?
     a: El que se ajusta a tu destino, actividades, salud y coste del viaje, a un precio que aceptas. Una póliza perfecta para un fin de semana en Lisboa puede no servir para un mes en Estados Unidos.
   - q: ¿Cómo ordena Voyelis las pólizas?
-    a: Por defecto, por el límite de gastos médicos de mayor a menor y, en caso de empate, por precio. Puedes ordenar por precio en cualquier momento. Ninguna posición es de pago; las ofertas son las disponibles a través de HelloSafe, no todo el mercado.
+    a: El comparador lo ofrece HelloSafe. Por defecto, las ofertas se muestran por precio y puedes ordenarlas por coberturas en cualquier momento. Voyelis no influye en el orden; las ofertas son las disponibles a través de HelloSafe, no todo el mercado.
   - q: ¿Dónde están las exclusiones?
     a: En el IPID (documento de información del producto) y en las condiciones generales, enlazados en cada oferta.
 ---
@@ -51,9 +51,9 @@ Destino (con escalas), fechas, edades, actividades, enfermedades previas y coste
 
 A igualdad de coberturas, gana la más barata. Entre una barata con límite médico bajo y otra más cara con límites altos, la diferencia suele ser pequeña frente a una noche de hospital. Lee [barato o el mejor](key:cheapest-vs-best).
 
-## Cómo ordena Voyelis
+## Cómo funciona el comparador de Voyelis
 
-Las ofertas llegan en tiempo real de HelloSafe y se ordenan por defecto por cobertura médica y, en empate, por precio; puedes ordenar por precio cuando quieras. Cada oferta enlaza a su IPID y condiciones. Voyelis cobra una comisión de HelloSafe por cada póliza contratada; eso no cambia el orden.
+Las ofertas llegan en tiempo real de HelloSafe, en un comparador integrado en la página. Por defecto se muestran por precio; ordénalas por coberturas para ver primero los límites médicos más altos. Cada oferta enlaza a su IPID y condiciones. Voyelis cobra una comisión de HelloSafe por cada póliza contratada; eso no cambia el orden.
 
 ## En resumen
 

@@ -63,7 +63,7 @@ Des plafonds plus élevés, le rapatriement aux frais réels, l’absence de fra
 - **Le rapatriement** aux frais réels.
 - **La déclaration des activités et des antécédents** — un risque non déclaré peut coûter toute l’indemnisation.
 
-Sur Voyelis, les offres sont classées **d’abord par couverture médicale** ; passez au tri par prix une fois votre sélection de contrats bien protecteurs faite.
+Sur Voyelis, triez d’abord les offres **par garanties** ; passez au tri par prix une fois votre sélection de contrats bien protecteurs faite.
 
 [Voir les prix réels pour votre voyage](/fr/comparer).
 

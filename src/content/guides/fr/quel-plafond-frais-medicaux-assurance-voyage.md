@@ -56,4 +56,4 @@ Un plafond élevé ne vaut que par :
 
 ## À retenir
 
-Choisissez le plafond pour votre pire journée réaliste, pas pour la moyenne. Sur Voyelis, les offres sont triées par plafond médical par défaut : le compromis avec le prix se lit immédiatement.
+Choisissez le plafond pour votre pire journée réaliste, pas pour la moyenne. Sur Voyelis, triez les offres par garanties : le compromis avec le prix se lit immédiatement.

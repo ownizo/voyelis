@@ -87,7 +87,7 @@ C’est pourquoi chaque offre sur Voyelis renvoie à son **IPID** (document d’
 3. Déclarez les **activités** prévues et l’**âge** de tous les voyageurs.
 4. Comparez ensuite les prix.
 
-[Comparez les assurances pour votre voyage](/fr/comparer) — classées d’abord par couverture médicale.
+[Comparez les assurances pour votre voyage](/fr/comparer) — en comparant d’abord la couverture médicale.
 
 ## À lire aussi
 

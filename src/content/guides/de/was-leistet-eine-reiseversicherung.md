@@ -87,7 +87,7 @@ Deshalb verlinkt jedes Angebot auf Voyelis das **IPID** (das standardisierte Pro
 3. Geben Sie **Aktivitäten** und das **Alter** aller Reisenden an.
 4. Erst dann vergleichen Sie die Preise.
 
-[Jetzt Policen für Ihre Reise vergleichen](/de/vergleich) – sortiert nach Krankenschutz.
+[Jetzt Policen für Ihre Reise vergleichen](/de/vergleich) – und vergleichen Sie zuerst den Krankenschutz.
 
 ## Weiterlesen
 

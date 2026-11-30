@@ -25,7 +25,7 @@ Um zu wissen, wie viele Menschen die Website besuchen und woher sie kommen, send
 
 ## Inhalte und Websites Dritter
 
-Die Symbole der Angebote werden von Servern von HelloSafe geladen, die dazu Ihre IP-Adresse erhalten. Wenn Sie ein Angebot wählen und zur HelloSafe-Plattform wechseln, gelten die Cookies und die Cookie-Richtlinie von HelloSafe.
+Das Vergleichswidget wird von Servern von HelloSafe (hellosafe.com und atlas.hellosafe.com) geladen, die dazu Ihre IP-Adresse erhalten und die für Vergleich und Abschluss nötigen Cookies oder lokalen Speicher nach der Cookie-Richtlinie von HelloSafe verwenden können.
 
 ## Cookies verwalten
 

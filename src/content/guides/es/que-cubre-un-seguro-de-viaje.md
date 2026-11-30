@@ -87,7 +87,7 @@ Por eso cada oferta en Voyelis enlaza su **IPID** (el documento de información 
 3. Declara las **actividades** y la **edad** de todos los viajeros.
 4. Solo entonces compara precios.
 
-[Compara seguros para tu viaje](/es/comparar) — ordenados primero por cobertura médica.
+[Compara seguros para tu viaje](/es/comparar) — y compara primero la cobertura médica.
 
 ## Sigue leyendo
 

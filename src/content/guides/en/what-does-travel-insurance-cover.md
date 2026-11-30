@@ -89,7 +89,7 @@ That is why every offer on Voyelis links to its **IPID** (the standard product i
 3. Declare the **activities** you will do and the **ages** of all travellers.
 4. Only then compare prices.
 
-You can [compare policies for your trip](/compare) — offers are ranked by medical cover first.
+You can [compare policies for your trip](/compare) — and compare their medical cover first.
 
 ## Related guides
 
