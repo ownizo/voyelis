@@ -4,22 +4,22 @@
     --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, sans-serif;
     --font-serif: 'Fraunces Variable', Georgia, serif;
 
-    /* Voyelis palette, aligned with the logo (navy #05335B + gold #F2B632).
+    /* Voyelis palette, aligned with the logo (navy #06275C + gold #F19F15).
        Token names are kept from the first palette: "lagoon" = brand blues, "coral" = gold call-to-action. */
     --color-paper: #f7f6f2;
     --color-shell: #edebe4;
-    --color-ink: #05335b;
+    --color-ink: #06275c;
     --color-ink-soft: #435a74;
     --color-lagoon: #2b6aa0;
     --color-lagoon-deep: #0b4a80;
     --color-mist: #e5edf5;
-    --color-coral: #f2b632;
-    --color-coral-deep: #e0a11a;
-    --color-peach: #f2b632;
+    --color-coral: #f19f15;
+    --color-coral-deep: #d98a0a;
+    --color-peach: #f19f15;
     --color-danger: #b3261e;
     /* Logo colours */
-    --color-brand: #05335b;
-    --color-ochre: #f2b632;
+    --color-brand: #06275c;
+    --color-ochre: #f19f15;
 }
 
 @layer base {
