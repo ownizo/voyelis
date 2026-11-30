@@ -88,7 +88,6 @@ const en = {
         accent: 'in real time',
         intro: 'Enter your trip details to see the policies available and compare their medical cover, not just the price. Quote and purchase happen right here, through HelloSafe.'
     },
-    widgetCredit: 'Travel insurance comparison provided by',
     guides: {
         title: 'Travel insurance guides',
         description: 'Practical guides to travel insurance: what it covers, cancellation, Schengen visa, the United States, annual policies, credit cards and costs.',
@@ -317,7 +316,6 @@ const de: UI = {
         accent: 'in Echtzeit',
         intro: 'Geben Sie Ihre Reisedaten ein, sehen Sie die verfügbaren Policen und vergleichen Sie den Krankenschutz, nicht nur den Preis. Angebot und Abschluss erfolgen direkt hier, über HelloSafe.'
     },
-    widgetCredit: 'Reiseversicherungsvergleich bereitgestellt von',
     guides: {
         title: 'Ratgeber Reiseversicherung',
         description: 'Praktische Ratgeber zur Reiseversicherung: Leistungen, Reiserücktritt, Schengen-Visum, USA, Jahrespolicen, Kreditkarten und Kosten.',
@@ -544,7 +542,6 @@ const fr: UI = {
         accent: 'en temps réel',
         intro: 'Renseignez votre voyage pour voir les contrats disponibles et comparer leur couverture médicale, pas seulement le prix. Devis et souscription se font ici même, via HelloSafe.'
     },
-    widgetCredit: 'Comparateur d’assurance voyage fourni par',
     guides: {
         title: 'Guides de l’assurance voyage',
         description: 'Guides pratiques sur l’assurance voyage : garanties, annulation, visa Schengen, États-Unis, contrats annuels, cartes bancaires et prix.',
@@ -771,7 +768,6 @@ const es: UI = {
         accent: 'en tiempo real',
         intro: 'Introduce los datos de tu viaje para ver las pólizas disponibles y comparar su cobertura médica, no solo el precio. La cotización y la contratación se hacen aquí mismo, a través de HelloSafe.'
     },
-    widgetCredit: 'Comparador de seguros de viaje ofrecido por',
     guides: {
         title: 'Guías de seguros de viaje',
         description: 'Guías prácticas sobre seguros de viaje: coberturas, cancelación, visado Schengen, Estados Unidos, pólizas anuales, tarjetas de crédito y precios.',
