@@ -1,5 +1,4 @@
 ---
-import { t } from '../i18n/ui';
 import type { Locale } from '../i18n/routes';
 
 /**
@@ -14,14 +13,10 @@ interface Props {
     defaults?: { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean };
 }
 const { locale, defaults = {} } = Astro.props;
-const ui = t(locale);
 const RESIDENCE: Record<Locale, string> = { en: 'GB', de: 'DE', fr: 'FR', es: 'ES' };
 ---
 
 <div id="quote-widget" class="card overflow-hidden bg-white p-2 sm:p-4" data-lang={locale} data-residence={RESIDENCE[locale]} data-purpose={defaults.purpose ?? ''} data-cancellation={defaults.cancellation ? '1' : ''}></div>
-<p class="mt-2 text-center text-[13px] leading-snug text-ink-soft">
-    {ui.widgetCredit} <a href="https://hellosafe.com/travel-insurance" class="underline" rel="noopener" target="_blank">HelloSafe</a>
-</p>
 
 <script>
     const REF = 'j7vbdj9a-78xexiei';

@@ -1,6 +1,6 @@
 ---
-// Voyelis logo (stacked version supplied by the brand, Nov. 2026): three-pillar mark above the "Voyelis" wordmark.
-// On dark backgrounds (inverted) it sits on a light plate so the navy pillars and wordmark stay visible.
+// Voyelis logo (horizontal wordmark supplied by the brand, 30 Nov. 2026): navy "Voyelis" with gold accents in the "o" and "e".
+// On dark backgrounds (inverted) it sits on a light plate so the navy wordmark stays visible.
 interface Props {
     inverted?: boolean;
     class?: string;
@@ -8,6 +8,6 @@ interface Props {
 const { inverted = false, class: className = '' } = Astro.props;
 ---
 
-<span class:list={['inline-flex items-center', inverted && 'rounded-2xl bg-paper px-4 py-3', className]}>
-    <img src="/brand/logo-stacked.png" alt="Voyelis" width="267" height="240" class={inverted ? 'h-20 w-auto' : 'h-[60px] w-auto'} decoding="async" />
+<span class:list={['inline-flex items-center', inverted && 'rounded-2xl bg-paper px-5 py-3', className]}>
+    <img src="/brand/logo-wordmark.png" alt="Voyelis" width="480" height="119" class={inverted ? 'h-9 w-auto' : 'h-8 w-auto sm:h-9'} decoding="async" />
 </span>
