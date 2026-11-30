@@ -10,7 +10,7 @@ import VisitTracker from '../components/VisitTracker.astro';
 import Analytics from '../components/Analytics.astro';
 import LangSuggest from '../components/LangSuggest.astro';
 import MobileCta from '../components/MobileCta.astro';
-import { SITE, OPERATOR, PARTNER } from '../site';
+import { SITE, OPERATOR, PARTNER, SOCIAL } from '../site';
 import { LOCALES, LOCALE_META, type Locale } from '../i18n/routes';
 import { t } from '../i18n/ui';
 import { absoluteUrl } from '../lib/seo';
@@ -44,6 +44,7 @@ const orgLd = {
     url: SITE.url,
     email: SITE.email,
     logo: `${SITE.url}/brand/logo.png`,
+    sameAs: SOCIAL.map((s) => s.href),
     slogan: ui.brand.slogan,
     description: ui.brand.tagline,
     knowsAbout: ['Travel insurance', 'Trip cancellation insurance', 'Schengen visa insurance', 'Medical repatriation', 'Travel assistance'],

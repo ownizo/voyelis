@@ -7,6 +7,13 @@ export const SITE = {
     email: 'info@voyelis.com'
 } as const;
 
+/** Official social profiles (footer icons and sameAs in the structured data). */
+export const SOCIAL = [
+    { network: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/voyelis/' },
+    { network: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/voyelis/' },
+    { network: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/voyelis' }
+] as const;
+
 /** Company that runs the platform (marketing and information only; it does not sell insurance). */
 export const OPERATOR = {
     legalName: 'Ownizo, Unipessoal Lda.',
