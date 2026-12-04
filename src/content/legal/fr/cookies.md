@@ -21,7 +21,7 @@ Si nous utilisons **Google Tag Manager** (Google Ireland Ltd.) pour gérer les b
 
 ## Compteur de visites sans cookies
 
-Pour savoir combien de personnes visitent le site et d’où elles viennent, chaque page vue transmet à notre système interne l’adresse de la page, la page ou le site de provenance (y compris les paramètres de campagne) et l’heure de la visite, puis, à la sortie, le temps passé sur la page. Le serveur ajoute le pays et le type d’appareil (ordinateur, mobile ou tablette). Nous ne conservons ni l’adresse IP ni l’identification du navigateur, et ce compteur n’enregistre rien sur votre appareil. Les robots des moteurs de recherche sont exclus.
+Pour savoir combien de personnes visitent le site et d’où elles viennent, chaque page vue transmet à notre système interne l’adresse de la page, la page ou le site de provenance (y compris les paramètres de campagne) et l’heure de la visite, puis, à la sortie, le temps passé sur la page. Le serveur ajoute le pays et le type d’appareil (ordinateur, mobile ou tablette). Nous ne conservons ni l’adresse IP ni l’identification du navigateur, et ce compteur n’enregistre rien sur votre appareil. Lorsque vous utilisez le comparateur, il transmet aussi si des prix ont été affichés, quelle offre a été choisie et si une souscription a été confirmée (type de voyage, assureur, prix et devise), jamais de données personnelles. Les robots des moteurs de recherche sont exclus.
 
 ## Contenus et sites tiers
 

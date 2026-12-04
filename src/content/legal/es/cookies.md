@@ -21,7 +21,7 @@ Si utilizamos **Google Tag Manager** (Google Ireland Ltd.) para gestionar etique
 
 ## Contador de visitas sin cookies
 
-Para saber cuántas personas visitan el sitio y de dónde llegan, cada página vista envía a nuestro sistema interno la dirección de la página, la página o el sitio de procedencia (incluidos los parámetros de campaña) y el momento de la visita y, al salir, el tiempo en la página. El servidor añade el país y el tipo de dispositivo (ordenador, móvil o tableta). No guardamos la dirección IP ni la identificación del navegador, y este contador no guarda nada en tu dispositivo. Se excluyen los robots de los buscadores.
+Para saber cuántas personas visitan el sitio y de dónde llegan, cada página vista envía a nuestro sistema interno la dirección de la página, la página o el sitio de procedencia (incluidos los parámetros de campaña) y el momento de la visita y, al salir, el tiempo en la página. El servidor añade el país y el tipo de dispositivo (ordenador, móvil o tableta). No guardamos la dirección IP ni la identificación del navegador, y este contador no guarda nada en tu dispositivo. Cuando usas el comparador, también envía si se mostraron precios, qué oferta se eligió y si se confirmó una contratación (tipo de viaje, aseguradora, precio y moneda), nunca datos personales. Se excluyen los robots de los buscadores.
 
 ## Contenidos y sitios de terceros
 

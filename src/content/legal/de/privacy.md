@@ -23,7 +23,7 @@ Wie jede Website erfasst unser Hosting-Anbieter technische Daten, die für Betri
 
 ### c) Besuchsstatistik
 
-Ein eigener, cookiefreier Zähler erfasst jede aufgerufene Seite: Seitenadresse, Herkunft des Besuchs (verweisende Website und Kampagnenparameter), Land, Gerätetyp und Verweildauer. IP-Adresse und Browserkennung werden nicht gespeichert. Wenn Sie die Kategorie „Statistik“ akzeptieren, wird zusätzlich eine zufällige Sitzungskennung verwendet, um die Seiten eines Besuchs zusammenzufassen. Diese Daten werden in der internen Datenbank der Ownizo-Gruppe in der Europäischen Union (Supabase, Irland) gespeichert und bis zu 25 Monate aufbewahrt.
+Ein eigener, cookiefreier Zähler erfasst jede aufgerufene Seite: Seitenadresse, Herkunft des Besuchs (verweisende Website und Kampagnenparameter), Land, Gerätetyp und Verweildauer. Er erfasst auch die Nutzung des Vergleichsrechners (angezeigte Preise, gewähltes Angebot, bestätigter Abschluss, mit Reiseart, Versicherer, Preis und Währung, aber ohne personenbezogene Daten). IP-Adresse und Browserkennung werden nicht gespeichert. Wenn Sie die Kategorie „Statistik“ akzeptieren, wird zusätzlich eine zufällige Sitzungskennung verwendet, um die Seiten eines Besuchs zusammenzufassen. Diese Daten werden in der internen Datenbank der Ownizo-Gruppe in der Europäischen Union (Supabase, Irland) gespeichert und bis zu 25 Monate aufbewahrt.
 
 ### d) Kontakt per E-Mail
 
