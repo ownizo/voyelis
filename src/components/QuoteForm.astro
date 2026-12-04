@@ -7,7 +7,8 @@ import { PARTNER } from '../site';
  * HelloSafe comparison widget (embedded iframe, loaded by https://atlas.hellosafe.com/widget.js).
  * Quotes and purchase happen inside the widget on the same page; Voyelis holds no API keys.
  * Residence follows ?residence=, then the visitor's country (/api/geo, Netlify geolocation), then the site language; ?purpose= (or the page's `compare.purpose`) opens the
- * matching HelloSafe trip type. Widget events (hellosafe:embed:event) are forwarded to Analytics via vyTrack.
+ * matching HelloSafe trip type. Widget events (hellosafe:embed:event) are forwarded to Analytics via vyTrack
+ * as hellosafe_<name> (dataLayer + GA4), and a confirmed sale also as the GA4 "purchase" event.
  */
 interface Props {
     locale: Locale;
@@ -45,7 +46,8 @@ const secure = fill(t(locale).cta.secure, { partner: PARTNER.name, orias: PARTNE
         'working-holiday': 'whv',
         humanitarian: 'humanitarian'
     };
-    const EVENTS: Record<string, string> = { quote_viewed: 'quote_results', offer_clicked: 'outbound_purchase_click', sale_confirmed: 'purchase_confirmed' };
+    type Payload = Record<string, unknown>;
+    const pick = (d: Payload, keys: string[]) => keys.map((k) => d[k]).find((v) => v !== undefined && v !== null && v !== '');
 
     const root = document.getElementById('quote-widget');
     if (root && !root.dataset.mounted) {
@@ -125,7 +127,23 @@ const secure = fill(t(locale).cta.secure, { partner: PARTNER.name, orias: PARTNE
             const msg = event.data;
             if (!msg || msg.type !== 'hellosafe:embed:event' || !msg.name) return;
             const track = (window as any).vyTrack as ((e: string, p?: Record<string, unknown>) => void) | undefined;
-            track?.(EVENTS[msg.name] ?? `hellosafe_${msg.name}`, { ...(msg.data ?? {}), purpose });
+            const data: Payload = msg.data ?? {};
+            // Same names as HelloSafe's own snippet: hellosafe_quote_viewed, hellosafe_offer_clicked, hellosafe_sale_confirmed.
+            track?.(`hellosafe_${msg.name}`, { ...data, purpose });
+            // A confirmed sale also goes out as GA4's standard "purchase" event (key event, revenue).
+            if (msg.name === 'sale_confirmed') {
+                const value = Number(pick(data, ['amount', 'value', 'price', 'total', 'premium']));
+                const currency = pick(data, ['currency', 'currencyCode', 'currency_code']);
+                const transactionId = pick(data, ['orderNumber', 'order_number', 'orderId', 'order_id', 'reference', 'saleId', 'sale_id', 'id']);
+                const insurer = pick(data, ['insurer', 'insurerName', 'insurer_name', 'provider']);
+                track?.('purchase', {
+                    ...(transactionId ? { transaction_id: String(transactionId) } : {}),
+                    ...(Number.isFinite(value) ? { value } : {}),
+                    ...(currency ? { currency: String(currency).toUpperCase() } : {}),
+                    items: [{ item_name: 'Travel insurance', ...(insurer ? { item_brand: String(insurer) } : {}), item_category: purpose || 'travel' }],
+                    purpose
+                });
+            }
         });
     }
 </script>

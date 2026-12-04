@@ -1,9 +1,10 @@
 ---
-// Conversion events → dataLayer (Google Tag Manager, if PUBLIC_GTM_ID is set).
+// Conversion events → dataLayer (Google Tag Manager) and straight to GA4 through gtag('event', ...),
+// so they reach Google Analytics without extra GTM tags.
 // Sent only after "Statistics" consent (vy-consent.analytics); without consent nothing is pushed.
 // Events carry language, page type, slug and category, never personal or medical data:
-//   article_view, article_to_comparator_click; quote_results, outbound_purchase_click and purchase_confirmed
-//   come from the HelloSafe widget (forwarded in QuoteForm.astro).
+//   article_view, article_to_comparator_click, widget_residence; hellosafe_quote_viewed, hellosafe_offer_clicked
+//   and hellosafe_sale_confirmed (plus the GA4 "purchase" event) come from the HelloSafe widget (QuoteForm.astro).
 // Confirmed purchases and commissions are NOT browser events: they come from the HelloSafe webhook
 // (src/pages/api/webhooks/hellosafe.ts) and are reported by /api/report.
 ---
@@ -27,6 +28,16 @@
         const w = window as any;
         w.dataLayer = w.dataLayer || [];
         w.dataLayer.push({ event, ...ctx, ...params });
+        if (typeof w.gtag === 'function') {
+            const { items, ...rest } = params;
+            const flat: Params = {};
+            for (const [k, v] of Object.entries({ ...ctx, ...rest })) {
+                if (v === null || v === undefined) continue;
+                flat[k] = typeof v === 'object' ? JSON.stringify(v) : v;
+            }
+            if (Array.isArray(items)) flat.items = items;
+            w.gtag('event', event, flat);
+        }
     }
     function vyTrack(event: string, params: Params = {}) {
         if (allowed()) push(event, params);
