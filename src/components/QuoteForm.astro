@@ -1,10 +1,12 @@
 ---
 import type { Locale } from '../i18n/routes';
+import { t, fill } from '../i18n/ui';
+import { PARTNER } from '../site';
 
 /**
  * HelloSafe comparison widget (embedded iframe, loaded by https://atlas.hellosafe.com/widget.js).
  * Quotes and purchase happen inside the widget on the same page; Voyelis holds no API keys.
- * Residence follows ?residence= or the site language; ?purpose= (or the page's `compare.purpose`) opens the
+ * Residence follows ?residence=, then the visitor's country (/api/geo, Netlify geolocation), then the site language; ?purpose= (or the page's `compare.purpose`) opens the
  * matching HelloSafe trip type. Widget events (hellosafe:embed:event) are forwarded to Analytics via vyTrack.
  */
 interface Props {
@@ -14,9 +16,21 @@ interface Props {
 }
 const { locale, defaults = {} } = Astro.props;
 const RESIDENCE: Record<Locale, string> = { en: 'GB', de: 'DE', fr: 'FR', es: 'ES' };
+const secure = fill(t(locale).cta.secure, { partner: PARTNER.name, orias: PARTNER.orias });
 ---
 
-<div id="quote-widget" class="card overflow-hidden bg-white p-2 sm:p-4" data-lang={locale} data-residence={RESIDENCE[locale]} data-purpose={defaults.purpose ?? ''} data-cancellation={defaults.cancellation ? '1' : ''}></div>
+<p class="mb-3 flex items-start gap-2 text-sm font-semibold text-ink sm:items-center">
+    <svg class="mt-0.5 shrink-0 text-lagoon sm:mt-0" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="4" y="10" width="16" height="11" rx="2.5" stroke="currentColor" stroke-width="2.2"></rect>
+        <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+    </svg>
+    <span>{secure}</span>
+</p>
+<div id="quote-widget" class="card relative min-h-[420px] overflow-hidden bg-white p-1.5 sm:p-4" data-lang={locale} data-residence={RESIDENCE[locale]} data-purpose={defaults.purpose ?? ''} data-cancellation={defaults.cancellation ? '1' : ''}>
+    <div data-loader class="pointer-events-none absolute inset-x-0 top-24 flex justify-center" aria-hidden="true">
+        <span class="h-8 w-8 animate-spin rounded-full border-[3px] border-lagoon/20 border-t-lagoon"></span>
+    </div>
+</div>
 
 <script>
     const REF = 'j7vbdj9a-78xexiei';
@@ -37,22 +51,77 @@ const RESIDENCE: Record<Locale, string> = { en: 'GB', de: 'DE', fr: 'FR', es: 'E
     if (root && !root.dataset.mounted) {
         root.dataset.mounted = '1';
         const params = new URLSearchParams(location.search);
-        const residence = (params.get('residence') ?? '').toUpperCase();
+        const residenceParam = (params.get('residence') ?? '').toUpperCase();
         const purpose = params.get('purpose') || (params.get('cancellation') === '1' ? 'cancellation' : '') || root.dataset.purpose || (root.dataset.cancellation ? 'cancellation' : '');
-        const s = document.createElement('script');
-        s.src = 'https://atlas.hellosafe.com/widget.js';
-        s.async = true;
-        s.dataset.ref = REF;
-        s.dataset.lang = root.dataset.lang!;
-        s.dataset.residence = /^[A-Z]{2}$/.test(residence) ? residence : root.dataset.residence!;
-        if (INTENT[purpose]) s.dataset.intent = INTENT[purpose];
-        s.dataset.bg = 'transparent';
-        s.dataset.contact = 'off';
-        s.dataset.height = '1100';
-        root.appendChild(s);
+        const isCode = (c: unknown): c is string => typeof c === 'string' && /^[A-Z]{2}$/.test(c);
+
+        // Country of residence: ?residence= → visitor's country (cached per session) → site language.
+        let source = 'language';
+        async function detectResidence(): Promise<string> {
+            if (isCode(residenceParam)) {
+                source = 'param';
+                return residenceParam;
+            }
+            try {
+                const cached = sessionStorage.getItem('vy-geo');
+                if (cached !== null) {
+                    if (isCode(cached)) source = 'geo';
+                    return isCode(cached) ? cached : root!.dataset.residence!;
+                }
+            } catch {
+                /* storage unavailable */
+            }
+            try {
+                const ctrl = new AbortController();
+                const timer = setTimeout(() => ctrl.abort(), 1500);
+                const res = await fetch('/api/geo', { signal: ctrl.signal, cache: 'no-store' });
+                clearTimeout(timer);
+                const country = res.ok ? (await res.json())?.country : null;
+                try {
+                    sessionStorage.setItem('vy-geo', isCode(country) ? country : '');
+                } catch {
+                    /* storage unavailable */
+                }
+                if (isCode(country)) {
+                    source = 'geo';
+                    return country;
+                }
+            } catch {
+                /* timeout or offline: fall back to the site language */
+            }
+            return root!.dataset.residence!;
+        }
+
+        const loader = root.querySelector('[data-loader]');
+        const hideLoader = () => loader?.remove();
+        setTimeout(hideLoader, 10000);
+        // Hide the spinner once the HelloSafe iframe has loaded.
+        new MutationObserver((_, obs) => {
+            const frame = root.querySelector('iframe');
+            if (!frame) return;
+            obs.disconnect();
+            frame.addEventListener('load', hideLoader, { once: true });
+        }).observe(root, { childList: true, subtree: true });
+
+        detectResidence().then((residence) => {
+            const s = document.createElement('script');
+            s.src = 'https://atlas.hellosafe.com/widget.js';
+            s.async = true;
+            s.dataset.ref = REF;
+            s.dataset.lang = root.dataset.lang!;
+            s.dataset.residence = residence;
+            if (INTENT[purpose]) s.dataset.intent = INTENT[purpose];
+            s.dataset.bg = 'transparent';
+            s.dataset.contact = 'off';
+            s.dataset.height = window.matchMedia('(max-width: 639px)').matches ? '900' : '1100';
+            root.appendChild(s);
+            const track = (window as any).vyTrack as ((e: string, p?: Record<string, unknown>) => void) | undefined;
+            track?.('widget_residence', { residence, source });
+        });
 
         window.addEventListener('message', (event) => {
             if (event.origin !== 'https://hellosafe.com') return;
+            hideLoader();
             const msg = event.data;
             if (!msg || msg.type !== 'hellosafe:embed:event' || !msg.name) return;
             const track = (window as any).vyTrack as ((e: string, p?: Record<string, unknown>) => void) | undefined;
