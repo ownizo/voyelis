@@ -1,6 +1,6 @@
 ---
-// Bottom bar on phones with the main call to action. Hidden while a quote form is on screen
-// and on the compare page itself. Respects the iPhone home-indicator area.
+// Bottom bar on phones with the main call to action. Hidden while the HelloSafe comparator is on screen,
+// once the visitor has used it, and on the compare page itself. Respects the iPhone home-indicator area.
 import { t } from '../i18n/ui';
 import { pagePath, type Locale } from '../i18n/routes';
 
@@ -16,20 +16,31 @@ const { locale } = Astro.props;
 
 <script>
     const bar = document.getElementById('mobile-cta');
-    const form = document.getElementById('quote-form');
-    const results = ['quote-offers', 'quote-received'].map((id) => document.getElementById(id)).filter(Boolean) as HTMLElement[];
+    // The HelloSafe comparator (QuoteForm.astro). While it is on screen, or once the visitor has used it,
+    // the bar stays hidden: it would cover the widget's own buttons and, if tapped, reload the comparator empty.
+    const form = document.getElementById('quote-widget');
     const cookie = document.getElementById('cookie-banner');
-    if (bar && !(form && location.pathname.match(/^\/(compare|de\/vergleich|fr\/comparer|es\/comparar)$/))) {
+    if (bar && !(form && location.pathname.match(/^\/(compare|de\/vergleich|fr\/comparer|es\/comparar)\/?$/))) {
         let formVisible = false;
+        let usedWidget = false;
         let scrolled = false;
         const update = () => {
-            const quoting = results.some((r) => !r.classList.contains('hidden'));
             const cookieOpen = cookie && !cookie.classList.contains('hidden');
-            const on = scrolled && !formVisible && !quoting && !cookieOpen;
+            const on = scrolled && !formVisible && !usedWidget && !cookieOpen;
             bar.classList.toggle('translate-y-full', !on);
             document.body.classList.toggle('has-mobile-cta', on);
         };
-        if (form) new IntersectionObserver(([e]) => ((formVisible = e.isIntersecting), update())).observe(form);
+        if (form) {
+            new IntersectionObserver(([e]) => ((formVisible = e.isIntersecting), update())).observe(form);
+            // Any message from the widget means the visitor is using it: keep the bar away for the rest of the visit.
+            addEventListener('message', (e) => {
+                if (e.origin === 'https://hellosafe.com' && e.data?.type === 'hellosafe:embed:event') ((usedWidget = true), update());
+            });
+            // Focus moving into the widget's iframe (a tap inside it) also counts as using it.
+            addEventListener('blur', () => {
+                if (document.activeElement?.tagName === 'IFRAME' && form.contains(document.activeElement)) ((usedWidget = true), update());
+            });
+        }
         addEventListener('scroll', () => ((scrolled = scrollY > 320), update()), { passive: true });
         addEventListener('vy:consent', update);
         update();
