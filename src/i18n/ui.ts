@@ -66,7 +66,7 @@ const en = {
         guidesAll: 'All guides',
         faqTitle: 'Frequently asked questions',
         faqs: [
-            ['Does Voyelis sell insurance?', 'No. Voyelis is a digital marketing and comparison platform. The policies are sold by HelloSafe (HELLO SAFE SAS), an insurance broker registered in France with ORIAS no. 21008038. The purchase, payment and customer service take place on the HelloSafe platform.'],
+            ['Who sells the policies I compare on Voyelis?', 'HelloSafe (HELLO SAFE SAS), a regulated insurance broker registered in France with ORIAS no. 21008038. You compare for free on Voyelis, then buy securely online with HelloSafe, which also handles payment and customer service. Voyelis is the digital marketing and comparison platform that brings the offers together.'],
             ['Is the comparison free?', 'Yes. Comparing is free and we do not ask for your name, email or phone number. The price you see is the price you pay on HelloSafe.'],
             ['How are the offers ordered?', 'The comparison is provided by HelloSafe. Offers are listed by price by default and you can sort them by cover at any time. Voyelis does not influence the order.'],
             ['Can I buy insurance if I have already left?', 'Some insurers accept travellers who are already abroad, usually with a waiting period. Enter your real dates and the comparison will only show offers that accept them.'],
@@ -77,6 +77,7 @@ const en = {
         title: 'Compare before you go',
         text: 'Tell us where you are going, when and with whom, and compare the cover available for your trip.',
         button: 'Compare insurance',
+        secure: 'Compare for free here. Buy securely online with {partner}, a regulated insurance broker (ORIAS no. {orias}).',
         asideTitle: 'Travelling soon?',
         asideText: 'See the policies available for your trip and compare their medical cover.'
     },
@@ -112,7 +113,7 @@ const en = {
         accent: 'with judgement',
         intro: 'Voyelis was born from a simple conviction: a travel policy is only worth the assistance you get on the day you need it. That is why we put protection before price.',
         p1: 'Voyelis is a <strong>digital marketing and information platform</strong> for travel insurance, run by {operator}, part of the Ownizo group. We publish practical guides and let you compare the cover and prices of several insurers on a single page, in English, German, French and Spanish.',
-        p2: '<strong>We do not sell insurance.</strong> The policies shown are sold by {partnerLegal} ("{partner}"), an insurance broker registered in France with ORIAS no. {orias}. When you choose an offer, the purchase, payment and customer service take place on the {partner} platform, and your contract is with the insurer named in the offer.',
+        p2: '<strong>Compare for free here, buy securely with a regulated broker.</strong> The policies shown are sold by {partnerLegal} ("{partner}"), an insurance broker registered in France with ORIAS no. {orias}. When you choose an offer, the purchase, payment and customer service take place on the {partner} platform, and your contract is with the insurer named in the offer.',
         p3: 'We are paid by {partner} for each policy purchased through the site. This never changes the order: the comparison is provided by HelloSafe, and you can sort offers by price or by cover.',
         cards: [
             ['Independent information', 'Guides on cover, destinations and cancellation, written to help you compare.'],
@@ -170,7 +171,7 @@ const en = {
         sources: 'Sources and further reading',
         sourcesNote: 'Rules and prices change: always check the official source and the policy documents (IPID and conditions) before you travel.',
         disclosureTitle: 'How Voyelis is paid',
-        disclosureText: 'Voyelis does not sell insurance. Offers come in real time from HelloSafe, which sells the policies and pays us a commission for each policy bought through the site. The comparison shows the offers HelloSafe makes available for your trip, not every policy on the market. You can sort offers by price or by cover; Voyelis does not influence the order.',
+        disclosureText: 'You compare for free on Voyelis and buy securely with HelloSafe, the regulated broker that sells the policies. Offers come in real time from HelloSafe, which pays us a commission for each policy bought through the site. The comparison shows the offers HelloSafe makes available for your trip, not every policy on the market. You can sort offers by price or by cover; Voyelis does not influence the order.',
         disclosureLink: 'About Voyelis'
     },
     insurance: {
@@ -294,7 +295,7 @@ const de: UI = {
         guidesAll: 'Alle Ratgeber',
         faqTitle: 'Häufige Fragen',
         faqs: [
-            ['Verkauft Voyelis Versicherungen?', 'Nein. Voyelis ist eine digitale Marketing- und Vergleichsplattform. Die Policen verkauft HelloSafe (HELLO SAFE SAS), ein in Frankreich bei ORIAS unter Nr. 21008038 registrierter Versicherungsmakler. Abschluss, Zahlung und Kundenservice erfolgen auf der Plattform von HelloSafe.'],
+            ['Wer verkauft die Policen, die ich bei Voyelis vergleiche?', 'HelloSafe (HELLO SAFE SAS), ein zugelassener, in Frankreich bei ORIAS unter Nr. 21008038 registrierter Versicherungsmakler. Sie vergleichen kostenlos bei Voyelis und schließen dann sicher online bei HelloSafe ab, das auch Zahlung und Kundenservice übernimmt. Voyelis ist die digitale Marketing- und Vergleichsplattform, die die Angebote zusammenführt.'],
             ['Ist der Vergleich kostenlos?', 'Ja. Der Vergleich ist kostenlos, und wir fragen weder nach Name noch nach E-Mail oder Telefonnummer. Der angezeigte Preis ist der Preis, den Sie bei HelloSafe zahlen.'],
             ['Wie werden die Angebote sortiert?', 'Der Vergleich wird von HelloSafe bereitgestellt. Standardmäßig sind die Angebote nach Preis geordnet; Sie können sie jederzeit nach Leistung sortieren. Voyelis hat keinen Einfluss auf die Reihenfolge.'],
             ['Kann ich mich auch noch versichern, wenn ich schon unterwegs bin?', 'Einige Versicherer akzeptieren Reisende, die bereits im Ausland sind, meist mit einer Wartezeit. Geben Sie Ihre tatsächlichen Daten ein; der Vergleich zeigt nur passende Angebote.'],
@@ -305,6 +306,7 @@ const de: UI = {
         title: 'Vergleichen, bevor es losgeht',
         text: 'Sagen Sie uns, wohin, wann und mit wem Sie reisen, und vergleichen Sie die verfügbaren Leistungen für Ihre Reise.',
         button: 'Jetzt vergleichen',
+        secure: 'Hier kostenlos vergleichen. Sicher online abschließen bei {partner}, einem zugelassenen Versicherungsmakler (ORIAS Nr. {orias}).',
         asideTitle: 'Bald unterwegs?',
         asideText: 'Sehen Sie die verfügbaren Policen für Ihre Reise und vergleichen Sie den Krankenschutz.'
     },
@@ -340,7 +342,7 @@ const de: UI = {
         accent: 'mit Urteilsvermögen',
         intro: 'Voyelis entstand aus einer einfachen Überzeugung: Eine Reiseversicherung ist nur so viel wert wie die Hilfe an dem Tag, an dem Sie sie brauchen. Darum stellen wir Schutz vor Preis.',
         p1: 'Voyelis ist eine <strong>digitale Marketing- und Informationsplattform</strong> für Reiseversicherungen, betrieben von {operator}, Teil der Ownizo-Gruppe. Wir veröffentlichen praktische Ratgeber und ermöglichen den Vergleich von Leistungen und Preisen mehrerer Versicherer auf einer Seite – auf Englisch, Deutsch, Französisch und Spanisch.',
-        p2: '<strong>Wir verkaufen keine Versicherungen.</strong> Die gezeigten Policen verkauft {partnerLegal} („{partner}“), ein in Frankreich bei ORIAS unter Nr. {orias} registrierter Versicherungsmakler. Wenn Sie ein Angebot wählen, erfolgen Abschluss, Zahlung und Kundenservice auf der Plattform von {partner}; Ihr Vertrag besteht mit dem im Angebot genannten Versicherer.',
+        p2: '<strong>Hier kostenlos vergleichen, sicher bei einem zugelassenen Makler abschließen.</strong> Die gezeigten Policen verkauft {partnerLegal} („{partner}“), ein in Frankreich bei ORIAS unter Nr. {orias} registrierter Versicherungsmakler. Wenn Sie ein Angebot wählen, erfolgen Abschluss, Zahlung und Kundenservice auf der Plattform von {partner}; Ihr Vertrag besteht mit dem im Angebot genannten Versicherer.',
         p3: 'Wir erhalten von {partner} eine Vergütung für jede über die Website abgeschlossene Police. Das ändert die Reihenfolge nie: Der Vergleich wird von HelloSafe bereitgestellt, und Sie können nach Preis oder nach Leistung sortieren.',
         cards: [
             ['Unabhängige Information', 'Ratgeber zu Leistungen, Reisezielen und Reiserücktritt – geschrieben, um beim Vergleich zu helfen.'],
@@ -398,7 +400,7 @@ const de: UI = {
         sources: 'Quellen und weiterführende Informationen',
         sourcesNote: 'Regeln und Preise ändern sich: Prüfen Sie vor der Reise immer die offizielle Quelle und die Vertragsunterlagen (IPID und Bedingungen).',
         disclosureTitle: 'Wie Voyelis bezahlt wird',
-        disclosureText: 'Voyelis verkauft keine Versicherungen. Die Angebote kommen in Echtzeit von HelloSafe, das die Policen verkauft und uns für jede über die Website abgeschlossene Police eine Provision zahlt. Der Vergleich zeigt die Angebote, die HelloSafe für Ihre Reise bereitstellt, nicht den gesamten Markt. Sie können nach Preis oder nach Leistung sortieren; Voyelis hat keinen Einfluss auf die Reihenfolge.',
+        disclosureText: 'Sie vergleichen kostenlos bei Voyelis und schließen sicher bei HelloSafe ab, dem zugelassenen Makler, der die Policen verkauft. Die Angebote kommen in Echtzeit von HelloSafe, das uns für jede über die Website abgeschlossene Police eine Provision zahlt. Der Vergleich zeigt die Angebote, die HelloSafe für Ihre Reise bereitstellt, nicht den gesamten Markt. Sie können nach Preis oder nach Leistung sortieren; Voyelis hat keinen Einfluss auf die Reihenfolge.',
         disclosureLink: 'Über Voyelis'
     },
     insurance: {
@@ -520,7 +522,7 @@ const fr: UI = {
         guidesAll: 'Tous les guides',
         faqTitle: 'Questions fréquentes',
         faqs: [
-            ['Voyelis vend-il des assurances ?', 'Non. Voyelis est une plateforme de marketing digital et de comparaison. Les contrats sont vendus par HelloSafe (HELLO SAFE SAS), courtier en assurance immatriculé à l’ORIAS sous le n° 21008038. La souscription, le paiement et le service client ont lieu sur la plateforme HelloSafe.'],
+            ['Qui vend les contrats que je compare sur Voyelis ?', 'HelloSafe (HELLO SAFE SAS), courtier en assurance immatriculé à l’ORIAS sous le n° 21008038. Vous comparez gratuitement sur Voyelis, puis vous souscrivez en ligne en toute sécurité avec HelloSafe, qui gère aussi le paiement et le service client. Voyelis est la plateforme de marketing digital et de comparaison qui réunit les offres.'],
             ['La comparaison est-elle gratuite ?', 'Oui. Comparer est gratuit et nous ne demandons ni nom, ni e-mail, ni téléphone. Le prix affiché est celui que vous payez chez HelloSafe.'],
             ['Comment les offres sont-elles classées ?', 'Le comparateur est fourni par HelloSafe. Par défaut, les offres sont affichées par prix et vous pouvez les trier par garanties à tout moment. Voyelis n’influence pas l’ordre.'],
             ['Puis-je m’assurer si je suis déjà parti ?', 'Certains assureurs acceptent les voyageurs déjà à l’étranger, généralement avec un délai de carence. Indiquez vos dates réelles : la comparaison n’affichera que les offres compatibles.'],
@@ -531,6 +533,7 @@ const fr: UI = {
         title: 'Comparez avant de partir',
         text: 'Indiquez où, quand et avec qui vous partez, et comparez les garanties disponibles pour votre voyage.',
         button: 'Comparer les assurances',
+        secure: 'Comparez gratuitement ici. Souscription en ligne sécurisée avec {partner}, courtier en assurance immatriculé à l’ORIAS (n° {orias}).',
         asideTitle: 'Vous partez bientôt ?',
         asideText: 'Découvrez les contrats disponibles pour votre voyage et comparez leur couverture médicale.'
     },
@@ -566,7 +569,7 @@ const fr: UI = {
         accent: 'avec discernement',
         intro: 'Voyelis est né d’une conviction simple : une assurance voyage ne vaut que l’assistance reçue le jour où l’on en a besoin. C’est pourquoi nous plaçons la protection avant le prix.',
         p1: 'Voyelis est une <strong>plateforme de marketing digital et d’information</strong> sur l’assurance voyage, exploitée par {operator}, société du groupe Ownizo. Nous publions des guides pratiques et permettons de comparer sur une seule page les garanties et les prix de plusieurs assureurs, en anglais, allemand, français et espagnol.',
-        p2: '<strong>Nous ne vendons pas d’assurance.</strong> Les contrats présentés sont commercialisés par {partnerLegal} (« {partner} »), courtier en assurance immatriculé à l’ORIAS sous le n° {orias}. Lorsque vous choisissez une offre, la souscription, le paiement et le service client ont lieu sur la plateforme {partner}, et votre contrat est conclu avec l’assureur indiqué dans l’offre.',
+        p2: '<strong>Comparez gratuitement ici, souscrivez en toute sécurité auprès d’un courtier immatriculé.</strong> Les contrats présentés sont commercialisés par {partnerLegal} (« {partner} »), courtier en assurance immatriculé à l’ORIAS sous le n° {orias}. Lorsque vous choisissez une offre, la souscription, le paiement et le service client ont lieu sur la plateforme {partner}, et votre contrat est conclu avec l’assureur indiqué dans l’offre.',
         p3: 'Nous sommes rémunérés par {partner} pour chaque contrat souscrit via le site. Cela ne modifie jamais l’ordre : le comparateur est fourni par HelloSafe, et vous pouvez trier les offres par prix ou par garanties.',
         cards: [
             ['Information indépendante', 'Des guides sur les garanties, les destinations et l’annulation, écrits pour vous aider à comparer.'],
@@ -624,7 +627,7 @@ const fr: UI = {
         sources: 'Sources et pour aller plus loin',
         sourcesNote: 'Les règles et les prix évoluent : vérifiez toujours la source officielle et les documents du contrat (IPID et conditions) avant de partir.',
         disclosureTitle: 'Comment Voyelis est rémunéré',
-        disclosureText: 'Voyelis ne vend pas d’assurance. Les offres proviennent en temps réel de HelloSafe, qui vend les contrats et nous verse une commission pour chaque contrat souscrit via le site. Le comparateur affiche les offres que HelloSafe propose pour votre voyage, pas l’ensemble du marché. Vous pouvez trier les offres par prix ou par garanties ; Voyelis n’influence pas l’ordre.',
+        disclosureText: 'Vous comparez gratuitement sur Voyelis et souscrivez en toute sécurité avec HelloSafe, le courtier immatriculé qui vend les contrats. Les offres proviennent en temps réel de HelloSafe, qui nous verse une commission pour chaque contrat souscrit via le site. Le comparateur affiche les offres que HelloSafe propose pour votre voyage, pas l’ensemble du marché. Vous pouvez trier les offres par prix ou par garanties ; Voyelis n’influence pas l’ordre.',
         disclosureLink: 'À propos de Voyelis'
     },
     insurance: {
@@ -746,7 +749,7 @@ const es: UI = {
         guidesAll: 'Todas las guías',
         faqTitle: 'Preguntas frecuentes',
         faqs: [
-            ['¿Voyelis vende seguros?', 'No. Voyelis es una plataforma de marketing digital y comparación. Las pólizas las vende HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038. La contratación, el pago y la atención al cliente se realizan en la plataforma de HelloSafe.'],
+            ['¿Quién vende las pólizas que comparo en Voyelis?', 'HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038. Comparas gratis en Voyelis y contratas online de forma segura con HelloSafe, que también gestiona el pago y la atención al cliente. Voyelis es la plataforma de marketing digital y comparación que reúne las ofertas.'],
             ['¿La comparación es gratuita?', 'Sí. Comparar es gratis y no pedimos nombre, email ni teléfono. El precio que ves es el que pagas en HelloSafe.'],
             ['¿Cómo se ordenan las ofertas?', 'El comparador lo ofrece HelloSafe. Por defecto, las ofertas se muestran por precio y puedes ordenarlas por coberturas cuando quieras. Voyelis no influye en el orden.'],
             ['¿Puedo contratar si ya estoy de viaje?', 'Algunas aseguradoras aceptan viajeros que ya están en el extranjero, normalmente con un periodo de carencia. Indica tus fechas reales y la comparación solo mostrará las ofertas que las admiten.'],
@@ -757,6 +760,7 @@ const es: UI = {
         title: 'Compara antes de salir',
         text: 'Dinos a dónde, cuándo y con quién viajas, y compara las coberturas disponibles para tu viaje.',
         button: 'Comparar seguros',
+        secure: 'Compara gratis aquí. Contratación online segura con {partner}, corredor de seguros registrado (ORIAS n.º {orias}).',
         asideTitle: '¿Viajas pronto?',
         asideText: 'Consulta las pólizas disponibles para tu viaje y compara su cobertura médica.'
     },
@@ -792,7 +796,7 @@ const es: UI = {
         accent: 'con criterio',
         intro: 'Voyelis nació de una convicción sencilla: un seguro de viaje solo vale la asistencia que recibes el día que la necesitas. Por eso ponemos la protección por delante del precio.',
         p1: 'Voyelis es una <strong>plataforma de marketing digital e información</strong> sobre seguros de viaje, gestionada por {operator}, empresa del grupo Ownizo. Publicamos guías prácticas y permitimos comparar en una sola página las coberturas y los precios de varias aseguradoras, en inglés, alemán, francés y español.',
-        p2: '<strong>No vendemos seguros.</strong> Las pólizas que se muestran las comercializa {partnerLegal} («{partner}»), corredor de seguros inscrito en Francia en el ORIAS con el n.º {orias}. Cuando eliges una oferta, la contratación, el pago y la atención al cliente se realizan en la plataforma de {partner}, y tu contrato es con la aseguradora indicada en la oferta.',
+        p2: '<strong>Compara gratis aquí y contrata de forma segura con un corredor registrado.</strong> Las pólizas que se muestran las comercializa {partnerLegal} («{partner}»), corredor de seguros inscrito en Francia en el ORIAS con el n.º {orias}. Cuando eliges una oferta, la contratación, el pago y la atención al cliente se realizan en la plataforma de {partner}, y tu contrato es con la aseguradora indicada en la oferta.',
         p3: 'Recibimos de {partner} una remuneración por cada póliza contratada a través del sitio. Eso nunca cambia el orden: el comparador lo ofrece HelloSafe, y puedes ordenar las ofertas por precio o por coberturas.',
         cards: [
             ['Información independiente', 'Guías sobre coberturas, destinos y cancelación, escritas para ayudarte a comparar.'],
@@ -850,7 +854,7 @@ const es: UI = {
         sources: 'Fuentes y más información',
         sourcesNote: 'Las normas y los precios cambian: comprueba siempre la fuente oficial y los documentos de la póliza (IPID y condiciones) antes de viajar.',
         disclosureTitle: 'Cómo se remunera Voyelis',
-        disclosureText: 'Voyelis no vende seguros. Las ofertas llegan en tiempo real de HelloSafe, que vende las pólizas y nos paga una comisión por cada póliza contratada a través del sitio. El comparador muestra las ofertas que HelloSafe pone a disposición para tu viaje, no todo el mercado. Puedes ordenarlas por precio o por coberturas; Voyelis no influye en el orden.',
+        disclosureText: 'Comparas gratis en Voyelis y contratas de forma segura con HelloSafe, el corredor registrado que vende las pólizas. Las ofertas llegan en tiempo real de HelloSafe, que nos paga una comisión por cada póliza contratada a través del sitio. El comparador muestra las ofertas que HelloSafe pone a disposición para tu viaje, no todo el mercado. Puedes ordenarlas por precio o por coberturas; Voyelis no influye en el orden.',
         disclosureLink: 'Quiénes somos'
     },
     insurance: {
