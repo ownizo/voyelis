@@ -2,7 +2,7 @@
 
 ## Browser events (Google Tag Manager)
 
-`src/components/Analytics.astro` pushes events to `dataLayer` **only after the visitor accepts "Statistics"** in the cookie banner (events raised before consent are queued and discarded if consent is refused). GTM loads only if `PUBLIC_GTM_ID` is set in Netlify.
+`src/components/Analytics.astro` pushes events to `dataLayer` **only after the visitor accepts "Statistics"** in the cookie banner (events raised before consent are queued and discarded if consent is refused). GTM container `GTM-PFMNNKHM` loads on every page (override with `PUBLIC_GTM_ID` in Netlify), always under Google Consent Mode v2 (denied by default).
 
 | Event | Where | Parameters |
 | --- | --- | --- |
