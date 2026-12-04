@@ -1,6 +1,7 @@
 ---
 // Cookie-free visit counter → Ownizo CRM (admin.adlerrochefort.com/api/site-track, table site_visits).
 // Sends the page, the source (referrer/UTM) and the time; the server adds country and device type.
+// Also sends the HelloSafe comparator events (quote_viewed, offer_clicked, sale_confirmed) for the CRM funnel.
 // No IP or user agent stored. Session id (sessionStorage) only with "Statistics" consent.
 // To exclude your own visits: open voyelis.com/?no-count=1 once on each device.
 ---
@@ -58,5 +59,16 @@
         };
         document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && end());
         window.addEventListener('pagehide', end);
+
+        // HelloSafe comparator events (prices shown, offer clicked, sale confirmed) → CRM funnel, linked to this
+        // page view. The widget sends no personal data; the CRM drops any personal-looking field anyway.
+        window.addEventListener('message', (e) => {
+            if (e.origin !== 'https://hellosafe.com') return;
+            const msg = e.data;
+            if (!msg || msg.type !== 'hellosafe:embed:event' || !['quote_viewed', 'offer_clicked', 'sale_confirmed'].includes(msg.name)) return;
+            const widget = document.getElementById('quote-widget');
+            const tripType = new URLSearchParams(location.search).get('purpose') || widget?.dataset.purpose || '';
+            send({ action: 'widget-event', event: msg.name, visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType, data: msg.data ?? {} }, msg.name === 'sale_confirmed');
+        });
     }
 </script>

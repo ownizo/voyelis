@@ -23,7 +23,7 @@ Comme tout site, notre hébergeur enregistre des données techniques nécessaire
 
 ### c) Statistiques de visite
 
-Un compteur interne, sans cookies, enregistre chaque page vue : adresse de la page, provenance de la visite (site référent et paramètres de campagne), pays, type d’appareil et durée sur la page. Il ne conserve ni l’adresse IP ni l’identification du navigateur. Si vous acceptez la catégorie « Statistiques », un identifiant de session aléatoire est également utilisé pour regrouper les pages d’une même visite. Ces données sont stockées dans la base interne du groupe Ownizo, hébergée dans l’Union européenne (Supabase, Irlande), et conservées 25 mois au maximum.
+Un compteur interne, sans cookies, enregistre chaque page vue : adresse de la page, provenance de la visite (site référent et paramètres de campagne), pays, type d’appareil et durée sur la page. Il enregistre aussi l’utilisation du comparateur (prix affichés, offre choisie, souscription confirmée, avec le type de voyage, l’assureur, le prix et la devise, sans aucune donnée personnelle). Il ne conserve ni l’adresse IP ni l’identification du navigateur. Si vous acceptez la catégorie « Statistiques », un identifiant de session aléatoire est également utilisé pour regrouper les pages d’une même visite. Ces données sont stockées dans la base interne du groupe Ownizo, hébergée dans l’Union européenne (Supabase, Irlande), et conservées 25 mois au maximum.
 
 ### d) Contacts par e-mail
 

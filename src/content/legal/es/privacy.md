@@ -23,7 +23,7 @@ Como cualquier sitio web, nuestro proveedor de alojamiento registra datos técni
 
 ### c) Estadísticas de visitas
 
-Un contador propio, sin cookies, registra cada página vista: dirección de la página, origen de la visita (sitio de procedencia y parámetros de campaña), país, tipo de dispositivo y tiempo en la página. No guarda la dirección IP ni la identificación del navegador. Si aceptas la categoría «Estadísticas», se usa además un identificador de sesión aleatorio para agrupar las páginas de una misma visita. Estos datos se guardan en la base de datos interna del grupo Ownizo, alojada en la Unión Europea (Supabase, Irlanda), y se conservan hasta 25 meses.
+Un contador propio, sin cookies, registra cada página vista: dirección de la página, origen de la visita (sitio de procedencia y parámetros de campaña), país, tipo de dispositivo y tiempo en la página. También registra el uso del comparador (precios mostrados, oferta elegida, contratación confirmada, con el tipo de viaje, la aseguradora, el precio y la moneda, sin ningún dato personal). No guarda la dirección IP ni la identificación del navegador. Si aceptas la categoría «Estadísticas», se usa además un identificador de sesión aleatorio para agrupar las páginas de una misma visita. Estos datos se guardan en la base de datos interna del grupo Ownizo, alojada en la Unión Europea (Supabase, Irlanda), y se conservan hasta 25 meses.
 
 ### d) Contactos por email
 

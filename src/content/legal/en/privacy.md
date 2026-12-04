@@ -23,7 +23,7 @@ Like any website, our hosting provider records technical data needed for operati
 
 ### c) Visit statistics
 
-Our own cookie-free counter records each page viewed: page address, source of the visit (referring site and campaign parameters), country, device type and time on page. It does not store your IP address or browser identification. If you accept the "Statistics" category, a random session identifier is also used to group the pages of one visit. This data is stored in the internal database of the Ownizo group, hosted in the European Union (Supabase, Ireland), and kept for up to 25 months.
+Our own cookie-free counter records each page viewed: page address, source of the visit (referring site and campaign parameters), country, device type and time on page. It also records the use of the comparator (prices shown, offer chosen, purchase confirmed, with the trip type, insurer, price and currency, but no personal data). It does not store your IP address or browser identification. If you accept the "Statistics" category, a random session identifier is also used to group the pages of one visit. This data is stored in the internal database of the Ownizo group, hosted in the European Union (Supabase, Ireland), and kept for up to 25 months.
 
 ### d) Email contact
 

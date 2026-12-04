@@ -21,7 +21,7 @@ If we use **Google Tag Manager** (Google Ireland Ltd.) to manage measurement tag
 
 ## Cookie-free visit counter
 
-To know how many people visit the site and where they come from, each page viewed sends our internal system the page address, the referring page or site (including campaign parameters) and the time of the visit, and, when you leave, the time spent on the page. The server adds the country and the device type (computer, phone or tablet). We do not store your IP address or browser identification, and this counter stores nothing on your device. Search engine robots are excluded.
+To know how many people visit the site and where they come from, each page viewed sends our internal system the page address, the referring page or site (including campaign parameters) and the time of the visit, and, when you leave, the time spent on the page. The server adds the country and the device type (computer, phone or tablet). We do not store your IP address or browser identification, and this counter stores nothing on your device. When you use the comparator, it also sends whether prices were shown, which offer was chosen and whether a purchase was confirmed (trip type, insurer, price and currency), never personal data. Search engine robots are excluded.
 
 ## Third-party content and sites
 

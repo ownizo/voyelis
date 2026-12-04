@@ -21,7 +21,7 @@ Sofern wir den **Google Tag Manager** (Google Ireland Ltd.) zur Verwaltung von M
 
 ## Cookiefreier Besuchszähler
 
-Um zu wissen, wie viele Menschen die Website besuchen und woher sie kommen, sendet jede aufgerufene Seite an unser internes System die Seitenadresse, die verweisende Seite (einschließlich Kampagnenparametern) und den Zeitpunkt des Besuchs sowie beim Verlassen die Verweildauer. Der Server ergänzt Land und Gerätetyp (Computer, Smartphone oder Tablet). IP-Adresse und Browserkennung speichern wir nicht, und dieser Zähler legt nichts auf Ihrem Gerät ab. Suchmaschinen-Robots werden ausgeschlossen.
+Um zu wissen, wie viele Menschen die Website besuchen und woher sie kommen, sendet jede aufgerufene Seite an unser internes System die Seitenadresse, die verweisende Seite (einschließlich Kampagnenparametern) und den Zeitpunkt des Besuchs sowie beim Verlassen die Verweildauer. Der Server ergänzt Land und Gerätetyp (Computer, Smartphone oder Tablet). IP-Adresse und Browserkennung speichern wir nicht, und dieser Zähler legt nichts auf Ihrem Gerät ab. Wenn Sie den Vergleichsrechner nutzen, übermittelt er außerdem, ob Preise angezeigt wurden, welches Angebot gewählt und ob ein Abschluss bestätigt wurde (Reiseart, Versicherer, Preis und Währung), niemals personenbezogene Daten. Suchmaschinen-Robots werden ausgeschlossen.
 
 ## Inhalte und Websites Dritter
 
