@@ -11,16 +11,13 @@ export const prerender = false;
  */
 const CORS = {
     'Access-Control-Allow-Origin': '*',
-    'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
+    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id, Mcp-Protocol-Version, Last-Event-ID, Authorization',
     'Access-Control-Expose-Headers': 'Mcp-Session-Id',
     'X-Robots-Tag': 'noindex'
 };
 
 export const OPTIONS: APIRoute = () => new Response(null, { status: 204, headers: CORS });
-
-/** Clients may end the (stateless) session they were given at initialize; nothing to clean up. */
-export const DELETE: APIRoute = () => new Response(null, { status: 204, headers: CORS });
 
 export const POST: APIRoute = async ({ request }) => {
     const raw = await request.text();
