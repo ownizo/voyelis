@@ -17,6 +17,8 @@ Voyelis is a digital marketing and information platform for travel insurance. **
 
 To show offers, the comparison runs in a **HelloSafe widget embedded on the page**. The trip details you enter there (residence, destinations, dates, ages and options) are sent directly to HelloSafe, not to Voyelis; if you choose an offer, the purchase is completed inside the same widget on HelloSafe's platform. Voyelis does not receive or store your trip details, name, contact details, payment or health data.
 
+**AI assistants (MCP server).** If you use Voyelis through an AI assistant connected to our MCP server ([voyelis.com/ai-assistants](/ai-assistants)), the assistant sends Voyelis the trip details needed for a quote (countries, dates, ages, trip type and, for cancellation cover, the trip cost). Voyelis forwards them to HelloSafe to calculate prices and keeps them, with the offers returned, for up to 6 hours so the same search can show offer details and create a purchase link. No name, contact, payment or health data is requested, and Voyelis does not store the conversation. The purchase itself is completed on HelloSafe.
+
 ### b) Technical data
 
 Like any website, our hosting provider records technical data needed for operation and security (IP address, browser type, pages requested, date and time), kept for short periods for troubleshooting and abuse prevention.
@@ -59,6 +61,7 @@ Some service providers may process data outside the EEA, in particular in the Un
 
 ## 6. How long we keep data
 
+- Trip details received through the MCP server: up to 6 hours.
 - Sales and cancellation records reported by HelloSafe: for the legal retention period for accounting records (10 years).
 - Emails: for as long as needed to deal with the matter and then up to 3 years.
 - Hosting technical logs: for the provider's periods, usually short.

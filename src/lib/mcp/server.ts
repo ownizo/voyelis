@@ -7,10 +7,10 @@ export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis travel insurance',
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
-    'Voyelis helps travellers compare travel insurance from several insurers and buy it from HelloSafe. ' +
-    'Typical flow: collect residence country, destinations, dates and traveller ages (and trip cost if cancellation cover is wanted) → search_travel_insurance → present 3 to 5 offers neutrally with price, medical cover, cancellation cover and excess → get_offer_details if asked → get_purchase_link once the traveller chooses. ' +
-    'Do not recommend a specific policy as advice and do not claim cover that the offer details do not show; point to the IPID and terms. Never ask for payment details: payment happens on HelloSafe. ' +
-    'Use search_travel_insurance_guides / get_travel_insurance_guide for questions about how travel insurance works. ' +
+    'Voyelis compares travel insurance from several insurers (HelloSafe marketplace). ' +
+    'Typical flow: search_travel_insurance (residence country, destinations, dates, traveller ages; trip cost for cancellation cover) → get_offer_details for one offer → get_purchase_link for the offer the traveller chooses. ' +
+    'Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
+    'search_travel_insurance_guides and get_travel_insurance_guide cover how travel insurance works. ' +
     DISCLOSURE;
 
 type Rpc = { jsonrpc?: string; id?: string | number | null; method?: string; params?: any };

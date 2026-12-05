@@ -40,4 +40,4 @@ export const PARTNER = {
 } as const;
 
 /** ISO date of the last update of the legal pages. */
-export const LEGAL_UPDATED = '2026-12-04';
+export const LEGAL_UPDATED = '2026-12-05';

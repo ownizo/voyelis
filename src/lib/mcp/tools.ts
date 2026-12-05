@@ -146,9 +146,9 @@ const searchTool: Tool = {
     name: 'search_travel_insurance',
     title: 'Compare travel insurance prices',
     description:
-        'Get real-time travel insurance quotes from several insurers for a trip (via HelloSafe). Returns offers with price, cover amounts and excesses, inclusions/exclusions and links to the IPID and terms. ' +
-        'Ask the traveller for: country of residence, destination countries, travel dates and the age of each traveller. For cancellation cover also ask the total trip cost. ' +
-        'Present several offers neutrally (do not tell the traveller which policy to buy), mention that insurance is sold by HelloSafe, and use get_purchase_link when the traveller chooses an offer.',
+        'Returns real-time travel insurance quotes from several insurers for one trip, from the HelloSafe marketplace. ' +
+        'Inputs: country of residence, destination countries, travel dates and the age of each traveller; cancellation cover needs the total prepaid trip cost. ' +
+        'Each offer has an offer_id, price, cover amounts and excesses, inclusions, exclusions and links to the IPID and policy terms. The result also returns a session_id used by get_offer_details and get_purchase_link.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -235,7 +235,7 @@ const searchTool: Tool = {
 const detailsTool: Tool = {
     name: 'get_offer_details',
     title: 'Travel insurance offer details',
-    description: 'Full cover details of one offer from a previous search_travel_insurance result: every guarantee with amount and excess, inclusions, exclusions, IPID and terms links.',
+    description: 'Returns the full cover details of one offer from a previous search_travel_insurance result: every guarantee with amount and excess, inclusions, exclusions and links to the IPID and policy terms.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -261,8 +261,8 @@ const linkTool: Tool = {
     name: 'get_purchase_link',
     title: 'Get the purchase link for an offer',
     description:
-        'Create the secure HelloSafe purchase link for the offer the traveller chose. The traveller completes their details and pays on HelloSafe; nothing is bought until they do. ' +
-        'Only call this after the traveller has chosen an offer. Give the URL exactly as returned (do not shorten or edit it), and tell the traveller to read the IPID and terms before paying.',
+        'Creates a HelloSafe purchase link for one offer from a search_travel_insurance result. ' +
+        'The link opens the HelloSafe subscription page for that offer, where the traveller enters their details and pays; nothing is bought or charged by this tool. Links expire after 30 days.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -305,7 +305,7 @@ const guidesTool: Tool = {
     name: 'search_travel_insurance_guides',
     title: 'Search Voyelis travel insurance guides',
     description:
-        'Search the Voyelis guides about travel insurance (cancellation and "cancel for any reason", medical cover, Schengen visa insurance, destinations such as the USA, Japan or Thailand, pregnancy, pre-existing conditions, annual policies, claims). Returns titles, summaries and URLs; use get_travel_insurance_guide for the full text.',
+        'Searches the Voyelis travel insurance guides (cancellation and "cancel for any reason", medical cover, Schengen visa insurance, destinations such as the USA, Japan or Thailand, pregnancy, pre-existing conditions, annual policies, claims) in English, German, French or Spanish. Returns titles, summaries, slugs and URLs.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -346,7 +346,7 @@ const guidesTool: Tool = {
 const guideTool: Tool = {
     name: 'get_travel_insurance_guide',
     title: 'Read a Voyelis travel insurance guide',
-    description: 'Full text (Markdown) and FAQ of one Voyelis guide or insurance page, by slug from search_travel_insurance_guides. Cite the guide URL when using it.',
+    description: 'Returns the full text (Markdown), FAQ, URL and last update date of one Voyelis guide or insurance page, by slug from search_travel_insurance_guides.',
     inputSchema: {
         type: 'object',
         properties: {

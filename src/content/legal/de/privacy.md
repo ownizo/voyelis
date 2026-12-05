@@ -17,6 +17,8 @@ Voyelis ist eine digitale Marketing- und Informationsplattform für Reiseversich
 
 Der Vergleich läuft in einem **auf der Seite eingebundenen HelloSafe-Widget**. Die Reisedaten, die Sie dort eingeben (Wohnsitz, Reiseziele, Daten, Alter und Optionen), gehen direkt an HelloSafe, nicht an Voyelis; wenn Sie ein Angebot wählen, erfolgt der Abschluss im selben Widget auf der Plattform von HelloSafe. Voyelis erhält und speichert weder Ihre Reisedaten noch Name, Kontaktdaten, Zahlungs- oder Gesundheitsdaten.
 
+**KI-Assistenten (MCP-Server).** Wenn Sie Voyelis über einen KI-Assistenten nutzen, der mit unserem MCP-Server verbunden ist ([voyelis.com/ai-assistants](/ai-assistants)), übermittelt der Assistent Voyelis die für ein Angebot nötigen Reisedaten (Länder, Daten, Alter, Reiseart und bei Stornoschutz die Reisekosten). Voyelis leitet sie zur Preisberechnung an HelloSafe weiter und speichert sie mit den erhaltenen Angeboten bis zu 6 Stunden, damit dieselbe Suche Angebotsdetails anzeigen und einen Kauflink erstellen kann. Name, Kontakt-, Zahlungs- oder Gesundheitsdaten werden nicht abgefragt, und Voyelis speichert die Unterhaltung nicht. Der Kauf selbst erfolgt bei HelloSafe.
+
 ### b) Technische Daten
 
 Wie jede Website erfasst unser Hosting-Anbieter technische Daten, die für Betrieb und Sicherheit nötig sind (IP-Adresse, Browsertyp, aufgerufene Seiten, Datum und Uhrzeit). Sie werden kurzzeitig zur Fehlerbehebung und Missbrauchsabwehr gespeichert.
@@ -59,6 +61,7 @@ Einige Dienstleister können Daten außerhalb des EWR verarbeiten, insbesondere 
 
 ## 6. Speicherdauer
 
+- Über den MCP-Server erhaltene Reisedaten: bis zu 6 Stunden.
 - Von HelloSafe gemeldete Verkäufe und Stornierungen: für die gesetzliche Aufbewahrungsfrist für Buchhaltungsunterlagen (10 Jahre).
 - E-Mails: so lange wie für die Bearbeitung nötig, danach bis zu 3 Jahre.
 - Technische Hosting-Protokolle: nach den Fristen des Anbieters, in der Regel kurz.

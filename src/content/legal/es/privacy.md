@@ -17,6 +17,8 @@ Voyelis es una plataforma de marketing digital e información sobre seguros de v
 
 La comparación se hace en un **widget de HelloSafe integrado en la página**. Los datos del viaje que introduces en él (residencia, destinos, fechas, edades y opciones) se envían directamente a HelloSafe, no a Voyelis; si eliges una oferta, la contratación se hace en el mismo widget, en la plataforma de HelloSafe. Voyelis no recibe ni guarda tus datos del viaje, nombre, datos de contacto, de pago ni de salud.
 
+**Asistentes de IA (servidor MCP).** Si utiliza Voyelis a través de un asistente de IA conectado a nuestro servidor MCP ([voyelis.com/ai-assistants](/ai-assistants)), el asistente envía a Voyelis los datos del viaje necesarios para el presupuesto (países, fechas, edades, tipo de viaje y, para la cobertura de cancelación, el coste del viaje). Voyelis los transmite a HelloSafe para calcular los precios y los conserva, junto con las ofertas recibidas, hasta 6 horas para que la misma búsqueda pueda mostrar el detalle de las ofertas y crear un enlace de compra. No se solicitan nombre, datos de contacto, de pago ni de salud, y Voyelis no guarda la conversación. La compra se realiza en HelloSafe.
+
 ### b) Datos técnicos
 
 Como cualquier sitio web, nuestro proveedor de alojamiento registra datos técnicos necesarios para el funcionamiento y la seguridad (dirección IP, tipo de navegador, páginas solicitadas, fecha y hora), que se conservan durante periodos cortos para diagnóstico y prevención de abusos.
@@ -59,6 +61,7 @@ Algunos proveedores pueden tratar datos fuera del EEE, en particular en Estados 
 
 ## 6. Plazos de conservación
 
+- Datos del viaje recibidos a través del servidor MCP: hasta 6 horas.
 - Ventas y anulaciones comunicadas por HelloSafe: durante el plazo legal de conservación de la documentación contable (10 años).
 - Emails: el tiempo necesario para gestionar el asunto y, después, hasta 3 años.
 - Registros técnicos del alojamiento: según los plazos del proveedor, normalmente cortos.
