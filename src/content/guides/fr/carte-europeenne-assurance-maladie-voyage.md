@@ -11,7 +11,7 @@ featured: false
 order: 6
 updatedDate: 2026-11-29
 ctaLabel: "Comparer les assurances frais médicaux à l’étranger"
-related: [medical-cover, what-it-covers, evacuation-repatriation]
+related: [market-france, medical-cover, what-it-covers, evacuation-repatriation]
 sources:
   - title: "Commission européenne — Carte européenne d’assurance maladie"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_fr

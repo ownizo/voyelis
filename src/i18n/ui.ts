@@ -103,7 +103,7 @@ const en = {
         keepReading: 'Keep reading',
         breadcrumbHome: 'Home',
         read: 'Read the guide',
-        categories: { essentials: 'Essentials', cancellation: 'Cancellation', destinations: 'Destinations', medical: 'Medical', 'trip-types': 'Trip types', claims: 'Claims and problems', buying: 'Before you buy', visas: 'Visas and entry' }
+        categories: { essentials: 'Essentials', cancellation: 'Cancellation', destinations: 'Destinations', medical: 'Medical', 'trip-types': 'Trip types', claims: 'Claims and problems', buying: 'Before you buy', visas: 'Visas and entry', markets: 'By country of residence' }
     },
     about: {
         title: 'About Voyelis',
@@ -332,7 +332,7 @@ const de: UI = {
         keepReading: 'Weiterlesen',
         breadcrumbHome: 'Startseite',
         read: 'Ratgeber lesen',
-        categories: { essentials: 'Grundlagen', cancellation: 'Reiserücktritt', destinations: 'Reiseziele', medical: 'Krankenschutz', 'trip-types': 'Reisearten', claims: 'Schadenfall', buying: 'Vor dem Abschluss', visas: 'Visum und Einreise' }
+        categories: { essentials: 'Grundlagen', cancellation: 'Reiserücktritt', destinations: 'Reiseziele', medical: 'Krankenschutz', 'trip-types': 'Reisearten', claims: 'Schadenfall', buying: 'Vor dem Abschluss', visas: 'Visum und Einreise', markets: 'Nach Wohnsitzland' }
     },
     about: {
         title: 'Über Voyelis',
@@ -559,7 +559,7 @@ const fr: UI = {
         keepReading: 'À lire aussi',
         breadcrumbHome: 'Accueil',
         read: 'Lire le guide',
-        categories: { essentials: 'Les bases', cancellation: 'Annulation', destinations: 'Destinations', medical: 'Santé', 'trip-types': 'Types de voyage', claims: 'Sinistres et imprévus', buying: 'Avant de souscrire', visas: 'Visas et entrée' }
+        categories: { essentials: 'Les bases', cancellation: 'Annulation', destinations: 'Destinations', medical: 'Santé', 'trip-types': 'Types de voyage', claims: 'Sinistres et imprévus', buying: 'Avant de souscrire', visas: 'Visas et entrée', markets: 'Par pays de résidence' }
     },
     about: {
         title: 'À propos de Voyelis',
@@ -786,7 +786,7 @@ const es: UI = {
         keepReading: 'Sigue leyendo',
         breadcrumbHome: 'Inicio',
         read: 'Leer la guía',
-        categories: { essentials: 'Lo básico', cancellation: 'Cancelación', destinations: 'Destinos', medical: 'Salud', 'trip-types': 'Tipos de viaje', claims: 'Siniestros e imprevistos', buying: 'Antes de contratar', visas: 'Visados y entrada' }
+        categories: { essentials: 'Lo básico', cancellation: 'Cancelación', destinations: 'Destinos', medical: 'Salud', 'trip-types': 'Tipos de viaje', claims: 'Siniestros e imprevistos', buying: 'Antes de contratar', visas: 'Visados y entrada', markets: 'Por país de residencia' }
     },
     about: {
         title: 'Quiénes somos',

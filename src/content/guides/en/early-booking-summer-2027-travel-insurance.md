@@ -12,7 +12,7 @@ order: 0
 ctaLabel: "Compare cancellation cover for your summer 2027 trip"
 compare:
   cancellation: true
-related: [when-to-buy, cancellation, cfar, cancellation-reasons, annual]
+related: [market-uk, market-ireland, when-to-buy, cancellation, cfar, cancellation-reasons, annual]
 sources:
   - title: "Directive (EU) 2015/2302 on package travel and linked travel arrangements"
     url: https://eur-lex.europa.eu/eli/dir/2015/2302/oj

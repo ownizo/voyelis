@@ -15,7 +15,7 @@ const { locale } = Astro.props;
 const ui = t(locale);
 const g = ui.guides;
 const posts = await guidesFor(locale);
-const ORDER = ['essentials', 'destinations', 'medical', 'trip-types', 'cancellation', 'claims', 'buying', 'visas'] as const;
+const ORDER = ['essentials', 'destinations', 'medical', 'trip-types', 'cancellation', 'claims', 'buying', 'visas', 'markets'] as const;
 const used = ORDER.filter((c) => posts.some((p) => p.data.category === c));
 const count = (c: string) => posts.filter((p) => p.data.category === c).length;
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('guides', l)]));

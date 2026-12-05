@@ -11,7 +11,7 @@ featured: false
 order: 6
 updatedDate: 2026-11-29
 ctaLabel: "Auslandsreisekrankenversicherung vergleichen"
-related: [medical-cover, what-it-covers, evacuation-repatriation]
+related: [market-germany, medical-cover, what-it-covers, evacuation-repatriation]
 sources:
   - title: "Europäische Kommission — Europäische Krankenversicherungskarte"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_de

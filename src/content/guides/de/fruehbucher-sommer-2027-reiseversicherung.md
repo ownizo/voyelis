@@ -12,7 +12,7 @@ order: 0
 ctaLabel: "Rücktrittsschutz für Ihren Sommerurlaub 2027 vergleichen"
 compare:
   cancellation: true
-related: [when-to-buy, cancellation, cfar, cancellation-reasons, annual]
+related: [market-germany, when-to-buy, cancellation, cfar, cancellation-reasons, annual]
 sources:
   - title: "Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen"
     url: https://eur-lex.europa.eu/eli/dir/2015/2302/oj

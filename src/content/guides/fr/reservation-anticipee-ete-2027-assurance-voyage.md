@@ -12,7 +12,7 @@ order: 0
 ctaLabel: "Comparer l’assurance annulation pour votre été 2027"
 compare:
   cancellation: true
-related: [when-to-buy, cancellation, cfar, cancellation-reasons, annual]
+related: [market-france, when-to-buy, cancellation, cfar, cancellation-reasons, annual]
 sources:
   - title: "Directive (UE) 2015/2302 relative aux voyages à forfait et aux prestations de voyage liées"
     url: https://eur-lex.europa.eu/eli/dir/2015/2302/oj

@@ -36,7 +36,7 @@ const guides = defineCollection({
         /** Short title for Google (max. 60 characters); the H1 keeps `title`. */
         seoTitle: z.string().max(60).optional(),
         description: z.string().max(200),
-        category: z.enum(['essentials', 'cancellation', 'destinations', 'medical', 'trip-types', 'claims', 'buying', 'visas']),
+        category: z.enum(['essentials', 'cancellation', 'destinations', 'medical', 'trip-types', 'claims', 'buying', 'visas', 'markets']),
         pubDate: z.coerce.date(),
         updatedDate: z.coerce.date().optional(),
         readingTime: z.number().int(),
