@@ -5,9 +5,8 @@ import { randomBytes } from 'node:crypto';
 import { AtlasError, atlasCredentials, atlasRequest } from '../insurance/atlas/client';
 import { COUNTRY_CODES } from '../countries';
 import { SITE, PARTNER, OPERATOR } from '../../site';
-import { LOCALES, guidePath, productPath, pagePath, type Locale } from '../../i18n/routes';
+import { LOCALES, PAGE_PATHS, guidePath, productPath, pagePath, type Locale, type PageKey } from '../../i18n/routes';
 import { guidesFor, guideSlug, productsFor, productSlug } from '../content';
-import { absolutise } from '../llms';
 
 export const DISCLOSURE =
     `${SITE.name} (${SITE.url}) is a travel insurance marketing and comparison platform run by ${OPERATOR.legalName}; it does not sell insurance or give personal advice. ` +
@@ -139,6 +138,21 @@ function atlasFailure(e: unknown): ToolResult {
     if (e instanceof Error && (e.name === 'TimeoutError' || e.name === 'AbortError')) return { text: 'The quote service did not answer in time; try again.', isError: true };
     console.error('[mcp] unexpected error', e);
     return { text: 'Unexpected error while getting quotes; try again shortly.', isError: true };
+}
+
+// ---------- guide links ----------
+/** Turns [x](key:…), [x](product:…), [x](page:…) and root-relative links into absolute URLs, from the content collections
+ * (src/lib/links.ts reads the Markdown files from disk, which do not exist inside the Netlify function). */
+async function absoluteLinks(body: string, locale: Locale): Promise<string> {
+    const guides = new Map((await guidesFor(locale)).map((g) => [g.data.translationKey, guidePath(locale, guideSlug(g))]));
+    const products = new Map((await productsFor(locale)).map((p) => [p.data.translationKey, productPath(locale, productSlug(p))]));
+    return body
+        .trim()
+        .replace(/\]\((key|product|page):([a-z0-9-]+)([^)\s]*)\)/gi, (all, kind: string, key: string, rest: string) => {
+            const path = kind === 'key' ? guides.get(key) : kind === 'product' ? products.get(key) : key in PAGE_PATHS ? pagePath(key as PageKey, locale) : undefined;
+            return path ? `](${SITE.url}${path}${rest})` : all;
+        })
+        .replace(/\]\(\//g, `](${SITE.url}/`);
 }
 
 // ---------- tools ----------
@@ -366,7 +380,7 @@ const guideTool: Tool = {
         if (!entry) throw new ToolInputError(`No guide "${slug}" in language "${locale}". Use search_travel_insurance_guides to find slugs.`);
         const url = SITE.url + (g ? guidePath(locale, slug) : productPath(locale, slug));
         const faqs = entry.data.faqs ?? [];
-        const body = [`# ${entry.data.title}`, '', `Source: ${url}`, '', entry.data.description, '', absolutise(entry.body ?? '', locale), ...(faqs.length ? ['', '## FAQ', '', ...faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : [])].join('\n');
+        const body = [`# ${entry.data.title}`, '', `Source: ${url}`, '', entry.data.description, '', await absoluteLinks(entry.body ?? '', locale), ...(faqs.length ? ['', '## FAQ', '', ...faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : [])].join('\n');
         return { text: body, structured: { title: entry.data.title, url, language: locale, updated: (entry.data.updatedDate ?? entry.data.pubDate)?.toISOString?.().slice(0, 10) } };
     }
 };
