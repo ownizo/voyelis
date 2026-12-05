@@ -1,0 +1,186 @@
+---
+// "Use Voyelis in your AI assistant": what the MCP server does, its address and how to connect it to Claude, ChatGPT,
+// Grok, Cursor and other MCP clients. Copy in src/i18n/assistants.ts; the technical content is the same in every language.
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import { t, fill } from '../i18n/ui';
+import { ASSISTANTS, ASSISTANTS_ENDPOINT, GLAMA_URL, REGISTRY_NAME } from '../i18n/assistants';
+import { LOCALES, pagePath, type Locale } from '../i18n/routes';
+import { SITE, OPERATOR, PARTNER } from '../site';
+import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
+
+interface Props {
+    locale: Locale;
+}
+const { locale } = Astro.props;
+const ui = t(locale);
+const c = ASSISTANTS[locale];
+const self = pagePath('assistants', locale);
+const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('assistants', l)]));
+const values = { site: SITE.name, operator: OPERATOR.legalName, partner: PARTNER.name, partnerLegal: PARTNER.legalName, orias: PARTNER.orias };
+const registryUrl = `https://registry.modelcontextprotocol.io/v0/servers?search=${REGISTRY_NAME}`;
+
+const pageLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: c.seoTitle,
+    description: c.description,
+    url: absoluteUrl(self),
+    inLanguage: locale,
+    dateModified: '2026-12-05',
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    about: { '@id': `${absoluteUrl(self)}#mcp-server` }
+};
+const softwareLd = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    '@id': `${absoluteUrl(self)}#mcp-server`,
+    name: 'Voyelis MCP server',
+    alternateName: REGISTRY_NAME,
+    description: c.description,
+    url: ASSISTANTS_ENDPOINT,
+    applicationCategory: 'TravelApplication',
+    applicationSubCategory: 'Model Context Protocol server',
+    operatingSystem: 'Any MCP client (Claude, ChatGPT, Grok, Cursor)',
+    inLanguage: LOCALES,
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+    featureList: c.tools.items.map(([name]) => name),
+    sameAs: [GLAMA_URL, 'https://github.com/ownizo/voyelis'],
+    provider: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    publisher: { '@type': 'Organization', name: OPERATOR.legalName, url: OPERATOR.groupUrl }
+};
+const crumbs = breadcrumbLd([
+    [ui.guides.breadcrumbHome, pagePath('home', locale)],
+    [c.breadcrumb, self]
+]);
+---
+
+<Layout locale={locale} title={c.seoTitle} description={c.description} alternates={alternates} jsonLd={[pageLd, softwareLd, crumbs, faqLd(c.faq.items)]}>
+    <PageHeader eyebrow={c.eyebrow} title={c.h1} accent={c.accent} intro={c.intro} />
+
+    <section class="container-vy" aria-labelledby="can">
+        <h2 id="can" class="text-2xl">{c.can.title}</h2>
+        <div class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
+            {
+                c.can.items.map(([title, text]) => (
+                    <div class="card">
+                        <h3 class="text-base">{title}</h3>
+                        <p class="mt-2 text-sm leading-relaxed text-ink-soft">{text}</p>
+                    </div>
+                ))
+            }
+        </div>
+    </section>
+
+    <section class="container-vy mt-16" aria-labelledby="endpoint">
+        <div class="rounded-3xl bg-ink p-8 text-paper sm:p-10">
+            <h2 id="endpoint" class="text-2xl text-paper">{c.connect.title}</h2>
+            <p class="mt-3 max-w-2xl text-paper/75">{c.connect.intro}</p>
+            <p class="mt-5 overflow-x-auto rounded-2xl bg-paper/10 px-5 py-4 font-mono text-lg text-peach sm:text-xl"><code>{c.connect.endpoint}</code></p>
+            <dl class="mt-6 grid gap-4 text-sm sm:grid-cols-3">
+                {
+                    c.connect.facts.map(([k, v]) => (
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-[0.18em] text-peach">{k}</dt>
+                            <dd class="mt-1 leading-relaxed text-paper/80">{v}</dd>
+                        </div>
+                    ))
+                }
+            </dl>
+            <p class="mt-6 text-sm text-paper/70">
+                {c.connect.listed} <code class="rounded bg-paper/10 px-1.5 py-0.5">{REGISTRY_NAME}</code>:
+                <a class="font-semibold text-paper underline underline-offset-4 hover:text-peach" href={registryUrl} target="_blank" rel="noopener">MCP Registry</a>
+                ·
+                <a class="font-semibold text-paper underline underline-offset-4 hover:text-peach" href={GLAMA_URL} target="_blank" rel="noopener">Glama</a>
+            </p>
+        </div>
+    </section>
+
+    <section class="container-vy mt-16" aria-labelledby="connect">
+        <h2 id="connect" class="text-2xl">{c.clients.title}</h2>
+        <p class="mt-3 max-w-2xl text-ink-soft">{c.clients.intro}</p>
+        <nav class="mt-6 flex flex-wrap gap-2 text-sm" aria-label={c.clients.title}>
+            {c.clients.list.map((cl) => <a href={`#${cl.id}`} class="rounded-full border border-ink/15 px-4 py-2 font-semibold hover:border-ink hover:bg-white/60">{cl.name}</a>)}
+        </nav>
+        <div class="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2">
+            {
+                c.clients.list.map((cl) => (
+                    <article id={cl.id} class:list={['card min-w-0 scroll-mt-28', cl.id === 'other' && 'lg:col-span-2']}>
+                        <h3 class="text-xl">{cl.name}</h3>
+                        <p class="mt-1 text-sm text-ink-soft">{cl.intro}</p>
+                        <div class="prose-vy mt-4 !text-[15px] !leading-relaxed">
+                            <ol>{cl.steps.map((s) => <li>{s}</li>)}</ol>
+                            {cl.note && <p class="text-sm text-ink/70">{cl.note}</p>}
+                        </div>
+                        {[cl.code, cl.code2].map((code) => code && (
+                            <>
+                                <p class="mt-4 text-sm font-semibold text-ink-soft">{code.caption}</p>
+                                <pre class="mt-2 overflow-x-auto rounded-2xl bg-ink p-4 text-[13px] leading-relaxed text-paper"><code>{code.text}</code></pre>
+                            </>
+                        ))}
+                    </article>
+                ))
+            }
+        </div>
+        <p class="mt-6 max-w-3xl text-sm leading-relaxed text-ink/60">{c.clients.menus}</p>
+    </section>
+
+    <section class="container-vy mt-16 grid grid-cols-1 gap-10 lg:grid-cols-2" aria-labelledby="tools">
+        <div>
+            <h2 id="tools" class="text-2xl">{c.tools.title}</h2>
+            <p class="mt-3 text-ink-soft">{c.tools.intro}</p>
+            <ul class="mt-6 divide-y divide-ink/10 border-y border-ink/10">
+                {
+                    c.tools.items.map(([name, text]) => (
+                        <li class="py-4">
+                            <code class="rounded bg-shell px-1.5 py-0.5 text-sm font-semibold text-ink">{name}</code>
+                            <p class="mt-2 text-sm leading-relaxed text-ink-soft">{text}</p>
+                        </li>
+                    ))
+                }
+            </ul>
+        </div>
+        <div>
+            <h2 class="text-2xl">{c.prompts.title}</h2>
+            <p class="mt-3 text-ink-soft">{c.prompts.intro}</p>
+            <ul class="mt-6 space-y-4">
+                {c.prompts.items.map((p) => <li class="card !p-5 text-[15px] leading-relaxed text-ink">“{p}”</li>)}
+            </ul>
+        </div>
+    </section>
+
+    <section class="container-vy mt-16">
+        <div class="rounded-3xl bg-mist p-8 sm:p-10">
+            <h2 class="text-2xl">{c.purchase.title}</h2>
+            <p class="mt-3 max-w-3xl leading-relaxed text-ink-soft">{c.purchase.text}</p>
+        </div>
+    </section>
+
+    <div class="container-vy mt-16 max-w-[760px]">
+        <section aria-labelledby="faq">
+            <h2 id="faq" class="text-2xl">{c.faq.title}</h2>
+            <div class="mt-6 divide-y divide-ink/10 border-y border-ink/10">
+                {
+                    c.faq.items.map(({ q, a }) => (
+                        <details class="group py-5">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-6 font-bold">
+                                {q}
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-ink/15 transition group-open:rotate-45">+</span>
+                            </summary>
+                            <p class="mt-3 leading-relaxed text-ink-soft">{a}</p>
+                        </details>
+                    ))
+                }
+            </div>
+        </section>
+        <aside class="mt-12 rounded-3xl border border-ink/10 bg-white/70 p-6 text-sm leading-relaxed text-ink-soft">
+            <p class="font-bold text-ink">{c.disclosure.title}</p>
+            <p class="mt-2">{fill(c.disclosure.text, values)} <a href={pagePath('about', locale)} class="font-semibold text-lagoon-deep underline">{c.disclosure.link}</a></p>
+            <p class="mt-3"><a href={pagePath('privacy', locale)} class="font-semibold text-lagoon-deep underline">{ui.footer.privacy}</a></p>
+        </aside>
+    </div>
+
+    <CtaBanner locale={locale} />
+</Layout>
