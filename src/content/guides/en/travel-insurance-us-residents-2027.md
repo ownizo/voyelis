@@ -9,7 +9,7 @@ pubDate: 2026-12-05
 readingTime: 7
 order: 7
 ctaLabel: "Compare travel insurance for your trip abroad"
-related: [schengen-us, mexico, japan, cruise, early-booking-summer, evacuation-repatriation]
+related: [spain, portugal, france, italy, schengen-us, mexico, japan, cruise, early-booking-summer, evacuation-repatriation]
 sources:
   - title: "NTTO — U.S. Outbound Travelers Characteristics 2024"
     url: https://www.trade.gov/feature-article/us-outbound-travelers-characteristics-2024

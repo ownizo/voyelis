@@ -9,7 +9,7 @@ pubDate: 2026-12-05
 readingTime: 7
 order: 6
 ctaLabel: "Comparer les assurances voyage pour 2027"
-related: [ehic, early-booking-summer, usa, australia, annual, cancellation]
+related: [spain, portugal, france, italy, ehic, early-booking-summer, usa, australia, annual, cancellation]
 sources:
   - title: "Service-Public.fr — Calendrier des vacances scolaires 2026-2027"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A18563

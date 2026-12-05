@@ -9,7 +9,7 @@ pubDate: 2026-12-05
 readingTime: 7
 order: 6
 ctaLabel: "Reiseversicherung für 2027 vergleichen"
-related: [ehic, early-booking-summer, turkey, thailand, annual, cancellation]
+related: [spain, portugal, france, italy, ehic, early-booking-summer, turkey, thailand, annual, cancellation]
 sources:
   - title: "KMK — Ferien im Schuljahr 2026/2027"
     url: https://www.kmk.org/service/ferienregelung/ferienkalender.html

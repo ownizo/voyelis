@@ -9,7 +9,7 @@ pubDate: 2026-12-05
 readingTime: 7
 order: 9
 ctaLabel: "Compare travel insurance for your 2027 trip"
-related: [ehic, early-booking-summer, usa, australia, thailand, annual]
+related: [spain, portugal, france, italy, ehic, early-booking-summer, usa, australia, thailand, annual]
 sources:
   - title: "CSO — Household Travel Survey, Quarter 4 and year 2025"
     url: https://www.cso.ie/en/releasesandpublications/ep/p-hts/householdtravelsurveyquarter4andyear2025

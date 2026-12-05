@@ -9,7 +9,7 @@ pubDate: 2026-12-05
 readingTime: 7
 order: 7
 ctaLabel: "Comparer les assurances voyage"
-related: [mexico, usa, schengen, cruise, early-booking-summer, annual]
+related: [spain, portugal, france, italy, mexico, usa, schengen, cruise, early-booking-summer, annual]
 sources:
   - title: "Statistique Canada — Activité touristique, 2025"
     url: https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026029-eng.htm

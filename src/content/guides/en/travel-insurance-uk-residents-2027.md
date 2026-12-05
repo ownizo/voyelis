@@ -9,7 +9,7 @@ pubDate: 2026-12-05
 readingTime: 7
 order: 6
 ctaLabel: "Compare travel insurance for your 2027 trip"
-related: [ehic, early-booking-summer, usa, turkey, australia, annual]
+related: [spain, portugal, france, italy, ehic, early-booking-summer, usa, turkey, australia, annual]
 sources:
   - title: "ONS — Travel trends: 2025"
     url: https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/articles/traveltrends/2025
