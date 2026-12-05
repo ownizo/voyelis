@@ -8,7 +8,7 @@ Languages are limited to those supported by the HelloSafe subscription funnel (2
 
 ## Stack
 
-Astro 6 (static pages + Netlify Functions for the sales webhook and report), Tailwind CSS 4, Netlify Blobs.
+Astro 6 (static pages + Netlify Functions for the MCP server, sales webhook and report), Tailwind CSS 4, Netlify Blobs.
 
 ```bash
 npm install
@@ -29,6 +29,19 @@ npm run build
 | `src/components/QuoteForm.astro` | HelloSafe comparison widget (ref, language, residence, trip type, events) |
 | `src/lib/insurance/` | HelloSafe sales webhook (signature, storage, email) |
 | `src/site.ts` | Brand, operator (Ownizo) and partner (HelloSafe) details |
+
+## MCP server for AI assistants
+
+`https://voyelis.com/mcp` is a [Model Context Protocol](https://modelcontextprotocol.io) server (Streamable HTTP, stateless, no authentication) that lets AI assistants (Claude, ChatGPT, Copilot, custom agents) compare live offers and hand the traveller a HelloSafe purchase link. Code: `src/pages/mcp.ts`, `src/lib/mcp/`.
+
+| Tool | What it does |
+| --- | --- |
+| `search_travel_insurance` | Real-time quotes (HelloSafe Atlas `/api/v1/travel/quotes`) |
+| `get_offer_details` | Full cover of one offer from the cached quote session (Netlify Blobs, trip data only) |
+| `get_purchase_link` | Tracked HelloSafe link (`/api/v1/travel/links`, `clickRef` = `mcp-…`) |
+| `search_travel_insurance_guides` / `get_travel_insurance_guide` | Voyelis guides and insurance pages |
+
+Payment, personal data and the policy stay on HelloSafe. Needs `ATLAS_KEY_ID` and `ATLAS_SIGNING_SECRET`. Health check: `/api/mcp-selftest?token=<MCP_SELFTEST_TOKEN>`. Discovery: `/.well-known/mcp.json` and `/llms.txt`.
 
 ## Adding a guide
 

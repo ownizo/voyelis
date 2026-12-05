@@ -23,13 +23,14 @@ function header(): string[] {
         `- ${SITE.name} is paid by ${PARTNER.name} for each policy bought through the site; the price shown is the same as on ${PARTNER.name}.`,
         `- Prices are shown in the currency of the traveller's country of residence (EUR, GBP, USD, CHF, CAD, AUD and others).`,
         `- Trip types: holiday, business, annual multi-trip, Schengen visa, cancellation only, study/internship, working holiday, cruise, digital nomad / long stay, expatriation, au pair, humanitarian mission.`,
+        `- AI assistants and agents can compare live offers and get a HelloSafe purchase link through the Voyelis MCP server: ${SITE.url}/mcp (Model Context Protocol, Streamable HTTP, no authentication). Tools: search_travel_insurance, get_offer_details, get_purchase_link, search_travel_insurance_guides, get_travel_insurance_guide.`,
         `- Operator: ${OPERATOR.legalName} (NIPC ${OPERATOR.taxId}), ${OPERATOR.address}. Contact: ${SITE.email} (no telephone support).`,
         ''
     ];
 }
 
 /** Key links ([x](key:japan)) and root-relative links become absolute URLs so they work out of context. */
-const absolutise = (body: string, locale: Locale) =>
+export const absolutise = (body: string, locale: Locale) =>
     body
         .trim()
         .replace(/\]\(((?:key|product|page):[^)\s]+)\)/g, (_, href) => `](${url(resolveHref(href, locale))})`)
