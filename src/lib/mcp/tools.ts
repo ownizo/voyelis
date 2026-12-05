@@ -183,7 +183,7 @@ const searchTool: Tool = {
         required: ['residence_country', 'destination_countries', 'start_date', 'end_date', 'traveller_ages'],
         additionalProperties: false
     },
-    annotations: { title: 'Compare travel insurance prices', readOnlyHint: true, openWorldHint: true, idempotentHint: true },
+    annotations: { title: 'Compare travel insurance prices', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     async run(a) {
         const residence = country(a.residence_country, 'residence_country');
         if (!Array.isArray(a.destination_countries) || !a.destination_countries.length) throw new ToolInputError('destination_countries must list at least one ISO alpha-2 country code.');
@@ -259,7 +259,7 @@ const detailsTool: Tool = {
         required: ['session_id', 'offer_id'],
         additionalProperties: false
     },
-    annotations: { title: 'Travel insurance offer details', readOnlyHint: true, openWorldHint: false, idempotentHint: true },
+    annotations: { title: 'Travel insurance offer details', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     async run(a) {
         const s = await loadSession(a.session_id);
         const offer = s.offers.find((o) => o.offer_id === Number(a.offer_id));
@@ -286,7 +286,7 @@ const linkTool: Tool = {
         required: ['session_id', 'offer_id'],
         additionalProperties: false
     },
-    annotations: { title: 'Get the purchase link for an offer', readOnlyHint: false, destructiveHint: false, openWorldHint: true, idempotentHint: true },
+    annotations: { title: 'Get the purchase link for an offer', readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     async run(a) {
         const s = await loadSession(a.session_id);
         const offer = s.offers.find((o) => o.offer_id === Number(a.offer_id));
@@ -329,7 +329,7 @@ const guidesTool: Tool = {
         },
         additionalProperties: false
     },
-    annotations: { title: 'Search Voyelis travel insurance guides', readOnlyHint: true, openWorldHint: false, idempotentHint: true },
+    annotations: { title: 'Search Voyelis travel insurance guides', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     async run(a) {
         const locale = siteLocale(a.language);
         const terms = String(a.query ?? '')
@@ -370,7 +370,7 @@ const guideTool: Tool = {
         required: ['slug'],
         additionalProperties: false
     },
-    annotations: { title: 'Read a Voyelis travel insurance guide', readOnlyHint: true, openWorldHint: false, idempotentHint: true },
+    annotations: { title: 'Read a Voyelis travel insurance guide', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     async run(a) {
         const locale = siteLocale(a.language);
         const slug = String(a.slug ?? '').trim();
