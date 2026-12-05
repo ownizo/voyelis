@@ -5,6 +5,7 @@ import { LOCALES, LOCALE_META, pagePath, guidePath, productPath, type Locale } f
 import { resolveHref } from './links';
 import { UI_STRINGS } from '../i18n/ui';
 import { guidesFor, guideSlug, productsFor, productSlug } from './content';
+import { ASSISTANTS } from '../i18n/assistants';
 
 const url = (path: string) => (path === '/' ? `${SITE.url}/` : `${SITE.url}${path}`);
 
@@ -23,7 +24,7 @@ function header(): string[] {
         `- ${SITE.name} is paid by ${PARTNER.name} for each policy bought through the site; the price shown is the same as on ${PARTNER.name}.`,
         `- Prices are shown in the currency of the traveller's country of residence (EUR, GBP, USD, CHF, CAD, AUD and others).`,
         `- Trip types: holiday, business, annual multi-trip, Schengen visa, cancellation only, study/internship, working holiday, cruise, digital nomad / long stay, expatriation, au pair, humanitarian mission.`,
-        `- AI assistants and agents can compare live offers and get a HelloSafe purchase link through the Voyelis MCP server: ${SITE.url}/mcp (Model Context Protocol, Streamable HTTP, no authentication). Tools: search_travel_insurance, get_offer_details, get_purchase_link, search_travel_insurance_guides, get_travel_insurance_guide.`,
+        `- AI assistants and agents can compare live offers and get a HelloSafe purchase link through the Voyelis MCP server: ${SITE.url}/mcp (Model Context Protocol, Streamable HTTP, no authentication). Tools: search_travel_insurance, get_offer_details, get_purchase_link, search_travel_insurance_guides, get_travel_insurance_guide. Setup guide for Claude, ChatGPT, Grok, Cursor and other clients: ${url(pagePath('assistants', 'en'))}.`,
         `- Operator: ${OPERATOR.legalName} (NIPC ${OPERATOR.taxId}), ${OPERATOR.address}. Contact: ${SITE.email} (no telephone support).`,
         ''
     ];
@@ -42,6 +43,7 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     out.push(`- [${ui.compare.title}](${url(pagePath('compare', locale))}): ${ui.compare.description}`);
     out.push(`- [${ui.guides.title}](${url(pagePath('guides', locale))}): ${ui.guides.description}`);
     out.push(`- [${ui.simulator.title}](${url(pagePath('simulator', locale))}): ${ui.simulator.description}`);
+    out.push(`- [${ASSISTANTS[locale].seoTitle}](${url(pagePath('assistants', locale))}): ${ASSISTANTS[locale].description}`);
     out.push(`- [${ui.about.title}](${url(pagePath('about', locale))}): ${ui.about.description}`);
     out.push('');
     out.push(`### ${ui.insurance.title}`, '');

@@ -5,6 +5,7 @@ import { SITE, OPERATOR, PARTNER, SOCIAL } from '../site';
 import { t, fill } from '../i18n/ui';
 import { pagePath, guidePath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug } from '../lib/content';
+import { ASSISTANTS } from '../i18n/assistants';
 
 interface Props {
     locale: Locale;
@@ -86,6 +87,7 @@ const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Port
                 <li><a class="hover:text-peach" href={pagePath('compare', locale)}>{ui.footer.compare}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('insurance', locale)}>{ui.nav.insurance}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('simulator', locale)}>{ui.nav.simulator}</a></li>
+                <li><a class="hover:text-peach" href={pagePath('assistants', locale)}>{ASSISTANTS[locale].footer}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('about', locale)}>{ui.footer.about}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('terms', locale)}>{ui.footer.terms}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('privacy', locale)}>{ui.footer.privacy}</a></li>

@@ -43,7 +43,7 @@ npm run build
 | `get_purchase_link` | Tracked HelloSafe link (`/api/v1/travel/links`, `clickRef` = `mcp-…`) |
 | `search_travel_insurance_guides` / `get_travel_insurance_guide` | Voyelis guides and insurance pages |
 
-Payment, personal data and the policy stay on HelloSafe. Needs `ATLAS_KEY_ID` and `ATLAS_SIGNING_SECRET`. Quote sessions older than 6 h are deleted hourly by `netlify/functions/prune-mcp-quotes.mts`. Public docs: `/ai-assistants`. Health check: `/api/mcp-selftest?token=<MCP_SELFTEST_TOKEN>`. Discovery: `/.well-known/mcp.json`, `/llms.txt` and the official MCP Registry as `io.github.ownizo/voyelis` (`server.json`, published by `.github/workflows/mcp-registry.yml` via GitHub OIDC when `server.json` changes on `main`; bump `version` for each update).
+Payment, personal data and the policy stay on HelloSafe. Needs `ATLAS_KEY_ID` and `ATLAS_SIGNING_SECRET`. Quote sessions older than 6 h are deleted hourly by `netlify/functions/prune-mcp-quotes.mts`. Public docs and setup guide for Claude, ChatGPT, Grok, Cursor and other clients, in EN/DE/FR/ES: `/ai-assistants`, `/de/ki-assistenten`, `/fr/assistants-ia`, `/es/asistentes-ia` (`src/views/Assistants.astro`, copy in `src/i18n/assistants.ts`). Health check: `/api/mcp-selftest?token=<MCP_SELFTEST_TOKEN>`. Discovery: `/.well-known/mcp.json`, `/llms.txt` and the official MCP Registry as `io.github.ownizo/voyelis` (`server.json`, published by `.github/workflows/mcp-registry.yml` via GitHub OIDC when `server.json` changes on `main`; bump `version` for each update).
 
 ## Adding a guide
 
