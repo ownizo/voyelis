@@ -1,0 +1,49 @@
+import type { APIRoute } from 'astro';
+import { handleBody, SERVER_INFO, INSTRUCTIONS } from '../lib/mcp/server';
+import { TOOLS } from '../lib/mcp/tools';
+
+export const prerender = false;
+
+/**
+ * MCP server for AI assistants (Claude, ChatGPT, Copilot, custom agents): https://voyelis.com/mcp
+ * Streamable HTTP, stateless, no authentication. Quotes and purchase links come from the HelloSafe Atlas API
+ * (ATLAS_KEY_ID / ATLAS_SIGNING_SECRET); payment and personal data stay on HelloSafe.
+ */
+const CORS = {
+    'Access-Control-Allow-Origin': '*',
+    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id, Mcp-Protocol-Version, Last-Event-ID, Authorization',
+    'Access-Control-Expose-Headers': 'Mcp-Session-Id',
+    'X-Robots-Tag': 'noindex'
+};
+
+export const OPTIONS: APIRoute = () => new Response(null, { status: 204, headers: CORS });
+
+export const POST: APIRoute = async ({ request }) => {
+    const raw = await request.text();
+    if (raw.length > 100_000) return new Response('Payload too large', { status: 413, headers: CORS });
+    const res = await handleBody(raw);
+    if (res === null) return new Response(null, { status: 202, headers: CORS });
+    return new Response(JSON.stringify(res), { headers: { ...CORS, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
+};
+
+/** No server-initiated SSE stream; a plain GET returns a short description for humans and crawlers. */
+export const GET: APIRoute = ({ request }) => {
+    if ((request.headers.get('accept') ?? '').includes('text/event-stream')) return new Response('SSE stream not supported; use POST.', { status: 405, headers: { ...CORS, Allow: 'POST, OPTIONS' } });
+    return new Response(
+        JSON.stringify(
+            {
+                ...SERVER_INFO,
+                description: 'Model Context Protocol server: compare travel insurance from several insurers and get a HelloSafe purchase link.',
+                transport: 'streamable-http',
+                endpoint: 'https://voyelis.com/mcp',
+                authentication: 'none',
+                instructions: INSTRUCTIONS,
+                tools: TOOLS.map((t) => ({ name: t.name, title: t.title, description: t.description }))
+            },
+            null,
+            2
+        ),
+        { headers: { ...CORS, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=300' } }
+    );
+};

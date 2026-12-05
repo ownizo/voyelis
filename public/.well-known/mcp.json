@@ -1,0 +1,11 @@
+{
+  "name": "voyelis",
+  "title": "Voyelis travel insurance",
+  "description": "Compare travel insurance from several insurers in real time and get a secure HelloSafe purchase link. Voyelis is a marketing platform; insurance is sold by HELLO SAFE SAS (ORIAS 21008038).",
+  "version": "1.0.0",
+  "websiteUrl": "https://voyelis.com",
+  "remotes": [{ "type": "streamable-http", "url": "https://voyelis.com/mcp" }],
+  "authentication": "none",
+  "tools": ["search_travel_insurance", "get_offer_details", "get_purchase_link", "search_travel_insurance_guides", "get_travel_insurance_guide"],
+  "contact": "info@voyelis.com"
+}
