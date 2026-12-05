@@ -6,7 +6,9 @@ import { AtlasError, atlasCredentials, atlasRequest } from '../insurance/atlas/c
 import { COUNTRY_CODES } from '../countries';
 import { SITE, PARTNER, OPERATOR } from '../../site';
 import { LOCALES, PAGE_PATHS, guidePath, productPath, pagePath, type Locale, type PageKey } from '../../i18n/routes';
+import { env } from '../insurance/env';
 import { guidesFor, guideSlug, productsFor, productSlug } from '../content';
+import { makeClickRef, withUtm } from './clients';
 
 export const DISCLOSURE =
     `${SITE.name} (${SITE.url}) is a travel insurance marketing and comparison platform run by ${OPERATOR.legalName}; it does not sell insurance or give personal advice. ` +
@@ -43,6 +45,12 @@ export interface ToolResult {
     text: string;
     structured?: Json;
     isError?: boolean;
+    /** Anonymous usage facts for the counter (country codes, language, purchase reference); never personal data. */
+    usage?: { residence?: string; destinations?: string[]; language?: string; ref?: string };
+}
+/** Per-request context: which assistant is calling (see clients.ts). */
+export interface ToolContext {
+    client: string;
 }
 export interface Tool {
     name: string;
@@ -50,7 +58,7 @@ export interface Tool {
     description: string;
     inputSchema: Json;
     annotations: Json;
-    run(args: Json): Promise<ToolResult>;
+    run(args: Json, ctx?: ToolContext): Promise<ToolResult>;
 }
 
 // ---------- input helpers ----------
@@ -77,6 +85,8 @@ interface Session {
     trip: Json;
     language: string;
     offers: Json[];
+    /** assistant that ran the search (fallback for the purchase-link attribution) */
+    client?: string;
 }
 const store = () => getStore({ name: QUOTES, consistency: 'strong' });
 const safeKey = (id: string) => id.replace(/[^A-Za-z0-9._-]/g, '_').slice(0, 200);
@@ -97,6 +107,11 @@ async function loadSession(id: unknown): Promise<Session> {
     }
     if (!s || Date.now() - s.createdAt > SESSION_TTL_MS) throw new ToolInputError('This quote session has expired or is unknown. Run search_travel_insurance again to get fresh prices.');
     return s;
+}
+
+/** Anonymous facts about a stored quote session for the usage counter: country codes and language only. */
+function sessionUsage(s: Session): NonNullable<ToolResult['usage']> {
+    return { residence: s.trip?.countryResidence, destinations: s.trip?.arrivalCountries, language: s.language };
 }
 
 // ---------- offer formatting ----------
@@ -184,7 +199,7 @@ const searchTool: Tool = {
         additionalProperties: false
     },
     annotations: { title: 'Compare travel insurance prices', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
-    async run(a) {
+    async run(a, ctx) {
         const residence = country(a.residence_country, 'residence_country');
         if (!Array.isArray(a.destination_countries) || !a.destination_countries.length) throw new ToolInputError('destination_countries must list at least one ISO alpha-2 country code.');
         const destinations = [...new Set(a.destination_countries.slice(0, 20).map((c: unknown) => country(c, 'destination_countries')))];
@@ -224,7 +239,7 @@ const searchTool: Tool = {
         }
         const all: Json[] = (data.offers ?? []).map((o: Json) => formatOffer(o)).sort((x: Json, y: Json) => (x.rank ?? 999) - (y.rank ?? 999));
         const sessionId: string = data.sessionId;
-        await saveSession(sessionId, { createdAt: Date.now(), trip, language: lang, offers: all });
+        await saveSession(sessionId, { createdAt: Date.now(), trip, language: lang, offers: all, client: ctx?.client });
 
         const offers = all.slice(0, max);
         const structured = {
@@ -267,7 +282,7 @@ const detailsTool: Tool = {
         const lines = [offerLine(offer), `IPID: ${offer.documents?.ipid ?? 'n/a'}`, `Terms: ${offer.documents?.terms ?? 'n/a'}`, '', 'Cover:'];
         for (const [slug, g] of Object.entries(offer.cover as Json)) lines.push(`- ${slug}: ${[g.state, g.value, g.franchise ? `excess ${g.franchise}` : ''].filter(Boolean).join(' · ')}`);
         lines.push('', DISCLOSURE);
-        return { text: lines.join('\n'), structured: { session_id: a.session_id, offer, disclosure: DISCLOSURE } };
+        return { text: lines.join('\n'), structured: { session_id: a.session_id, offer, disclosure: DISCLOSURE }, usage: sessionUsage(s) };
     }
 };
 
@@ -287,21 +302,36 @@ const linkTool: Tool = {
         additionalProperties: false
     },
     annotations: { title: 'Get the purchase link for an offer', readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
-    async run(a) {
+    async run(a, ctx) {
         const s = await loadSession(a.session_id);
         const offer = s.offers.find((o) => o.offer_id === Number(a.offer_id));
         if (!offer) throw new ToolInputError(`offer_id ${a.offer_id} is not in this quote session. Valid ids: ${s.offers.map((o) => o.offer_id).join(', ')}.`);
         const creds = atlasCredentials();
         if (!creds) return { text: 'The quote service is not configured on this server.', isError: true };
-        const clickRef = `mcp-${randomBytes(6).toString('hex')}`;
+        // Attribution: HelloSafe stores the clickRef on the subscription and returns it unchanged in the sale webhook (data.clickRef),
+        // so a sale can be traced to MCP and to the assistant. Format mcp:<assistant>:<random> (see clients.ts).
+        const client = ctx?.client && ctx.client !== 'unknown' ? ctx.client : (s.client ?? 'unknown');
+        const clickRef = makeClickRef(client, randomBytes(6).toString('hex'));
+        // Optional HelloSafe tracked link (dashboard → tracked links) to also split reporting by channel on their side.
+        const linkCode = env('ATLAS_MCP_LINK_CODE');
         let data: Json;
         try {
-            data = await atlasRequest<Json>(creds, 'POST', '/api/v1/travel/links', { sessionId: a.session_id, trip: s.trip, language: s.language, offerId: offer.offer_id, clickRef });
+            const body = { sessionId: a.session_id, trip: s.trip, language: s.language, offerId: offer.offer_id, clickRef };
+            try {
+                data = await atlasRequest<Json>(creds, 'POST', '/api/v1/travel/links', linkCode ? { ...body, linkCode } : body);
+            } catch (e) {
+                // A wrong or archived link code must never stop a traveller from getting a purchase link: retry without it.
+                if (linkCode && e instanceof AtlasError && (e.code === 'LINK_NOT_FOUND' || e.code === 'BAD_LINK_CODE')) {
+                    console.error('[mcp] ATLAS_MCP_LINK_CODE rejected by HelloSafe, continuing without it');
+                    data = await atlasRequest<Json>(creds, 'POST', '/api/v1/travel/links', body);
+                } else throw e;
+            }
         } catch (e) {
             return atlasFailure(e);
         }
+        const purchaseUrl: string = typeof data.url === 'string' ? withUtm(data.url, client) : data.url;
         const structured = {
-            purchase_url: data.url,
+            purchase_url: purchaseUrl,
             offer: { offer_id: offer.offer_id, name: offer.name, insurer: offer.insurer, price: offer.price, documents: offer.documents },
             link_expires_at: data.expiresAt,
             mode: data.mode,
@@ -309,8 +339,9 @@ const linkTool: Tool = {
             disclosure: DISCLOSURE
         };
         return {
-            text: [`Purchase link for ${offer.insurer ?? ''} ${offer.name ?? ''} (${offer.price?.amount} ${offer.price?.currency}):`, data.url, `Valid until ${data.expiresAt ?? 'n/a'}. The traveller enters their details and pays on HelloSafe.`, '', DISCLOSURE].join('\n'),
-            structured
+            text: [`Purchase link for ${offer.insurer ?? ''} ${offer.name ?? ''} (${offer.price?.amount} ${offer.price?.currency}):`, purchaseUrl, `Valid until ${data.expiresAt ?? 'n/a'}. The traveller enters their details and pays on HelloSafe.`, '', DISCLOSURE].join('\n'),
+            structured,
+            usage: { ...sessionUsage(s), ref: clickRef }
         };
     }
 };

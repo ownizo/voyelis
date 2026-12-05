@@ -13,7 +13,7 @@ export const GET: APIRoute = async ({ url }) => {
     if (!token || url.searchParams.get('token') !== token) return new Response('Not found', { status: 404 });
     const day = (n: number) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
     const started = Date.now();
-    const call = async (name: string, args: object) => (await handleBody(JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }))) as any;
+    const call = async (name: string, args: object) => (await handleBody(JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }), { client: 'selftest' })) as any;
     const quote = await call('search_travel_insurance', {
         residence_country: url.searchParams.get('residence') ?? 'GB',
         destination_countries: [url.searchParams.get('destination') ?? 'JP'],

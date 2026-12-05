@@ -17,7 +17,7 @@ Voyelis est une plateforme de marketing digital et d’information sur l’assur
 
 La comparaison se fait dans un **widget HelloSafe intégré à la page**. Les données de voyage que vous y saisissez (résidence, destinations, dates, âges et options) sont envoyées directement à HelloSafe, pas à Voyelis ; si vous choisissez une offre, la souscription se fait dans le même widget, sur la plateforme HelloSafe. Voyelis ne reçoit ni ne conserve vos données de voyage, votre nom, vos coordonnées, vos données de paiement ou de santé.
 
-**Assistants IA (serveur MCP).** Si vous utilisez Voyelis via un assistant IA connecté à notre serveur MCP ([voyelis.com/ai-assistants](/ai-assistants)), l’assistant transmet à Voyelis les informations de voyage nécessaires au devis (pays, dates, âges, type de voyage et, pour la garantie annulation, le coût du voyage). Voyelis les transmet à HelloSafe pour calculer les prix et les conserve, avec les offres reçues, jusqu’à 6 heures afin que la même recherche puisse afficher le détail des offres et créer un lien d’achat. Aucun nom, coordonnée, donnée de paiement ou de santé n’est demandé, et Voyelis ne conserve pas la conversation. L’achat se fait sur HelloSafe.
+**Assistants IA (serveur MCP).** Si vous utilisez Voyelis via un assistant IA connecté à notre serveur MCP ([voyelis.com/ai-assistants](/ai-assistants)), l’assistant transmet à Voyelis les informations de voyage nécessaires au devis (pays, dates, âges, type de voyage et, pour la garantie annulation, le coût du voyage). Voyelis les transmet à HelloSafe pour calculer les prix et les conserve, avec les offres reçues, jusqu’à 6 heures afin que la même recherche puisse afficher le détail des offres et créer un lien d’achat. Aucun nom, coordonnée, donnée de paiement ou de santé n’est demandé, et Voyelis ne conserve pas la conversation. L’achat se fait sur HelloSafe. Voyelis compte aussi, de façon anonyme, l’usage du serveur : pour chaque appel d’outil, seuls l’outil, le nom de l’assistant, la date, les codes pays de résidence et de destination et la langue sont enregistrés, sans adresse IP, sans conversation et sans donnée personnelle.
 
 ### b) Données techniques
 
@@ -62,6 +62,7 @@ Certains prestataires peuvent traiter des données hors de l’EEE, notamment au
 ## 6. Durées de conservation
 
 - Informations de voyage reçues via le serveur MCP : jusqu’à 6 heures.
+- Compteurs anonymes d’usage du serveur MCP (outil, nom de l’assistant, date, codes pays, langue) : jusqu’à 400 jours.
 - Ventes et annulations communiquées par HelloSafe : pendant la durée légale de conservation des pièces comptables (10 ans).
 - E-mails : le temps nécessaire au traitement de la demande, puis jusqu’à 3 ans.
 - Journaux techniques de l’hébergeur : selon les délais du prestataire, généralement courts.
