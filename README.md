@@ -41,7 +41,7 @@ npm run build
 | `get_purchase_link` | Tracked HelloSafe link (`/api/v1/travel/links`, `clickRef` = `mcp-…`) |
 | `search_travel_insurance_guides` / `get_travel_insurance_guide` | Voyelis guides and insurance pages |
 
-Payment, personal data and the policy stay on HelloSafe. Needs `ATLAS_KEY_ID` and `ATLAS_SIGNING_SECRET`. Health check: `/api/mcp-selftest?token=<MCP_SELFTEST_TOKEN>`. Discovery: `/.well-known/mcp.json` and `/llms.txt`.
+Payment, personal data and the policy stay on HelloSafe. Needs `ATLAS_KEY_ID` and `ATLAS_SIGNING_SECRET`. Health check: `/api/mcp-selftest?token=<MCP_SELFTEST_TOKEN>`. Discovery: `/.well-known/mcp.json`, `/llms.txt` and the official MCP Registry as `io.github.ownizo/voyelis` (`server.json`, published by `.github/workflows/mcp-registry.yml` via GitHub OIDC when `server.json` changes on `main`; bump `version` for each update).
 
 ## Adding a guide
 
