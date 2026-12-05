@@ -9,7 +9,7 @@ pubDate: 2026-11-29
 readingTime: 4
 order: 71
 ctaLabel: Compare travel insurance for your booking
-related: [cancellation, buy-abroad, natural-disasters]
+related: [early-booking-summer, cancellation, buy-abroad, natural-disasters]
 sources:
   - title: "MoneyHelper (UK) — Travel insurance guidance"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition

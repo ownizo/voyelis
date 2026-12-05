@@ -9,7 +9,7 @@ pubDate: 2026-11-29
 readingTime: 4
 order: 71
 ctaLabel: Reiseversicherung für Ihre Buchung vergleichen
-related: [cancellation, buy-abroad, natural-disasters]
+related: [early-booking-summer, cancellation, buy-abroad, natural-disasters]
 sources:
   - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"
     url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885

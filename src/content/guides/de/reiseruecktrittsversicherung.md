@@ -13,7 +13,7 @@ updatedDate: 2026-11-29
 ctaLabel: "Tarife mit Reiserücktritt vergleichen"
 compare:
   cancellation: true
-related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
+related: [early-booking-summer, cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
 sources:
   - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

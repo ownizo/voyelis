@@ -9,7 +9,7 @@ pubDate: 2026-11-29
 readingTime: 4
 order: 71
 ctaLabel: Comparar seguros para tu reserva
-related: [cancellation, buy-abroad, natural-disasters]
+related: [early-booking-summer, cancellation, buy-abroad, natural-disasters]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

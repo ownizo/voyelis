@@ -12,7 +12,7 @@ updatedDate: 2026-11-29
 ctaLabel: "Compare policies with cancellation cover"
 compare:
   cancellation: true
-related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
+related: [early-booking-summer, cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
