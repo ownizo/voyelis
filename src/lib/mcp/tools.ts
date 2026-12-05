@@ -325,7 +325,7 @@ const guidesTool: Tool = {
         properties: {
             query: { type: 'string', description: 'Keywords, e.g. "schengen visa", "cancel for any reason", "USA medical".' },
             language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Guide language.' },
-            limit: { type: 'integer', minimum: 1, maximum: 20, default: 8 }
+            limit: { type: 'integer', minimum: 1, maximum: 20, default: 8, description: 'Maximum number of guides to return (1-20, default 8).' }
         },
         additionalProperties: false
     },
@@ -365,7 +365,7 @@ const guideTool: Tool = {
         type: 'object',
         properties: {
             slug: { type: 'string', description: 'Guide slug, e.g. "cancel-for-any-reason-travel-insurance".' },
-            language: { type: 'string', enum: [...LOCALES], default: 'en' }
+            language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Guide language: en, de, fr or es (default en).' }
         },
         required: ['slug'],
         additionalProperties: false
