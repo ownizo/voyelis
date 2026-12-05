@@ -3,12 +3,14 @@ import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
+import PageImage from '../components/PageImage.astro';
 import { t } from '../i18n/ui';
 import { LOCALE_META, guidePath, pagePath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug } from '../lib/content';
 import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
 import { SITE } from '../site';
 import { compareHref } from '../lib/markdown';
+import { imageFor } from '../lib/images';
 
 interface Props {
     post: CollectionEntry<'guides'>;
@@ -27,6 +29,7 @@ const all = (await guidesFor(locale)).filter((p) => p.id !== post.id);
 const picked = post.data.related.map((k) => all.find((p) => p.data.translationKey === k)).filter((p): p is (typeof all)[number] => !!p);
 const related = [...picked, ...all.filter((p) => !picked.includes(p) && p.data.category === post.data.category), ...all.filter((p) => !picked.includes(p) && p.data.category !== post.data.category)].slice(0, 3);
 const a = ui.article;
+const image = imageFor('guide', post.data.translationKey);
 
 const dateFmt = new Intl.DateTimeFormat(LOCALE_META[locale].intl, { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
@@ -38,6 +41,7 @@ const articleLd = {
     dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
     inLanguage: LOCALE_META[locale].htmlLang,
     mainEntityOfPage: absoluteUrl(self),
+    ...(image ? { image: [absoluteUrl(image.src)] } : {}),
     author: { '@type': 'Organization', name: a.author, url: SITE.url },
     ...(post.data.sources.length ? { citation: post.data.sources.map((s) => s.url) } : {}),
     publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/brand/logo.png` } },
@@ -71,6 +75,7 @@ const crumbs = breadcrumbLd([
 
         <div class="container-vy grid gap-14 lg:grid-cols-[1fr_270px]">
             <div class="max-w-[720px]">
+                {image && <PageImage image={image} locale={locale} class="mb-10" />}
                 <div class="prose-vy"><Content /></div>
                 {
                     post.data.faqs.length > 0 && (
