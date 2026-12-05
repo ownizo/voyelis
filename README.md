@@ -1,5 +1,7 @@
 # Voyelis
 
+[![mcptry](https://mcptry.com/badge/io.github.ownizo/voyelis)](https://mcptry.com/servers/io.github.ownizo/voyelis)
+
 **Go further. Fully covered.** — voyelis.com
 
 Digital marketing and comparison platform for travel insurance, in **English, German, French and Spanish**. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
