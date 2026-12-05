@@ -4,11 +4,13 @@ import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import QuoteForm from '../components/QuoteForm.astro';
+import PageImage from '../components/PageImage.astro';
 import { t } from '../i18n/ui';
 import { pagePath, productPath, type Locale } from '../i18n/routes';
 import { guidesFor, productSlug } from '../lib/content';
 import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
 import { SITE } from '../site';
+import { imageFor } from '../lib/images';
 
 interface Props {
     post: CollectionEntry<'products'>;
@@ -20,6 +22,7 @@ const ui = t(locale);
 const g = ui.guides;
 const p = ui.insurance;
 const a = ui.article;
+const image = imageFor('product', post.data.translationKey);
 const { Content } = await render(post);
 const self = productPath(locale, productSlug(post));
 const guides = await guidesFor(locale);
@@ -35,6 +38,7 @@ const pageLd = {
     name: post.data.title,
     description: post.data.description,
     url: absoluteUrl(self),
+    ...(image ? { image: absoluteUrl(image.src) } : {}),
     inLanguage: locale,
     dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
     publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }
@@ -65,6 +69,7 @@ const pageLd = {
     </header>
 
     <div class="container-vy">
+        {image && <PageImage image={image} locale={locale} class="max-w-[760px] pb-10" />}
         <div class="prose-vy max-w-[760px]"><Content /></div>
     </div>
 

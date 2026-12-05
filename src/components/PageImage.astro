@@ -1,0 +1,47 @@
+---
+import { IMAGE_CAPTION, type ResolvedImage } from '../lib/images';
+import type { Locale } from '../i18n/routes';
+
+interface Props {
+    image: ResolvedImage;
+    locale: Locale;
+    class?: string;
+}
+const { image, locale, class: className = '' } = Astro.props;
+const cap = IMAGE_CAPTION[locale];
+const credit = image.credit;
+---
+
+<figure class:list={['page-image', className]}>
+    <img
+        src={image.src}
+        width={image.width}
+        height={image.height}
+        alt={image.alt[locale]}
+        loading="lazy"
+        decoding="async"
+        class="h-auto w-full rounded-3xl border border-ink/10 bg-mist"
+    />
+    <figcaption class="mt-2 text-xs text-ink/50">
+        {
+            credit ? (
+                <>
+                    {cap.photo}: {credit.author} ·{' '}
+                    <a href={credit.source} target="_blank" rel="noopener" class="underline decoration-ink/20 underline-offset-2 hover:text-lagoon-deep">
+                        Wikimedia Commons
+                    </a>{' '}
+                    ·{' '}
+                    {credit.licenseUrl ? (
+                        <a href={credit.licenseUrl} target="_blank" rel="noopener license" class="underline decoration-ink/20 underline-offset-2 hover:text-lagoon-deep">
+                            {credit.license}
+                        </a>
+                    ) : (
+                        credit.license
+                    )}
+                </>
+            ) : (
+                cap.generated
+            )
+        }
+    </figcaption>
+</figure>
