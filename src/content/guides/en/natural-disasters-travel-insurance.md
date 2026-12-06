@@ -2,10 +2,11 @@
 lang: en
 translationKey: natural-disasters
 title: "Does travel insurance cover natural disasters? Hurricanes, earthquakes and eruptions"
-seoTitle: "Natural disasters and travel insurance"
-description: "Injuries from a natural disaster are covered as medical costs. Cancellation, extra nights and disruption depend on the policy wording — and on buying before the event is known."
+seoTitle: "Does Travel Insurance Cover Natural Disasters?"
+description: "Does travel insurance cover natural disasters? Injuries count as medical costs; cancellation and extra nights depend on the wording and when you buy."
 category: claims
 pubDate: 2026-11-29
+updatedDate: 2026-12-06
 readingTime: 6
 order: 64
 related: [cancellation, flight-delay-cancellation, when-to-buy]
@@ -19,9 +20,11 @@ faqs:
     a: Some policies pay additional accommodation and travel costs when a natural event prevents your return; others exclude them. Airline obligations to provide care may also apply.
   - q: What if my hotel is damaged?
     a: Your tour operator or accommodation provider must find an alternative or refund you under package travel rules. Travel insurance may cover extra costs not refunded elsewhere.
+  - q: "Does travel insurance cover earthquakes?"
+    a: "Injuries from an earthquake are covered as medical expenses. Cancelling before departure or paying for extra nights depends on whether the policy lists the event, and an event already announced when you bought the policy is not covered."
 ---
 
-**Short answer:** if you are injured, medical expenses and repatriation are covered like any other accident. Whether you can cancel, extend your stay or be reimbursed for disruption depends on the policy's wording on natural disasters — and on buying it **before** the event is forecast or announced.
+**Short answer:** it depends on what you need covered. If you are injured in a hurricane, earthquake or eruption, medical expenses and repatriation are covered like any other accident. Whether you can cancel, extend your stay or be reimbursed for disruption depends on the policy's wording on natural disasters — and on buying it **before** the event is forecast or announced.
 
 ## What is usually covered
 
@@ -35,7 +38,7 @@ faqs:
 
 ## The "known event" rule
 
-Insurance covers uncertain events. Once a hurricane is named, a volcano is erupting or official advice against travel has been issued, buying a policy will not cover consequences of that event. This is why buying early matters — see [when to buy travel insurance](key:when-to-buy).
+Insurance covers uncertain events. Once a hurricane is named, a volcano is erupting or official advice against travel has been issued, buying a policy will not cover consequences of that event. This is why buying early matters — see [when to buy travel insurance](key:when-to-buy) and [trip cancellation insurance](key:cancellation).
 
 ## Who else must help
 
@@ -48,4 +51,4 @@ Hurricanes in the Caribbean and [Mexico](key:mexico), typhoons in [Japan](key:ja
 
 ## Bottom line
 
-Buy cover as soon as you book, choose a policy that names natural disasters in its cancellation and curtailment sections, and keep proof of official advice if you need to claim.
+Buy cover as soon as you book, choose a policy that names natural disasters in its cancellation and curtailment sections, and keep proof of official advice if you need to claim. You can [compare policies](page:compare) and read their natural disaster wording before you pay.

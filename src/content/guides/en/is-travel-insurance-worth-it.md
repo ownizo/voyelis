@@ -33,7 +33,7 @@ Your health system rarely pays abroad, and a European card works only for public
 | --- | --- |
 | [Cancellation](key:cancellation) | You have non-refundable costs |
 | Baggage | Your belongings are valuable and not insured elsewhere |
-| Delay and missed connection | Your itinerary is tight or has several flights |
+| Delay and [missed connection](key:missed-flight) | Your itinerary is tight or has several flights |
 | Personal liability | You drive, ski, cycle or rent equipment |
 
 ## When it may not be worth it

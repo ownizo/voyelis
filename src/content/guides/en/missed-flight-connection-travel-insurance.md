@@ -2,10 +2,11 @@
 lang: en
 translationKey: missed-flight
 title: "Missed flight or missed connection: when travel insurance pays"
-seoTitle: "Missed flight or connection: is it covered?"
-description: "Missing a flight through your own lateness is rarely covered. Missing it because of a covered event — a breakdown, an accident, a late first flight — can be. How it works."
+seoTitle: "Travel Insurance for Missed Flights & Connections"
+description: "Does travel insurance cover a missed flight or connection? Not if you were late, but it can if a covered event caused it, like a breakdown or delay."
 category: claims
 pubDate: 2026-11-29
+updatedDate: 2026-12-06
 readingTime: 5
 order: 63
 related: [flight-delay-cancellation, cruise, singapore]
@@ -19,13 +20,15 @@ faqs:
     a: If both flights were on a single booking, the airline must re-route you and may owe compensation under EU rules. With separate tickets, the second airline owes you nothing and insurance with missed connection cover becomes important.
   - q: Does missed departure cover pay for a new flight?
     a: It usually pays reasonable extra travel and accommodation costs to reach your destination or rejoin your trip, up to a limit.
+  - q: "Does travel insurance cover missed flights?"
+    a: "Only when a covered cause outside your control made you miss the flight, such as an accident, a breakdown or a delayed connecting flight. Being late or oversleeping is not covered. Check the missed departure or missed connection section of the policy."
 ---
 
-**Short answer:** travel insurance does not pay because you were late. It may pay if a **covered event** made you miss the flight — a cancelled train, a road accident, a breakdown on the way, or a delayed first flight on separate tickets. On a single booking, the airline is responsible for getting you to your destination.
+**Short answer:** travel insurance does not cover a missed flight just because you were late. It may pay if a **covered event** made you miss the flight — a cancelled train, a road accident, a breakdown on the way, or a delayed first flight on separate tickets. On a single booking, the airline is responsible for getting you to your destination.
 
 ## Single booking vs separate tickets
 
-- **Single booking:** if your first flight is late and you miss the connection, the airline must re-route you, and EU rules may give you compensation if you arrive 3+ hours late.
+- **Single booking:** if your first flight is late and you miss the connection, the airline must re-route you, and EU rules may give you compensation if you arrive 3+ hours late — see [flight delays and cancellations](key:flight-delay-cancellation).
 - **Separate tickets:** the second airline treats you as a no-show. Only insurance with missed connection cover can pay the new ticket.
 
 ## What missed departure cover usually requires
@@ -43,4 +46,4 @@ Missing a cruise departure or the start of a tour costs more than a flight. Some
 
 ## Bottom line
 
-Book connections on a single ticket when possible, leave realistic margins, and choose missed connection cover if your trip uses separate tickets or long transfers, for example through [Singapore](key:singapore) or other hubs.
+Book connections on a single ticket when possible, leave realistic margins, and choose missed connection cover if your trip uses separate tickets or long transfers, for example through [Singapore](key:singapore) or other hubs. You can [compare policies and check the missed connection line](page:compare) before you buy.

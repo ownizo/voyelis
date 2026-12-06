@@ -57,7 +57,7 @@ Am einfachsten entscheiden Sie per Vergleich: Wählen Sie auf Voyelis **Jahresre
 
 ## Jahrespolice oder Kreditkarte?
 
-Premium-Kreditkarten enthalten oft einen Jahresschutz, aber meist nur, wenn die Reise mit der Karte bezahlt wurde, und mit niedrigeren Summen. Eine Jahrespolice gilt unabhängig vom Zahlungsmittel. Mehr im [Kreditkarten-Ratgeber](/de/ratgeber/kreditkarte-reiseversicherung).
+Premium-Kreditkarten enthalten oft einen Jahresschutz, aber meist nur, wenn die Reise mit der Karte bezahlt wurde, und mit niedrigeren Summen. Eine Jahrespolice gilt unabhängig vom Zahlungsmittel. Mehr im [Kreditkarten-Ratgeber](/de/ratgeber/kreditkarte-reiseversicherung). Beides zu kombinieren ist erlaubt, erstattet wird aber nur der tatsächliche Schaden – siehe [zwei Reiseversicherungen gleichzeitig](key:two-policies).
 
 [Jahresreiseversicherungen vergleichen](/de/vergleich?purpose=annual).
 

@@ -3,9 +3,10 @@ lang: fr
 translationKey: senior
 label: Seniors
 title: "Assurance voyage senior après 65 et 70 ans : ce qu’il faut vérifier"
-seoTitle: "Assurance voyage senior après 65 et 70 ans"
-description: "Assurance voyage après 65 et 70 ans : limites d’âge, questionnaire médical, maladies antérieures, annulation et rapatriement. Comparez les contrats qui acceptent votre âge."
+seoTitle: "Assurance voyage senior 65, 70, 75 ans et plus : comparer"
+description: "Assurance voyage senior 65, 70 ou 75 ans et plus : limites d’âge, questionnaire médical, annulation, rapatriement. Comparez les offres selon votre âge."
 pubDate: 2026-11-29
+updatedDate: 2026-12-06
 order: 2
 ctaLabel: Comparer les assurances voyage senior
 compare:
@@ -21,9 +22,11 @@ faqs:
     a: "Pas forcément. Beaucoup de contrats standard vous acceptent encore, mais le prix augmente avec l’âge et certains limitent la durée ou posent plus de questions médicales. Nous traitons 65 et 70 ans sur une seule page car les vérifications sont les mêmes."
   - q: Dois-je déclarer mes problèmes de santé ?
     a: "Oui, lorsque l’assureur le demande. Une maladie non déclarée peut entraîner un refus de prise en charge, même pour une urgence sans rapport. Répondez sincèrement et gardez une copie."
+  - q: "Peut-on s’assurer pour voyager après 75 ans ?"
+    a: "Cela dépend de l’assureur et du contrat : certains contrats voyage unique acceptent des voyageurs très âgés, tandis que les contrats annuels et longs séjours ont souvent des limites plus strictes. Indiquez l’âge exact de chaque voyageur : le comparateur n’affiche que les offres disponibles pour cet âge."
 ---
 
-**En bref :** après 65 ans, et plus encore après 70 ans, l’assurance voyage reste accessible mais les règles se durcissent : limites d’âge selon les contrats, questions médicales, prix plus élevés. Choisissez des plafonds de frais médicaux élevés et un rapatriement aux frais réels, déclarez vos problèmes de santé comme demandé et vérifiez que l’annulation joue si vous ou un proche tombez malade.
+**En bref :** une assurance voyage reste possible après 65 ans, 70 ans et plus, mais les limites d’âge, le questionnaire médical et le prix varient selon l’assureur et le contrat. Les contrats annuels et les longs séjours ont souvent des limites plus strictes que le voyage unique. Choisissez des plafonds de frais médicaux élevés et un rapatriement aux frais réels, déclarez vos problèmes de santé comme demandé, vérifiez que l’annulation joue si vous ou un proche tombez malade et comparez uniquement les offres disponibles pour l’âge exact de chaque voyageur.
 
 ## Après 65 et après 70 ans : ce qui change
 
@@ -48,8 +51,8 @@ Un retour après une fracture ou un problème cardiaque peut exiger un siège su
 
 ## Croisières et voyages fréquents
 
-En croisière, les soins à bord sont facturés en privé et une évacuation en mer coûte cher : voir [l’assurance croisière](key:cruise). Si vous voyagez souvent, vérifiez la limite d’âge des [contrats annuels](key:annual).
+En croisière, les soins à bord sont facturés en privé et une évacuation en mer coûte cher : voir [l’assurance croisière](key:cruise). Si vous voyagez souvent, vérifiez la limite d’âge des [contrats annuels](key:annual). Pour un séjour de plusieurs mois, voir notre page [assurance long séjour](product:long-stay).
 
 ## Comment comparer
 
-Indiquez l’âge exact de chaque voyageur dans le formulaire ci-dessous : les offres affichées sont celles disponibles pour cet âge. Lisez l’IPID et les conditions, surtout le questionnaire médical. Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe.
+Indiquez l’âge exact de chaque voyageur dans le formulaire ci-dessous : les offres affichées sont celles disponibles pour cet âge. Lisez l’IPID et les conditions, surtout le questionnaire médical. Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe. Pour comparer selon votre voyage plutôt que votre âge, utilisez le [comparateur d’assurance voyage](page:compare).

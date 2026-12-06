@@ -36,7 +36,7 @@ Le plafond est le maximum payé pour les soins, l’hôpital et souvent le trans
 | 30 000 € | Minimum légal pour le visa Schengen — voir [30 000 € ou 50 000 €](key:schengen-30k-50k) |
 | 100 000 € | Courts séjours en Europe, avec la carte européenne pour le public |
 | 300 000–500 000 € | La plupart des long-courriers hors Amérique du Nord |
-| 1 000 000 € et plus | États-Unis, Canada, longs voyages, seniors |
+| 1 000 000 € et plus | États-Unis, Canada, longs voyages, [seniors](product:senior) |
 | Frais réels / illimité | Tranquillité maximale, notamment pour les [États-Unis](key:usa) |
 
 ## Ce qui fait varier le besoin

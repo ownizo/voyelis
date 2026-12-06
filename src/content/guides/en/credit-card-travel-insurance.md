@@ -2,13 +2,14 @@
 lang: en
 translationKey: credit-card
 title: 'Credit card travel insurance: is it enough?'
-description: Many credit cards include travel insurance. What it usually covers, the conditions you must meet and the gaps that make a dedicated policy worthwhile.
+seoTitle: "Credit Card Travel Insurance: What It Covers & Gaps"
+description: "Credit card travel insurance: what it covers, the conditions to meet and the gaps (limits, excesses, cancellation) that justify a dedicated policy."
 category: essentials
 pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
-updatedDate: 2026-11-29
+updatedDate: 2026-12-06
 ctaLabel: "Compare a dedicated travel policy"
 related: [annual, what-it-covers, medical-cover, two-policies]
 sources:
@@ -23,7 +24,11 @@ faqs:
     a: Often the cardholder's spouse and children are covered, sometimes only when travelling with the cardholder. The definitions vary from card to card.
   - q: Can I use my card insurance for a Schengen visa?
     a: Rarely. Consulates need a named certificate with at least €30,000 medical cover for the whole Schengen Area; card insurance seldom provides that.
+  - q: "Is credit card travel insurance enough?"
+    a: "It can be enough for a short, low-risk trip if the card's limits and conditions fit. For long-haul trips, expensive holidays, older travellers, pre-existing conditions or visa applications, the gaps usually make a dedicated policy worthwhile."
 ---
+
+**Short answer:** credit card travel insurance can be a useful base, but it is often not enough on its own for a long-haul or expensive trip. It usually applies only if you paid for the trip with the card, often covers only the first weeks abroad, and comes with medical limits, excesses and exclusions set by the bank's contract. Read your card's insurance notice before you rely on it.
 
 Premium credit cards often advertise travel insurance as a perk. It can be a good base — but the cover is defined by the bank's group contract, not by your trip, and the gaps are easy to miss.
 
@@ -41,7 +46,7 @@ Depending on the card level:
 ## The conditions to meet
 
 - **Payment with the card.** Most cover only applies if the trip — or a defined part of it — was paid with the card.
-- **Trip length.** Cover is often limited to the first weeks of a trip abroad, commonly around 90 days.
+- **Trip length.** Cover is often limited to the first weeks of a trip abroad, commonly around 90 days. If it has run out while you are away, see [buying travel insurance when already abroad](key:buy-abroad).
 - **Who is covered.** The cardholder, and sometimes the family, with definitions that vary.
 - **Advance and claim.** You may need to pay costs yourself and claim afterwards.
 
@@ -50,7 +55,7 @@ Depending on the card level:
 1. **Medical limits** that can be modest for the United States, Canada or Japan.
 2. **Excesses** that leave part of each claim at your expense.
 3. **Cancellation limits** per trip or per year that are lower than the cost of a long-haul holiday.
-4. **Exclusions** for adventure sports, pre-existing conditions or older travellers.
+4. **Exclusions** for adventure sports, [pre-existing conditions](key:pre-existing) or older travellers (see [senior travel insurance](product:senior)).
 5. **No named certificate** for visas.
 
 ## How to check your card
@@ -69,7 +74,7 @@ Download the **insurance notice** from your bank and look for:
 - Trips longer than the card's maximum duration.
 - Expensive holidays where cancellation cover must match the trip cost.
 - Travellers with pre-existing conditions or adventure activities.
-- Visa applications.
+- Visa applications, such as a [Schengen visa](key:schengen).
 
 If your card's medical cover is solid, a **cancellation-only** policy can fill the gap; if it is not, a full policy is the simplest solution.
 

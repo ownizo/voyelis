@@ -2,10 +2,11 @@
 lang: de
 translationKey: two-policies
 title: "Darf man zwei Reiseversicherungen gleichzeitig haben?"
-seoTitle: "Zwei Reiseversicherungen gleichzeitig?"
-description: "Ja, aber derselbe Schaden wird nur einmal bezahlt. Wie Versicherer einen Schaden teilen, wann ein zweiter Vertrag echten Mehrwert bringt und wann er rausgeworfenes Geld ist."
+seoTitle: "Zwei Reiseversicherungen: Erlaubt, aber nur einmal erstattet"
+description: "Zwei Reiseversicherungen gleichzeitig? Erlaubt, aber derselbe Schaden wird nur einmal bezahlt. Wann ein zweiter Vertrag Sinn ergibt und wann nicht."
 category: buying
 pubDate: 2026-11-29
+updatedDate: 2026-12-06
 readingTime: 4
 order: 76
 related: [credit-card, annual, cancellation-only-vs-full]
@@ -19,9 +20,11 @@ faqs:
     a: "Wenn er ergänzt, was dem ersten fehlt: höhere Summen zusätzlich zur Kreditkarte, Reiserücktritt neben einem Jahres-Krankenschutz oder Sportschutz für eine bestimmte Reise."
   - q: Ist es Betrug, zwei Verträge zu haben?
     a: Nein, zwei Verträge sind erlaubt. Einen Vertrag im Schadenfall zu verschweigen oder denselben Schaden doppelt abzurechnen, ist es nicht.
+  - q: "Kann man zwei Reiserücktrittsversicherungen für dieselbe Reise haben?"
+    a: "Erlaubt ist das. Erstattet wird aber nur der tatsächliche Schaden, nicht doppelt: Die Versicherer teilen die Kosten, und Sie müssen den anderen Vertrag angeben. Ein zweiter Rücktrittsschutz lohnt nur, wenn er abdeckt, was der erste ausschließt. Prüfen Sie die Bedingungen beider Verträge."
 ---
 
-**Kurz gesagt:** Ja. Zwei Verträge sind erlaubt und häufig – etwa der Schutz der Kreditkarte plus eine eigene Reiseversicherung. Gezahlt wird aber **der tatsächliche Schaden einmal**: Beide Verträge müssen im Schadenfall angegeben werden, die Versicherer teilen die Kosten.
+**Kurz gesagt:** Ja, man darf zwei Reiseversicherungen gleichzeitig haben – etwa den Schutz der Kreditkarte plus eine eigene Reiseversicherung. Gezahlt wird aber **der tatsächliche Schaden nur einmal**: Beide Verträge müssen im Schadenfall angegeben werden, die Versicherer teilen die Kosten. Das gilt auch, wenn Sie zwei Reiserücktritts- oder zwei Auslandskrankenversicherungen haben; prüfen Sie die Bedingungen beider Verträge. Sinnvoll ist ein zweiter Vertrag nur, wenn er ergänzt, was dem ersten fehlt.
 
 ## Wann ein zweiter Vertrag Mehrwert bringt
 
@@ -43,4 +46,4 @@ Zwei Verträge mit gleichen Summen und Ausschlüssen bringen nur Papierkram. Pr�
 
 ## Fazit
 
-Ein zweiter Vertrag soll eine Lücke schließen, nicht den ersten verdoppeln. Vergleichen Sie, was jeder ausschließt.
+Ein zweiter Vertrag soll eine Lücke schließen, nicht den ersten verdoppeln. Vergleichen Sie, was jeder ausschließt – im [Reiseversicherungsvergleich](page:compare) sehen Sie Summen und Ausschlüsse nebeneinander. Wer oft verreist, prüft auch einen [Jahresvertrag](key:annual).

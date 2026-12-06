@@ -42,7 +42,7 @@ faqs:
 ## When cheap is a false economy
 
 - The USA, Canada, Japan or Singapore, where hospital bills are high.
-- Older travellers or anyone with a pre-existing condition.
+- Older travellers (see [senior travel insurance](product:senior)) or anyone with a [pre-existing condition](key:pre-existing).
 - Remote destinations where evacuation is likely.
 - Expensive prepaid trips that need cancellation cover.
 

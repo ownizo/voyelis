@@ -44,7 +44,7 @@ faqs:
 ## Quand il faut une multirisque
 
 - Tout voyage hors d’Europe.
-- Seniors et personnes avec une maladie préexistante.
+- [Seniors](product:senior) et personnes avec une maladie préexistante.
 - Longs voyages, sports d’aventure, destinations isolées.
 
 ## Les motifs couverts comptent plus que le nom

@@ -26,7 +26,7 @@ faqs:
     a: Nein. Auch mit einem Zwei- oder Fünfjahresvisum müssen Sie für jeden Aufenthalt versichert sein.
 ---
 
-**Kurz gesagt:** Indische Staatsangehörige brauchen ein Schengen-Visum und müssen eine **Reisekrankenversicherung über mindestens 30.000 €** vorlegen – gültig in **allen Schengen-Staaten**, für den **ganzen Aufenthalt**, mit Notfallbehandlung, Krankenhaus und Rücktransport. Seit April 2024 erhalten Vielreisende über eine **Kaskadenregel** längere Mehrfachvisa, doch jede Reise muss weiterhin versichert sein. Nützlich auch, wenn Sie in Deutschland indische Gäste einladen.
+**Kurz gesagt:** Indische Staatsangehörige brauchen ein [Schengen-Visum](key:schengen) und müssen eine **Reisekrankenversicherung über mindestens 30.000 €** vorlegen – gültig in **allen Schengen-Staaten**, für den **ganzen Aufenthalt**, mit Notfallbehandlung, Krankenhaus und Rücktransport. Seit April 2024 erhalten Vielreisende über eine **Kaskadenregel** längere Mehrfachvisa, doch jede Reise muss weiterhin versichert sein. Nützlich auch, wenn Sie in Deutschland indische Gäste einladen.
 
 ## Was die Bestätigung zeigen muss
 

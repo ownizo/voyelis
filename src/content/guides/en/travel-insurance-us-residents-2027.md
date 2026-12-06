@@ -63,7 +63,7 @@ The Labor Day weekend is one of the busiest international travel periods, with L
 
 ### Thanksgiving — November 25, 2027
 
-One of the busiest travel weeks of the year. Crowded airports mean more delays and missed connections — see [flight delays and cancellations](key:flight-delay-cancellation).
+One of the busiest travel weeks of the year. Crowded airports mean more delays and missed connections — see [flight delays and cancellations](key:flight-delay-cancellation) and [when travel insurance covers a missed flight](key:missed-flight).
 
 ## What to check on your policy
 

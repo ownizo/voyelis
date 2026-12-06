@@ -41,6 +41,8 @@ faqs:
 - Sie haben schon einen [Jahresvertrag](key:annual) oder eine [Premium-Kreditkarte](key:credit-card) mit hohem Krankenschutz, aber ohne Rücktritt.
 - Sie reisen im Inland und das Hauptrisiko ist eine nicht stornierbare Buchung.
 
+Einen Rücktrittsschutz neben einem bestehenden Vertrag abzuschließen ist erlaubt, erstattet wird aber nur der tatsächliche Schaden – siehe [zwei Reiseversicherungen gleichzeitig](key:two-policies).
+
 ## Wann Sie Komplettschutz brauchen
 
 - Jede Reise außerhalb Europas.

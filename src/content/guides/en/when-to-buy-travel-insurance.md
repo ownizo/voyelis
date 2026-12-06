@@ -27,7 +27,7 @@ faqs:
 ## Why early is better
 
 - **Cancellation protection starts at purchase:** illness, injury or a family emergency in the months before departure.
-- **Known events are excluded:** a strike announced or a hurricane named after you bought is covered if the policy includes it; before, it is not.
+- **Known events are excluded** (see [natural disasters](key:natural-disasters)): a strike announced or a hurricane named after you bought is covered if the policy includes it; before, it is not.
 - **Some insurers impose deadlines** for cancellation cover (for example within a number of days after booking or before departure).
 
 ## When later is fine

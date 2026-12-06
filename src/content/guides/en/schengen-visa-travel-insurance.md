@@ -60,7 +60,7 @@ Tip: if your travel dates may change, choose dates that match your flight bookin
 
 - Insuring only the country of the consulate instead of the whole Schengen Area.
 - Dates shorter than the planned stay (or not matching the flight reservation).
-- Using a credit card's travel cover: it rarely produces a named certificate with the required limits.
+- Using a [credit card's travel cover](key:credit-card): it rarely produces a named certificate with the required limits.
 - Forgetting a family member on the certificate.
 
 ## Beyond the visa
