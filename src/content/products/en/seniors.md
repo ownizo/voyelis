@@ -3,7 +3,7 @@ lang: en
 translationKey: senior
 label: Seniors
 title: "Travel insurance for seniors over 65 and over 70: what to check"
-seoTitle: "Senior Travel Insurance Over 65 & 70: Compare 2026"
+seoTitle: "Senior Travel Insurance Over 65 & 70: Compare 2027"
 description: "Senior travel insurance for over 65s and over 70s: age limits, medical questions, pre-existing conditions and cancellation. Compare cover for your age."
 pubDate: 2026-11-29
 updatedDate: 2026-12-06

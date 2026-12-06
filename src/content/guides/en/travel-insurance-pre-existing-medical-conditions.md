@@ -2,7 +2,7 @@
 lang: en
 translationKey: pre-existing
 title: "Travel insurance with pre-existing medical conditions: what is covered and excluded"
-seoTitle: "Travel Insurance for Pre-Existing Conditions: 2026 Guide"
+seoTitle: "Travel Insurance for Pre-Existing Conditions: 2027 Guide"
 description: "Holiday and travel insurance with pre-existing medical conditions: how insurers define them, what is excluded, why declaring matters and how to compare."
 category: medical
 pubDate: 2026-11-29
