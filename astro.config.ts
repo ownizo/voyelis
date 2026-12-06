@@ -47,6 +47,9 @@ const LEGAL = new Set((['privacy', 'terms', 'cookies', 'notice'] as const).flatM
 
 // https://astro.build/config
 export default defineConfig({
+    // A verificação de origem do Astro é feita em src/middleware.ts, para poder excluir /mcp (os assistentes de IA
+    // terminam a sessão com um DELETE sem Content-Type, que o Astro recusava com 403).
+    security: { checkOrigin: false },
     site: SITE,
     trailingSlash: 'never',
     build: { format: 'file' },
