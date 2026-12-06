@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { handleBody, SERVER_INFO, INSTRUCTIONS } from '../lib/mcp/server';
+import { handleBody, SERVER_INFO, INSTRUCTIONS, type RequestContext } from '../lib/mcp/server';
 import { TOOLS } from '../lib/mcp/tools';
 
 export const prerender = false;
@@ -22,9 +22,13 @@ export const OPTIONS: APIRoute = () => new Response(null, { status: 204, headers
 export const POST: APIRoute = async ({ request }) => {
     const raw = await request.text();
     if (raw.length > 100_000) return new Response('Payload too large', { status: 413, headers: CORS });
-    const res = await handleBody(raw);
+    const ctx: RequestContext = { userAgent: request.headers.get('user-agent'), sessionId: request.headers.get('mcp-session-id') };
+    const res = await handleBody(raw, ctx);
     if (res === null) return new Response(null, { status: 202, headers: CORS });
-    return new Response(JSON.stringify(res), { headers: { ...CORS, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
+    // After `initialize` the client gets an Mcp-Session-Id that carries its name (stateless, see lib/mcp/clients.ts).
+    return new Response(JSON.stringify(res), {
+        headers: { ...CORS, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...(ctx.newSessionId ? { 'Mcp-Session-Id': ctx.newSessionId } : {}) }
+    });
 };
 
 /** No server-initiated SSE stream; a plain GET returns a short description for humans and crawlers. */

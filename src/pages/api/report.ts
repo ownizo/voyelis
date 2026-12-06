@@ -1,6 +1,8 @@
 import type { APIRoute } from 'astro';
 import { env } from '../../lib/insurance/env';
 import { listSales } from '../../lib/insurance/store';
+import { parseClickRef } from '../../lib/mcp/clients';
+import { salesBySource } from '../../lib/mcp/usage-aggregate';
 
 export const prerender = false;
 
@@ -18,8 +20,12 @@ export const GET: APIRoute = async ({ request, url }) => {
     if (!/^\d{4}-\d{2}$/.test(month)) return new Response('month must be YYYY-MM', { status: 400 });
 
     const totals = { salesConfirmed: 0, salesCancelled: 0, commission: {} as Record<string, number> };
+    const bySource: Record<string, { confirmed: number; cancelled: number; commission: Record<string, number> }> = {};
     try {
-        for (const e of await listSales<any>()) {
+        const allSales = await listSales<any>();
+        // Same sales split by origin: clickRef "mcp:<assistant>:…" = AI assistant via the MCP server, everything else = widget and other channels.
+        Object.assign(bySource, salesBySource(allSales, parseClickRef, (e) => String(e?.data?.occurredAt ?? e?.createdAt ?? e?.receivedAt ?? '').startsWith(month)));
+        for (const e of allSales) {
             const when = String(e?.data?.occurredAt ?? e?.createdAt ?? e?.receivedAt ?? '');
             if (!when.startsWith(month) || e?.liveMode === false) continue;
             if (e.type === 'sale.confirmed') {
@@ -32,7 +38,7 @@ export const GET: APIRoute = async ({ request, url }) => {
         return new Response(`Storage unavailable: ${(err as Error).message}`, { status: 503 });
     }
 
-    return new Response(JSON.stringify({ month, totals, notes: ['Sales and commission only from confirmed HelloSafe webhooks (live mode).'] }, null, 2), {
+    return new Response(JSON.stringify({ month, totals, by_source: bySource, notes: ['Sales and commission only from confirmed HelloSafe webhooks (live mode).'] }, null, 2), {
         headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
     });
 };
