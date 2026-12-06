@@ -2,10 +2,11 @@
 lang: en
 translationKey: buy-abroad
 title: "Can you buy travel insurance after leaving home or while already abroad?"
-seoTitle: "Buy travel insurance after leaving home"
-description: "Some insurers sell policies to travellers already abroad, usually with a waiting period and no cover for anything that started before. How it works and what to expect."
+seoTitle: "Travel Insurance When Already Abroad: Can You Buy It?"
+description: "Can you buy travel insurance when already abroad? Some insurers sell it, usually with a waiting period and no cover for anything that started earlier."
 category: buying
 pubDate: 2026-11-29
+updatedDate: 2026-12-06
 readingTime: 5
 order: 70
 ctaLabel: Compare policies with your real dates
@@ -20,9 +21,11 @@ faqs:
     a: To prevent people from buying insurance only once they know they need it. Accidents may be covered sooner than illness, depending on the policy.
   - q: Does Voyelis show offers for travellers already abroad?
     a: Enter your real dates. If your departure date is today or in the past, only offers that accept travellers already abroad can be shown, if any are available for your residence and destination.
+  - q: "Can you buy travel insurance when you are already abroad?"
+    a: "Yes, with some insurers. Expect a waiting period before cover starts, no cover for events that began before you bought the policy, and no cancellation cover for the trip you are already on."
 ---
 
-**Short answer:** yes, sometimes. A number of insurers accept travellers who are already abroad, but expect a **waiting period** before cover starts and **no cover** for anything that had already happened or started. Cancellation of the trip you are on is not available.
+**Short answer:** yes, sometimes. You can buy travel insurance after leaving home or while already abroad with a number of insurers, but expect a **waiting period** before cover starts and **no cover** for anything that had already happened or started. Cancellation of the trip you are on is not available.
 
 ## What changes when you buy late
 
@@ -38,6 +41,14 @@ faqs:
 - You left without insurance and changed your mind.
 - Your trip is longer than planned and your policy is ending — see [extending cover abroad](key:extend-abroad).
 - Your credit card cover expired after its maximum number of days — see [credit card insurance](key:credit-card).
+
+## How to find a policy when you are already abroad
+
+1. Enter your real departure date, residence and destination in the comparison: if the date is today or in the past, only offers that accept travellers already abroad are shown, if any exist.
+2. Read the waiting period and the exclusions for events that started before purchase.
+3. Keep the confirmation of the date and time your cover starts.
+
+[Compare policies with your real dates](page:compare).
 
 ## Better: buy before you go
 

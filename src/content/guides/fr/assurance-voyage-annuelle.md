@@ -69,7 +69,7 @@ Les cartes haut de gamme offrent souvent une forme de couverture à l’année, 
 | Durée | Tout le voyage, souvent jusqu’à plusieurs mois | Chaque voyage plafonné (souvent 30 à 90 jours) |
 | Annulation | Montant fixé pour ce voyage | Un plafond par voyage, parfois plus bas |
 | Zone | Choisie selon la destination | Choisie une fois : incluez les États-Unis si besoin |
-| Limites d’âge | En général plus larges | Souvent plus strictes pour les seniors |
+| Limites d’âge | En général plus larges | Souvent plus strictes pour les [seniors](product:senior) |
 
 Pour un long voyage dépassant la durée maximale du contrat annuel — voir notre [page assurance long séjour](product:long-stay) — ou un seul voyage par an, le contrat voyage unique reste le meilleur choix.
 

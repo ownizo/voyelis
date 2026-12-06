@@ -29,7 +29,7 @@ faqs:
 
 | Event | Usual position |
 | --- | --- |
-| Transport strike | Delay or missed departure covered if unannounced at purchase |
+| Transport strike | Delay or [missed departure](key:missed-flight) covered if unannounced at purchase |
 | Civil unrest, riots | Medical costs often covered; disruption depends on the policy |
 | Terrorism | Medical often covered; cancellation sometimes; some policies exclude it |
 | War, invasion, nuclear risk | Excluded |

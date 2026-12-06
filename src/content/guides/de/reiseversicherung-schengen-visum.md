@@ -2,14 +2,14 @@
 lang: de
 translationKey: schengen
 title: 'Reiseversicherung für das Schengen-Visum: Anforderungen und Nachweis'
-seoTitle: "Reiseversicherung Schengen-Visum: Anforderungen"
-description: "Versicherung für das Schengen-Visum: mindestens 30.000 €, gesamter Schengen-Raum und Aufenthalt, Rücktransport – und wie Sie den Nachweis erhalten."
+seoTitle: "Reiseversicherung Schengen-Visum: 30.000 € Mindestschutz"
+description: "Krankenversicherung fürs Schengen-Visum: mindestens 30.000 €, gültig im gesamten Schengen-Raum. So erhalten Sie den Nachweis. Jetzt Angebote vergleichen."
 category: trip-types
 pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 3
-updatedDate: 2026-11-29
+updatedDate: 2026-12-06
 ctaLabel: "Schengen-Visum-Versicherung vergleichen"
 compare:
   purpose: schengen
@@ -26,7 +26,11 @@ faqs:
     a: Manche Versicherer erstatten die Prämie gegen Vorlage des Ablehnungsbescheids. Prüfen Sie die Bedingungen des Angebots vor dem Abschluss.
   - q: Gilt die Schengen-Versicherung auch für Zypern oder Irland?
     a: Zypern und Irland gehören zur EU, aber nicht zum Schengen-Raum. Wenn Ihre Reise sie einschließt, geben Sie sie als Reiseziel an.
+  - q: "Muss die Schengen-Versicherung auch den Reiserücktritt enthalten?"
+    a: "Nein. Für den Visumantrag zählt die Reisekrankenversicherung mit mindestens 30.000 €, Notfallbehandlung, Krankenhaus und Rücktransport. Ob Sie zusätzlich Reiserücktritt wollen, entscheiden Sie selbst, etwa bei bereits bezahltem Flug und Unterkunft. Es ist keine Visumvoraussetzung."
 ---
+
+**Kurz gesagt:** Für ein Schengen-Visum brauchen Sie eine Reisekrankenversicherung mit **mindestens 30.000 €**, gültig in **allen Schengen-Staaten** für den **gesamten Aufenthalt** und mit Rücktransport. Auf Voyelis wählen Sie die Reiseart Schengen-Visum, vergleichen die Angebote und laden das Zertifikat mit den Namen aller Reisenden für den Antrag herunter.
 
 Wer für einen Besuch in Europa ein Kurzzeitvisum braucht, muss dem Konsulat eine Reisekrankenversicherung nachweisen. Die Regeln sind in allen Schengen-Staaten gleich – und ein Antrag mit der falschen Police ist ein häufiger Grund für Verzögerungen oder Ablehnungen.
 
@@ -60,12 +64,12 @@ Konsulate prüfen außerdem, ob der Nachweis jeden Reisenden namentlich nennt so
 
 - Nur das Land des Konsulats statt des gesamten Schengen-Raums versichert.
 - Versicherungszeitraum kürzer als der geplante Aufenthalt oder nicht passend zur Flugreservierung.
-- Kreditkartenversicherung genutzt: Sie liefert selten einen namentlichen Nachweis mit den geforderten Summen.
+- [Kreditkartenversicherung](key:credit-card) genutzt: Sie liefert selten einen namentlichen Nachweis mit den geforderten Summen.
 - Ein Familienmitglied auf dem Nachweis vergessen.
 
 ## Mehr als das Minimum
 
-30.000 € sind eine gesetzliche Untergrenze, keine Empfehlung. Ein längerer Krankenhausaufenthalt in Westeuropa kann diese Summe übersteigen. Ist der Preisunterschied gering, wählen Sie höhere Summen und Rücktransport nach tatsächlichen Kosten.
+30.000 € sind eine gesetzliche Untergrenze, keine Empfehlung. Ein längerer Krankenhausaufenthalt in Westeuropa kann diese Summe übersteigen. Ist der Preisunterschied gering, wählen Sie höhere Summen und Rücktransport nach tatsächlichen Kosten – mehr dazu in [wie viel Auslandskrankenschutz](key:medical-cover).
 
 [Schengen-Visum-Versicherungen vergleichen](/de/vergleich?purpose=schengen).
 

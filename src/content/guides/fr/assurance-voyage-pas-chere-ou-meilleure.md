@@ -42,7 +42,7 @@ faqs:
 ## Quand c’est une fausse économie
 
 - États-Unis, Canada, Japon ou Singapour, où l’hôpital coûte cher.
-- Voyageurs âgés ou maladie préexistante.
+- Voyageurs âgés ([assurance voyage senior](product:senior)) ou maladie [préexistante](key:pre-existing).
 - Destinations isolées où l’évacuation est probable.
 - Voyages coûteux payés d’avance qui demandent une annulation.
 

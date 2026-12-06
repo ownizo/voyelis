@@ -33,7 +33,7 @@ Die Versicherungssumme ist das Maximum für Behandlung, Krankenhaus und oft Tran
 
 | Summe | Passt typischerweise zu |
 | --- | --- |
-| 30.000 € | Gesetzliches Minimum fürs Schengen-Visum – siehe [30.000 € oder 50.000 €](key:schengen-30k-50k) |
+| 30.000 € | Gesetzliches Minimum fürs [Schengen-Visum](key:schengen) – siehe [30.000 € oder 50.000 €](key:schengen-30k-50k) |
 | 100.000 € | Kurze Reisen in Europa, mit EHIC für staatliche Versorgung |
 | 300.000–500.000 € | Die meisten Fernreisen außerhalb Nordamerikas |
 | 1.000.000 €+ | USA, Kanada, lange Reisen, ältere Reisende |

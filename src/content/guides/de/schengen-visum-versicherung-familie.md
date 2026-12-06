@@ -24,7 +24,7 @@ faqs:
     a: Familienangehörige von EU-Bürgern, die unter die Freizügigkeitsregeln fallen, dürfen für ihr Visum in der Regel nicht zum Nachweis einer Reisekrankenversicherung verpflichtet werden. Ratsam ist sie trotzdem.
 ---
 
-**Kurz gesagt:** Jedes Familienmitglied mit Schengen-Visumantrag muss **versichert und namentlich genannt** sein – auf einer Bestätigung, die die Kriterien erfüllt: mindestens 30.000 €, alle Schengen-Staaten, gesamter Aufenthalt, Rücktransport. Eine Familienbestätigung genügt meist. Besonders aufpassen: ältere Eltern und Reisedaten.
+**Kurz gesagt:** Jedes Familienmitglied mit [Schengen-Visumantrag](key:schengen) muss **versichert und namentlich genannt** sein – auf einer Bestätigung, die die Kriterien erfüllt: mindestens 30.000 €, alle Schengen-Staaten, gesamter Aufenthalt, Rücktransport. Eine Familienbestätigung genügt meist. Besonders aufpassen: ältere Eltern und Reisedaten.
 
 ## Familienbestätigungen
 

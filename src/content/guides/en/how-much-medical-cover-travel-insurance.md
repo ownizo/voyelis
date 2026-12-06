@@ -41,7 +41,7 @@ A medical limit is the maximum the insurer pays for treatment, hospital and ofte
 
 ## What else moves the dial
 
-- **Age:** the probability of hospital care rises with age.
+- **Age:** the probability of hospital care rises with age — see [travel insurance for seniors over 65 and 70](product:senior).
 - **Activities:** skiing, diving, trekking — see [adventure sports](product:adventure).
 - **Remoteness:** islands, mountains and safaris add evacuation costs — see [evacuation and repatriation](key:evacuation-repatriation).
 - **Length of stay:** more days, more exposure.

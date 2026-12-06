@@ -49,7 +49,7 @@ On Voyelis, add the **United States** as a destination and sort the offers by co
 
 ## What to check in the conditions
 
-- **Pre-existing conditions:** if you have a chronic illness, check how it is handled. An undeclared condition can lead to refusal of the claim.
+- **[Pre-existing conditions](key:pre-existing):** if you have a chronic illness, check how it is handled. An undeclared condition can lead to refusal of the claim.
 - **Age limits:** some policies increase prices or reduce cover above a certain age.
 - **Activities:** skiing in Colorado, hiking in national parks or scuba diving may need an option.
 - **Road trips:** the policy does not insure the rental car itself; check the rental contract for collision and liability cover.

@@ -60,7 +60,7 @@ Nie versichert: ein Grund, der beim Abschluss schon bestand oder absehbar war, u
 
 ## Wann abschließen?
 
-**Direkt nach der Buchung.** Der Schutz beginnt mit dem Abschluss – jede Woche Verzögerung ist eine Woche ohne Schutz. Viele Versicherer setzen zudem eine Frist nach der ersten Zahlung, um alle Gründe zu akzeptieren.
+**Direkt nach der Buchung.** Der Schutz beginnt mit dem Abschluss – jede Woche Verzögerung ist eine Woche ohne Schutz. Viele Versicherer setzen zudem eine Frist nach der ersten Zahlung, um alle Gründe zu akzeptieren. Mehr zum [nachträglichen Abschluss](key:buy-abroad).
 
 ## Welche Summe versichern?
 

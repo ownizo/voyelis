@@ -3,9 +3,10 @@ lang: en
 translationKey: senior
 label: Seniors
 title: "Travel insurance for seniors over 65 and over 70: what to check"
-seoTitle: "Senior travel insurance over 65 and 70: what to check"
-description: "Travel insurance after 65 and after 70: age limits, medical declarations, pre-existing conditions, cancellation and repatriation. Compare policies that accept your age."
+seoTitle: "Senior Travel Insurance Over 65 & 70: Compare 2027"
+description: "Senior travel insurance for over 65s and over 70s: age limits, medical questions, pre-existing conditions and cancellation. Compare cover for your age."
 pubDate: 2026-11-29
+updatedDate: 2026-12-06
 order: 2
 ctaLabel: Compare senior travel insurance
 compare:
@@ -23,9 +24,11 @@ faqs:
     a: "Not necessarily. Many standard policies still accept you, but the price rises with age and some limit the trip length or ask more medical questions. We cover over-65 and over-70 travellers on this single page because the checks are the same."
   - q: Must I declare my medical conditions?
     a: "Yes, when the insurer asks. An undeclared condition can lead to a refused claim, even for an unrelated emergency. Answer the medical questions honestly and keep a copy."
+  - q: "Can I get annual travel insurance over 65?"
+    a: "Possibly, but annual policies often have stricter age limits than single-trip ones, and some shorten the maximum days per trip as age rises. Check the maximum age at departure and the days allowed per trip, and enter each traveller's exact age: the comparison only shows offers available for it."
 ---
 
-**Short answer:** after 65, and more so after 70, travel insurance remains available but the rules tighten: age limits by product, more medical questions, higher prices. Choose high medical limits and repatriation at actual cost, declare your conditions exactly as asked, and check that cancellation pays if you or a close relative fall ill.
+**Short answer:** yes, you can get travel insurance over 65 and over 70, but age limits, medical questions and prices vary by insurer and by product. Annual multi-trip policies and long trips often have stricter age limits than single-trip policies. Choose high medical limits and repatriation at actual cost, declare your conditions exactly as asked, check that cancellation pays if you or a close relative fall ill, and compare only the offers available for each traveller's exact age.
 
 ## Over 65 and over 70: what changes
 
@@ -50,8 +53,8 @@ Being brought home after a fracture or a heart problem may require a seat for yo
 
 ## Cruises and frequent trips
 
-On a cruise, treatment in the ship's medical centre is billed privately and evacuation at sea is costly: see [cruise travel insurance](key:cruise). If you travel several times a year, check the age limit of [annual multi-trip policies](key:annual) before choosing one.
+On a cruise, treatment in the ship's medical centre is billed privately and evacuation at sea is costly: see [cruise travel insurance](key:cruise). If you travel several times a year, check the age limit of [annual multi-trip policies](key:annual) before choosing one. For a stay of several months, see our [long-stay travel insurance](product:long-stay) page.
 
 ## How to compare
 
-Enter the exact age of each traveller in the form below: the offers shown are those available for that age. Read the IPID and conditions of each policy, especially the medical declaration. Voyelis does not sell insurance: policies are sold by HelloSafe.
+Enter the exact age of each traveller in the form below: the offers shown are those available for that age. Read the IPID and conditions of each policy, especially the medical declaration. Voyelis does not sell insurance: policies are sold by HelloSafe. To compare for a specific trip instead, use the [full travel insurance comparison](page:compare).

@@ -69,7 +69,7 @@ Premium credit cards often include a form of annual cover, but only when the tri
 | Trip length | The whole trip, often up to several months | Each trip capped (often 30 to 90 days) |
 | Cancellation | Insured amount set for that trip | One limit per trip, sometimes lower than single-trip cover |
 | Territory | Chosen for the destination | Chosen once — include the USA if you might go |
-| Age limits | Usually wider | Often stricter for older travellers |
+| Age limits | Usually wider | Often stricter for older travellers — see [senior travel insurance](product:senior) |
 
 A single-trip policy remains the better choice for a long journey beyond the annual policy's maximum days — see our [long-stay travel insurance page](product:long-stay) — or if you travel only once a year.
 

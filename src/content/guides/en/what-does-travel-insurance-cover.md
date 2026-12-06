@@ -74,7 +74,7 @@ The assistance line is what turns a policy into real help: it finds a hospital, 
 
 Every policy has exclusions. The most frequent:
 
-- **Pre-existing medical conditions** that are not declared or not accepted.
+- **[Pre-existing medical conditions](key:pre-existing)** that are not declared or not accepted.
 - **Adventure or extreme sports** without the matching option (skiing off-piste, diving beyond a certain depth, high-altitude trekking).
 - Accidents under the influence of alcohol or drugs.
 - Travel to countries your government advises against.

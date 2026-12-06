@@ -2,10 +2,11 @@
 lang: en
 translationKey: pre-existing
 title: "Travel insurance with pre-existing medical conditions: what is covered and excluded"
-seoTitle: "Travel insurance for pre-existing conditions"
-description: "How insurers define pre-existing conditions, what is usually excluded, why declaring matters and how to compare policies if you have a chronic illness."
+seoTitle: "Travel Insurance for Pre-Existing Conditions: 2027 Guide"
+description: "Holiday and travel insurance with pre-existing medical conditions: how insurers define them, what is excluded, why declaring matters and how to compare."
 category: medical
 pubDate: 2026-11-29
+updatedDate: 2026-12-06
 readingTime: 7
 order: 40
 ctaLabel: Compare policies that list pre-existing condition cover
@@ -20,9 +21,11 @@ faqs:
     a: The insurer can refuse claims linked to that condition and sometimes cancel the policy. In the worst case you pay all the medical bills abroad yourself.
   - q: Can I get cover if my condition is not stable?
     a: Some insurers accept unstable conditions with a higher premium or an exclusion; others refuse. Travelling against medical advice is excluded by almost all policies.
+  - q: "Is there a list of pre-existing conditions that travel insurance excludes?"
+    a: "No universal list exists. Each insurer sets its own definition and medical questionnaire, so the questions you are asked are the list that applies to that policy. Chronic illnesses, conditions under investigation, regular medication and recent hospital stays are typical examples."
 ---
 
-**Short answer:** many travel insurance policies exclude pre-existing medical conditions by default, cover them only if they are stable, or cover them after you declare them and accept a surcharge. The single most important rule: declare everything the policy asks about, and check the "pre-existing conditions" line before you buy.
+**Short answer:** you can often buy travel insurance with a pre-existing medical condition, but it depends on the policy: the condition may be excluded by default, covered only if it is stable, or covered after you declare it and accept a surcharge or an exclusion. The single most important rule: declare everything the policy asks about, and check the "pre-existing conditions" line before you buy.
 
 ## How insurers define "pre-existing"
 
@@ -32,6 +35,8 @@ A pre-existing condition is generally anything you knew about, were treated for 
 - conditions under investigation or awaiting surgery;
 - medicines taken regularly;
 - recent hospital stays.
+
+There is no single official list of pre-existing conditions: each insurer defines them in its own conditions and questionnaire, so the questionnaire is the real list for that policy.
 
 Some policies also apply a **stability clause**: the condition must have been stable — no change in treatment, no hospital admission — for a period before departure (often 3 to 12 months).
 
@@ -65,4 +70,4 @@ If you have a claim abroad, the insurer will ask for your medical records. An un
 
 ## Bottom line
 
-A cheap policy that excludes your condition protects you against everything except the most likely problem. Compare the pre-existing conditions line first, declare honestly, and keep the confirmation of what the insurer accepted.
+A cheap policy that excludes your condition protects you against everything except the most likely problem. Compare the pre-existing conditions line first, declare honestly, and keep the confirmation of what the insurer accepted. You can [compare policies for your trip](page:compare) and read that line on each offer.
