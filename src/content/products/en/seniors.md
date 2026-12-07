@@ -35,7 +35,15 @@ picks:
             - The highest medical expenses limit of these policies
             - Repatriation at actual cost and funeral expenses
             - No cancellation cover; pre-existing conditions not listed as covered
-      note: "Tip: if no offer appears when you add cancellation cover, try without it, because World Travel already includes cancellation. For residents of the UK, the US and Australia, none of the policies currently in our comparison lists cover for pre-existing conditions: if you have one, declare it when asked and check the exclusions in the IPID before buying."
+        - name: Safe World
+          insurer: Mutuaide
+          badge: Annual · UK residents
+          points:
+            - Annual multi-trip policy, trips up to 90 days each
+            - Pre-existing conditions listed as covered (conditions apply)
+            - Accepts travellers up to age 79
+            - Cancellation for any justified reason
+      note: "Tip: if no offer appears when you add cancellation cover, try without it, because World Travel already includes cancellation. For single trips, none of the policies currently shown to residents of the UK, the US and Australia lists cover for pre-existing conditions; UK residents up to 79 can choose the annual Safe World policy, which does. Declare your conditions when asked and check the exclusions in the IPID before buying."
     - market: eea
       items:
         - name: Go Protect
@@ -88,7 +96,7 @@ We deliberately combine the "over 65" and "over 70" questions here: the same che
 
 ## Pre-existing conditions
 
-A condition you already have is the most common reason for a refused claim. Read our guide to [pre-existing medical conditions](key:pre-existing): it explains what "declared", "stable" and "excluded" mean and how a condition can be covered. In our comparison, the policies that list pre-existing condition cover (Mutuaide Go Protect and AIG SafeTrip Tourism) are currently offered to residents of the EU, the EEA and Switzerland; for residents of the UK, the US and Australia, none of the policies currently shown lists that cover. Carry your prescriptions in their original packaging, with a doctor's letter for injectables or controlled medicines.
+A condition you already have is the most common reason for a refused claim. Read our guide to [pre-existing medical conditions](key:pre-existing): it explains what "declared", "stable" and "excluded" mean and how a condition can be covered. In our comparison, the policies that list pre-existing condition cover (Mutuaide Go Protect and AIG SafeTrip Tourism) are currently offered to residents of the EU, the EEA and Switzerland; for residents of the UK, the US and Australia, none of the single-trip policies currently shown lists that cover. UK residents up to age 79 can choose the annual policy Safe World (Mutuaide), which lists pre-existing cover. Carry your prescriptions in their original packaging, with a doctor's letter for injectables or controlled medicines.
 
 ## Repatriation and assistance
 

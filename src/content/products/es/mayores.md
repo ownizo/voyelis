@@ -53,7 +53,7 @@ picks:
             - Acepta viajeros hasta 80 años
             - El límite de gastos médicos más alto de estas pólizas
             - Sin cancelación; enfermedades previas no indicadas como cubiertas
-      note: "Con residencia fuera de la UE/EEE y Suiza, el comparador no muestra actualmente ninguna póliza que cubra enfermedades previas. Si no aparece ninguna oferta con cancelación, prueba sin ella: World Travel ya la incluye."
+      note: "Con residencia fuera de la UE/EEE y Suiza, el comparador no muestra actualmente ninguna póliza de viaje único que cubra enfermedades previas; con residencia en el Reino Unido, la póliza anual Safe World sí las cubre (hasta 79 años). Si no aparece ninguna oferta con cancelación, prueba sin ella: World Travel ya la incluye."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cruise]
 sources:
   - title: "OCU — Seguros de asistencia en viajes"

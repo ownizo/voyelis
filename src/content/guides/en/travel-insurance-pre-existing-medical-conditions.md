@@ -6,10 +6,46 @@ seoTitle: "Travel Insurance for Pre-Existing Conditions: 2027 Guide"
 description: "Holiday and travel insurance with pre-existing medical conditions: how insurers define them, what is excluded, why declaring matters and how to compare."
 category: medical
 pubDate: 2026-11-29
-updatedDate: 2026-12-06
+updatedDate: 2026-12-07
 readingTime: 7
 order: 40
 ctaLabel: Compare policies that list pre-existing condition cover
+picks:
+  title: "Policies in our comparison that list pre-existing condition cover"
+  intro: "Which policies you can buy depends on your country of residence. These are the ones the comparison currently shows with pre-existing conditions listed as covered."
+  button: "Compare policies"
+  disclaimer: "Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: "Go Protect"
+          insurer: "Mutuaide"
+          badge: "Single trip"
+          points:
+            - "Pre-existing conditions listed as covered (conditions apply)"
+            - "Travellers up to age 99"
+            - "Cancellation for any justified reason, up to €12,000"
+            - "Medical expenses up to €300,000"
+        - name: "SafeTrip Tourism"
+          insurer: "AIG"
+          badge: "Single trip"
+          points:
+            - "Pre-existing conditions listed as covered (conditions apply)"
+            - "Travellers up to age 98"
+            - "Medical expenses up to €500,000"
+            - "Cancellation up to €12,000"
+      note: "Several trips a year? The annual policies Go Annual (Mutuaide) and Safe World also list pre-existing cover, up to age 79."
+    - market: intl
+      items:
+        - name: "Safe World"
+          insurer: "Mutuaide"
+          badge: "Annual multi-trip"
+          points:
+            - "Shown to residents of the UK"
+            - "Pre-existing conditions listed as covered (conditions apply)"
+            - "Travellers up to age 79, trips up to 90 days each"
+            - "Cancellation for any justified reason"
+      note: "For single trips, none of the policies the comparison currently shows to residents of the UK, the US or Australia lists pre-existing cover, and residents of the US and Australia are not offered an annual policy. Declare your conditions when asked and read the exclusions in the IPID."
 related: [medical-cover, pregnancy, how-to-compare]
 sources:
   - title: "Money Helper (UK) — Travel insurance with a pre-existing medical condition"

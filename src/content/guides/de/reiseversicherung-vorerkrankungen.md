@@ -6,9 +6,46 @@ seoTitle: "Reiseversicherung mit Vorerkrankungen"
 description: "Wie Versicherer Vorerkrankungen definieren, was meist ausgeschlossen ist, warum die Angabe wichtig ist und wie Sie mit chronischer Erkrankung vergleichen."
 category: medical
 pubDate: 2026-11-29
+updatedDate: 2026-12-07
 readingTime: 7
 order: 40
 ctaLabel: Tarife mit Schutz bei Vorerkrankungen vergleichen
+picks:
+  title: "Tarife in unserem Vergleich mit Deckung für Vorerkrankungen"
+  intro: "Welche Tarife Sie abschließen können, hängt vom Wohnsitzland ab. Diese Tarife zeigt der Vergleich derzeit mit Vorerkrankungen als versichert an."
+  button: "Tarife vergleichen"
+  disclaimer: "Zusammenfassung auf Basis der Vergleichsdaten vom Dezember 2026. Altersgrenzen und Leistungen können sich ändern: Maßgeblich sind die im Vergleich angezeigten Angebote und das IPID jedes Tarifs. Voyelis verkauft keine Versicherungen; die Tarife verkauft HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: "Go Protect"
+          insurer: "Mutuaide"
+          badge: "Einzelreise"
+          points:
+            - "Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)"
+            - "Reisende bis 99 Jahre"
+            - "Reiserücktritt aus jedem nachgewiesenen Grund, bis 12.000 €"
+            - "Krankenkosten bis 300.000 €"
+        - name: "SafeTrip Tourism"
+          insurer: "AIG"
+          badge: "Einzelreise"
+          points:
+            - "Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)"
+            - "Reisende bis 98 Jahre"
+            - "Krankenkosten bis 500.000 €"
+            - "Reiserücktritt bis 12.000 €"
+      note: "Mehrere Reisen im Jahr? Die Jahrestarife Go Annual (Mutuaide) und Safe World führen Vorerkrankungen ebenfalls als versichert auf, bis 79 Jahre."
+    - market: intl
+      items:
+        - name: "Safe World"
+          insurer: "Mutuaide"
+          badge: "Jahresreiseversicherung"
+          points:
+            - "Für Wohnsitz im Vereinigten Königreich"
+            - "Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)"
+            - "Reisende bis 79 Jahre, je Reise bis 90 Tage"
+            - "Reiserücktritt aus jedem nachgewiesenen Grund"
+      note: "Für Einzelreisen zeigt der Vergleich bei Wohnsitz im Vereinigten Königreich, in den USA oder in Australien derzeit keinen Tarif mit Deckung für Vorerkrankungen; für Wohnsitz in den USA und Australien gibt es auch keinen Jahrestarif."
 related: [medical-cover, pregnancy, how-to-compare]
 sources:
   - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"

@@ -8,10 +8,46 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
-updatedDate: 2026-11-29
+updatedDate: 2026-12-07
 ctaLabel: "Comparar seguros de viaje anuales"
 compare:
   purpose: annual
+picks:
+  title: "Pólizas anuales de nuestro comparador"
+  intro: "Las pólizas anuales multiviaje no se ofrecen en todos los países. Estas son las que muestra actualmente el comparador."
+  button: "Comparar pólizas anuales"
+  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: "Go Annual"
+          insurer: "Mutuaide"
+          badge: "Hasta 79 años"
+          points:
+            - "Gastos médicos hasta 500.000 €"
+            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Hasta 90 días por viaje"
+            - "Cancelación por cualquier motivo justificado, hasta 7.000 €"
+        - name: "Secure Annual"
+          insurer: "IMA Assurances"
+          badge: "Más gastos médicos"
+          points:
+            - "Gastos médicos hasta 1.000.000 €"
+            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Viajeros hasta 74 años, hasta 90 días por viaje"
+            - "Cancelación hasta 6.000 €"
+      note: "También se muestra Safe World (Mutuaide), hasta 79 años."
+    - market: intl
+      items:
+        - name: "Safe World"
+          insurer: "Mutuaide"
+          badge: "Residentes en el Reino Unido"
+          points:
+            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Viajeros hasta 79 años"
+            - "Hasta 90 días por viaje"
+            - "Cancelación por cualquier motivo justificado"
+      note: "Residentes en EE. UU., Australia y la mayoría de países fuera de la UE: el comparador no muestra actualmente ninguna póliza anual; compara cada viaje por separado."
 related: [credit-card, cost, how-to-compare, extend-abroad]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"

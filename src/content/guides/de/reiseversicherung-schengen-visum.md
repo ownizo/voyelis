@@ -9,10 +9,42 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 3
-updatedDate: 2026-12-06
+updatedDate: 2026-12-07
 ctaLabel: "Schengen-Visum-Versicherung vergleichen"
 compare:
   purpose: schengen
+picks:
+  title: "Schengen-Visum-Tarife in unserem Vergleich"
+  intro: "Diese Tarife stellen ein Schengen-Zertifikat aus und werden Visumantragstellern derzeit im Vergleich angezeigt. Die Preise hängen von Wohnsitz, Alter und Reisedauer ab."
+  button: "Schengen-Visum-Versicherung vergleichen"
+  disclaimer: "Zusammenfassung auf Basis der Vergleichsdaten vom Dezember 2026. Altersgrenzen und Leistungen können sich ändern: Maßgeblich sind die im Vergleich angezeigten Angebote und das IPID jedes Tarifs. Voyelis verkauft keine Versicherungen; die Tarife verkauft HelloSafe."
+  groups:
+    - market: all
+      items:
+        - name: "Go Schengen"
+          insurer: "Mutuaide"
+          badge: "Schengen-Zertifikat"
+          points:
+            - "30.000 € Krankenschutz, das Visum-Minimum"
+            - "Rücktransport zu tatsächlichen Kosten, Assistance rund um die Uhr"
+            - "Beitrag zurück bei Visumablehnung (siehe IPID)"
+            - "Reisende bis 75 Jahre"
+        - name: "Gold Plan"
+          insurer: "Vyv International Assistance"
+          badge: "Über dem Minimum"
+          points:
+            - "80.000 € Krankenschutz"
+            - "Schengen-Zertifikat, gültig in allen Schengen-Staaten"
+            - "Beitrag zurück bei Visumablehnung (siehe IPID)"
+            - "Reisende bis 75 Jahre"
+        - name: "Schengen Start"
+          insurer: "AIG"
+          badge: "Vorerkrankungen"
+          points:
+            - "Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)"
+            - "30.000 € Krankenschutz und Schengen-Zertifikat"
+            - "Reisende bis 69 Jahre"
+      note: "Über 75? Der Vergleich zeigt derzeit keinen Schengen-Visum-Tarif über dieses Alter hinaus. Keiner dieser Tarife enthält einen Reiserücktritt."
 related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
 sources:
   - title: "EU — Visakodex, Verordnung (EG) Nr. 810/2009 (Art. 15: Reisekrankenversicherung)"

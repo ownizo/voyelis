@@ -9,8 +9,10 @@ import type { Locale } from '../i18n/routes';
 interface Props {
     picks: NonNullable<CollectionEntry<'products'>['data']['picks']>;
     locale: Locale;
+    /** Where the button goes: the embedded comparator by default, the compare page on guides. */
+    href?: string;
 }
-const { picks, locale } = Astro.props;
+const { picks, locale, href = '#compare-form' } = Astro.props;
 // Same default residence as QuoteForm.astro: en → GB (intl), de/fr/es → DE/FR/ES (eea).
 const defaultMarket = locale === 'en' ? 'intl' : 'eea';
 const shown = picks.groups.some((g) => g.market === defaultMarket) ? defaultMarket : picks.groups[0]?.market;
@@ -22,7 +24,7 @@ const shown = picks.groups.some((g) => g.market === defaultMarket) ? defaultMark
         {picks.intro && <p class="mt-3 max-w-2xl text-ink-soft">{picks.intro}</p>}
         {
             picks.groups.map((group) => (
-                <div data-market={group.market} hidden={group.market !== shown}>
+                <div data-market={group.market} hidden={group.market !== 'all' && group.market !== shown}>
                     <div class="mt-7 grid gap-4 md:grid-cols-2">
                         {group.items.map((item) => (
                             <article class="flex flex-col rounded-3xl border border-ink/10 bg-paper/60 p-6">
@@ -44,7 +46,7 @@ const shown = picks.groups.some((g) => g.market === defaultMarket) ? defaultMark
                 </div>
             ))
         }
-        <a href="#compare-form" data-cta="picks" class="btn-cta mt-7 w-full px-8 py-4 text-base sm:w-auto">{picks.button}</a>
+        <a href={href} data-cta="picks" class="btn-cta mt-7 w-full px-8 py-4 text-base sm:w-auto">{picks.button}</a>
         <p class="mt-4 text-xs leading-relaxed text-ink/60">{picks.disclaimer}</p>
     </div>
 </section>
@@ -56,10 +58,33 @@ const shown = picks.groups.some((g) => g.market === defaultMarket) ? defaultMark
     const apply = (residence: unknown) => {
         if (!box || typeof residence !== 'string') return;
         const market = EEA.has(residence.toUpperCase()) ? 'eea' : 'intl';
-        const groups = box.querySelectorAll<HTMLElement>('[data-market]');
+        const groups = box.querySelectorAll<HTMLElement>('[data-market]:not([data-market="all"])');
         if (![...groups].some((g) => g.dataset.market === market)) return;
         groups.forEach((g) => (g.hidden = g.dataset.market !== market));
     };
     apply((window as any).vyResidence);
     window.addEventListener('vy:residence', (e) => apply((e as CustomEvent).detail?.residence));
+    // Guides have no comparator widget: look the visitor's country up ourselves (same cache as QuoteForm.astro).
+    if (box?.querySelector('[data-market="eea"], [data-market="intl"]') && !document.getElementById('quote-widget')) {
+        let cached: string | null = null;
+        try {
+            cached = sessionStorage.getItem('vy-geo');
+        } catch {
+            /* storage unavailable */
+        }
+        if (cached !== null) apply(cached || undefined);
+        else
+            fetch('/api/geo', { cache: 'no-store' })
+                .then((r) => (r.ok ? r.json() : null))
+                .then((d) => {
+                    const c = typeof d?.country === 'string' && /^[A-Z]{2}$/.test(d.country) ? d.country : '';
+                    try {
+                        sessionStorage.setItem('vy-geo', c);
+                    } catch {
+                        /* storage unavailable */
+                    }
+                    if (c) apply(c);
+                })
+                .catch(() => {});
+    }
 </script>

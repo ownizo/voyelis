@@ -8,10 +8,46 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
-updatedDate: 2026-11-29
+updatedDate: 2026-12-07
 ctaLabel: "Compare annual multi-trip policies"
 compare:
   purpose: annual
+picks:
+  title: "Annual policies in our comparison"
+  intro: "Annual multi-trip policies are not offered in every country. These are the ones the comparison currently shows."
+  button: "Compare annual policies"
+  disclaimer: "Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: "Go Annual"
+          insurer: "Mutuaide"
+          badge: "Up to age 79"
+          points:
+            - "Medical expenses up to €500,000"
+            - "Pre-existing conditions listed as covered (conditions apply)"
+            - "Trips up to 90 days each"
+            - "Cancellation for any justified reason, up to €7,000"
+        - name: "Secure Annual"
+          insurer: "IMA Assurances"
+          badge: "Highest medical limit"
+          points:
+            - "Medical expenses up to €1,000,000"
+            - "Pre-existing conditions listed as covered (conditions apply)"
+            - "Travellers up to age 74, trips up to 90 days"
+            - "Cancellation up to €6,000"
+      note: "Safe World (Mutuaide) is also shown, up to age 79."
+    - market: intl
+      items:
+        - name: "Safe World"
+          insurer: "Mutuaide"
+          badge: "For UK residents"
+          points:
+            - "Pre-existing conditions listed as covered (conditions apply)"
+            - "Travellers up to age 79"
+            - "Trips up to 90 days each"
+            - "Cancellation for any justified reason"
+      note: "Residents of the US, Australia and most other non-EU countries: the comparison currently shows no annual policy, so compare each trip separately."
 related: [credit-card, cost, how-to-compare, extend-abroad]
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"

@@ -34,7 +34,7 @@ const picks = z
         disclaimer: z.string(),
         groups: z.array(
             z.object({
-                market: z.enum(['eea', 'intl']),
+                market: z.enum(['eea', 'intl', 'all']),
                 items: z.array(z.object({ name: z.string(), insurer: z.string(), badge: z.string().optional(), points: z.array(z.string()).max(5) })).max(3),
                 note: z.string().optional()
             })
@@ -66,6 +66,7 @@ const guides = defineCollection({
         /** Label of the contextual CTA, e.g. "Compare travel insurance for Japan". */
         ctaLabel: z.string().optional(),
         compare,
+        picks,
         /** translationKeys of guides to suggest first under "Keep reading". */
         related: z.array(z.string()).default([]),
         sources,

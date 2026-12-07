@@ -6,11 +6,44 @@ seoTitle: "Schengen-Versicherung für russische Staatsbürger"
 description: "Russische Antragsteller brauchen weiterhin 30.000 € Reisekrankenversicherung je Schengen-Visum. Seit Ende 2025 gibt es meist nur Einmalvisa – jede Reise heißt neues Visum, neue Police."
 category: visas
 pubDate: 2026-11-29
+updatedDate: 2026-12-07
 readingTime: 5
 order: 84
 ctaLabel: Schengen-Visum-Versicherung vergleichen
 compare:
   purpose: schengen
+picks:
+  title: "Schengen-Visum-Tarife in unserem Vergleich"
+  intro: "Diese Tarife stellen ein Schengen-Zertifikat aus und werden Visumantragstellern derzeit im Vergleich angezeigt. Die Preise hängen von Wohnsitz, Alter und Reisedauer ab."
+  button: "Schengen-Visum-Versicherung vergleichen"
+  disclaimer: "Zusammenfassung auf Basis der Vergleichsdaten vom Dezember 2026. Altersgrenzen und Leistungen können sich ändern: Maßgeblich sind die im Vergleich angezeigten Angebote und das IPID jedes Tarifs. Voyelis verkauft keine Versicherungen; die Tarife verkauft HelloSafe."
+  groups:
+    - market: all
+      items:
+        - name: "Go Schengen"
+          insurer: "Mutuaide"
+          badge: "Schengen-Zertifikat"
+          points:
+            - "30.000 € Krankenschutz, das Visum-Minimum"
+            - "Rücktransport zu tatsächlichen Kosten, Assistance rund um die Uhr"
+            - "Beitrag zurück bei Visumablehnung (siehe IPID)"
+            - "Reisende bis 75 Jahre"
+        - name: "Gold Plan"
+          insurer: "Vyv International Assistance"
+          badge: "Über dem Minimum"
+          points:
+            - "80.000 € Krankenschutz"
+            - "Schengen-Zertifikat, gültig in allen Schengen-Staaten"
+            - "Beitrag zurück bei Visumablehnung (siehe IPID)"
+            - "Reisende bis 75 Jahre"
+        - name: "Schengen Start"
+          insurer: "AIG"
+          badge: "Vorerkrankungen"
+          points:
+            - "Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)"
+            - "30.000 € Krankenschutz und Schengen-Zertifikat"
+            - "Reisende bis 69 Jahre"
+      note: "Über 75? Der Vergleich zeigt derzeit keinen Schengen-Visum-Tarif über dieses Alter hinaus. Keiner dieser Tarife enthält einen Reiserücktritt. Wohnsitz in Russland: Der Vergleich zeigt für ein Schengen-Visum derzeit nur die Tarife von Vyv International Assistance (Silver und Gold)."
 related: [schengen, schengen-refused, schengen-30k-50k]
 sources:
   - title: "EU — strengere Visaregeln für russische Staatsangehörige (Nov. 2025, engl.)"
