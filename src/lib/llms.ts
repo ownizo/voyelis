@@ -61,8 +61,33 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
         out.push('');
         return out;
     }
+    const MARKET: Record<string, string> = { eea: 'Residents of the EU, EEA or Switzerland', intl: 'Residents of other countries (UK, US, Australia…)', all: 'All residences' };
+    // Policies highlighted on the page (frontmatter `picks`), so assistants see the same recommendations as visitors.
+    const picksText = (p: (typeof products)[number]['data']['picks']) => {
+        if (!p) return [];
+        const lines = [`## ${p.title}`, ''];
+        if (p.intro) lines.push(p.intro, '');
+        for (const gr of p.groups) {
+            lines.push(`**${MARKET[gr.market]}**`, '');
+            for (const it of gr.items) lines.push(`- ${it.name} (${it.insurer}): ${it.points.join('; ')}`);
+            if (gr.note) lines.push('', gr.note);
+            lines.push('');
+        }
+        lines.push(p.disclaimer, '');
+        return lines;
+    };
+    for (const p of products) {
+        out.push(`---`, '', `# ${p.data.title}`, '', `Source: ${url(productPath(locale, productSlug(p)))}`, '', p.data.description, '');
+        out.push(...picksText(p.data.picks));
+        out.push(absolutise(p.body ?? '', locale), '');
+        if (p.data.faqs.length) {
+            out.push(`## ${ui.guides.faq}`, '');
+            for (const { q, a } of p.data.faqs) out.push(`**${q}**`, '', a, '');
+        }
+    }
     for (const g of posts) {
         out.push(`---`, '', `# ${g.data.title}`, '', `Source: ${url(guidePath(locale, guideSlug(g)))}`, '', g.data.description, '');
+        out.push(...picksText(g.data.picks));
         // Internal links become absolute so they still work out of context.
         out.push(absolutise(g.body ?? '', locale), '');
         if (g.data.faqs.length) {

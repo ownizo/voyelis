@@ -53,3 +53,5 @@ Mindestens **30.000 €** für Behandlung und Rücktransport, gültig im ganzen 
 ## Fazit
 
 Die EHIC für das staatliche System mitnehmen, in Urlaubsorten aber mit privater Behandlung rechnen. Solide Grenzen für Behandlung und Rücktransport wählen, Surfen oder Wandern ergänzen und den Rücktrittsschutz bei der Buchung abschließen.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

@@ -47,3 +47,5 @@ Singapur ist ein großes Drehkreuz. Auch beim reinen Umstieg sollten Geltungsber
 ## Fazit
 
 Sicherheit und Effizienz Singapurs sollten nicht zu niedrigen Summen verleiten: Die Klinikrechnungen gehören zu den höchsten Asiens.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

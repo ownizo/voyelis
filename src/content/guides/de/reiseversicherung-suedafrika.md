@@ -46,3 +46,5 @@ Haikäfigtauchen, Bungee, Surfen und Wandern am Tafelberg oder in den Drakensber
 ## Fazit
 
 Zuerst Privatbehandlung und Evakuierung versichern, dann Sportliste und Diebstahlbedingungen prüfen.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

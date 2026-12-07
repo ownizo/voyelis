@@ -50,3 +50,5 @@ ETIAS was planned for late 2026 but, as of November 2026, it was not operating a
 ## Bottom line
 
 No visa, no mandatory insurance — but a transatlantic medical repatriation is exactly the kind of bill travel insurance exists for.
+
+See also [€30,000 or €50,000 of cover](key:schengen-30k-50k).

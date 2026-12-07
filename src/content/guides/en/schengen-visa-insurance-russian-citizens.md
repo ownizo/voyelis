@@ -87,3 +87,5 @@ If you are a Russian national living in another country (Serbia, Turkey, the UAE
 ## Bottom line
 
 Plan one visa and one certificate per trip, check national entry restrictions, and keep the certificate with you at the border.
+
+Related: our main guide to [Schengen visa travel insurance](key:schengen) and [€30,000 or €50,000 of cover](key:schengen-30k-50k).

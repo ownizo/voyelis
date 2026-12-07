@@ -2,7 +2,7 @@
 lang: de
 translationKey: schengen
 title: 'Reiseversicherung für das Schengen-Visum: Anforderungen und Nachweis'
-seoTitle: "Reiseversicherung Schengen-Visum: 30.000 € Mindestschutz"
+seoTitle: "Krankenversicherung Schengen-Visum: 30.000 € Mindestschutz"
 description: "Krankenversicherung fürs Schengen-Visum: mindestens 30.000 €, gültig im gesamten Schengen-Raum. So erhalten Sie den Nachweis. Jetzt Angebote vergleichen."
 category: trip-types
 pubDate: 2026-11-27

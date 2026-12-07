@@ -54,3 +54,5 @@ Gastroenteritis, cortes de coral infectados y mordeduras de perro o mono (con va
 ## En resumen
 
 Para Bali, la póliza adecuada es la que paga una evacuación y no excluye lo que vas a hacer. Compara primero coberturas y después precio.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

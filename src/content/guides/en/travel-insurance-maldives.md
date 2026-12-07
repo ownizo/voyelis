@@ -54,3 +54,5 @@ Overwater villas, seaplane transfers and all-inclusive packages are usually prep
 ## Bottom line
 
 On an island an hour from a hospital, the evacuation line of your policy is the one you would use. Compare on evacuation, diving and cancellation, then on price.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

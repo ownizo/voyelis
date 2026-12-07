@@ -55,3 +55,5 @@ Deutsche, Österreicher und Schweizer reisen für touristische Kurzaufenthalte i
 ## Fazit
 
 Die kostenlose öffentliche Versorgung ist ein Notnetz, kein Plan. Versichern Sie Privatbehandlung, Evakuierung und Ihre Wertsachen.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

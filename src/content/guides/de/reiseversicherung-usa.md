@@ -79,3 +79,5 @@ Für New York gibt es keine eigene „New-York-Versicherung“: Entscheidend ist
 ## Weiterlesen
 
 Lesen Sie, [wie viel Auslandskrankenschutz sinnvoll ist](key:medical-cover), [was bei einem Krankenhausaufenthalt im Ausland passiert](key:accident-hospital) und, wenn Sie fahren, [Mietwagenunfälle im Ausland](key:rental-car).
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

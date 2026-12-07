@@ -50,3 +50,5 @@ Muchos combinan India con Nepal o el Sudeste Asiático durante meses. Revisa la 
 ## En resumen
 
 Las facturas médicas en ciudad son asumibles; una evacuación desde la montaña, no. Elige evacuación por el coste real y un límite de altitud acorde con tus planes.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

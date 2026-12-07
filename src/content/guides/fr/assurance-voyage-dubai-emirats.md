@@ -57,3 +57,5 @@ Certains médicaments (antalgiques, anxiolytiques) sont contrôlés et peuvent n
 ## À retenir
 
 Vérifiez d’abord votre mode d’entrée, puis comparez frais médicaux, paiement direct et activités. Pour une escale, assurez tout le voyage.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

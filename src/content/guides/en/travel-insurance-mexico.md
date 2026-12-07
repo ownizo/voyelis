@@ -53,3 +53,5 @@ If your itinerary includes the United States, make sure the policy explicitly co
 ## Bottom line
 
 Mexico's resorts make travel feel easy, but medical bills are private-sector bills. Choose solid medical cover first, then cancellation if you travel during hurricane season.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

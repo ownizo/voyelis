@@ -57,3 +57,5 @@ Una póliza de vacaciones puede terminar a los 30–90 días por viaje o excluir
 ## En resumen
 
 Sin convenio, el seguro de viaje es tu única protección. Cubre gastos médicos, ambulancia y evacuación, y ajusta la duración a tu visado.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

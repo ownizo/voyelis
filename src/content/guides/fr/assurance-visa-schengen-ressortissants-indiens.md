@@ -93,3 +93,5 @@ Certains assureurs remboursent la prime sur présentation de la lettre de refus 
 ## À retenir
 
 Choisissez le type de voyage **visa Schengen** dans le comparateur et vérifiez l’attestation avant de déposer le dossier.
+
+À lire aussi : notre guide principal [assurance voyage visa Schengen](key:schengen).

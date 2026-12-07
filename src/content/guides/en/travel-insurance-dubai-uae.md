@@ -57,3 +57,5 @@ Some medicines, including certain painkillers and sedatives, are controlled in t
 ## Bottom line
 
 Check your visa route first, then compare policies on medical limits, direct payment and the activities you plan. For a stopover, insure the whole journey, not only the final destination.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

@@ -64,3 +64,5 @@ Desde 2025, todo viajero extranjero debe rellenar en línea la **Thailand Digita
 ## En resumen
 
 Tailandia es barata y eso tienta a elegir la póliza más económica. Lo caro es lo imprevisto: una caída en moto o una evacuación en lancha. Compara por gastos médicos, evacuación y las actividades que de verdad vas a hacer.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

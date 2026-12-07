@@ -54,3 +54,5 @@ Gastro-entérites, coupures de corail infectées, morsures de chien ou de singe 
 ## À retenir
 
 Pour Bali, le bon contrat est celui qui paie une évacuation et n’exclut pas ce que vous ferez vraiment. Comparez d’abord les garanties, ensuite le prix.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

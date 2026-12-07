@@ -54,3 +54,5 @@ Gastroenteritis, infected coral cuts and dog or monkey bites (which need rabies 
 ## Bottom line
 
 For Bali, the right policy is the one that pays for an evacuation and does not exclude what you will actually do. Compare on medical cover and activities first; price comes after.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

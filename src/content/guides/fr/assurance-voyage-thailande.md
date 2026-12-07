@@ -64,3 +64,5 @@ Location de voiture ou de scooter ? Lisez [accident avec une voiture de location
 ## À retenir
 
 La Thaïlande est bon marché, ce qui pousse à choisir le contrat le moins cher. Ce qui coûte, c’est l’imprévu : une chute de scooter ou une évacuation en bateau rapide. Comparez sur les frais médicaux, l’évacuation et les activités que vous prévoyez vraiment.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

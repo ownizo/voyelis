@@ -50,3 +50,5 @@ Seit dem **1. Januar 2022** müssen alle Pistennutzer in Italien eine **Haftpfli
 ## Fazit
 
 Die EHIC mitnehmen, aber für private Behandlung, Rücktransport und Reiseprobleme eine Reiseversicherung abschließen. Wer Ski fährt, sollte vor dem Lift eine in Italien gültige Haftpflicht haben.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

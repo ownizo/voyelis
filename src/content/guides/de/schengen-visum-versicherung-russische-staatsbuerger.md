@@ -87,3 +87,5 @@ Russische Staatsangehörige mit Wohnsitz in einem anderen Land (Serbien, Türkei
 ## Fazit
 
 Planen Sie pro Reise ein Visum und eine Bestätigung, prüfen Sie nationale Einreisebeschränkungen und führen Sie die Bestätigung an der Grenze mit.
+
+Weiterlesen: unser Hauptratgeber zur [Reiseversicherung für das Schengen-Visum](key:schengen) und [30.000 € oder 50.000 €?](key:schengen-30k-50k).

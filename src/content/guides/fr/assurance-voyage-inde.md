@@ -50,3 +50,5 @@ Beaucoup combinent l’Inde avec le Népal ou l’Asie du Sud-Est sur plusieurs 
 ## À retenir
 
 Les factures médicales en ville restent raisonnables ; les évacuations depuis la montagne, non. Choisissez l’évacuation aux frais réels et une limite d’altitude adaptée à votre projet.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

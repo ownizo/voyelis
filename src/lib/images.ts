@@ -98,6 +98,9 @@ export const GUIDE_IMAGES: Record<string, string> = {
     'schengen-china': 'schengen-vienna',
     'schengen-russia': 'schengen-vienna',
     'schengen-family': 'schengen-amsterdam',
+    'schengen-over-75': 'schengen-amsterdam',
+    'over-80': 'seniors-seaside-bench',
+    'annual-over-65': 'seniors-seaside-bench',
     'schengen-us': 'schengen-amsterdam',
     // Topics and traveller profiles
     'evacuation-repatriation': 'air-ambulance',

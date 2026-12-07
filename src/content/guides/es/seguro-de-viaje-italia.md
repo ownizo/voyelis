@@ -54,3 +54,5 @@ Al menos **30.000 €** en gastos médicos y repatriación en todo el espacio Sc
 ## En resumen
 
 Lleva la TSE si la tienes, pero contrata un seguro de viaje para la sanidad privada, la repatriación y los imprevistos. Si esquías, ten una RC válida en Italia antes de llegar a los remontes.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

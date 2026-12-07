@@ -82,3 +82,5 @@ Reisegruppen nutzen oft eine Gruppenbestätigung; Namen und Daten jedes Reisende
 ## Fazit
 
 Die Regeln sind überall gleich, die Details der Checklisten unterscheiden sich. Vergleichen Sie mit dem Reisetyp **Schengen-Visum** und gleichen Sie die Bestätigung mit der Liste Ihres Konsulats ab. Höhere Summen werden immer akzeptiert – siehe [30.000 € oder 50.000 €](key:schengen-30k-50k).
+
+Weiterlesen: unser Hauptratgeber zur [Reiseversicherung für das Schengen-Visum](key:schengen).

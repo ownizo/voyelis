@@ -57,3 +57,5 @@ Urlaubstarife enden oft nach 30 bis 90 Tagen pro Reise oder schließen Arbeitsun
 ## Fazit
 
 Ohne Abkommen ist die Auslandsreisekrankenversicherung Ihr einziger Schutz. Versichern Sie Krankheitskosten, Krankenwagen und Evakuierung und passen Sie die Laufzeit an Ihr Visum an.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

@@ -80,3 +80,5 @@ No existe un «seguro para Nueva York»: lo que necesitas es una póliza cuyo á
 ## Sigue leyendo
 
 Consulta [cuánta cobertura médica necesitas](key:medical-cover), [qué pasa si te hospitalizan en el extranjero](key:accident-hospital) y, si conduces, [accidentes con coche de alquiler](key:rental-car).
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

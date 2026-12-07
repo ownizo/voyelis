@@ -87,3 +87,5 @@ Un ciudadano ruso que vive en otro país (Serbia, Turquía, Emiratos…) suele s
 ## En resumen
 
 Planifica un visado y un certificado por viaje, revisa las restricciones nacionales y lleva el certificado en la frontera.
+
+Más información: nuestra guía principal del [seguro de viaje para el visado Schengen](key:schengen) y [30.000 € o 50.000 €](key:schengen-30k-50k).

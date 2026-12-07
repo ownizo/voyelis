@@ -50,3 +50,5 @@ ETIAS war für Ende 2026 geplant, war aber im November 2026 nicht in Betrieb; ei
 ## Fazit
 
 Kein Visum, keine Pflicht – aber ein transatlantischer Rücktransport ist genau die Rechnung, für die es die Reiseversicherung gibt.
+
+Siehe auch [30.000 € oder 50.000 €?](key:schengen-30k-50k).

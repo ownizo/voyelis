@@ -57,3 +57,5 @@ Bestimmte Medikamente (manche Schmerz- und Beruhigungsmittel) sind in den VAE ko
 ## Fazit
 
 Klären Sie zuerst den Einreiseweg, dann vergleichen Sie Krankheitskosten, Direktabrechnung und Ihre Aktivitäten. Beim Stopover die ganze Reise versichern.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

@@ -57,3 +57,5 @@ Algunos medicamentos (ciertos analgésicos y sedantes) están controlados y pued
 ## En resumen
 
 Comprueba primero tu vía de entrada y luego compara gastos médicos, pago directo y actividades. En una escala, asegura todo el viaje.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

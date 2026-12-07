@@ -53,3 +53,5 @@ Los españoles suelen entrar sin visado para viajes turísticos cortos. Desde el
 ## En resumen
 
 La sanidad pública gratuita es una red de seguridad, no un plan. Asegura la privada, la evacuación y tus objetos de valor.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

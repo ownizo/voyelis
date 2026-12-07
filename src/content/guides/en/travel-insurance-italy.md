@@ -56,3 +56,5 @@ The policy must cover at least **€30,000** in medical expenses and repatriatio
 ## Bottom line
 
 Take the EHIC or GHIC if you have one, but buy travel insurance for private care, repatriation and disruption. If you ski, make sure you have liability cover valid in Italy before you reach the lifts.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

@@ -59,6 +59,8 @@ faqs:
     a: Some insurers accept unstable conditions with a higher premium or an exclusion; others refuse. Travelling against medical advice is excluded by almost all policies.
   - q: "Is there a list of pre-existing conditions that travel insurance excludes?"
     a: "No universal list exists. Each insurer sets its own definition and medical questionnaire, so the questions you are asked are the list that applies to that policy. Chronic illnesses, conditions under investigation, regular medication and recent hospital stays are typical examples."
+  - q: "Can I get UK holiday insurance with pre-existing medical conditions?"
+    a: "Yes, from specialist and mainstream insurers that screen your conditions. In our comparison, UK residents currently find pre-existing cover on the annual Safe World policy (to age 79); the single-trip policies shown to UK residents do not list it. Declare every condition the questionnaire asks about."
 ---
 
 **Short answer:** you can often buy travel insurance with a pre-existing medical condition, but it depends on the policy: the condition may be excluded by default, covered only if it is stable, or covered after you declare it and accept a surcharge or an exclusion. The single most important rule: declare everything the policy asks about, and check the "pre-existing conditions" line before you buy.
@@ -85,6 +87,18 @@ Some policies also apply a **stability clause**: the condition must have been st
 | Covered after declaration | You answer medical questions; the insurer accepts, adds a premium or excludes specific conditions |
 
 On Voyelis, offers show a **"pre-existing conditions"** line when the insurer provides it. "Not included" means exactly that: plan accordingly.
+
+## Which policies in our comparison list pre-existing cover
+
+It depends on where you live. In December 2026, the comparison showed:
+
+| Your residence | Single trip | Annual multi-trip |
+| --- | --- | --- |
+| EU, EEA or Switzerland | Mutuaide Go Protect (to age 99), AIG SafeTrip Tourism (to 98) | Mutuaide Go Annual and Safe World (to 79), IMA Secure Annual (to 74) |
+| United Kingdom | None listed | Mutuaide Safe World (to 79, trips up to 90 days) |
+| United States, Australia | None listed | No annual policy shown |
+
+If you live in the UK and travel more than once a year, the annual policy is currently the only one in our comparison that lists pre-existing cover. Over 65? See [annual travel insurance over 65](key:annual-over-65).
 
 ## Declaring: why it matters
 

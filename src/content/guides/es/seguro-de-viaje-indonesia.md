@@ -53,3 +53,5 @@ Terremotos, tsunamis y erupciones son parte del paisaje; las nubes de ceniza cie
 ## En resumen
 
 Cuanto más te alejas de Bali, más se convierte tu póliza en una póliza de evacuación. Compara primero evacuación y deportes, después el precio.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

@@ -81,3 +81,5 @@ Die Summe ist nicht alles: **Rücktransport** (am besten nach tatsächlichen Kos
 ## Fazit
 
 30.000 € erfüllen die Vorgaben des Konsulats; mehr wählen Sie, damit die Police Sie wirklich schützt. Beides ist konform, wenn die übrigen Kriterien stimmen.
+
+Weiterlesen: unser Hauptratgeber zur [Reiseversicherung für das Schengen-Visum](key:schengen).

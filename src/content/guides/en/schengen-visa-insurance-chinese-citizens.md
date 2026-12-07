@@ -82,3 +82,5 @@ Tour groups often use a group certificate; make sure each traveller's name and d
 ## Bottom line
 
 The rules are the same across consulates; the details of the checklist differ. Compare offers with the **Schengen visa** trip type and match the certificate to your consulate's list. Higher limits than €30,000 are always accepted — see [€30,000 vs €50,000](key:schengen-30k-50k).
+
+Related: our main guide to [Schengen visa travel insurance](key:schengen).

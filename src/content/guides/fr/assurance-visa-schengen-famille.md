@@ -80,3 +80,5 @@ Conjoints, enfants et autres membres de la famille d’un citoyen de l’UE bén
 ## À retenir
 
 Vérifiez noms, dates et âges sur l’attestation avant le dépôt. Pour les voyageurs âgés, un plafond supérieur à 30 000 € est prudent — voir [30 000 € ou 50 000 €](key:schengen-30k-50k).
+
+À lire aussi : notre guide principal [assurance voyage visa Schengen](key:schengen).

@@ -49,3 +49,5 @@ Die Türkei ist ein großes Ziel für Haartransplantationen, Zahnbehandlungen un
 ## Fazit
 
 Verlassen Sie sich in der Türkei nicht auf die Krankenkassenkarte. Wählen Sie gute Krankheitskosten mit Direktabrechnung, ergänzen Sie geplante Aktivitäten – und rechnen Sie nicht mit Schutz für Wunschbehandlungen.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

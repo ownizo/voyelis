@@ -81,3 +81,5 @@ The limit is not everything: look at **repatriation** (actual cost is best), **e
 ## Bottom line
 
 Use €30,000 to satisfy the consulate; choose more if you want the policy to protect you properly. Both are compliant if the other criteria are met.
+
+Related: our main guide to [Schengen visa travel insurance](key:schengen).

@@ -82,3 +82,5 @@ Les voyages de groupe utilisent souvent une attestation collective ; le nom et l
 ## À retenir
 
 Les règles sont communes, les listes de pièces varient d’un consulat à l’autre. Comparez avec le type **visa Schengen** et faites correspondre l’attestation à la liste de votre consulat. Un plafond supérieur à 30 000 € est toujours accepté — voir [30 000 € ou 50 000 €](key:schengen-30k-50k).
+
+À lire aussi : notre guide principal [assurance voyage visa Schengen](key:schengen).

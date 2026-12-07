@@ -53,3 +53,5 @@ Si votre itinéraire passe par les États-Unis, le contrat doit les inclure expr
 ## À retenir
 
 Les resorts donnent une impression de facilité, mais les factures médicales sont celles du privé. Choisissez d’abord de bons frais médicaux, puis l’annulation si vous partez en saison des ouragans.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

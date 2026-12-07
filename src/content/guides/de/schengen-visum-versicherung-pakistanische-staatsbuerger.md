@@ -86,3 +86,5 @@ Manche Versicherer erstatten die Prämie gegen Vorlage des Bescheids – siehe [
 ## Fazit
 
 Eine konforme Bestätigung ist ein einfacher Punkt auf der Liste. Wählen Sie den Reisetyp **Schengen-Visum** und prüfen Sie die fünf Punkte vor dem Einreichen.
+
+Weiterlesen: unser Hauptratgeber zur [Reiseversicherung für das Schengen-Visum](key:schengen) und [30.000 € oder 50.000 €?](key:schengen-30k-50k).

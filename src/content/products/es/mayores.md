@@ -65,6 +65,8 @@ faqs:
     a: "No necesariamente. Muchas pólizas estándar te siguen aceptando, pero el precio sube con la edad y algunas limitan la duración o hacen más preguntas médicas. Tratamos 65 y 70 años en una sola página porque las comprobaciones son las mismas."
   - q: ¿Tengo que declarar mis enfermedades?
     a: "Sí, cuando la aseguradora lo pregunta. Una enfermedad no declarada puede llevar a rechazar un siniestro, incluso por una urgencia sin relación. Responde con sinceridad y guarda una copia."
+  - q: "¿Puedo contratar un seguro de viaje con más de 80 años?"
+    a: "Sí, pero te aceptan menos pólizas. En nuestro comparador, los residentes en la UE, el EEE o Suiza pueden elegir Go Protect (hasta 99) o AIG SafeTrip Tourism (hasta 98). Indica la edad exacta de cada viajero."
 ---
 
 **Respuesta corta:** a partir de 65 años, y aún más de 70, el seguro de viaje sigue disponible pero las reglas se endurecen: límites de edad según el producto, más preguntas médicas y precios más altos. Elige límites médicos altos y repatriación a coste real, declara tus enfermedades tal como se pregunta y comprueba que la cancelación cubre si tú o un familiar cercano enfermáis.
@@ -81,6 +83,17 @@ faqs:
 | Cancelación | Enfermedad del cónyuge, hijos o nietos entre las causas cubiertas |
 
 Agrupamos a propósito «más de 65» y «más de 70»: las comprobaciones son las mismas; solo cambian el precio y el número de ofertas.
+
+## Más de 70, 75 y 80 años: qué pólizas te aceptan
+
+El límite de edad es el primer filtro. Esto mostraba nuestro comparador en diciembre de 2026, según el país de residencia:
+
+| Edad al salir | Residentes en la UE, EEE o Suiza | Residentes en Reino Unido, EE. UU., Australia y otros |
+| --- | --- | --- |
+| 70–74 | La mayoría de pólizas, incluida IMA Secure Gold (hasta 74) | World Travel, Go Explore, Go Explore + |
+| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (hasta 80); anual Safe World para el Reino Unido (hasta 79) |
+| 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (hasta 84) |
+| 85 o más | Go Protect (hasta 99), AIG SafeTrip Tourism (hasta 98) | Ninguna póliza actualmente |
 
 ## Enfermedades preexistentes
 

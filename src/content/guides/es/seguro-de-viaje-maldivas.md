@@ -54,3 +54,5 @@ Villas sobre el agua, traslados en hidroavión y todo incluido se pagan por adel
 ## En resumen
 
 A una hora del hospital, la línea de «evacuación» es la que usarías. Compara evacuación, buceo y cancelación, y después el precio.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

@@ -47,3 +47,5 @@ La Turquie est très prisée pour les greffes de cheveux, les soins dentaires et
 ## À retenir
 
 Ne comptez pas sur la carte européenne en Turquie. Choisissez de bons frais médicaux avec paiement direct, ajoutez vos activités et ne comptez pas sur l’assurance pour des soins programmés.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

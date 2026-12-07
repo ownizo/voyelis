@@ -53,3 +53,5 @@ Au moins **30 000 €** de frais médicaux et de rapatriement dans tout l’espa
 ## En résumé
 
 Gardez la CEAM pour le public, mais attendez-vous au privé en zone touristique. Choisissez de bons plafonds médicaux et de rapatriement, ajoutez le surf ou la randonnée si besoin et souscrivez l’annulation dès la réservation.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

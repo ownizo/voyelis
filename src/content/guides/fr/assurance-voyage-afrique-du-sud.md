@@ -46,3 +46,5 @@ Plongée en cage avec les requins, saut à l’élastique, surf, randonnée sur 
 ## À retenir
 
 Assurez d’abord les soins privés et l’évacuation, puis vérifiez la liste des sports et les conditions en cas de vol.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).
