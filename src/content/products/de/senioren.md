@@ -49,7 +49,7 @@ picks:
           insurer: MGEN
           badge: Höchste Krankenkosten
           points:
-            - Nimmt Reisende bis 80 Jahre an
+            - Nimmt Reisende bis 79 Jahre an
             - Höchste Krankenkosten-Summe dieser Tarife
             - Kein Reiserücktritt; Vorerkrankungen nicht als versichert aufgeführt
       note: "Bei Wohnsitz außerhalb der EU/des EWR und der Schweiz listet der Vergleich für Einzelreisen derzeit keinen Tarif mit Deckung für Vorerkrankungen; bei Wohnsitz im Vereinigten Königreich deckt sie der Jahrestarif Safe World (bis 79 Jahre). Erscheint mit Reiserücktritt kein Angebot, versuchen Sie es ohne: World Travel enthält ihn bereits."
@@ -90,7 +90,7 @@ Die Altersgrenze ist der erste Filter. Das zeigte unser Vergleich im Dezember 20
 | Alter bei Abreise | Wohnsitz in EU, EWR oder Schweiz | Wohnsitz in Vereinigtem Königreich, USA, Australien u. a. |
 | --- | --- | --- |
 | 70–74 | Die meisten Tarife, auch IMA Secure Gold (bis 74) | World Travel, Go Explore, Go Explore + |
-| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (bis 80); Jahrestarif Safe World für das Vereinigte Königreich (bis 79) |
+| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (bis 79); Jahrestarif Safe World für das Vereinigte Königreich (bis 79) |
 | 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (bis 84) |
 | Ab 85 | Go Protect (bis 99), AIG SafeTrip Tourism (bis 98) | Derzeit kein Tarif |
 

@@ -50,7 +50,7 @@ picks:
           insurer: MGEN
           badge: Plafond médical le plus élevé
           points:
-            - Accepte les voyageurs jusqu’à 80 ans
+            - Accepte les voyageurs jusqu’à 79 ans
             - Le plafond de frais médicaux le plus élevé de ces contrats
             - Pas d’annulation ; maladies préexistantes non indiquées comme couvertes
       note: "Pour une résidence hors UE/EEE et Suisse, le comparateur n’affiche actuellement aucun contrat voyage unique couvrant les maladies préexistantes ; pour une résidence au Royaume-Uni, le contrat annuel Safe World les couvre (jusqu’à 79 ans). Si aucune offre n’apparaît avec l’annulation, essayez sans : World Travel l’inclut déjà."
@@ -93,7 +93,7 @@ La limite d’âge est le premier filtre. Voici ce qu’affichait notre comparat
 | Âge au départ | Résidents UE, EEE ou Suisse | Résidents Royaume-Uni, États-Unis, Australie et autres |
 | --- | --- | --- |
 | 70–74 ans | La plupart des contrats, dont IMA Secure Gold (jusqu’à 74 ans) | World Travel, Go Explore, Go Explore + |
-| 75–79 ans | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (jusqu’à 80 ans) ; annuel Safe World pour le Royaume-Uni (jusqu’à 79 ans) |
+| 75–79 ans | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (jusqu’à 79 ans) ; annuel Safe World pour le Royaume-Uni (jusqu’à 79 ans) |
 | 80–84 ans | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (jusqu’à 84 ans) |
 | 85 ans et plus | Go Protect (jusqu’à 99 ans), AIG SafeTrip Tourism (jusqu’à 98 ans) | Aucun contrat actuellement |
 
