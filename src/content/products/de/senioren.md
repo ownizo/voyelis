@@ -52,7 +52,7 @@ picks:
             - Nimmt Reisende bis 80 Jahre an
             - Höchste Krankenkosten-Summe dieser Tarife
             - Kein Reiserücktritt; Vorerkrankungen nicht als versichert aufgeführt
-      note: "Bei Wohnsitz außerhalb der EU/des EWR und der Schweiz listet der Vergleich derzeit keinen Tarif mit Deckung für Vorerkrankungen. Erscheint mit Reiserücktritt kein Angebot, versuchen Sie es ohne: World Travel enthält ihn bereits."
+      note: "Bei Wohnsitz außerhalb der EU/des EWR und der Schweiz listet der Vergleich für Einzelreisen derzeit keinen Tarif mit Deckung für Vorerkrankungen; bei Wohnsitz im Vereinigten Königreich deckt sie der Jahrestarif Safe World (bis 79 Jahre). Erscheint mit Reiserücktritt kein Angebot, versuchen Sie es ohne: World Travel enthält ihn bereits."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cruise]
 sources:
   - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"

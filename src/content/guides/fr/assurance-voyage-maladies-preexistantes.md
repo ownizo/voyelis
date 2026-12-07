@@ -6,9 +6,46 @@ seoTitle: "Assurance voyage et maladies préexistantes"
 description: "Comment les assureurs définissent une maladie préexistante, ce qui est exclu, pourquoi la déclaration compte et comment comparer avec une maladie chronique."
 category: medical
 pubDate: 2026-11-29
+updatedDate: 2026-12-07
 readingTime: 7
 order: 40
 ctaLabel: Comparer les contrats couvrant les maladies préexistantes
+picks:
+  title: "Les contrats de notre comparateur qui couvrent les maladies préexistantes"
+  intro: "Les contrats accessibles dépendent de votre pays de résidence. Voici ceux que le comparateur affiche actuellement avec les maladies préexistantes indiquées comme couvertes."
+  button: "Comparer les contrats"
+  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: "Go Protect"
+          insurer: "Mutuaide"
+          badge: "Voyage unique"
+          points:
+            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Voyageurs jusqu’à 99 ans"
+            - "Annulation pour tout motif justifié, jusqu’à 12 000 €"
+            - "Frais médicaux jusqu’à 300 000 €"
+        - name: "SafeTrip Tourism"
+          insurer: "AIG"
+          badge: "Voyage unique"
+          points:
+            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Voyageurs jusqu’à 98 ans"
+            - "Frais médicaux jusqu’à 500 000 €"
+            - "Annulation jusqu’à 12 000 €"
+      note: "Plusieurs voyages par an ? Les contrats annuels Go Annual (Mutuaide) et Safe World couvrent aussi les maladies préexistantes, jusqu’à 79 ans."
+    - market: intl
+      items:
+        - name: "Safe World"
+          insurer: "Mutuaide"
+          badge: "Annuel multivoyage"
+          points:
+            - "Proposé aux résidents du Royaume-Uni"
+            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Voyageurs jusqu’à 79 ans, 90 jours maximum par voyage"
+            - "Annulation pour tout motif justifié"
+      note: "En voyage unique, le comparateur n’affiche actuellement aucun contrat couvrant les maladies préexistantes pour une résidence au Royaume-Uni, aux États-Unis ou en Australie ; aucun contrat annuel n’est proposé aux résidents des États-Unis et d’Australie."
 related: [medical-cover, pregnancy, how-to-compare]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"

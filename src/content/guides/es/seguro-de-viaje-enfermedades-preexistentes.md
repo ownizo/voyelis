@@ -6,9 +6,46 @@ seoTitle: "Seguro de viaje con enfermedades preexistentes"
 description: "Cómo definen las aseguradoras una enfermedad preexistente, qué suele excluirse, por qué declararla y cómo comparar pólizas si tienes una enfermedad crónica."
 category: medical
 pubDate: 2026-11-29
+updatedDate: 2026-12-07
 readingTime: 7
 order: 40
 ctaLabel: Comparar pólizas con cobertura de preexistentes
+picks:
+  title: "Pólizas de nuestro comparador que cubren enfermedades previas"
+  intro: "Las pólizas que puedes contratar dependen de tu país de residencia. Estas son las que el comparador muestra actualmente con las enfermedades previas indicadas como cubiertas."
+  button: "Comparar pólizas"
+  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: "Go Protect"
+          insurer: "Mutuaide"
+          badge: "Viaje único"
+          points:
+            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Viajeros hasta 99 años"
+            - "Cancelación por cualquier motivo justificado, hasta 12.000 €"
+            - "Gastos médicos hasta 300.000 €"
+        - name: "SafeTrip Tourism"
+          insurer: "AIG"
+          badge: "Viaje único"
+          points:
+            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Viajeros hasta 98 años"
+            - "Gastos médicos hasta 500.000 €"
+            - "Cancelación hasta 12.000 €"
+      note: "¿Varios viajes al año? Las pólizas anuales Go Annual (Mutuaide) y Safe World también cubren enfermedades previas, hasta 79 años."
+    - market: intl
+      items:
+        - name: "Safe World"
+          insurer: "Mutuaide"
+          badge: "Anual multiviaje"
+          points:
+            - "Disponible para residentes en el Reino Unido"
+            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Viajeros hasta 79 años, hasta 90 días por viaje"
+            - "Cancelación por cualquier motivo justificado"
+      note: "Para viajes únicos, el comparador no muestra actualmente ninguna póliza que cubra enfermedades previas con residencia en el Reino Unido, EE. UU. o Australia; a los residentes en EE. UU. y Australia tampoco se les ofrece póliza anual."
 related: [medical-cover, pregnancy, how-to-compare]
 sources:
   - title: "OCU — Seguros de asistencia en viaje: qué revisar antes de contratar"

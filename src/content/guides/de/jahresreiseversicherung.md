@@ -8,10 +8,46 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
-updatedDate: 2026-11-29
+updatedDate: 2026-12-07
 ctaLabel: "Jahresreiseversicherungen vergleichen"
 compare:
   purpose: annual
+picks:
+  title: "Jahrestarife in unserem Vergleich"
+  intro: "Jahresreiseversicherungen werden nicht in jedem Land angeboten. Diese Tarife zeigt der Vergleich derzeit."
+  button: "Jahrestarife vergleichen"
+  disclaimer: "Zusammenfassung auf Basis der Vergleichsdaten vom Dezember 2026. Altersgrenzen und Leistungen können sich ändern: Maßgeblich sind die im Vergleich angezeigten Angebote und das IPID jedes Tarifs. Voyelis verkauft keine Versicherungen; die Tarife verkauft HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: "Go Annual"
+          insurer: "Mutuaide"
+          badge: "Bis 79 Jahre"
+          points:
+            - "Krankenkosten bis 500.000 €"
+            - "Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)"
+            - "Je Reise bis 90 Tage"
+            - "Reiserücktritt aus jedem nachgewiesenen Grund, bis 7.000 €"
+        - name: "Secure Annual"
+          insurer: "IMA Assurances"
+          badge: "Höchste Krankenkosten"
+          points:
+            - "Krankenkosten bis 1.000.000 €"
+            - "Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)"
+            - "Reisende bis 74 Jahre, je Reise bis 90 Tage"
+            - "Reiserücktritt bis 6.000 €"
+      note: "Außerdem angezeigt: Safe World (Mutuaide), bis 79 Jahre."
+    - market: intl
+      items:
+        - name: "Safe World"
+          insurer: "Mutuaide"
+          badge: "Wohnsitz Vereinigtes Königreich"
+          points:
+            - "Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)"
+            - "Reisende bis 79 Jahre"
+            - "Je Reise bis 90 Tage"
+            - "Reiserücktritt aus jedem nachgewiesenen Grund"
+      note: "Wohnsitz in den USA, in Australien und den meisten Ländern außerhalb der EU: Der Vergleich zeigt derzeit keinen Jahrestarif; vergleichen Sie jede Reise einzeln."
 related: [credit-card, cost, how-to-compare, extend-abroad]
 sources:
   - title: "EU — Durchführungsverordnung (EU) 2017/1469: das standardisierte Produktinformationsblatt (IPID)"

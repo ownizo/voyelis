@@ -6,11 +6,44 @@ seoTitle: "Seguro Schengen: 30.000 € o 50.000 €"
 description: "30.000 € es el mínimo legal del visado Schengen y basta para la solicitud. Cuándo merece la pena un límite mayor, como 50.000 € o más, y qué no cambia."
 category: visas
 pubDate: 2026-11-29
+updatedDate: 2026-12-07
 readingTime: 4
 order: 86
 ctaLabel: Comparar límites del seguro Schengen
 compare:
   purpose: schengen
+picks:
+  title: "Seguros para el visado Schengen de nuestro comparador"
+  intro: "Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia."
+  button: "Comparar seguros para el visado Schengen"
+  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  groups:
+    - market: all
+      items:
+        - name: "Go Schengen"
+          insurer: "Mutuaide"
+          badge: "Certificado Schengen"
+          points:
+            - "30.000 € de gastos médicos, el mínimo exigido"
+            - "Repatriación a coste real y asistencia 24 h"
+            - "Prima reembolsada si deniegan el visado (ver IPID)"
+            - "Viajeros hasta 75 años"
+        - name: "Gold Plan"
+          insurer: "Vyv International Assistance"
+          badge: "Por encima del mínimo"
+          points:
+            - "80.000 € de gastos médicos"
+            - "Certificado Schengen, válido en todos los Estados Schengen"
+            - "Prima reembolsada si deniegan el visado (ver IPID)"
+            - "Viajeros hasta 75 años"
+        - name: "Schengen Start"
+          insurer: "AIG"
+          badge: "Enfermedades previas"
+          points:
+            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "30.000 € de gastos médicos y certificado Schengen"
+            - "Viajeros hasta 69 años"
+      note: "¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación."
 related: [schengen, medical-cover, schengen-family]
 sources:
   - title: "Código de visados de la UE, artículo 15 — mínimo de 30.000 €"

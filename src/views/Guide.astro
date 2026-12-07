@@ -4,6 +4,7 @@ import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import PageImage from '../components/PageImage.astro';
+import ProductPicks from '../components/ProductPicks.astro';
 import { t } from '../i18n/ui';
 import { LOCALE_META, guidePath, pagePath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug } from '../lib/content';
@@ -72,6 +73,8 @@ const crumbs = breadcrumbLd([
                 </p>
             </div>
         </header>
+
+        {post.data.picks && <ProductPicks picks={post.data.picks} locale={locale} href={compareHref(locale, post.data.compare)} />}
 
         <div class="container-vy grid gap-14 lg:grid-cols-[1fr_270px]">
             <div class="max-w-[720px]">

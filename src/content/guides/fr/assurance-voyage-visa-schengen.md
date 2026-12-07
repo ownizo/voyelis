@@ -8,10 +8,42 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 3
-updatedDate: 2026-11-29
+updatedDate: 2026-12-07
 ctaLabel: "Comparer les assurances visa Schengen"
 compare:
   purpose: schengen
+picks:
+  title: "Les assurances visa Schengen de notre comparateur"
+  intro: "Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour."
+  button: "Comparer les assurances visa Schengen"
+  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  groups:
+    - market: all
+      items:
+        - name: "Go Schengen"
+          insurer: "Mutuaide"
+          badge: "Attestation Schengen"
+          points:
+            - "30 000 € de frais médicaux, le minimum exigé"
+            - "Rapatriement aux frais réels, assistance 24 h/24"
+            - "Prime remboursée en cas de refus de visa (voir IPID)"
+            - "Voyageurs jusqu’à 75 ans"
+        - name: "Gold Plan"
+          insurer: "Vyv International Assistance"
+          badge: "Au-delà du minimum"
+          points:
+            - "80 000 € de frais médicaux"
+            - "Attestation Schengen, valable dans tous les États Schengen"
+            - "Prime remboursée en cas de refus de visa (voir IPID)"
+            - "Voyageurs jusqu’à 75 ans"
+        - name: "Schengen Start"
+          insurer: "AIG"
+          badge: "Maladies préexistantes"
+          points:
+            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "30 000 € de frais médicaux et attestation Schengen"
+            - "Voyageurs jusqu’à 69 ans"
+      note: "Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation."
 related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
 sources:
   - title: "UE — Code des visas, règlement (CE) n° 810/2009 (art. 15 : assurance maladie en voyage)"

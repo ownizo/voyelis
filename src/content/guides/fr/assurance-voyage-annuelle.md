@@ -8,10 +8,46 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
-updatedDate: 2026-11-29
+updatedDate: 2026-12-07
 ctaLabel: "Comparer les assurances voyage annuelles"
 compare:
   purpose: annual
+picks:
+  title: "Les contrats annuels de notre comparateur"
+  intro: "Les contrats annuels multivoyages ne sont pas proposés dans tous les pays. Voici ceux que le comparateur affiche actuellement."
+  button: "Comparer les contrats annuels"
+  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: "Go Annual"
+          insurer: "Mutuaide"
+          badge: "Jusqu’à 79 ans"
+          points:
+            - "Frais médicaux jusqu’à 500 000 €"
+            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "90 jours maximum par voyage"
+            - "Annulation pour tout motif justifié, jusqu’à 7 000 €"
+        - name: "Secure Annual"
+          insurer: "IMA Assurances"
+          badge: "Plafond médical le plus élevé"
+          points:
+            - "Frais médicaux jusqu’à 1 000 000 €"
+            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Voyageurs jusqu’à 74 ans, 90 jours par voyage"
+            - "Annulation jusqu’à 6 000 €"
+      note: "Safe World (Mutuaide) est aussi proposé, jusqu’à 79 ans."
+    - market: intl
+      items:
+        - name: "Safe World"
+          insurer: "Mutuaide"
+          badge: "Résidents du Royaume-Uni"
+          points:
+            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Voyageurs jusqu’à 79 ans"
+            - "90 jours maximum par voyage"
+            - "Annulation pour tout motif justifié"
+      note: "Résidents des États-Unis, d’Australie et de la plupart des pays hors UE : le comparateur n’affiche actuellement aucun contrat annuel ; comparez chaque voyage séparément."
 related: [credit-card, cost, how-to-compare, extend-abroad]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"

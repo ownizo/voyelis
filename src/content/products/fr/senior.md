@@ -53,7 +53,7 @@ picks:
             - Accepte les voyageurs jusqu’à 80 ans
             - Le plafond de frais médicaux le plus élevé de ces contrats
             - Pas d’annulation ; maladies préexistantes non indiquées comme couvertes
-      note: "Pour une résidence hors UE/EEE et Suisse, le comparateur n’affiche actuellement aucun contrat couvrant les maladies préexistantes. Si aucune offre n’apparaît avec l’annulation, essayez sans : World Travel l’inclut déjà."
+      note: "Pour une résidence hors UE/EEE et Suisse, le comparateur n’affiche actuellement aucun contrat voyage unique couvrant les maladies préexistantes ; pour une résidence au Royaume-Uni, le contrat annuel Safe World les couvre (jusqu’à 79 ans). Si aucune offre n’apparaît avec l’annulation, essayez sans : World Travel l’inclut déjà."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cruise]
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"

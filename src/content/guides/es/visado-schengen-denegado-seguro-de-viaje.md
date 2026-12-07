@@ -6,11 +6,44 @@ seoTitle: "Visado Schengen denegado: reembolso del seguro y qué hacer"
 description: "Si te deniegan el visado Schengen, ¿recuperas la prima del seguro? Condiciones de reembolso, cancelación por denegación de visado, recursos y nueva solicitud."
 category: visas
 pubDate: 2026-11-29
+updatedDate: 2026-12-07
 readingTime: 6
 order: 87
 ctaLabel: Comparar seguros para el visado Schengen
 compare:
   purpose: schengen
+picks:
+  title: "Seguros para el visado Schengen de nuestro comparador"
+  intro: "Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia."
+  button: "Comparar seguros para el visado Schengen"
+  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  groups:
+    - market: all
+      items:
+        - name: "Go Schengen"
+          insurer: "Mutuaide"
+          badge: "Certificado Schengen"
+          points:
+            - "30.000 € de gastos médicos, el mínimo exigido"
+            - "Repatriación a coste real y asistencia 24 h"
+            - "Prima reembolsada si deniegan el visado (ver IPID)"
+            - "Viajeros hasta 75 años"
+        - name: "Gold Plan"
+          insurer: "Vyv International Assistance"
+          badge: "Por encima del mínimo"
+          points:
+            - "80.000 € de gastos médicos"
+            - "Certificado Schengen, válido en todos los Estados Schengen"
+            - "Prima reembolsada si deniegan el visado (ver IPID)"
+            - "Viajeros hasta 75 años"
+        - name: "Schengen Start"
+          insurer: "AIG"
+          badge: "Enfermedades previas"
+          points:
+            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "30.000 € de gastos médicos y certificado Schengen"
+            - "Viajeros hasta 69 años"
+      note: "¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación."
 related: [schengen, schengen-30k-50k, schengen-family, cancellation]
 sources:
   - title: "UE — Código de visados, Reglamento (CE) n.º 810/2009 (art. 32: denegación de visado y recurso)"
