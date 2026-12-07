@@ -50,7 +50,7 @@ picks:
           insurer: MGEN
           badge: Más gastos médicos
           points:
-            - Acepta viajeros hasta 80 años
+            - Acepta viajeros hasta 79 años
             - El límite de gastos médicos más alto de estas pólizas
             - Sin cancelación; enfermedades previas no indicadas como cubiertas
       note: "Con residencia fuera de la UE/EEE y Suiza, el comparador no muestra actualmente ninguna póliza de viaje único que cubra enfermedades previas; con residencia en el Reino Unido, la póliza anual Safe World sí las cubre (hasta 79 años). Si no aparece ninguna oferta con cancelación, prueba sin ella: World Travel ya la incluye."
@@ -91,7 +91,7 @@ El límite de edad es el primer filtro. Esto mostraba nuestro comparador en dici
 | Edad al salir | Residentes en la UE, EEE o Suiza | Residentes en Reino Unido, EE. UU., Australia y otros |
 | --- | --- | --- |
 | 70–74 | La mayoría de pólizas, incluida IMA Secure Gold (hasta 74) | World Travel, Go Explore, Go Explore + |
-| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (hasta 80); anual Safe World para el Reino Unido (hasta 79) |
+| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (hasta 79); anual Safe World para el Reino Unido (hasta 79) |
 | 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (hasta 84) |
 | 85 o más | Go Protect (hasta 99), AIG SafeTrip Tourism (hasta 98) | Ninguna póliza actualmente |
 

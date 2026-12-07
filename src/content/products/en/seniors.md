@@ -31,7 +31,7 @@ picks:
           insurer: MGEN
           badge: Highest medical limit
           points:
-            - Accepts travellers up to age 80
+            - Accepts travellers up to age 79
             - The highest medical expenses limit of these policies
             - Repatriation at actual cost and funeral expenses
             - No cancellation cover; pre-existing conditions not listed as covered
@@ -105,7 +105,7 @@ The age limit is the first filter. This is what our comparison showed in Decembe
 | Age at departure | Residents of the EU, EEA or Switzerland | Residents of the UK, US, Australia and elsewhere |
 | --- | --- | --- |
 | 70–74 | Most policies, including IMA Secure Gold (to 74) | World Travel, Go Explore, Go Explore + |
-| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (to 80); Safe World annual for UK residents (to 79) |
+| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (to 79); Safe World annual for UK residents (to 79) |
 | 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (to 84) |
 | 85 and over | Go Protect (to 99), AIG SafeTrip Tourism (to 98) | No policy currently shown |
 
