@@ -13,7 +13,7 @@ export const prerender = false;
  *   GET /api/mcp-usage?days=30                 last N days (1-366)
  *   GET /api/mcp-usage?from=2026-12-01&to=2026-12-07
  *   header  Authorization: Bearer <REPORT_TOKEN>   (same token as /api/report)
- * Counts only: tool, assistant, UTC day, country codes, language, error flag. No IP addresses, no conversation, no personal data.
+ * Counts only: tool, assistant, UTC day, country codes, language, error flag and a short error reason. No IP addresses, no conversation, no personal data, no raw error details.
  * `sales_by_source` comes from the HelloSafe sale webhooks: sales whose clickRef is "mcp:<assistant>:…" were made through an AI assistant.
  * Our own health checks (assistant "selftest") are left out unless ?include_selftest=1.
  */
@@ -54,6 +54,7 @@ export const GET: APIRoute = async ({ request, url }) => {
             sales_by_source: sales ? salesBySource(sales, parseClickRef, inRange) : 'unavailable',
             notes: [
                 'Events are counted per tool call; "initialize" is an assistant connecting.',
+                'errors_by_reason uses short codes (input_invalid, quote_timeout, quote_http_<status or code>, quote_not_configured, not_found, internal). Failed events recorded before reasons existed appear as unknown_legacy.',
                 'sales_by_source: key "mcp:<assistant>" = sale through an AI assistant (clickRef set by the MCP server); "other" = widget and other channels. Live sales only.',
                 ...(truncated ? ['Result truncated at 50,000 events.'] : [])
             ]

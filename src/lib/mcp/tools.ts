@@ -9,6 +9,7 @@ import { LOCALES, PAGE_PATHS, guidePath, productPath, pagePath, type Locale, typ
 import { env } from '../insurance/env';
 import { guidesFor, guideSlug, productsFor, productSlug } from '../content';
 import { makeClickRef, withUtm } from './clients';
+import { quoteHttpReason } from './usage-aggregate';
 
 export const DISCLOSURE =
     `${SITE.name} (${SITE.url}) is a travel insurance marketing and comparison platform run by ${OPERATOR.legalName}; it does not sell insurance or give personal advice. ` +
@@ -38,13 +39,23 @@ const TRIP_TYPES: Record<string, string> = {
 /** Default price currency by country of residence (otherwise EUR). */
 const RESIDENCE_CURRENCY: Record<string, string> = { GB: 'GBP', US: 'USD', CA: 'CAD', AU: 'AUD', NZ: 'NZD', CH: 'CHF', LI: 'CHF', SE: 'SEK', NO: 'NOK', DK: 'DKK', PL: 'PLN', CZ: 'CZK', HU: 'HUF', RO: 'RON', BG: 'BGN', SG: 'SGD', HK: 'HKD', JP: 'JPY', IN: 'INR', BR: 'BRL', MX: 'MXN', ZA: 'ZAR', AE: 'AED', IL: 'ILS', TR: 'TRY' };
 
-export class ToolInputError extends Error {}
+export class ToolInputError extends Error {
+    /** Safe reason code (input_invalid, input_invalid:<field>, or not_found). Never includes the invalid value. */
+    readonly reason: string;
+    constructor(message: string, reason = 'input_invalid') {
+        super(message);
+        this.name = 'ToolInputError';
+        this.reason = reason;
+    }
+}
 
 type Json = Record<string, any>;
 export interface ToolResult {
     text: string;
     structured?: Json;
     isError?: boolean;
+    /** Short reason when isError is true; never free text or personal data. */
+    errorReason?: string;
     /** Anonymous usage facts for the counter (country codes, language, purchase reference); never personal data. */
     usage?: { residence?: string; destinations?: string[]; language?: string; ref?: string };
 }
@@ -65,7 +76,7 @@ export interface Tool {
 const isDate = (s: unknown): s is string => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s));
 function country(v: unknown, field: string): string {
     const c = typeof v === 'string' ? v.trim().toUpperCase() : '';
-    if (!COUNTRY_CODES.has(c)) throw new ToolInputError(`${field} must be an ISO 3166-1 alpha-2 country code (e.g. "GB", "US", "DE").`);
+    if (!COUNTRY_CODES.has(c)) throw new ToolInputError(`${field} must be an ISO 3166-1 alpha-2 country code (e.g. "GB", "US", "DE").`, `input_invalid:${field}`);
     return c;
 }
 function language(v: unknown): string {
@@ -98,14 +109,14 @@ async function saveSession(id: string, s: Session) {
     }
 }
 async function loadSession(id: unknown): Promise<Session> {
-    if (typeof id !== 'string' || !id) throw new ToolInputError('session_id is required: use the session_id returned by search_travel_insurance.');
+    if (typeof id !== 'string' || !id) throw new ToolInputError('session_id is required: use the session_id returned by search_travel_insurance.', 'input_invalid:session_id');
     let s: Session | null = null;
     try {
         s = (await store().get(safeKey(id), { type: 'json' })) as Session | null;
     } catch (e) {
         console.error('[mcp] session cache unavailable', e);
     }
-    if (!s || Date.now() - s.createdAt > SESSION_TTL_MS) throw new ToolInputError('This quote session has expired or is unknown. Run search_travel_insurance again to get fresh prices.');
+    if (!s || Date.now() - s.createdAt > SESSION_TTL_MS) throw new ToolInputError('This quote session has expired or is unknown. Run search_travel_insurance again to get fresh prices.', 'not_found');
     return s;
 }
 
@@ -148,11 +159,11 @@ function atlasFailure(e: unknown): ToolResult {
     if (e instanceof AtlasError) {
         const hint =
             e.status === 429 ? 'The quote service is busy; wait a minute and try again.' : e.status === 400 ? 'Check the trip details (dates in the future, end after start, valid country codes).' : 'The quote service is temporarily unavailable; try again shortly.';
-        return { text: `Quote service error (${e.code}). ${hint}${e.detail ? ` Detail: ${typeof e.detail === 'string' ? e.detail : JSON.stringify(e.detail)}` : ''}`, isError: true };
+        return { text: `Quote service error (${e.code}). ${hint}${e.detail ? ` Detail: ${typeof e.detail === 'string' ? e.detail : JSON.stringify(e.detail)}` : ''}`, isError: true, errorReason: quoteHttpReason(e.status, e.code) };
     }
-    if (e instanceof Error && (e.name === 'TimeoutError' || e.name === 'AbortError')) return { text: 'The quote service did not answer in time; try again.', isError: true };
+    if (e instanceof Error && (e.name === 'TimeoutError' || e.name === 'AbortError')) return { text: 'The quote service did not answer in time; try again.', isError: true, errorReason: 'quote_timeout' };
     console.error('[mcp] unexpected error', e);
-    return { text: 'Unexpected error while getting quotes; try again shortly.', isError: true };
+    return { text: 'Unexpected error while getting quotes; try again shortly.', isError: true, errorReason: 'internal' };
 }
 
 // ---------- guide links ----------
@@ -201,15 +212,16 @@ const searchTool: Tool = {
     annotations: { title: 'Compare travel insurance prices', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     async run(a, ctx) {
         const residence = country(a.residence_country, 'residence_country');
-        if (!Array.isArray(a.destination_countries) || !a.destination_countries.length) throw new ToolInputError('destination_countries must list at least one ISO alpha-2 country code.');
+        if (!Array.isArray(a.destination_countries) || !a.destination_countries.length) throw new ToolInputError('destination_countries must list at least one ISO alpha-2 country code.', 'input_invalid:destination_countries');
         const destinations = [...new Set(a.destination_countries.slice(0, 20).map((c: unknown) => country(c, 'destination_countries')))];
-        if (!isDate(a.start_date) || !isDate(a.end_date)) throw new ToolInputError('start_date and end_date must be dates in YYYY-MM-DD format.');
-        if (a.end_date < a.start_date) throw new ToolInputError('end_date must be on or after start_date.');
+        if (!isDate(a.start_date)) throw new ToolInputError('start_date and end_date must be dates in YYYY-MM-DD format.', 'input_invalid:start_date');
+        if (!isDate(a.end_date)) throw new ToolInputError('start_date and end_date must be dates in YYYY-MM-DD format.', 'input_invalid:end_date');
+        if (a.end_date < a.start_date) throw new ToolInputError('end_date must be on or after start_date.', 'input_invalid:end_date');
         if (!Array.isArray(a.traveller_ages) || !a.traveller_ages.length || a.traveller_ages.length > 50 || a.traveller_ages.some((n: unknown) => !Number.isInteger(n) || (n as number) < 0 || (n as number) > 120))
-            throw new ToolInputError('traveller_ages must list each traveller age as a whole number between 0 and 120.');
+            throw new ToolInputError('traveller_ages must list each traveller age as a whole number between 0 and 120.', 'input_invalid:traveller_ages');
         const tripType = typeof a.trip_type === 'string' && TRIP_TYPES[a.trip_type] ? a.trip_type : 'holiday';
         const cancellation = !!a.cancellation_cover || tripType === 'cancellation_only';
-        if (cancellation && !(typeof a.trip_cost === 'number' && a.trip_cost >= 0)) throw new ToolInputError('trip_cost (total prepaid trip cost) is required when cancellation cover is requested. Ask the traveller for it.');
+        if (cancellation && !(typeof a.trip_cost === 'number' && a.trip_cost >= 0)) throw new ToolInputError('trip_cost (total prepaid trip cost) is required when cancellation cover is requested. Ask the traveller for it.', 'input_invalid:trip_cost');
         const currency = typeof a.currency === 'string' && /^[A-Za-z]{3}$/.test(a.currency) ? a.currency.toUpperCase() : (RESIDENCE_CURRENCY[residence] ?? 'EUR');
         const lang = language(a.language);
         const max = Number.isInteger(a.max_offers) ? Math.min(Math.max(a.max_offers, 1), 30) : 10;
@@ -230,7 +242,7 @@ const searchTool: Tool = {
         if (isDate(a.trip_booked_date)) trip.tripBoughtDate = a.trip_booked_date;
 
         const creds = atlasCredentials();
-        if (!creds) return { text: 'The quote service is not configured on this server.', isError: true };
+        if (!creds) return { text: 'The quote service is not configured on this server.', isError: true, errorReason: 'quote_not_configured' };
         let data: Json;
         try {
             data = await atlasRequest<Json>(creds, 'POST', '/api/v1/travel/quotes', { trip, language: lang });
@@ -278,7 +290,7 @@ const detailsTool: Tool = {
     async run(a) {
         const s = await loadSession(a.session_id);
         const offer = s.offers.find((o) => o.offer_id === Number(a.offer_id));
-        if (!offer) throw new ToolInputError(`offer_id ${a.offer_id} is not in this quote session. Valid ids: ${s.offers.map((o) => o.offer_id).join(', ')}.`);
+        if (!offer) throw new ToolInputError(`offer_id ${a.offer_id} is not in this quote session. Valid ids: ${s.offers.map((o) => o.offer_id).join(', ')}.`, 'not_found');
         const lines = [offerLine(offer), `IPID: ${offer.documents?.ipid ?? 'n/a'}`, `Terms: ${offer.documents?.terms ?? 'n/a'}`, '', 'Cover:'];
         for (const [slug, g] of Object.entries(offer.cover as Json)) lines.push(`- ${slug}: ${[g.state, g.value, g.franchise ? `excess ${g.franchise}` : ''].filter(Boolean).join(' · ')}`);
         lines.push('', DISCLOSURE);
@@ -305,9 +317,9 @@ const linkTool: Tool = {
     async run(a, ctx) {
         const s = await loadSession(a.session_id);
         const offer = s.offers.find((o) => o.offer_id === Number(a.offer_id));
-        if (!offer) throw new ToolInputError(`offer_id ${a.offer_id} is not in this quote session. Valid ids: ${s.offers.map((o) => o.offer_id).join(', ')}.`);
+        if (!offer) throw new ToolInputError(`offer_id ${a.offer_id} is not in this quote session. Valid ids: ${s.offers.map((o) => o.offer_id).join(', ')}.`, 'not_found');
         const creds = atlasCredentials();
-        if (!creds) return { text: 'The quote service is not configured on this server.', isError: true };
+        if (!creds) return { text: 'The quote service is not configured on this server.', isError: true, errorReason: 'quote_not_configured' };
         // Attribution: HelloSafe stores the clickRef on the subscription and returns it unchanged in the sale webhook (data.clickRef),
         // so a sale can be traced to MCP and to the assistant. Format mcp:<assistant>:<random> (see clients.ts).
         const client = ctx?.client && ctx.client !== 'unknown' ? ctx.client : (s.client ?? 'unknown');
@@ -408,7 +420,7 @@ const guideTool: Tool = {
         const g = (await guidesFor(locale)).find((x) => guideSlug(x) === slug);
         const p = g ? undefined : (await productsFor(locale)).find((x) => productSlug(x) === slug);
         const entry = g ?? p;
-        if (!entry) throw new ToolInputError(`No guide "${slug}" in language "${locale}". Use search_travel_insurance_guides to find slugs.`);
+        if (!entry) throw new ToolInputError(`No guide "${slug}" in language "${locale}". Use search_travel_insurance_guides to find slugs.`, 'not_found');
         const url = SITE.url + (g ? guidePath(locale, slug) : productPath(locale, slug));
         const faqs = entry.data.faqs ?? [];
         const body = [`# ${entry.data.title}`, '', `Source: ${url}`, '', entry.data.description, '', await absoluteLinks(entry.body ?? '', locale), ...(faqs.length ? ['', '## FAQ', '', ...faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : [])].join('\n');
