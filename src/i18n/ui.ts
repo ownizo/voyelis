@@ -1,4 +1,8 @@
 import type { Locale } from './routes';
+import { nl } from './ui-nl';
+import { pl } from './ui-pl';
+import { sv } from './ui-sv';
+import { da } from './ui-da';
 
 // Interface strings in every language. The English object defines the shape; the others must match it.
 
@@ -112,7 +116,7 @@ const en = {
         h1: 'Travel insurance compared',
         accent: 'with judgement',
         intro: 'Voyelis was born from a simple conviction: a travel policy is only worth the assistance you get on the day you need it. That is why we put protection before price.',
-        p1: 'Voyelis is a <strong>digital marketing and information platform</strong> for travel insurance, run by {operator}, part of the Ownizo group. We publish practical guides and let you compare the cover and prices of several insurers on a single page, in English, German, French and Spanish.',
+        p1: 'Voyelis is a <strong>digital marketing and information platform</strong> for travel insurance, run by {operator}, part of the Ownizo group. We publish practical guides and let you compare the cover and prices of several insurers on a single page, in eight languages.',
         p2: '<strong>Compare for free here, buy securely with a regulated broker.</strong> The policies shown are sold by {partnerLegal} ("{partner}"), an insurance broker registered in France with ORIAS no. {orias}. When you choose an offer, the purchase, payment and customer service take place on the {partner} platform, and your contract is with the insurer named in the offer.',
         p3: 'We are paid by {partner} for each policy purchased through the site. This never changes the order: the comparison is provided by HelloSafe, and you can sort offers by price or by cover.',
         cards: [
@@ -341,7 +345,7 @@ const de: UI = {
         h1: 'Reiseversicherungen vergleichen',
         accent: 'mit Urteilsvermögen',
         intro: 'Voyelis entstand aus einer einfachen Überzeugung: Eine Reiseversicherung ist nur so viel wert wie die Hilfe an dem Tag, an dem Sie sie brauchen. Darum stellen wir Schutz vor Preis.',
-        p1: 'Voyelis ist eine <strong>digitale Marketing- und Informationsplattform</strong> für Reiseversicherungen, betrieben von {operator}, Teil der Ownizo-Gruppe. Wir veröffentlichen praktische Ratgeber und ermöglichen den Vergleich von Leistungen und Preisen mehrerer Versicherer auf einer Seite – auf Englisch, Deutsch, Französisch und Spanisch.',
+        p1: 'Voyelis ist eine <strong>digitale Marketing- und Informationsplattform</strong> für Reiseversicherungen, betrieben von {operator}, Teil der Ownizo-Gruppe. Wir veröffentlichen praktische Ratgeber und ermöglichen den Vergleich von Leistungen und Preisen mehrerer Versicherer auf einer Seite – in acht Sprachen.',
         p2: '<strong>Hier kostenlos vergleichen, sicher bei einem zugelassenen Makler abschließen.</strong> Die gezeigten Policen verkauft {partnerLegal} („{partner}“), ein in Frankreich bei ORIAS unter Nr. {orias} registrierter Versicherungsmakler. Wenn Sie ein Angebot wählen, erfolgen Abschluss, Zahlung und Kundenservice auf der Plattform von {partner}; Ihr Vertrag besteht mit dem im Angebot genannten Versicherer.',
         p3: 'Wir erhalten von {partner} eine Vergütung für jede über die Website abgeschlossene Police. Das ändert die Reihenfolge nie: Der Vergleich wird von HelloSafe bereitgestellt, und Sie können nach Preis oder nach Leistung sortieren.',
         cards: [
@@ -568,7 +572,7 @@ const fr: UI = {
         h1: 'Comparer l’assurance voyage',
         accent: 'avec discernement',
         intro: 'Voyelis est né d’une conviction simple : une assurance voyage ne vaut que l’assistance reçue le jour où l’on en a besoin. C’est pourquoi nous plaçons la protection avant le prix.',
-        p1: 'Voyelis est une <strong>plateforme de marketing digital et d’information</strong> sur l’assurance voyage, exploitée par {operator}, société du groupe Ownizo. Nous publions des guides pratiques et permettons de comparer sur une seule page les garanties et les prix de plusieurs assureurs, en anglais, allemand, français et espagnol.',
+        p1: 'Voyelis est une <strong>plateforme de marketing digital et d’information</strong> sur l’assurance voyage, exploitée par {operator}, société du groupe Ownizo. Nous publions des guides pratiques et permettons de comparer sur une seule page les garanties et les prix de plusieurs assureurs, en huit langues.',
         p2: '<strong>Comparez gratuitement ici, souscrivez en toute sécurité auprès d’un courtier immatriculé.</strong> Les contrats présentés sont commercialisés par {partnerLegal} (« {partner} »), courtier en assurance immatriculé à l’ORIAS sous le n° {orias}. Lorsque vous choisissez une offre, la souscription, le paiement et le service client ont lieu sur la plateforme {partner}, et votre contrat est conclu avec l’assureur indiqué dans l’offre.',
         p3: 'Nous sommes rémunérés par {partner} pour chaque contrat souscrit via le site. Cela ne modifie jamais l’ordre : le comparateur est fourni par HelloSafe, et vous pouvez trier les offres par prix ou par garanties.',
         cards: [
@@ -795,7 +799,7 @@ const es: UI = {
         h1: 'Seguros de viaje comparados',
         accent: 'con criterio',
         intro: 'Voyelis nació de una convicción sencilla: un seguro de viaje solo vale la asistencia que recibes el día que la necesitas. Por eso ponemos la protección por delante del precio.',
-        p1: 'Voyelis es una <strong>plataforma de marketing digital e información</strong> sobre seguros de viaje, gestionada por {operator}, empresa del grupo Ownizo. Publicamos guías prácticas y permitimos comparar en una sola página las coberturas y los precios de varias aseguradoras, en inglés, alemán, francés y español.',
+        p1: 'Voyelis es una <strong>plataforma de marketing digital e información</strong> sobre seguros de viaje, gestionada por {operator}, empresa del grupo Ownizo. Publicamos guías prácticas y permitimos comparar en una sola página las coberturas y los precios de varias aseguradoras, en ocho idiomas.',
         p2: '<strong>Compara gratis aquí y contrata de forma segura con un corredor registrado.</strong> Las pólizas que se muestran las comercializa {partnerLegal} («{partner}»), corredor de seguros inscrito en Francia en el ORIAS con el n.º {orias}. Cuando eliges una oferta, la contratación, el pago y la atención al cliente se realizan en la plataforma de {partner}, y tu contrato es con la aseguradora indicada en la oferta.',
         p3: 'Recibimos de {partner} una remuneración por cada póliza contratada a través del sitio. Eso nunca cambia el orden: el comparador lo ofrece HelloSafe, y puedes ordenar las ofertas por precio o por coberturas.',
         cards: [
@@ -912,7 +916,7 @@ const es: UI = {
     notFound: { title: 'Página no encontrada', text: 'La página que buscas no existe o se ha movido.', home: 'Volver al inicio' }
 };
 
-export const UI_STRINGS: Record<Locale, UI> = { en, de, fr, es };
+export const UI_STRINGS: Record<Locale, UI> = { en, de, fr, es, nl, pl, sv, da };
 
 export const t = (locale: Locale): UI => UI_STRINGS[locale];
 

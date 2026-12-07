@@ -60,7 +60,7 @@ const siteLd = {
     inLanguage: meta.htmlLang,
     publisher: { '@type': 'Organization', name: SITE.name }
 };
-const isHome = ['/', '/de', '/fr', '/es'].includes(selfPath);
+const isHome = ['/', '/de', '/fr', '/es', '/nl', '/pl', '/sv', '/da'].includes(selfPath);
 const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [])];
 ---
 

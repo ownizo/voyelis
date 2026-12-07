@@ -55,7 +55,7 @@
     if (ctx.page_type === 'guide' || ctx.page_type === 'product') vyTrack('article_view');
 
     // Clicks from an article or commercial page to the comparator.
-    const comparePaths = new Set(['/compare', '/de/vergleich', '/fr/comparer', '/es/comparar']);
+    const comparePaths = new Set(['/compare', '/de/vergleich', '/fr/comparer', '/es/comparar', '/nl/vergelijken', '/pl/porownaj', '/sv/jamfor', '/da/sammenlign']);
     document.addEventListener('click', (e) => {
         if (ctx.page_type !== 'guide' && ctx.page_type !== 'product') return;
         const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');

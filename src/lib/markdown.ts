@@ -66,6 +66,46 @@ export const CTA_TEXT: Record<Locale, { eyebrow: string; label: string; note: st
         end: 'Comparar pólizas para tus fechas',
         endNote: 'Indica destino, fechas y edades para ver las ofertas disponibles.',
         start: 'Empezar la comparación'
+    },
+    nl: {
+        eyebrow: 'Vergelijk voor vertrek',
+        label: 'Vergelijk reisverzekeringen voor je reis',
+        note: 'Gratis. Vergelijk de medische dekking, niet alleen de prijs, met het IPID en de voorwaarden van elke polis.',
+        mid: 'Bekijk welke polissen deze dekking hebben',
+        midNote: 'Vergelijk limieten, eigen risico en uitsluitingen naast elkaar voordat je kiest.',
+        end: 'Vergelijk polissen voor jouw data',
+        endNote: 'Vul bestemming, data en leeftijden in om het aanbod te zien.',
+        start: 'Start de vergelijking'
+    },
+    pl: {
+        eyebrow: 'Porównaj przed wyjazdem',
+        label: 'Porównaj ubezpieczenia turystyczne na swój wyjazd',
+        note: 'Bezpłatnie. Porównuj sumę kosztów leczenia, nie tylko cenę, z dokumentem IPID i warunkami każdej polisy.',
+        mid: 'Zobacz polisy z tym zakresem',
+        midNote: 'Porównaj sumy, udziały własne i wyłączenia obok siebie, zanim wybierzesz.',
+        end: 'Porównaj polisy na swoje daty',
+        endNote: 'Podaj kierunek, daty i wiek podróżnych, aby zobaczyć dostępne oferty.',
+        start: 'Rozpocznij porównanie'
+    },
+    sv: {
+        eyebrow: 'Jämför innan du reser',
+        label: 'Jämför reseförsäkringar för din resa',
+        note: 'Gratis. Jämför sjukvårdsskyddet, inte bara priset, med IPID och villkor för varje försäkring.',
+        mid: 'Se vilka försäkringar som har det här skyddet',
+        midNote: 'Jämför belopp, självrisk och undantag sida vid sida innan du väljer.',
+        end: 'Jämför försäkringar för dina datum',
+        endNote: 'Ange resmål, datum och ålder för att se erbjudandena.',
+        start: 'Starta jämförelsen'
+    },
+    da: {
+        eyebrow: 'Sammenlign før du rejser',
+        label: 'Sammenlign rejseforsikringer til din rejse',
+        note: 'Gratis. Sammenlign sygedækningen, ikke kun prisen, med IPID og vilkår for hver forsikring.',
+        mid: 'Se hvilke forsikringer der har denne dækning',
+        midNote: 'Sammenlign summer, selvrisiko og undtagelser side om side, før du vælger.',
+        end: 'Sammenlign forsikringer til dine datoer',
+        endNote: 'Angiv rejsemål, datoer og alder for at se tilbuddene.',
+        start: 'Start sammenligningen'
     }
 };
 

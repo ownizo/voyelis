@@ -14,7 +14,7 @@ function header(): string[] {
     return [
         `# ${SITE.name}`,
         '',
-        `> ${SITE.name} (${SITE.url}) is a digital marketing and comparison platform for travel insurance, in English, German, French and Spanish. Slogan: "${ui.brand.slogan}" ${ui.brand.tagline}`,
+        `> ${SITE.name} (${SITE.url}) is a digital marketing and comparison platform for travel insurance, in English, German, French, Spanish, Dutch, Polish, Swedish and Danish. Slogan: "${ui.brand.slogan}" ${ui.brand.tagline}`,
         '',
         '## Key facts',
         '',
@@ -43,7 +43,8 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     out.push(`- [${ui.compare.title}](${url(pagePath('compare', locale))}): ${ui.compare.description}`);
     out.push(`- [${ui.guides.title}](${url(pagePath('guides', locale))}): ${ui.guides.description}`);
     out.push(`- [${ui.simulator.title}](${url(pagePath('simulator', locale))}): ${ui.simulator.description}`);
-    out.push(`- [${ASSISTANTS[locale].seoTitle}](${url(pagePath('assistants', locale))}): ${ASSISTANTS[locale].description}`);
+    const asst = ASSISTANTS[locale] ?? ASSISTANTS.en;
+    out.push(`- [${asst.seoTitle}](${url(pagePath('assistants', locale))}): ${asst.description}`);
     out.push(`- [${ui.about.title}](${url(pagePath('about', locale))}): ${ui.about.description}`);
     out.push('');
     out.push(`### ${ui.insurance.title}`, '');

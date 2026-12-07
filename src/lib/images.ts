@@ -141,5 +141,9 @@ export const IMAGE_CAPTION: Record<Locale, { photo: string; generated: string }>
     en: { photo: 'Photo', generated: 'Illustrative image generated with AI' },
     de: { photo: 'Foto', generated: 'Illustratives, mit KI erzeugtes Bild' },
     fr: { photo: 'Photo', generated: 'Image illustrative générée par IA' },
-    es: { photo: 'Foto', generated: 'Imagen ilustrativa generada con IA' }
+    es: { photo: 'Foto', generated: 'Imagen ilustrativa generada con IA' },
+    nl: { photo: 'Foto', generated: 'Illustratieve afbeelding, gemaakt met AI' },
+    pl: { photo: 'Zdjęcie', generated: 'Ilustracja wygenerowana przez AI' },
+    sv: { photo: 'Foto', generated: 'Illustrativ bild skapad med AI' },
+    da: { photo: 'Foto', generated: 'Illustrativt billede lavet med AI' }
 };

@@ -32,7 +32,8 @@ for (const [kind, toPath] of [
 const alternates = new Map<string, { lang: string; url: string }[]>();
 const abs = (path: string) => (path === '/' ? `${SITE}/` : `${SITE}${path}`);
 for (const paths of Object.values(PAGE_PATHS)) {
-    const links = LOCALES.map((l) => ({ lang: LOCALE_META[l].htmlLang, url: abs('/' + paths[l]) }));
+    // A page shared by several languages (English fallback) is listed once, under its own language.
+    const links = LOCALES.map((l) => ({ lang: LOCALE_META[l].htmlLang, url: abs('/' + paths[l]) })).filter((x, i, all) => all.findIndex((y) => y.url === x.url) === i);
     for (const l of links) alternates.set(l.url, links);
 }
 for (const g of guides) {

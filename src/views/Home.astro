@@ -20,7 +20,7 @@ const compare = pagePath('compare', locale);
 // "Most searched" links: the pages with the most search demand (senior cover, Schengen visa, pre-existing conditions, annual).
 const allGuides = await guidesFor(locale);
 const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
-const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado' };
+const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado', nl: 'Meest gezocht', pl: 'Najczęściej wyszukiwane', sv: 'Mest sökt', da: 'Mest søgt' };
 const popular = [
     ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
     ...['schengen', 'pre-existing', locale === 'en' ? 'annual-over-65' : 'annual', 'over-80']

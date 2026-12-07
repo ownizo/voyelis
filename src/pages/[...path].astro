@@ -17,7 +17,13 @@ import { guideSlug, productSlug } from '../lib/content';
 
 export async function getStaticPaths() {
     const paths: { params: { path: string | undefined }; props: Record<string, unknown> }[] = [];
-    const add = (path: string, props: Record<string, unknown>) => paths.push({ params: { path: path || undefined }, props });
+    const seen = new Set<string>();
+    // A page shared by several languages (an English fallback, see ENGLISH_FALLBACK) is generated once, in its own language.
+    const add = (path: string, props: Record<string, unknown>) => {
+        if (seen.has(path)) return;
+        seen.add(path);
+        paths.push({ params: { path: path || undefined }, props });
+    };
 
     for (const locale of LOCALES) {
         add(PAGE_PATHS.home[locale], { view: 'home', locale });

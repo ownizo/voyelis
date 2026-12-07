@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { TRIP_PURPOSES } from './lib/insurance/types';
 
-const lang = z.enum(['en', 'de', 'fr', 'es']);
+const lang = z.enum(['en', 'de', 'fr', 'es', 'nl', 'pl', 'sv', 'da']);
 
 /**
  * Comparator prefill used by the contextual CTAs. Only parameters the compare form really reads
