@@ -5,6 +5,7 @@ import { SITE } from '../../site';
 import { COUNTRY_CODES } from '../countries';
 import { makeSessionId, resolveClient } from './clients';
 import { recordUsage } from './usage';
+import { sanitizeReason } from './usage-aggregate';
 
 /** Facts about the HTTP request that the transport hands to the protocol layer. */
 export interface RequestContext {
@@ -76,11 +77,12 @@ async function handle(msg: Rpc, ctx: RequestContext = {}): Promise<object | null
             try {
                 const r = await tool.run(args, { client });
                 const u = { ...usageFromArgs(args), ...(r.usage ?? {}) };
-                await recordUsage({ t: tool.name, c: client, r: u.residence, to: u.destinations, l: u.language, ok: !r.isError, ref: r.usage?.ref });
+                await recordUsage({ t: tool.name, c: client, r: u.residence, to: u.destinations, l: u.language, ok: !r.isError, ref: r.usage?.ref, ...(r.isError ? { e: sanitizeReason(r.errorReason) ?? 'internal' } : {}) });
                 return ok(id, { content: [{ type: 'text', text: r.text }], ...(r.structured ? { structuredContent: r.structured } : {}), isError: !!r.isError });
             } catch (e) {
                 const u = usageFromArgs(args);
-                await recordUsage({ t: tool.name, c: client, r: u.residence, to: u.destinations, l: u.language, ok: false });
+                const reason = e instanceof ToolInputError ? (sanitizeReason(e.reason) ?? 'input_invalid') : 'internal';
+                await recordUsage({ t: tool.name, c: client, r: u.residence, to: u.destinations, l: u.language, ok: false, e: reason });
                 if (e instanceof ToolInputError) return ok(id, { content: [{ type: 'text', text: e.message }], isError: true });
                 console.error('[mcp] tool failure', tool.name, e);
                 return ok(id, { content: [{ type: 'text', text: 'Internal error while running the tool.' }], isError: true });
