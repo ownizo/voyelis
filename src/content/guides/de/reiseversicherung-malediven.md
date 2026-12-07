@@ -54,3 +54,5 @@ Prüfen Sie, dass Ihr Tarif:
 ## Fazit
 
 Eine Stunde vom nächsten Krankenhaus entfernt ist die Evakuierungsleistung die, die Sie wirklich brauchen. Vergleichen Sie Evakuierung, Tauchen und Reiserücktritt – erst dann den Preis.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

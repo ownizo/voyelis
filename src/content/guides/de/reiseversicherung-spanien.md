@@ -54,3 +54,5 @@ Das Konsulat verlangt mindestens **30.000 €** für Behandlungskosten und Rück
 ## Fazit
 
 Die EHIC mitnehmen, sich aber nicht auf sie verlassen: In Urlaubsorten ist private Behandlung die Regel. Gute Leistungsgrenzen für Behandlung und Rücktransport wählen, geplante Aktivitäten ergänzen und den Rücktrittsschutz bei der Buchung abschließen.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

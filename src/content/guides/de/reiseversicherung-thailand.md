@@ -64,3 +64,5 @@ Mietwagen oder Roller? Lesen Sie [Unfall mit dem Mietwagen im Ausland](key:renta
 ## Fazit
 
 Thailand ist günstig, das verleitet zum billigsten Tarif. Teuer wird das Unvorhersehbare: ein Rollersturz oder eine Evakuierung per Schnellboot. Vergleichen Sie nach Krankheitskosten, Evakuierung und den Aktivitäten, die Sie wirklich planen.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

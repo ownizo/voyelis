@@ -57,3 +57,5 @@ Un contrat vacances peut s’arrêter après 30 à 90 jours par voyage ou exclur
 ## À retenir
 
 Sans accord de santé, l’assurance voyage est votre seule protection. Couvrez frais médicaux, ambulance et évacuation, et alignez la durée du contrat sur votre visa.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

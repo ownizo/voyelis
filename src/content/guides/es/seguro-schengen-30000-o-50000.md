@@ -81,3 +81,5 @@ El límite no lo es todo: **repatriación** (mejor por coste real), **franquicia
 ## En resumen
 
 30.000 € para cumplir con el consulado; más para estar bien protegido. Ambos son válidos si se cumplen los demás criterios.
+
+Más información: nuestra guía principal del [seguro de viaje para el visado Schengen](key:schengen).

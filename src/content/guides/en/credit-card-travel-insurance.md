@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
-updatedDate: 2026-12-06
+updatedDate: 2026-12-07
 ctaLabel: "Compare a dedicated travel policy"
 related: [annual, what-it-covers, medical-cover, two-policies]
 sources:
@@ -26,6 +26,8 @@ faqs:
     a: Rarely. Consulates need a named certificate with at least €30,000 medical cover for the whole Schengen Area; card insurance seldom provides that.
   - q: "Is credit card travel insurance enough?"
     a: "It can be enough for a short, low-risk trip if the card's limits and conditions fit. For long-haul trips, expensive holidays, older travellers, pre-existing conditions or visa applications, the gaps usually make a dedicated policy worthwhile."
+  - q: "Is credit card travel protection the same as travel insurance?"
+    a: "Usually it is the insurance package attached to the card: medical, assistance and sometimes cancellation, with limits set by the card level and a payment condition. Read the card's insurance notice to see the limits and exclusions."
 ---
 
 **Short answer:** credit card travel insurance can be a useful base, but it is often not enough on its own for a long-haul or expensive trip. It usually applies only if you paid for the trip with the card, often covers only the first weeks abroad, and comes with medical limits, excesses and exclusions set by the bank's contract. Read your card's insurance notice before you rely on it.
@@ -57,6 +59,19 @@ Depending on the card level:
 3. **Cancellation limits** per trip or per year that are lower than the cost of a long-haul holiday.
 4. **Exclusions** for adventure sports, [pre-existing conditions](key:pre-existing) or older travellers (see [senior travel insurance](product:senior)).
 5. **No named certificate** for visas.
+
+## Card cover vs a dedicated policy
+
+| Point | Credit card cover | Dedicated travel policy |
+| --- | --- | --- |
+| Medical limit | Set by the card level; check the notice | Chosen by you; policies in our comparison list limits from €30,000 to €1,000,000 |
+| Trip length | Often capped (commonly around 90 days) | Matches your dates; annual policies cap each trip instead |
+| Payment condition | Trip usually paid with the card | None |
+| Cancellation | Per-trip or per-year limit | Up to the trip cost, within the policy limit (up to €12,000 on some policies) |
+| Pre-existing conditions, older travellers | Often excluded | Some policies list cover and accept travellers up to 98–99 |
+| Visa certificate | Rarely issued | Schengen policies issue a named certificate |
+
+"Credit card travel protection" and "credit card travel insurance" usually mean the same benefits package: read the insurance notice of your exact card.
 
 ## How to check your card
 

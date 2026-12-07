@@ -54,3 +54,5 @@ Villas sur pilotis, transferts en hydravion et formules tout compris sont géné
 ## À retenir
 
 À une heure de l’hôpital, c’est la ligne « évacuation » de votre contrat qui sert. Comparez évacuation, plongée et annulation, puis le prix.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

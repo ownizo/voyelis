@@ -47,3 +47,5 @@ Turkey is a major destination for hair transplants, dental work and cosmetic sur
 ## Bottom line
 
 Do not rely on a European health card in Turkey. Choose a policy with good medical limits and direct payment, add the activities you plan, and do not count on it for elective treatment.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

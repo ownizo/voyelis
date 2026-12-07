@@ -57,6 +57,8 @@ faqs:
     a: "Only if the policy lists visa refusal as a covered reason. Where it does, conditions usually apply: you applied in good time, you had not been refused before for the same trip, and you provide the official refusal."
   - q: Can I reuse the same insurance if I reapply?
     a: "Sometimes. If the dates do not change, the certificate may still be valid. If the dates change, ask the insurer to amend the certificate or buy a new one that matches the new application."
+  - q: "Is there cancellable travel insurance for a Schengen visa?"
+    a: "Yes, in the sense that the premium is refunded if the visa is refused: every Schengen visa policy in our comparison lists that refund. They do not reimburse flights or hotels: that needs cancellation cover that names visa refusal as a reason."
 ---
 
 **Short answer:** a refused Schengen visa does not cancel your insurance on its own. Many visa travel policies refund the premium if you send the refusal letter **before the cover starts**, but this is a contractual clause, not a right — and the visa fee itself is never refunded. Trip costs are only reimbursed if your cancellation cover lists visa refusal as a covered reason.
@@ -75,6 +77,10 @@ Under the EU Visa Code, a refusal must be notified to you on a standard form tha
 | Visa granted for shorter dates | Ask to amend the certificate rather than cancel |
 
 Before you buy, look for a clause on "visa refusal" or "refund of premium" in the conditions and in the IPID. Refund deadlines and documents differ between insurers. We do not guarantee that any consulate will accept a given certificate, nor that a premium will be refunded.
+
+## Cancellable Schengen insurance: what our comparison shows
+
+Every Schengen visa policy in our comparison (Go Schengen and Go Schengen + from Mutuaide, Silver and Gold Plan from Vyv International Assistance, Schengen Start from AIG) lists a premium refund if the visa is refused, in December 2026. None of them includes trip cancellation, so flights and hotels need their own cancellation cover or refundable bookings. The refund conditions (refusal letter, deadline, fees) are in each policy's IPID.
 
 ## Flights and hotels you already paid
 

@@ -52,3 +52,5 @@ Mindestens **30.000 €** für Behandlung und Rücktransport im ganzen Schengen-
 ## Fazit
 
 In Frankreich senkt die EHIC die Rechnung, beseitigt sie aber selten. Eine Reiseversicherung wählen, die den Rest zahlt, für den Skiurlaub Wintersport ergänzen und für Reisen zu Stoßzeiten den Schutz bei Streiks und Verspätungen prüfen.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

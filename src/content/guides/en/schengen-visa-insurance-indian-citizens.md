@@ -93,3 +93,5 @@ Some insurers refund the premium on presentation of the refusal letter. Read [Sc
 ## Bottom line
 
 Choose the **Schengen visa** trip type in the comparison and check that the certificate matches the criteria above before you submit your file.
+
+Related: our main guide to [Schengen visa travel insurance](key:schengen).

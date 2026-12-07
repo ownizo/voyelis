@@ -82,3 +82,5 @@ Los viajes en grupo suelen usar un certificado colectivo; deben figurar el nombr
 ## En resumen
 
 Las normas son comunes; las listas de documentos varían por consulado. Compara con el tipo **visado Schengen** y ajusta el certificado a la lista de tu consulado. Un límite superior a 30.000 € siempre se acepta — lee [30.000 € o 50.000 €](key:schengen-30k-50k).
+
+Más información: nuestra guía principal del [seguro de viaje para el visado Schengen](key:schengen).

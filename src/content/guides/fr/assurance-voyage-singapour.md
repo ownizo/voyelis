@@ -47,3 +47,5 @@ Singapour est un grand hub. Même en transit, la zone et les dates du contrat do
 ## À retenir
 
 La sécurité et l’efficacité de Singapour ne doivent pas faire baisser vos plafonds : les factures hospitalières y sont parmi les plus élevées d’Asie.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

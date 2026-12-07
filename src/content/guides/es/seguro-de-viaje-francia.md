@@ -52,3 +52,5 @@ Al menos **30.000 €** en gastos médicos y repatriación en todo el espacio Sc
 ## En resumen
 
 En Francia la TSE rebaja la factura, pero rara vez la elimina. Elige un seguro de viaje que pague el resto, añade deportes de invierno si esquías y revisa la cobertura de huelgas y retrasos en temporada alta.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

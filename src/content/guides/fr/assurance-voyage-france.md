@@ -52,3 +52,5 @@ Au moins **30 000 €** de frais médicaux et de rapatriement dans tout l’espa
 ## En résumé
 
 En France, la CEAM réduit la facture sans la supprimer. Prenez une assurance voyage qui paie le reste, ajoutez les sports d’hiver si vous skiez et vérifiez la garantie grève et retard pour les périodes chargées.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

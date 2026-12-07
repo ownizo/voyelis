@@ -86,3 +86,5 @@ Algunas aseguradoras devuelven la prima con la carta de denegación — lee [vis
 ## En resumen
 
 Un certificado conforme es un trámite sencillo. Elige el tipo **visado Schengen** y revisa los cinco puntos antes de presentar la solicitud.
+
+Más información: nuestra guía principal del [seguro de viaje para el visado Schengen](key:schengen) y [30.000 € o 50.000 €](key:schengen-30k-50k).

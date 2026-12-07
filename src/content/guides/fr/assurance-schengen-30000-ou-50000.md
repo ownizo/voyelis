@@ -81,3 +81,5 @@ Le plafond ne fait pas tout : **rapatriement** (idéalement aux frais réels), *
 ## À retenir
 
 30 000 € pour satisfaire le consulat ; davantage pour être vraiment protégé. Les deux sont conformes si les autres critères sont respectés.
+
+À lire aussi : notre guide principal [assurance voyage visa Schengen](key:schengen).

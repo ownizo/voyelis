@@ -47,3 +47,5 @@ Turquía es un gran destino para injertos capilares, tratamientos dentales y cir
 ## En resumen
 
 No confíes en la tarjeta sanitaria en Turquía. Elige buenos gastos médicos con pago directo, añade tus actividades y no cuentes con el seguro para tratamientos programados.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

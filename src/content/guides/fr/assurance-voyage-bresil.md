@@ -53,3 +53,5 @@ Les Français, Belges et Suisses entrent en général sans visa pour un séjour 
 ## À retenir
 
 Les soins publics gratuits sont un filet de sécurité, pas une stratégie. Assurez le privé, l’évacuation et vos objets de valeur.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

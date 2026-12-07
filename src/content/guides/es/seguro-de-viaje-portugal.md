@@ -53,3 +53,5 @@ Al menos **30.000 €** en gastos médicos y repatriación en todo el espacio Sc
 ## En resumen
 
 Guarda la TSE para la sanidad pública, pero cuenta con la privada en zonas turísticas. Elige buenos límites médicos y de repatriación, añade surf o senderismo si los harás y contrata la cancelación al reservar.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

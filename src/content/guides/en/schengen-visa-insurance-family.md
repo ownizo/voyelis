@@ -80,3 +80,5 @@ Spouses, children and other family members of EU citizens who benefit from EU fr
 ## Bottom line
 
 Check names, dates and ages on one certificate before you submit. Higher limits than €30,000 are wise for older travellers — see [€30,000 vs €50,000](key:schengen-30k-50k).
+
+Related: our main guide to [Schengen visa travel insurance](key:schengen).

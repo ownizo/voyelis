@@ -53,3 +53,5 @@ Si tu ruta incluye Estados Unidos, la póliza debe cubrirlo expresamente: muchas
 ## En resumen
 
 Los resorts dan sensación de facilidad, pero las facturas médicas son de la privada. Elige primero buenos gastos médicos y después cancelación si viajas en temporada de huracanes.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

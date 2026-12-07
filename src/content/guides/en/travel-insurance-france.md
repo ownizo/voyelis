@@ -54,3 +54,5 @@ The policy must cover at least **€30,000** in medical expenses and repatriatio
 ## Bottom line
 
 In France the EHIC reduces the bill but rarely removes it. Choose travel insurance that pays the remainder, add winter sports if you ski, and check strike and delay cover for trips at busy times.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

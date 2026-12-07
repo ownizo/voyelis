@@ -54,3 +54,5 @@ El consulado exige al menos **30.000 €** en gastos médicos y repatriación, v
 ## En resumen
 
 Si tienes TSE, llévala, pero no dependas solo de ella: en zonas turísticas lo habitual es la sanidad privada. Elige buenos límites médicos y de repatriación, añade tus actividades y contrata la cancelación al reservar.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

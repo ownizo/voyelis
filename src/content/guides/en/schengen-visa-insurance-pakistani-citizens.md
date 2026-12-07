@@ -86,3 +86,5 @@ Some insurers refund the premium on presentation of the refusal letter — see [
 ## Bottom line
 
 A compliant certificate is a simple box to tick. Choose the **Schengen visa** trip type and verify the five essentials above before submitting.
+
+Related: our main guide to [Schengen visa travel insurance](key:schengen) and [€30,000 or €50,000 of cover](key:schengen-30k-50k).

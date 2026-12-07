@@ -80,3 +80,5 @@ Il n’existe pas d’« assurance New York » : il faut un contrat dont la zone
 ## À lire aussi
 
 Voir [quel plafond de frais médicaux choisir](key:medical-cover), [que se passe-t-il en cas d’hospitalisation à l’étranger](key:accident-hospital) et, si vous conduisez, [l’accident avec une voiture de location](key:rental-car).
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

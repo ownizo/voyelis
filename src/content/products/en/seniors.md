@@ -77,6 +77,10 @@ faqs:
     a: "Yes, when the insurer asks. An undeclared condition can lead to a refused claim, even for an unrelated emergency. Answer the medical questions honestly and keep a copy."
   - q: "Can I get annual travel insurance over 65?"
     a: "Possibly, but annual policies often have stricter age limits than single-trip ones, and some shorten the maximum days per trip as age rises. Check the maximum age at departure and the days allowed per trip, and enter each traveller's exact age: the comparison only shows offers available for it."
+  - q: "Can I get travel insurance over 80?"
+    a: "Yes, but fewer policies accept you. In our comparison, residents of the EU, EEA or Switzerland can still choose Go Protect (to 99) or AIG SafeTrip Tourism (to 98); UK residents can choose World Travel up to 84. Enter each traveller's exact age to see what is available."
+  - q: "Is holiday insurance for over 65s different from travel insurance?"
+    a: "No. 'Holiday insurance' is the usual UK name for travel insurance. The same checks apply: age limit, medical questions, medical limit, repatriation and cancellation."
 ---
 
 **Short answer:** yes, you can get travel insurance over 65 and over 70, but age limits, medical questions and prices vary by insurer and by product. Annual multi-trip policies and long trips often have stricter age limits than single-trip policies. Choose high medical limits and repatriation at actual cost, declare your conditions exactly as asked, check that cancellation pays if you or a close relative fall ill, and compare only the offers available for each traveller's exact age.
@@ -93,6 +97,19 @@ faqs:
 | Cancellation | Illness of a spouse, child or grandchild among the covered reasons |
 
 We deliberately combine the "over 65" and "over 70" questions here: the same checks apply, only the price and the number of available offers change.
+
+## Over 70, over 75 and over 80: which policies accept you
+
+The age limit is the first filter. This is what our comparison showed in December 2026, by country of residence:
+
+| Age at departure | Residents of the EU, EEA or Switzerland | Residents of the UK, US, Australia and elsewhere |
+| --- | --- | --- |
+| 70–74 | Most policies, including IMA Secure Gold (to 74) | World Travel, Go Explore, Go Explore + |
+| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (to 80); Safe World annual for UK residents (to 79) |
+| 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (to 84) |
+| 85 and over | Go Protect (to 99), AIG SafeTrip Tourism (to 98) | No policy currently shown |
+
+Over 80, the choice narrows quickly: read our guide to [travel insurance over 80](key:over-80). If you travel several times a year, see [annual travel insurance over 65](key:annual-over-65).
 
 ## Pre-existing conditions
 

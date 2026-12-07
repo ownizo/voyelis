@@ -50,3 +50,5 @@ ETIAS devait démarrer fin 2026 mais n’était pas opérationnel en novembre 20
 ## À retenir
 
 Pas de visa, pas d’obligation — mais un rapatriement transatlantique est exactement le genre de facture pour laquelle l’assurance voyage existe.
+
+Voir aussi [30 000 € ou 50 000 € ?](key:schengen-30k-50k).

@@ -53,3 +53,5 @@ The policy must cover at least **€30,000** in medical expenses and repatriatio
 ## Bottom line
 
 Keep the EHIC or GHIC for the public system, but expect private care in tourist areas. Choose solid medical and repatriation limits, add surfing or hiking if you plan them, and buy cancellation cover when you book.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

@@ -53,3 +53,5 @@ Steht auch die USA auf dem Plan, muss der Tarif sie ausdrücklich einschließen 
 ## Fazit
 
 Die Ferienanlagen wirken unkompliziert, die Arztrechnungen sind aber privat. Zuerst einen soliden Krankenschutz wählen, dann Reiserücktritt bei Reisen in der Hurrikansaison.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

@@ -93,3 +93,5 @@ Algunas aseguradoras devuelven la prima con la carta de denegación — lee [vis
 ## En resumen
 
 Elige el tipo de viaje **visado Schengen** en el comparador y revisa el certificado antes de presentar la solicitud.
+
+Más información: nuestra guía principal del [seguro de viaje para el visado Schengen](key:schengen).

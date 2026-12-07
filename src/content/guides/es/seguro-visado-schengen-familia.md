@@ -80,3 +80,5 @@ Cónyuges, hijos y otros familiares de ciudadanos de la UE que se benefician de 
 ## En resumen
 
 Revisa nombres, fechas y edades en el certificado antes de presentar. Para viajeros mayores, un límite superior a 30.000 € es prudente — lee [30.000 € o 50.000 €](key:schengen-30k-50k).
+
+Más información: nuestra guía principal del [seguro de viaje para el visado Schengen](key:schengen).

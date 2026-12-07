@@ -46,3 +46,5 @@ Shark-cage diving, bungee jumping, surfing and hiking on Table Mountain or in th
 ## Bottom line
 
 Insure for private care and evacuation first. Then check the activity list and the theft conditions.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

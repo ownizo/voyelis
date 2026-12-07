@@ -50,3 +50,5 @@ Viele kombinieren Indien über Monate mit Nepal oder Südostasien. Maximale Reis
 ## Fazit
 
 Arztrechnungen in indischen Städten sind überschaubar, Evakuierungen aus den Bergen nicht. Wählen Sie Evakuierung nach tatsächlichen Kosten und eine Höhengrenze, die zu Ihren Plänen passt.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

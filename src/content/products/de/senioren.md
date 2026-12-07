@@ -64,6 +64,8 @@ faqs:
     a: "Nicht unbedingt. Viele Standardtarife nehmen Sie weiterhin an, der Preis steigt aber mit dem Alter, und manche begrenzen die Reisedauer oder stellen mehr Gesundheitsfragen. Wir behandeln ab 65 und ab 70 auf einer Seite, weil dieselben Punkte zu prüfen sind."
   - q: Muss ich Vorerkrankungen angeben?
     a: "Ja, wenn der Versicherer danach fragt. Eine verschwiegene Erkrankung kann zur Ablehnung führen, selbst bei einem anderen Notfall. Beantworten Sie die Gesundheitsfragen wahrheitsgemäß und bewahren Sie eine Kopie auf."
+  - q: "Gibt es Reiseversicherungen ab 80?"
+    a: "Ja, aber weniger Tarife nehmen Sie an. In unserem Vergleich bleiben bei Wohnsitz in EU, EWR oder Schweiz Go Protect (bis 99) und AIG SafeTrip Tourism (bis 98). Geben Sie das genaue Alter jedes Reisenden ein."
 ---
 
 **Kurz gesagt:** Ab 65 und erst recht ab 70 bleibt eine Reiseversicherung möglich, die Regeln werden aber strenger: Altersgrenzen je Tarif, mehr Gesundheitsfragen, höhere Preise. Wählen Sie hohe Krankenschutzsummen und Rücktransport ohne Kostenlimit, geben Sie Erkrankungen genau wie gefragt an und prüfen Sie, ob der Reiserücktritt zahlt, wenn Sie oder ein naher Angehöriger erkranken.
@@ -80,6 +82,17 @@ faqs:
 | Reiserücktritt | Krankheit von Partner, Kindern oder Enkeln als versicherter Grund |
 
 Wir fassen „ab 65“ und „ab 70“ bewusst zusammen: Es gelten dieselben Prüfpunkte, nur Preis und Zahl der Angebote ändern sich.
+
+## Ab 70, ab 75 und ab 80: welche Tarife Sie annehmen
+
+Die Altersgrenze ist der erste Filter. Das zeigte unser Vergleich im Dezember 2026, nach Wohnsitzland:
+
+| Alter bei Abreise | Wohnsitz in EU, EWR oder Schweiz | Wohnsitz in Vereinigtem Königreich, USA, Australien u. a. |
+| --- | --- | --- |
+| 70–74 | Die meisten Tarife, auch IMA Secure Gold (bis 74) | World Travel, Go Explore, Go Explore + |
+| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (bis 80); Jahrestarif Safe World für das Vereinigte Königreich (bis 79) |
+| 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (bis 84) |
+| Ab 85 | Go Protect (bis 99), AIG SafeTrip Tourism (bis 98) | Derzeit kein Tarif |
 
 ## Vorerkrankungen
 

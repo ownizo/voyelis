@@ -50,3 +50,5 @@ Depuis le **1er janvier 2022**, tout skieur sur les pistes italiennes doit être
 ## En résumé
 
 Emportez la CEAM, mais prenez une assurance voyage pour le privé, le rapatriement et les imprévus. Si vous skiez, ayez une RC valable en Italie avant d’arriver aux remontées.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

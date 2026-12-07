@@ -2,11 +2,11 @@
 lang: en
 translationKey: natural-disasters
 title: "Does travel insurance cover natural disasters? Hurricanes, earthquakes and eruptions"
-seoTitle: "Does Travel Insurance Cover Natural Disasters?"
+seoTitle: "Natural Disasters & Travel Insurance: What's Covered"
 description: "Does travel insurance cover natural disasters? Injuries count as medical costs; cancellation and extra nights depend on the wording and when you buy."
 category: claims
 pubDate: 2026-11-29
-updatedDate: 2026-12-06
+updatedDate: 2026-12-07
 readingTime: 6
 order: 64
 related: [cancellation, flight-delay-cancellation, when-to-buy]
@@ -22,6 +22,8 @@ faqs:
     a: Your tour operator or accommodation provider must find an alternative or refund you under package travel rules. Travel insurance may cover extra costs not refunded elsewhere.
   - q: "Does travel insurance cover earthquakes?"
     a: "Injuries from an earthquake are covered as medical expenses. Cancelling before departure or paying for extra nights depends on whether the policy lists the event, and an event already announced when you bought the policy is not covered."
+  - q: "Does travel insurance cover volcanic eruptions and wildfires?"
+    a: "Injuries and illness are treated like any other medical emergency. Cancellation, delays and extra nights depend on the policy wording, and are generally not covered once the event was known or forecast when you bought the policy."
 ---
 
 **Short answer:** it depends on what you need covered. If you are injured in a hurricane, earthquake or eruption, medical expenses and repatriation are covered like any other accident. Whether you can cancel, extend your stay or be reimbursed for disruption depends on the policy's wording on natural disasters — and on buying it **before** the event is forecast or announced.

@@ -87,3 +87,5 @@ Un ressortissant russe vivant dans un autre pays (Serbie, Turquie, Émirats…) 
 ## À retenir
 
 Prévoyez un visa et une attestation par voyage, vérifiez les restrictions nationales et gardez l’attestation sur vous à la frontière.
+
+À lire aussi : notre guide principal [assurance voyage visa Schengen](key:schengen) et [30 000 € ou 50 000 € ?](key:schengen-30k-50k).

@@ -46,3 +46,5 @@ Buceo en jaula con tiburones, puenting, surf y senderismo en la Montaña de la M
 ## En resumen
 
 Asegura primero la sanidad privada y la evacuación; después revisa la lista de deportes y las condiciones por robo.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

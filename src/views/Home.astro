@@ -4,8 +4,8 @@ import QuoteForm from '../components/QuoteForm.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { t } from '../i18n/ui';
-import { LOCALES, pagePath, type Locale } from '../i18n/routes';
-import { guidesFor } from '../lib/content';
+import { LOCALES, guidePath, pagePath, productPath, type Locale } from '../i18n/routes';
+import { guidesFor, guideSlug, productsFor, productSlug } from '../lib/content';
 import { faqLd } from '../lib/seo';
 
 interface Props {
@@ -17,6 +17,17 @@ const h = ui.home;
 const guides = (await guidesFor(locale)).filter((g) => g.data.featured).slice(0, 3);
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)]));
 const compare = pagePath('compare', locale);
+// "Most searched" links: the pages with the most search demand (senior cover, Schengen visa, pre-existing conditions, annual).
+const allGuides = await guidesFor(locale);
+const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
+const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado' };
+const popular = [
+    ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
+    ...['schengen', 'pre-existing', locale === 'en' ? 'annual-over-65' : 'annual', 'over-80']
+        .map((k) => allGuides.find((g) => g.data.translationKey === k))
+        .filter((g): g is (typeof allGuides)[number] => !!g)
+        .map((g) => ({ href: guidePath(locale, guideSlug(g)), title: g.data.title }))
+];
 ---
 
 <Layout locale={locale} title={ui.meta.homeTitle} description={ui.meta.homeDescription} alternates={alternates} jsonLd={faqLd(h.faqs.map(([q, a]) => ({ q, a })))}>
@@ -121,6 +132,22 @@ const compare = pagePath('compare', locale);
                 ))
             }
         </div>
+    </section>
+
+    <section class="container-vy mt-24" aria-labelledby="popular-title">
+        <h2 id="popular-title" class="text-2xl">{POPULAR_TITLE[locale]}</h2>
+        <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+            {
+                popular.map((p) => (
+                    <li>
+                        <a href={p.href} class="group flex items-center justify-between gap-4 rounded-2xl border border-ink/10 bg-white/70 px-5 py-4 transition hover:border-lagoon/40 hover:bg-white">
+                            <span class="font-semibold group-hover:text-lagoon-deep">{p.title}</span>
+                            <span class="text-lagoon-deep" aria-hidden="true">→</span>
+                        </a>
+                    </li>
+                ))
+            }
+        </ul>
     </section>
 
     {

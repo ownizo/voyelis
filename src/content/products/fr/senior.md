@@ -67,6 +67,8 @@ faqs:
     a: "Oui, lorsque l’assureur le demande. Une maladie non déclarée peut entraîner un refus de prise en charge, même pour une urgence sans rapport. Répondez sincèrement et gardez une copie."
   - q: "Peut-on s’assurer pour voyager après 75 ans ?"
     a: "Cela dépend de l’assureur et du contrat : certains contrats voyage unique acceptent des voyageurs très âgés, tandis que les contrats annuels et longs séjours ont souvent des limites plus strictes. Indiquez l’âge exact de chaque voyageur : le comparateur n’affiche que les offres disponibles pour cet âge."
+  - q: "Peut-on s’assurer pour voyager après 80 ans ?"
+    a: "Oui, mais moins de contrats vous acceptent. Dans notre comparateur, les résidents de l’UE, de l’EEE ou de Suisse peuvent encore choisir Go Protect (jusqu’à 99 ans) ou AIG SafeTrip Tourism (jusqu’à 98 ans). Indiquez l’âge exact de chaque voyageur."
 ---
 
 **En bref :** une assurance voyage reste possible après 65 ans, 70 ans et plus, mais les limites d’âge, le questionnaire médical et le prix varient selon l’assureur et le contrat. Les contrats annuels et les longs séjours ont souvent des limites plus strictes que le voyage unique. Choisissez des plafonds de frais médicaux élevés et un rapatriement aux frais réels, déclarez vos problèmes de santé comme demandé, vérifiez que l’annulation joue si vous ou un proche tombez malade et comparez uniquement les offres disponibles pour l’âge exact de chaque voyageur.
@@ -83,6 +85,19 @@ faqs:
 | Annulation | Maladie du conjoint, des enfants ou petits-enfants parmi les motifs |
 
 Nous regroupons volontairement « plus de 65 ans » et « plus de 70 ans » : les vérifications sont identiques, seuls le prix et le nombre d’offres changent.
+
+## Après 70, 75 et 80 ans : quels contrats vous acceptent
+
+La limite d’âge est le premier filtre. Voici ce qu’affichait notre comparateur en décembre 2026, selon le pays de résidence :
+
+| Âge au départ | Résidents UE, EEE ou Suisse | Résidents Royaume-Uni, États-Unis, Australie et autres |
+| --- | --- | --- |
+| 70–74 ans | La plupart des contrats, dont IMA Secure Gold (jusqu’à 74 ans) | World Travel, Go Explore, Go Explore + |
+| 75–79 ans | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (jusqu’à 80 ans) ; annuel Safe World pour le Royaume-Uni (jusqu’à 79 ans) |
+| 80–84 ans | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (jusqu’à 84 ans) |
+| 85 ans et plus | Go Protect (jusqu’à 99 ans), AIG SafeTrip Tourism (jusqu’à 98 ans) | Aucun contrat actuellement |
+
+Après 80 ans, le choix se réduit vite : lisez notre guide [assurance voyage après 80 ans](key:over-80). Pour une demande de visa Schengen, voir [l’assurance visa Schengen après 75 ans](key:schengen-over-75).
 
 ## Maladies antérieures
 

@@ -47,3 +47,5 @@ Singapur es un gran hub. Aunque solo hagas escala, el ámbito y las fechas de la
 ## En resumen
 
 La seguridad y eficiencia de Singapur no deben hacerte bajar los límites: sus facturas hospitalarias están entre las más altas de Asia.
+
+¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).

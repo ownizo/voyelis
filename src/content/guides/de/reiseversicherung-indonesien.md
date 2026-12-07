@@ -55,3 +55,5 @@ Indonesien ist erdbeben-, tsunami- und vulkangefährdet; Aschewolken schließen 
 ## Fazit
 
 Je weiter Sie sich von Bali entfernen, desto mehr ist Ihre Police eine Evakuierungspolice. Vergleichen Sie zuerst Evakuierung und Sportschutz, dann den Preis.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

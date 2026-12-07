@@ -53,3 +53,5 @@ Séismes, tsunamis et éruptions font partie du paysage ; les nuages de cendres 
 ## À retenir
 
 Plus vous vous éloignez de Bali, plus votre contrat devient un contrat d’évacuation. Comparez d’abord évacuation et sports, puis le prix.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

@@ -54,3 +54,5 @@ Magen-Darm-Infekte, entzündete Korallenschnitte und Biss- oder Kratzwunden von 
 ## Fazit
 
 Für Bali ist der richtige Tarif der, der eine Evakuierung zahlt und Ihre geplanten Aktivitäten nicht ausschließt. Erst Leistungen vergleichen, dann den Preis.
+
+Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).

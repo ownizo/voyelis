@@ -86,3 +86,5 @@ Certains assureurs remboursent la prime sur présentation de la lettre de refus 
 ## À retenir
 
 Une attestation conforme est une case simple à cocher. Choisissez le type **visa Schengen** et vérifiez les cinq points avant le dépôt.
+
+À lire aussi : notre guide principal [assurance voyage visa Schengen](key:schengen) et [30 000 € ou 50 000 € ?](key:schengen-30k-50k).

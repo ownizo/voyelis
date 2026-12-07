@@ -50,3 +50,5 @@ Many travellers combine India with Nepal or Southeast Asia over several months. 
 ## Bottom line
 
 Medical bills in Indian cities are manageable; evacuations from the mountains are not. Choose a policy with evacuation at actual cost and an altitude limit that matches your plans.
+
+Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).

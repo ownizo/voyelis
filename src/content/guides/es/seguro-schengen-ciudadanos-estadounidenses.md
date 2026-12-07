@@ -50,3 +50,5 @@ ETIAS estaba previsto para finales de 2026, pero en noviembre de 2026 no funcion
 ## En resumen
 
 Sin visado no hay obligación, pero una repatriación transatlántica es justo la factura para la que existe el seguro de viaje.
+
+Véase también [30.000 € o 50.000 €](key:schengen-30k-50k).

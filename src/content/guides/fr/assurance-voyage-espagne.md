@@ -54,3 +54,5 @@ Le consulat exige au moins **30 000 €** de frais médicaux et de rapatriement,
 ## En résumé
 
 Emportez la CEAM, sans compter uniquement sur elle : en zone touristique, le privé est la règle. Choisissez de bons plafonds médicaux et de rapatriement, ajoutez vos activités et souscrivez l’annulation dès la réservation.
+
+Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).

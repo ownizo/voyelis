@@ -102,4 +102,4 @@ Les 30 000 € sont un plancher légal, pas une recommandation. Une longue hospi
 
 ## À lire aussi
 
-Voir aussi [30 000 € ou 50 000 € ?](key:schengen-30k-50k), [les demandes en famille](key:schengen-family) et [que faire en cas de refus de visa](key:schengen-refused).
+Voir aussi [30 000 € ou 50 000 € ?](key:schengen-30k-50k), [les demandes en famille](key:schengen-family) [que faire en cas de refus de visa](key:schengen-refused) et [l’assurance visa Schengen après 75 ans](key:schengen-over-75).
