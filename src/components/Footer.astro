@@ -15,7 +15,7 @@ const ui = t(locale);
 const guides = (await guidesFor(locale)).slice(0, 6);
 const year = new Date().getFullYear();
 const values = { site: SITE.name, operator: OPERATOR.legalName, address: OPERATOR.address, partner: PARTNER.name, partnerLegal: PARTNER.legalName, orias: PARTNER.orias };
-const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Portugal)', fr: 'Livre de réclamations (Portugal)', es: 'Libro de reclamaciones (Portugal)' }[locale];
+const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Portugal)', fr: 'Livre de réclamations (Portugal)', es: 'Libro de reclamaciones (Portugal)', nl: 'Klachtenboek (Portugal)', pl: 'Księga skarg (Portugalia)', sv: 'Klagomålsbok (Portugal)', da: 'Klagebog (Portugal)' }[locale];
 ---
 
 <footer class="mt-24 bg-ink pb-[env(safe-area-inset-bottom)] text-paper/80">
@@ -87,7 +87,7 @@ const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Port
                 <li><a class="hover:text-peach" href={pagePath('compare', locale)}>{ui.footer.compare}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('insurance', locale)}>{ui.nav.insurance}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('simulator', locale)}>{ui.nav.simulator}</a></li>
-                <li><a class="hover:text-peach" href={pagePath('assistants', locale)}>{ASSISTANTS[locale].footer}</a></li>
+                <li><a class="hover:text-peach" href={pagePath('assistants', locale)}>{(ASSISTANTS[locale] ?? ASSISTANTS.en).footer}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('about', locale)}>{ui.footer.about}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('terms', locale)}>{ui.footer.terms}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('privacy', locale)}>{ui.footer.privacy}</a></li>

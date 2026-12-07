@@ -54,6 +54,6 @@ export function resolveHref(href: string, lang: Locale): string {
 
 /** Language of a content file from its path (src/content/<kind>/<lang>/…). */
 export function langFromPath(path: string | undefined): Locale | undefined {
-    const m = path?.match(/content[\\/](?:guides|products|legal)[\\/](en|de|fr|es)[\\/]/);
+    const m = path?.match(/content[\\/](?:guides|products|legal)[\\/](en|de|fr|es|nl|pl|sv|da)[\\/]/);
     return m?.[1] as Locale | undefined;
 }

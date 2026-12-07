@@ -30,9 +30,9 @@ const { locale } = Astro.props;
     if (bar && !form) {
         const own = document.querySelector<HTMLAnchorElement>('main a[data-cta="picks"], main a[data-cta="aside"], main aside.cta-inline a');
         const href = own?.getAttribute('href');
-        if (href && /^\/(compare|de\/vergleich|fr\/comparer|es\/comparar)(\?|$)/.test(href)) bar.querySelector('a')?.setAttribute('href', href);
+        if (href && /^\/(compare|de\/vergleich|fr\/comparer|es\/comparar|nl\/vergelijken|pl\/porownaj|sv\/jamfor|da\/sammenlign)(\?|$)/.test(href)) bar.querySelector('a')?.setAttribute('href', href);
     }
-    if (bar && !(form && location.pathname.match(/^\/(compare|de\/vergleich|fr\/comparer|es\/comparar)\/?$/))) {
+    if (bar && !(form && location.pathname.match(/^\/(compare|de\/vergleich|fr\/comparer|es\/comparar|nl\/vergelijken|pl\/porownaj|sv\/jamfor|da\/sammenlign)\/?$/))) {
         let formVisible = false;
         let usedWidget = false;
         let scrolled = false;

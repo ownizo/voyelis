@@ -408,7 +408,7 @@ const guideTool: Tool = {
         type: 'object',
         properties: {
             slug: { type: 'string', description: 'Guide slug, e.g. "cancel-for-any-reason-travel-insurance".' },
-            language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Guide language: en, de, fr or es (default en).' }
+            language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Guide language: en, de, fr, es, nl, pl, sv or da (default en).' }
         },
         required: ['slug'],
         additionalProperties: false

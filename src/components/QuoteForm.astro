@@ -16,7 +16,7 @@ interface Props {
     defaults?: { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean };
 }
 const { locale, defaults = {} } = Astro.props;
-const RESIDENCE: Record<Locale, string> = { en: 'GB', de: 'DE', fr: 'FR', es: 'ES' };
+const RESIDENCE: Record<Locale, string> = { en: 'GB', de: 'DE', fr: 'FR', es: 'ES', nl: 'NL', pl: 'PL', sv: 'SE', da: 'DK' };
 const secure = fill(t(locale).cta.secure, { partner: PARTNER.name, orias: PARTNER.orias });
 ---
 
