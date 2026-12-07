@@ -1,0 +1,65 @@
+---
+// Policies highlighted above the comparator on a commercial page (frontmatter `picks`).
+// The HelloSafe widget offers different policies by country of residence, so each group belongs to a market:
+// 'eea' (EU/EEA + Switzerland) or 'intl' (everywhere else). The group of the page's default market is shown at
+// build time; once QuoteForm.astro knows the visitor's residence (event `vy:residence`), the matching group is shown.
+import type { CollectionEntry } from 'astro:content';
+import type { Locale } from '../i18n/routes';
+
+interface Props {
+    picks: NonNullable<CollectionEntry<'products'>['data']['picks']>;
+    locale: Locale;
+}
+const { picks, locale } = Astro.props;
+// Same default residence as QuoteForm.astro: en → GB (intl), de/fr/es → DE/FR/ES (eea).
+const defaultMarket = locale === 'en' ? 'intl' : 'eea';
+const shown = picks.groups.some((g) => g.market === defaultMarket) ? defaultMarket : picks.groups[0]?.market;
+---
+
+<section id="picks" class="container-vy max-w-4xl pb-12" aria-labelledby="picks-title">
+    <div class="rounded-[2rem] border border-ink/10 bg-white/80 p-6 sm:p-9">
+        <h2 id="picks-title" class="text-2xl sm:text-3xl">{picks.title}</h2>
+        {picks.intro && <p class="mt-3 max-w-2xl text-ink-soft">{picks.intro}</p>}
+        {
+            picks.groups.map((group) => (
+                <div data-market={group.market} hidden={group.market !== shown}>
+                    <div class="mt-7 grid gap-4 md:grid-cols-2">
+                        {group.items.map((item) => (
+                            <article class="flex flex-col rounded-3xl border border-ink/10 bg-paper/60 p-6">
+                                {item.badge && <p class="text-xs font-bold uppercase tracking-[0.16em] text-lagoon-deep">{item.badge}</p>}
+                                <h3 class="mt-2 text-xl">{item.name}</h3>
+                                <p class="text-sm text-ink-soft">{item.insurer}</p>
+                                <ul class="mt-4 space-y-2 text-[15px] leading-snug">
+                                    {item.points.map((pt) => (
+                                        <li class="flex gap-2">
+                                            <span class="mt-[0.45em] h-1.5 w-1.5 shrink-0 rounded-full bg-coral" aria-hidden="true" />
+                                            <span>{pt}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </article>
+                        ))}
+                    </div>
+                    {group.note && <p class="mt-5 rounded-2xl bg-lagoon/10 px-5 py-4 text-[15px] leading-relaxed text-ink">{group.note}</p>}
+                </div>
+            ))
+        }
+        <a href="#compare-form" data-cta="picks" class="btn-cta mt-7 w-full px-8 py-4 text-base sm:w-auto">{picks.button}</a>
+        <p class="mt-4 text-xs leading-relaxed text-ink/60">{picks.disclaimer}</p>
+    </div>
+</section>
+
+<script>
+    // EU/EEA + Switzerland: the countries where the widget lists the 'eea' policies.
+    const EEA = new Set('AT BE BG CY CZ DE DK EE ES FI FR GR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK IS LI NO CH'.split(' '));
+    const box = document.getElementById('picks');
+    const apply = (residence: unknown) => {
+        if (!box || typeof residence !== 'string') return;
+        const market = EEA.has(residence.toUpperCase()) ? 'eea' : 'intl';
+        const groups = box.querySelectorAll<HTMLElement>('[data-market]');
+        if (![...groups].some((g) => g.dataset.market === market)) return;
+        groups.forEach((g) => (g.hidden = g.dataset.market !== market));
+    };
+    apply((window as any).vyResidence);
+    window.addEventListener('vy:residence', (e) => apply((e as CustomEvent).detail?.residence));
+</script>

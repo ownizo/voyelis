@@ -3,14 +3,57 @@ lang: en
 translationKey: senior
 label: Seniors
 title: "Travel insurance for seniors over 65 and over 70: what to check"
-seoTitle: "Senior Travel Insurance Over 65 & 70: Compare 2027"
-description: "Senior travel insurance for over 65s and over 70s: age limits, medical questions, pre-existing conditions and cancellation. Compare cover for your age."
+seoTitle: "Travel Insurance Over 65 & 70: Senior Policies Compared"
+description: "Travel and holiday insurance for over 65s and over 70s: age limits, pre-existing conditions and cancellation. See which policies accept your age and compare quotes."
 pubDate: 2026-11-29
-updatedDate: 2026-12-06
+updatedDate: 2026-12-07
 order: 2
-ctaLabel: Compare senior travel insurance
+ctaLabel: Check which policies accept your age
 compare:
   purpose: leisure
+picks:
+  title: Policies in our comparison that accept older travellers
+  intro: "Availability depends on your country of residence and on each traveller's age. These are the policies the comparison currently lists for senior travellers."
+  button: Check which policies accept your age
+  disclaimer: "Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe."
+  groups:
+    - market: intl
+      items:
+        - name: World Travel
+          insurer: Mutuaide
+          badge: Includes cancellation
+          points:
+            - Accepts travellers up to age 84
+            - Trip cancellation cover included
+            - Repatriation at actual cost and 24/7 assistance
+            - Pre-existing conditions are not listed as covered
+        - name: Go Explore +
+          insurer: MGEN
+          badge: Highest medical limit
+          points:
+            - Accepts travellers up to age 80
+            - The highest medical expenses limit of these policies
+            - Repatriation at actual cost and funeral expenses
+            - No cancellation cover; pre-existing conditions not listed as covered
+      note: "Tip: if no offer appears when you add cancellation cover, try without it, because World Travel already includes cancellation. For residents of the UK, the US and Australia, none of the policies currently in our comparison lists cover for pre-existing conditions: if you have one, declare it when asked and check the exclusions in the IPID before buying."
+    - market: eea
+      items:
+        - name: Go Protect
+          insurer: Mutuaide
+          badge: Up to age 99
+          points:
+            - Accepts travellers up to age 99
+            - Pre-existing conditions listed as covered (conditions apply)
+            - Cancellation for any justified reason, up to €12,000
+            - Medical expenses up to €300,000, repatriation at actual cost
+        - name: SafeTrip Tourism
+          insurer: AIG
+          badge: Higher medical limit
+          points:
+            - Accepts travellers up to age 98
+            - Pre-existing conditions listed as covered (conditions apply)
+            - Medical expenses up to €500,000, repatriation at actual cost
+            - Cancellation up to €12,000 and trip interruption cover
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cruise]
 sources:
   - title: "MoneyHelper — Travel insurance if you have a medical condition"
@@ -45,7 +88,7 @@ We deliberately combine the "over 65" and "over 70" questions here: the same che
 
 ## Pre-existing conditions
 
-A condition you already have is the most common reason for a refused claim. Read our guide to [pre-existing medical conditions](key:pre-existing): it explains what "declared", "stable" and "excluded" mean and how a condition can be covered. Carry your prescriptions in their original packaging, with a doctor's letter for injectables or controlled medicines.
+A condition you already have is the most common reason for a refused claim. Read our guide to [pre-existing medical conditions](key:pre-existing): it explains what "declared", "stable" and "excluded" mean and how a condition can be covered. In our comparison, the policies that list pre-existing condition cover (Mutuaide Go Protect and AIG SafeTrip Tourism) are currently offered to residents of the EU, the EEA and Switzerland; for residents of the UK, the US and Australia, none of the policies currently shown lists that cover. Carry your prescriptions in their original packaging, with a doctor's letter for injectables or controlled medicines.
 
 ## Repatriation and assistance
 
@@ -57,4 +100,4 @@ On a cruise, treatment in the ship's medical centre is billed privately and evac
 
 ## How to compare
 
-Enter the exact age of each traveller in the form below: the offers shown are those available for that age. Read the IPID and conditions of each policy, especially the medical declaration. Voyelis does not sell insurance: policies are sold by HelloSafe. To compare for a specific trip instead, use the [full travel insurance comparison](page:compare).
+Enter the exact age of each traveller in the form below: the offers shown are those available for that age. If no offer appears with cancellation cover selected, try again without it: some policies, such as Mutuaide World Travel, already include cancellation. Read the IPID and conditions of each policy, especially the medical declaration. Voyelis does not sell insurance: policies are sold by HelloSafe. To compare for a specific trip instead, use the [full travel insurance comparison](page:compare).

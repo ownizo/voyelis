@@ -3,13 +3,57 @@ lang: es
 translationKey: senior
 label: Mayores
 title: "Seguro de viaje para mayores de 65 y de 70 años: qué revisar"
-seoTitle: "Seguro de viaje para mayores de 65 y 70 años"
-description: "Seguro de viaje a partir de 65 y 70 años: límites de edad, cuestionario médico, enfermedades previas, cancelación y repatriación. Compara pólizas que aceptan tu edad."
+seoTitle: "Seguro de viaje para mayores de 65 y 70: comparar"
+description: "Seguro de viaje para mayores de 65 y 70 años: pólizas hasta 99 años, enfermedades previas, cancelación y repatriación. Mira qué seguros aceptan tu edad y compara."
 pubDate: 2026-11-29
+updatedDate: 2026-12-07
 order: 2
-ctaLabel: Comparar seguros de viaje para mayores
+ctaLabel: Ver seguros que aceptan mi edad
 compare:
   purpose: leisure
+picks:
+  title: Seguros de nuestro comparador que aceptan a viajeros mayores
+  intro: "Las ofertas disponibles dependen del país de residencia y de la edad de cada viajero. Estas son las pólizas que el comparador muestra actualmente para mayores."
+  button: Ver seguros que aceptan mi edad
+  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: Go Protect
+          insurer: Mutuaide
+          badge: Hasta 99 años
+          points:
+            - Acepta viajeros hasta 99 años
+            - Enfermedades previas indicadas como cubiertas (con condiciones)
+            - Cancelación por cualquier motivo justificado, hasta 12.000 €
+            - Gastos médicos hasta 300.000 €, repatriación a coste real
+        - name: SafeTrip Tourism
+          insurer: AIG
+          badge: Más gastos médicos
+          points:
+            - Acepta viajeros hasta 98 años
+            - Enfermedades previas indicadas como cubiertas (con condiciones)
+            - Gastos médicos hasta 500.000 €, repatriación a coste real
+            - Cancelación hasta 12.000 € e interrupción del viaje
+      note: "El comparador también muestra pólizas más baratas, como Gold Plan de Vyv International Assistance, pero solo aceptan hasta 75 años, con gastos médicos más bajos y sin cancelación."
+    - market: intl
+      items:
+        - name: World Travel
+          insurer: Mutuaide
+          badge: Incluye cancelación
+          points:
+            - Acepta viajeros hasta 84 años
+            - Cancelación incluida
+            - Repatriación a coste real, asistencia 24 h
+            - Enfermedades previas no indicadas como cubiertas
+        - name: Go Explore +
+          insurer: MGEN
+          badge: Más gastos médicos
+          points:
+            - Acepta viajeros hasta 80 años
+            - El límite de gastos médicos más alto de estas pólizas
+            - Sin cancelación; enfermedades previas no indicadas como cubiertas
+      note: "Con residencia fuera de la UE/EEE y Suiza, el comparador no muestra actualmente ninguna póliza que cubra enfermedades previas. Si no aparece ninguna oferta con cancelación, prueba sin ella: World Travel ya la incluye."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cruise]
 sources:
   - title: "OCU — Seguros de asistencia en viajes"

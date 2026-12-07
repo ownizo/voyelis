@@ -4,6 +4,7 @@ import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import QuoteForm from '../components/QuoteForm.astro';
+import ProductPicks from '../components/ProductPicks.astro';
 import PageImage from '../components/PageImage.astro';
 import { t } from '../i18n/ui';
 import { pagePath, productPath, type Locale } from '../i18n/routes';
@@ -67,6 +68,8 @@ const pageLd = {
             <a href="#compare-form" data-cta="hero" class="btn-cta mt-8 px-8 py-4 text-base">{post.data.ctaLabel ?? ui.cta.button}</a>
         </div>
     </header>
+
+    {post.data.picks && <ProductPicks picks={post.data.picks} locale={locale} />}
 
     <div class="container-vy">
         {image && <PageImage image={image} locale={locale} class="max-w-[760px] pb-10" />}

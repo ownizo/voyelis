@@ -4,13 +4,56 @@ translationKey: senior
 label: Seniors
 title: "Assurance voyage senior après 65 et 70 ans : ce qu’il faut vérifier"
 seoTitle: "Assurance voyage senior 65, 70, 75 ans et plus : comparer"
-description: "Assurance voyage senior 65, 70 ou 75 ans et plus : limites d’âge, questionnaire médical, annulation, rapatriement. Comparez les offres selon votre âge."
+description: "Assurance voyage senior 65, 70, 75 ans et plus : offres jusqu’à 99 ans, maladies préexistantes, annulation, rapatriement. Voyez les contrats qui acceptent votre âge."
 pubDate: 2026-11-29
-updatedDate: 2026-12-06
+updatedDate: 2026-12-07
 order: 2
-ctaLabel: Comparer les assurances voyage senior
+ctaLabel: Voir les offres qui acceptent mon âge
 compare:
   purpose: leisure
+picks:
+  title: Les contrats de notre comparateur qui acceptent les seniors
+  intro: "Les offres disponibles dépendent du pays de résidence et de l’âge de chaque voyageur. Voici les contrats que le comparateur affiche actuellement pour les seniors."
+  button: Voir les offres qui acceptent mon âge
+  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: Go Protect
+          insurer: Mutuaide
+          badge: Jusqu’à 99 ans
+          points:
+            - Accepte les voyageurs jusqu’à 99 ans
+            - Maladies préexistantes indiquées comme couvertes (sous conditions)
+            - Annulation pour tout motif justifié, jusqu’à 12 000 €
+            - Frais médicaux jusqu’à 300 000 €, rapatriement aux frais réels
+        - name: SafeTrip Tourism
+          insurer: AIG
+          badge: Plafond médical plus élevé
+          points:
+            - Accepte les voyageurs jusqu’à 98 ans
+            - Maladies préexistantes indiquées comme couvertes (sous conditions)
+            - Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels
+            - Annulation jusqu’à 12 000 € et interruption de séjour
+      note: "Moins de 75 ans ? Le comparateur affiche aussi Secure Gold d’IMA Assurances (frais médicaux jusqu’à 600 000 €, maladies préexistantes indiquées comme couvertes), accepté jusqu’à 74 ans."
+    - market: intl
+      items:
+        - name: World Travel
+          insurer: Mutuaide
+          badge: Annulation incluse
+          points:
+            - Accepte les voyageurs jusqu’à 84 ans
+            - Garantie annulation incluse
+            - Rapatriement aux frais réels, assistance 24 h/24
+            - Maladies préexistantes non indiquées comme couvertes
+        - name: Go Explore +
+          insurer: MGEN
+          badge: Plafond médical le plus élevé
+          points:
+            - Accepte les voyageurs jusqu’à 80 ans
+            - Le plafond de frais médicaux le plus élevé de ces contrats
+            - Pas d’annulation ; maladies préexistantes non indiquées comme couvertes
+      note: "Pour une résidence hors UE/EEE et Suisse, le comparateur n’affiche actuellement aucun contrat couvrant les maladies préexistantes. Si aucune offre n’apparaît avec l’annulation, essayez sans : World Travel l’inclut déjà."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cruise]
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"

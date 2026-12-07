@@ -119,6 +119,9 @@ const secure = fill(t(locale).cta.secure, { partner: PARTNER.name, orias: PARTNE
             root.appendChild(s);
             const track = (window as any).vyTrack as ((e: string, p?: Record<string, unknown>) => void) | undefined;
             track?.('widget_residence', { residence, source });
+            // Lets other blocks of the page (ProductPicks.astro) follow the residence the widget opens with.
+            (window as any).vyResidence = residence;
+            window.dispatchEvent(new CustomEvent('vy:residence', { detail: { residence } }));
         });
 
         window.addEventListener('message', (event) => {

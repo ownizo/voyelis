@@ -3,13 +3,56 @@ lang: de
 translationKey: senior
 label: Senioren
 title: "Reiseversicherung für Senioren ab 65 und ab 70: worauf es ankommt"
-seoTitle: "Reiseversicherung für Senioren ab 65 und 70"
-description: "Reiseversicherung ab 65 und ab 70: Altersgrenzen, Gesundheitsfragen, Vorerkrankungen, Reiserücktritt und Rücktransport. Tarife vergleichen, die Ihr Alter annehmen."
+seoTitle: "Reiseversicherung für Senioren ab 65 & 70: Vergleich"
+description: "Reiseversicherung ab 65 und ab 70: Tarife bis 99 Jahre, Vorerkrankungen, Reiserücktritt und Rücktransport. Prüfen Sie, welche Tarife Ihr Alter annehmen, und vergleichen Sie."
 pubDate: 2026-11-29
+updatedDate: 2026-12-07
 order: 2
-ctaLabel: Reiseversicherung für Senioren vergleichen
+ctaLabel: Tarife für Ihr Alter prüfen
 compare:
   purpose: leisure
+picks:
+  title: Tarife in unserem Vergleich, die ältere Reisende annehmen
+  intro: "Welche Tarife verfügbar sind, hängt vom Wohnsitzland und vom Alter jedes Reisenden ab. Diese Tarife listet der Vergleich derzeit für Senioren."
+  button: Tarife für Ihr Alter prüfen
+  disclaimer: "Zusammenfassung auf Basis der Vergleichsdaten vom Dezember 2026. Altersgrenzen und Leistungen können sich ändern: Maßgeblich sind die im Vergleich angezeigten Angebote und das IPID jedes Tarifs. Voyelis verkauft keine Versicherungen; die Tarife verkauft HelloSafe."
+  groups:
+    - market: eea
+      items:
+        - name: Go Protect
+          insurer: Mutuaide
+          badge: Bis 99 Jahre
+          points:
+            - Nimmt Reisende bis 99 Jahre an
+            - Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)
+            - Reiserücktritt aus jedem nachgewiesenen Grund, bis 12.000 €
+            - Krankenkosten bis 300.000 €, Rücktransport zu tatsächlichen Kosten
+        - name: SafeTrip Tourism
+          insurer: AIG
+          badge: Höhere Krankenkosten
+          points:
+            - Nimmt Reisende bis 98 Jahre an
+            - Vorerkrankungen als versichert aufgeführt (Bedingungen beachten)
+            - Krankenkosten bis 500.000 €, Rücktransport zu tatsächlichen Kosten
+            - Reiserücktritt bis 12.000 € und Reiseabbruch
+    - market: intl
+      items:
+        - name: World Travel
+          insurer: Mutuaide
+          badge: Mit Reiserücktritt
+          points:
+            - Nimmt Reisende bis 84 Jahre an
+            - Reiserücktritt inbegriffen
+            - Rücktransport zu tatsächlichen Kosten, Assistance rund um die Uhr
+            - Vorerkrankungen nicht als versichert aufgeführt
+        - name: Go Explore +
+          insurer: MGEN
+          badge: Höchste Krankenkosten
+          points:
+            - Nimmt Reisende bis 80 Jahre an
+            - Höchste Krankenkosten-Summe dieser Tarife
+            - Kein Reiserücktritt; Vorerkrankungen nicht als versichert aufgeführt
+      note: "Bei Wohnsitz außerhalb der EU/des EWR und der Schweiz listet der Vergleich derzeit keinen Tarif mit Deckung für Vorerkrankungen. Erscheint mit Reiserücktritt kein Angebot, versuchen Sie es ohne: World Travel enthält ihn bereits."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cruise]
 sources:
   - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"

@@ -21,6 +21,27 @@ const compare = z
 /** Primary sources (official sites, regulations, contractual documentation) shown under the article. */
 const sources = z.array(z.object({ title: z.string(), url: z.url() })).default([]);
 
+/**
+ * Policies highlighted above the comparator on a commercial page. Each group is shown to visitors
+ * whose country of residence is in that market ('eea' = EU/EEA + Switzerland, 'intl' = everywhere else),
+ * because the HelloSafe widget does not offer the same policies in every country (src/components/ProductPicks.astro).
+ */
+const picks = z
+    .object({
+        title: z.string(),
+        intro: z.string().optional(),
+        button: z.string(),
+        disclaimer: z.string(),
+        groups: z.array(
+            z.object({
+                market: z.enum(['eea', 'intl']),
+                items: z.array(z.object({ name: z.string(), insurer: z.string(), badge: z.string().optional(), points: z.array(z.string()).max(5) })).max(3),
+                note: z.string().optional()
+            })
+        )
+    })
+    .optional();
+
 const faqs = z.array(z.object({ q: z.string(), a: z.string() })).default([]);
 
 // Guides: src/content/guides/<lang>/<slug>.md → /<guides-path>/<slug>
@@ -69,6 +90,7 @@ const products = defineCollection({
         order: z.number().int().default(100),
         ctaLabel: z.string().optional(),
         compare,
+        picks,
         related: z.array(z.string()).default([]),
         sources,
         faqs
