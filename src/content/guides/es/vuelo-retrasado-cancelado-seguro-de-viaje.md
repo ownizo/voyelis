@@ -6,12 +6,17 @@ seoTitle: "Vuelo retrasado o cancelado: seguro o aerolínea"
 description: "Ante retrasos y cancelaciones, primero rigen los derechos del pasajero (Reglamento 261/2004); el seguro cubre huecos como una noche de hotel perdida. Cómo reclamar a ambos."
 category: claims
 pubDate: 2026-11-29
+updatedDate: 2026-12-08
 readingTime: 6
 order: 60
-related: [missed-flight, unrest-war, cancellation]
+related: [eu-flight-rules-2027, missed-flight, unrest-war, cancellation]
 sources:
   - title: "Your Europe — Derechos de los pasajeros aéreos"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm
+  - title: "EUR-Lex — Reglamento (UE) 2026/2202 (se aplica desde el 23 de octubre de 2027)"
+    url: https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R2202
+  - title: "TJUE — Asunto C-28/20, Airhelp contra SAS"
+    url: https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A62020CJ0028
 faqs:
   - q: ¿Puedo reclamar al seguro si mi vuelo se retrasa?
     a: Muchas pólizas pagan una cantidad fija tras un retraso mínimo de horas, o reembolsan gastos razonables. El retraso debe deberse a una causa cubierta y suele exigirse un certificado de la aerolínea.
@@ -32,6 +37,12 @@ Según el Reglamento (CE) 261/2004, los pasajeros de vuelos incluidos pueden ten
 - **compensación** si llegas con 3 horas o más de retraso o te cancelan con poca antelación, **salvo** circunstancias extraordinarias como un temporal.
 
 Estos derechos se aplican a vuelos que salen de la UE y a vuelos hacia la UE operados por una aerolínea europea.
+
+## Nuevas normas de la UE desde el 23 de octubre de 2027
+
+El **Reglamento (UE) 2026/2202** modifica estos derechos. Se aplica desde el **23 de octubre de 2027**; cualquier incidencia anterior, también en la Navidad de 2026, sigue las normas actuales. Los importes de compensación (250, 400, 600 €) y el umbral de tres horas no cambian. Los cambios principales: reembolso en 7 días desde tu elección, derecho a buscar tú mismo otro vuelo si la aerolínea no ofrece nada comparable en 3 horas (reembolsado hasta el 400 % del precio del billete), plazo de 9 meses para reclamar la compensación y hotel limitable a 3 noches en circunstancias extraordinarias. Detalles en [nuevas normas de la UE sobre retrasos de vuelos](key:eu-flight-rules-2027).
+
+**Huelgas de Navidad de 2026:** el derecho a compensación depende de quién haga huelga. La huelga del personal propio de la aerolínea no suele ser circunstancia extraordinaria (Tribunal de Justicia, asunto C-28/20, 23 de marzo de 2021); la de controladores, aeropuerto o seguridad, sí. El calendario de huelgas de Navidad de 2026 está en [huelgas, disturbios, guerra y terrorismo](key:unrest-war).
 
 ## Lo que puede añadir el seguro
 

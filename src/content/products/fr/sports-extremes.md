@@ -6,17 +6,24 @@ title: "Assurance voyage sports extrêmes et aventure : ski, plongée, trek"
 seoTitle: "Assurance voyage sports extrêmes : êtes-vous couvert ?"
 description: "L’assurance voyage couvre-t-elle les sports extrêmes ? Hors-piste, plongée, trek en altitude, moto : exclusions courantes, limites et option à ajouter. Comparez."
 pubDate: 2026-11-29
+updatedDate: 2026-12-08
 order: 6
 ctaLabel: Comparer les assurances sports extrêmes
 compare:
   purpose: leisure
   extreme: true
-related: [evacuation-repatriation, accident-hospital, medical-cover, alcohol, backpackers, rental-car]
+related: [ski, evacuation-repatriation, accident-hospital, medical-cover, alcohol, backpackers, rental-car]
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
   - title: "France Diplomatie — Conseils aux voyageurs"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/
+  - title: "Stiftung Warentest — Secours en montagne (allemand)"
+    url: https://www.test.de/Bergrettung-Welche-Versicherung-springt-im-Ernstfall-ein-5003677-0/
+  - title: "Italie — Décret législatif 40/2021 (italien)"
+    url: https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=21G00047&atto.dataPubblicazioneGazzetta=2021-03-19&tipoDettaglio=vigente
+  - title: "Légifrance — Article L2331-4 du CGCT"
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028534365
 faqs:
   - q: Une assurance voyage classique couvre-t-elle les sports extrêmes ?
     a: "En général seulement les activités douces. Le hors-piste, la plongée au-delà d’une certaine profondeur, le trek en haute altitude, la moto ou le parachutisme sont souvent exclus sans option sport. Chaque contrat liste les activités incluses."
@@ -44,6 +51,10 @@ Ce sont des tendances, pas des règles universelles : chaque contrat a sa liste 
 ## Secours, évacuation et hôpital
 
 Le coût d’un accident sportif tient souvent à l’évacuation plus qu’aux soins : hélicoptère en montagne, transfert en caisson hyperbare après un accident de plongée, avion sanitaire. Vérifiez [le rapatriement et l’évacuation](key:evacuation-repatriation), le plafond des frais de secours, et lisez [accident et hospitalisation à l’étranger](key:accident-hospital). Choisissez le plafond avec [quel plafond de frais médicaux](key:medical-cover).
+
+## Sports d’hiver : ski et snowboard
+
+Le ski est le sport d’aventure le plus réservé, et il a ses propres règles. Beaucoup de contrats ne couvrent le ski sur piste qu’avec une option sports d’hiver ; le hors-piste peut exiger un guide ou être exclu. Un secours en hélicoptère coûte cher : Stiftung Warentest l’estime à 60 à 90 € la minute de vol. En Italie, l’assurance responsabilité civile est obligatoire sur les pistes alpines et le casque l’est pour tous les skieurs et snowboardeurs ; en France, les communes de montagne peuvent facturer les frais de secours. Vérifiez aussi la franchise sur les frais médicaux et de secours. Guide complet : [assurance ski et sports d’hiver](key:ski).
 
 ## Les exclusions qui surprennent
 
