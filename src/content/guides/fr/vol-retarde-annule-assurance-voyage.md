@@ -6,12 +6,17 @@ seoTitle: "Vol retardé ou annulé : assurance ou compagnie ?"
 description: "En cas de retard ou d’annulation, les droits des passagers (règlement 261/2004) priment ; l’assurance voyage comble les trous comme une nuit d’hôtel perdue. Comment réclamer."
 category: claims
 pubDate: 2026-11-29
+updatedDate: 2026-12-08
 readingTime: 6
 order: 60
-related: [missed-flight, unrest-war, cancellation]
+related: [eu-flight-rules-2027, missed-flight, unrest-war, cancellation]
 sources:
   - title: "Your Europe — Droits des passagers aériens"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_fr.htm
+  - title: "EUR-Lex — Règlement (UE) 2026/2202 (applicable au 23 octobre 2027)"
+    url: https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32026R2202
+  - title: "CJUE — Affaire C-28/20, Airhelp contre SAS"
+    url: https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A62020CJ0028
 faqs:
   - q: L’assurance voyage indemnise-t-elle un vol retardé ?
     a: Beaucoup de contrats versent un forfait au-delà d’un certain nombre d’heures, ou remboursent les frais raisonnables. Le retard doit relever d’un événement garanti et une attestation écrite de la compagnie est généralement exigée.
@@ -32,6 +37,12 @@ Selon le règlement (CE) 261/2004, les passagers des vols concernés peuvent pr�
 - une **indemnisation** si le vol arrive avec au moins 3 heures de retard ou est annulé tardivement, **sauf** circonstances extraordinaires comme une forte intempérie.
 
 Ces droits s’appliquent aux vols au départ de l’UE et aux vols vers l’UE opérés par une compagnie européenne.
+
+## Nouvelles règles européennes au 23 octobre 2027
+
+Le **règlement (UE) 2026/2202** modifie ces droits. Il s’applique à partir du **23 octobre 2027** ; toute perturbation antérieure, y compris à Noël 2026, relève des règles actuelles. Les montants d’indemnisation (250, 400, 600 €) et le seuil de trois heures ne changent pas. Principaux changements : remboursement sous 7 jours après votre choix, droit de vous réacheminer vous-même si la compagnie ne propose rien de comparable sous 3 heures (remboursé jusqu’à 400 % du prix du billet), délai de 9 mois pour réclamer l’indemnisation et hôtel limitable à 3 nuits en cas de circonstances extraordinaires. Détails dans [nouvelles règles européennes sur les retards de vol](key:eu-flight-rules-2027).
+
+**Grèves de Noël 2026 :** le droit à indemnisation dépend de qui fait grève. Une grève du personnel de la compagnie n’est en général pas une circonstance extraordinaire (Cour de justice, affaire C-28/20, 23 mars 2021) ; une grève du contrôle aérien, de l’aéroport ou de la sûreté, si. Le calendrier des grèves de Noël 2026 est dans [grève, troubles, guerre et terrorisme](key:unrest-war).
 
 ## Ce que l’assurance peut ajouter
 

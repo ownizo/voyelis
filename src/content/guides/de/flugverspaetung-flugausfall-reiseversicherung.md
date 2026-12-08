@@ -6,14 +6,19 @@ seoTitle: "Flugverspätung und Flugausfall: Versicherung vs. Airline"
 description: "Bei Verspätung und Annullierung gelten zuerst die Fluggastrechte (EU-Verordnung 261). Die Reiseversicherung schließt Lücken wie verlorene Hotelnächte. So fordern Sie beides ein."
 category: claims
 pubDate: 2026-11-29
+updatedDate: 2026-12-08
 readingTime: 6
 order: 60
-related: [missed-flight, unrest-war, cancellation]
+related: [eu-flight-rules-2027, missed-flight, unrest-war, cancellation]
 sources:
   - title: "Your Europe — Fluggastrechte"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_de.htm
   - title: "Europäisches Verbraucherzentrum Deutschland — Fluggastrechte"
     url: https://www.evz.de/en/travelling-motor-vehicles/travel-law/air-travel/air-passenger-rights.html
+  - title: "EUR-Lex — Verordnung (EU) 2026/2202 (gilt ab 23. Oktober 2027)"
+    url: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32026R2202
+  - title: "EuGH — Rechtssache C-28/20, Airhelp gegen SAS"
+    url: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A62020CJ0028
 faqs:
   - q: Zahlt die Reiseversicherung bei Flugverspätung?
     a: Viele Tarife zahlen nach einer bestimmten Anzahl Stunden einen Pauschalbetrag oder erstatten angemessene Mehrkosten. Die Verspätung muss einen versicherten Grund haben, und meist ist eine schriftliche Bestätigung der Airline nötig.
@@ -34,6 +39,12 @@ Nach der EU-Verordnung 261/2004 haben Fluggäste auf erfassten Flügen Anspruch 
 - **Ausgleichszahlung**, wenn der Flug mindestens 3 Stunden verspätet ankommt oder kurzfristig annulliert wird – **außer** bei außergewöhnlichen Umständen wie schwerem Unwetter.
 
 Die Rechte gelten für Abflüge aus der EU und für Flüge in die EU mit einer EU-Airline.
+
+## Neue EU-Regeln ab 23. Oktober 2027
+
+Die **Verordnung (EU) 2026/2202** ändert diese Rechte. Sie gilt ab **23. Oktober 2027**; alle Störungen davor, auch über Weihnachten 2026, folgen den bisherigen Regeln. Entschädigungshöhe (250, 400, 600 €) und Drei-Stunden-Schwelle bleiben gleich. Die wichtigsten Änderungen: Erstattung binnen 7 Tagen nach Ihrer Wahl, das Recht auf Selbstumbuchung, wenn die Airline binnen 3 Stunden nichts Vergleichbares anbietet (Erstattung bis 400 % des Ticketpreises), eine Frist von 9 Monaten für Entschädigungsansprüche und eine mögliche Begrenzung auf 3 Hotelnächte bei außergewöhnlichen Umständen. Details unter [neue EU-Fluggastrechte ab Oktober 2027](key:eu-flight-rules-2027).
+
+**Streiks über Weihnachten 2026:** Ob Sie Entschädigung bekommen, hängt davon ab, wer streikt. Ein Streik des eigenen Personals der Airline ist in der Regel kein außergewöhnlicher Umstand (EuGH, Rechtssache C-28/20, 23. März 2021); Streiks von Fluglotsen, Flughafen oder Sicherheitskontrolle schon. Den Streikkalender für Weihnachten 2026 finden Sie unter [Streik, Unruhen, Krieg und Terror](key:unrest-war).
 
 ## Was die Reiseversicherung ergänzen kann
 

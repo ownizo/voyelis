@@ -6,20 +6,23 @@ seoTitle: "Assurance Schengen pour citoyens américains"
 description: "Les citoyens américains entrent dans l’espace Schengen sans visa et sans justificatif d’assurance. Quand elle devient obligatoire, où en est ETIAS et pourquoi leur assurance santé ne suffit pas."
 category: visas
 pubDate: 2026-11-29
+updatedDate: 2026-12-08
 readingTime: 5
 order: 80
 ctaLabel: Comparer les assurances voyage pour l’Europe
-related: [schengen, ehic, medical-cover]
+related: [schengen, ehic, medical-cover, ees-etias]
 sources:
   - title: "Commission européenne — ETIAS (état d’avancement)"
     url: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en
   - title: "Code des visas de l’UE, article 15"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
+  - title: "Union européenne — Qu’est-ce qu’ETIAS (site officiel)"
+    url: https://travel-europe.europa.eu/fr/etias/about-etias/what-is-etias
 faqs:
   - q: Les citoyens américains ont-ils besoin d’une assurance pour l’Europe ?
     a: Pas pour entrer. Ils peuvent séjourner jusqu’à 90 jours sur 180 dans l’espace Schengen sans visa et sans présenter d’assurance à la frontière. Elle reste vivement recommandée, les assurances santé américaines et Medicare couvrant rarement les soins en Europe.
   - q: ETIAS exige-t-il une assurance ?
-    a: Non. ETIAS n’était pas en service en novembre 2026, sans date annoncée, et ce n’est pas une obligation d’assurance.
+    a: Non. ETIAS n’est pas encore en service ; sa mise en service est prévue au deuxième trimestre 2027 selon la Commission européenne (1er décembre 2026). Il coûtera 20 € et n’impose aucune assurance.
   - q: Quand l’assurance est-elle obligatoire pour un Américain ?
     a: Pour un visa national de long séjour ou un titre de séjour (études, retraite, travail à distance), la plupart des pays Schengen exigent une assurance santé couvrant le séjour, selon leurs propres règles.
 ---
@@ -38,7 +41,11 @@ La règle d’assurance du code des visas s’applique aux personnes qui **deman
 
 ## ETIAS et EES
 
-ETIAS devait démarrer fin 2026 mais n’était pas opérationnel en novembre 2026, sans date fixée. Le système d’entrée/sortie (EES), qui enregistre les passages des voyageurs non européens, ne contrôle pas l’assurance.
+ETIAS devait d’abord démarrer fin 2026. Au 8 décembre 2026, il n’est pas en service ; sa mise en service est **prévue au deuxième trimestre 2027**, selon une communication de la Commission européenne du 1er décembre 2026, et la date exacte sera annoncée plusieurs mois à l’avance. Les citoyens américains devront alors obtenir un ETIAS (20 €, valable trois ans) avant le voyage, sans obligation d’assurance. Le système d’entrée/sortie (EES), pleinement opérationnel depuis avril 2026, enregistre empreintes et photo à la frontière et peut provoquer de longues files ; il ne contrôle pas l’assurance. Voir [files EES et ETIAS](key:ees-etias).
+
+## Au-delà de Schengen : les pays qui exigent une assurance de tous les visiteurs
+
+Si le voyage continue, certains pays exigent une assurance de **tous** les visiteurs, Américains compris (décembre 2026) : la **Géorgie** (au moins 30 000 GEL depuis le 1er janvier 2026), le **Bélarus** (au moins 10 000 €) et, hors d’Europe, **Cuba**, le **Kenya**, la **Tanzanie continentale** et **Zanzibar** (assurances publiques locales au Kenya et en Tanzanie — voir [Kenya et Tanzanie](key:kenya-tanzania)). Le Qatar ne l’exige que des visiteurs qui doivent obtenir un visa avant le départ. Détails dans [l’assurance voyage est-elle obligatoire ?](key:mandatory)
 
 ## Que choisir pour un voyage en Europe
 

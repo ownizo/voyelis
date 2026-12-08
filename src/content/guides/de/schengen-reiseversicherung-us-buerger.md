@@ -6,20 +6,23 @@ seoTitle: "Schengen-Reiseversicherung für US-Bürger"
 description: "US-Bürger reisen visumfrei in den Schengen-Raum und müssen an der Grenze keine Versicherung zeigen. Wann sie Pflicht wird, Stand ETIAS und warum US-Krankenversicherungen nicht reichen."
 category: visas
 pubDate: 2026-11-29
+updatedDate: 2026-12-08
 readingTime: 5
 order: 80
 ctaLabel: Reiseversicherung für Europa vergleichen
-related: [schengen, ehic, medical-cover]
+related: [schengen, ehic, medical-cover, ees-etias]
 sources:
   - title: "Europäische Kommission — ETIAS (Stand)"
     url: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en
   - title: "EU-Visakodex, Artikel 15"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
+  - title: "Europäische Union — Was ist ETIAS (offizielle Website)"
+    url: https://travel-europe.europa.eu/de/etias/about-etias/what-is-etias
 faqs:
   - q: Brauchen US-Bürger für Europa eine Reiseversicherung?
     a: Nicht für die Einreise. US-Bürger dürfen bis zu 90 Tage in 180 Tagen visumfrei in den Schengen-Raum und müssen an der Grenze keine Versicherung zeigen. Empfehlenswert ist sie, weil US-Krankenversicherungen und Medicare Behandlungen in Europa meist nicht zahlen.
   - q: Verlangt ETIAS eine Versicherung?
-    a: Nein. ETIAS war im November 2026 nicht in Betrieb, ein Starttermin war nicht angekündigt, und es ist keine Versicherungspflicht.
+    a: Nein. ETIAS ist noch nicht in Betrieb; der Start ist laut Europäischer Kommission (1. Dezember 2026) für das zweite Quartal 2027 geplant. Die Genehmigung kostet 20 € und ist keine Versicherungspflicht.
   - q: Wann ist die Versicherung für US-Bürger Pflicht?
     a: Bei nationalen Visa für längere Aufenthalte oder Aufenthaltstiteln (Studium, Ruhestand, Remote Work) verlangen die meisten Schengen-Staaten eine Krankenversicherung für den Aufenthalt – nach nationalen Regeln.
 ---
@@ -38,7 +41,11 @@ Die Schengen-Versicherungspflicht des Visakodex gilt für Personen, die **ein Sc
 
 ## ETIAS und EES
 
-ETIAS war für Ende 2026 geplant, war aber im November 2026 nicht in Betrieb; ein Starttermin stand nicht fest. Das Einreise-/Ausreisesystem EES, das Ein- und Ausreisen von Nicht-EU-Bürgern erfasst, prüft keine Versicherung.
+ETIAS war zunächst für Ende 2026 geplant. Stand 8. Dezember 2026 ist es nicht in Betrieb; der Start ist laut einer Mitteilung der Europäischen Kommission vom 1. Dezember 2026 **für das zweite Quartal 2027 geplant**, das genaue Datum wird mehrere Monate vorher bekannt gegeben. US-Bürger brauchen dann vor der Reise eine ETIAS-Genehmigung (20 €, drei Jahre gültig), aber keine Versicherung. Das seit April 2026 voll arbeitende Einreise-/Ausreisesystem EES erfasst Fingerabdrücke und Foto an der Grenze und kann lange Wartezeiten verursachen; eine Versicherung prüft es nicht. Siehe [EES-Warteschlangen und ETIAS](key:ees-etias).
+
+## Über Schengen hinaus: Länder mit Versicherungspflicht für alle Besucher
+
+Geht die Reise weiter, verlangen manche Länder von **jedem** Besucher eine Versicherung, auch von US-Bürgern (Stand Dezember 2026): **Georgien** (mindestens 30.000 GEL seit 1. Januar 2026 – siehe [Georgien](key:georgia)), **Belarus** (mindestens 10.000 €) und außerhalb Europas **Kuba**, **Kenia**, das **tansanische Festland** und **Sansibar** (in Kenia und Tansania staatliche lokale Policen – siehe [Kenia und Tansania](key:kenya-tanzania)). Katar verlangt sie nur von Besuchern, die vorab ein Visum brauchen. Details unter [Ist eine Reiseversicherung Pflicht?](key:mandatory)
 
 ## Was für eine Europareise wählen
 
