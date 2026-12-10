@@ -13,7 +13,7 @@ updatedDate: 2026-11-29
 ctaLabel: "Comparer les assurances voyage pour les États-Unis"
 compare:
   destinations: [US]
-related: [medical-cover, evacuation-repatriation, accident-hospital, rental-car]
+related: [medical-cover, cost, evacuation-repatriation, accident-hospital, rental-car]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/
