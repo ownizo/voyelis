@@ -73,7 +73,7 @@ faqs:
 
 ## Pre-existing conditions
 
-Most travellers over 80 have at least one condition to declare. The two policies shown to EU, EEA and Swiss residents list pre-existing conditions as covered, under conditions set in the IPID. Read our guide to [pre-existing medical conditions](key:pre-existing) before answering the questionnaire.
+Most travellers over 80 have at least one condition to declare. The two policies shown to EU, EEA and Swiss residents list pre-existing conditions as covered, under conditions set in the IPID. Read our guide to [travel insurance with pre-existing medical conditions](key:pre-existing) before answering the questionnaire.
 
 ## Repatriation and medical cover
 

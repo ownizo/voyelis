@@ -60,4 +60,4 @@ A standard holiday policy may stop covering you after 30–90 days per trip or e
 
 Reciprocal agreements are a safety net, not a policy. Insure medical costs, ambulance and evacuation, and match the policy length to your visa.
 
-Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).
+Travelling with a medical condition or over 65? See [travel insurance with pre-existing medical conditions](key:pre-existing) and [travel insurance for over 65s](product:senior).

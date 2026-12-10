@@ -1,0 +1,401 @@
+{
+ "collected_at": "2026-12-10",
+ "source": "https://voyelis.com/mcp search_travel_insurance (HelloSafe live quotes)",
+ "scenario": {
+  "residence": "GB",
+  "start_date": "2027-03-01",
+  "end_date": "2027-03-14",
+  "travellers": 1,
+  "cancellation_cover": false,
+  "note": "annual_multi_trip quotes: 12 months from 2027-03-01"
+ },
+ "quotes": {
+  "GB-ES-35-extreme": {
+   "destination": [
+    "ES"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 50.47,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-ES-65": {
+   "destination": [
+    "ES"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 39.22,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "pre_existing": "included",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 71.57,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 87.26,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-ES-70": {
+   "destination": [
+    "ES"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 71.57,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 87.26,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-ES-75": {
+   "destination": [
+    "ES"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 71.57,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 87.26,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-ES-80": {
+   "destination": [
+    "ES"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 71.57,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 87.26,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-TR-35": {
+   "destination": [
+    "TR"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "pre_existing": "included",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-US-65": {
+   "destination": [
+    "US"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 84.32,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "pre_existing": "included",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 105.89,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 168.64,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 170.6,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 197.07,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-US-70": {
+   "destination": [
+    "US"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 105.89,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-US-75": {
+   "destination": [
+    "US"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 105.89,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-US-80": {
+   "destination": [
+    "US"
+   ],
+   "trip_type": "holiday",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 105.89,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "pre_existing": "not_available",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-annual-35": {
+   "destination": [
+    "ES"
+   ],
+   "trip_type": "annual_multi_trip",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "Safe World",
+     "insurer": "Mutuaide",
+     "price": 240.21,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "pre_existing": "included",
+     "repatriation": "actual_costs"
+    }
+   ]
+  },
+  "GB-annual-65": {
+   "destination": [
+    "ES"
+   ],
+   "trip_type": "annual_multi_trip",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "Safe World",
+     "insurer": "Mutuaide",
+     "price": 338.26,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "pre_existing": "included",
+     "repatriation": "actual_costs"
+    }
+   ]
+  }
+ }
+}

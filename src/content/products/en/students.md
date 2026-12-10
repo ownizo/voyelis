@@ -47,7 +47,7 @@ Some countries and visa programmes impose their own insurance: Australia, for ex
 
 ## Longer than planned?
 
-If your stay is extended, see [extending travel insurance abroad](key:extend-abroad), and if you already left without cover, [buying insurance after leaving home](key:buy-abroad). For laptops and phones, read [lost or stolen luggage](key:luggage).
+If your stay is extended, see [extending travel insurance abroad](key:extend-abroad), and if you already left without cover, [buying travel insurance after departure](key:buy-abroad). For laptops and phones, read [lost or stolen luggage](key:luggage).
 
 ## How to compare
 
