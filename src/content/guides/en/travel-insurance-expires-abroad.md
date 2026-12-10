@@ -2,8 +2,9 @@
 lang: en
 translationKey: extend-abroad
 title: "What happens if your travel insurance expires while you are abroad?"
-seoTitle: "Travel insurance expiring abroad: what to do"
-description: "When cover ends, new events are not insured. How extensions work, the exception for ongoing hospital stays, and how to avoid a gap on long or delayed trips."
+seoTitle: "Can You Extend Travel Insurance While Abroad?"
+description: "Can you extend travel insurance while abroad? How extensions work, the exception for ongoing hospital stays, and how to avoid a gap on long or delayed trips."
+updatedDate: 2026-12-10
 category: buying
 pubDate: 2026-11-29
 readingTime: 4

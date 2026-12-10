@@ -2,8 +2,9 @@
 lang: en
 translationKey: covid
 title: "Does travel insurance cover COVID-19? Medical care, cancellation and isolation"
-seoTitle: "Does travel insurance cover COVID-19?"
-description: "Many policies now treat COVID-19 like any other illness for medical care and, sometimes, cancellation. What is usually covered, what is not, and the wording to look for."
+seoTitle: "Travel Insurance With COVID Cover: Medical & Cancellation"
+description: "Does travel insurance cover COVID? Many policies now treat it like any other illness for medical care and sometimes cancellation. What to check in the wording."
+updatedDate: 2026-12-10
 category: buying
 pubDate: 2026-11-29
 readingTime: 5
