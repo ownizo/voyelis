@@ -6,7 +6,7 @@ title: "Assurance voyage senior après 65 et 70 ans : ce qu’il faut vérifier"
 seoTitle: "Assurance voyage senior 65, 70, 75 ans et plus : comparer"
 description: "Assurance voyage senior 65, 70, 75 ans et plus : offres jusqu’à 99 ans, maladies préexistantes, annulation, rapatriement. Voyez les contrats qui acceptent votre âge."
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 order: 2
 ctaLabel: Voir les offres qui acceptent mon âge
 compare:
@@ -69,9 +69,9 @@ faqs:
     a: "Cela dépend de l’assureur et du contrat : certains contrats voyage unique acceptent des voyageurs très âgés, tandis que les contrats annuels et longs séjours ont souvent des limites plus strictes. Indiquez l’âge exact de chaque voyageur : le comparateur n’affiche que les offres disponibles pour cet âge."
   - q: "Peut-on s’assurer pour voyager après 80 ans ?"
     a: "Oui, mais moins de contrats vous acceptent. Dans notre comparateur, les résidents de l’UE, de l’EEE ou de Suisse peuvent encore choisir Go Protect (jusqu’à 99 ans) ou AIG SafeTrip Tourism (jusqu’à 98 ans). Indiquez l’âge exact de chaque voyageur."
+answer: "Une assurance voyage reste possible après 65 ans, 70 ans et plus, mais les limites d’âge, le questionnaire médical et le prix varient selon l’assureur et le contrat ; les contrats annuels et les longs séjours ont souvent des limites plus strictes. Choisissez des plafonds de frais médicaux élevés et un rapatriement aux frais réels, déclarez vos problèmes de santé comme demandé et comparez uniquement les offres disponibles pour l’âge exact de chaque voyageur, comme le fait le comparateur ci-dessous."
+quoteWidget: true
 ---
-
-**En bref :** une assurance voyage reste possible après 65 ans, 70 ans et plus, mais les limites d’âge, le questionnaire médical et le prix varient selon l’assureur et le contrat. Les contrats annuels et les longs séjours ont souvent des limites plus strictes que le voyage unique. Choisissez des plafonds de frais médicaux élevés et un rapatriement aux frais réels, déclarez vos problèmes de santé comme demandé, vérifiez que l’annulation joue si vous ou un proche tombez malade et comparez uniquement les offres disponibles pour l’âge exact de chaque voyageur.
 
 ## Après 65 et après 70 ans : ce qui change
 

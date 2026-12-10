@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: true
 order: 3
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 ctaLabel: "Schengen-Visum-Versicherung vergleichen"
 compare:
   purpose: schengen
@@ -60,9 +60,9 @@ faqs:
     a: Zypern und Irland gehören zur EU, aber nicht zum Schengen-Raum. Wenn Ihre Reise sie einschließt, geben Sie sie als Reiseziel an.
   - q: "Muss die Schengen-Versicherung auch den Reiserücktritt enthalten?"
     a: "Nein. Für den Visumantrag zählt die Reisekrankenversicherung mit mindestens 30.000 €, Notfallbehandlung, Krankenhaus und Rücktransport. Ob Sie zusätzlich Reiserücktritt wollen, entscheiden Sie selbst, etwa bei bereits bezahltem Flug und Unterkunft. Es ist keine Visumvoraussetzung."
+answer: "Für ein Schengen-Visum brauchen Sie eine Reisekrankenversicherung mit **mindestens 30.000 €**, gültig in **allen Schengen-Staaten** für den **gesamten Aufenthalt** und mit Rücktransport. Im Vergleich direkt hier ist die Reiseart Schengen-Visum schon ausgewählt: Angebote vergleichen, abschließen und das Zertifikat mit den Namen aller Reisenden für den Antrag herunterladen."
+quoteWidget: true
 ---
-
-**Kurz gesagt:** Für ein Schengen-Visum brauchen Sie eine Reisekrankenversicherung mit **mindestens 30.000 €**, gültig in **allen Schengen-Staaten** für den **gesamten Aufenthalt** und mit Rücktransport. Auf Voyelis wählen Sie die Reiseart Schengen-Visum, vergleichen die Angebote und laden das Zertifikat mit den Namen aller Reisenden für den Antrag herunter.
 
 Wer für einen Besuch in Europa ein Kurzzeitvisum braucht, muss dem Konsulat eine Reisekrankenversicherung nachweisen. Die Regeln sind in allen Schengen-Staaten gleich – und ein Antrag mit der falschen Police ist ein häufiger Grund für Verzögerungen oder Ablehnungen.
 
