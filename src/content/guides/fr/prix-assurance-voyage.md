@@ -2,13 +2,14 @@
 lang: fr
 translationKey: cost
 title: 'Prix d’une assurance voyage : ce qui fait varier le tarif'
-description: "Destination, durée, âge, montant d’annulation et garanties : ce qui fait varier le prix d’une assurance voyage et comment payer moins."
+description: "Devis réels du 10/12/2026 : 2 semaines en Espagne dès 33,34 €, aux États-Unis dès 44,30 € avec au moins 300 000 € de frais médicaux. Comparez votre tarif."
+seoTitle: "Prix d’une assurance voyage : tarifs réels et comparatif"
 category: essentials
 pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 8
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ctaLabel: "Voir les tarifs pour votre voyage"
 related: [cheapest-vs-best, how-to-compare, annual, worth-it]
 sources:
@@ -23,6 +24,11 @@ faqs:
     a: Son prix dépend surtout du montant de voyage assuré. Pour un séjour coûteux, elle représente une part importante de la prime — et de la protection.
   - q: L’assurance voyage la moins chère est-elle une bonne idée ?
     a: Seulement si son plafond médical, son rapatriement et ses exclusions conviennent à votre voyage. Comparez d’abord les garanties, ensuite le prix.
+compare:
+  purpose: leisure
+answer: "Pour un voyageur de 35 ans résidant en France, une assurance voyage de deux semaines avec au moins 300 000 € de frais médicaux coûtait **à partir de 33,34 € (Espagne, Thaïlande)** et **à partir de 44,30 € (États-Unis)** dans notre comparateur le 10 décembre 2026 ; l’offre médiane se situait entre 56 et 96 €. Le prix dépend surtout de la destination, de l’âge, de la durée du séjour et de l’option annulation."
+quoteWidget: true
+priceTable: true
 ---
 
 Il n’existe pas de prix unique : une même semaine en Espagne ou en Californie peut coûter des montants très différents. Voici les critères qui font bouger le tarif, et comment le maîtriser sans affaiblir votre protection.

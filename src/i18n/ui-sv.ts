@@ -5,7 +5,7 @@ export const sv: UI = {
     meta: {
         homeTitle: 'Voyelis — Jämför reseförsäkringar, skyddet först',
         homeDescription:
-            'Jämför reseförsäkringar från flera försäkringsbolag: sjukvård, hemtransport, avbeställning och assistans dygnet runt. Gratis, utan personuppgifter. Säljs av HelloSafe.',
+            'Jämför reseförsäkringar från flera försäkringsbolag i realtid: sjukvård, hemtransport, avbeställning och assistans 24/7. Gratis, utan personuppgifter.',
         skip: 'Till innehållet'
     },
     brand: {

@@ -2,14 +2,14 @@
 lang: es
 translationKey: usa
 title: 'Seguro de viaje a Estados Unidos: cuánta cobertura médica necesitas'
-seoTitle: "Seguro de viaje a Estados Unidos: cobertura médica"
-description: La sanidad en Estados Unidos es de las más caras del mundo. Qué límite médico elegir, qué revisar y qué exclusiones evitar antes de viajar.
+seoTitle: "Seguro de viaje a Estados Unidos: precio y cobertura médica"
+description: "Seguro de viaje a Estados Unidos: desde 44,30 € dos semanas con 300.000 € o más de gastos médicos (10/12/2026). Qué límite elegir, exclusiones y comparador."
 category: destinations
 pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 4
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ctaLabel: "Comparar seguros de viaje para Estados Unidos"
 compare:
   destinations: [US]
@@ -26,6 +26,9 @@ faqs:
     a: Límites muy altos — de millones — o cobertura a coste real. Un límite bajo puede agotarse en pocos días de cuidados intensivos.
   - q: ¿Me sirve la Tarjeta Sanitaria Europea en Estados Unidos?
     a: No. La TSE solo cubre la sanidad pública en Europa. Fuera de Europa, solo un seguro de viaje te protege.
+answer: "Para Estados Unidos elige un límite de gastos médicos alto, pago directo al hospital y repatriación a coste real: la Tarjeta Sanitaria Europea no sirve allí. En nuestro comparador, el 10 de diciembre de 2026, las pólizas con al menos 300.000 € de gastos médicos costaban **desde 44,30 € para dos semanas** (viajero de 35 años residente en España)."
+quoteWidget: true
+priceTable: true
 ---
 
 Estados Unidos es uno de los destinos favoritos de los viajeros y, en materia sanitaria, de los más caros del mundo. Una visita a urgencias, unas noches de hospital o un traslado en ambulancia pueden generar facturas impensables en casa. El seguro de viaje no es obligatorio, pero es imprescindible.

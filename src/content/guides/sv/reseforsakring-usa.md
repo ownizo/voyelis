@@ -2,8 +2,9 @@
 lang: sv
 translationKey: usa
 title: "Reseförsäkring USA: världens dyraste sjukvård"
-seoTitle: "Reseförsäkring USA: hur mycket sjukvårdsskydd behövs?"
-description: "Resa till USA: sjukvården är extremt dyr och sjukhus kräver betalningsgaranti. Kontrollera beloppen i hemförsäkringen och välj höga belopp och direktbetalning."
+seoTitle: "Reseförsäkring USA: pris och sjukvårdsskydd"
+description: "Reseförsäkring för USA: från 519,72 kr för två veckor med minst 300 000 € i sjukvårdsskydd (10/12/2026). Belopp, hemförsäkringen och jämförelse."
+updatedDate: 2026-12-10
 category: destinations
 pubDate: 2026-12-07
 readingTime: 4
@@ -44,9 +45,10 @@ faqs:
     a: "Kontrollera beloppen: många hemförsäkringar har bra skydd, men tak och självrisk varierar. För längre resor än 45 dagar behöver du förlänga."
   - q: "Behöver jag ESTA?"
     a: "För en turistresa utan visum ansöker du om ESTA. Det är skilt från försäkringen."
+answer: "I USA är sjukhuskostnaderna högst i världen och sjukhusen kräver ofta en betalningsgaranti. Kontrollera beloppen i hemförsäkringens reseskydd och välj vid behov en reseförsäkring med höga belopp för sjukvård, hemtransport och direktbetalning. I vår jämförelse den 10 december 2026 kostade en försäkring med minst 300 000 € i sjukvårdsskydd **från 519,72 kr för två veckor** (resenär 35 år, bosatt i Sverige)."
+quoteWidget: true
+priceTable: true
 ---
-
-**Kort svar:** i USA är sjukhuskostnaderna högst i världen och sjukhusen kräver ofta en betalningsgaranti. Kontrollera beloppen i hemförsäkringens reseskydd och välj, om det behövs, en reseförsäkring med höga belopp för sjukvård, hemtransport och direktbetalning.
 
 ## Det här ska du kontrollera
 

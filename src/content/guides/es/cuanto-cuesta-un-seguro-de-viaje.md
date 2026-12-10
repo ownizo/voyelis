@@ -2,14 +2,14 @@
 lang: es
 translationKey: cost
 title: '¿Cuánto cuesta un seguro de viaje? Lo que influye en el precio'
-seoTitle: "¿Cuánto cuesta un seguro de viaje?"
-description: "Destino, duración, edad, importe de cancelación y coberturas: qué fija el precio de un seguro de viaje y cómo pagar menos sin perder protección."
+seoTitle: "¿Cuánto cuesta un seguro de viaje? Precios reales"
+description: "Precios reales del 10/12/2026: dos semanas en Italia desde 33,34 € y en Estados Unidos desde 44,30 €, con 300.000 € o más de gastos médicos. Compara el tuyo."
 category: essentials
 pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 8
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ctaLabel: "Ver precios para tu viaje"
 related: [cheapest-vs-best, how-to-compare, annual, worth-it]
 sources:
@@ -24,6 +24,11 @@ faqs:
     a: Su precio depende sobre todo del importe del viaje asegurado. En un viaje caro supone una parte importante de la prima — y de la protección.
   - q: ¿Es buena idea el seguro de viaje más barato?
     a: Solo si su límite médico, su repatriación y sus exclusiones encajan con tu viaje. Compara primero coberturas y después precio.
+compare:
+  purpose: leisure
+answer: "Para un viajero de 35 años residente en España, un seguro de viaje de dos semanas con al menos 300.000 € de gastos médicos costaba **desde 33,34 € (Italia, Tailandia)** y **desde 44,30 € (Estados Unidos)** en nuestro comparador el 10 de diciembre de 2026; la oferta mediana estaba entre 55 y 95 €. El precio depende sobre todo del destino, la edad, la duración del viaje y la cobertura de cancelación."
+quoteWidget: true
+priceTable: true
 ---
 
 No hay un precio único: la misma semana en Portugal o en California puede costar importes muy distintos. Estos son los factores que mueven el precio y cómo controlarlo sin debilitar tu protección.
