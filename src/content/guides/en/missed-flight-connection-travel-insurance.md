@@ -2,11 +2,11 @@
 lang: en
 translationKey: missed-flight
 title: "Missed flight or missed connection: when travel insurance pays"
-seoTitle: "Travel Insurance for Missed Flights & Connections"
-description: "Does travel insurance cover a missed flight or connection? Not if you were late, but it can if a covered event caused it, like a breakdown or delay."
+seoTitle: "Does Travel Insurance Cover Missed Flights & Connections?"
+description: "Does travel insurance cover a missed flight? Not if you were just late, but missed departure cover can pay if a covered event like a breakdown made you miss it."
 category: claims
 pubDate: 2026-11-29
-updatedDate: 2026-12-06
+updatedDate: 2026-12-10
 readingTime: 5
 order: 63
 related: [flight-delay-cancellation, cruise, singapore]

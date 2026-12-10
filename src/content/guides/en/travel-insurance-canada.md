@@ -2,8 +2,9 @@
 lang: en
 translationKey: canada
 title: "Travel insurance for Canada: visitor medical costs, eTA and the super visa"
-seoTitle: "Travel insurance for Canada: medical cover guide"
-description: "Provincial health plans do not cover visitors, and hospital bills in Canada are high. How much cover to choose, winter sports, and the CAD 100,000 super visa rule."
+seoTitle: "What Travel Insurance Do You Need for Canada?"
+description: "What insurance do you need to travel to Canada? Provincial health plans do not cover visitors and hospital bills are high: cover amounts and the super visa."
+updatedDate: 2026-12-10
 category: destinations
 pubDate: 2026-11-29
 readingTime: 6
