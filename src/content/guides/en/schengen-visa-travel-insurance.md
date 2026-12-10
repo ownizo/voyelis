@@ -45,7 +45,7 @@ picks:
             - "€30,000 medical cover and Schengen certificate"
             - "Travellers up to age 69"
       note: "Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation."
-related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
+related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
 sources:
   - title: "EU — Visa Code, Regulation (EC) No 810/2009 (Article 15: travel medical insurance)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
