@@ -6,12 +6,13 @@ seoTitle: "Reiseversicherung Singapur: was Sie wissen sollten"
 description: "Singapur hat einige der besten und teuersten Kliniken Asiens. Warum hohe Summen zählen, welche Regeln für Medikamente gelten und wie Stopover versichert sind."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 5
 order: 33
 ctaLabel: Reiseversicherung für Singapur vergleichen
 compare:
   destinations: [SG]
-related: [medical-cover, missed-flight, indonesia]
+related: [southeast-asia, medical-cover, missed-flight, indonesia]
 sources:
   - title: "Auswärtiges Amt — Reise- und Sicherheitshinweise (Länderauswahl)"
     url: https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-und-sicherheitshinweise
