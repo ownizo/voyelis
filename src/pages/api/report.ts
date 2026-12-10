@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { env } from '../../lib/insurance/env';
-import { listSales } from '../../lib/insurance/store';
+import { isTestSale, listSales } from '../../lib/insurance/store';
 import { parseClickRef } from '../../lib/mcp/clients';
 import { salesBySource } from '../../lib/mcp/usage-aggregate';
 
@@ -20,6 +20,8 @@ export const GET: APIRoute = async ({ request, url }) => {
     if (!/^\d{4}-\d{2}$/.test(month)) return new Response('month must be YYYY-MM', { status: 400 });
 
     const totals = { salesConfirmed: 0, salesCancelled: 0, commission: {} as Record<string, number> };
+    // Test-mode events (HelloSafe liveMode/livemode = false) are kept in storage but never counted.
+    const excludedTests = { events: 0, commission: {} as Record<string, number> };
     const bySource: Record<string, { confirmed: number; cancelled: number; commission: Record<string, number> }> = {};
     try {
         const allSales = await listSales<any>();
@@ -27,18 +29,24 @@ export const GET: APIRoute = async ({ request, url }) => {
         Object.assign(bySource, salesBySource(allSales, parseClickRef, (e) => String(e?.data?.occurredAt ?? e?.createdAt ?? e?.receivedAt ?? '').startsWith(month)));
         for (const e of allSales) {
             const when = String(e?.data?.occurredAt ?? e?.createdAt ?? e?.receivedAt ?? '');
-            if (!when.startsWith(month) || e?.liveMode === false) continue;
+            if (!when.startsWith(month)) continue;
+            if (isTestSale(e)) {
+                excludedTests.events++;
+                const tc = e.data?.commission;
+                if (e.type === 'sale.confirmed' && tc?.amount != null) excludedTests.commission[tc.currency ?? '?'] = Math.round(((excludedTests.commission[tc.currency ?? '?'] ?? 0) + Number(tc.amount)) * 100) / 100;
+                continue;
+            }
             if (e.type === 'sale.confirmed') {
                 totals.salesConfirmed++;
                 const c = e.data?.commission;
-                if (c?.amount != null) totals.commission[c.currency ?? '?'] = (totals.commission[c.currency ?? '?'] ?? 0) + Number(c.amount);
+                if (c?.amount != null) totals.commission[c.currency ?? '?'] = Math.round(((totals.commission[c.currency ?? '?'] ?? 0) + Number(c.amount)) * 100) / 100;
             } else if (e.type === 'sale.cancelled') totals.salesCancelled++;
         }
     } catch (err) {
         return new Response(`Storage unavailable: ${(err as Error).message}`, { status: 503 });
     }
 
-    return new Response(JSON.stringify({ month, totals, by_source: bySource, notes: ['Sales and commission only from confirmed HelloSafe webhooks (live mode).'] }, null, 2), {
+    return new Response(JSON.stringify({ month, totals, by_source: bySource, excluded_test_events: excludedTests, notes: ['Sales and commission only from confirmed HelloSafe webhooks (live mode). Test-mode events are excluded and listed under excluded_test_events.'] }, null, 2), {
         headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
     });
 };

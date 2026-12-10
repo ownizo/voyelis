@@ -2,7 +2,8 @@ import type { APIRoute } from 'astro';
 import { verifyAtlasWebhook } from '../../../lib/insurance/atlas/client';
 import { env } from '../../../lib/insurance/env';
 import { sendInternalEmail } from '../../../lib/insurance/notify';
-import { saveSaleEvent } from '../../../lib/insurance/store';
+import { sendGa4SaleConfirmed } from '../../../lib/insurance/ga4';
+import { isTestSale, saveSaleEvent } from '../../../lib/insurance/store';
 
 export const prerender = false;
 
@@ -30,11 +31,16 @@ export const POST: APIRoute = async ({ request }) => {
     const id = String(event?.id ?? request.headers.get('x-atlas-event-id') ?? '');
     if (!id) return new Response('Event without id', { status: 400 });
 
+    const firstDelivery = await saveSaleEvent(id, { receivedAt: new Date().toISOString(), ...event });
+    if (!firstDelivery) return new Response('ok', { status: 200 });
+
+    // GA4 "sale_confirmed" (server-side, live sales only; no-op until GA4_API_SECRET is set).
+    await sendGa4SaleConfirmed(event);
+
     const d = event.data ?? {};
-    await saveSaleEvent(id, { receivedAt: new Date().toISOString(), ...event });
 
     const fmt = (m?: { amount?: number; currency?: string }) => (m ? `${m.amount} ${m.currency}` : '—');
-    await sendInternalEmail(`Voyelis · HelloSafe: ${event.type}${event.liveMode === false ? ' (test)' : ''}`, [
+    await sendInternalEmail(`Voyelis · HelloSafe: ${event.type}${isTestSale(event) ? ' (test)' : ''}`, [
         ['Event', `${event.type} · ${id}`],
         ['Order', String(d.orderId ?? '—')],
         ['Quote reference', String(d.clickRef ?? '—')],
