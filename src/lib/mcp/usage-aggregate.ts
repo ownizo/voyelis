@@ -4,7 +4,7 @@
 export interface UsageEvent {
     /** UTC day, YYYY-MM-DD */
     d: string;
-    /** MCP tool name, or "initialize" when an assistant connects */
+    /** MCP tool name, "initialize" when an assistant connects, or "buy_click" when a traveller opens a tracked buy link (/go/…) */
     t: string;
     /** assistant, see clients.ts */
     c: string;
@@ -71,6 +71,8 @@ const sorted = (m: Record<string, number>, top = 50): Record<string, number> => 
 export interface UsageSummary {
     total_events: number;
     tool_calls: number;
+    /** travellers who clicked a tracked buy link (https://voyelis.com/go/…) from an assistant answer */
+    buy_clicks: number;
     initializations: number;
     errors: number;
     by_tool: Record<string, number>;
@@ -80,7 +82,7 @@ export interface UsageSummary {
     by_residence: Record<string, number>;
     by_destination: Record<string, number>;
     /** per assistant: searches → details → purchase links, plus connections */
-    funnel_by_client: Record<string, { initialize: number; searches: number; offer_details: number; purchase_links: number; errors: number }>;
+    funnel_by_client: Record<string, { initialize: number; searches: number; comparisons: number; offer_details: number; purchase_links: number; buy_clicks: number; errors: number }>;
     /** failed events only; old events with no reason are counted as unknown_legacy */
     errors_by_reason: Record<string, number>;
     errors_by_tool: Record<string, number>;
@@ -88,17 +90,23 @@ export interface UsageSummary {
 }
 
 export function summarize(events: UsageEvent[]): UsageSummary {
-    const s: UsageSummary = { total_events: events.length, tool_calls: 0, initializations: 0, errors: 0, by_tool: {}, by_client: {}, by_day: {}, by_language: {}, by_residence: {}, by_destination: {}, funnel_by_client: {}, errors_by_reason: {}, errors_by_tool: {}, errors_by_client: {} };
+    const s: UsageSummary = { total_events: events.length, tool_calls: 0, buy_clicks: 0, initializations: 0, errors: 0, by_tool: {}, by_client: {}, by_day: {}, by_language: {}, by_residence: {}, by_destination: {}, funnel_by_client: {}, errors_by_reason: {}, errors_by_tool: {}, errors_by_client: {} };
     const by: Record<string, Record<string, number>> = { by_tool: s.by_tool, by_client: s.by_client, by_day: s.by_day, by_language: s.by_language, by_residence: s.by_residence, by_destination: s.by_destination };
     for (const e of events) {
-        const f = (s.funnel_by_client[e.c] ??= { initialize: 0, searches: 0, offer_details: 0, purchase_links: 0, errors: 0 });
+        const f = (s.funnel_by_client[e.c] ??= { initialize: 0, searches: 0, comparisons: 0, offer_details: 0, purchase_links: 0, buy_clicks: 0, errors: 0 });
         if (e.t === 'initialize') {
             s.initializations++;
             f.initialize++;
+        } else if (e.t === 'buy_click') {
+            if (e.ok) {
+                s.buy_clicks++;
+                f.buy_clicks++;
+            }
         } else {
             s.tool_calls++;
             if (e.t === 'search_travel_insurance') f.searches++;
             else if (e.t === 'get_offer_details') f.offer_details++;
+            else if (e.t === 'compare_travel_insurance_offers') f.comparisons++;
             else if (e.t === 'get_purchase_link') f.purchase_links++;
         }
         if (!e.ok) {
