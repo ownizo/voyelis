@@ -6,12 +6,13 @@ seoTitle: "Assurance voyage Indonésie : au-delà de Bali"
 description: "Komodo, Raja Ampat, Lombok, volcans de Java : hors de Bali, les soins sont loin. Pourquoi l’évacuation sanitaire et les options sports comptent le plus en Indonésie."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 23
 ctaLabel: Comparer les assurances voyage pour l’Indonésie
 compare:
   destinations: [ID]
-related: [bali, evacuation-repatriation, natural-disasters]
+related: [southeast-asia, bali, evacuation-repatriation, natural-disasters]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Indonésie"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/indonesie/
@@ -55,3 +56,5 @@ Séismes, tsunamis et éruptions font partie du paysage ; les nuages de cendres 
 Plus vous vous éloignez de Bali, plus votre contrat devient un contrat d’évacuation. Comparez d’abord évacuation et sports, puis le prix.
 
 Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).
+
+Vous partez en Asie du Sud-Est ? Consultez nos guides [assurance voyage Asie du Sud-Est](key:southeast-asia), [Thaïlande](key:thailand), [Vietnam](key:vietnam), [Cambodge](key:cambodia) et [Philippines](key:philippines), avec prix datés et formalités d’entrée.

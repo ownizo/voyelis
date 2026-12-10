@@ -6,12 +6,13 @@ seoTitle: "Assurance voyage Inde : ce qu’il faut vérifier"
 description: "Les hôpitaux privés indiens sont bons et moins chers qu’en Europe, mais une évacuation depuis l’Himalaya coûte cher. E-visa, treks, route et maladies."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 5
 order: 32
 ctaLabel: Comparer les assurances voyage pour l’Inde
 compare:
   destinations: [IN]
-related: [evacuation-repatriation, backpackers, natural-disasters]
+related: [sri-lanka, evacuation-repatriation, backpackers, natural-disasters]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Inde"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/inde/
