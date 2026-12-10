@@ -6,12 +6,13 @@ seoTitle: "Travel insurance for Indonesia: beyond Bali"
 description: "Komodo, Raja Ampat, Lombok, Java's volcanoes: outside Bali, medical care is far away. Why evacuation cover and activity options matter most in Indonesia."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 23
 ctaLabel: Compare travel insurance for Indonesia
 compare:
   destinations: [ID]
-related: [bali, evacuation-repatriation, natural-disasters]
+related: [southeast-asia, bali, evacuation-repatriation, natural-disasters]
 sources:
   - title: "GOV.UK — Indonesia travel advice"
     url: https://www.gov.uk/foreign-travel-advice/indonesia
@@ -55,3 +56,5 @@ Indonesia is exposed to earthquakes, tsunamis and volcanic eruptions; ash clouds
 The further you go from Bali, the more your policy is an evacuation policy. Compare on evacuation and activity cover before looking at price.
 
 Travelling with a medical condition or over 65? See [travel insurance with pre-existing medical conditions](key:pre-existing) and [travel insurance for over 65s](product:senior).
+
+Heading to Southeast Asia? See our guides to [Southeast Asia travel insurance](key:southeast-asia), [Thailand](key:thailand), [Vietnam](key:vietnam), [Cambodia](key:cambodia) and [the Philippines](key:philippines), with dated prices and entry rules.

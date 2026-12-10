@@ -6,12 +6,13 @@ seoTitle: "Travel insurance for India: what to check"
 description: "India's private hospitals are good and affordable by Western standards, but evacuation from the Himalayas or rural areas is costly. e-Visa, treks, road travel and illness."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 5
 order: 32
 ctaLabel: Compare travel insurance for India
 compare:
   destinations: [IN]
-related: [evacuation-repatriation, backpackers, natural-disasters]
+related: [sri-lanka, evacuation-repatriation, backpackers, natural-disasters]
 sources:
   - title: "GOV.UK — India travel advice"
     url: https://www.gov.uk/foreign-travel-advice/india

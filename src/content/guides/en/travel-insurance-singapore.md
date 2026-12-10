@@ -6,12 +6,13 @@ seoTitle: "Travel insurance for Singapore: what to know"
 description: "Singapore has some of Asia's best and most expensive hospitals. Why high medical limits matter, the rules on controlled medicines and cover for stopovers."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 5
 order: 33
 ctaLabel: Compare travel insurance for Singapore
 compare:
   destinations: [SG]
-related: [medical-cover, missed-flight, indonesia]
+related: [southeast-asia, medical-cover, missed-flight, indonesia]
 sources:
   - title: "GOV.UK — Singapore travel advice"
     url: https://www.gov.uk/foreign-travel-advice/singapore
