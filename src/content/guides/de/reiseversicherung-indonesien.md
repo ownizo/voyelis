@@ -6,12 +6,13 @@ seoTitle: "Reiseversicherung Indonesien: mehr als Bali"
 description: "Komodo, Raja Ampat, Lombok, Javas Vulkane: Außerhalb Balis ist ärztliche Hilfe weit weg. Warum Evakuierung und Sport-Bausteine in Indonesien entscheidend sind."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 23
 ctaLabel: Reiseversicherung für Indonesien vergleichen
 compare:
   destinations: [ID]
-related: [bali, evacuation-repatriation, natural-disasters]
+related: [southeast-asia, bali, evacuation-repatriation, natural-disasters]
 sources:
   - title: "Auswärtiges Amt — Reise- und Sicherheitshinweise (Länderauswahl)"
     url: https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-und-sicherheitshinweise
@@ -57,3 +58,5 @@ Indonesien ist erdbeben-, tsunami- und vulkangefährdet; Aschewolken schließen 
 Je weiter Sie sich von Bali entfernen, desto mehr ist Ihre Police eine Evakuierungspolice. Vergleichen Sie zuerst Evakuierung und Sportschutz, dann den Preis.
 
 Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).
+
+Es geht nach Südostasien? Lesen Sie unsere Ratgeber zur [Reiseversicherung Südostasien](key:southeast-asia), zu [Thailand](key:thailand), [Vietnam](key:vietnam), [Kambodscha](key:cambodia) und den [Philippinen](key:philippines), mit datierten Preisen und Einreiseregeln.

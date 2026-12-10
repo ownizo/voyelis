@@ -6,12 +6,13 @@ seoTitle: "Reiseversicherung für Backpacker"
 description: "Backpacking heißt viele Länder, Monate unterwegs und Aktivitäten, die Urlaubstarife oft ausschließen. Reisedauer, Geltungsbereich, Sportschutz und Abschluss unterwegs."
 category: trip-types
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 51
 ctaLabel: Versicherung für eine lange Reise vergleichen
 compare:
   purpose: nomad
-related: [buy-abroad, extend-abroad, luggage]
+related: [southeast-asia, thailand, vietnam, buy-abroad, extend-abroad, luggage]
 sources:
   - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"
     url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885
@@ -57,3 +58,5 @@ Ohne Versicherung losgefahren oder der Vertrag endet? Manche Versicherer bieten 
 ## Fazit
 
 Ein Backpacker-Tarif muss danach beurteilt werden, was er zahlt, wenn an einem abgelegenen Ort etwas schiefgeht – nicht nach dem Tagespreis.
+
+Es geht nach Südostasien? Lesen Sie unsere Ratgeber zur [Reiseversicherung Südostasien](key:southeast-asia), zu [Thailand](key:thailand), [Vietnam](key:vietnam), [Kambodscha](key:cambodia) und den [Philippinen](key:philippines), mit datierten Preisen und Einreiseregeln.
