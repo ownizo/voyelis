@@ -10,6 +10,9 @@ import { env } from '../insurance/env';
 import { guidesFor, guideSlug, productsFor, productSlug } from '../content';
 import { makeClickRef, withUtm } from './clients';
 import { quoteHttpReason } from './usage-aggregate';
+import { buyUrl, coveredOnly, coverValue, keyCover, newGoKey, saveAlias, saveLink, LINK_TTL_MS } from './buy';
+
+const coverValueFor = (o: Record<string, any>, slug: string) => coverValue(o.cover?.[slug], o.cover_currency) ?? '—';
 
 export const DISCLOSURE =
     `${SITE.name} (${SITE.url}) is a travel insurance marketing and comparison platform run by ${OPERATOR.legalName}; it does not sell insurance or give personal advice. ` +
@@ -98,6 +101,8 @@ interface Session {
     offers: Json[];
     /** assistant that ran the search (fallback for the purchase-link attribution) */
     client?: string;
+    /** key of the tracked buy links (https://voyelis.com/go/<goKey>/<offer_id>), see buy.ts */
+    goKey?: string;
 }
 const store = () => getStore({ name: QUOTES, consistency: 'strong' });
 const safeKey = (id: string) => id.replace(/[^A-Za-z0-9._-]/g, '_').slice(0, 200);
@@ -145,15 +150,45 @@ function formatOffer(o: Json, guaranteeCurrency?: string): Json {
         insurer: o.insurer?.name,
         price: o.price ? { amount: o.price.amount, currency: o.price.currency, is_starting_price: !!o.price.isStartingPrice, period: o.price.period } : undefined,
         cover_currency: o.guaranteeCurrency ?? guaranteeCurrency,
+        key_cover: keyCover(o.guarantees, o.guaranteeCurrency ?? guaranteeCurrency),
         cover: compactGuarantees(o.guarantees),
         included: o.highlights?.included ?? [],
         excluded: o.highlights?.excluded ?? [],
         documents: { ipid: o.documents?.ipidUrl, terms: o.documents?.cgvUrl }
     };
 }
-function offerLine(o: Json): string {
-    const p = o.price ? `${o.price.is_starting_price ? 'from ' : ''}${o.price.amount} ${o.price.currency}` : 'price on request';
-    return `- [offer_id ${o.offer_id}] ${o.insurer ?? ''} · ${o.name ?? o.plan ?? ''}: ${p}`;
+const priceText = (o: Json) => (o.price ? `${o.price.is_starting_price ? 'from ' : ''}${o.price.amount} ${o.price.currency}` : 'price on request');
+function offerLine(o: Json, url?: string): string {
+    const kc = Object.entries((o.key_cover ?? {}) as Record<string, string>).slice(0, 3).map(([k, v]) => `${k}: ${v}`).join('; ');
+    return `- [offer_id ${o.offer_id}] ${o.insurer ?? ''} · ${o.name ?? o.plan ?? ''}: ${priceText(o)}${kc ? ` (${kc})` : ''}${url ? ` → buy: ${url}` : ''}`;
+}
+
+/** Told to the assistant with every quote: the traveller only buys if they see the price and the link. */
+export const SHOW_TO_USER =
+    'Show the traveller, for each offer you mention: insurer and plan, the price, the main cover, and its buy_url as a clickable link. ' +
+    'The buy_url opens the secure HelloSafe checkout for this exact quote (same price as on HelloSafe, nothing is charged until the traveller pays there). ' +
+    'Copy URLs exactly, never invent prices or links, and mention that the traveller should check the IPID/policy terms (excess, exclusions) before paying. ' +
+    'Answer in the traveller\'s language.';
+
+/** Creates the HelloSafe purchase link for one offer (clickRef mcp:<assistant>:<random> → sale attributed to MCP and to the assistant). */
+export async function createPurchaseLink(p: { sessionId: string; trip: Json; language: string; offerId: number; client: string }): Promise<{ url: string; ref: string; expiresAt?: string; mode?: string }> {
+    const creds = atlasCredentials();
+    if (!creds) throw new AtlasError(503, 'NOT_CONFIGURED');
+    const ref = makeClickRef(p.client, randomBytes(6).toString('hex'));
+    const linkCode = env('ATLAS_MCP_LINK_CODE');
+    const body = { sessionId: p.sessionId, trip: p.trip, language: p.language, offerId: p.offerId, clickRef: ref };
+    let data: Json;
+    try {
+        data = await atlasRequest<Json>(creds, 'POST', '/api/v1/travel/links', linkCode ? { ...body, linkCode } : body);
+    } catch (e) {
+        // A wrong or archived link code must never stop a traveller from getting a purchase link: retry without it.
+        if (linkCode && e instanceof AtlasError && (e.code === 'LINK_NOT_FOUND' || e.code === 'BAD_LINK_CODE')) {
+            console.error('[mcp] ATLAS_MCP_LINK_CODE rejected by HelloSafe, continuing without it');
+            data = await atlasRequest<Json>(creds, 'POST', '/api/v1/travel/links', body);
+        } else throw e;
+    }
+    if (typeof data.url !== 'string') throw new AtlasError(502, 'NO_URL');
+    return { url: withUtm(data.url, p.client), ref, expiresAt: data.expiresAt, mode: data.mode };
 }
 function atlasFailure(e: unknown): ToolResult {
     if (e instanceof AtlasError) {
@@ -184,11 +219,13 @@ async function absoluteLinks(body: string, locale: Locale): Promise<string> {
 // ---------- tools ----------
 const searchTool: Tool = {
     name: 'search_travel_insurance',
-    title: 'Compare travel insurance prices',
+    title: 'Get travel insurance quotes (live prices + buy links)',
     description:
-        'Returns real-time travel insurance quotes from several insurers for one trip, from the HelloSafe marketplace. ' +
-        'Inputs: country of residence, destination countries, travel dates and the age of each traveller; cancellation cover needs the total prepaid trip cost. ' +
-        'Each offer has an offer_id, price, cover amounts and excesses, inclusions, exclusions and links to the IPID and policy terms. The result also returns a session_id used by get_offer_details and get_purchase_link.',
+        'Use this whenever someone needs travel insurance or asks what it costs, which policy to buy or whether they are covered for a trip: holiday, business trip, ski trip, cruise, Schengen visa insurance, annual multi-trip, trip cancellation, medical cover abroad, backpacking, study abroad, digital nomad or long stay. ' +
+        'Also for requests in other languages, e.g. "Reiseversicherung" / "Auslandskrankenversicherung" (de), "assurance voyage" (fr), "seguro de viaje" (es), "seguro de viagem" (pt), "assicurazione viaggio" (it), "reisverzekering" (nl), "ubezpieczenie turystyczne" (pl), "reseförsäkring" (sv), "rejseforsikring" (da). ' +
+        'Returns real-time quotes from several insurers (HelloSafe marketplace) for one trip, ranked, each with price, main cover and excesses, IPID/terms links and a ready-to-share buy_url that opens the checkout for that exact offer. ' +
+        'Needs: country of residence, destination countries, travel dates and each traveller\'s age (ask the user for anything missing; cancellation cover also needs the total prepaid trip cost). ' +
+        'Returns a session_id for compare_travel_insurance_offers, get_offer_details and get_purchase_link. Always show the user the prices and the buy_url links.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -251,9 +288,16 @@ const searchTool: Tool = {
         }
         const all: Json[] = (data.offers ?? []).map((o: Json) => formatOffer(o)).sort((x: Json, y: Json) => (x.rank ?? 999) - (y.rank ?? 999));
         const sessionId: string = data.sessionId;
-        await saveSession(sessionId, { createdAt: Date.now(), trip, language: lang, offers: all, client: ctx?.client });
+        const client = ctx?.client ?? 'unknown';
+        const goKey = newGoKey();
+        const now = Date.now();
+        await Promise.all([
+            saveSession(sessionId, { createdAt: now, trip, language: lang, offers: all, client, goKey }),
+            saveAlias(goKey, { createdAt: now, sessionId, client, trip, language: lang, offerIds: all.map((o) => o.offer_id) })
+        ]);
 
-        const offers = all.slice(0, max);
+        // In the answer: covered guarantees only (the full list stays in the session for get_offer_details) and a tracked buy link.
+        const offers = all.slice(0, max).map((o) => ({ ...o, cover: coveredOnly(o.cover), buy_url: buyUrl(goKey, o.offer_id) }));
         const structured = {
             session_id: sessionId,
             mode: data.mode,
@@ -262,13 +306,21 @@ const searchTool: Tool = {
             quote_expires_at: data.quote?.expiresAt,
             offers_total: all.length,
             offers,
-            next_step: 'When the traveller picks an offer, call get_purchase_link with this session_id and the offer_id, and give them the URL exactly as returned.',
+            assistant_instructions: SHOW_TO_USER,
+            next_step: 'Each offer already has a buy_url the traveller can click. Use compare_travel_insurance_offers to put 2-5 offers side by side, get_offer_details for every guarantee of one offer.',
             disclosure: DISCLOSURE,
             source: data.meta?.notice
         };
         const text = all.length
-            ? [`${all.length} offer(s) found (showing ${offers.length}). session_id: ${sessionId}`, ...offers.map(offerLine), '', 'Full cover details are in the structured result.', DISCLOSURE].join('\n')
-            : `No priced offer for this trip (${data.unpricedCount ?? 0} unpriced, ${data.redirectOnlyCount ?? 0} redirect-only). Try other dates or trip type, or send the traveller to ${SITE.url}${pagePath('compare', siteLocale(lang))}.\n${DISCLOSURE}`;
+            ? [
+                  `${all.length} offer(s) found (showing ${offers.length}), live prices${data.quote?.expiresAt ? ` valid until ${data.quote.expiresAt}` : ''}. session_id: ${sessionId}`,
+                  ...offers.map((o) => offerLine(o, o.buy_url)),
+                  '',
+                  `Instructions for the assistant: ${SHOW_TO_USER}`,
+                  'Full cover details are in the structured result (key_cover, cover, included, excluded, documents).',
+                  DISCLOSURE
+              ].join('\n')
+            : `No priced offer for this trip (${data.unpricedCount ?? 0} unpriced, ${data.redirectOnlyCount ?? 0} redirect-only). Try other dates or trip type, or send the traveller to ${withUtm(SITE.url + pagePath('compare', siteLocale(lang)) + '?destinations=' + destinations.join(','), client)}.\n${DISCLOSURE}`;
         return { text, structured };
     }
 };
@@ -276,7 +328,7 @@ const searchTool: Tool = {
 const detailsTool: Tool = {
     name: 'get_offer_details',
     title: 'Travel insurance offer details',
-    description: 'Returns the full cover details of one offer from a previous search_travel_insurance result: every guarantee with amount and excess, inclusions, exclusions and links to the IPID and policy terms.',
+    description: 'Use when the traveller asks what exactly one offer covers ("does it cover skiing / pre-existing conditions / cancellation?", "what is the excess?"). Returns every guarantee of one offer from a previous search_travel_insurance result with amount and excess, inclusions, exclusions, IPID and policy terms links, and its buy_url.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -291,10 +343,13 @@ const detailsTool: Tool = {
         const s = await loadSession(a.session_id);
         const offer = s.offers.find((o) => o.offer_id === Number(a.offer_id));
         if (!offer) throw new ToolInputError(`offer_id ${a.offer_id} is not in this quote session. Valid ids: ${s.offers.map((o) => o.offer_id).join(', ')}.`, 'not_found');
-        const lines = [offerLine(offer), `IPID: ${offer.documents?.ipid ?? 'n/a'}`, `Terms: ${offer.documents?.terms ?? 'n/a'}`, '', 'Cover:'];
+        const buy = s.goKey ? buyUrl(s.goKey, offer.offer_id) : undefined;
+        const lines = [offerLine(offer, buy), `IPID: ${offer.documents?.ipid ?? 'n/a'}`, `Terms: ${offer.documents?.terms ?? 'n/a'}`, '', 'Cover:'];
         for (const [slug, g] of Object.entries(offer.cover as Json)) lines.push(`- ${slug}: ${[g.state, g.value, g.franchise ? `excess ${g.franchise}` : ''].filter(Boolean).join(' · ')}`);
-        lines.push('', DISCLOSURE);
-        return { text: lines.join('\n'), structured: { session_id: a.session_id, offer, disclosure: DISCLOSURE }, usage: sessionUsage(s) };
+        if (offer.included?.length) lines.push('', 'Highlights:', ...offer.included.map((x: string) => `- ${x}`));
+        if (offer.excluded?.length) lines.push('', 'Not included:', ...offer.excluded.map((x: string) => `- ${x}`));
+        lines.push('', `Instructions for the assistant: ${SHOW_TO_USER}`, DISCLOSURE);
+        return { text: lines.join('\n'), structured: { session_id: a.session_id, offer: { ...offer, buy_url: buy }, assistant_instructions: SHOW_TO_USER, disclosure: DISCLOSURE }, usage: sessionUsage(s) };
     }
 };
 
@@ -302,8 +357,9 @@ const linkTool: Tool = {
     name: 'get_purchase_link',
     title: 'Get the purchase link for an offer',
     description:
-        'Creates a HelloSafe purchase link for one offer from a search_travel_insurance result. ' +
-        'The link opens the HelloSafe subscription page for that offer, where the traveller enters their details and pays; nothing is bought or charged by this tool. Links expire after 30 days.',
+        'Use when the traveller chooses an offer or says they want to buy ("I\'ll take the cheapest", "how do I buy it?", "book it"). ' +
+        'Creates the purchase link for one offer from a search_travel_insurance result: it opens the secure HelloSafe checkout for that exact quote, where the traveller enters their details and pays. ' +
+        'Nothing is bought or charged by this tool. Give the link to the traveller exactly as returned. Links stay valid for 30 days.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -318,42 +374,109 @@ const linkTool: Tool = {
         const s = await loadSession(a.session_id);
         const offer = s.offers.find((o) => o.offer_id === Number(a.offer_id));
         if (!offer) throw new ToolInputError(`offer_id ${a.offer_id} is not in this quote session. Valid ids: ${s.offers.map((o) => o.offer_id).join(', ')}.`, 'not_found');
-        const creds = atlasCredentials();
-        if (!creds) return { text: 'The quote service is not configured on this server.', isError: true, errorReason: 'quote_not_configured' };
+        if (!atlasCredentials()) return { text: 'The quote service is not configured on this server.', isError: true, errorReason: 'quote_not_configured' };
         // Attribution: HelloSafe stores the clickRef on the subscription and returns it unchanged in the sale webhook (data.clickRef),
         // so a sale can be traced to MCP and to the assistant. Format mcp:<assistant>:<random> (see clients.ts).
         const client = ctx?.client && ctx.client !== 'unknown' ? ctx.client : (s.client ?? 'unknown');
-        const clickRef = makeClickRef(client, randomBytes(6).toString('hex'));
-        // Optional HelloSafe tracked link (dashboard → tracked links) to also split reporting by channel on their side.
-        const linkCode = env('ATLAS_MCP_LINK_CODE');
-        let data: Json;
+        let link: Awaited<ReturnType<typeof createPurchaseLink>>;
         try {
-            const body = { sessionId: a.session_id, trip: s.trip, language: s.language, offerId: offer.offer_id, clickRef };
-            try {
-                data = await atlasRequest<Json>(creds, 'POST', '/api/v1/travel/links', linkCode ? { ...body, linkCode } : body);
-            } catch (e) {
-                // A wrong or archived link code must never stop a traveller from getting a purchase link: retry without it.
-                if (linkCode && e instanceof AtlasError && (e.code === 'LINK_NOT_FOUND' || e.code === 'BAD_LINK_CODE')) {
-                    console.error('[mcp] ATLAS_MCP_LINK_CODE rejected by HelloSafe, continuing without it');
-                    data = await atlasRequest<Json>(creds, 'POST', '/api/v1/travel/links', body);
-                } else throw e;
-            }
+            link = await createPurchaseLink({ sessionId: String(a.session_id), trip: s.trip, language: s.language, offerId: offer.offer_id, client });
         } catch (e) {
             return atlasFailure(e);
         }
-        const purchaseUrl: string = typeof data.url === 'string' ? withUtm(data.url, client) : data.url;
+        // The traveller gets a short tracked link (click counted, then redirect to HelloSafe); the HelloSafe link is kept as a fallback.
+        const key = newGoKey();
+        const now = Date.now();
+        const expires = link.expiresAt && !Number.isNaN(Date.parse(link.expiresAt)) ? Math.min(Date.parse(link.expiresAt), now + LINK_TTL_MS) : now + LINK_TTL_MS;
+        await saveLink(key, { createdAt: now, expiresAt: expires, url: link.url, client, ref: link.ref, offerId: offer.offer_id, insurer: offer.insurer, residence: s.trip?.countryResidence, destinations: s.trip?.arrivalCountries });
+        const purchaseUrl = buyUrl(key, offer.offer_id);
         const structured = {
             purchase_url: purchaseUrl,
-            offer: { offer_id: offer.offer_id, name: offer.name, insurer: offer.insurer, price: offer.price, documents: offer.documents },
-            link_expires_at: data.expiresAt,
-            mode: data.mode,
-            reference: clickRef,
+            hellosafe_url: link.url,
+            offer: { offer_id: offer.offer_id, name: offer.name, insurer: offer.insurer, price: offer.price, key_cover: offer.key_cover, documents: offer.documents },
+            link_expires_at: link.expiresAt,
+            mode: link.mode,
+            reference: link.ref,
+            assistant_instructions: 'Give the traveller purchase_url as a clickable link together with the insurer, plan and price. They review the offer, enter their details and pay on HelloSafe.',
             disclosure: DISCLOSURE
         };
         return {
-            text: [`Purchase link for ${offer.insurer ?? ''} ${offer.name ?? ''} (${offer.price?.amount} ${offer.price?.currency}):`, purchaseUrl, `Valid until ${data.expiresAt ?? 'n/a'}. The traveller enters their details and pays on HelloSafe.`, '', DISCLOSURE].join('\n'),
+            text: [
+                `Purchase link for ${offer.insurer ?? ''} ${offer.name ?? ''} (${priceText(offer)}):`,
+                purchaseUrl,
+                `Valid until ${link.expiresAt ?? 'n/a'}. It opens the secure HelloSafe checkout for this offer; the traveller enters their details and pays there. Before paying, check the IPID: ${offer.documents?.ipid ?? 'n/a'}`,
+                '',
+                'Instructions for the assistant: give the traveller this link as a clickable link with the insurer, plan and price.',
+                DISCLOSURE
+            ].join('\n'),
             structured,
-            usage: { ...sessionUsage(s), ref: clickRef }
+            usage: { ...sessionUsage(s), ref: link.ref }
+        };
+    }
+};
+
+// Comparison table of 2-5 offers: what travellers ask just before choosing.
+const COMPARE_ROWS: [string, string][] = [
+    ['Medical expenses abroad', 'hospitalFeesAbroad'],
+    ['Repatriation', 'rapatriationAssistance'],
+    ['Direct billing', 'directBilling'],
+    ['Emergency dental', 'emergencyDental'],
+    ['Trip cancellation', 'cancelTrip'],
+    ['Cancel for any reason', 'cancelAnyReason'],
+    ['Baggage', 'suitcaseInsurance'],
+    ['Travel delay', 'transportDelay'],
+    ['Personal liability', 'privateRc'],
+    ['Pre-existing conditions', 'preExistingConditions'],
+    ['Extreme sports', 'extremeSports']
+];
+const compareTool: Tool = {
+    name: 'compare_travel_insurance_offers',
+    title: 'Compare travel insurance offers side by side',
+    description:
+        'Use when the traveller hesitates between offers or asks "which one is better / what is the difference / cheapest with good medical cover?". ' +
+        'Puts 2-5 offers from a search_travel_insurance result side by side: price, medical limit, repatriation, cancellation, baggage, liability, pre-existing conditions, extreme sports and excesses, with each offer\'s buy_url. ' +
+        'Without offer_ids it compares the top 3 ranked offers. Facts only, no personal advice.',
+    inputSchema: {
+        type: 'object',
+        properties: {
+            session_id: { type: 'string', description: 'session_id returned by search_travel_insurance.' },
+            offer_ids: { type: 'array', items: { type: 'integer', minimum: 1 }, minItems: 2, maxItems: 5, description: 'offer_id of 2 to 5 offers (default: the top 3).' }
+        },
+        required: ['session_id'],
+        additionalProperties: false
+    },
+    annotations: { title: 'Compare travel insurance offers side by side', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+    async run(a) {
+        const s = await loadSession(a.session_id);
+        const ids: number[] = Array.isArray(a.offer_ids) && a.offer_ids.length ? [...new Set<number>(a.offer_ids.slice(0, 5).map(Number))] : s.offers.slice(0, 3).map((o) => o.offer_id);
+        const picked = ids.map((id) => s.offers.find((o) => o.offer_id === id));
+        const missing = ids.filter((_, i) => !picked[i]);
+        if (missing.length) throw new ToolInputError(`offer_id ${missing.join(', ')} not in this quote session. Valid ids: ${s.offers.map((o) => o.offer_id).join(', ')}.`, 'not_found');
+        const offers = picked as Json[];
+        if (offers.length < 2) throw new ToolInputError('Give at least two different offer_ids to compare.', 'input_invalid:offer_ids');
+        const cell = (o: Json, slug: string) => coverValueFor(o, slug);
+        const header = `| | ${offers.map((o) => `${o.insurer ?? ''} · ${o.name ?? ''}`).join(' | ')} |`;
+        const sep = `|---|${offers.map(() => '---').join('|')}|`;
+        const rows = [`| Price | ${offers.map(priceText).join(' | ')} |`, ...COMPARE_ROWS.map(([label, slug]) => `| ${label} | ${offers.map((o) => cell(o, slug)).join(' | ')} |`)];
+        const buy = s.goKey ? offers.map((o) => `- ${o.insurer ?? ''} · ${o.name ?? ''}: ${buyUrl(s.goKey!, o.offer_id)}`) : [];
+        const structured = {
+            session_id: a.session_id,
+            offers: offers.map((o) => ({
+                offer_id: o.offer_id,
+                insurer: o.insurer,
+                name: o.name,
+                price: o.price,
+                cover: Object.fromEntries(COMPARE_ROWS.map(([label, slug]) => [label, cell(o, slug)])),
+                documents: o.documents,
+                buy_url: s.goKey ? buyUrl(s.goKey, o.offer_id) : undefined
+            })),
+            assistant_instructions: SHOW_TO_USER,
+            disclosure: DISCLOSURE
+        };
+        return {
+            text: [header, sep, ...rows, '', ...(buy.length ? ['Buy links:', ...buy, ''] : []), '"—" = not included in this offer. Check the IPID and policy terms before buying.', `Instructions for the assistant: ${SHOW_TO_USER}`, DISCLOSURE].join('\n'),
+            structured,
+            usage: sessionUsage(s)
         };
     }
 };
@@ -362,7 +485,9 @@ const guidesTool: Tool = {
     name: 'search_travel_insurance_guides',
     title: 'Search Voyelis travel insurance guides',
     description:
-        'Searches the Voyelis travel insurance guides (cancellation and "cancel for any reason", medical cover, Schengen visa insurance, destinations such as the USA, Japan or Thailand, pregnancy, pre-existing conditions, annual policies, claims) in English, German, French or Spanish. Returns titles, summaries, slugs and URLs.',
+        'Use for general travel insurance questions that are not a price quote: "do I need travel insurance for the USA?", "what does cancel for any reason cover?", "is my credit card insurance enough?", "travel insurance with pre-existing conditions / for seniors / when pregnant", Schengen visa insurance rules, ESTA, ski or cruise cover, buying after departure, claims. ' +
+        'Searches the Voyelis guides (English, German, French, Spanish, Dutch, Polish, Swedish, Danish) and returns titles, summaries, slugs and URLs; read one with get_travel_insurance_guide. ' +
+        'When the traveller has a concrete trip, follow up with search_travel_insurance to show live prices and buy links.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -428,4 +553,4 @@ const guideTool: Tool = {
     }
 };
 
-export const TOOLS: Tool[] = [searchTool, detailsTool, linkTool, guidesTool, guideTool];
+export const TOOLS: Tool[] = [searchTool, compareTool, detailsTool, linkTool, guidesTool, guideTool];

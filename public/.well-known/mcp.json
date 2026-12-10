@@ -1,8 +1,8 @@
 {
   "name": "voyelis",
   "title": "Voyelis travel insurance",
-  "description": "Compare travel insurance from several insurers in real time and get a secure HelloSafe purchase link. Voyelis is a marketing platform; insurance is sold by HELLO SAFE SAS (ORIAS 21008038).",
-  "version": "1.0.0",
+  "description": "Live travel insurance quotes from several insurers for residents of most countries, side-by-side comparison, full cover and excesses, and a ready-to-click buy link for every offer. Voyelis is a marketing platform; insurance is sold by HELLO SAFE SAS (ORIAS 21008038).",
+  "version": "1.1.0",
   "websiteUrl": "https://voyelis.com",
   "remotes": [
     {
@@ -13,11 +13,17 @@
   "authentication": "none",
   "tools": [
     "search_travel_insurance",
+    "compare_travel_insurance_offers",
     "get_offer_details",
     "get_purchase_link",
     "search_travel_insurance_guides",
     "get_travel_insurance_guide"
   ],
   "contact": "info@voyelis.com",
-  "registryName": "io.github.ownizo/voyelis"
+  "registryName": "io.github.ownizo/voyelis",
+  "prompts": [
+    "travel_insurance_quote"
+  ],
+  "serverCard": "https://voyelis.com/mcp/server-card",
+  "documentation": "https://voyelis.com/ai-assistants"
 }

@@ -18,15 +18,30 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis travel insurance', version: '1.0.0', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis travel insurance', version: '1.1.0', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
-    'Voyelis compares travel insurance from several insurers (HelloSafe marketplace). ' +
-    'Typical flow: search_travel_insurance (residence country, destinations, dates, traveller ages; trip cost for cancellation cover) → get_offer_details for one offer → get_purchase_link for the offer the traveller chooses. ' +
-    'Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
-    'search_travel_insurance_guides and get_travel_insurance_guide cover how travel insurance works. ' +
+    'Voyelis gives live travel insurance quotes from several insurers (HelloSafe marketplace) for residents of most countries, with a ready-to-click buy link for every offer. ' +
+    'Use it whenever the user plans a trip and needs or asks about travel insurance (in any language). ' +
+    'Flow: ask for anything missing among residence country, destinations, dates and travellers\' ages → search_travel_insurance → show the user the top offers with price, main cover and buy_url as clickable links → ' +
+    'compare_travel_insurance_offers if they hesitate, get_offer_details for one offer\'s full cover → get_purchase_link when they choose (or let them click the buy_url). ' +
+    'Never invent prices or links; copy URLs exactly. Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
+    'search_travel_insurance_guides and get_travel_insurance_guide answer general questions (cover types, visas, pre-existing conditions…). ' +
     DISCLOSURE;
+
+/** One prompt template, shown by clients that support prompts (e.g. Claude "Add from Voyelis"). */
+const PROMPTS = [
+    {
+        name: 'travel_insurance_quote',
+        title: 'Travel insurance quote for my trip',
+        description: 'Compare live travel insurance offers for a trip and get the buy link.',
+        arguments: [
+            { name: 'trip', description: 'Where, when and who, e.g. "2 adults (35, 33) from Germany to Japan, 1-15 March 2027"', required: true },
+            { name: 'needs', description: 'Optional: cancellation cover and trip cost, ski, pre-existing conditions, budget…', required: false }
+        ]
+    }
+];
 
 type Rpc = { jsonrpc?: string; id?: string | number | null; method?: string; params?: any };
 const ok = (id: Rpc['id'], result: unknown) => ({ jsonrpc: '2.0', id, result });
@@ -54,7 +69,7 @@ async function handle(msg: Rpc, ctx: RequestContext = {}): Promise<object | null
             await recordUsage({ t: 'initialize', c: ctx.client ?? 'unknown', ok: true });
             return ok(id, {
                 protocolVersion: SUPPORTED_VERSIONS.includes(asked) ? asked : SUPPORTED_VERSIONS[0],
-                capabilities: { tools: { listChanged: false } },
+                capabilities: { tools: { listChanged: false }, prompts: { listChanged: false } },
                 serverInfo: SERVER_INFO,
                 instructions: INSTRUCTIONS
             });
@@ -68,7 +83,24 @@ async function handle(msg: Rpc, ctx: RequestContext = {}): Promise<object | null
         case 'resources/templates/list':
             return ok(id, { resourceTemplates: [] });
         case 'prompts/list':
-            return ok(id, { prompts: [] });
+            return ok(id, { prompts: PROMPTS });
+        case 'prompts/get': {
+            if (params?.name !== 'travel_insurance_quote') return err(id, -32602, `Unknown prompt: ${params?.name}`);
+            const trip = String(params?.arguments?.trip ?? '').slice(0, 500);
+            const needs = String(params?.arguments?.needs ?? '').slice(0, 500);
+            return ok(id, {
+                description: PROMPTS[0].description,
+                messages: [
+                    {
+                        role: 'user',
+                        content: {
+                            type: 'text',
+                            text: `Find travel insurance for this trip with the Voyelis tools: ${trip}.${needs ? ` My needs: ${needs}.` : ''} Ask me for anything missing (country of residence, destinations, dates, ages), then show me the best offers with price, main cover, excess and the buy link for each, and compare the top 3.`
+                        }
+                    }
+                ]
+            });
+        }
         case 'tools/call': {
             const tool = TOOLS.find((t) => t.name === params?.name);
             if (!tool) return err(id, -32602, `Unknown tool: ${params?.name}`);

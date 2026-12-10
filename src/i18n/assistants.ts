@@ -15,6 +15,8 @@ export interface Client {
     code?: { caption: string; text: string };
     /** Second code block (stdio bridge). */
     code2?: { caption: string; text: string };
+    /** One-click install link (deeplink), shown as a button. */
+    install?: { label: string; href: string };
 }
 
 export interface AssistantsCopy {
@@ -40,6 +42,17 @@ const ENDPOINT = 'https://voyelis.com/mcp';
 const JSON_REMOTE = `{
   "mcpServers": {
     "voyelis": {
+      "url": "${ENDPOINT}"
+    }
+  }
+}`;
+/** One-click install deeplinks (Cursor: base64 config; VS Code: URL-encoded config through vscode.dev). */
+export const CURSOR_INSTALL = `https://cursor.com/install-mcp?name=voyelis&config=eyJ1cmwiOiJodHRwczovL3ZveWVsaXMuY29tL21jcCJ9`;
+export const VSCODE_INSTALL = `https://vscode.dev/redirect/mcp/install?name=voyelis&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fvoyelis.com%2Fmcp%22%7D`;
+const JSON_VSCODE = `{
+  "servers": {
+    "voyelis": {
+      "type": "http",
       "url": "${ENDPOINT}"
     }
   }
@@ -131,9 +144,22 @@ const en: AssistantsCopy = {
                 steps: [
                     'Open (or create) ~/.cursor/mcp.json for every project, or .cursor/mcp.json inside one project.',
                     'Add the Voyelis server as shown below and save.',
-                    'Open the MCP settings in Cursor and make sure Voyelis is enabled; its five tools should be listed.'
+                    'Open the MCP settings in Cursor and make sure Voyelis is enabled; its six tools should be listed.'
                 ],
-                code: { caption: 'mcp.json:', text: JSON_REMOTE }
+                code: { caption: 'mcp.json:', text: JSON_REMOTE },
+                install: { label: 'Add to Cursor (one click)', href: CURSOR_INSTALL }
+            },
+            {
+                id: 'vscode',
+                name: 'VS Code (GitHub Copilot)',
+                intro: 'In Visual Studio Code with GitHub Copilot agent mode.',
+                steps: [
+                    `Click the button below: VS Code opens and asks you to install the Voyelis server. Confirm.`,
+                    `Or run “MCP: Add Server” from the Command Palette, choose HTTP and enter the address ${ENDPOINT}.`,
+                    `Open Copilot Chat in agent mode and make sure the Voyelis tools are enabled.`
+                ],
+                install: { label: 'Install in VS Code (one click)', href: VSCODE_INSTALL },
+                code: { caption: 'Or add to .vscode/mcp.json:', text: JSON_VSCODE }
             },
             {
                 id: 'other',
@@ -150,10 +176,11 @@ const en: AssistantsCopy = {
         ]
     },
     tools: {
-        title: 'The five tools',
+        title: 'The six tools',
         intro: 'You do not call them yourself: the assistant picks the right one from your request.',
         items: [
             ['search_travel_insurance', 'Compares live quotes for a trip: residence, destinations, dates, travellers’ ages, trip type and optional cancellation cover.'],
+            ['compare_travel_insurance_offers', 'Puts 2 to 5 offers side by side: price, medical limit, repatriation, cancellation, baggage, liability, excesses, with a buy link for each.'],
             ['get_offer_details', 'Full cover of one offer: every guarantee with its limit and excess, inclusions, exclusions and the IPID and policy terms.'],
             ['get_purchase_link', 'The HelloSafe link to buy the offer you chose.'],
             ['search_travel_insurance_guides', 'Searches the Voyelis guides and insurance pages.'],
@@ -273,9 +300,22 @@ const de: AssistantsCopy = {
                 steps: [
                     'Öffnen oder erstellen Sie ~/.cursor/mcp.json für alle Projekte oder .cursor/mcp.json in einem einzelnen Projekt.',
                     'Tragen Sie den Voyelis-Server wie unten gezeigt ein und speichern Sie.',
-                    'Öffnen Sie die MCP-Einstellungen in Cursor und prüfen Sie, dass Voyelis aktiviert ist; die fünf Tools sollten aufgelistet sein.'
+                    'Öffnen Sie die MCP-Einstellungen in Cursor und prüfen Sie, dass Voyelis aktiviert ist; die sechs Tools sollten aufgelistet sein.'
                 ],
-                code: { caption: 'mcp.json:', text: JSON_REMOTE }
+                code: { caption: 'mcp.json:', text: JSON_REMOTE },
+                install: { label: 'Zu Cursor hinzufügen (ein Klick)', href: CURSOR_INSTALL }
+            },
+            {
+                id: 'vscode',
+                name: 'VS Code (GitHub Copilot)',
+                intro: 'In Visual Studio Code mit dem Agent-Modus von GitHub Copilot.',
+                steps: [
+                    `Klicken Sie auf die Schaltfläche unten: VS Code öffnet sich und fragt, ob der Voyelis-Server installiert werden soll. Bestätigen Sie.`,
+                    `Oder führen Sie in der Befehlspalette „MCP: Add Server“ aus, wählen Sie HTTP und geben Sie ${ENDPOINT} ein.`,
+                    `Öffnen Sie Copilot Chat im Agent-Modus und prüfen Sie, dass die Voyelis-Tools aktiviert sind.`
+                ],
+                install: { label: 'In VS Code installieren (ein Klick)', href: VSCODE_INSTALL },
+                code: { caption: 'Oder in .vscode/mcp.json eintragen:', text: JSON_VSCODE }
             },
             {
                 id: 'other',
@@ -292,10 +332,11 @@ const de: AssistantsCopy = {
         ]
     },
     tools: {
-        title: 'Die fünf Tools',
+        title: 'Die sechs Tools',
         intro: 'Sie rufen sie nicht selbst auf: Der Assistent wählt anhand Ihrer Anfrage das passende.',
         items: [
             ['search_travel_insurance', 'Vergleicht Angebote live für eine Reise: Wohnsitzland, Reiseziele, Reisedaten, Alter der Reisenden, Reiseart und optional Reiserücktritt.'],
+            ['compare_travel_insurance_offers', 'Stellt 2 bis 5 Angebote nebeneinander: Preis, Arztkosten-Limit, Rücktransport, Storno, Gepäck, Haftpflicht, Selbstbehalte – mit Kauflink für jedes.'],
             ['get_offer_details', 'Alle Leistungen eines Angebots mit Höchstsumme und Selbstbehalt, Ein- und Ausschlüsse sowie IPID und Bedingungen.'],
             ['get_purchase_link', 'Der HelloSafe-Link zum Abschluss des gewählten Angebots.'],
             ['search_travel_insurance_guides', 'Durchsucht die Voyelis-Ratgeber und Versicherungsseiten.'],
@@ -415,9 +456,22 @@ const fr: AssistantsCopy = {
                 steps: [
                     'Ouvrez (ou créez) ~/.cursor/mcp.json pour tous vos projets, ou .cursor/mcp.json dans un seul projet.',
                     'Ajoutez le serveur Voyelis comme ci-dessous et enregistrez.',
-                    'Ouvrez les réglages MCP de Cursor et vérifiez que Voyelis est activé ; ses cinq outils doivent apparaître.'
+                    'Ouvrez les réglages MCP de Cursor et vérifiez que Voyelis est activé ; ses six outils doivent apparaître.'
                 ],
-                code: { caption: 'mcp.json :', text: JSON_REMOTE }
+                code: { caption: 'mcp.json :', text: JSON_REMOTE },
+                install: { label: 'Ajouter à Cursor (un clic)', href: CURSOR_INSTALL }
+            },
+            {
+                id: 'vscode',
+                name: 'VS Code (GitHub Copilot)',
+                intro: 'Dans Visual Studio Code avec le mode agent de GitHub Copilot.',
+                steps: [
+                    `Cliquez sur le bouton ci-dessous : VS Code s’ouvre et propose d’installer le serveur Voyelis. Confirmez.`,
+                    `Ou lancez « MCP: Add Server » depuis la palette de commandes, choisissez HTTP et saisissez ${ENDPOINT}.`,
+                    `Ouvrez Copilot Chat en mode agent et vérifiez que les outils Voyelis sont activés.`
+                ],
+                install: { label: 'Installer dans VS Code (un clic)', href: VSCODE_INSTALL },
+                code: { caption: 'Ou ajoutez dans .vscode/mcp.json :', text: JSON_VSCODE }
             },
             {
                 id: 'other',
@@ -434,10 +488,11 @@ const fr: AssistantsCopy = {
         ]
     },
     tools: {
-        title: 'Les cinq outils',
+        title: 'Les six outils',
         intro: 'Vous ne les appelez pas vous-même : l’assistant choisit le bon selon votre demande.',
         items: [
             ['search_travel_insurance', 'Compare les offres en direct pour un voyage : résidence, destinations, dates, âge des voyageurs, type de voyage et, en option, annulation.'],
+            ['compare_travel_insurance_offers', 'Compare 2 à 5 offres côte à côte : prix, plafond frais médicaux, rapatriement, annulation, bagages, responsabilité civile, franchises, avec un lien d’achat pour chacune.'],
             ['get_offer_details', 'Toutes les garanties d’une offre avec plafond et franchise, inclusions, exclusions, IPID et conditions.'],
             ['get_purchase_link', 'Le lien HelloSafe pour souscrire l’offre choisie.'],
             ['search_travel_insurance_guides', 'Cherche dans les guides et pages assurance de Voyelis.'],
@@ -557,9 +612,22 @@ const es: AssistantsCopy = {
                 steps: [
                     'Abre (o crea) ~/.cursor/mcp.json para todos los proyectos, o .cursor/mcp.json dentro de uno solo.',
                     'Añade el servidor de Voyelis como se ve abajo y guarda.',
-                    'Abre los ajustes de MCP de Cursor y comprueba que Voyelis está activado; deberían aparecer sus cinco herramientas.'
+                    'Abre los ajustes de MCP de Cursor y comprueba que Voyelis está activado; deberían aparecer sus seis herramientas.'
                 ],
-                code: { caption: 'mcp.json:', text: JSON_REMOTE }
+                code: { caption: 'mcp.json:', text: JSON_REMOTE },
+                install: { label: 'Añadir a Cursor (un clic)', href: CURSOR_INSTALL }
+            },
+            {
+                id: 'vscode',
+                name: 'VS Code (GitHub Copilot)',
+                intro: 'En Visual Studio Code con el modo agente de GitHub Copilot.',
+                steps: [
+                    `Pulsa el botón de abajo: VS Code se abre y te propone instalar el servidor Voyelis. Confirma.`,
+                    `O ejecuta «MCP: Add Server» en la paleta de comandos, elige HTTP e introduce ${ENDPOINT}.`,
+                    `Abre Copilot Chat en modo agente y comprueba que las herramientas de Voyelis están activadas.`
+                ],
+                install: { label: 'Instalar en VS Code (un clic)', href: VSCODE_INSTALL },
+                code: { caption: 'O añádelo a .vscode/mcp.json:', text: JSON_VSCODE }
             },
             {
                 id: 'other',
@@ -576,10 +644,11 @@ const es: AssistantsCopy = {
         ]
     },
     tools: {
-        title: 'Las cinco herramientas',
+        title: 'Las seis herramientas',
         intro: 'No las llamas tú: el asistente elige la adecuada según lo que pidas.',
         items: [
             ['search_travel_insurance', 'Compara ofertas en directo para un viaje: residencia, destinos, fechas, edad de los viajeros, tipo de viaje y, si quieres, cancelación.'],
+            ['compare_travel_insurance_offers', 'Pone de 2 a 5 ofertas lado a lado: precio, límite de gastos médicos, repatriación, cancelación, equipaje, responsabilidad civil, franquicias, con un enlace de compra para cada una.'],
             ['get_offer_details', 'Todas las garantías de una oferta con límite y franquicia, inclusiones, exclusiones, IPID y condiciones.'],
             ['get_purchase_link', 'El enlace de HelloSafe para contratar la oferta elegida.'],
             ['search_travel_insurance_guides', 'Busca en las guías y páginas de seguros de Voyelis.'],

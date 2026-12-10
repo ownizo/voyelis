@@ -1,0 +1,16 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "name": "Voyelis",
+    "url": "https://voyelis.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:voyelis.com:mcp:voyelis",
+      "type": "application/mcp-server-card+json",
+      "url": "https://voyelis.com/mcp/server-card",
+      "name": "Voyelis travel insurance",
+      "description": "Live travel insurance quotes from several insurers, side-by-side comparison and buy links."
+    }
+  ]
+}

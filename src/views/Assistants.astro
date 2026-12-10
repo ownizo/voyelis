@@ -114,6 +114,11 @@ const crumbs = breadcrumbLd([
                             <ol>{cl.steps.map((s) => <li>{s}</li>)}</ol>
                             {cl.note && <p class="text-sm text-ink/70">{cl.note}</p>}
                         </div>
+                        {cl.install && (
+                            <a href={cl.install.href} class="btn-primary mt-4 text-sm" rel="nofollow" data-mcp-install={cl.id}>
+                                {cl.install.label}
+                            </a>
+                        )}
                         {[cl.code, cl.code2].map((code) => code && (
                             <>
                                 <p class="mt-4 text-sm font-semibold text-ink-soft">{code.caption}</p>
