@@ -1,0 +1,5220 @@
+{
+ "collected_at": "2026-12-10",
+ "source": "https://voyelis.com/mcp search_travel_insurance (HelloSafe live quotes)",
+ "scenario": {
+  "travellers": 1,
+  "single_trip": {
+   "age": 35,
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14"
+  },
+  "sea_backpacking (keys *-SEA90)": {
+   "age": 25,
+   "destinations": [
+    "TH",
+    "VN",
+    "KH",
+    "LA"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-05-29"
+  },
+  "trip_type": "holiday",
+  "cancellation_cover": false
+ },
+ "quotes": {
+  "DE-ID": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "DE-KH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "DE-LA": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "DE-LK": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "DE-MY": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "DE-PH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "DE-SEA90": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 58.99,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 132.21,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 192.21,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 198.88,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 211.31,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 237.3,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 275.72,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 292.67,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 297.19,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "DE-TH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "DE-VN": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "ES-ID": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 21.47,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 25.76,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "ES-KH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 21.47,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 25.76,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "ES-LA": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 21.47,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 25.76,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "ES-LK": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 21.47,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 25.76,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "ES-MY": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 21.47,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 25.76,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "ES-PH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 21.47,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 25.76,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "ES-SEA90": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 55.37,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 58.99,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 66.44,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 132.21,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 192.21,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 198.88,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 211.31,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 237.3,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 275.72,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 292.67,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 297.19,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "ES-TH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 21.47,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 25.76,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "ES-VN": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Silver Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 21.47,
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Gold Plan",
+     "insurer": "Vyv International Assistance",
+     "price": 25.76,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "FR-ID": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 53.11,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 62.49,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 96.05,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 128.93,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "FR-KH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 50.29,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 60.91,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 62.49,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 74.47,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "FR-LA": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 50.29,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 60.91,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 62.49,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 74.47,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "FR-LK": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 50.29,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 60.91,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 62.49,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 74.47,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "FR-MY": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 50.29,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 60.91,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 62.49,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 74.47,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "FR-PH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 50.29,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 60.91,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 62.49,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 74.47,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "FR-SEA90": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 58.99,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 132.21,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 180.52,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 192.21,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 198.88,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 210.86,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 211.31,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 237.3,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 275.72,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 292.67,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 297.19,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 309.28,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 391.21,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    }
+   ]
+  },
+  "FR-TH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 53.11,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 62.49,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 96.05,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 128.93,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "FR-VN": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Bronze",
+     "insurer": "IMA Assurances",
+     "price": 50.29,
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Silver",
+     "insurer": "IMA Assurances",
+     "price": 60.91,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Ready World Go",
+     "insurer": "Axa",
+     "price": 62.49,
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Secure Gold",
+     "insurer": "IMA Assurances",
+     "price": 74.47,
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "see_conditions"
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "GB-ID": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "GB-KH": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "GB-LA": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "GB-LK": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "GB-MY": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "GB-PH": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "GB-SEA90": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 114.71,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 183.35,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 192.72,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 239.23,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 253.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 257.86,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "GB-TH": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "GB-VN": {
+   "mode": "live",
+   "currency": "GBP",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 28.93,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 48.04,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.18,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 52.94,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 60.79,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 63.73,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "NL-ID": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "NL-KH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "NL-LA": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "NL-LK": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "NL-MY": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "NL-PH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "NL-SEA90": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 58.99,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 132.21,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 192.21,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 198.88,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 211.31,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 237.3,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 275.72,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 292.67,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 297.19,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "NL-TH": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "NL-VN": {
+   "mode": "live",
+   "currency": "EUR",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 33.34,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Protect",
+     "insurer": "Mutuaide",
+     "price": 44.3,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 55.37,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 61.02,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Start",
+     "insurer": "Mutuaide",
+     "price": 70.06,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 73.45,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Safe Care",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Nomad",
+     "insurer": "AIG",
+     "price": 79.1,
+     "medical_abroad_eur": "actual_costs",
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "SafeTrip Tourism",
+     "insurer": "AIG",
+     "price": 90.4,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    },
+    {
+     "name": "Safe Extreme",
+     "insurer": "AIG",
+     "price": 271.2,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": "included"
+    }
+   ]
+  },
+  "US-ID": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 62.11,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 68.45,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 81.19,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 82.39,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "US-KH": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 62.11,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 68.45,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 81.19,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 82.39,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "US-LA": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 62.11,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 68.45,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 81.19,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 82.39,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "US-LK": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 62.11,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 68.45,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 81.19,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 82.39,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "US-MY": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 62.11,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 68.45,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 81.19,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 82.39,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "US-PH": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 62.11,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 68.45,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 81.19,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 82.39,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "US-SEA90": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 171.12,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 237.03,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 328.29,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 333.36,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 351.37,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "US-TH": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 62.11,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 68.45,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 81.19,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 82.39,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  },
+  "US-VN": {
+   "mode": "live",
+   "currency": "USD",
+   "offers": [
+    {
+     "name": "WorldSecure Basic",
+     "insurer": "MGEN",
+     "price": 48.17,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore",
+     "insurer": "MGEN",
+     "price": 62.11,
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "World Travel",
+     "insurer": "Mutuaide",
+     "price": 68.45,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "WorldSecure Platinum",
+     "insurer": "MGEN",
+     "price": 81.19,
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    },
+    {
+     "name": "Go Explore +",
+     "insurer": "MGEN",
+     "price": 82.39,
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null,
+     "repatriation": "actual_costs",
+     "pre_existing": null
+    }
+   ]
+  }
+ }
+}
