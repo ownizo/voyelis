@@ -4,6 +4,7 @@ translationKey: buy-abroad
 title: "Souscrire une assurance voyage une fois parti ou déjà à l’étranger : est-ce possible ?"
 seoTitle: "Assurance voyage une fois déjà parti"
 description: "Certains assureurs acceptent les voyageurs déjà à l’étranger, en général avec un délai de carence et sans couvrir ce qui a commencé avant. Fonctionnement et limites."
+updatedDate: 2026-12-10
 category: buying
 pubDate: 2026-11-29
 readingTime: 5
@@ -20,9 +21,12 @@ faqs:
     a: Pour éviter qu’on s’assure seulement quand on sait en avoir besoin. Les accidents peuvent être couverts plus tôt que les maladies selon le contrat.
   - q: Voyelis affiche-t-il des offres pour les voyageurs déjà partis ?
     a: Indiquez vos vraies dates. Si le départ est aujourd’hui ou passé, seules les offres acceptant les voyageurs déjà à l’étranger peuvent s’afficher, s’il en existe pour votre pays de résidence et votre destination.
+compare:
+  purpose: leisure
+answer: "oui, parfois. Certains assureurs acceptent les voyageurs déjà à l’étranger, avec un **délai de carence** avant la prise d’effet et **aucune couverture** pour ce qui a déjà commencé. L’annulation du voyage en cours n’est pas possible."
+quoteWidget: true
+priceTable: true
 ---
-
-**En bref :** oui, parfois. Certains assureurs acceptent les voyageurs déjà à l’étranger, avec un **délai de carence** avant la prise d’effet et **aucune couverture** pour ce qui a déjà commencé. L’annulation du voyage en cours n’est pas possible.
 
 ## Ce qui change quand on souscrit tard
 

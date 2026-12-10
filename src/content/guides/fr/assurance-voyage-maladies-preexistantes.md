@@ -6,7 +6,7 @@ seoTitle: "Assurance voyage et maladies préexistantes"
 description: "Comment les assureurs définissent une maladie préexistante, ce qui est exclu, pourquoi la déclaration compte et comment comparer avec une maladie chronique."
 category: medical
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 readingTime: 7
 order: 40
 ctaLabel: Comparer les contrats couvrant les maladies préexistantes
@@ -57,9 +57,12 @@ faqs:
     a: L’assureur peut refuser les sinistres liés à cette maladie et, en cas de fausse déclaration intentionnelle, invoquer la nullité du contrat. Vous risquez alors de payer seul les frais médicaux.
   - q: Puis-je être couvert si ma maladie n’est pas stabilisée ?
     a: Certains assureurs acceptent avec surprime ou exclusion, d’autres refusent. Voyager contre avis médical est exclu par presque tous les contrats.
+compare:
+  purpose: leisure
+answer: "beaucoup d’assurances voyage excluent les maladies préexistantes par défaut, ne les couvrent que si elles sont stabilisées, ou les acceptent après déclaration, parfois avec surprime. Règle d’or : déclarez tout ce que le questionnaire demande et vérifiez la ligne « maladies préexistantes » avant de souscrire. Beaucoup de contrats français couvrent la **rechute ou l’aggravation imprévisible** d’une maladie connue, mais pas les soins programmés."
+quoteWidget: true
+priceTable: true
 ---
-
-**En bref :** beaucoup d’assurances voyage excluent les maladies préexistantes par défaut, ne les couvrent que si elles sont stabilisées, ou les acceptent après déclaration, parfois avec surprime. Règle d’or : déclarez tout ce que le questionnaire demande et vérifiez la ligne « maladies préexistantes » avant de souscrire. Beaucoup de contrats français couvrent la **rechute ou l’aggravation imprévisible** d’une maladie connue, mais pas les soins programmés.
 
 ## Ce que les assureurs appellent « préexistant »
 

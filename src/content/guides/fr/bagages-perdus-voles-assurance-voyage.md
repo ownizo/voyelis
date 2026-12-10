@@ -2,8 +2,9 @@
 lang: fr
 translationKey: luggage
 title: "Bagages perdus, retardés ou volés : ce que couvre l’assurance voyage et comment déclarer"
-seoTitle: "Bagages perdus ou volés : que couvre l’assurance ?"
+seoTitle: "Assurance bagage avion : perte, retard et vol en voyage"
 description: "La compagnie est d’abord responsable des bagages perdus ou retardés ; l’assurance ajoute achats de première nécessité, vol et plafonds plus élevés. Délais, déclarations, plafonds."
+updatedDate: 2026-12-10
 category: claims
 pubDate: 2026-11-29
 readingTime: 6
