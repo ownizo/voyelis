@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ctaLabel: "Eigenständige Reiseversicherung vergleichen"
 related: [annual, cost, what-it-covers, medical-cover, two-policies]
 sources:
@@ -23,6 +23,11 @@ faqs:
     a: Häufig sind Ehe- oder Lebenspartner und Kinder mitversichert, manchmal nur, wenn sie mit dem Karteninhaber reisen. Die Definitionen unterscheiden sich von Karte zu Karte.
   - q: Reicht die Kreditkartenversicherung für ein Schengen-Visum?
     a: Selten. Konsulate verlangen einen namentlichen Nachweis mit mindestens 30.000 € für den gesamten Schengen-Raum; Kartenversicherungen liefern das kaum.
+compare:
+  purpose: leisure
+answer: "Die Reiseversicherung der Kreditkarte kann eine gute Basis sein, reicht für Fernreisen oder teure Reisen aber oft nicht aus: Sie gilt meist nur, wenn die Reise mit der Karte bezahlt wurde, deckt häufig nur die ersten rund 90 Tage im Ausland ab und hat Summen, Selbstbeteiligungen und Ausschlüsse aus dem Gruppenvertrag der Bank. Lesen Sie die Bedingungen Ihrer Karte, bevor Sie sich darauf verlassen."
+quoteWidget: true
+priceTable: true
 ---
 
 Gold- und Platinkarten werben gern mit inklusiven Reiseversicherungen. Das kann eine gute Basis sein – doch der Schutz ergibt sich aus dem Gruppenvertrag der Bank, nicht aus Ihrer Reise, und die Lücken übersieht man leicht.

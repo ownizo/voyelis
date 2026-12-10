@@ -2,14 +2,14 @@
 lang: en
 translationKey: credit-card
 title: 'Credit card travel insurance: is it enough?'
-seoTitle: "Credit Card Travel Insurance: What It Covers & Gaps"
+seoTitle: "Credit Card Travel Insurance & Protection: Is It Enough?"
 description: "Credit card travel insurance: what it covers, the conditions to meet and the gaps (limits, excesses, cancellation) that justify a dedicated policy."
 category: essentials
 pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 ctaLabel: "Compare a dedicated travel policy"
 related: [annual, cost, what-it-covers, medical-cover, two-policies]
 sources:
@@ -28,9 +28,12 @@ faqs:
     a: "It can be enough for a short, low-risk trip if the card's limits and conditions fit. For long-haul trips, expensive holidays, older travellers, pre-existing conditions or visa applications, the gaps usually make a dedicated policy worthwhile."
   - q: "Is credit card travel protection the same as travel insurance?"
     a: "Usually it is the insurance package attached to the card: medical, assistance and sometimes cancellation, with limits set by the card level and a payment condition. Read the card's insurance notice to see the limits and exclusions."
+compare:
+  purpose: leisure
+answer: "credit card travel insurance can be a useful base, but it is often not enough on its own for a long-haul or expensive trip. It usually applies only if you paid for the trip with the card, often covers only the first weeks abroad, and comes with medical limits, excesses and exclusions set by the bank's contract. Read your card's insurance notice before you rely on it."
+quoteWidget: true
+priceTable: true
 ---
-
-**Short answer:** credit card travel insurance can be a useful base, but it is often not enough on its own for a long-haul or expensive trip. It usually applies only if you paid for the trip with the card, often covers only the first weeks abroad, and comes with medical limits, excesses and exclusions set by the bank's contract. Read your card's insurance notice before you rely on it.
 
 Premium credit cards often advertise travel insurance as a perk. It can be a good base — but the cover is defined by the bank's group contract, not by your trip, and the gaps are easy to miss.
 

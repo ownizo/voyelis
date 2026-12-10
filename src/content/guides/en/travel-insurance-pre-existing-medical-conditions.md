@@ -2,11 +2,11 @@
 lang: en
 translationKey: pre-existing
 title: "Travel insurance with pre-existing medical conditions: what is covered and excluded"
-seoTitle: "Travel Insurance for Pre-Existing Conditions: 2027 Guide"
-description: "Holiday and travel insurance with pre-existing medical conditions: how insurers define them, what is excluded, why declaring matters and how to compare."
+seoTitle: "Travel Insurance With Pre-Existing Medical Conditions"
+description: "Travel insurance with pre-existing medical conditions: what insurers ask about, what is excluded, why declaring matters, and real dated prices to compare."
 category: medical
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 readingTime: 7
 order: 40
 ctaLabel: Compare policies that list pre-existing condition cover
@@ -61,9 +61,12 @@ faqs:
     a: "No universal list exists. Each insurer sets its own definition and medical questionnaire, so the questions you are asked are the list that applies to that policy. Chronic illnesses, conditions under investigation, regular medication and recent hospital stays are typical examples."
   - q: "Can I get UK holiday insurance with pre-existing medical conditions?"
     a: "Yes, from specialist and mainstream insurers that screen your conditions. In our comparison, UK residents currently find pre-existing cover on the annual Safe World policy (to age 79); the single-trip policies shown to UK residents do not list it. Declare every condition the questionnaire asks about."
+compare:
+  purpose: leisure
+answer: "you can often buy travel insurance with a pre-existing medical condition, but it depends on the policy: the condition may be excluded by default, covered only if it is stable, or covered after you declare it and accept a surcharge or an exclusion. The single most important rule: declare everything the policy asks about, and check the \"pre-existing conditions\" line before you buy."
+quoteWidget: true
+priceTable: true
 ---
-
-**Short answer:** you can often buy travel insurance with a pre-existing medical condition, but it depends on the policy: the condition may be excluded by default, covered only if it is stable, or covered after you declare it and accept a surcharge or an exclusion. The single most important rule: declare everything the policy asks about, and check the "pre-existing conditions" line before you buy.
 
 ## How insurers define "pre-existing"
 

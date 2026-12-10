@@ -6,7 +6,7 @@ seoTitle: "Seguro de viaje con enfermedades preexistentes"
 description: "Cómo definen las aseguradoras una enfermedad preexistente, qué suele excluirse, por qué declararla y cómo comparar pólizas si tienes una enfermedad crónica."
 category: medical
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 readingTime: 7
 order: 40
 ctaLabel: Comparar pólizas con cobertura de preexistentes
@@ -57,9 +57,12 @@ faqs:
     a: La aseguradora puede rechazar los siniestros relacionados y, si hubo dolo, rescindir el contrato. En el peor caso pagarás tú todos los gastos médicos en el extranjero.
   - q: ¿Puedo asegurarme si mi enfermedad no está estable?
     a: Algunas aseguradoras lo aceptan con sobreprima o exclusión; otras no. Viajar en contra del criterio médico está excluido en casi todas las pólizas.
+compare:
+  purpose: leisure
+answer: "muchas pólizas excluyen por defecto las enfermedades preexistentes, solo las cubren si están estables o las aceptan tras declararlas, a veces con recargo. La regla más importante: declara todo lo que te pregunten y revisa la línea de «enfermedades preexistentes» antes de contratar. Muchas pólizas españolas cubren la **agudización imprevista** de una enfermedad conocida, pero no los tratamientos programados."
+quoteWidget: true
+priceTable: true
 ---
-
-**Respuesta corta:** muchas pólizas excluyen por defecto las enfermedades preexistentes, solo las cubren si están estables o las aceptan tras declararlas, a veces con recargo. La regla más importante: declara todo lo que te pregunten y revisa la línea de «enfermedades preexistentes» antes de contratar. Muchas pólizas españolas cubren la **agudización imprevista** de una enfermedad conocida, pero no los tratamientos programados.
 
 ## Qué entienden las aseguradoras por «preexistente»
 

@@ -6,7 +6,7 @@ seoTitle: "Travel Insurance When Already Abroad: Can You Buy It?"
 description: "Can you buy travel insurance when already abroad? Some insurers sell it, usually with a waiting period and no cover for anything that started earlier."
 category: buying
 pubDate: 2026-11-29
-updatedDate: 2026-12-06
+updatedDate: 2026-12-10
 readingTime: 5
 order: 70
 ctaLabel: Compare policies with your real dates
@@ -23,9 +23,12 @@ faqs:
     a: Enter your real dates. If your departure date is today or in the past, only offers that accept travellers already abroad can be shown, if any are available for your residence and destination.
   - q: "Can you buy travel insurance when you are already abroad?"
     a: "Yes, with some insurers. Expect a waiting period before cover starts, no cover for events that began before you bought the policy, and no cancellation cover for the trip you are already on."
+compare:
+  purpose: leisure
+answer: "yes, sometimes. You can buy travel insurance after leaving home or while already abroad with a number of insurers, but expect a **waiting period** before cover starts and **no cover** for anything that had already happened or started. Cancellation of the trip you are on is not available."
+quoteWidget: true
+priceTable: true
 ---
-
-**Short answer:** yes, sometimes. You can buy travel insurance after leaving home or while already abroad with a number of insurers, but expect a **waiting period** before cover starts and **no cover** for anything that had already happened or started. Cancellation of the trip you are on is not available.
 
 ## What changes when you buy late
 

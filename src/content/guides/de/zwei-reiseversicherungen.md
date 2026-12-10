@@ -2,11 +2,11 @@
 lang: de
 translationKey: two-policies
 title: "Darf man zwei Reiseversicherungen gleichzeitig haben?"
-seoTitle: "Zwei Reiseversicherungen: Erlaubt, aber nur einmal erstattet"
-description: "Zwei Reiseversicherungen gleichzeitig? Erlaubt, aber derselbe Schaden wird nur einmal bezahlt. Wann ein zweiter Vertrag Sinn ergibt und wann nicht."
+seoTitle: "Zwei Reiserücktritts- oder Auslandskrankenversicherungen?"
+description: "Kann man zwei Reiserücktritts- oder Auslandskrankenversicherungen haben? Ja, aber jeder Schaden wird nur einmal bezahlt. Wann sich ein zweiter Vertrag lohnt."
 category: buying
 pubDate: 2026-11-29
-updatedDate: 2026-12-06
+updatedDate: 2026-12-10
 readingTime: 4
 order: 76
 related: [credit-card, annual, cancellation-only-vs-full]

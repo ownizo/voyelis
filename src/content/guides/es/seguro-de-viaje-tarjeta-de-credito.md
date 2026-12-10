@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ctaLabel: "Comparar un seguro de viaje específico"
 related: [annual, cost, what-it-covers, medical-cover, two-policies]
 sources:
@@ -23,6 +23,11 @@ faqs:
     a: Con frecuencia lo están el cónyuge y los hijos del titular, a veces solo cuando viajan con él. Las definiciones cambian de una tarjeta a otra.
   - q: ¿Sirve el seguro de la tarjeta para el visado Schengen?
     a: Rara vez. Los consulados piden un certificado nominativo de al menos 30.000 € válido en todo el espacio Schengen, algo que las tarjetas casi nunca emiten.
+compare:
+  purpose: leisure
+answer: "El seguro de la tarjeta de crédito puede servir de base, pero a menudo no basta para un viaje largo o caro: suele aplicarse solo si pagaste el viaje con la tarjeta, cubre normalmente las primeras semanas en el extranjero (a menudo unos 90 días) y tiene límites médicos, franquicias y exclusiones fijados por la póliza del banco. Lee las condiciones de tu tarjeta antes de confiar en ella."
+quoteWidget: true
+priceTable: true
 ---
 
 Las tarjetas premium presumen de seguro de viaje incluido. Puede ser una buena base, pero la cobertura la define la póliza colectiva del banco, no tu viaje, y los huecos pasan fácilmente desapercibidos.
