@@ -41,3 +41,27 @@ export async function sendGa4SaleConfirmed(event: any): Promise<'sent' | 'skippe
         return 'failed';
     }
 }
+
+/**
+ * Server-side GA4 event "mcp_buy_click": a traveller opened a tracked buy link given by an AI assistant (/go/…).
+ * Same rules as above: only with GA4_API_SECRET, no browser identifier or personal data (random client_id per click).
+ * In GA4: Reports → Engagement → Events → mcp_buy_click (parameter "assistant"; register it as a custom dimension to split by assistant).
+ */
+export async function sendGa4McpClick(p: { client: string; linked: boolean; residence?: string }): Promise<'sent' | 'skipped' | 'failed'> {
+    const secret = env('GA4_API_SECRET');
+    if (!secret) return 'skipped';
+    const id = env('GA4_MEASUREMENT_ID') ?? DEFAULT_MEASUREMENT_ID;
+    const clientId = `${Math.floor(Math.random() * 1e10)}.${Math.floor(Date.now() / 1000)}`;
+    const params: Record<string, string | number> = { assistant: p.client.slice(0, 40), checkout_link: p.linked ? 'hellosafe' : 'fallback', engagement_time_msec: 1, source: 'mcp', medium: 'ai_assistant' };
+    if (p.residence) params.residence_country = p.residence;
+    try {
+        const res = await fetch(`https://www.google-analytics.com/mp/collect?measurement_id=${encodeURIComponent(id)}&api_secret=${encodeURIComponent(secret)}`, {
+            method: 'POST',
+            body: JSON.stringify({ client_id: clientId, events: [{ name: 'mcp_buy_click', params }] }),
+            signal: AbortSignal.timeout(2000)
+        });
+        return res.ok ? 'sent' : 'failed';
+    } catch {
+        return 'failed';
+    }
+}
