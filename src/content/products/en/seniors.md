@@ -62,7 +62,7 @@ picks:
             - Pre-existing conditions listed as covered (conditions apply)
             - Medical expenses up to €500,000, repatriation at actual cost
             - Cancellation up to €12,000 and trip interruption cover
-related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cruise]
+related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cost]
 sources:
   - title: "MoneyHelper — Travel insurance if you have a medical condition"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition
