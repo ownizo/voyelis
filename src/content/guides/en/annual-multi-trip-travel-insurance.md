@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 ctaLabel: "Compare annual multi-trip policies"
 compare:
   purpose: annual
@@ -50,6 +50,8 @@ picks:
       note: "Residents of the US, Australia and most other non-EU countries: the comparison currently shows no annual policy, so compare each trip separately."
 related: [credit-card, cost, how-to-compare, extend-abroad]
 sources:
+  - title: "Voyelis — live HelloSafe quotes collected on 10 December 2026 (UK resident, 1–14 March 2027)"
+    url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
   - title: "GOV.UK — Foreign travel insurance"
@@ -73,7 +75,7 @@ If you travel several times a year, buying a new policy each time quickly adds u
 
 ## When it is worth it
 
-As a rule of thumb, an annual policy becomes interesting from **two or three trips a year**, especially if:
+As a rule of thumb, an annual policy becomes interesting from **two or three trips a year** if you compare it with full-cover single-trip policies, and later if you compare it with the cheapest ones (see the prices below). It suits you especially if:
 
 - you travel for work and leisure;
 - you take frequent short breaks;
@@ -81,6 +83,18 @@ As a rule of thumb, an annual policy becomes interesting from **two or three tri
 - you want to be covered without thinking about it before each departure.
 
 The easiest way to decide is to compare: on Voyelis, select **Annual multi-trip** and look at the price next to the cost of the single-trip policies you would otherwise buy.
+
+## Annual travel insurance price: when it pays off
+
+Real numbers help. Live quotes from our comparison (sold by HelloSafe), **10 December 2026**, UK resident, one traveller, cover starting 1 March 2027:
+
+| | Age 35 | Age 65 |
+| --- | --- | --- |
+| Annual policy (Mutuaide Safe World, quoted for Spain, trips up to 90 days each, pre-existing conditions listed as covered) | £240.21 a year | £338.26 a year |
+| Cheapest single trip, 14 days in Spain | £28.92 | £39.22 |
+| Cheapest single trip, 14 days in the USA | £41.17 | £84.32 |
+
+With these prices, the annual policy costs about the same as **eight two-week trips to Spain** at 35, or nine at 65. Against the cheapest single-trip policies, it pays off for frequent travellers rather than for two or three holidays a year. It wins more easily if you value the cover: Safe World lists pre-existing conditions as covered, which the cheapest single-trip policy does not. Quote for your own trips before deciding. Data: [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
 
 ## What to check
 
