@@ -32,3 +32,12 @@ The reference figures for sales and commission are the HelloSafe sale webhooks (
 - **GTM container:** create GA4 event tags for the events above (triggers on the custom event names).
 - **Google Search Console:** verify the `voyelis.com` property and submit `https://voyelis.com/sitemap-index.xml`.
 - **HelloSafe:** confirm the sale webhook is configured to `https://voyelis.com/api/webhooks/hellosafe` with the shared secret.
+
+## Tráfego de bots e sondas (10 dez 2026)
+
+Nos logs do Netlify (7 dias, 3–10 dez 2026) havia ~30 pedidos por caminho a `/wp-login.php`, `//xmlrpc.php` e `/*/wp-includes/wlwmanifest.xml` — scanners, não pessoas. Desde este PR:
+
+- `public/_redirects` responde a esses caminhos com a página 404 estática (sem correr a função SSR);
+- `src/middleware.ts` devolve 404 imediato para qualquer caminho de sonda que ainda chegue à função.
+
+Ao ler o tráfego no Netlify Observability, filtrar `UserAgentCategory = browser` e `ContentType = text/html`, e ignorar as categorias `crawler`, `ai-agent`, `tooling` e os caminhos de sonda. O GA4 já exclui bots conhecidos; o contador do MCP (`/api/mcp-usage`) já exclui os nossos testes (`selftest`).
