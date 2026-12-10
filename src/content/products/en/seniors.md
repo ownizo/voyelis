@@ -6,7 +6,7 @@ title: "Travel insurance for seniors over 65 and over 70: what to check"
 seoTitle: "Travel Insurance Over 65 & 70: Senior Policies Compared"
 description: "Travel and holiday insurance for over 65s and over 70s: age limits, pre-existing conditions and cancellation. See which policies accept your age and compare quotes."
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 order: 2
 ctaLabel: Check which policies accept your age
 compare:
@@ -81,9 +81,9 @@ faqs:
     a: "Yes, but fewer policies accept you. In our comparison, residents of the EU, EEA or Switzerland can still choose Go Protect (to 99) or AIG SafeTrip Tourism (to 98); UK residents can choose World Travel up to 84. Enter each traveller's exact age to see what is available."
   - q: "Is holiday insurance for over 65s different from travel insurance?"
     a: "No. 'Holiday insurance' is the usual UK name for travel insurance. The same checks apply: age limit, medical questions, medical limit, repatriation and cancellation."
+answer: "Yes, you can get travel insurance over 65 and over 70, but age limits, medical questions and prices vary by insurer and by product; annual and long-stay policies often have stricter age limits than single-trip cover. Choose high medical limits and repatriation at actual cost, declare your conditions exactly as asked, and compare only the offers available for each traveller’s exact age, as the comparison below does."
+quoteWidget: true
 ---
-
-**Short answer:** yes, you can get travel insurance over 65 and over 70, but age limits, medical questions and prices vary by insurer and by product. Annual multi-trip policies and long trips often have stricter age limits than single-trip policies. Choose high medical limits and repatriation at actual cost, declare your conditions exactly as asked, check that cancellation pays if you or a close relative fall ill, and compare only the offers available for each traveller's exact age.
 
 ## Over 65 and over 70: what changes
 

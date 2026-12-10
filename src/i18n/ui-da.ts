@@ -5,7 +5,7 @@ export const da: UI = {
     meta: {
         homeTitle: 'Voyelis — Sammenlign rejseforsikringer, dækning først',
         homeDescription:
-            'Sammenlign rejseforsikringer fra flere selskaber: sygdom, hjemtransport, afbestilling og alarmcentral døgnet rundt. Gratis, uden personoplysninger. Sælges af HelloSafe.',
+            'Sammenlign rejseforsikringer fra flere selskaber i realtid: sygdom, hjemtransport, afbestilling og alarmcentral 24/7. Gratis, uden personoplysninger.',
         skip: 'Gå til indholdet'
     },
     brand: {

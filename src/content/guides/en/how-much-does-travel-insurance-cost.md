@@ -2,13 +2,14 @@
 lang: en
 translationKey: cost
 title: 'How much does travel insurance cost? What drives the price'
-description: "Destination, trip length, age, cancellation amount and cover level: what sets the price of travel insurance and how to pay less without losing protection."
+description: "Real quotes (10 Dec 2026): two weeks in Spain from £28.92, the USA from £41.17 with €300,000+ medical cover. What drives the price, and compare yours."
+seoTitle: "How Much Is Travel Insurance? Real Prices for 2 Weeks"
 category: essentials
 pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 8
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ctaLabel: "See prices for your trip"
 related: [cheapest-vs-best, how-to-compare, annual, worth-it]
 sources:
@@ -23,6 +24,11 @@ faqs:
     a: Its price is mostly linked to the trip cost you insure. For an expensive trip it is a significant part of the premium — and of the protection.
   - q: Is the cheapest travel insurance a good idea?
     a: Only if its medical limit, repatriation cover and exclusions suit your trip. Compare cover first, price second.
+compare:
+  purpose: leisure
+answer: "For a UK resident aged 35, two weeks of single-trip cover with at least €300,000 of medical expenses started at **£28.92 for Spain or Thailand** and **£41.17 for the USA** in our comparison on 10 December 2026; the median offer was £48 to £82. The price rises mainly with the destination, your age, the length of the trip and cancellation cover."
+quoteWidget: true
+priceTable: true
 ---
 
 There is no single price for travel insurance: the same week in Spain or in California can cost very different amounts. Here are the factors that move the price — and how to keep it under control without weakening your protection.

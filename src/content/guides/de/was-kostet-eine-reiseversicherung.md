@@ -2,13 +2,14 @@
 lang: de
 translationKey: cost
 title: 'Was kostet eine Reiseversicherung? Die Preisfaktoren'
-description: "Reiseziel, Dauer, Alter, Reisepreis und Leistungen: was den Preis einer Reiseversicherung bestimmt und wie Sie sparen, ohne Schutz zu verlieren."
+description: "Echte Angebote vom 10.12.2026: zwei Wochen Spanien ab 33,34 €, USA ab 44,30 € mit mind. 300.000 € Krankenschutz. Preisfaktoren und Ihr Preis im Vergleich."
+seoTitle: "Was kostet eine Reiseversicherung? Echte Preise im Vergleich"
 category: essentials
 pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 8
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ctaLabel: "Preise für Ihre Reise ansehen"
 related: [cheapest-vs-best, how-to-compare, annual, worth-it]
 sources:
@@ -23,6 +24,11 @@ faqs:
     a: Sein Preis hängt vor allem vom versicherten Reisepreis ab. Bei einer teuren Reise macht er einen großen Teil der Prämie aus – und des Schutzes.
   - q: Ist die billigste Reiseversicherung eine gute Idee?
     a: Nur wenn Krankenkosten-Summe, Rücktransport und Ausschlüsse zu Ihrer Reise passen. Erst Leistungen vergleichen, dann den Preis.
+compare:
+  purpose: leisure
+answer: "Für eine Person (35 Jahre) mit Wohnsitz in Deutschland kostete eine Reiseversicherung für zwei Wochen mit mindestens 300.000 € Krankenschutz in unserem Vergleich am 10. Dezember 2026 **ab 33,34 € (Spanien, Thailand)** und **ab 44,30 € (USA)**; das mittlere Angebot lag bei 61 bis 97 €. Den Preis bestimmen vor allem Reiseziel, Alter, Reisedauer und ein eventueller Reiserücktrittsschutz."
+quoteWidget: true
+priceTable: true
 ---
 
 Es gibt keinen Einheitspreis: Dieselbe Woche in Spanien oder in Kalifornien kann sehr unterschiedlich kosten. Das sind die Faktoren, die den Preis bewegen – und so behalten Sie ihn im Griff, ohne beim Schutz zu sparen.
