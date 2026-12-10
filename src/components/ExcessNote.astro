@@ -1,0 +1,17 @@
+---
+// Reminder to check the excess (deductible / franchise) in each offer before buying.
+import type { Locale } from '../i18n/routes';
+import { PLAYBOOK } from '../i18n/playbook';
+
+interface Props {
+    locale: Locale;
+    class?: string;
+}
+const { locale, class: cls = '' } = Astro.props;
+const p = PLAYBOOK[locale];
+---
+
+<aside class={`rounded-2xl border border-coral/30 bg-coral/5 p-5 text-[15px] leading-relaxed ${cls}`} data-excess-note>
+    <p class="font-bold text-ink">{p.excessTitle}</p>
+    <p class="mt-1 text-ink-soft">{p.excessText}</p>
+</aside>

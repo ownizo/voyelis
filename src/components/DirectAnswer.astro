@@ -1,0 +1,20 @@
+---
+// "Short answer" box at the top of a guide or commercial page (frontmatter `answer`).
+// Kept short and factual: it is what a visitor from Google reads first, right above the comparator.
+import type { Locale } from '../i18n/routes';
+import { PLAYBOOK } from '../i18n/playbook';
+import { inlineMd } from '../lib/inline-md';
+
+interface Props {
+    text: string;
+    locale: Locale;
+}
+const { text, locale } = Astro.props;
+---
+
+<section class="container-vy pb-8" aria-label={PLAYBOOK[locale].answer}>
+    <div class="max-w-3xl rounded-3xl border border-lagoon/25 bg-lagoon/5 p-5 sm:p-7">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-lagoon-deep">{PLAYBOOK[locale].answer}</p>
+        <p class="mt-2 text-[1.05rem] leading-relaxed text-ink sm:text-lg" data-direct-answer set:html={inlineMd(text)} />
+    </div>
+</section>

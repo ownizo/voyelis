@@ -1,0 +1,21 @@
+---
+// HelloSafe comparator embedded in a guide, right below the direct answer (frontmatter `quoteWidget: true`),
+// so a visitor can see prices without leaving the page. Same component and events as the compare page.
+import QuoteForm from './QuoteForm.astro';
+import type { Locale } from '../i18n/routes';
+import { PLAYBOOK } from '../i18n/playbook';
+
+interface Props {
+    locale: Locale;
+    defaults?: { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean };
+}
+const { locale, defaults = {} } = Astro.props;
+const p = PLAYBOOK[locale];
+---
+
+<section id="compare-form" class="container-vy max-w-4xl scroll-mt-24 pb-12" aria-labelledby="compare-title">
+    <p class="text-xs font-bold uppercase tracking-[0.18em] text-lagoon-deep">{p.widgetEyebrow}</p>
+    <h2 id="compare-title" class="mt-2 text-2xl sm:text-3xl">{p.widgetTitle}</h2>
+    <p class="mt-2 max-w-2xl text-ink-soft">{p.widgetIntro}</p>
+    <div class="mt-6"><QuoteForm locale={locale} defaults={defaults} /></div>
+</section>
