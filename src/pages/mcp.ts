@@ -37,11 +37,15 @@ export const POST: APIRoute = async ({ request }) => {
 /** No server-initiated SSE stream; a plain GET returns a short description for humans and crawlers. */
 export const GET: APIRoute = ({ request }) => {
     if ((request.headers.get('accept') ?? '').includes('text/event-stream')) return new Response('SSE stream not supported; use POST.', { status: 405, headers: { ...CORS, Allow: 'POST, OPTIONS' } });
+    // People opening https://voyelis.com/mcp in a browser get the setup guide (Claude, ChatGPT, Cursor, VS Code…).
+    if ((request.headers.get('accept') ?? '').includes('text/html')) return new Response(null, { status: 302, headers: { ...CORS, Location: '/ai-assistants', 'Cache-Control': 'public, max-age=300', Vary: 'Accept', 'Netlify-Vary': 'header=Accept' } });
     return new Response(
         JSON.stringify(
             {
                 ...SERVER_INFO,
-                description: 'Model Context Protocol server: compare travel insurance from several insurers and get a HelloSafe purchase link.',
+                description: 'Model Context Protocol server: live travel insurance quotes from several insurers, side-by-side comparison and a buy link for every offer.',
+                documentation: 'https://voyelis.com/ai-assistants',
+                serverCard: 'https://voyelis.com/mcp/server-card',
                 transport: 'streamable-http',
                 endpoint: 'https://voyelis.com/mcp',
                 authentication: 'none',
@@ -51,6 +55,6 @@ export const GET: APIRoute = ({ request }) => {
             null,
             2
         ),
-        { headers: { ...CORS, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=300' } }
+        { headers: { ...CORS, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=300', Vary: 'Accept', 'Netlify-Vary': 'header=Accept' } }
     );
 };
