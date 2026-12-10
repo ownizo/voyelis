@@ -4,6 +4,7 @@ translationKey: buy-abroad
 title: "¿Se puede contratar un seguro de viaje después de salir o estando ya en el extranjero?"
 seoTitle: "Contratar seguro de viaje estando de viaje"
 description: "Algunas aseguradoras aceptan a viajeros que ya están fuera, normalmente con periodo de carencia y sin cubrir lo que empezó antes. Cómo funciona y qué esperar."
+updatedDate: 2026-12-10
 category: buying
 pubDate: 2026-11-29
 readingTime: 5
@@ -20,9 +21,12 @@ faqs:
     a: Para evitar que alguien contrate solo cuando ya sabe que lo necesita. Según la póliza, los accidentes pueden cubrirse antes que las enfermedades.
   - q: ¿Muestra Voyelis ofertas para quien ya está de viaje?
     a: Indica tus fechas reales. Si la salida es hoy o ya pasó, solo pueden aparecer ofertas que acepten a viajeros en el extranjero, si existen para tu residencia y destino.
+compare:
+  purpose: leisure
+answer: "sí, a veces. Algunas aseguradoras aceptan a viajeros que ya están fuera, con un **periodo de carencia** antes de empezar la cobertura y **sin cubrir** lo que ya había ocurrido o empezado. La cancelación del viaje en curso no es posible."
+quoteWidget: true
+priceTable: true
 ---
-
-**Respuesta corta:** sí, a veces. Algunas aseguradoras aceptan a viajeros que ya están fuera, con un **periodo de carencia** antes de empezar la cobertura y **sin cubrir** lo que ya había ocurrido o empezado. La cancelación del viaje en curso no es posible.
 
 ## Qué cambia al contratar tarde
 

@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ctaLabel: "Comparer une assurance voyage dédiée"
 related: [annual, cost, what-it-covers, medical-cover, two-policies]
 sources:
@@ -23,6 +23,11 @@ faqs:
     a: Souvent, le conjoint et les enfants du titulaire sont couverts, parfois uniquement lorsqu’ils voyagent avec lui. Les définitions varient d’une carte à l’autre.
   - q: L’assurance de la carte bancaire suffit-elle pour un visa Schengen ?
     a: Rarement. Les consulats demandent une attestation nominative d’au moins 30 000 € valable dans tout l’espace Schengen, ce que les cartes fournissent rarement.
+compare:
+  purpose: leisure
+answer: "L’assurance de la carte bancaire peut servir de base, mais elle ne suffit souvent pas pour un long-courrier ou un voyage cher : elle ne joue en général que si le voyage a été payé avec la carte, couvre souvent seulement les premières semaines à l’étranger (couramment autour de 90 jours) et comporte des plafonds, franchises et exclusions fixés par le contrat de la banque. Lisez la notice de votre carte avant de compter dessus."
+quoteWidget: true
+priceTable: true
 ---
 
 Les cartes haut de gamme — Visa Premier, Gold Mastercard, Visa Infinite, World Elite… — mettent en avant leurs garanties voyage. C’est une bonne base, mais la couverture est définie par le contrat de groupe de la banque, pas par votre voyage, et les lacunes passent facilement inaperçues.

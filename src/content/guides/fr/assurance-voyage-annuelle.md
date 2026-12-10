@@ -3,12 +3,13 @@ lang: fr
 translationKey: annual
 title: 'Assurance voyage annuelle multivoyages : est-ce rentable ?'
 description: "Assurance voyage annuelle : durée maximale par voyage, zone couverte, à partir de quand elle coûte moins cher que des contrats ponctuels."
+seoTitle: "Assurance voyage annuelle multivoyages : rentable ou non ?"
 category: trip-types
 pubDate: 2026-11-27
 readingTime: 5
 featured: false
 order: 5
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 ctaLabel: "Comparer les assurances voyage annuelles"
 compare:
   purpose: annual
