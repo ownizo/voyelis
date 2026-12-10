@@ -2,8 +2,9 @@
 lang: da
 translationKey: usa
 title: "Rejseforsikring USA: verdens dyreste sundhedsvæsen"
-seoTitle: "Rejseforsikring til USA: hvor meget sygedækning?"
-description: "Rejse til USA: sundhed er ekstremt dyrt, og hospitaler kræver betalingsgaranti. Tjek summen i din rejseforsikring og vælg høje summer og direkte betaling."
+seoTitle: "Rejseforsikring USA: pris og sygedækning"
+description: "Rejseforsikring til USA: fra 344,37 kr. for to uger med mindst 300.000 € i sygedækning (10.12.2026). Summer, sundhedskort og sammenligning."
+updatedDate: 2026-12-10
 category: destinations
 pubDate: 2026-12-07
 readingTime: 4
@@ -44,9 +45,10 @@ faqs:
     a: "Nej. Det blå EU-kort gælder kun i Europa. Du skal have en privat rejseforsikring."
   - q: "Skal jeg have ESTA?"
     a: "Til en turistrejse uden visum ansøger du om ESTA. Det er uafhængigt af forsikringen."
+answer: "I USA er hospitalsudgifterne de højeste i verden, og hospitalerne kræver ofte en betalingsgaranti. Hverken det gule eller det blå sundhedskort dækker. Vælg en rejseforsikring med høje summer for sygdom, hjemtransport og direkte betaling. I vores sammenligning den 10. december 2026 kostede en forsikring med mindst 300.000 € i sygedækning **fra 344,37 kr. for to uger** (rejsende på 35 år, bosat i Danmark)."
+quoteWidget: true
+priceTable: true
 ---
-
-**Kort svar:** i USA er hospitalsudgifterne de højeste i verden, og hospitalerne kræver ofte en betalingsgaranti. Hverken det gule eller det blå kort dækker. Vælg en rejseforsikring med høje summer for sygdom, hjemtransport og direkte betaling.
 
 ## Det skal du tjekke
 
