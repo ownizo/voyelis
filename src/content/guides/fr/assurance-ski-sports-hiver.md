@@ -4,6 +4,7 @@ translationKey: ski
 title: "Assurance ski et sports d'hiver 2027 : secours sur piste, hélicoptère et hors-piste"
 seoTitle: "Assurance ski 2027 : secours, hors-piste, matériel"
 description: "Ce que doit couvrir une assurance voyage au ski en 2027 : frais médicaux, secours sur piste et en hélicoptère, rapatriement, responsabilité civile, forfait, hors-piste et franchises."
+updatedDate: 2026-12-10
 category: trip-types
 pubDate: 2026-12-08
 readingTime: 6
@@ -61,9 +62,9 @@ faqs:
     a: "Ils peuvent l'être : l'article L2331-4 du CGCT permet aux communes de demander le remboursement des frais de secours engagés après une activité sportive ou de loisirs. Beaucoup de stations proposent une assurance à la journée avec le forfait."
   - q: Y a-t-il une franchise en cas d'accident de ski ?
     a: "Souvent oui. De nombreux contrats appliquent une franchise sur les frais médicaux, les bagages ou le matériel. Son montant dépend du contrat et de chaque garantie : lisez-le dans l'offre avant de souscrire."
+answer: "au ski, le risque d'accident est plus élevé qu'en vacances balnéaires, et ce qui coûte cher est souvent le secours, pas les soins. Choisissez un contrat qui cite le ski comme couvert, avec des frais médicaux élevés, un plafond **recherche et secours** distinct, le rapatriement et la responsabilité civile. Vérifiez les règles du hors-piste et la **franchise** de chaque garantie."
+quoteWidget: true
 ---
-
-**En bref :** au ski, le risque d'accident est plus élevé qu'en vacances balnéaires, et ce qui coûte cher est souvent le secours, pas les soins. Choisissez un contrat qui cite le ski comme couvert, avec des frais médicaux élevés, un plafond **recherche et secours** distinct, le rapatriement et la responsabilité civile. Vérifiez les règles du hors-piste et la **franchise** de chaque garantie.
 
 ## Ce qui compte sur les pistes
 

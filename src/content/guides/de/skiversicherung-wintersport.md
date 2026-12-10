@@ -4,6 +4,7 @@ translationKey: ski
 title: "Reiseversicherung für den Skiurlaub 2027: Pistenrettung, Hubschrauber und Off-Piste"
 seoTitle: "Skiversicherung 2027: Bergung, Off-Piste, Ausrüstung"
 description: "Was eine Reiseversicherung im Skiurlaub 2027 leisten muss: Krankheitskosten, Pisten- und Hubschrauberbergung, Rücktransport, Haftpflicht, Skipass, Off-Piste und Selbstbeteiligung."
+updatedDate: 2026-12-10
 category: trip-types
 pubDate: 2026-12-08
 readingTime: 6
@@ -61,9 +62,9 @@ faqs:
     a: "Ja. Nach dem italienischen Gesetzesdekret 40/2021 brauchen Skifahrer auf alpinen Pisten eine Haftpflichtversicherung; die Skigebiete müssen beim Kauf des Skipasses eine anbieten. Eine Reiseversicherung mit Privathaftpflicht kann reichen, wenn sie Skifahren einschließt."
   - q: Zahle ich bei einem Skiunfall eine Selbstbeteiligung?
     a: "Oft ja. Viele Tarife sehen bei Krankheitskosten, Gepäck oder Ausrüstung eine Selbstbeteiligung vor. Die Höhe hängt vom Tarif und von der Leistung ab – lesen Sie sie vor dem Abschluss im Angebot."
+answer: "Im Skiurlaub ist das Unfallrisiko höher als am Strand, und teuer ist oft die Bergung, nicht die Behandlung. Wählen Sie einen Tarif, der Skifahren ausdrücklich einschließt, mit hohen Krankheitskosten, einer eigenen Summe für **Such- und Bergungskosten**, Rücktransport und Privathaftpflicht. Prüfen Sie die Regeln für Off-Piste und die **Selbstbeteiligung** je Leistung."
+quoteWidget: true
 ---
-
-**Kurz gesagt:** Im Skiurlaub ist das Unfallrisiko höher als am Strand, und teuer ist oft die Bergung, nicht die Behandlung. Wählen Sie einen Tarif, der Skifahren ausdrücklich einschließt, mit hohen Krankheitskosten, einer eigenen Summe für **Such- und Bergungskosten**, Rücktransport und Privathaftpflicht. Prüfen Sie die Regeln für Off-Piste und die **Selbstbeteiligung** je Leistung.
 
 ## Worauf es auf der Piste ankommt
 
