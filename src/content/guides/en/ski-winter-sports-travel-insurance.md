@@ -4,6 +4,7 @@ translationKey: ski
 title: "Ski and winter sports travel insurance 2027: piste rescue, helicopter and off-piste"
 seoTitle: "Ski travel insurance 2027: rescue, off-piste, kit"
 description: "What ski travel insurance must cover in winter 2027: medical costs, piste and helicopter rescue, repatriation, liability, ski pass and kit, off-piste rules and excesses."
+updatedDate: 2026-12-10
 category: trip-types
 pubDate: 2026-12-08
 readingTime: 6
@@ -61,9 +62,9 @@ faqs:
     a: "Yes. Under Italian Legislative Decree 40/2021, skiers on alpine pistes must have third-party liability insurance, and resorts must offer one when you buy your ski pass. A travel policy with personal liability may meet this, but check that it covers skiing."
   - q: Do I pay an excess on a ski claim?
     a: "Often yes. Many policies apply an excess (deductible) to medical, baggage or equipment claims. The amount depends on the policy and on each guarantee, so read it in the offer before buying."
+answer: "a ski week carries a higher accident risk than a beach holiday, and the expensive part is often the rescue, not the treatment. Choose a policy that names skiing as covered, with high medical limits, a separate **search and rescue** limit, repatriation and personal liability. Check the off-piste rules and the **excess** on each guarantee."
+quoteWidget: true
 ---
-
-**Short answer:** a ski week carries a higher accident risk than a beach holiday, and the expensive part is often the rescue, not the treatment. Choose a policy that names skiing as covered, with high medical limits, a separate **search and rescue** limit, repatriation and personal liability. Check the off-piste rules and the **excess** on each guarantee.
 
 ## What matters on the slopes
 

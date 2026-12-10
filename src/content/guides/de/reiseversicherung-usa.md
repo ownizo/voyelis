@@ -12,7 +12,7 @@ updatedDate: 2026-11-29
 ctaLabel: "Reiseversicherung für die USA vergleichen"
 compare:
   destinations: [US]
-related: [medical-cover, cost, evacuation-repatriation, accident-hospital, rental-car]
+related: [esta, medical-cover, cost, evacuation-repatriation, accident-hospital, rental-car]
 sources:
   - title: "Auswärtiges Amt — Reise- und Sicherheitshinweise (Länderauswahl)"
     url: https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-und-sicherheitshinweise

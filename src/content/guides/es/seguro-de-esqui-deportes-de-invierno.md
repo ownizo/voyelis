@@ -4,6 +4,7 @@ translationKey: ski
 title: "Seguro de esquí y deportes de invierno 2027: rescate en pista, helicóptero y fuera de pista"
 seoTitle: "Seguro de esquí 2027: rescate, fuera de pista, equipo"
 description: "Qué debe cubrir un seguro de viaje para esquiar en 2027: gastos médicos, rescate en pista y en helicóptero, repatriación, responsabilidad civil, forfait, fuera de pista y franquicias."
+updatedDate: 2026-12-10
 category: trip-types
 pubDate: 2026-12-08
 readingTime: 6
@@ -61,9 +62,9 @@ faqs:
     a: "Sí. Según el decreto legislativo italiano 40/2021, quien esquía en pistas de esquí alpino debe tener un seguro de responsabilidad civil, y la estación debe ofrecer uno al comprar el forfait. Un seguro de viaje con responsabilidad civil puede servir si cubre el esquí."
   - q: ¿Pagaré una franquicia si tengo un accidente esquiando?
     a: "A menudo sí. Muchas pólizas aplican una franquicia a los gastos médicos, al equipaje o al material. El importe depende de la póliza y de cada garantía: consúltalo en la oferta antes de contratar."
+answer: "en la nieve el riesgo de accidente es mayor que en la playa, y lo caro suele ser el rescate, no el tratamiento. Elige una póliza que cite el esquí como cubierto, con gastos médicos altos, un límite propio de **búsqueda y rescate**, repatriación y responsabilidad civil. Revisa las reglas del fuera de pista y la **franquicia** de cada garantía."
+quoteWidget: true
 ---
-
-**Respuesta corta:** en la nieve el riesgo de accidente es mayor que en la playa, y lo caro suele ser el rescate, no el tratamiento. Elige una póliza que cite el esquí como cubierto, con gastos médicos altos, un límite propio de **búsqueda y rescate**, repatriación y responsabilidad civil. Revisa las reglas del fuera de pista y la **franquicia** de cada garantía.
 
 ## Lo que cuenta en pista
 
