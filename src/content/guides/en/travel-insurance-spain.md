@@ -55,4 +55,4 @@ The consulate checks that your policy covers at least **€30,000** in medical e
 
 Carry the EHIC or GHIC if you have one, but do not rely on it: in tourist areas private care is the norm. Choose good medical and repatriation limits, add the activities you plan and buy cancellation cover when you book.
 
-Travelling with a medical condition or over 65? See [pre-existing medical conditions](key:pre-existing) and [senior travel insurance](product:senior).
+Travelling with a medical condition or over 65? See [travel insurance with pre-existing medical conditions](key:pre-existing) and [travel insurance for over 65s](product:senior).
