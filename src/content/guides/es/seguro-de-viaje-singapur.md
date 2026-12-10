@@ -6,12 +6,13 @@ seoTitle: "Seguro de viaje a Singapur: lo que debes saber"
 description: "Singapur tiene algunos de los hospitales mejores y más caros de Asia. Por qué importan los límites altos, las reglas sobre medicamentos y la cobertura en escalas."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 5
 order: 33
 ctaLabel: Comparar seguros de viaje para Singapur
 compare:
   destinations: [SG]
-related: [medical-cover, missed-flight, indonesia]
+related: [southeast-asia, medical-cover, missed-flight, indonesia]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Singapur"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Singapur
