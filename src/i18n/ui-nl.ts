@@ -5,7 +5,7 @@ export const nl: UI = {
     meta: {
         homeTitle: 'Voyelis — Reisverzekeringen vergelijken, dekking eerst',
         homeDescription:
-            'Vergelijk reisverzekeringen van meerdere verzekeraars: medische kosten, repatriëring, annulering en 24/7 hulp. Gratis, zonder persoonsgegevens. Verkocht door HelloSafe.',
+            'Vergelijk reisverzekeringen van meerdere verzekeraars in realtime: medische kosten, repatriëring, annulering en 24/7 hulp. Gratis, zonder persoonsgegevens.',
         skip: 'Naar de inhoud'
     },
     brand: {

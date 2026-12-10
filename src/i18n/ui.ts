@@ -10,7 +10,7 @@ const en = {
     meta: {
         homeTitle: 'Voyelis — Compare travel insurance, protection first',
         homeDescription:
-            'Compare travel insurance from several insurers: medical cover, repatriation, cancellation and 24/7 assistance. Free, no personal details. Sold by HelloSafe.',
+            'Compare travel insurance from several insurers in real time: medical cover, repatriation, cancellation and 24/7 assistance. Free, no personal details.',
         skip: 'Skip to content'
     },
     brand: {
