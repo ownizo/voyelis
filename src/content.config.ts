@@ -67,6 +67,12 @@ const guides = defineCollection({
         ctaLabel: z.string().optional(),
         compare,
         picks,
+        /** Short direct answer shown in a box at the top of the page (playbook for pages near page 1). **bold** allowed. */
+        answer: z.string().max(600).optional(),
+        /** Embed the HelloSafe comparator right below the direct answer (guides) or move it there (commercial pages). */
+        quoteWidget: z.boolean().default(false),
+        /** Show the dated table of indicative prices from real quotes (src/data/price-reference.ts). */
+        priceTable: z.boolean().default(false),
         /** translationKeys of guides to suggest first under "Keep reading". */
         related: z.array(z.string()).default([]),
         sources,
@@ -92,6 +98,12 @@ const products = defineCollection({
         ctaLabel: z.string().optional(),
         compare,
         picks,
+        /** Short direct answer shown in a box at the top of the page (playbook for pages near page 1). **bold** allowed. */
+        answer: z.string().max(600).optional(),
+        /** Embed the HelloSafe comparator right below the direct answer (guides) or move it there (commercial pages). */
+        quoteWidget: z.boolean().default(false),
+        /** Show the dated table of indicative prices from real quotes (src/data/price-reference.ts). */
+        priceTable: z.boolean().default(false),
         related: z.array(z.string()).default([]),
         sources,
         faqs

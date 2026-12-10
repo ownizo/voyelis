@@ -140,15 +140,17 @@ export function rehypeContextualCta() {
         if (!lang) return;
         const fm = file.data.astro?.frontmatter ?? {};
         const T = CTA_TEXT[lang];
-        // On commercial pages the comparator is on the page itself.
-        const href = isProduct ? '#compare-form' : compareHref(lang, fm.compare);
+        // On commercial pages, and on guides that embed it (`quoteWidget`), the comparator is on the page itself.
+        const embedded = isProduct || fm.quoteWidget === true;
+        const href = embedded ? '#compare-form' : compareHref(lang, fm.compare);
         const label = fm.ctaLabel ?? T.label;
         const kids = tree.children ?? [];
 
         const firstP = kids.findIndex((n) => n.type === 'element' && n.tagName === 'p');
         const h2s = kids.map((n, i) => (n.type === 'element' && n.tagName === 'h2' ? i : -1)).filter((i) => i >= 0);
         const inserts: [number, Node][] = [];
-        if (firstP >= 0) inserts.push([firstP + 1, ctaBox('intro', T.eyebrow, T.note, label, href)]);
+        // With the comparator right above the article (`quoteWidget`), the intro box would only repeat it.
+        if (firstP >= 0 && fm.quoteWidget !== true) inserts.push([firstP + 1, ctaBox('intro', T.eyebrow, T.note, label, href)]);
         if (h2s.length >= 3) inserts.push([h2s[Math.floor(h2s.length / 2)], ctaBox('mid', label, T.midNote, T.mid, href)]);
         if (isGuide) inserts.push([kids.length, ctaBox('end', T.end, T.endNote, T.start, href)]);
         for (const [i, node] of inserts.sort((a, b) => b[0] - a[0])) kids.splice(i, 0, node);

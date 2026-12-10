@@ -5,6 +5,10 @@ import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import PageImage from '../components/PageImage.astro';
 import ProductPicks from '../components/ProductPicks.astro';
+import DirectAnswer from '../components/DirectAnswer.astro';
+import GuideQuote from '../components/GuideQuote.astro';
+import PriceReference from '../components/PriceReference.astro';
+import ExcessNote from '../components/ExcessNote.astro';
 import { t } from '../i18n/ui';
 import { LOCALE_META, guidePath, pagePath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug } from '../lib/content';
@@ -31,6 +35,8 @@ const picked = post.data.related.map((k) => all.find((p) => p.data.translationKe
 const related = [...picked, ...all.filter((p) => !picked.includes(p) && p.data.category === post.data.category), ...all.filter((p) => !picked.includes(p) && p.data.category !== post.data.category)].slice(0, 3);
 const a = ui.article;
 const image = imageFor('guide', post.data.translationKey);
+// Guides that embed the comparator send every call to action to it instead of the compare page.
+const ctaHref = post.data.quoteWidget ? '#compare-form' : compareHref(locale, post.data.compare);
 
 const dateFmt = new Intl.DateTimeFormat(LOCALE_META[locale].intl, { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
@@ -74,12 +80,17 @@ const crumbs = breadcrumbLd([
             </div>
         </header>
 
-        {post.data.picks && <ProductPicks picks={post.data.picks} locale={locale} href={compareHref(locale, post.data.compare)} />}
+        {post.data.answer && <DirectAnswer text={post.data.answer} locale={locale} />}
+        {post.data.quoteWidget && <GuideQuote locale={locale} defaults={post.data.compare ?? {}} />}
+
+        {post.data.picks && <ProductPicks picks={post.data.picks} locale={locale} href={ctaHref} />}
 
         <div class="container-vy grid gap-14 lg:grid-cols-[1fr_270px]">
-            <div class="max-w-[720px]">
+            <div class="min-w-0 max-w-[720px]">
                 {image && <PageImage image={image} locale={locale} class="mb-10" />}
                 <div class="prose-vy"><Content /></div>
+                {post.data.priceTable && <PriceReference locale={locale} />}
+                {(post.data.quoteWidget || post.data.priceTable) && <ExcessNote locale={locale} class="mt-8" />}
                 {
                     post.data.faqs.length > 0 && (
                         <section class="mt-16" aria-labelledby="faq">
@@ -147,7 +158,7 @@ const crumbs = breadcrumbLd([
                     <div class="rounded-3xl bg-ink p-6 text-paper">
                         <p class="font-bold">{ui.cta.asideTitle}</p>
                         <p class="mt-2 text-sm text-paper/70">{ui.cta.asideText}</p>
-                        <a href={compareHref(locale, post.data.compare)} data-cta="aside" class="btn-cta mt-5 w-full">{ui.cta.button}</a>
+                        <a href={ctaHref} data-cta="aside" class="btn-cta mt-5 w-full">{ui.cta.button}</a>
                     </div>
                 </div>
             </aside>
