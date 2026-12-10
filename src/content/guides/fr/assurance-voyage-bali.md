@@ -6,12 +6,13 @@ seoTitle: "Assurance voyage Bali : ce qu’il faut vérifier"
 description: "Pas d’assurance obligatoire pour Bali, mais les cas graves sont souvent évacués hors de l’île. Règles du scooter, surf, mont Batur et taxe touristique expliqués."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 22
 ctaLabel: Comparer les assurances voyage pour Bali
 compare:
   destinations: [ID]
-related: [indonesia, rental-car, evacuation-repatriation]
+related: [southeast-asia, indonesia, rental-car, evacuation-repatriation]
 sources:
   - title: "Love Bali — portail officiel de la taxe touristique"
     url: https://lovebali.baliprov.go.id/
@@ -56,3 +57,5 @@ Gastro-entérites, coupures de corail infectées, morsures de chien ou de singe 
 Pour Bali, le bon contrat est celui qui paie une évacuation et n’exclut pas ce que vous ferez vraiment. Comparez d’abord les garanties, ensuite le prix.
 
 Vous voyagez avec une maladie ou après 65 ans ? Voir [maladies préexistantes](key:pre-existing) et [assurance voyage senior](product:senior).
+
+Vous partez en Asie du Sud-Est ? Consultez nos guides [assurance voyage Asie du Sud-Est](key:southeast-asia), [Thaïlande](key:thailand), [Vietnam](key:vietnam), [Cambodge](key:cambodia) et [Philippines](key:philippines), avec prix datés et formalités d’entrée.

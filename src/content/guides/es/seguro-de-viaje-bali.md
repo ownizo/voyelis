@@ -6,12 +6,13 @@ seoTitle: "Seguro de viaje a Bali: qué revisar"
 description: "Bali no exige seguro de viaje, pero los casos graves se trasladan a menudo fuera de la isla. Normas de la moto, surf, monte Batur y la tasa turística."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 22
 ctaLabel: Comparar seguros de viaje para Bali
 compare:
   destinations: [ID]
-related: [indonesia, rental-car, evacuation-repatriation]
+related: [southeast-asia, indonesia, rental-car, evacuation-repatriation]
 sources:
   - title: "Love Bali — portal oficial de la tasa turística"
     url: https://lovebali.baliprov.go.id/
@@ -56,3 +57,5 @@ Gastroenteritis, cortes de coral infectados y mordeduras de perro o mono (con va
 Para Bali, la póliza adecuada es la que paga una evacuación y no excluye lo que vas a hacer. Compara primero coberturas y después precio.
 
 ¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).
+
+¿Vas al Sudeste Asiático? Consulta nuestras guías de [seguro de viaje para el Sudeste Asiático](key:southeast-asia), [Tailandia](key:thailand), [Vietnam](key:vietnam), [Camboya](key:cambodia) y [Filipinas](key:philippines), con precios fechados y requisitos de entrada.

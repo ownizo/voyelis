@@ -6,12 +6,13 @@ seoTitle: "Seguro de viaje a India: qué revisar"
 description: "Los hospitales privados de India son buenos y más baratos que en Europa, pero evacuar desde el Himalaya cuesta mucho. e-Visa, trekking, carreteras y enfermedades."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 5
 order: 32
 ctaLabel: Comparar seguros de viaje para India
 compare:
   destinations: [IN]
-related: [evacuation-repatriation, backpackers, natural-disasters]
+related: [sri-lanka, evacuation-repatriation, backpackers, natural-disasters]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: India"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=India

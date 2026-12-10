@@ -6,12 +6,13 @@ seoTitle: "Assurance voyage backpacker : les points clés"
 description: "Le backpacking, c’est plusieurs pays, des mois sur la route et des activités souvent exclues. Durée, zone, sports d’aventure et souscription une fois parti."
 category: trip-types
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 51
 ctaLabel: Comparer les assurances pour un long voyage
 compare:
   purpose: nomad
-related: [buy-abroad, extend-abroad, luggage]
+related: [southeast-asia, thailand, vietnam, buy-abroad, extend-abroad, luggage]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -57,3 +58,5 @@ Parti sans assurance ou contrat qui expire ? Certains assureurs vendent encore u
 ## À retenir
 
 Un contrat backpacker se juge sur ce qu’il paie quand les choses tournent mal dans un endroit isolé, pas sur son prix par jour.
+
+Vous partez en Asie du Sud-Est ? Consultez nos guides [assurance voyage Asie du Sud-Est](key:southeast-asia), [Thaïlande](key:thailand), [Vietnam](key:vietnam), [Cambodge](key:cambodia) et [Philippines](key:philippines), avec prix datés et formalités d’entrée.

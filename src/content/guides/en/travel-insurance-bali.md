@@ -6,12 +6,13 @@ seoTitle: "Travel insurance for Bali: what to check"
 description: "Bali does not require travel insurance, but serious cases are often transferred off the island. Scooter rules, surfing, Mount Batur and the tourist levy explained."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 22
 ctaLabel: Compare travel insurance for Bali
 compare:
   destinations: [ID]
-related: [indonesia, rental-car, evacuation-repatriation]
+related: [southeast-asia, indonesia, rental-car, evacuation-repatriation]
 sources:
   - title: "Love Bali — official Bali foreign tourist levy portal"
     url: https://lovebali.baliprov.go.id/
@@ -56,3 +57,5 @@ Gastroenteritis, infected coral cuts and dog or monkey bites (which need rabies 
 For Bali, the right policy is the one that pays for an evacuation and does not exclude what you will actually do. Compare on medical cover and activities first; price comes after.
 
 Travelling with a medical condition or over 65? See [travel insurance with pre-existing medical conditions](key:pre-existing) and [travel insurance for over 65s](product:senior).
+
+Heading to Southeast Asia? See our guides to [Southeast Asia travel insurance](key:southeast-asia), [Thailand](key:thailand), [Vietnam](key:vietnam), [Cambodia](key:cambodia) and [the Philippines](key:philippines), with dated prices and entry rules.

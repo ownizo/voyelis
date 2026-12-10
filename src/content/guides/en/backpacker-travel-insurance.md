@@ -6,12 +6,13 @@ seoTitle: "Backpacker travel insurance: what to check"
 description: "Backpacking means many countries, months on the road and activities a holiday policy may exclude. Trip length, territory, adventure cover and buying while abroad."
 category: trip-types
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 51
 ctaLabel: Compare travel insurance for a long trip
 compare:
   purpose: nomad
-related: [buy-abroad, extend-abroad, luggage]
+related: [southeast-asia, thailand, vietnam, buy-abroad, extend-abroad, luggage]
 sources:
   - title: "GOV.UK — Foreign travel advice (all countries)"
     url: https://www.gov.uk/foreign-travel-advice
@@ -57,3 +58,5 @@ If you left without insurance or your policy is ending, some insurers still sell
 ## Bottom line
 
 A backpacker policy should be judged on what it pays if things go badly in a remote place, not on its daily price.
+
+Heading to Southeast Asia? See our guides to [Southeast Asia travel insurance](key:southeast-asia), [Thailand](key:thailand), [Vietnam](key:vietnam), [Cambodia](key:cambodia) and [the Philippines](key:philippines), with dated prices and entry rules.

@@ -6,12 +6,13 @@ seoTitle: "Assurance voyage Singapour : l’essentiel"
 description: "Singapour a parmi les meilleurs et les plus chers hôpitaux d’Asie. Pourquoi des plafonds élevés comptent, les règles sur les médicaments et la couverture des escales."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 5
 order: 33
 ctaLabel: Comparer les assurances voyage pour Singapour
 compare:
   destinations: [SG]
-related: [medical-cover, missed-flight, indonesia]
+related: [southeast-asia, medical-cover, missed-flight, indonesia]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Singapour"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/singapour/

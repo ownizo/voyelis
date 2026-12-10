@@ -6,12 +6,13 @@ seoTitle: "Reiseversicherung Bali: worauf Sie achten sollten"
 description: "Für Bali ist keine Reiseversicherung vorgeschrieben, schwere Fälle werden aber oft ausgeflogen. Rollerregeln, Surfen, Mount Batur und die Touristenabgabe erklärt."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 22
 ctaLabel: Reiseversicherung für Bali vergleichen
 compare:
   destinations: [ID]
-related: [indonesia, rental-car, evacuation-repatriation]
+related: [southeast-asia, indonesia, rental-car, evacuation-repatriation]
 sources:
   - title: "Love Bali — offizielles Portal der Touristenabgabe"
     url: https://lovebali.baliprov.go.id/
@@ -56,3 +57,5 @@ Magen-Darm-Infekte, entzündete Korallenschnitte und Biss- oder Kratzwunden von 
 Für Bali ist der richtige Tarif der, der eine Evakuierung zahlt und Ihre geplanten Aktivitäten nicht ausschließt. Erst Leistungen vergleichen, dann den Preis.
 
 Mit Vorerkrankung oder ab 65 unterwegs? Lesen Sie [Reiseversicherung mit Vorerkrankungen](key:pre-existing) und [Reiseversicherung für Senioren](product:senior).
+
+Es geht nach Südostasien? Lesen Sie unsere Ratgeber zur [Reiseversicherung Südostasien](key:southeast-asia), zu [Thailand](key:thailand), [Vietnam](key:vietnam), [Kambodscha](key:cambodia) und den [Philippinen](key:philippines), mit datierten Preisen und Einreiseregeln.

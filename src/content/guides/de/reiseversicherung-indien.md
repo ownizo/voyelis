@@ -6,12 +6,13 @@ seoTitle: "Reiseversicherung Indien: worauf es ankommt"
 description: "Indiens Privatkliniken sind gut und nach westlichen Maßstäben günstig, Evakuierungen aus dem Himalaya aber teuer. e-Visum, Trekking, Straßenverkehr und Erkrankungen."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 5
 order: 32
 ctaLabel: Reiseversicherung für Indien vergleichen
 compare:
   destinations: [IN]
-related: [evacuation-repatriation, backpackers, natural-disasters]
+related: [sri-lanka, evacuation-repatriation, backpackers, natural-disasters]
 sources:
   - title: "Auswärtiges Amt — Reise- und Sicherheitshinweise (Länderauswahl)"
     url: https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-und-sicherheitshinweise
