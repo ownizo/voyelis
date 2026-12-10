@@ -67,7 +67,7 @@ test('usage summary', () => {
     assert.equal(s.initializations, 1);
     assert.equal(s.errors, 1);
     assert.deepEqual(s.by_destination, { JP: 2, TH: 1, US: 1 });
-    assert.deepEqual(s.funnel_by_client.claude, { initialize: 1, searches: 1, offer_details: 0, purchase_links: 1, errors: 0 });
+    assert.deepEqual(s.funnel_by_client.claude, { initialize: 1, searches: 1, comparisons: 0, offer_details: 0, purchase_links: 1, buy_clicks: 0, errors: 0 });
     assert.equal(s.by_day['2026-12-02'], 2);
     // the chatgpt failure has no reason (legacy event): counted as unknown_legacy
     assert.deepEqual(s.errors_by_reason, { unknown_legacy: 1 });
@@ -145,4 +145,18 @@ test('sales by source uses data.clickRef and ignores test events', () => {
     const r = salesBySource(sales, parseClickRef, () => true);
     assert.deepEqual(r['mcp:claude'], { confirmed: 2, cancelled: 1, commission: { EUR: 5.6 } });
     assert.equal(r['other (widget and other channels)'].confirmed, 1);
+});
+
+test('buy clicks are counted apart from tool calls', () => {
+    const ev: UsageEvent[] = [
+        { d: '2026-12-10', t: 'search_travel_insurance', c: 'chatgpt', ok: true },
+        { d: '2026-12-10', t: 'compare_travel_insurance_offers', c: 'chatgpt', ok: true },
+        { d: '2026-12-10', t: 'buy_click', c: 'chatgpt', ok: true, ref: 'mcp:chatgpt:abc123' },
+        { d: '2026-12-10', t: 'buy_click', c: 'claude', ok: true }
+    ];
+    const s = summarize(ev);
+    assert.equal(s.buy_clicks, 2);
+    assert.equal(s.tool_calls, 2);
+    assert.equal(s.funnel_by_client.chatgpt.buy_clicks, 1);
+    assert.equal(s.funnel_by_client.chatgpt.comparisons, 1);
 });
