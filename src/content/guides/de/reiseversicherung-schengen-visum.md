@@ -45,7 +45,7 @@ picks:
             - "30.000 € Krankenschutz und Schengen-Zertifikat"
             - "Reisende bis 69 Jahre"
       note: "Über 75? Der Vergleich zeigt derzeit keinen Schengen-Visum-Tarif über dieses Alter hinaus. Keiner dieser Tarife enthält einen Reiserücktritt."
-related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
+related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
 sources:
   - title: "EU — Visakodex, Verordnung (EG) Nr. 810/2009 (Art. 15: Reisekrankenversicherung)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj

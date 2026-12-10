@@ -10,7 +10,7 @@ featured: false
 order: 7
 updatedDate: 2026-11-29
 ctaLabel: "Comparer une assurance voyage dédiée"
-related: [annual, what-it-covers, medical-cover, two-policies]
+related: [annual, cost, what-it-covers, medical-cover, two-policies]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

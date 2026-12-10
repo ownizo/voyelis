@@ -46,7 +46,7 @@ picks:
             - "Voyageurs jusqu’à 79 ans, 90 jours maximum par voyage"
             - "Annulation pour tout motif justifié"
       note: "En voyage unique, le comparateur n’affiche actuellement aucun contrat couvrant les maladies préexistantes pour une résidence au Royaume-Uni, aux États-Unis ou en Australie ; aucun contrat annuel n’est proposé aux résidents des États-Unis et d’Australie."
-related: [medical-cover, pregnancy, how-to-compare]
+related: [medical-cover, cost, pregnancy, how-to-compare]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

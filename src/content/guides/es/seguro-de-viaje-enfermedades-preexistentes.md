@@ -46,7 +46,7 @@ picks:
             - "Viajeros hasta 79 años, hasta 90 días por viaje"
             - "Cancelación por cualquier motivo justificado"
       note: "Para viajes únicos, el comparador no muestra actualmente ninguna póliza que cubra enfermedades previas con residencia en el Reino Unido, EE. UU. o Australia; a los residentes en EE. UU. y Australia tampoco se les ofrece póliza anual."
-related: [medical-cover, pregnancy, how-to-compare]
+related: [medical-cover, cost, pregnancy, how-to-compare]
 sources:
   - title: "OCU — Seguros de asistencia en viaje: qué revisar antes de contratar"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

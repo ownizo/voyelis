@@ -44,7 +44,7 @@ picks:
             - "30 000 € de frais médicaux et attestation Schengen"
             - "Voyageurs jusqu’à 69 ans"
       note: "Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation."
-related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
+related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
 sources:
   - title: "UE — Code des visas, règlement (CE) n° 810/2009 (art. 15 : assurance maladie en voyage)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj

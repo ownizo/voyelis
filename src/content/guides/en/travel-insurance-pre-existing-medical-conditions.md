@@ -46,7 +46,7 @@ picks:
             - "Travellers up to age 79, trips up to 90 days each"
             - "Cancellation for any justified reason"
       note: "For single trips, none of the policies the comparison currently shows to residents of the UK, the US or Australia lists pre-existing cover, and residents of the US and Australia are not offered an annual policy. Declare your conditions when asked and read the exclusions in the IPID."
-related: [medical-cover, pregnancy, how-to-compare]
+related: [medical-cover, cost, pregnancy, how-to-compare]
 sources:
   - title: "Money Helper (UK) — Travel insurance with a pre-existing medical condition"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition

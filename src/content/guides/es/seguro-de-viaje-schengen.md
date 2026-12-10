@@ -45,7 +45,7 @@ picks:
             - "30.000 € de gastos médicos y certificado Schengen"
             - "Viajeros hasta 69 años"
       note: "¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación."
-related: [schengen-30k-50k, schengen-family, schengen-refused, schengen-us]
+related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
 sources:
   - title: "UE — Código de visados, Reglamento (CE) n.º 810/2009 (art. 15: seguro médico de viaje)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
