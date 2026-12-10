@@ -46,7 +46,7 @@ picks:
             - "Reisende bis 79 Jahre, je Reise bis 90 Tage"
             - "Reiserücktritt aus jedem nachgewiesenen Grund"
       note: "Für Einzelreisen zeigt der Vergleich bei Wohnsitz im Vereinigten Königreich, in den USA oder in Australien derzeit keinen Tarif mit Deckung für Vorerkrankungen; für Wohnsitz in den USA und Australien gibt es auch keinen Jahrestarif."
-related: [medical-cover, pregnancy, how-to-compare]
+related: [medical-cover, cost, pregnancy, how-to-compare]
 sources:
   - title: "Verbraucherzentrale — Auslandsreisekrankenversicherung"
     url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885
