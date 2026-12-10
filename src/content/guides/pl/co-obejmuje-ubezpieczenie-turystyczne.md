@@ -4,6 +4,7 @@ translationKey: what-it-covers
 title: "Co obejmuje ubezpieczenie turystyczne? Wszystkie zakresy wyjaśnione"
 seoTitle: "Co obejmuje ubezpieczenie turystyczne? KL, NNW, OC, bagaż"
 description: "Koszty leczenia (KL), assistance, transport do kraju, NNW, OC, bagaż i rezygnacja: co obejmuje ubezpieczenie turystyczne, czego nie i na co uważać."
+updatedDate: 2026-12-10
 category: essentials
 pubDate: 2026-12-07
 readingTime: 5
@@ -55,9 +56,10 @@ faqs:
     a: "NNW wypłaca jednorazowe świadczenie za trwały uszczerbek po wypadku; nie pokrywa rachunków za leczenie. Za leczenie płaci KL."
   - q: "Czy ubezpieczenie turystyczne jest obowiązkowe?"
     a: "Do większości krajów nie, ale bez niego płacisz sam za leczenie i transport, które poza UE mogą kosztować setki tysięcy złotych."
+answer: "Ubezpieczenie turystyczne pomaga w nagłej sytuacji w podróży: koszty leczenia (KL) i transport do kraju, assistance 24/7, NNW, OC w życiu prywatnym, bagaż i opóźnienia; rezygnacja z podróży nie zawsze jest w cenie. W naszej porównywarce 10 grudnia 2026 r. polisy z kosztami leczenia od 300 000 € na dwa tygodnie kosztowały **od 155,13 zł (Hiszpania, Tajlandia)** i **od 206,13 zł (USA)** dla 35-latka mieszkającego w Polsce."
+quoteWidget: true
+priceTable: true
 ---
-
-**W skrócie:** ubezpieczenie turystyczne pomaga w nagłej sytuacji w podróży: koszty leczenia (KL) i transport do kraju, assistance 24/7, NNW, OC w życiu prywatnym, bagaż i opóźnienia. Rezygnacja z podróży nie zawsze jest w cenie. Najpierw patrz na koszty leczenia i transport, potem na cenę.
 
 ## Zakresy po kolei
 

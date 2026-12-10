@@ -2,8 +2,9 @@
 lang: nl
 translationKey: usa
 title: "Reisverzekering Amerika: hoge zorgkosten en werelddekking"
-seoTitle: "Reisverzekering voor de VS: hoeveel medische dekking?"
-description: "Op reis naar de Verenigde Staten: zorg is er extreem duur, je basisverzekering vergoedt maar tot het Nederlandse tarief. Kies werelddekking en een hoge limiet."
+seoTitle: "Reisverzekering Amerika: prijzen en medische dekking"
+description: "Reisverzekering voor Amerika: twee weken vanaf € 44,30 met minstens € 300.000 medische dekking (10-12-2026). Werelddekking, limieten en direct vergelijken."
+updatedDate: 2026-12-10
 category: destinations
 pubDate: 2026-12-07
 readingTime: 4
@@ -44,9 +45,10 @@ faqs:
     a: "Alleen met werelddekking. Een Europadekking geldt daar niet; controleer je dekkingsgebied."
   - q: "Heb ik een ESTA nodig?"
     a: "Voor een toeristische reis zonder visum vraag je een ESTA aan. Die staat los van je verzekering."
+answer: "In de Verenigde Staten zijn ziekenhuiskosten de hoogste ter wereld en je basisverzekering vergoedt maar tot het Nederlandse tarief. Kies werelddekking, een hoge medische limiet en directe betaling aan het ziekenhuis. In onze vergelijking op 10 december 2026 begonnen polissen met minstens € 300.000 medische dekking bij **€ 44,30 voor twee weken** (reiziger van 35, woonachtig in Nederland)."
+quoteWidget: true
+priceTable: true
 ---
-
-**Kort antwoord:** in de Verenigde Staten zijn ziekenhuiskosten de hoogste ter wereld. Je basisverzekering vergoedt maar tot het Nederlandse tarief; het verschil kan enorm zijn. Kies een polis met werelddekking, een hoge medische limiet en directe betaling aan het ziekenhuis.
 
 ## Waar je op let
 
