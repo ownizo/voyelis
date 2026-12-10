@@ -1,0 +1,14 @@
+# Vulnerability scanners probe WordPress/PHP paths that do not exist on this site (Astro, no PHP).
+# Answer them with the static 404 page so they never reach the SSR function (cheaper, no error logs).
+/wp-login.php        /404.html  404!
+/xmlrpc.php          /404.html  404!
+/wp-admin/*          /404.html  404!
+/wp-includes/*       /404.html  404!
+/wp-content/*        /404.html  404!
+/wordpress/*         /404.html  404!
+/wp/*                /404.html  404!
+/blog/wp-includes/*  /404.html  404!
+/shop/wp-includes/*  /404.html  404!
+/test/wp-includes/*  /404.html  404!
+/.env                /404.html  404!
+/.git/*              /404.html  404!
