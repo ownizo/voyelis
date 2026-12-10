@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ownizo/voyelis",
   "title": "Voyelis travel insurance",
-  "description": "Compare travel insurance from several insurers in real time and get a HelloSafe purchase link.",
-  "version": "1.0.0",
+  "description": "Live travel insurance quotes from several insurers, side-by-side comparison and buy links.",
+  "version": "1.1.0",
   "websiteUrl": "https://voyelis.com",
   "icons": [
     {
