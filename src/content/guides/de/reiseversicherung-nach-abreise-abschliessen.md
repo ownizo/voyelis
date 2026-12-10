@@ -2,11 +2,11 @@
 lang: de
 translationKey: buy-abroad
 title: "Reiseversicherung nach der Abreise oder im Ausland abschließen: Geht das?"
-seoTitle: "Reiseversicherung nachträglich abschließen: Geht das?"
-description: "Reiseversicherung nachträglich abschließen: nach der Buchung oder erst unterwegs? Einige Versicherer nehmen auch Reisende im Ausland auf, mit Wartezeit."
+seoTitle: "Reiserücktrittsversicherung nachträglich abschließen?"
+description: "Nachträglich abschließen: Reiserücktritt oft nur binnen 14–30 Tagen nach Buchung, Schutz im Ausland nur mit Wartezeit. Was noch geht und was nicht."
 category: buying
 pubDate: 2026-11-29
-updatedDate: 2026-12-06
+updatedDate: 2026-12-10
 readingTime: 5
 order: 70
 ctaLabel: Tarife mit Ihren echten Reisedaten vergleichen
@@ -23,9 +23,12 @@ faqs:
     a: Geben Sie Ihre echten Daten ein. Liegt der Reisebeginn heute oder in der Vergangenheit, können nur Angebote erscheinen, die bereits Reisende annehmen – sofern es für Wohnsitz und Ziel welche gibt.
   - q: "Kann ich eine Reiserücktrittsversicherung noch nach der Buchung abschließen?"
     a: "Ja, solange die Reise nicht angetreten ist, und früher ist besser. Viele Anbieter verlangen den Abschluss innerhalb einer Frist nach Buchung (häufig 14 bis 30 Tage, Bedingungen prüfen), und ein Grund, der beim Abschluss schon bekannt war, ist nie versichert."
+compare:
+  purpose: leisure
+answer: "Ja, manchmal. Einige Versicherer nehmen Reisende auf, die schon im Ausland sind – mit **Wartezeit** bis zum Versicherungsbeginn und **ohne Schutz** für alles, was bereits begonnen hat. Ein Reiserücktritt für die laufende Reise ist nicht möglich. Ist die Reise nur gebucht, aber noch nicht angetreten, lässt sich der Rücktrittsschutz noch abschließen – möglichst schnell, denn viele Anbieter verlangen den Abschluss binnen einer Frist nach Buchung."
+quoteWidget: true
+priceTable: true
 ---
-
-**Kurz gesagt:** Ja, manchmal. Einige Versicherer nehmen Reisende auf, die schon im Ausland sind – mit **Wartezeit** bis zum Versicherungsbeginn und **ohne Schutz** für alles, was bereits begonnen hat. Ein Reiserücktritt für die laufende Reise ist nicht möglich. Ist die Reise nur gebucht, aber noch nicht angetreten, lässt sich der Rücktrittsschutz noch abschließen – möglichst schnell, denn viele Anbieter verlangen den Abschluss binnen einer Frist nach Buchung.
 
 ## Was sich beim späten Abschluss ändert
 

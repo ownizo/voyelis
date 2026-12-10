@@ -6,7 +6,7 @@ seoTitle: "Reiseversicherung mit Vorerkrankungen"
 description: "Wie Versicherer Vorerkrankungen definieren, was meist ausgeschlossen ist, warum die Angabe wichtig ist und wie Sie mit chronischer Erkrankung vergleichen."
 category: medical
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 readingTime: 7
 order: 40
 ctaLabel: Tarife mit Schutz bei Vorerkrankungen vergleichen
@@ -57,9 +57,12 @@ faqs:
     a: Der Versicherer kann Leistungen im Zusammenhang mit der Erkrankung ablehnen und den Vertrag unter Umständen anfechten. Im schlimmsten Fall zahlen Sie alle Arztkosten im Ausland selbst.
   - q: Bekomme ich Schutz, wenn meine Erkrankung nicht stabil ist?
     a: Manche Versicherer akzeptieren das gegen Zuschlag oder mit Ausschluss, andere lehnen ab. Reisen gegen ärztlichen Rat ist praktisch immer ausgeschlossen.
+compare:
+  purpose: leisure
+answer: "Viele Reiseversicherungen schließen Vorerkrankungen standardmäßig aus, versichern sie nur bei Stabilität oder nach Angabe gegen Zuschlag. Die wichtigste Regel: alles angeben, wonach gefragt wird, und vor Abschluss die Zeile „Vorerkrankungen“ prüfen. Gut zu wissen: Viele deutsche Auslandsreisekrankenversicherungen leisten bei **unerwarteten akuten Verschlechterungen** bekannter Erkrankungen, nicht aber bei planbaren Behandlungen."
+quoteWidget: true
+priceTable: true
 ---
-
-**Kurz gesagt:** Viele Reiseversicherungen schließen Vorerkrankungen standardmäßig aus, versichern sie nur bei Stabilität oder nach Angabe gegen Zuschlag. Die wichtigste Regel: alles angeben, wonach gefragt wird, und vor Abschluss die Zeile „Vorerkrankungen“ prüfen. Gut zu wissen: Viele deutsche Auslandsreisekrankenversicherungen leisten bei **unerwarteten akuten Verschlechterungen** bekannter Erkrankungen, nicht aber bei planbaren Behandlungen.
 
 ## Wie Versicherer „Vorerkrankung“ definieren
 
