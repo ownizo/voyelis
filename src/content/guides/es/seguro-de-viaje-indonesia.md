@@ -6,12 +6,13 @@ seoTitle: "Seguro de viaje a Indonesia: más allá de Bali"
 description: "Komodo, Raja Ampat, Lombok, los volcanes de Java: fuera de Bali la atención médica queda lejos. Por qué la evacuación y las opciones deportivas son clave."
 category: destinations
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 23
 ctaLabel: Comparar seguros de viaje para Indonesia
 compare:
   destinations: [ID]
-related: [bali, evacuation-repatriation, natural-disasters]
+related: [southeast-asia, bali, evacuation-repatriation, natural-disasters]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Indonesia"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Indonesia
@@ -55,3 +56,5 @@ Terremotos, tsunamis y erupciones son parte del paisaje; las nubes de ceniza cie
 Cuanto más te alejas de Bali, más se convierte tu póliza en una póliza de evacuación. Compara primero evacuación y deportes, después el precio.
 
 ¿Viajas con una enfermedad o con más de 65 años? Consulta [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior).
+
+¿Vas al Sudeste Asiático? Consulta nuestras guías de [seguro de viaje para el Sudeste Asiático](key:southeast-asia), [Tailandia](key:thailand), [Vietnam](key:vietnam), [Camboya](key:cambodia) y [Filipinas](key:philippines), con precios fechados y requisitos de entrada.

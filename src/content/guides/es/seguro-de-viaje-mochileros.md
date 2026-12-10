@@ -6,12 +6,13 @@ seoTitle: "Seguro de viaje para mochileros"
 description: "Viajar de mochilero significa varios países, meses de ruta y actividades que un seguro de vacaciones suele excluir. Duración, ámbito, aventura y contratar ya de viaje."
 category: trip-types
 pubDate: 2026-11-29
+updatedDate: 2026-12-10
 readingTime: 6
 order: 51
 ctaLabel: Comparar seguros para un viaje largo
 compare:
   purpose: nomad
-related: [buy-abroad, extend-abroad, luggage]
+related: [southeast-asia, thailand, vietnam, buy-abroad, extend-abroad, luggage]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -57,3 +58,5 @@ Si saliste sin seguro o se te acaba, algunas aseguradoras venden cobertura con c
 ## En resumen
 
 Una póliza de mochilero se juzga por lo que paga si algo sale mal en un lugar remoto, no por su precio diario.
+
+¿Vas al Sudeste Asiático? Consulta nuestras guías de [seguro de viaje para el Sudeste Asiático](key:southeast-asia), [Tailandia](key:thailand), [Vietnam](key:vietnam), [Camboya](key:cambodia) y [Filipinas](key:philippines), con precios fechados y requisitos de entrada.
