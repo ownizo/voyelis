@@ -4,7 +4,7 @@
 
 **Go further. Fully covered.** — voyelis.com
 
-Digital marketing and comparison platform for travel insurance, in **English, German, French and Spanish**. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
+Digital marketing and comparison platform for travel insurance, **focused on senior travellers (60+, 65+, 70+, 80+)** since December 2026, in **English, German, French, Spanish, Dutch, Polish, Swedish and Danish**. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
 
 Languages are limited to those supported by the HelloSafe subscription funnel (26 languages, no Chinese or Hebrew).
 
@@ -25,6 +25,8 @@ npm run build
 | `src/pages/[...path].astro` | Single router for every page in every language |
 | `src/i18n/routes.ts` | Languages and localised URLs (`/`, `/de`, `/fr`, `/es`) |
 | `src/i18n/ui.ts` | All interface text, per language (slogan, home page, form, footer, cookie banner) |
+| `src/i18n/senior.ts` | Senior positioning: home hero, metas, FAQs, CTAs and menu entry, applied on top of `ui.ts` by `t()` |
+| `src/data/senior-notes.ts` | “Travelling over 65” section shown on every guide and commercial page (`SeniorNote.astro`), by translationKey or category |
 | `src/views/` | Page templates (home, compare, guides, guide, about, legal) |
 | `src/content/guides/<lang>/` | Guides (Markdown). `translationKey` links translations for hreflang |
 | `src/content/legal/<lang>/` | Privacy policy, terms, cookie policy, legal notice |

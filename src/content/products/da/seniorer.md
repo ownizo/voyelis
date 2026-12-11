@@ -6,6 +6,7 @@ title: "Rejseforsikring til seniorer over 65 og 70: det skal du tjekke"
 seoTitle: "Rejseforsikring til seniorer 65+ og 70+"
 description: "Rejseforsikring for dig over 65 og 70: aldersgrænser, eksisterende sygdomme, afbestilling og lange vinterophold. Se hvilke forsikringer der accepterer din alder."
 pubDate: 2026-12-07
+updatedDate: 2026-12-11
 order: 2
 ctaLabel: Se forsikringer til din alder
 compare:
@@ -73,6 +74,10 @@ Mange seniorer overvintrer i [Spanien](key:spain) eller på Gran Canaria. Tjek, 
 ## Eksisterende sygdomme
 
 En sygdom, du allerede har, er den hyppigste grund til afslag. Læs vores guide om [eksisterende sygdomme](key:pre-existing).
+
+## Over 80 og flere rejser om året
+
+Efter 80 bliver udvalget hurtigt mindre: læs vores guide om [rejseforsikring over 80](key:over-80). Rejser du flere gange om året, finder du årsforsikringernes aldersgrænser i vores guide om [årsrejseforsikring over 65](key:annual-over-65).
 
 ## Sådan sammenligner du
 

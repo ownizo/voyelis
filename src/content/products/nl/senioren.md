@@ -6,6 +6,7 @@ title: "Reisverzekering voor senioren vanaf 65 en 70 jaar: waar je op let"
 seoTitle: "Reisverzekering senioren 65+ en 70+ vergelijken"
 description: "Reisverzekering voor 65-plussers en 70-plussers: leeftijdsgrenzen, bestaande aandoeningen, annulering en repatriëring. Zie welke polissen jouw leeftijd accepteren."
 pubDate: 2026-12-07
+updatedDate: 2026-12-11
 order: 2
 ctaLabel: Bekijk polissen voor jouw leeftijd
 compare:
@@ -73,6 +74,10 @@ Een aandoening die je al hebt is de belangrijkste reden voor een afgewezen claim
 ## Vaak op reis?
 
 Overwinteren in Spanje of meerdere reizen per jaar? Controleer de leeftijdsgrens van een [doorlopende reisverzekering](key:annual) voordat je kiest; voor één lange reis is een losse polis vaak ruimer.
+
+## Boven de 80 en vaak op reis
+
+Boven de 80 wordt de keuze snel kleiner: lees onze gids over de [reisverzekering voor 80-plussers](key:over-80). Reis je meerdere keren per jaar, dan vind je de leeftijdsgrenzen van doorlopende polissen in onze gids over de [doorlopende reisverzekering voor 65-plussers](key:annual-over-65).
 
 ## Zo vergelijk je
 

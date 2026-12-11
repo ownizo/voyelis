@@ -14,7 +14,8 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const p = ui.insurance;
-const products = (await productsFor(locale)).filter((p) => ['senior', 'long-stay'].includes(p.data.translationKey));
+// Senior positioning: the senior page first, then every other profile (none is hidden, so no page loses its links).
+const products = (await productsFor(locale)).sort((a, b) => Number(b.data.translationKey === 'senior') - Number(a.data.translationKey === 'senior'));
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('insurance', l)]));
 const crumbs = breadcrumbLd([
     [ui.guides.breadcrumbHome, pagePath('home', locale)],

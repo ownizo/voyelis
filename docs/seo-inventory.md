@@ -92,3 +92,12 @@ Totals: 59 guides and 6 commercial pages per language (260 URLs), plus the comme
 ## Keyword hypotheses
 
 No keyword-volume data was available for this release. Localised keywords (e.g. "travel insurance Japan" / "Reiseversicherung Japan", "Auslandskrankenversicherung Japan" / "assurance voyage Japon" / "seguro de viaje Japón") are **hypotheses** derived from each topic and must be validated in Search Console once data accumulates. No volume, difficulty or sales forecast is claimed.
+
+## Senior positioning (11 December 2026)
+
+From December 2026 the main audience is senior travellers (60+). Changes:
+
+- Home, compare, guides hub, insurance hub and about: new titles, metas, hero, FAQs and CTAs in the 8 languages (`src/i18n/senior.ts`). Head term per language: "senior travel insurance" / "Reiseversicherung für Senioren" / "assurance voyage senior" / "seguro de viaje para mayores" / "reisverzekering senioren" / "ubezpieczenie turystyczne dla seniora" / "reseförsäkring för seniorer" / "rejseforsikring til seniorer". The commercial senior page keeps the "over 65 / over 70 / prices / age limits" intents.
+- Menu: "Seniors 65+" first entry, pointing to the senior commercial page of each language.
+- Every guide and commercial page (except the senior pages, pregnancy, backpackers, students and digital nomads) ends with an indexable "Travelling over 65" section adapted to its topic (`src/data/senior-notes.ts`), linking to the senior page, the pre-existing conditions guide and the over-80 or annual-over-65 guide.
+- New guides so that the senior cluster exists in every language: `over-80` (DE, ES, NL, PL, SV, DA) and `annual-over-65` (DE, FR, ES, NL, PL, SV, DA). The senior commercial pages link to them.
