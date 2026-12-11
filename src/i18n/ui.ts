@@ -971,7 +971,7 @@ const SENIOR_COPY: Record<Locale, [string, string, string, string]> = {
 export const t = (locale: Locale): UI => {
     const base = UI_STRINGS[locale];
     const [label, title, accent, intro] = SENIOR_COPY[locale];
-    return { ...base, meta: { ...base.meta, homeTitle: 'Voyelis — ' + label, homeDescription: intro }, brand: { ...base.brand, slogan: title + '. ' + accent, tagline: label }, home: { ...base.home, eyebrow: label, title, accent, intro } };
+    return { ...base, meta: { ...base.meta, homeTitle: 'Voyelis — ' + label, homeDescription: intro }, brand: { ...base.brand, slogan: title + '. ' + accent, tagline: label }, home: { ...base.home, eyebrow: label, title, accent, intro, types: base.home.types.filter((entry) => !['study', 'nomad'].includes(entry[2])) }, insurance: { ...base.insurance, title: label, eyebrow: label, h1: title, accent, intro, description: intro }, compare: { ...base.compare, title: label, eyebrow: label, h1: title, accent, intro, description: intro }, about: { ...base.about, title: 'Voyelis — ' + label, eyebrow: label, h1: title, accent, intro, description: intro } };
 };
 
 /** Replaces {placeholders} in a string. */

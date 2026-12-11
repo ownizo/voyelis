@@ -14,7 +14,7 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const p = ui.insurance;
-const products = await productsFor(locale);
+const products = (await productsFor(locale)).filter((p) => ['senior', 'long-stay'].includes(p.data.translationKey));
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('insurance', l)]));
 const crumbs = breadcrumbLd([
     [ui.guides.breadcrumbHome, pagePath('home', locale)],
