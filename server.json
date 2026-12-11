@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ownizo/voyelis",
-  "title": "Voyelis travel insurance",
-  "description": "Live travel insurance quotes from several insurers, side-by-side comparison and buy links.",
-  "version": "1.1.0",
+  "title": "Voyelis senior travel insurance",
+  "description": "Live travel insurance quotes for seniors and every traveller: age limits, comparison and buy links.",
+  "version": "1.3.0",
   "websiteUrl": "https://voyelis.com",
   "icons": [
     {

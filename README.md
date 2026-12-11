@@ -4,7 +4,7 @@
 
 **Go further. Fully covered.** — voyelis.com
 
-Digital marketing and comparison platform for travel insurance, in **English, German, French and Spanish**. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
+Digital marketing and comparison platform for travel insurance, **focused on senior travellers (60+, 65+, 70+, 80+)** since December 2026, in **English, German, French, Spanish, Dutch, Polish, Swedish and Danish**. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
 
 Languages are limited to those supported by the HelloSafe subscription funnel (26 languages, no Chinese or Hebrew).
 
@@ -25,6 +25,8 @@ npm run build
 | `src/pages/[...path].astro` | Single router for every page in every language |
 | `src/i18n/routes.ts` | Languages and localised URLs (`/`, `/de`, `/fr`, `/es`) |
 | `src/i18n/ui.ts` | All interface text, per language (slogan, home page, form, footer, cookie banner) |
+| `src/i18n/senior.ts` | Senior positioning: home hero, metas, FAQs, CTAs and menu entry, applied on top of `ui.ts` by `t()` |
+| `src/data/senior-notes.ts` | “Travelling over 65” section shown on every guide and commercial page (`SeniorNote.astro`), by translationKey or category |
 | `src/views/` | Page templates (home, compare, guides, guide, about, legal) |
 | `src/content/guides/<lang>/` | Guides (Markdown). `translationKey` links translations for hreflang |
 | `src/content/legal/<lang>/` | Privacy policy, terms, cookie policy, legal notice |
@@ -59,7 +61,7 @@ Step-by-step guide in EN/DE/FR/ES: [voyelis.com/ai-assistants](https://voyelis.c
 | `get_purchase_link` | Tracked purchase link (`/api/v1/travel/links`, `clickRef` = `mcp:<assistant>:<random>`) behind a short `voyelis.com/go/…` URL |
 | `search_travel_insurance_guides` / `get_travel_insurance_guide` | Voyelis guides and insurance pages (8 languages) |
 
-Prompt: `travel_insurance_quote`. Every quote answer tells the assistant to show the price and the buy link (`assistant_instructions`). Tool descriptions list the trigger phrases in 10 languages so assistants pick the tool.
+Prompts: `senior_travel_insurance_quote` and `travel_insurance_quote`. When a traveller is 65 or older, `search_travel_insurance` adds `senior_checks` (age limits, pre-existing conditions, repatriation, cancellation) and links to the senior guides of the language. Every quote answer tells the assistant to show the price and the buy link (`assistant_instructions`). Tool descriptions list the trigger phrases in 10 languages so assistants pick the tool.
 
 Payment, personal data and the policy stay on HelloSafe. Needs `ATLAS_KEY_ID` and `ATLAS_SIGNING_SECRET`. Quote sessions and buy-link aliases older than 6 h, and created purchase links once expired (≤ 30 days), are deleted hourly by `netlify/functions/prune-mcp-quotes.mts`. Health check: `/api/mcp-selftest?token=<MCP_SELFTEST_TOKEN>`.
 

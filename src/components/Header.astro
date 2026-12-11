@@ -2,7 +2,9 @@
 import Logo from './Logo.astro';
 import InstallApp from './InstallApp.astro';
 import { t } from '../i18n/ui';
-import { LOCALES, LOCALE_META, pagePath, type Locale } from '../i18n/routes';
+import { LOCALES, LOCALE_META, pagePath, productPath, type Locale } from '../i18n/routes';
+import { SENIOR } from '../i18n/senior';
+import { productsFor, productSlug } from '../lib/content';
 
 interface Props {
     locale: Locale;
@@ -11,7 +13,10 @@ interface Props {
 const { locale, alternates } = Astro.props;
 const ui = t(locale);
 const path = Astro.url.pathname.replace(/\.html$/, '');
+// Senior positioning: the senior page is the first menu entry.
+const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
 const nav = [
+    ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), label: SENIOR[locale].nav }] : []),
     { href: pagePath('compare', locale), label: ui.nav.compare },
     { href: pagePath('insurance', locale), label: ui.nav.insurance },
     { href: pagePath('guides', locale), label: ui.nav.guides },

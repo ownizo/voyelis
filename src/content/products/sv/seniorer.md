@@ -6,6 +6,7 @@ title: "Reseförsäkring för seniorer över 65 och 70: det här ska du kontroll
 seoTitle: "Reseförsäkring för seniorer 65+ och 70+"
 description: "Reseförsäkring för dig över 65 och 70: åldersgränser, befintliga sjukdomar, avbeställning och långa vintervistelser. Se vilka försäkringar som godtar din ålder."
 pubDate: 2026-12-07
+updatedDate: 2026-12-11
 order: 2
 ctaLabel: Se försäkringar för din ålder
 compare:
@@ -68,6 +69,10 @@ Långa vistelser på Gran Canaria eller i Thailand är vanliga bland pensionäre
 ## Befintliga sjukdomar
 
 En sjukdom du redan har är den vanligaste orsaken till nekad ersättning. Läs vår guide om [befintliga sjukdomar](key:pre-existing). Ta med mediciner i originalförpackning och ett intyg från läkaren.
+
+## Över 80 och flera resor om året
+
+Efter 80 krymper utbudet snabbt: läs vår guide om [reseförsäkring över 80](key:over-80). Reser du flera gånger om året finns årsförsäkringarnas åldersgränser i vår guide om [årsreseförsäkring över 65](key:annual-over-65).
 
 ## Så jämför du
 

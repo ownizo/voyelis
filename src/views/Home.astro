@@ -7,6 +7,7 @@ import { t } from '../i18n/ui';
 import { LOCALES, guidePath, pagePath, productPath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug, productsFor, productSlug } from '../lib/content';
 import { faqLd } from '../lib/seo';
+import { resolveHref } from '../lib/links';
 
 interface Props {
     locale: Locale;
@@ -14,16 +15,34 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const h = ui.home;
-const guides = (await guidesFor(locale)).filter((g) => ['pre-existing', 'over-80', 'annual-over-65', 'cruise', 'evacuation-repatriation'].includes(g.data.translationKey)).slice(0, 3);
-const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)]));
+// Senior positioning: senior guides first, then the featured guides of the language.
+const SENIOR_GUIDES = ['over-80', 'pre-existing', 'annual-over-65', 'cruise', 'evacuation-repatriation'];
+const localeGuides = await guidesFor(locale);
+const guides = [
+    ...SENIOR_GUIDES.map((k) => localeGuides.find((g) => g.data.translationKey === k)).filter((g): g is (typeof localeGuides)[number] => !!g),
+    ...localeGuides.filter((g) => g.data.featured && !SENIOR_GUIDES.includes(g.data.translationKey))
+].slice(0, 3);
+// Trip types: a comparator purpose, or key:/product: links tried in order ("key:over-80|product:senior|leisure").
+const typeHref = (target: string): string => {
+    for (const option of target.split('|')) {
+        if (!option.includes(':')) return `${compare}?purpose=${option}`;
+        try {
+            return resolveHref(option, locale);
+        } catch {
+            /* not available in this language: try the next option */
+        }
+    }
+    return compare;
+};
 const compare = pagePath('compare', locale);
-// "Most searched" links: the pages with the most search demand (senior cover, price, Schengen visa, pre-existing conditions, annual).
+const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)]));
+// "Most searched" links: senior page and senior guides first, then the price guide.
 const allGuides = await guidesFor(locale);
 const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
 const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado', nl: 'Meest gezocht', pl: 'Najczęściej wyszukiwane', sv: 'Mest sökt', da: 'Mest søgt' };
 const popular = [
     ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
-    ...['pre-existing', 'over-80', 'cruise', 'evacuation-repatriation', locale === 'en' ? 'annual-over-65' : 'annual']
+    ...['over-80', 'pre-existing', 'annual-over-65', 'cruise', 'evacuation-repatriation', 'cost']
         .map((k) => allGuides.find((g) => g.data.translationKey === k))
         .filter((g): g is (typeof allGuides)[number] => !!g)
         .map((g) => ({ href: guidePath(locale, guideSlug(g)), title: g.data.title }))
@@ -122,7 +141,7 @@ const popular = [
         <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {
                 h.types.map(([title, text, purpose]) => (
-                    <a href={`${compare}?purpose=${purpose}`} class="group flex items-center justify-between gap-6 rounded-3xl border border-ink/10 bg-white/70 p-6 transition hover:border-lagoon/40 hover:bg-white">
+                    <a href={typeHref(purpose)} class="group flex items-center justify-between gap-6 rounded-3xl border border-ink/10 bg-white/70 p-6 transition hover:border-lagoon/40 hover:bg-white">
                         <span>
                             <span class="block font-bold group-hover:text-lagoon-deep">{title}</span>
                             <span class="mt-1 block text-sm text-ink-soft">{text}</span>

@@ -6,7 +6,7 @@ title: "Reiseversicherung für Senioren ab 65 und ab 70: worauf es ankommt"
 seoTitle: "Reiseversicherung für Senioren ab 65 & 70: Vergleich"
 description: "Reiseversicherung ab 65 und ab 70: Tarife bis 99 Jahre, Vorerkrankungen, Reiserücktritt und Rücktransport. Prüfen Sie, welche Tarife Ihr Alter annehmen, und vergleichen Sie."
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-11
 order: 2
 ctaLabel: Tarife für Ihr Alter prüfen
 compare:
@@ -105,6 +105,10 @@ Ein Rücktransport nach einem Bruch oder Herzproblem kann einen zusätzlichen Si
 ## Kreuzfahrten und häufige Reisen
 
 Auf Kreuzfahrten wird die Behandlung im Bordhospital privat abgerechnet, und eine Evakuierung auf See ist teuer: siehe [Reiseversicherung für Kreuzfahrten](key:cruise). Wer mehrmals im Jahr reist, prüft die Altersgrenze der [Jahresreiseversicherung](key:annual).
+
+## Über 80 und mehrere Reisen im Jahr
+
+Über 80 wird die Auswahl schnell kleiner: Lesen Sie unseren Ratgeber zur [Reiseversicherung über 80](key:over-80). Wenn Sie mehrmals im Jahr reisen, finden Sie die Altersgrenzen der Jahrestarife im Ratgeber zur [Jahresreiseversicherung ab 65](key:annual-over-65).
 
 ## So vergleichen Sie
 

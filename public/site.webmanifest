@@ -1,8 +1,8 @@
 {
     "id": "/",
-    "name": "Voyelis — Travel insurance comparison",
+    "name": "Voyelis — Senior travel insurance comparison",
     "short_name": "Voyelis",
-    "description": "Compare travel insurance from several insurers, ranked by medical cover. English, Deutsch, Français, Español.",
+    "description": "Compare travel insurance for seniors over 65, 70 and 80: age limits, pre-existing conditions and medical cover. Eight languages.",
     "lang": "en",
     "dir": "ltr",
     "start_url": "/?source=pwa",

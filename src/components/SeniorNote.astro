@@ -1,0 +1,56 @@
+---
+// "Travelling over 65" section of a guide or commercial page (senior positioning, src/data/senior-notes.ts).
+// Rendered in the HTML (indexable), after the article body, with links to the senior pages of the same language.
+import type { Locale } from '../i18n/routes';
+import { SENIOR_NOTES, seniorNoteText } from '../data/senior-notes';
+import { inlineMd } from '../lib/inline-md';
+import { resolveHref } from '../lib/links';
+
+interface Props {
+    locale: Locale;
+    kind: 'guide' | 'product';
+    translationKey: string;
+    category?: string;
+    /** Where the button goes: the embedded comparator (#compare-form) or the compare page. */
+    href: string;
+}
+const { locale, kind, translationKey, category, href } = Astro.props;
+const text = seniorNoteText(locale, kind, translationKey, category);
+const n = SENIOR_NOTES[locale];
+const tryHref = (target: string) => {
+    try {
+        return resolveHref(target, locale);
+    } catch {
+        return undefined;
+    }
+};
+const annualFirst = translationKey === 'annual' || category === 'trip-types';
+const links = [
+    { href: tryHref('product:senior'), label: n.links.senior },
+    { href: tryHref('key:pre-existing'), label: n.links.preExisting },
+    annualFirst ? { href: tryHref('key:annual-over-65'), label: n.links.annualOver65 } : { href: tryHref('key:over-80'), label: n.links.over80 }
+].filter((l): l is { href: string; label: string } => !!l.href);
+---
+
+{
+    text && (
+        <section class="mt-14 rounded-3xl border border-coral/25 bg-coral/5 p-6 sm:p-8" aria-labelledby="senior-note" data-senior-note>
+            <h2 id="senior-note" class="text-2xl">
+                {n.heading}
+            </h2>
+            <p class="mt-4 leading-relaxed text-ink" set:html={inlineMd(text)} />
+            <ul class="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+                {links.map((l) => (
+                    <li>
+                        <a href={l.href} class="font-semibold text-lagoon-deep underline decoration-lagoon/40 underline-offset-4">
+                            {l.label}
+                        </a>
+                    </li>
+                ))}
+            </ul>
+            <a href={href} class="btn-cta mt-6">
+                {n.button}
+            </a>
+        </section>
+    )
+}

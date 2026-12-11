@@ -6,6 +6,7 @@ title: "Ubezpieczenie turystyczne dla seniora po 65. i 70. roku życia"
 seoTitle: "Ubezpieczenie turystyczne dla seniora 65+ i 70+"
 description: "Ubezpieczenie turystyczne dla seniorów: limity wieku, choroby przewlekłe, rezygnacja z podróży i transport do Polski. Sprawdź, które polisy akceptują Twój wiek."
 pubDate: 2026-12-07
+updatedDate: 2026-12-11
 order: 2
 ctaLabel: Sprawdź polisy dla swojego wieku
 compare:
@@ -73,6 +74,10 @@ Istniejąca choroba to najczęstsza przyczyna odmowy wypłaty. Przeczytaj poradn
 ## Zimowanie i częste wyjazdy
 
 Spędzasz zimę w Hiszpanii albo wyjeżdżasz kilka razy w roku? Sprawdź limit wieku [polisy rocznej](key:annual), zanim ją wybierzesz.
+
+## Po 80. roku życia i częste wyjazdy
+
+Po 80. roku życia wybór szybko maleje: przeczytaj nasz poradnik o [ubezpieczeniu turystycznym po 80. roku życia](key:over-80). Jeśli wyjeżdżasz kilka razy w roku, limity wieku polis rocznych znajdziesz w poradniku o [rocznym ubezpieczeniu turystycznym dla seniora](key:annual-over-65).
 
 ## Jak porównać
 

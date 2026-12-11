@@ -170,6 +170,39 @@ export const SHOW_TO_USER =
     'Copy URLs exactly, never invent prices or links, and mention that the traveller should check the IPID/policy terms (excess, exclusions) before paying. ' +
     'Answer in the traveller\'s language.';
 
+/** Age from which the quote answer adds the senior checks (senior positioning, December 2026). */
+export const SENIOR_AGE = 65;
+
+/** Senior pages of the site language (senior page, over 80, annual over 65, pre-existing conditions), for the senior note. */
+async function seniorLinks(locale: Locale, client: string): Promise<{ title: string; url: string }[]> {
+    const products = await productsFor(locale);
+    const guides = await guidesFor(locale);
+    const senior = products.find((p) => p.data.translationKey === 'senior');
+    const keys = ['over-80', 'annual-over-65', 'pre-existing'];
+    return [
+        ...(senior ? [{ title: senior.data.title, url: withUtm(SITE.url + productPath(locale, productSlug(senior)), client) }] : []),
+        ...keys
+            .map((k) => guides.find((g) => g.data.translationKey === k))
+            .filter((g): g is NonNullable<typeof g> => !!g)
+            .map((g) => ({ title: g.data.title, url: withUtm(SITE.url + guidePath(locale, guideSlug(g)), client) }))
+    ];
+}
+
+/** Checks to give the traveller when someone in the party is 65 or older. */
+export function seniorNote(ages: number[], offersFound: number): string | undefined {
+    const oldest = Math.max(...ages);
+    if (!(oldest >= SENIOR_AGE)) return undefined;
+    return (
+        `Senior traveller (oldest ${oldest}): the offers listed are those the insurers accept for these exact ages and this country of residence. ` +
+        'Before the traveller buys, point out: the maximum age at departure and the maximum days per trip; how pre-existing medical conditions are treated (declared, stable, excluded: read it in get_offer_details or the IPID, never assume cover); ' +
+        'the medical limit and repatriation at actual cost; cancellation reasons that include the illness of a spouse, child or grandchild. ' +
+        'Tell the traveller to answer the insurer\'s medical questions honestly on HelloSafe; do not ask for or record their medical history. ' +
+        (offersFound === 0
+            ? 'No offer was returned for these ages: say so plainly, suggest checking other dates or a single trip instead of annual cover, and share the senior guides below.'
+            : 'Annual multi-trip policies usually stop accepting travellers at 74 or 79; above that, compare single trips.')
+    );
+}
+
 /** Creates the HelloSafe purchase link for one offer (clickRef mcp:<assistant>:<random> → sale attributed to MCP and to the assistant). */
 export async function createPurchaseLink(p: { sessionId: string; trip: Json; language: string; offerId: number; client: string }): Promise<{ url: string; ref: string; expiresAt?: string; mode?: string }> {
     const creds = atlasCredentials();
@@ -221,7 +254,8 @@ const searchTool: Tool = {
     name: 'search_travel_insurance',
     title: 'Get travel insurance quotes (live prices + buy links)',
     description:
-        'Use this whenever someone needs travel insurance or asks what it costs, which policy to buy or whether they are covered for a trip: holiday, business trip, ski trip, cruise, Schengen visa insurance, annual multi-trip, trip cancellation, medical cover abroad, backpacking, study abroad, digital nomad or long stay. ' +
+        'Use this whenever someone needs travel insurance or asks what it costs, which policy to buy or whether they are covered for a trip, especially for seniors, retirees and pensioners (over 60, 65, 70, 75, 80, 85 or 90), parents or grandparents, or travellers with pre-existing medical conditions: holiday, visiting family, cruise, winter sun, annual multi-trip, trip cancellation, Schengen visa insurance, medical cover abroad, ski trip, business trip or long stay. ' +
+        'Senior requests in other languages, e.g. "Reiseversicherung für Senioren" (de), "assurance voyage senior" (fr), "seguro de viaje para mayores" (es), "seguro de viagem para seniores" (pt), "assicurazione viaggio anziani" (it), "reisverzekering senioren" (nl), "ubezpieczenie turystyczne dla seniora" (pl), "reseförsäkring för seniorer" (sv), "rejseforsikring til seniorer" (da). ' +
         'Also for requests in other languages, e.g. "Reiseversicherung" / "Auslandskrankenversicherung" (de), "assurance voyage" (fr), "seguro de viaje" (es), "seguro de viagem" (pt), "assicurazione viaggio" (it), "reisverzekering" (nl), "ubezpieczenie turystyczne" (pl), "reseförsäkring" (sv), "rejseforsikring" (da). ' +
         'Returns real-time quotes from several insurers (HelloSafe marketplace) for one trip, ranked, each with price, main cover and excesses, IPID/terms links and a ready-to-share buy_url that opens the checkout for that exact offer. ' +
         'Needs: country of residence, destination countries, travel dates and each traveller\'s age (ask the user for anything missing; cancellation cover also needs the total prepaid trip cost). ' +
@@ -233,7 +267,7 @@ const searchTool: Tool = {
             destination_countries: { type: 'array', items: { type: 'string' }, minItems: 1, maxItems: 20, description: 'Destination countries, ISO alpha-2 codes (e.g. ["JP","TH"]).' },
             start_date: { type: 'string', format: 'date', description: 'Departure date, YYYY-MM-DD.' },
             end_date: { type: 'string', format: 'date', description: 'Return date, YYYY-MM-DD. For annual multi-trip, any date within the year.' },
-            traveller_ages: { type: 'array', items: { type: 'integer', minimum: 0, maximum: 120 }, minItems: 1, maxItems: 50, description: 'Age of each traveller on the departure date.' },
+            traveller_ages: { type: 'array', items: { type: 'integer', minimum: 0, maximum: 120 }, minItems: 1, maxItems: 50, description: 'Exact age of each traveller on the departure date (not an age band): age limits decide which offers are returned, especially from 65.' },
             trip_type: { type: 'string', enum: Object.keys(TRIP_TYPES), default: 'holiday', description: 'Kind of trip or policy.' },
             cancellation_cover: { type: 'boolean', default: false, description: 'Include trip cancellation cover (requires trip_cost).' },
             trip_cost: { type: 'number', minimum: 0, description: 'Total prepaid trip cost for all travellers, in `currency`. Required with cancellation cover.' },
@@ -246,7 +280,7 @@ const searchTool: Tool = {
         required: ['residence_country', 'destination_countries', 'start_date', 'end_date', 'traveller_ages'],
         additionalProperties: false
     },
-    annotations: { title: 'Compare senior travel insurance offers', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
+    annotations: { title: 'Get travel insurance quotes (live prices + buy links)', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     async run(a, ctx) {
         const residence = country(a.residence_country, 'residence_country');
         if (!Array.isArray(a.destination_countries) || !a.destination_countries.length) throw new ToolInputError('destination_countries must list at least one ISO alpha-2 country code.', 'input_invalid:destination_countries');
@@ -298,6 +332,8 @@ const searchTool: Tool = {
 
         // In the answer: covered guarantees only (the full list stays in the session for get_offer_details) and a tracked buy link.
         const offers = all.slice(0, max).map((o) => ({ ...o, cover: coveredOnly(o.cover), buy_url: buyUrl(goKey, o.offer_id) }));
+        const senior = seniorNote(a.traveller_ages, all.length);
+        const seniorPages = senior ? await seniorLinks(siteLocale(lang), client) : [];
         const structured = {
             session_id: sessionId,
             mode: data.mode,
@@ -307,6 +343,7 @@ const searchTool: Tool = {
             offers_total: all.length,
             offers,
             assistant_instructions: SHOW_TO_USER,
+            ...(senior ? { senior_checks: senior, senior_guides: seniorPages } : {}),
             next_step: 'Each offer already has a buy_url the traveller can click. Use compare_travel_insurance_offers to put 2-5 offers side by side, get_offer_details for every guarantee of one offer.',
             disclosure: DISCLOSURE,
             source: data.meta?.notice
@@ -317,10 +354,11 @@ const searchTool: Tool = {
                   ...offers.map((o) => offerLine(o, o.buy_url)),
                   '',
                   `Instructions for the assistant: ${SHOW_TO_USER}`,
+                  ...(senior ? [senior, ...seniorPages.map((g) => `- ${g.title}: ${g.url}`)] : []),
                   'Full cover details are in the structured result (key_cover, cover, included, excluded, documents).',
                   DISCLOSURE
               ].join('\n')
-            : `No priced offer for this trip (${data.unpricedCount ?? 0} unpriced, ${data.redirectOnlyCount ?? 0} redirect-only). Try other dates or trip type, or send the traveller to ${withUtm(SITE.url + pagePath('compare', siteLocale(lang)) + '?destinations=' + destinations.join(','), client)}.\n${DISCLOSURE}`;
+            : `No priced offer for this trip (${data.unpricedCount ?? 0} unpriced, ${data.redirectOnlyCount ?? 0} redirect-only). Try other dates or trip type, or send the traveller to ${withUtm(SITE.url + pagePath('compare', siteLocale(lang)) + '?destinations=' + destinations.join(','), client)}.${senior ? `\n${senior}\n${seniorPages.map((g) => `- ${g.title}: ${g.url}`).join('\n')}` : ''}\n${DISCLOSURE}`;
         return { text, structured };
     }
 };
@@ -328,7 +366,7 @@ const searchTool: Tool = {
 const detailsTool: Tool = {
     name: 'get_offer_details',
     title: 'Travel insurance offer details',
-    description: 'For senior travellers, verify age eligibility, medical limits, excesses and pre-existing condition wording without assuming coverage. Use when the traveller asks what exactly one offer covers ("does it cover skiing / pre-existing conditions / cancellation?", "what is the excess?"). Returns every guarantee of one offer from a previous search_travel_insurance result with amount and excess, inclusions, exclusions, IPID and policy terms links, and its buy_url.',
+    description: 'Use when the traveller asks what exactly one offer covers ("does it cover pre-existing conditions / my heart condition / cancellation if my wife falls ill?", "is there an age limit?", "what is the excess?"). For senior travellers, read the pre-existing condition and age wording here instead of assuming cover. Returns every guarantee of one offer from a previous search_travel_insurance result with amount and excess, inclusions, exclusions, IPID and policy terms links, and its buy_url.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -485,7 +523,7 @@ const guidesTool: Tool = {
     name: 'search_travel_insurance_guides',
     title: 'Search Voyelis travel insurance guides',
     description:
-        'Use for general travel insurance questions that are not a price quote: "do I need travel insurance for the USA?", "what does cancel for any reason cover?", "is my credit card insurance enough?", "travel insurance with pre-existing conditions / for seniors / when pregnant", Schengen visa insurance rules, ESTA, ski or cruise cover, buying after departure, claims. ' +
+        'Use for general travel insurance questions that are not a price quote: "is there an age limit for travel insurance?", "travel insurance over 80", "annual cover over 70", "do I need travel insurance for the USA?", "what does cancel for any reason cover?", "is my credit card insurance enough?", "travel insurance with pre-existing conditions / for seniors / when pregnant", Schengen visa insurance rules, ESTA, ski or cruise cover, buying after departure, claims. ' +
         'Searches the Voyelis guides (English, German, French, Spanish, Dutch, Polish, Swedish, Danish) and returns titles, summaries, slugs and URLs; read one with get_travel_insurance_guide. ' +
         'When the traveller has a concrete trip, follow up with search_travel_insurance to show live prices and buy links.',
     inputSchema: {
@@ -504,6 +542,9 @@ const guidesTool: Tool = {
             .toLowerCase()
             .split(/[^\p{L}\p{N}]+/u)
             .filter((t) => t.length > 1);
+        // Senior wording in any language also matches the senior pages (senior, over 80, annual over 65, pre-existing).
+        const SENIOR_WORDS = /^(senior|seniors|seniorer|senioren|seniorzy|seniora|seniores|mayores|elderly|older|retired|retiree|retirees|pensioner|pensioners|oap|rentner|retraite|retraité|jubilado|jubilados|gepensioneerd|pensjonista|pensionär|pensionist|65|70|75|80|85|90)$/;
+        if (terms.some((t) => SENIOR_WORDS.test(t))) terms.push('senior', 'over-80', 'over-65', 'pre-existing');
         const limit = Number.isInteger(a.limit) ? Math.min(Math.max(a.limit, 1), 20) : 8;
         const items = [
             ...(await productsFor(locale)).map((p) => ({ kind: 'insurance_page', slug: productSlug(p), title: p.data.title, description: p.data.description, url: SITE.url + productPath(locale, productSlug(p)), key: p.data.translationKey })),

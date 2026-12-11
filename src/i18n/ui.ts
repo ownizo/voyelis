@@ -3,6 +3,7 @@ import { nl } from './ui-nl';
 import { pl } from './ui-pl';
 import { sv } from './ui-sv';
 import { da } from './ui-da';
+import { SENIOR } from './senior';
 
 // Interface strings in every language. The English object defines the shape; the others must match it.
 
@@ -918,60 +919,31 @@ const es: UI = {
 
 export const UI_STRINGS: Record<Locale, UI> = { en, de, fr, es, nl, pl, sv, da };
 
-const SENIOR_COPY: Record<Locale, [string, string, string, string]> = {
-  "en": [
-    "Senior travel insurance",
-    "Travel with confidence",
-    "At every age.",
-    "Compare eligible travel insurance for travellers over 60, 65, 70, 75, 80, 85 and 90. Check medical limits, repatriation, cancellation and pre-existing condition exclusions. Availability depends on age, residence and policy terms."
-  ],
-  "de": [
-    "Reiseversicherung für Senioren",
-    "Sicher reisen",
-    "In jedem Alter.",
-    "Vergleichen Sie Reiseversicherungen ab 60, 65, 70, 75, 80, 85 und 90 Jahren. Prüfen Sie Krankenschutz, Rücktransport, Reiserücktritt und Ausschlüsse bei Vorerkrankungen. Angebote hängen von Alter, Wohnsitz und Bedingungen ab."
-  ],
-  "fr": [
-    "Assurance voyage senior",
-    "Voyagez sereinement",
-    "À tout âge.",
-    "Comparez les assurances voyage dès 60, 65, 70, 75, 80, 85 et 90 ans. Vérifiez les frais médicaux, le rapatriement, l’annulation et les exclusions liées aux maladies préexistantes. Les offres dépendent de l’âge, du domicile et des conditions."
-  ],
-  "es": [
-    "Seguro de viaje para mayores",
-    "Viaja con tranquilidad",
-    "A cualquier edad.",
-    "Compara seguros de viaje desde los 60, 65, 70, 75, 80, 85 y 90 años. Revisa gastos médicos, repatriación, cancelación y exclusiones por enfermedades preexistentes. La disponibilidad depende de la edad, residencia y condiciones."
-  ],
-  "nl": [
-    "Reisverzekering voor senioren",
-    "Reis met vertrouwen",
-    "Op elke leeftijd.",
-    "Vergelijk reisverzekeringen vanaf 60, 65, 70, 75, 80, 85 en 90 jaar. Controleer medische kosten, repatriëring, annulering en uitsluitingen voor bestaande aandoeningen. Aanbod hangt af van leeftijd, woonland en voorwaarden."
-  ],
-  "pl": [
-    "Ubezpieczenie podróżne dla seniorów",
-    "Podróżuj spokojnie",
-    "W każdym wieku.",
-    "Porównaj ubezpieczenia podróżne dla osób po 60, 65, 70, 75, 80, 85 i 90 roku życia. Sprawdź koszty leczenia, transport medyczny, rezygnację i wyłączenia chorób przewlekłych. Dostępność zależy od wieku, kraju zamieszkania i warunków."
-  ],
-  "sv": [
-    "Reseförsäkring för seniorer",
-    "Res med trygghet",
-    "I alla åldrar.",
-    "Jämför reseförsäkringar från 60, 65, 70, 75, 80, 85 och 90 år. Kontrollera sjukvård, hemtransport, avbeställning och undantag för befintliga sjukdomar. Utbudet beror på ålder, bosättningsland och villkor."
-  ],
-  "da": [
-    "Rejseforsikring for seniorer",
-    "Rejs med tryghed",
-    "I alle aldre.",
-    "Sammenlign rejseforsikringer fra 60, 65, 70, 75, 80, 85 og 90 år. Tjek sygdomsdækning, hjemtransport, afbestilling og undtagelser for eksisterende sygdomme. Tilbud afhænger af alder, bopæl og vilkår."
-  ]
-};
+/**
+ * Interface text for a language, with the senior positioning (src/i18n/senior.ts) applied on top of the base strings.
+ * Edit senior.ts for the keys it overrides (home hero, metas, FAQs, CTAs…); everything else comes from the objects above.
+ */
 export const t = (locale: Locale): UI => {
     const base = UI_STRINGS[locale];
-    const [label, title, accent, intro] = SENIOR_COPY[locale];
-    return { ...base, meta: { ...base.meta, homeTitle: 'Voyelis — ' + label, homeDescription: intro }, brand: { ...base.brand, slogan: title + '. ' + accent, tagline: label }, home: { ...base.home, eyebrow: label, title, accent, intro, types: base.home.types.filter((entry) => !['study', 'nomad'].includes(entry[2])) }, insurance: { ...base.insurance, title: label, eyebrow: label, h1: title, accent, intro, description: intro }, compare: { ...base.compare, title: label, eyebrow: label, h1: title, accent, intro, description: intro }, about: { ...base.about, title: 'Voyelis — ' + label, eyebrow: label, h1: title, accent, intro, description: intro } };
+    const s = SENIOR[locale];
+    return {
+        ...base,
+        meta: { ...base.meta, ...s.meta },
+        brand: { ...base.brand, tagline: s.tagline },
+        home: {
+            ...base.home,
+            ...s.home,
+            steps: s.home.steps,
+            why: s.home.why,
+            faqs: [...s.home.faqs, ...base.home.faqs.slice(0, 2)]
+        },
+        cta: { ...base.cta, ...s.cta },
+        compare: { ...base.compare, ...s.compare },
+        guides: { ...base.guides, ...s.guides },
+        insurance: { ...base.insurance, ...s.insurance },
+        about: { ...base.about, ...s.about },
+        mobileCta: s.mobileCta
+    } as UI;
 };
 
 /** Replaces {placeholders} in a string. */

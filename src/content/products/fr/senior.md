@@ -6,7 +6,7 @@ title: "Assurance voyage senior après 65 et 70 ans : ce qu’il faut vérifier"
 seoTitle: "Assurance voyage senior 65, 70, 75 ans et plus : comparer"
 description: "Assurance voyage senior 65, 70, 75 ans et plus : offres jusqu’à 99 ans, maladies préexistantes, annulation, rapatriement. Voyez les contrats qui acceptent votre âge."
 pubDate: 2026-11-29
-updatedDate: 2026-12-10
+updatedDate: 2026-12-11
 order: 2
 ctaLabel: Voir les offres qui acceptent mon âge
 compare:
@@ -110,6 +110,10 @@ Un retour après une fracture ou un problème cardiaque peut exiger un siège su
 ## Croisières et voyages fréquents
 
 En croisière, les soins à bord sont facturés en privé et une évacuation en mer coûte cher : voir [l’assurance croisière](key:cruise). Si vous voyagez souvent, vérifiez la limite d’âge des [contrats annuels](key:annual). Pour un séjour de plusieurs mois, voir notre page [assurance long séjour](product:long-stay).
+
+## Voyages fréquents après 65 ans
+
+Si vous voyagez plusieurs fois par an, les limites d’âge des contrats annuels sont détaillées dans notre guide de l’[assurance voyage annuelle senior](key:annual-over-65).
 
 ## Comment comparer
 

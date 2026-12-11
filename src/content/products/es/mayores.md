@@ -6,7 +6,7 @@ title: "Seguro de viaje para mayores de 65 y de 70 años: qué revisar"
 seoTitle: "Seguro de viaje para mayores de 65 y 70: comparar"
 description: "Seguro de viaje para mayores de 65 y 70 años: pólizas hasta 99 años, enfermedades previas, cancelación y repatriación. Mira qué seguros aceptan tu edad y compara."
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-11
 order: 2
 ctaLabel: Ver seguros que aceptan mi edad
 compare:
@@ -106,6 +106,10 @@ Volver tras una fractura o un problema cardíaco puede requerir un asiento extra
 ## Cruceros y viajes frecuentes
 
 En un crucero, la atención en el centro médico del barco se factura como privada y una evacuación en el mar es cara: consulta el [seguro para cruceros](key:cruise). Si viajas a menudo, revisa el límite de edad de las [pólizas anuales](key:annual).
+
+## Después de los 80 y viajes frecuentes
+
+Después de los 80, la elección se reduce rápido: lee nuestra guía del [seguro de viaje para mayores de 80](key:over-80). Si viajas varias veces al año, encontrarás los límites de edad de las pólizas anuales en la guía del [seguro de viaje anual para mayores de 65](key:annual-over-65).
 
 ## Cómo comparar
 
