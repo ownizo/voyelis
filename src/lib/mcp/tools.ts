@@ -246,7 +246,7 @@ const searchTool: Tool = {
         required: ['residence_country', 'destination_countries', 'start_date', 'end_date', 'traveller_ages'],
         additionalProperties: false
     },
-    annotations: { title: 'Compare travel insurance prices', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
+    annotations: { title: 'Compare senior travel insurance offers', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     async run(a, ctx) {
         const residence = country(a.residence_country, 'residence_country');
         if (!Array.isArray(a.destination_countries) || !a.destination_countries.length) throw new ToolInputError('destination_countries must list at least one ISO alpha-2 country code.', 'input_invalid:destination_countries');
@@ -328,7 +328,7 @@ const searchTool: Tool = {
 const detailsTool: Tool = {
     name: 'get_offer_details',
     title: 'Travel insurance offer details',
-    description: 'Use when the traveller asks what exactly one offer covers ("does it cover skiing / pre-existing conditions / cancellation?", "what is the excess?"). Returns every guarantee of one offer from a previous search_travel_insurance result with amount and excess, inclusions, exclusions, IPID and policy terms links, and its buy_url.',
+    description: 'For senior travellers, verify age eligibility, medical limits, excesses and pre-existing condition wording without assuming coverage. Use when the traveller asks what exactly one offer covers ("does it cover skiing / pre-existing conditions / cancellation?", "what is the excess?"). Returns every guarantee of one offer from a previous search_travel_insurance result with amount and excess, inclusions, exclusions, IPID and policy terms links, and its buy_url.',
     inputSchema: {
         type: 'object',
         properties: {
