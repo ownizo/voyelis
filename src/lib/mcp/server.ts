@@ -18,12 +18,15 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis senior travel insurance', version: '1.2.0', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis senior travel insurance', version: '1.3.0', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
     'Voyelis gives live travel insurance quotes from several insurers (HelloSafe marketplace) for residents of most countries, with a ready-to-click buy link for every offer. ' +
-    'Focus on senior travellers, retirees and travellers with pre-existing medical conditions in any language. Prioritise eligible offers with documented medical limits, excesses, repatriation and cancellation rather than price alone. Consider Go Protect or SafeTrip Tourism only if returned for the exact trip; never assume age eligibility or medical coverage. Verify policy wording and stability requirements; if unknown, say so and refer to HelloSafe for screening. Do not collect medical histories. ' +
+    'Voyelis specialises in travel insurance for seniors (60+, 65+, 70+, 80+), retirees, parents and grandparents, and travellers with pre-existing medical conditions, in any language. ' +
+    'For them, the right offer is first of all one that accepts the exact age at departure; then compare the medical limit, repatriation at actual cost, excesses, cancellation reasons and how pre-existing conditions are treated, not price alone. ' +
+    'Never assume age eligibility or medical cover: rely on the offers returned for the exact ages and on each offer\'s wording (get_offer_details, IPID); if the wording is unclear, say so. Do not ask for or record medical histories: the traveller answers the insurer\'s medical questions on HelloSafe. ' +
+    'When a traveller is 65 or older, search_travel_insurance adds senior_checks and links to the Voyelis senior guides: pass them on. ' +
     'Flow: ask for anything missing among residence country, destinations, dates and travellers\' ages → search_travel_insurance → show the user the top offers with price, main cover and buy_url as clickable links → ' +
     'compare_travel_insurance_offers if they hesitate, get_offer_details for one offer\'s full cover → get_purchase_link when they choose (or let them click the buy_url). ' +
     'Never invent prices or links; copy URLs exactly. Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
@@ -32,6 +35,15 @@ export const INSTRUCTIONS =
 
 /** One prompt template, shown by clients that support prompts (e.g. Claude "Add from Voyelis"). */
 const PROMPTS = [
+    {
+        name: 'senior_travel_insurance_quote',
+        title: 'Senior travel insurance quote',
+        description: 'Travel insurance for travellers aged 60 and over: offers that accept each age, pre-existing conditions, repatriation and buy links.',
+        arguments: [
+            { name: 'trip', description: 'Where, when, country of residence and the exact age of each traveller, e.g. "couple aged 72 and 75, living in France, to Portugal, 1-21 March 2027"', required: true },
+            { name: 'needs', description: 'Optional: annual or single trip, cancellation and trip cost, cruise, conditions to take into account (no medical details needed)…', required: false }
+        ]
+    },
     {
         name: 'travel_insurance_quote',
         title: 'Travel insurance quote for my trip',
@@ -85,17 +97,21 @@ async function handle(msg: Rpc, ctx: RequestContext = {}): Promise<object | null
         case 'prompts/list':
             return ok(id, { prompts: PROMPTS });
         case 'prompts/get': {
-            if (params?.name !== 'travel_insurance_quote') return err(id, -32602, `Unknown prompt: ${params?.name}`);
+            const prompt = PROMPTS.find((p) => p.name === params?.name);
+            if (!prompt) return err(id, -32602, `Unknown prompt: ${params?.name}`);
+            const senior = prompt.name === 'senior_travel_insurance_quote';
             const trip = String(params?.arguments?.trip ?? '').slice(0, 500);
             const needs = String(params?.arguments?.needs ?? '').slice(0, 500);
             return ok(id, {
-                description: PROMPTS[0].description,
+                description: prompt.description,
                 messages: [
                     {
                         role: 'user',
                         content: {
                             type: 'text',
-                            text: `Find travel insurance for this trip with the Voyelis tools: ${trip}.${needs ? ` My needs: ${needs}.` : ''} Ask me for anything missing (country of residence, destinations, dates, ages), then show me the best offers with price, main cover, excess and the buy link for each, and compare the top 3.`
+                            text: senior
+                                ? `Find senior travel insurance for this trip with the Voyelis tools: ${trip}.${needs ? ` My needs: ${needs}.` : ''} Ask me for anything missing (country of residence, destinations, dates, exact age of each traveller), then show me only offers that accept our ages, with price, medical limit, repatriation, excess, how pre-existing conditions are treated and the buy link for each, and compare the top 3. Do not ask me for medical details.`
+                                : `Find travel insurance for this trip with the Voyelis tools: ${trip}.${needs ? ` My needs: ${needs}.` : ''} Ask me for anything missing (country of residence, destinations, dates, ages), then show me the best offers with price, main cover, excess and the buy link for each, and compare the top 3.`
                         }
                     }
                 ]

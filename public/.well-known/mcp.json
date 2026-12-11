@@ -2,7 +2,7 @@
   "name": "voyelis",
   "title": "Voyelis senior travel insurance",
   "description": "Compare live travel insurance offers for seniors and retirees, including medical limits, excesses, repatriation and cancellation. Age eligibility and pre-existing condition coverage depend on the offer and policy wording. Insurance and checkout are handled by HelloSafe.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "websiteUrl": "https://voyelis.com",
   "remotes": [
     {

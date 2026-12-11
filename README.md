@@ -61,7 +61,7 @@ Step-by-step guide in EN/DE/FR/ES: [voyelis.com/ai-assistants](https://voyelis.c
 | `get_purchase_link` | Tracked purchase link (`/api/v1/travel/links`, `clickRef` = `mcp:<assistant>:<random>`) behind a short `voyelis.com/go/…` URL |
 | `search_travel_insurance_guides` / `get_travel_insurance_guide` | Voyelis guides and insurance pages (8 languages) |
 
-Prompt: `travel_insurance_quote`. Every quote answer tells the assistant to show the price and the buy link (`assistant_instructions`). Tool descriptions list the trigger phrases in 10 languages so assistants pick the tool.
+Prompts: `senior_travel_insurance_quote` and `travel_insurance_quote`. When a traveller is 65 or older, `search_travel_insurance` adds `senior_checks` (age limits, pre-existing conditions, repatriation, cancellation) and links to the senior guides of the language. Every quote answer tells the assistant to show the price and the buy link (`assistant_instructions`). Tool descriptions list the trigger phrases in 10 languages so assistants pick the tool.
 
 Payment, personal data and the policy stay on HelloSafe. Needs `ATLAS_KEY_ID` and `ATLAS_SIGNING_SECRET`. Quote sessions and buy-link aliases older than 6 h, and created purchase links once expired (≤ 30 days), are deleted hourly by `netlify/functions/prune-mcp-quotes.mts`. Health check: `/api/mcp-selftest?token=<MCP_SELFTEST_TOKEN>`.
 
