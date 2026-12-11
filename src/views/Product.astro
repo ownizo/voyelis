@@ -2,6 +2,7 @@
 // Commercial page: one traveller profile, with editorial content and the comparator embedded and prefilled.
 import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
+import SeniorContext from '../components/SeniorContext.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import ProductPicks from '../components/ProductPicks.astro';
@@ -71,6 +72,7 @@ const pageLd = {
             <a href="#compare-form" data-cta="hero" class="btn-cta mt-8 px-8 py-4 text-base">{post.data.ctaLabel ?? ui.cta.button}</a>
         </div>
     </header>
+    <SeniorContext locale={locale} />
 
     {post.data.answer && <DirectAnswer text={post.data.answer} locale={locale} />}
 

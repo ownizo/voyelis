@@ -1,0 +1,40 @@
+---
+import type { Locale } from '../i18n/routes';
+const { locale } = Astro.props as { locale: Locale };
+const copy: Record<Locale, [string,string]> = {
+  "en": [
+    "For senior travellers",
+    "Check the maximum age at departure and return, the medical limit and excess, and whether emergency evacuation and repatriation are covered. Ask HelloSafe whether existing conditions, recent treatment or changes in medication affect eligibility. For cruises and longer stays, confirm the trip type and maximum duration. Compare live offers for your exact age and residence; a policy appearing in the comparison does not guarantee coverage of an existing condition."
+  ],
+  "de": [
+    "Für ältere Reisende",
+    "Prüfen Sie das Höchstalter bei Abreise und Rückkehr, die medizinische Deckung und Selbstbeteiligung sowie Rücktransport und Evakuierung. Klären Sie mit HelloSafe, ob Vorerkrankungen, kürzliche Behandlungen oder Medikamentenänderungen den Schutz beeinflussen. Bei Kreuzfahrten und längeren Aufenthalten sind Reiseart und Höchstdauer wichtig. Vergleichen Sie Angebote für Ihr genaues Alter und Ihren Wohnsitz; ein Angebot garantiert keinen Schutz für Vorerkrankungen."
+  ],
+  "fr": [
+    "Pour les voyageurs seniors",
+    "Vérifiez l’âge maximal au départ et au retour, le plafond médical, la franchise, l’évacuation et le rapatriement. Demandez à HelloSafe si les maladies préexistantes, les soins récents ou les changements de traitement affectent l’éligibilité. Pour les croisières et longs séjours, vérifiez le type et la durée du voyage. Une offre disponible ne garantit pas la couverture d’une maladie préexistante."
+  ],
+  "es": [
+    "Para viajeros mayores",
+    "Comprueba la edad máxima a la salida y al regreso, el límite médico, la franquicia, la evacuación y la repatriación. Consulta con HelloSafe si las enfermedades previas, tratamientos recientes o cambios de medicación afectan a la elegibilidad. En cruceros y estancias largas, revisa el tipo y duración del viaje. Una oferta disponible no garantiza la cobertura de enfermedades preexistentes."
+  ],
+  "nl": [
+    "Voor senioren",
+    "Controleer de maximumleeftijd bij vertrek en terugkeer, medische dekking, eigen risico, evacuatie en repatriëring. Vraag HelloSafe of bestaande aandoeningen, recente behandelingen of gewijzigde medicatie invloed hebben op de acceptatie. Controleer bij cruises en lange reizen het reistype en de maximale duur. Een beschikbaar aanbod garandeert geen dekking voor bestaande aandoeningen."
+  ],
+  "pl": [
+    "Dla seniorów",
+    "Sprawdź maksymalny wiek w dniu wyjazdu i powrotu, limit kosztów leczenia, udział własny, ewakuację i transport medyczny. Zapytaj HelloSafe, czy choroby przewlekłe, niedawne leczenie lub zmiana leków wpływają na dostępność ochrony. Przy rejsach i długich pobytach sprawdź rodzaj i maksymalny czas podróży. Dostępna oferta nie gwarantuje ochrony chorób istniejących wcześniej."
+  ],
+  "sv": [
+    "För seniorer",
+    "Kontrollera högsta ålder vid avresa och hemkomst, vårdbelopp, självrisk, evakuering och hemtransport. Fråga HelloSafe om befintliga sjukdomar, nylig behandling eller ändrad medicinering påverkar möjligheten att teckna försäkring. Kontrollera restyp och maximal längd för kryssningar och längre vistelser. Ett tillgängligt erbjudande garanterar inte skydd för befintliga sjukdomar."
+  ],
+  "da": [
+    "For seniorer",
+    "Kontrollér maksimal alder ved afrejse og hjemkomst, sygedækning, selvrisiko, evakuering og hjemtransport. Spørg HelloSafe, om eksisterende sygdomme, nylig behandling eller ændret medicin påvirker muligheden for dækning. Ved krydstogter og længere ophold skal rejsetype og maksimal varighed kontrolleres. Et tilgængeligt tilbud garanterer ikke dækning af eksisterende sygdomme."
+  ]
+};
+const [heading, body] = copy[locale];
+---
+<aside class="container-vy py-6"><div class="max-w-3xl rounded-2xl border border-ink/15 p-6"><h2 class="text-xl">{heading}</h2><p class="mt-3 leading-relaxed">{body}</p></div></aside>

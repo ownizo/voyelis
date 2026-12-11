@@ -1,6 +1,7 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
+import SeniorContext from '../components/SeniorContext.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import PageImage from '../components/PageImage.astro';
@@ -79,6 +80,7 @@ const crumbs = breadcrumbLd([
                 </p>
             </div>
         </header>
+    <SeniorContext locale={locale} />
 
         {post.data.answer && <DirectAnswer text={post.data.answer} locale={locale} />}
         {post.data.quoteWidget && <GuideQuote locale={locale} defaults={post.data.compare ?? {}} />}
