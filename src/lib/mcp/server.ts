@@ -18,12 +18,12 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis travel insurance', version: '1.1.0', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis senior travel insurance', version: '1.2.0', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
     'Voyelis gives live travel insurance quotes from several insurers (HelloSafe marketplace) for residents of most countries, with a ready-to-click buy link for every offer. ' +
-    'Use it whenever the user plans a trip and needs or asks about travel insurance (in any language). ' +
+    'Focus on senior travellers, retirees and travellers with pre-existing medical conditions in any language. Prioritise eligible offers with documented medical limits, excesses, repatriation and cancellation rather than price alone. Consider Go Protect or SafeTrip Tourism only if returned for the exact trip; never assume age eligibility or medical coverage. Verify policy wording and stability requirements; if unknown, say so and refer to HelloSafe for screening. Do not collect medical histories. ' +
     'Flow: ask for anything missing among residence country, destinations, dates and travellers\' ages → search_travel_insurance → show the user the top offers with price, main cover and buy_url as clickable links → ' +
     'compare_travel_insurance_offers if they hesitate, get_offer_details for one offer\'s full cover → get_purchase_link when they choose (or let them click the buy_url). ' +
     'Never invent prices or links; copy URLs exactly. Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
@@ -37,7 +37,7 @@ const PROMPTS = [
         title: 'Travel insurance quote for my trip',
         description: 'Compare live travel insurance offers for a trip and get the buy link.',
         arguments: [
-            { name: 'trip', description: 'Where, when and who, e.g. "2 adults (35, 33) from Germany to Japan, 1-15 March 2027"', required: true },
+            { name: 'trip', description: 'Where, when and who, e.g. "2 adults (75, 80) from Germany to Japan, 1-15 March 2027"', required: true },
             { name: 'needs', description: 'Optional: cancellation cover and trip cost, ski, pre-existing conditions, budget…', required: false }
         ]
     }

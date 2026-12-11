@@ -1,8 +1,8 @@
 {
   "name": "voyelis",
-  "title": "Voyelis travel insurance",
-  "description": "Live travel insurance quotes from several insurers for residents of most countries, side-by-side comparison, full cover and excesses, and a ready-to-click buy link for every offer. Voyelis is a marketing platform; insurance is sold by HELLO SAFE SAS (ORIAS 21008038).",
-  "version": "1.1.0",
+  "title": "Voyelis senior travel insurance",
+  "description": "Compare live travel insurance offers for seniors and retirees, including medical limits, excesses, repatriation and cancellation. Age eligibility and pre-existing condition coverage depend on the offer and policy wording. Insurance and checkout are handled by HelloSafe.",
+  "version": "1.2.0",
   "websiteUrl": "https://voyelis.com",
   "remotes": [
     {

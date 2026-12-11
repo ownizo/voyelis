@@ -14,7 +14,7 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const h = ui.home;
-const guides = (await guidesFor(locale)).filter((g) => g.data.featured).slice(0, 3);
+const guides = (await guidesFor(locale)).filter((g) => ['pre-existing', 'over-80', 'annual-over-65', 'cruise', 'evacuation-repatriation'].includes(g.data.translationKey)).slice(0, 3);
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)]));
 const compare = pagePath('compare', locale);
 // "Most searched" links: the pages with the most search demand (senior cover, price, Schengen visa, pre-existing conditions, annual).
@@ -23,7 +23,7 @@ const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey
 const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado', nl: 'Meest gezocht', pl: 'Najczęściej wyszukiwane', sv: 'Mest sökt', da: 'Mest søgt' };
 const popular = [
     ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
-    ...['cost', 'schengen', 'pre-existing', locale === 'en' ? 'annual-over-65' : 'annual', 'over-80']
+    ...['pre-existing', 'over-80', 'cruise', 'evacuation-repatriation', locale === 'en' ? 'annual-over-65' : 'annual']
         .map((k) => allGuides.find((g) => g.data.translationKey === k))
         .filter((g): g is (typeof allGuides)[number] => !!g)
         .map((g) => ({ href: guidePath(locale, guideSlug(g)), title: g.data.title }))
