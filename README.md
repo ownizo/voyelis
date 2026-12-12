@@ -4,7 +4,7 @@
 
 **Go further. Fully covered.** — voyelis.com
 
-Digital marketing and comparison platform for travel insurance, **focused on senior travellers (60+, 65+, 70+, 80+)** since December 2026, in **English, German, French, Spanish, Dutch, Polish, Swedish and Danish**. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
+Digital marketing and comparison platform for travel insurance, **focused on senior travellers in the United Kingdom** until that market converts. Other languages stay published; new commercial work (offers, prices, follow-up) is English first. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
 
 Languages are limited to those supported by the HelloSafe subscription funnel (26 languages, no Chinese or Hebrew).
 

@@ -12,7 +12,7 @@ export const sv: UI = {
         slogan: 'Res längre. Fullt skyddad.',
         tagline: 'Jämförelsen av reseförsäkringar där skyddet går före priset.'
     },
-    nav: { compare: 'Jämför', guides: 'Guider', about: 'Om oss', insurance: 'Reseförsäkring', simulator: 'Kalkylator för sjukvårdsskydd', cta: 'Jämför försäkringar', menu: 'Öppna menyn', language: 'Språk' },
+    nav: { compare: 'Jämför', guides: 'Guider', about: 'Om oss', insurance: 'Reseförsäkring', simulator: 'Kalkylator för sjukvårdsskydd', cta: 'Se mitt pris', menu: 'Öppna menyn', language: 'Språk' },
     langSuggest: { text: 'Den här sidan finns också på svenska.', go: 'Byt', dismiss: 'Stäng' },
     home: {
         eyebrow: 'Jämför reseförsäkringar',
@@ -20,7 +20,7 @@ export const sv: UI = {
         accent: 'Fullt skyddad.',
         intro: 'Jämför reseförsäkringar från flera försäkringsbolag med några klick. Titta först på sjukvårdsskyddet, inte bara priset: den billigaste försäkringen är värdelös om den sviker dig på ett sjukhus utomlands.',
         trust: ['Gratis och utan personuppgifter', 'Aktuella priser från flera bolag', 'Villkor och IPID vid varje erbjudande'],
-        formTitle: 'Vart ska du resa?',
+        formTitle: 'Se mitt pris',
         stepsEyebrow: 'Så fungerar det',
         stepsTitle: 'Tre steg,',
         stepsAccent: 'inget pappersarbete',
@@ -66,7 +66,7 @@ export const sv: UI = {
         faqTitle: 'Vanliga frågor',
         faqs: [
             ['Vem säljer försäkringarna jag jämför på Voyelis?', 'HelloSafe (HELLO SAFE SAS), en auktoriserad försäkringsförmedlare registrerad i Frankrike hos ORIAS med nr 21008038. Du jämför gratis på Voyelis och köper säkert online hos HelloSafe, som också sköter betalning och kundtjänst. Voyelis är den digitala marknadsförings- och jämförelseplattformen som samlar erbjudandena.'],
-            ['Är jämförelsen gratis?', 'Ja. Att jämföra är gratis och vi frågar inte efter namn, e-post eller telefonnummer. Priset du ser är priset du betalar hos HelloSafe.'],
+            ['Är jämförelsen gratis?', 'Ja. Att jämföra är gratis och vi frågar inte efter namn eller telefon. När du sett priset kan du lämna en e-post om du vill ha en påminnelse. Priset du ser är priset du betalar.'],
             ['I vilken ordning visas erbjudandena?', 'Jämförelsen kommer från HelloSafe. Erbjudandena visas efter pris och du kan när som helst sortera efter skydd. Voyelis påverkar inte ordningen.'],
             ['Kan jag köpa försäkring om jag redan har rest?', 'Vissa bolag godtar resenärer som redan är utomlands, oftast med en karenstid. Ange dina verkliga datum så visas bara erbjudanden som godtar dem.'],
             ['Vem kontaktar jag vid en skada?', 'Ditt försäkringsbolag eller dess larmcentral, enligt uppgifterna i dina försäkringshandlingar. HelloSafe hjälper till med frågor om köpet.']
@@ -75,10 +75,19 @@ export const sv: UI = {
     cta: {
         title: 'Jämför innan du reser',
         text: 'Berätta vart du ska, när och med vem, och jämför skyddet som finns för din resa.',
-        button: 'Jämför försäkringar',
-        secure: 'Jämför gratis här. Köp säkert online hos {partner}, en auktoriserad försäkringsförmedlare (ORIAS nr {orias}).',
+        button: 'Se mitt pris',
+        secure: 'Priset du ser är priset du betalar.',
         asideTitle: 'Ska du resa snart?',
         asideText: 'Se försäkringarna för din resa och jämför sjukvårdsskyddet.'
+    },
+    lead: {
+        title: 'Inte redo att köpa?',
+        text: 'Lämna din e-post så skickar vi tillbaka den här sidan. Inget samtal. Vi hanterar varken försäkringen eller skadan.',
+        placeholder: 'E-postadress',
+        button: 'Mejla mig priset',
+        thanks: 'Sparat. Vi mejlar den här sidan så att du kan slutföra jämförelsen.',
+        error: 'Ange en giltig e-postadress.',
+        privacy: 'Vi sparar adressen bara för att följa upp jämförelsen du just såg.'
     },
     compare: {
         title: 'Jämför reseförsäkringar',

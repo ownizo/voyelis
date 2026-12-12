@@ -3,8 +3,18 @@
   "name": "io.github.ownizo/voyelis",
   "title": "Voyelis senior travel insurance",
   "description": "Live travel insurance quotes for seniors and every traveller: age limits, comparison and buy links.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "websiteUrl": "https://voyelis.com",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "operator": "Ownizo, Unipessoal Lda., Av. do Atlântico 16, Esc. 5.07, 1990-019 Lisboa, Portugal",
+      "contact": "info@voyelis.com",
+      "privacyPolicy": "https://voyelis.com/privacy",
+      "documentation": "https://voyelis.com/ai-assistants",
+      "logo": "https://voyelis.com/icon-512.png",
+      "checkout": "HelloSafe (HELLO SAFE SAS), ORIAS 21008038. Voyelis does not sell the policy."
+    }
+  },
   "icons": [
     {
       "src": "https://voyelis.com/icon-512.png",

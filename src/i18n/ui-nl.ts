@@ -12,7 +12,7 @@ export const nl: UI = {
         slogan: 'Verder reizen. Goed verzekerd.',
         tagline: 'De reisverzekeringsvergelijker die dekking boven prijs zet.'
     },
-    nav: { compare: 'Vergelijken', guides: 'Gidsen', about: 'Over ons', insurance: 'Reisverzekering', simulator: 'Calculator medische dekking', cta: 'Vergelijk verzekeringen', menu: 'Menu openen', language: 'Taal' },
+    nav: { compare: 'Vergelijken', guides: 'Gidsen', about: 'Over ons', insurance: 'Reisverzekering', simulator: 'Calculator medische dekking', cta: 'Mijn prijs zien', menu: 'Menu openen', language: 'Taal' },
     langSuggest: { text: 'Deze pagina is ook beschikbaar in het Nederlands.', go: 'Wisselen', dismiss: 'Sluiten' },
     home: {
         eyebrow: 'Reisverzekeringen vergelijken',
@@ -20,7 +20,7 @@ export const nl: UI = {
         accent: 'Goed verzekerd.',
         intro: 'Vergelijk in een paar klikken reisverzekeringen van meerdere verzekeraars. Kijk eerst naar de medische dekking, niet alleen naar de prijs: de goedkoopste polis is niets waard als hij je in een buitenlands ziekenhuis in de steek laat.',
         trust: ['Gratis en zonder persoonsgegevens', 'Actuele prijzen van meerdere verzekeraars', 'Polisdocumenten bij elk aanbod'],
-        formTitle: 'Waar ga je naartoe?',
+        formTitle: 'Mijn prijs zien',
         stepsEyebrow: 'Zo werkt het',
         stepsTitle: 'Drie stappen,',
         stepsAccent: 'geen papierwerk',
@@ -66,7 +66,7 @@ export const nl: UI = {
         faqTitle: 'Veelgestelde vragen',
         faqs: [
             ['Wie verkoopt de polissen die ik op Voyelis vergelijk?', 'HelloSafe (HELLO SAFE SAS), een erkende verzekeringstussenpersoon, in Frankrijk geregistreerd bij ORIAS onder nr. 21008038. Je vergelijkt gratis op Voyelis en sluit veilig online af bij HelloSafe, dat ook de betaling en klantenservice verzorgt. Voyelis is het digitale marketing- en vergelijkingsplatform dat het aanbod samenbrengt.'],
-            ['Is vergelijken gratis?', 'Ja. Vergelijken is gratis en we vragen niet om je naam, e-mail of telefoonnummer. De prijs die je ziet, betaal je ook bij HelloSafe.'],
+            ['Is vergelijken gratis?', 'Ja. Vergelijken is gratis en we vragen niet om je naam of telefoon. Na de prijs kun je een e-mail achterlaten als je een herinnering wilt. De prijs die je ziet, is de prijs die je betaalt.'],
             ['Hoe is het aanbod gesorteerd?', 'De vergelijking komt van HelloSafe. Het aanbod staat standaard op prijs en je kunt altijd op dekking sorteren. Voyelis heeft geen invloed op de volgorde.'],
             ['Kan ik een verzekering afsluiten als ik al vertrokken ben?', 'Sommige verzekeraars accepteren reizigers die al in het buitenland zijn, meestal met een wachttijd. Vul je echte data in: je ziet dan alleen het aanbod dat die accepteert.'],
             ['Bij wie meld ik schade?', 'Bij je verzekeraar of de alarmcentrale, met de gegevens uit je polisdocumenten. HelloSafe helpt bij vragen over je aankoop.']
@@ -75,10 +75,19 @@ export const nl: UI = {
     cta: {
         title: 'Vergelijk voor vertrek',
         text: 'Vertel waar je naartoe gaat, wanneer en met wie, en vergelijk de dekking die voor je reis beschikbaar is.',
-        button: 'Vergelijk verzekeringen',
-        secure: 'Vergelijk hier gratis. Sluit veilig online af bij {partner}, een erkende verzekeringstussenpersoon (ORIAS nr. {orias}).',
+        button: 'Mijn prijs zien',
+        secure: 'De prijs die je ziet, is de prijs die je betaalt.',
         asideTitle: 'Ga je binnenkort op reis?',
         asideText: 'Bekijk de polissen voor je reis en vergelijk de medische dekking.'
+    },
+    lead: {
+        title: 'Nog niet klaar om te kopen?',
+        text: 'Laat je e-mail achter en we sturen deze pagina terug. Geen telefoontje. Wij behandelen de polis en de schade niet.',
+        placeholder: 'E-mailadres',
+        button: 'Mail me de prijs',
+        thanks: 'Opgeslagen. We mailen je deze pagina zodat je de vergelijking kunt afmaken.',
+        error: 'Vul een geldig e-mailadres in.',
+        privacy: 'We bewaren dit adres alleen om op deze vergelijking terug te komen.'
     },
     compare: {
         title: 'Reisverzekeringen vergelijken',

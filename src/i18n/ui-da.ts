@@ -12,7 +12,7 @@ export const da: UI = {
         slogan: 'Rejs længere. Fuldt dækket.',
         tagline: 'Sammenligningen af rejseforsikringer, hvor dækning går forud for pris.'
     },
-    nav: { compare: 'Sammenlign', guides: 'Guides', about: 'Om os', insurance: 'Rejseforsikring', simulator: 'Beregner for sygedækning', cta: 'Sammenlign forsikringer', menu: 'Åbn menuen', language: 'Sprog' },
+    nav: { compare: 'Sammenlign', guides: 'Guides', about: 'Om os', insurance: 'Rejseforsikring', simulator: 'Beregner for sygedækning', cta: 'Se min pris', menu: 'Åbn menuen', language: 'Sprog' },
     langSuggest: { text: 'Denne side findes også på dansk.', go: 'Skift', dismiss: 'Luk' },
     home: {
         eyebrow: 'Sammenlign rejseforsikringer',
@@ -20,7 +20,7 @@ export const da: UI = {
         accent: 'Fuldt dækket.',
         intro: 'Sammenlign rejseforsikringer fra flere selskaber med få klik. Se først på sygedækningen, ikke kun prisen: den billigste forsikring er intet værd, hvis den svigter dig på et hospital i udlandet.',
         trust: ['Gratis og uden personoplysninger', 'Aktuelle priser fra flere selskaber', 'Vilkår og IPID ved hvert tilbud'],
-        formTitle: 'Hvor skal du hen?',
+        formTitle: 'Se min pris',
         stepsEyebrow: 'Sådan virker det',
         stepsTitle: 'Tre trin,',
         stepsAccent: 'intet papirarbejde',
@@ -66,7 +66,7 @@ export const da: UI = {
         faqTitle: 'Ofte stillede spørgsmål',
         faqs: [
             ['Hvem sælger de forsikringer, jeg sammenligner på Voyelis?', 'HelloSafe (HELLO SAFE SAS), en autoriseret forsikringsformidler registreret i Frankrig hos ORIAS med nr. 21008038. Du sammenligner gratis på Voyelis og køber sikkert online hos HelloSafe, som også står for betaling og kundeservice. Voyelis er den digitale markedsførings- og sammenligningsplatform, der samler tilbuddene.'],
-            ['Er sammenligningen gratis?', 'Ja. Det er gratis at sammenligne, og vi spørger ikke om navn, e-mail eller telefonnummer. Prisen, du ser, er prisen, du betaler hos HelloSafe.'],
+            ['Er sammenligningen gratis?', 'Ja. Det er gratis at sammenligne, og vi spørger ikke om navn eller telefon. Når du har set prisen, kan du efterlade en e-mail, hvis du vil mindes. Prisen, du ser, er prisen, du betaler.'],
             ['I hvilken rækkefølge vises tilbuddene?', 'Sammenligningen kommer fra HelloSafe. Tilbuddene vises efter pris, og du kan altid sortere efter dækning. Voyelis påvirker ikke rækkefølgen.'],
             ['Kan jeg købe forsikring, hvis jeg allerede er rejst?', 'Nogle selskaber accepterer rejsende, der allerede er i udlandet, oftest med en karenstid. Angiv dine rigtige datoer, så vises kun tilbud, der accepterer dem.'],
             ['Hvem kontakter jeg ved en skade?', 'Dit forsikringsselskab eller dets alarmcentral, ifølge oplysningerne i dine forsikringspapirer. HelloSafe hjælper med spørgsmål om købet.']
@@ -75,10 +75,19 @@ export const da: UI = {
     cta: {
         title: 'Sammenlign før du rejser',
         text: 'Fortæl, hvor du skal hen, hvornår og med hvem, og sammenlign den dækning, der findes til din rejse.',
-        button: 'Sammenlign forsikringer',
-        secure: 'Sammenlign gratis her. Køb sikkert online hos {partner}, en autoriseret forsikringsformidler (ORIAS nr. {orias}).',
+        button: 'Se min pris',
+        secure: 'Prisen, du ser, er prisen, du betaler.',
         asideTitle: 'Skal du snart rejse?',
         asideText: 'Se forsikringerne til din rejse og sammenlign sygedækningen.'
+    },
+    lead: {
+        title: 'Ikke klar til at købe?',
+        text: 'Skriv din e-mail, så sender vi denne side tilbage. Intet opkald. Vi håndterer hverken policen eller skaden.',
+        placeholder: 'E-mailadresse',
+        button: 'Send mig prisen',
+        thanks: 'Gemt. Vi sender denne side, så du kan gøre sammenligningen færdig.',
+        error: 'Skriv en gyldig e-mailadresse.',
+        privacy: 'Vi gemmer kun adressen for at følge op på den sammenligning, du lige har set.'
     },
     compare: {
         title: 'Sammenlign rejseforsikringer',

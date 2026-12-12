@@ -57,8 +57,15 @@ const popular = [
                 <h1 class="mt-6">
                     {h.title}<br /><span class="accent">{h.accent}</span>
                 </h1>
-                <p class="mt-7 max-w-xl text-lg leading-relaxed text-ink-soft">{h.intro}</p>
-                <ul class="mt-8 space-y-3">
+                <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft">{h.intro}</p>
+                {
+                    locale === 'en' && (
+                        <p class="mt-4 max-w-xl text-sm leading-relaxed text-ink-soft">
+                            Quoted 10 December 2026, one traveller, no cancellation cover. Mutuaide and AIG were among the insurers. The price you see below is the price you pay.
+                        </p>
+                    )
+                }
+                <ul class="mt-6 hidden space-y-3 lg:block">
                     {
                         h.trust.map((item) => (
                             <li class="flex items-center gap-3 text-sm font-semibold">
@@ -81,10 +88,24 @@ const popular = [
                 </div>
             </div>
             <div id="compare" class="scroll-mt-24">
-                <h2 class="sr-only">{h.formTitle}</h2>
+                <h2 class="mb-3 text-2xl">{h.formTitle}</h2>
                 <QuoteForm locale={locale} />
             </div>
         </div>
+        <ul class="container-vy mt-6 space-y-3 pb-6 lg:hidden">
+            {
+                h.trust.map((item) => (
+                    <li class="flex items-center gap-3 text-sm font-semibold">
+                        <span class="flex h-6 w-6 items-center justify-center rounded-full bg-lagoon text-white">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        {item}
+                    </li>
+                ))
+            }
+        </ul>
     </section>
 
     <section class="container-vy mt-8">

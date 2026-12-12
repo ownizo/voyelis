@@ -31,7 +31,11 @@ Un compteur interne, sans cookies, enregistre chaque page vue : adresse de la pa
 
 Si vous nous écrivez, nous traitons les données transmises (nom, e-mail et message) pour vous répondre.
 
-### e) Cookies et stockage local
+### e) Rappel de devis
+
+Après avoir vu un prix, et seulement si vous n’avez pas acheté, vous pouvez laisser une adresse e-mail pour que nous vous renvoyions la page. Nous conservons l’adresse, la page, le pays de résidence, les codes de destination et les âges indiqués. Nous ne demandons pas de téléphone et nous ne gérons ni le contrat ni le sinistre. Vous pouvez demander l’effacement à tout moment.
+
+### f) Cookies et stockage local
 
 Voir la [politique cookies](/fr/cookies).
 

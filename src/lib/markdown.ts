@@ -110,9 +110,20 @@ export const CTA_TEXT: Record<Locale, { eyebrow: string; label: string; note: st
 };
 
 /** Comparator URL with the prefill of a guide's frontmatter. */
-export function compareHref(lang: Locale, compare?: { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean }): string {
+export type ComparePrefill = { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean; ages?: number[] };
+
+/** Ages the comparator should open with when the page is about a specific age. Destination guides leave age blank. */
+const PREFILL_AGES: Record<string, number[]> = { senior: [65], 'over-80': [80], 'annual-over-65': [70] };
+
+export function enrichCompare(compare?: ComparePrefill, translationKey?: string): ComparePrefill {
+    const ages = compare?.ages?.length ? compare.ages : translationKey ? PREFILL_AGES[translationKey] : undefined;
+    return { ...compare, ...(ages ? { ages } : {}) };
+}
+
+export function compareHref(lang: Locale, compare?: ComparePrefill): string {
     const q = new URLSearchParams();
     if (compare?.destinations?.length) q.set('destinations', compare.destinations.join(','));
+    if (compare?.ages?.length) q.set('ages', compare.ages.join(','));
     if (compare?.purpose) q.set('purpose', compare.purpose);
     if (compare?.cancellation) q.set('cancellation', '1');
     if (compare?.extreme) q.set('extreme', '1');
@@ -142,7 +153,7 @@ export function rehypeContextualCta() {
         const T = CTA_TEXT[lang];
         // On commercial pages, and on guides that embed it (`quoteWidget`), the comparator is on the page itself.
         const embedded = isProduct || fm.quoteWidget === true;
-        const href = embedded ? '#compare-form' : compareHref(lang, fm.compare);
+        const href = embedded ? '#compare-form' : compareHref(lang, enrichCompare(fm.compare, typeof fm.translationKey === 'string' ? fm.translationKey : undefined));
         const label = fm.ctaLabel ?? T.label;
         const kids = tree.children ?? [];
 

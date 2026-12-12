@@ -15,7 +15,7 @@ import { LOCALE_META, guidePath, pagePath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug } from '../lib/content';
 import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
 import { SITE } from '../site';
-import { compareHref } from '../lib/markdown';
+import { compareHref, enrichCompare } from '../lib/markdown';
 import { imageFor } from '../lib/images';
 
 interface Props {
@@ -37,7 +37,8 @@ const related = [...picked, ...all.filter((p) => !picked.includes(p) && p.data.c
 const a = ui.article;
 const image = imageFor('guide', post.data.translationKey);
 // Guides that embed the comparator send every call to action to it instead of the compare page.
-const ctaHref = post.data.quoteWidget ? '#compare-form' : compareHref(locale, post.data.compare);
+const compare = enrichCompare(post.data.compare, post.data.translationKey);
+const ctaHref = post.data.quoteWidget ? '#compare-form' : compareHref(locale, compare);
 
 const dateFmt = new Intl.DateTimeFormat(LOCALE_META[locale].intl, { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
@@ -82,7 +83,7 @@ const crumbs = breadcrumbLd([
         </header>
 
         {post.data.answer && <DirectAnswer text={post.data.answer} locale={locale} />}
-        {post.data.quoteWidget && <GuideQuote locale={locale} defaults={post.data.compare ?? {}} />}
+        {post.data.quoteWidget && <GuideQuote locale={locale} defaults={compare} />}
 
         {post.data.picks && <ProductPicks picks={post.data.picks} locale={locale} href={ctaHref} />}
 

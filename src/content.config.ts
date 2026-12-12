@@ -7,11 +7,12 @@ const lang = z.enum(['en', 'de', 'fr', 'es', 'nl', 'pl', 'sv', 'da']);
 
 /**
  * Comparator prefill used by the contextual CTAs. Only parameters the compare form really reads
- * (src/components/QuoteForm.astro): destinations (ISO codes), purpose, cancellation, extreme.
+ * (src/components/QuoteForm.astro): destinations (ISO codes), ages, purpose, cancellation, extreme.
  */
 const compare = z
     .object({
         destinations: z.array(z.string().regex(/^[A-Z]{2}$/)).max(5).optional(),
+        ages: z.array(z.number().int().min(0).max(120)).max(8).optional(),
         purpose: z.enum(TRIP_PURPOSES).optional(),
         cancellation: z.boolean().optional(),
         extreme: z.boolean().optional()

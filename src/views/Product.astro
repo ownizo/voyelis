@@ -16,6 +16,7 @@ import { guidesFor, productSlug } from '../lib/content';
 import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
 import { SITE } from '../site';
 import { imageFor } from '../lib/images';
+import { enrichCompare } from '../lib/markdown';
 
 interface Props {
     post: CollectionEntry<'products'>;
@@ -28,6 +29,7 @@ const g = ui.guides;
 const p = ui.insurance;
 const a = ui.article;
 const image = imageFor('product', post.data.translationKey);
+const compare = enrichCompare(post.data.compare, post.data.translationKey);
 const { Content } = await render(post);
 const self = productPath(locale, productSlug(post));
 const guides = await guidesFor(locale);
@@ -81,7 +83,7 @@ const pageLd = {
                 <p class="text-xs font-bold uppercase tracking-[0.18em] text-lagoon-deep">{p.formEyebrow}</p>
                 <h2 id="compare-title" class="mt-2 text-2xl sm:text-3xl">{p.formTitle}</h2>
                 <p class="mt-2 max-w-2xl text-ink-soft">{p.formIntro}</p>
-                <div class="mt-6"><QuoteForm locale={locale} defaults={post.data.compare ?? {}} /></div>
+                <div class="mt-6"><QuoteForm locale={locale} defaults={compare} /></div>
                 <ExcessNote locale={locale} class="mt-6" />
             </section>
         )
@@ -102,7 +104,7 @@ const pageLd = {
                 <p class="text-xs font-bold uppercase tracking-[0.18em] text-lagoon-deep">{p.formEyebrow}</p>
                 <h2 id="compare-title" class="mt-3 text-3xl">{p.formTitle}</h2>
                 <p class="mt-3 max-w-2xl text-ink-soft">{p.formIntro}</p>
-                <div class="mt-8"><QuoteForm locale={locale} defaults={post.data.compare ?? {}} /></div>
+                <div class="mt-8"><QuoteForm locale={locale} defaults={compare} /></div>
             </section>
         )
     }

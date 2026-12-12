@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "io.github.ownizo/voyelis",
-  "version": "1.3.0",
   "title": "Voyelis senior travel insurance",
-  "description": "Compare live travel insurance offers for seniors and retirees, including medical limits, excesses, repatriation and cancellation. Age eligibility and pre-existing condition coverage depend on the offer and policy wording. Insurance and checkout are handled by HelloSafe.",
-  "websiteUrl": "https://voyelis.com/ai-assistants",
+  "version": "1.4.0",
+  "description": "Compare live travel insurance for seniors. Operator: Ownizo, Unipessoal Lda. (Lisbon). Privacy: https://voyelis.com/privacy. Documentation: https://voyelis.com/ai-assistants. Quotes and checkout are handled by HelloSafe (ORIAS 21008038); Voyelis does not sell the policy.",
+  "websiteUrl": "https://voyelis.com",
   "icons": [
     {
       "src": "https://voyelis.com/icon-512.png",

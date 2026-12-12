@@ -18,7 +18,7 @@ const en = {
         slogan: 'Go further. Fully covered.',
         tagline: 'The travel insurance comparison that puts protection before price.'
     },
-    nav: { compare: 'Compare', guides: 'Guides', about: 'About us', insurance: 'Travel insurance', simulator: 'Medical cover calculator', cta: 'Compare insurance', menu: 'Open menu', language: 'Language' },
+    nav: { compare: 'Compare', guides: 'Guides', about: 'About us', insurance: 'Travel insurance', simulator: 'Medical cover calculator', cta: 'See my price', menu: 'Open menu', language: 'Language' },
     langSuggest: { text: 'This page is also available in English.', go: 'Switch', dismiss: 'Dismiss' },
     home: {
         eyebrow: 'Travel insurance comparison',
@@ -26,7 +26,7 @@ const en = {
         accent: 'Fully covered.',
         intro: 'Compare travel insurance from several insurers in a few clicks. Compare medical cover first, not just price — because the cheapest policy is worth nothing if it fails you in a hospital abroad.',
         trust: ['Free and no personal details', 'Real-time prices from several insurers', 'Policy documents shown with every offer'],
-        formTitle: 'Where are you going?',
+        formTitle: 'See my price',
         stepsEyebrow: 'How it works',
         stepsTitle: 'Three steps,',
         stepsAccent: 'no paperwork',
@@ -72,7 +72,7 @@ const en = {
         faqTitle: 'Frequently asked questions',
         faqs: [
             ['Who sells the policies I compare on Voyelis?', 'HelloSafe (HELLO SAFE SAS), a regulated insurance broker registered in France with ORIAS no. 21008038. You compare for free on Voyelis, then buy securely online with HelloSafe, which also handles payment and customer service. Voyelis is the digital marketing and comparison platform that brings the offers together.'],
-            ['Is the comparison free?', 'Yes. Comparing is free and we do not ask for your name, email or phone number. The price you see is the price you pay on HelloSafe.'],
+            ['Is the comparison free?', 'Yes. Comparing is free. We do not ask for your name or phone number. After you see a price you can leave an email if you want a reminder. The price you see is the price you pay.'],
             ['How are the offers ordered?', 'The comparison is provided by HelloSafe. Offers are listed by price by default and you can sort them by cover at any time. Voyelis does not influence the order.'],
             ['Can I buy insurance if I have already left?', 'Some insurers accept travellers who are already abroad, usually with a waiting period. Enter your real dates and the comparison will only show offers that accept them.'],
             ['Who do I contact if I need to make a claim?', 'Your insurer or its assistance company, using the details in your policy documents. HelloSafe can help with questions about your purchase.']
@@ -81,10 +81,19 @@ const en = {
     cta: {
         title: 'Compare before you go',
         text: 'Tell us where you are going, when and with whom, and compare the cover available for your trip.',
-        button: 'Compare insurance',
-        secure: 'Compare for free here. Buy securely online with {partner}, a regulated insurance broker (ORIAS no. {orias}).',
+        button: 'See my price',
+        secure: 'The price you see is the price you pay.',
         asideTitle: 'Travelling soon?',
         asideText: 'See the policies available for your trip and compare their medical cover.'
+    },
+    lead: {
+        title: 'Not ready to buy?',
+        text: 'Leave your email and we will send this page back to you. No phone call. We do not handle the policy or any claim.',
+        placeholder: 'Email address',
+        button: 'Email me the price',
+        thanks: 'Saved. We will email you this page so you can finish the quote.',
+        error: 'Enter a valid email address.',
+        privacy: 'We keep this address only to follow up on the quote you just saw.'
     },
     compare: {
         title: 'Compare travel insurance',
@@ -117,8 +126,8 @@ const en = {
         h1: 'Travel insurance compared',
         accent: 'with judgement',
         intro: 'Voyelis was born from a simple conviction: a travel policy is only worth the assistance you get on the day you need it. That is why we put protection before price.',
-        p1: 'Voyelis is a <strong>digital marketing and information platform</strong> for travel insurance, run by {operator}, part of the Ownizo group. We publish practical guides and let you compare the cover and prices of several insurers on a single page, in eight languages.',
-        p2: '<strong>Compare for free here, buy securely with a regulated broker.</strong> The policies shown are sold by {partnerLegal} ("{partner}"), an insurance broker registered in France with ORIAS no. {orias}. When you choose an offer, the purchase, payment and customer service take place on the {partner} platform, and your contract is with the insurer named in the offer.',
+        p1: 'We compare travel insurance for travellers over 65: which policies accept your age, how they treat conditions you already have, and what they pay for a hospital and a flight home. You see the price before you decide.',
+        p2: 'When you choose an offer, you pay on {partner}, a regulated insurance broker (ORIAS no. {orias}). The price on the comparison is the price you pay, and your contract is with the insurer named in the offer. Payment and claims are handled there, not by Voyelis.',
         p3: 'We are paid by {partner} for each policy purchased through the site. This never changes the order: the comparison is provided by HelloSafe, and you can sort offers by price or by cover.',
         cards: [
             ['Independent information', 'Guides on cover, destinations and cancellation, written to help you compare.'],
@@ -247,7 +256,7 @@ const de: UI = {
         slogan: 'Weiter reisen. Rundum geschützt.',
         tagline: 'Der Reiseversicherungsvergleich, bei dem Schutz vor Preis kommt.'
     },
-    nav: { compare: 'Vergleich', guides: 'Ratgeber', about: 'Über uns', insurance: 'Reiseversicherung', simulator: 'Krankenschutz-Rechner', cta: 'Jetzt vergleichen', menu: 'Menü öffnen', language: 'Sprache' },
+    nav: { compare: 'Vergleich', guides: 'Ratgeber', about: 'Über uns', insurance: 'Reiseversicherung', simulator: 'Krankenschutz-Rechner', cta: 'Meinen Preis sehen', menu: 'Menü öffnen', language: 'Sprache' },
     langSuggest: { text: 'Diese Seite gibt es auch auf Deutsch.', go: 'Wechseln', dismiss: 'Schließen' },
     home: {
         eyebrow: 'Reiseversicherungsvergleich',
@@ -255,7 +264,7 @@ const de: UI = {
         accent: 'Rundum geschützt.',
         intro: 'Vergleichen Sie Reiseversicherungen mehrerer Versicherer mit wenigen Klicks. Vergleichen Sie zuerst den Krankenschutz, nicht nur den Preis – denn die günstigste Police nützt nichts, wenn sie im Krankenhaus im Ausland versagt.',
         trust: ['Kostenlos und ohne persönliche Daten', 'Echtzeitpreise mehrerer Versicherer', 'Vertragsunterlagen bei jedem Angebot'],
-        formTitle: 'Wohin geht die Reise?',
+        formTitle: 'Meinen Preis sehen',
         stepsEyebrow: 'So funktioniert es',
         stepsTitle: 'Drei Schritte,',
         stepsAccent: 'kein Papierkram',
@@ -301,7 +310,7 @@ const de: UI = {
         faqTitle: 'Häufige Fragen',
         faqs: [
             ['Wer verkauft die Policen, die ich bei Voyelis vergleiche?', 'HelloSafe (HELLO SAFE SAS), ein zugelassener, in Frankreich bei ORIAS unter Nr. 21008038 registrierter Versicherungsmakler. Sie vergleichen kostenlos bei Voyelis und schließen dann sicher online bei HelloSafe ab, das auch Zahlung und Kundenservice übernimmt. Voyelis ist die digitale Marketing- und Vergleichsplattform, die die Angebote zusammenführt.'],
-            ['Ist der Vergleich kostenlos?', 'Ja. Der Vergleich ist kostenlos, und wir fragen weder nach Name noch nach E-Mail oder Telefonnummer. Der angezeigte Preis ist der Preis, den Sie bei HelloSafe zahlen.'],
+            ['Ist der Vergleich kostenlos?', 'Ja. Der Vergleich ist kostenlos und wir fragen nicht nach Name oder Telefon. Nach dem Preis können Sie eine E-Mail hinterlassen, wenn Sie erinnert werden möchten. Der angezeigte Preis ist der Preis, den Sie zahlen.'],
             ['Wie werden die Angebote sortiert?', 'Der Vergleich wird von HelloSafe bereitgestellt. Standardmäßig sind die Angebote nach Preis geordnet; Sie können sie jederzeit nach Leistung sortieren. Voyelis hat keinen Einfluss auf die Reihenfolge.'],
             ['Kann ich mich auch noch versichern, wenn ich schon unterwegs bin?', 'Einige Versicherer akzeptieren Reisende, die bereits im Ausland sind, meist mit einer Wartezeit. Geben Sie Ihre tatsächlichen Daten ein; der Vergleich zeigt nur passende Angebote.'],
             ['An wen wende ich mich im Schadensfall?', 'An Ihren Versicherer oder dessen Assistance-Dienst, mit den Kontaktdaten aus Ihren Vertragsunterlagen. Bei Fragen zum Abschluss hilft HelloSafe.']
@@ -310,10 +319,19 @@ const de: UI = {
     cta: {
         title: 'Vergleichen, bevor es losgeht',
         text: 'Sagen Sie uns, wohin, wann und mit wem Sie reisen, und vergleichen Sie die verfügbaren Leistungen für Ihre Reise.',
-        button: 'Jetzt vergleichen',
-        secure: 'Hier kostenlos vergleichen. Sicher online abschließen bei {partner}, einem zugelassenen Versicherungsmakler (ORIAS Nr. {orias}).',
+        button: 'Meinen Preis sehen',
+        secure: 'Der Preis, den Sie sehen, ist der Preis, den Sie zahlen.',
         asideTitle: 'Bald unterwegs?',
         asideText: 'Sehen Sie die verfügbaren Policen für Ihre Reise und vergleichen Sie den Krankenschutz.'
+    },
+    lead: {
+        title: 'Noch nicht bereit?',
+        text: 'Hinterlassen Sie Ihre E-Mail und wir schicken Ihnen diese Seite zurück. Kein Anruf. Police und Schaden laufen nicht über uns.',
+        placeholder: 'E-Mail-Adresse',
+        button: 'Preis per E-Mail',
+        thanks: 'Gespeichert. Wir schicken Ihnen diese Seite, damit Sie den Vergleich abschließen können.',
+        error: 'Geben Sie eine gültige E-Mail-Adresse ein.',
+        privacy: 'Wir speichern diese Adresse nur, um diesem Vergleich nachzugehen.'
     },
     compare: {
         title: 'Reiseversicherung vergleichen',
@@ -474,7 +492,7 @@ const fr: UI = {
         slogan: 'Partez loin. Partez couvert.',
         tagline: 'Le comparateur d’assurances voyage qui place la protection avant le prix.'
     },
-    nav: { compare: 'Comparer', guides: 'Guides', about: 'À propos', insurance: 'Assurance voyage', simulator: 'Simulateur frais médicaux', cta: 'Comparer les assurances', menu: 'Ouvrir le menu', language: 'Langue' },
+    nav: { compare: 'Comparer', guides: 'Guides', about: 'À propos', insurance: 'Assurance voyage', simulator: 'Simulateur frais médicaux', cta: 'Voir mon prix', menu: 'Ouvrir le menu', language: 'Langue' },
     langSuggest: { text: 'Cette page existe aussi en français.', go: 'Changer', dismiss: 'Fermer' },
     home: {
         eyebrow: 'Comparateur d’assurance voyage',
@@ -482,7 +500,7 @@ const fr: UI = {
         accent: 'Partez couvert.',
         intro: 'Comparez les assurances voyage de plusieurs assureurs en quelques clics. Comparez d’abord la couverture médicale, pas seulement le prix — car le contrat le moins cher ne vaut rien s’il vous lâche dans un hôpital à l’étranger.',
         trust: ['Gratuit et sans données personnelles', 'Prix en temps réel de plusieurs assureurs', 'Documents contractuels avec chaque offre'],
-        formTitle: 'Où partez-vous ?',
+        formTitle: 'Voir mon prix',
         stepsEyebrow: 'Comment ça marche',
         stepsTitle: 'Trois étapes,',
         stepsAccent: 'zéro paperasse',
@@ -528,7 +546,7 @@ const fr: UI = {
         faqTitle: 'Questions fréquentes',
         faqs: [
             ['Qui vend les contrats que je compare sur Voyelis ?', 'HelloSafe (HELLO SAFE SAS), courtier en assurance immatriculé à l’ORIAS sous le n° 21008038. Vous comparez gratuitement sur Voyelis, puis vous souscrivez en ligne en toute sécurité avec HelloSafe, qui gère aussi le paiement et le service client. Voyelis est la plateforme de marketing digital et de comparaison qui réunit les offres.'],
-            ['La comparaison est-elle gratuite ?', 'Oui. Comparer est gratuit et nous ne demandons ni nom, ni e-mail, ni téléphone. Le prix affiché est celui que vous payez chez HelloSafe.'],
+            ['La comparaison est-elle gratuite ?', 'Oui. Comparer est gratuit. Nous ne demandons ni nom ni téléphone. Après le prix, vous pouvez laisser un e-mail pour recevoir un rappel. Le prix affiché est le prix que vous payez.'],
             ['Comment les offres sont-elles classées ?', 'Le comparateur est fourni par HelloSafe. Par défaut, les offres sont affichées par prix et vous pouvez les trier par garanties à tout moment. Voyelis n’influence pas l’ordre.'],
             ['Puis-je m’assurer si je suis déjà parti ?', 'Certains assureurs acceptent les voyageurs déjà à l’étranger, généralement avec un délai de carence. Indiquez vos dates réelles : la comparaison n’affichera que les offres compatibles.'],
             ['Qui contacter en cas de sinistre ?', 'Votre assureur ou sa société d’assistance, avec les coordonnées figurant dans vos documents contractuels. HelloSafe peut vous aider pour toute question sur votre souscription.']
@@ -537,10 +555,19 @@ const fr: UI = {
     cta: {
         title: 'Comparez avant de partir',
         text: 'Indiquez où, quand et avec qui vous partez, et comparez les garanties disponibles pour votre voyage.',
-        button: 'Comparer les assurances',
-        secure: 'Comparez gratuitement ici. Souscription en ligne sécurisée avec {partner}, courtier en assurance immatriculé à l’ORIAS (n° {orias}).',
+        button: 'Voir mon prix',
+        secure: 'Le prix affiché est le prix que vous payez.',
         asideTitle: 'Vous partez bientôt ?',
         asideText: 'Découvrez les contrats disponibles pour votre voyage et comparez leur couverture médicale.'
+    },
+    lead: {
+        title: 'Pas encore prêt à acheter ?',
+        text: 'Laissez votre e-mail et nous vous renvoyons cette page. Pas d’appel. Nous ne gérons ni le contrat ni le sinistre.',
+        placeholder: 'Adresse e-mail',
+        button: 'Recevoir le prix',
+        thanks: 'Enregistré. Nous vous envoyons cette page pour terminer le devis.',
+        error: 'Indiquez une adresse e-mail valide.',
+        privacy: 'Nous conservons cette adresse uniquement pour faire suite au devis que vous venez de voir.'
     },
     compare: {
         title: 'Comparer les assurances voyage',
@@ -701,7 +728,7 @@ const es: UI = {
         slogan: 'Viaja más lejos. Siempre cubierto.',
         tagline: 'El comparador de seguros de viaje que pone la protección por delante del precio.'
     },
-    nav: { compare: 'Comparar', guides: 'Guías', about: 'Quiénes somos', insurance: 'Seguro de viaje', simulator: 'Simulador de cobertura médica', cta: 'Comparar seguros', menu: 'Abrir menú', language: 'Idioma' },
+    nav: { compare: 'Comparar', guides: 'Guías', about: 'Quiénes somos', insurance: 'Seguro de viaje', simulator: 'Simulador de cobertura médica', cta: 'Ver mi precio', menu: 'Abrir menú', language: 'Idioma' },
     langSuggest: { text: 'Esta página también está en español.', go: 'Cambiar', dismiss: 'Cerrar' },
     home: {
         eyebrow: 'Comparador de seguros de viaje',
@@ -709,7 +736,7 @@ const es: UI = {
         accent: 'Siempre cubierto.',
         intro: 'Compara seguros de viaje de varias aseguradoras en pocos clics. Compara primero la cobertura médica, no solo el precio, porque la póliza más barata no vale nada si te falla en un hospital en el extranjero.',
         trust: ['Gratis y sin datos personales', 'Precios en tiempo real de varias aseguradoras', 'Documentación de la póliza en cada oferta'],
-        formTitle: '¿A dónde viajas?',
+        formTitle: 'Ver mi precio',
         stepsEyebrow: 'Cómo funciona',
         stepsTitle: 'Tres pasos,',
         stepsAccent: 'sin papeleo',
@@ -755,7 +782,7 @@ const es: UI = {
         faqTitle: 'Preguntas frecuentes',
         faqs: [
             ['¿Quién vende las pólizas que comparo en Voyelis?', 'HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038. Comparas gratis en Voyelis y contratas online de forma segura con HelloSafe, que también gestiona el pago y la atención al cliente. Voyelis es la plataforma de marketing digital y comparación que reúne las ofertas.'],
-            ['¿La comparación es gratuita?', 'Sí. Comparar es gratis y no pedimos nombre, email ni teléfono. El precio que ves es el que pagas en HelloSafe.'],
+            ['¿La comparación es gratuita?', 'Sí. Comparar es gratis. No pedimos nombre ni teléfono. Después de ver el precio puedes dejar un email si quieres un recordatorio. El precio que ves es el que pagas.'],
             ['¿Cómo se ordenan las ofertas?', 'El comparador lo ofrece HelloSafe. Por defecto, las ofertas se muestran por precio y puedes ordenarlas por coberturas cuando quieras. Voyelis no influye en el orden.'],
             ['¿Puedo contratar si ya estoy de viaje?', 'Algunas aseguradoras aceptan viajeros que ya están en el extranjero, normalmente con un periodo de carencia. Indica tus fechas reales y la comparación solo mostrará las ofertas que las admiten.'],
             ['¿A quién acudo si tengo un siniestro?', 'A tu aseguradora o a su compañía de asistencia, con los datos de contacto de la documentación de tu póliza. HelloSafe puede ayudarte con dudas sobre la contratación.']
@@ -764,10 +791,19 @@ const es: UI = {
     cta: {
         title: 'Compara antes de salir',
         text: 'Dinos a dónde, cuándo y con quién viajas, y compara las coberturas disponibles para tu viaje.',
-        button: 'Comparar seguros',
-        secure: 'Compara gratis aquí. Contratación online segura con {partner}, corredor de seguros registrado (ORIAS n.º {orias}).',
+        button: 'Ver mi precio',
+        secure: 'El precio que ves es el precio que pagas.',
         asideTitle: '¿Viajas pronto?',
         asideText: 'Consulta las pólizas disponibles para tu viaje y compara su cobertura médica.'
+    },
+    lead: {
+        title: '¿Todavía no compras?',
+        text: 'Deja tu email y te devolvemos esta página. Sin llamada. No gestionamos la póliza ni el siniestro.',
+        placeholder: 'Email',
+        button: 'Enviarme el precio',
+        thanks: 'Guardado. Te enviamos esta página para terminar el presupuesto.',
+        error: 'Escribe un email válido.',
+        privacy: 'Guardamos esta dirección solo para retomar el presupuesto que acabas de ver.'
     },
     compare: {
         title: 'Comparar seguros de viaje',

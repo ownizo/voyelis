@@ -1,6 +1,9 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
-  "maintainers": [
-    "ownizo"
-  ]
+  "maintainers": ["ownizo"],
+  "website": "https://voyelis.com",
+  "privacyPolicy": "https://voyelis.com/privacy",
+  "documentation": "https://voyelis.com/ai-assistants",
+  "logo": "https://voyelis.com/icon-512.png",
+  "operator": "Ownizo, Unipessoal Lda."
 }

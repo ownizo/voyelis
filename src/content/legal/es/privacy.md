@@ -31,7 +31,11 @@ Un contador propio, sin cookies, registra cada página vista: dirección de la p
 
 Si nos escribes, tratamos los datos que nos envíes (nombre, email y contenido del mensaje) para responderte.
 
-### e) Cookies y almacenamiento local
+### e) Recordatorio de presupuesto
+
+Después de ver un precio, y solo si no has comprado, puedes dejar un email para que te devolvamos la página. Guardamos la dirección, la página, el país de residencia, los códigos de destino y las edades indicadas. No pedimos teléfono y no gestionamos la póliza ni el siniestro. Puedes pedir que borremos la dirección en cualquier momento.
+
+### f) Cookies y almacenamiento local
 
 Consulta la [política de cookies](/es/cookies).
 

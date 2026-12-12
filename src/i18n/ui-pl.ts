@@ -12,7 +12,7 @@ export const pl: UI = {
         slogan: 'Podróżuj dalej. W pełni chroniony.',
         tagline: 'Porównywarka ubezpieczeń turystycznych, w której ochrona jest ważniejsza niż cena.'
     },
-    nav: { compare: 'Porównaj', guides: 'Poradniki', about: 'O nas', insurance: 'Ubezpieczenie turystyczne', simulator: 'Kalkulator kosztów leczenia', cta: 'Porównaj ubezpieczenia', menu: 'Otwórz menu', language: 'Język' },
+    nav: { compare: 'Porównaj', guides: 'Poradniki', about: 'O nas', insurance: 'Ubezpieczenie turystyczne', simulator: 'Kalkulator kosztów leczenia', cta: 'Zobacz moją cenę', menu: 'Otwórz menu', language: 'Język' },
     langSuggest: { text: 'Ta strona jest też dostępna po polsku.', go: 'Przejdź', dismiss: 'Zamknij' },
     home: {
         eyebrow: 'Porównywarka ubezpieczeń turystycznych',
@@ -20,7 +20,7 @@ export const pl: UI = {
         accent: 'W pełni chroniony.',
         intro: 'Porównaj w kilka kliknięć ubezpieczenia turystyczne kilku ubezpieczycieli. Najpierw sprawdź sumę kosztów leczenia, a nie tylko cenę: najtańsza polisa nic nie jest warta, jeśli zawiedzie w szpitalu za granicą.',
         trust: ['Bezpłatnie i bez danych osobowych', 'Aktualne ceny kilku ubezpieczycieli', 'Dokumenty polisy przy każdej ofercie'],
-        formTitle: 'Dokąd jedziesz?',
+        formTitle: 'Zobacz moją cenę',
         stepsEyebrow: 'Jak to działa',
         stepsTitle: 'Trzy kroki,',
         stepsAccent: 'bez papierów',
@@ -66,7 +66,7 @@ export const pl: UI = {
         faqTitle: 'Najczęstsze pytania',
         faqs: [
             ['Kto sprzedaje polisy porównywane w Voyelis?', 'HelloSafe (HELLO SAFE SAS), licencjonowany pośrednik ubezpieczeniowy zarejestrowany we Francji w ORIAS pod nr 21008038. Porównujesz bezpłatnie w Voyelis i bezpiecznie kupujesz online w HelloSafe, które obsługuje też płatność i reklamacje. Voyelis to cyfrowa platforma marketingowa i porównawcza, która zbiera oferty.'],
-            ['Czy porównanie jest bezpłatne?', 'Tak. Porównanie jest bezpłatne i nie prosimy o imię, e-mail ani telefon. Cena, którą widzisz, to cena, którą zapłacisz w HelloSafe.'],
+            ['Czy porównanie jest bezpłatne?', 'Tak. Porównanie jest bezpłatne i nie prosimy o imię ani telefon. Po cenie możesz zostawić e-mail, jeśli chcesz przypomnienie. Cena, którą widzisz, to cena, którą płacisz.'],
             ['W jakiej kolejności są oferty?', 'Porównanie zapewnia HelloSafe. Domyślnie oferty są ułożone według ceny, a w każdej chwili możesz sortować według zakresu. Voyelis nie wpływa na kolejność.'],
             ['Czy mogę kupić ubezpieczenie, gdy jestem już za granicą?', 'Niektórzy ubezpieczyciele przyjmują osoby, które już wyjechały, zwykle z okresem karencji. Podaj prawdziwe daty, a porównanie pokaże tylko oferty, które je akceptują.'],
             ['Z kim się kontaktować w razie szkody?', 'Z ubezpieczycielem lub jego centrum assistance, według danych w dokumentach polisy. W sprawach zakupu pomoże HelloSafe.']
@@ -75,10 +75,19 @@ export const pl: UI = {
     cta: {
         title: 'Porównaj przed wyjazdem',
         text: 'Powiedz, dokąd jedziesz, kiedy i z kim, i porównaj ochronę dostępną dla Twojej podróży.',
-        button: 'Porównaj ubezpieczenia',
-        secure: 'Porównaj tu bezpłatnie. Kup bezpiecznie online w {partner}, licencjonowanym pośredniku ubezpieczeniowym (ORIAS nr {orias}).',
+        button: 'Zobacz moją cenę',
+        secure: 'Cena, którą widzisz, to cena, którą płacisz.',
         asideTitle: 'Niedługo wyjeżdżasz?',
         asideText: 'Zobacz polisy dostępne na Twój wyjazd i porównaj sumy kosztów leczenia.'
+    },
+    lead: {
+        title: 'Jeszcze nie kupujesz?',
+        text: 'Zostaw e-mail, a odeślemy Ci tę stronę. Bez telefonu. Nie obsługujemy polisy ani szkody.',
+        placeholder: 'Adres e-mail',
+        button: 'Wyślij mi cenę',
+        thanks: 'Zapisane. Wyślemy tę stronę, żebyś mógł dokończyć porównanie.',
+        error: 'Podaj prawidłowy adres e-mail.',
+        privacy: 'Zachowujemy ten adres tylko po to, by wrócić do porównania, które właśnie widziałeś.'
     },
     compare: {
         title: 'Porównaj ubezpieczenia turystyczne',

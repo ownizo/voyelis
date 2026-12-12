@@ -44,17 +44,17 @@ export interface SeniorCopy {
 const en: SeniorCopy = {
     nav: 'Seniors 65+',
     meta: {
-        homeTitle: 'Senior Travel Insurance: Compare Over 65, 70 and 80',
+        homeTitle: 'Travel insurance over 65 from £39',
         homeDescription:
-            'Compare travel insurance for seniors over 60, 65, 70, 75, 80 and beyond: age limits, pre-existing conditions, medical cover and repatriation. Free, live prices.'
+            'Travel insurance from 65 to 99. A UK resident paid £39.22 for 14 days in Spain at 65, and £52.94 from 70 to 80 (10 December 2026). See which policies accept your age. The price you see is the price you pay.'
     },
     tagline: 'The travel insurance comparison for seniors, where protection comes before price.',
     home: {
         eyebrow: 'Senior travel insurance',
-        title: 'Go further.',
-        accent: 'At every age.',
-        intro: 'Compare travel insurance for travellers over 60, 65, 70, 75, 80 and beyond. See which policies accept your exact age, how they treat pre-existing conditions and how much they pay for hospital care and repatriation, before you look at the price.',
-        trust: ['Only offers that accept your age', 'Pre-existing conditions and age limits in plain sight', 'Free, live prices, no personal details'],
+        title: 'Travel insurance from 65 to 99.',
+        accent: '14 days in Spain from £39.',
+        intro: 'See which policies accept your exact age, then the price. For a UK resident the cheapest 14 days in Spain was £39.22 at 65 and £52.94 at 70, 75 and 80.',
+        trust: ['Only policies that accept your age', 'Mutuaide and AIG were in that comparison', 'The price you see is the price you pay'],
         steps: [
             ['Enter each traveller’s age', 'Destination, dates and the exact age of each traveller on the day of departure: the comparison only shows offers available for those ages.'],
             ['Check the medical cover', 'Medical limit, repatriation at actual cost, cancellation and how pre-existing conditions are handled, side by side.'],
@@ -98,15 +98,15 @@ const en: SeniorCopy = {
         ]
     },
     cta: {
-        title: 'Check which policies accept your age',
-        text: 'Enter your destination, dates and each traveller’s age, and compare the medical cover available for your trip.',
-        asideTitle: 'Travelling over 65?',
-        asideText: 'See the policies that accept your age and compare their medical cover and repatriation.'
+        title: 'See my price',
+        text: 'Destination, dates and each traveller’s age. Only policies that accept those ages are shown.',
+        asideTitle: 'Buying for someone over 65?',
+        asideText: 'Enter their exact age. The price on the screen is the price you pay.'
     },
     compare: {
         title: 'Compare senior travel insurance',
-        description: 'Compare travel insurance for seniors in real time: policies that accept your age, pre-existing conditions, medical limits, repatriation and cancellation.',
-        intro: 'Enter your trip and each traveller’s exact age: only the policies that accept those ages are shown. Compare their medical cover, repatriation and pre-existing condition terms, not just the price. Quote and purchase happen right here, through HelloSafe.'
+        description: 'See the price for a traveller over 65, 70 or 80. Only policies that accept that age are shown.',
+        intro: 'Enter the destination, the dates and each traveller’s exact age. You only see policies that accept those ages. The price on the screen is the price you pay.'
     },
     guides: {
         description: 'Travel insurance guides for seniors and every traveller: age limits, pre-existing conditions, repatriation, cancellation, cruises, destinations and costs.',
@@ -123,7 +123,7 @@ const en: SeniorCopy = {
         description: 'Voyelis is a digital marketing and comparison platform for travel insurance, focused on seniors. Policies are sold by HelloSafe. Contact: info@voyelis.com.',
         intro: 'Voyelis was born from a simple conviction: a travel policy is only worth the assistance you get on the day you need it. That matters even more after 65, which is why we focus on senior travellers and put protection before price.'
     },
-    mobileCta: 'Compare senior travel insurance'
+    mobileCta: 'See my price'
 };
 
 const de: SeniorCopy = {
@@ -208,7 +208,7 @@ const de: SeniorCopy = {
         description: 'Voyelis ist eine digitale Marketing- und Vergleichsplattform für Reiseversicherungen mit Schwerpunkt Senioren. Verkauf durch HelloSafe. Kontakt: info@voyelis.com.',
         intro: 'Voyelis entstand aus einer einfachen Überzeugung: Eine Reiseversicherung ist nur so viel wert wie die Hilfe am Tag, an dem man sie braucht. Ab 65 gilt das umso mehr – deshalb konzentrieren wir uns auf reisende Senioren und stellen Schutz vor Preis.'
     },
-    mobileCta: 'Seniorentarife vergleichen'
+    mobileCta: 'Meinen Preis sehen'
 };
 
 const fr: SeniorCopy = {
@@ -293,7 +293,7 @@ const fr: SeniorCopy = {
         description: 'Voyelis est une plateforme de marketing digital et de comparaison d’assurance voyage, spécialisée seniors. Contrats vendus par HelloSafe. Contact : info@voyelis.com.',
         intro: 'Voyelis est né d’une conviction simple : une assurance voyage ne vaut que par l’assistance reçue le jour où l’on en a besoin. C’est encore plus vrai après 65 ans : voilà pourquoi nous nous consacrons aux voyageurs seniors et plaçons la protection avant le prix.'
     },
-    mobileCta: 'Comparer l’assurance senior'
+    mobileCta: 'Voir mon prix'
 };
 
 const es: SeniorCopy = {
@@ -378,7 +378,7 @@ const es: SeniorCopy = {
         description: 'Voyelis es una plataforma de marketing digital y comparación de seguros de viaje, especializada en mayores. Pólizas vendidas por HelloSafe. Contacto: info@voyelis.com.',
         intro: 'Voyelis nació de una convicción sencilla: un seguro de viaje vale lo que vale la asistencia el día que la necesitas. Después de los 65 eso importa aún más; por eso nos centramos en los viajeros mayores y ponemos la protección antes que el precio.'
     },
-    mobileCta: 'Comparar seguros para mayores'
+    mobileCta: 'Ver mi precio'
 };
 
 const nl: SeniorCopy = {
@@ -463,7 +463,7 @@ const nl: SeniorCopy = {
         description: 'Voyelis is een digitaal marketing- en vergelijkingsplatform voor reisverzekeringen, gericht op senioren. Verkoop via HelloSafe. Contact: info@voyelis.com.',
         intro: 'Voyelis ontstond uit een eenvoudige overtuiging: een reisverzekering is maar zoveel waard als de hulp op de dag dat je die nodig hebt. Na je 65e geldt dat nog meer; daarom richten we ons op reizende senioren en gaat bescherming vóór prijs.'
     },
-    mobileCta: 'Seniorenpolissen vergelijken'
+    mobileCta: 'Mijn prijs zien'
 };
 
 const pl: SeniorCopy = {
@@ -548,7 +548,7 @@ const pl: SeniorCopy = {
         description: 'Voyelis to cyfrowa platforma marketingowa i porównywarka ubezpieczeń turystycznych, skupiona na seniorach. Sprzedaż: HelloSafe. Kontakt: info@voyelis.com.',
         intro: 'Voyelis powstał z prostego przekonania: polisa turystyczna jest warta tyle, ile pomoc w dniu, w którym jej potrzebujesz. Po 65. roku życia to jeszcze ważniejsze, dlatego skupiamy się na podróżujących seniorach i stawiamy ochronę przed ceną.'
     },
-    mobileCta: 'Porównaj polisy dla seniorów'
+    mobileCta: 'Zobacz moją cenę'
 };
 
 const sv: SeniorCopy = {
@@ -633,7 +633,7 @@ const sv: SeniorCopy = {
         description: 'Voyelis är en digital marknadsförings- och jämförelseplattform för reseförsäkringar med fokus på seniorer. Säljs av HelloSafe. Kontakt: info@voyelis.com.',
         intro: 'Voyelis bygger på en enkel övertygelse: en reseförsäkring är bara värd den hjälp du får den dag du behöver den. Efter 65 betyder det ännu mer, därför fokuserar vi på resande seniorer och sätter skyddet före priset.'
     },
-    mobileCta: 'Jämför seniorförsäkringar'
+    mobileCta: 'Se mitt pris'
 };
 
 const da: SeniorCopy = {
@@ -718,7 +718,7 @@ const da: SeniorCopy = {
         description: 'Voyelis er en digital marketing- og sammenligningsplatform for rejseforsikring med fokus på seniorer. Sælges af HelloSafe. Kontakt: info@voyelis.com.',
         intro: 'Voyelis bygger på en enkel overbevisning: en rejseforsikring er kun det værd, som hjælpen er den dag, du har brug for den. Efter 65 betyder det endnu mere, derfor fokuserer vi på rejsende seniorer og sætter beskyttelse før pris.'
     },
-    mobileCta: 'Sammenlign seniorforsikringer'
+    mobileCta: 'Se min pris'
 };
 
 export const SENIOR: Record<Locale, SeniorCopy> = { en, de, fr, es, nl, pl, sv, da };

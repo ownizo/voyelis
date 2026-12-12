@@ -15,7 +15,7 @@ Voyelis is a digital marketing and information platform for travel insurance. **
 
 ### a) Insurance comparison
 
-To show offers, the comparison runs in a **HelloSafe widget embedded on the page**. The trip details you enter there (residence, destinations, dates, ages and options) are sent directly to HelloSafe, not to Voyelis; if you choose an offer, the purchase is completed inside the same widget on HelloSafe's platform. Voyelis does not receive or store your trip details, name, contact details, payment or health data.
+To show offers, the comparison runs in a **HelloSafe widget embedded on the page**. The trip details you enter there (residence, destinations, dates, ages and options) are sent directly to HelloSafe, not to Voyelis; if you choose an offer, the purchase is completed inside the same widget on HelloSafe's platform. Voyelis does not receive or store your trip details, payment or health data from that widget. If you choose to leave an email after seeing a price, that address is handled as described under "Quote reminder" below.
 
 **AI assistants (MCP server).** If you use Voyelis through an AI assistant connected to our MCP server ([voyelis.com/ai-assistants](/ai-assistants)), the assistant sends Voyelis the trip details needed for a quote (countries, dates, ages, trip type and, for cancellation cover, the trip cost). Voyelis forwards them to HelloSafe to calculate prices and keeps them, with the offers returned, for up to 6 hours so the same search can show offer details and create a purchase link. No name, contact, payment or health data is requested, and Voyelis does not store the conversation. The purchase itself is completed on HelloSafe. Purchase links created for you (the HelloSafe link and an anonymous reference, without trip details) are kept until they expire, at most 30 days, and Voyelis counts when one is opened, without IP address or personal data. Voyelis also counts how the server is used, anonymously: for each tool call only the tool, the name of the assistant, the date, the country codes of residence and destination and the language are recorded, with no IP address, no conversation and no personal data.
 
@@ -31,7 +31,11 @@ Our own cookie-free counter records each page viewed: page address, source of th
 
 If you write to us, we process the data you send (name, email and message) in order to reply.
 
-### e) Cookies and local storage
+### e) Quote reminder
+
+After you have seen a price, and only if you have not bought, you can leave an email address so we can send that page back to you. We store the address, the page, the country of residence, the destination codes and the ages you had entered. We do not ask for a phone number and we do not handle the policy or any claim. You can ask us to delete the address at any time.
+
+### f) Cookies and local storage
 
 See the [cookie policy](/cookies).
 
@@ -42,7 +46,8 @@ See the [cookie policy](/cookies).
 | Show the HelloSafe comparison widget on the site at your request | Legitimate interest in providing the requested service (Art. 6(1)(f)) |
 | Receive from HelloSafe the sales linked to our reference to invoice our commission | Legitimate interest (Art. 6(1)(f)) |
 | Site operation, security and fraud prevention | Legitimate interest (Art. 6(1)(f)) |
-| Reply to messages | Legitimate interest and steps taken at your request |
+| Reply to messages you send us | Legitimate interest and steps taken at your request |
+| Send the comparison page back to an email you gave us after a quote | Consent (Art. 6(1)(a)), given by submitting the form |
 | Cookie-free visit counting without identifying data | Legitimate interest in measuring the site audience (Art. 6(1)(f)) |
 | Session identifier for statistics and marketing (only if enabled) | Consent (Art. 6(1)(a)), given in the cookie banner |
 | Legal, tax and accounting obligations | Legal obligation (Art. 6(1)(c)) |
@@ -64,7 +69,7 @@ Some service providers may process data outside the EEA, in particular in the Un
 - Trip details received through the MCP server: up to 6 hours.
 - Anonymous MCP usage counters (tool, assistant name, date, country codes, language): up to 400 days.
 - Sales and cancellation records reported by HelloSafe: for the legal retention period for accounting records (10 years).
-- Emails: for as long as needed to deal with the matter and then up to 3 years.
+- Emails you send us, and a quote-reminder address: until the matter is finished and then for up to 3 years, or sooner if you ask us to delete the reminder address.
 - Hosting technical logs: for the provider's periods, usually short.
 
 ## 7. Your rights

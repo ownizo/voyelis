@@ -31,7 +31,11 @@ Ein eigener, cookiefreier Zähler erfasst jede aufgerufene Seite: Seitenadresse,
 
 Wenn Sie uns schreiben, verarbeiten wir die übermittelten Daten (Name, E-Mail und Inhalt), um Ihnen zu antworten.
 
-### e) Cookies und lokaler Speicher
+### e) Erinnerung an einen Vergleich
+
+Nachdem Sie einen Preis gesehen haben und noch nicht gekauft haben, können Sie eine E-Mail-Adresse hinterlassen, damit wir Ihnen die Seite zurückschicken. Wir speichern die Adresse, die Seite, das Wohnsitzland, die Zielland-Codes und die angegebenen Alter. Wir fragen nicht nach einer Telefonnummer und bearbeiten weder den Vertrag noch einen Schaden. Sie können die Löschung jederzeit verlangen.
+
+### f) Cookies und lokaler Speicher
 
 Siehe [Cookie-Richtlinie](/de/cookies).
 
