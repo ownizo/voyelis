@@ -42,13 +42,13 @@ const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey
 const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado', nl: 'Meest gezocht', pl: 'Najczęściej wyszukiwane', sv: 'Mest sökt', da: 'Mest søgt' };
 const QUOTE_NOTE: Record<Locale, string> = {
     en: 'Quoted 10 December 2026, one traveller, no cancellation cover. Mutuaide and AIG were among the insurers. The price you see below is the price you pay.',
-    de: 'Angebot vom 12. Dezember 2026, eine reisende Person, ohne Reiserücktritt. Mutuaide und AIG waren unter den Versicherern. Der Preis unten ist der Preis, den Sie zahlen.',
-    fr: 'Devis du 12 décembre 2026, un voyageur, sans garantie annulation. Mutuaide et IMA figuraient parmi les assureurs. Le prix affiché ci-dessous est le prix que vous payez.',
-    es: 'Presupuesto del 12 de diciembre de 2026, un viajero, sin cancelación. Mutuaide y AIG estaban entre las aseguradoras. El precio de abajo es el precio que pagas.',
-    nl: 'Offerte van 12 december 2026, één reiziger, zonder annuleringsdekking. Mutuaide en AIG zaten bij de verzekeraars. De prijs hieronder is de prijs die je betaalt.',
-    pl: 'Wycena z 12 grudnia 2026 r., jeden podróżny, bez ochrony od rezygnacji. Mutuaide i AIG były wśród ubezpieczycieli. Cena poniżej to cena, którą płacisz.',
-    sv: 'Offert den 12 december 2026, en resenär, utan avbeställningsskydd. Mutuaide och AIG fanns bland försäkringsbolagen. Priset nedan är priset du betalar.',
-    da: 'Tilbud den 12. december 2026, én rejsende, uden afbestillingsdækning. Mutuaide og AIG var blandt forsikringsselskaberne. Prisen herunder er prisen, du betaler.'
+    de: 'Angebot vom 12. Dezember 2026, eine Person, 14 Tage in Spanien. Günstigster Tarif: Mutuaide Go Protect (300.000 € Krankenschutz). AIG war im selben Vergleich. Der Preis unten ist der Preis, den Sie zahlen.',
+    fr: 'Devis du 12 décembre 2026, un voyageur, 14 jours en Espagne. Contrat le moins cher : Mutuaide Go Protect (300 000 € de frais médicaux). AIG figurait dans la même comparaison. Le prix affiché ci-dessous est le prix que vous payez.',
+    es: 'Presupuesto del 12 de diciembre de 2026, un viajero, 14 días en Italia. Precio más bajo con al menos 300.000 € de gastos médicos: Mutuaide Go Protect. Hay pólizas más baratas con solo 30.000 €. El precio de abajo es el precio que pagas.',
+    nl: 'Offerte van 12 december 2026, één reiziger, 14 dagen Spanje. Goedkoopste polis: Mutuaide Go Protect (€ 300.000 medische kosten). AIG zat in dezelfde vergelijking. De prijs hieronder is de prijs die je betaalt.',
+    pl: 'Wycena z 12 grudnia 2026 r., jeden podróżny, 14 dni w Hiszpanii. Najniższa cena z co najmniej 300 000 € kosztów leczenia: Mutuaide Go Protect. Tańsze polisy mają tylko 30 000 €. Cena poniżej to cena, którą płacisz.',
+    sv: 'Offert den 12 december 2026, en resenär, 14 dagar i Spanien. Billigaste försäkringen: Mutuaide Go Protect (300 000 € i sjukvård). AIG fanns i samma jämförelse. Priset nedan är priset du betalar.',
+    da: 'Tilbud den 12. december 2026, én rejsende, 14 dage i Spanien. Billigste forsikring: Mutuaide Go Protect (300.000 € i sygdomsudgifter). AIG var i samme sammenligning. Prisen herunder er prisen, du betaler.'
 };
 const popular = [
     ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),

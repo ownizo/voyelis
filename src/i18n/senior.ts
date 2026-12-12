@@ -131,14 +131,14 @@ const de: SeniorCopy = {
     meta: {
         homeTitle: 'Reiseversicherung über 65 ab 33 €',
         homeDescription:
-            'Reiseversicherung von 65 bis 99. Eine in Deutschland wohnende Person zahlte 33,45 € für 14 Tage in Spanien mit 65 und mit 70, und 48,93 € mit 80 (12. Dezember 2026). Sehen Sie, welche Tarife Ihr Alter annehmen. Der Preis, den Sie sehen, ist der Preis, den Sie zahlen.'
+            'Reiseversicherung von 65 bis 99. Eine in Deutschland wohnende Person zahlte 33,45 € für 14 Tage in Spanien mit 65, 70 und 75, und 48,93 € mit 80 (12. Dezember 2026). Sehen Sie, welche Tarife Ihr Alter annehmen. Der Preis, den Sie sehen, ist der Preis, den Sie zahlen.'
     },
     tagline: 'Der Reiseversicherungsvergleich für Senioren, bei dem Schutz vor Preis kommt.',
     home: {
         eyebrow: 'Reiseversicherung für Senioren',
         title: 'Reiseversicherung von 65 bis 99.',
         accent: '14 Tage Spanien ab 33 €.',
-        intro: 'Sehen Sie zuerst, welche Tarife Ihr genaues Alter annehmen, dann den Preis. Für eine in Deutschland wohnende Person kosteten 14 Tage in Spanien am 12. Dezember 2026 am günstigsten 33,45 € mit 65 und mit 70, und 48,93 € mit 80.',
+        intro: 'Sehen Sie zuerst, welche Tarife Ihr genaues Alter annehmen, dann den Preis. Für eine in Deutschland wohnende Person kosteten 14 Tage in Spanien am 12. Dezember 2026 am günstigsten 33,45 € mit 65, 70 und 75, und 48,93 € mit 80.',
         trust: ['Nur Tarife, die Ihr Alter annehmen', 'Mutuaide und AIG waren in diesem Vergleich', 'Der Preis, den Sie sehen, ist der Preis, den Sie zahlen'],
         steps: [
             ['Alter jedes Reisenden angeben', 'Reiseziel, Daten und das genaue Alter jedes Reisenden am Abreisetag: Der Vergleich zeigt nur Angebote, die für dieses Alter verfügbar sind.'],
@@ -177,7 +177,7 @@ const de: SeniorCopy = {
         faqs: [
             ['Gibt es eine Altersgrenze für Reiseversicherungen?', 'Das hängt vom Tarif und vom Wohnsitzland ab. In unserem Vergleich (Dezember 2026) konnten Einwohner der EU, des EWR und der Schweiz Mutuaide Go Protect (bis 99) und AIG SafeTrip Tourism (bis 98) wählen; für Einwohner des Vereinigten Königreichs und anderer Länder reichten Einzelreisetarife bis 84. Geben Sie das genaue Alter jedes Reisenden ein, um das heutige Angebot zu sehen.'],
             ['Kann ich mich mit Vorerkrankungen versichern?', 'Ja. Mehrere Tarife in unserem Vergleich weisen Vorerkrankungen als versichert aus, unter den Bedingungen ihres IPID – oft, dass die Erkrankung angegeben und stabil ist. Beantworten Sie die Gesundheitsfragen ehrlich: Eine verschwiegene Erkrankung kann zur Ablehnung führen, selbst bei einem anderen Notfall.'],
-            ['Ist die Reiseversicherung ab 65 oder 70 teurer?', 'Oft weniger als erwartet. Am 12. Dezember 2026 kosteten 14 Tage in Spanien für eine in Deutschland wohnende Person am günstigsten 33,45 € mit 65 und mit 70, und 48,93 € mit 80. Was sich stärker ändert, ist die Zahl der Tarife, die Sie annehmen.'],
+            ['Ist die Reiseversicherung ab 65 oder 70 teurer?', 'Oft weniger als erwartet. Am 12. Dezember 2026 kosteten 14 Tage in Spanien für eine in Deutschland wohnende Person am günstigsten 33,45 € mit 65, 70 und 75, und 48,93 € mit 80. Was sich stärker ändert, ist die Zahl der Tarife, die Sie annehmen.'],
             ['Gibt es Jahresreiseversicherungen für Senioren?', 'Ja, aber Jahrespolicen nehmen Reisende früher nicht mehr an als Einzelreisetarife: in unserem Vergleich bis 74 oder 79 Jahre, mit Reisen von bis zu 90 Tagen. Über 80 vergleichen Sie jede Reise einzeln.'],
             ['Kann ich eine Reiseversicherung für meine Eltern abschließen?', 'Ja. Geben Sie ihr genaues Alter und Wohnsitzland im Vergleich ein. Wer abschließt, muss nicht mitreisen, aber die Gesundheitsfragen betreffen die Reisenden: Beantworten Sie sie gemeinsam mit Ihren Eltern.']
         ]
@@ -216,14 +216,14 @@ const fr: SeniorCopy = {
     meta: {
         homeTitle: 'Assurance voyage senior dès 33 €',
         homeDescription:
-            'Assurance voyage de 65 à 99 ans. Un résident en France a payé 33,45 € pour 14 jours en Espagne à 65 ans et à 70 ans, et 48,93 € à 80 ans (12 décembre 2026). Voyez quels contrats acceptent votre âge. Le prix affiché est le prix que vous payez.'
+            'Assurance voyage de 65 à 99 ans. Un résident en France a payé 33,45 € pour 14 jours en Espagne à 65, 70 et 75 ans, et 48,93 € à 80 ans (12 décembre 2026). Voyez quels contrats acceptent votre âge. Le prix affiché est le prix que vous payez.'
     },
     tagline: 'Le comparateur d’assurance voyage pour seniors, où la protection passe avant le prix.',
     home: {
         eyebrow: 'Assurance voyage senior',
         title: 'Assurance voyage de 65 à 99 ans.',
         accent: '14 jours en Espagne dès 33 €.',
-        intro: 'Voyez d’abord quels contrats acceptent votre âge exact, puis le prix. Pour un résident en France, 14 jours en Espagne coûtaient au minimum 33,45 € à 65 ans et à 70 ans, et 48,93 € à 80 ans, le 12 décembre 2026.',
+        intro: 'Voyez d’abord quels contrats acceptent votre âge exact, puis le prix. Pour un résident en France, 14 jours en Espagne coûtaient au minimum 33,45 € à 65, 70 et 75 ans, et 48,93 € à 80 ans, le 12 décembre 2026.',
         trust: ['Seulement les contrats qui acceptent votre âge', 'Mutuaide et IMA figuraient dans ce comparatif', 'Le prix affiché est le prix que vous payez'],
         steps: [
             ['Indiquez l’âge de chaque voyageur', 'Destination, dates et âge exact de chaque voyageur au départ : le comparateur n’affiche que les offres disponibles pour ces âges.'],
@@ -262,7 +262,7 @@ const fr: SeniorCopy = {
         faqs: [
             ['Existe-t-il un âge limite pour l’assurance voyage ?', 'Cela dépend du contrat et du pays de résidence. Dans notre comparateur en décembre 2026, les résidents de l’UE, de l’EEE et de Suisse pouvaient choisir Mutuaide Go Protect (jusqu’à 99 ans) et AIG SafeTrip Tourism (jusqu’à 98 ans) ; pour les résidents du Royaume-Uni et d’autres pays, les contrats au voyage allaient jusqu’à 84 ans. Saisissez l’âge exact de chaque voyageur pour voir l’offre du jour.'],
             ['Puis-je m’assurer avec une maladie préexistante ?', 'Oui. Plusieurs contrats de notre comparateur mentionnent les maladies préexistantes comme couvertes, aux conditions de leur IPID, souvent si la maladie est déclarée et stable. Répondez honnêtement au questionnaire : une maladie non déclarée peut entraîner un refus, même pour une urgence sans rapport.'],
-            ['L’assurance voyage coûte-t-elle plus cher après 65 ou 70 ans ?', 'Souvent moins qu’on ne le pense. Le 12 décembre 2026, 14 jours en Espagne pour un résident en France coûtaient au minimum 33,45 € à 65 ans et à 70 ans, et 48,93 € à 80 ans. Ce qui change davantage, c’est le nombre de contrats qui vous acceptent.'],
+            ['L’assurance voyage coûte-t-elle plus cher après 65 ou 70 ans ?', 'Souvent moins qu’on ne le pense. Le 12 décembre 2026, 14 jours en Espagne pour un résident en France coûtaient au minimum 33,45 € à 65, 70 et 75 ans, et 48,93 € à 80 ans. Ce qui change davantage, c’est le nombre de contrats qui vous acceptent.'],
             ['Un senior peut-il souscrire une assurance voyage annuelle ?', 'Oui, mais les contrats annuels cessent d’accepter les voyageurs plus tôt que les contrats au voyage : 74 ou 79 ans dans notre comparateur, avec des voyages de 90 jours maximum. Après 80 ans, comparez voyage par voyage.'],
             ['Puis-je assurer le voyage de mes parents ?', 'Oui. Indiquez leur âge exact et leur pays de résidence dans le comparateur. Le souscripteur n’a pas à voyager, mais le questionnaire médical concerne les voyageurs : remplissez-le avec vos parents.']
         ]
@@ -299,16 +299,16 @@ const fr: SeniorCopy = {
 const es: SeniorCopy = {
     nav: 'Mayores 65+',
     meta: {
-        homeTitle: 'Seguro de viaje para mayores desde 21 €',
+        homeTitle: 'Seguro de viaje para mayores desde 33 €',
         homeDescription:
-            'Seguro de viaje de 65 a 99 años. Un residente en España pagó 21,47 € por 14 días en Italia a los 65 y a los 70, y 48,93 € a los 80 (12 de diciembre de 2026). Mira qué pólizas aceptan tu edad. El precio que ves es el que pagas.'
+            'Seguro de viaje de 65 a 99 años. Un residente en España pagó 33,45 € por 14 días en Italia con al menos 300.000 € de gastos médicos a los 65, 70 y 75, y 48,93 € a los 80 (12 de diciembre de 2026). El precio que ves es el que pagas.'
     },
     tagline: 'El comparador de seguros de viaje para mayores, donde la protección va antes que el precio.',
     home: {
         eyebrow: 'Seguro de viaje para mayores',
         title: 'Seguro de viaje de 65 a 99 años.',
-        accent: '14 días en Italia desde 21 €.',
-        intro: 'Mira primero qué pólizas aceptan tu edad exacta y después el precio. Para un residente en España, 14 días en Italia costaron como mínimo 21,47 € a los 65 y a los 70, y 48,93 € a los 80, el 12 de diciembre de 2026.',
+        accent: '14 días en Italia desde 33 €.',
+        intro: 'Mira primero qué pólizas aceptan tu edad exacta y después el precio. Para un residente en España, 14 días en Italia con al menos 300.000 € de gastos médicos costaron 33,45 € a los 65, 70 y 75, y 48,93 € a los 80, el 12 de diciembre de 2026.',
         trust: ['Solo pólizas que aceptan tu edad', 'Mutuaide y AIG estaban en esa comparación', 'El precio que ves es el que pagas'],
         steps: [
             ['Indica la edad de cada viajero', 'Destino, fechas y edad exacta de cada viajero el día de salida: el comparador solo muestra ofertas disponibles para esas edades.'],
@@ -347,7 +347,7 @@ const es: SeniorCopy = {
         faqs: [
             ['¿Hay una edad máxima para el seguro de viaje?', 'Depende de la póliza y del país de residencia. En nuestro comparador, en diciembre de 2026, los residentes de la UE, el EEE y Suiza podían elegir Mutuaide Go Protect (hasta 99 años) y AIG SafeTrip Tourism (hasta 98); para residentes del Reino Unido y otros países, las pólizas por viaje llegaban hasta los 84. Indica la edad exacta de cada viajero para ver la oferta de hoy.'],
             ['¿Puedo asegurarme con enfermedades preexistentes?', 'Sí. Varias pólizas de nuestro comparador mencionan las enfermedades preexistentes como cubiertas, en las condiciones de su IPID, a menudo si están declaradas y estables. Responde con sinceridad: una enfermedad no declarada puede llevar al rechazo de un siniestro, incluso por una urgencia sin relación.'],
-            ['¿El seguro de viaje es más caro después de los 65 o 70?', 'A menudo menos de lo que se cree. El 12 de diciembre de 2026, 14 días en Italia para un residente en España costaron como mínimo 21,47 € a los 65 y a los 70, y 48,93 € a los 80. Lo que más cambia es cuántas pólizas te aceptan.'],
+            ['¿El seguro de viaje es más caro después de los 65 o 70?', 'A menudo menos de lo que se cree. El 12 de diciembre de 2026, 14 días en Italia para un residente en España, con al menos 300.000 € de gastos médicos, costaron 33,45 € a los 65, 70 y 75, y 48,93 € a los 80. Hay pólizas más baratas, pero solo con 30.000 € de gastos médicos. Lo que más cambia es cuántas pólizas te aceptan.'],
             ['¿Pueden los mayores contratar un seguro anual multiviaje?', 'Sí, pero las pólizas anuales dejan de aceptar viajeros antes que las de un solo viaje: 74 o 79 años en nuestro comparador, con viajes de hasta 90 días. Después de los 80, compara viaje por viaje.'],
             ['¿Puedo contratar el seguro de viaje de mis padres?', 'Sí. Indica su edad exacta y su país de residencia en el comparador. Quien contrata no tiene que viajar, pero el cuestionario médico se refiere a los viajeros: complétalo con tus padres.']
         ]
@@ -386,14 +386,14 @@ const nl: SeniorCopy = {
     meta: {
         homeTitle: 'Reisverzekering 65+ vanaf € 33',
         homeDescription:
-            'Reisverzekering van 65 tot 99. Een inwoner van Nederland betaalde € 33,45 voor 14 dagen Spanje op 65 en op 70, en € 48,93 op 80 (12 december 2026). Zie welke polissen jouw leeftijd accepteren. De prijs die je ziet, is de prijs die je betaalt.'
+            'Reisverzekering van 65 tot 99. Een inwoner van Nederland betaalde € 33,45 voor 14 dagen Spanje op 65, 70 en 75, en € 48,93 op 80 (12 december 2026). Zie welke polissen jouw leeftijd accepteren. De prijs die je ziet, is de prijs die je betaalt.'
     },
     tagline: 'De reisverzekeringsvergelijker voor senioren, waar bescherming vóór prijs gaat.',
     home: {
         eyebrow: 'Reisverzekering voor senioren',
         title: 'Reisverzekering van 65 tot 99.',
         accent: '14 dagen Spanje vanaf € 33.',
-        intro: 'Zie eerst welke polissen jouw exacte leeftijd accepteren, daarna de prijs. Voor een inwoner van Nederland kostten 14 dagen Spanje op 12 december 2026 minimaal € 33,45 op 65 en op 70, en € 48,93 op 80.',
+        intro: 'Zie eerst welke polissen jouw exacte leeftijd accepteren, daarna de prijs. Voor een inwoner van Nederland kostten 14 dagen Spanje op 12 december 2026 minimaal € 33,45 op 65, 70 en 75, en € 48,93 op 80.',
         trust: ['Alleen polissen die jouw leeftijd accepteren', 'Mutuaide en AIG zaten in die vergelijking', 'De prijs die je ziet, is de prijs die je betaalt'],
         steps: [
             ['Vul de leeftijd van elke reiziger in', 'Bestemming, data en de exacte leeftijd van elke reiziger op de vertrekdag: de vergelijker toont alleen aanbiedingen voor die leeftijden.'],
@@ -432,7 +432,7 @@ const nl: SeniorCopy = {
         faqs: [
             ['Is er een maximumleeftijd voor een reisverzekering?', 'Dat hangt af van de polis en je woonland. In onze vergelijker (december 2026) konden inwoners van de EU, de EER en Zwitserland kiezen voor Mutuaide Go Protect (tot 99) en AIG SafeTrip Tourism (tot 98); voor inwoners van het VK en andere landen liepen reispolissen tot 84. Vul de exacte leeftijd van elke reiziger in om het actuele aanbod te zien.'],
             ['Kan ik me verzekeren met een bestaande aandoening?', 'Ja. Verschillende polissen in onze vergelijker vermelden bestaande aandoeningen als gedekt, onder de voorwaarden in hun IPID, vaak als de aandoening gemeld en stabiel is. Beantwoord de medische vragen eerlijk: een niet-gemelde aandoening kan tot afwijzing leiden, zelfs bij een ander noodgeval.'],
-            ['Is een reisverzekering na 65 of 70 duurder?', 'Vaak minder dan gedacht. Op 12 december 2026 kostten 14 dagen Spanje voor een inwoner van Nederland minimaal € 33,45 op 65 en op 70, en € 48,93 op 80. Wat meer verandert, is hoeveel polissen je accepteren.'],
+            ['Is een reisverzekering na 65 of 70 duurder?', 'Vaak minder dan gedacht. Op 12 december 2026 kostten 14 dagen Spanje voor een inwoner van Nederland minimaal € 33,45 op 65, 70 en 75, en € 48,93 op 80. Wat meer verandert, is hoeveel polissen je accepteren.'],
             ['Kunnen senioren een doorlopende reisverzekering afsluiten?', 'Ja, maar doorlopende polissen stoppen eerder met het accepteren van reizigers dan reispolissen: tot 74 of 79 jaar in onze vergelijker, met reizen van maximaal 90 dagen. Boven de 80 vergelijk je per reis.'],
             ['Kan ik een reisverzekering voor mijn ouders afsluiten?', 'Ja. Vul hun exacte leeftijd en woonland in de vergelijker in. Wie afsluit hoeft niet mee te reizen, maar de medische vragen gaan over de reizigers: beantwoord ze samen met je ouders.']
         ]
@@ -469,16 +469,16 @@ const nl: SeniorCopy = {
 const pl: SeniorCopy = {
     nav: 'Seniorzy 65+',
     meta: {
-        homeTitle: 'Ubezpieczenie seniora od 99 zł',
+        homeTitle: 'Ubezpieczenie seniora od 155 zł',
         homeDescription:
-            'Ubezpieczenie turystyczne od 65 do 99 lat. Osoba mieszkająca w Polsce zapłaciła 99,76 zł za 14 dni w Hiszpanii w wieku 65 i 70 lat oraz 227,36 zł w wieku 80 lat (12 grudnia 2026). Sprawdź, które polisy akceptują Twój wiek. Cena, którą widzisz, to cena, którą płacisz.'
+            'Ubezpieczenie turystyczne od 65 do 99 lat. Osoba mieszkająca w Polsce zapłaciła 155,43 zł za 14 dni w Hiszpanii z co najmniej 300 000 € kosztów leczenia w wieku 65, 70 i 75 lat oraz 227,36 zł w wieku 80 lat (12 grudnia 2026). Cena, którą widzisz, to cena, którą płacisz.'
     },
     tagline: 'Porównywarka ubezpieczeń turystycznych dla seniorów, w której ochrona jest ważniejsza niż cena.',
     home: {
         eyebrow: 'Ubezpieczenie turystyczne dla seniora',
         title: 'Ubezpieczenie turystyczne od 65 do 99 lat.',
-        accent: '14 dni w Hiszpanii od 99 zł.',
-        intro: 'Najpierw sprawdź, które polisy akceptują Twój dokładny wiek, a potem cenę. Dla osoby mieszkającej w Polsce 14 dni w Hiszpanii kosztowało 12 grudnia 2026 r. co najmniej 99,76 zł w wieku 65 i 70 lat oraz 227,36 zł w wieku 80 lat.',
+        accent: '14 dni w Hiszpanii od 155 zł.',
+        intro: 'Najpierw sprawdź, które polisy akceptują Twój dokładny wiek, a potem cenę. Dla osoby mieszkającej w Polsce 14 dni w Hiszpanii z co najmniej 300 000 € kosztów leczenia kosztowało 12 grudnia 2026 r. 155,43 zł w wieku 65, 70 i 75 lat oraz 227,36 zł w wieku 80 lat.',
         trust: ['Tylko polisy, które akceptują Twój wiek', 'Mutuaide i AIG były w tym porównaniu', 'Cena, którą widzisz, to cena, którą płacisz'],
         steps: [
             ['Podaj wiek każdego podróżnego', 'Cel, daty i dokładny wiek każdego podróżnego w dniu wyjazdu: porównywarka pokazuje tylko oferty dostępne dla tego wieku.'],
@@ -517,7 +517,7 @@ const pl: SeniorCopy = {
         faqs: [
             ['Czy jest górny limit wieku w ubezpieczeniu turystycznym?', 'To zależy od polisy i kraju zamieszkania. W naszej porównywarce w grudniu 2026 r. mieszkańcy UE, EOG i Szwajcarii mogli wybrać Mutuaide Go Protect (do 99 lat) i AIG SafeTrip Tourism (do 98 lat); dla mieszkańców Wielkiej Brytanii i innych krajów polisy na pojedynczą podróż sięgały 84 lat. Podaj dokładny wiek każdego podróżnego, aby zobaczyć dzisiejszą ofertę.'],
             ['Czy mogę się ubezpieczyć z chorobą przewlekłą?', 'Tak. Kilka polis w naszej porównywarce wymienia choroby przewlekłe jako objęte ochroną, na warunkach z dokumentu IPID, często pod warunkiem zgłoszenia i stabilnego stanu. Odpowiadaj szczerze: niezgłoszona choroba może skutkować odmową, nawet przy innym nagłym zdarzeniu.'],
-            ['Czy po 65. lub 70. roku życia ubezpieczenie jest droższe?', 'Często mniej, niż się wydaje. 12 grudnia 2026 r. 14 dni w Hiszpanii dla osoby mieszkającej w Polsce kosztowało co najmniej 99,76 zł w wieku 65 i 70 lat oraz 227,36 zł w wieku 80 lat. Bardziej zmienia się liczba polis, które Cię przyjmą.'],
+            ['Czy po 65. lub 70. roku życia ubezpieczenie jest droższe?', 'Często mniej, niż się wydaje. 12 grudnia 2026 r. 14 dni w Hiszpanii dla osoby mieszkającej w Polsce, z co najmniej 300 000 € kosztów leczenia, kosztowało 155,43 zł w wieku 65, 70 i 75 lat oraz 227,36 zł w wieku 80 lat. Tańsze polisy mają tylko 30 000 € kosztów leczenia. Bardziej zmienia się liczba polis, które Cię przyjmą.'],
             ['Czy senior może kupić roczne ubezpieczenie turystyczne?', 'Tak, ale polisy roczne przestają przyjmować podróżnych wcześniej niż polisy na pojedynczą podróż: do 74 lub 79 lat w naszej porównywarce, z wyjazdami do 90 dni. Po 80. roku życia porównuj każdą podróż osobno.'],
             ['Czy mogę kupić ubezpieczenie dla rodziców?', 'Tak. Podaj ich dokładny wiek i kraj zamieszkania w porównywarce. Kupujący nie musi podróżować, ale pytania o zdrowie dotyczą podróżnych: odpowiedz na nie razem z rodzicami.']
         ]
@@ -556,14 +556,14 @@ const sv: SeniorCopy = {
     meta: {
         homeTitle: 'Reseförsäkring 65+ från 391 kr',
         homeDescription:
-            'Reseförsäkring från 65 till 99. En person bosatt i Sverige betalade 391,91 kr för 14 dagar i Spanien vid 65 och vid 70, och 573,28 kr vid 80 (12 december 2026). Se vilka försäkringar som godtar din ålder. Priset du ser är priset du betalar.'
+            'Reseförsäkring från 65 till 99. En person bosatt i Sverige betalade 391,91 kr för 14 dagar i Spanien vid 65, 70 och 75, och 573,28 kr vid 80 (12 december 2026). Se vilka försäkringar som godtar din ålder. Priset du ser är priset du betalar.'
     },
     tagline: 'Jämförelsen av reseförsäkringar för seniorer, där skyddet går före priset.',
     home: {
         eyebrow: 'Reseförsäkring för seniorer',
         title: 'Reseförsäkring från 65 till 99.',
         accent: '14 dagar i Spanien från 391 kr.',
-        intro: 'Se först vilka försäkringar som godtar din exakta ålder, sedan priset. För en person bosatt i Sverige kostade 14 dagar i Spanien den 12 december 2026 minst 391,91 kr vid 65 och vid 70, och 573,28 kr vid 80.',
+        intro: 'Se först vilka försäkringar som godtar din exakta ålder, sedan priset. För en person bosatt i Sverige kostade 14 dagar i Spanien den 12 december 2026 minst 391,91 kr vid 65, 70 och 75, och 573,28 kr vid 80.',
         trust: ['Bara försäkringar som godtar din ålder', 'Mutuaide och AIG fanns med i den jämförelsen', 'Priset du ser är priset du betalar'],
         steps: [
             ['Ange varje resenärs ålder', 'Resmål, datum och varje resenärs exakta ålder på avresedagen: jämförelsen visar bara erbjudanden för de åldrarna.'],
@@ -602,7 +602,7 @@ const sv: SeniorCopy = {
         faqs: [
             ['Finns det en övre åldersgräns för reseförsäkring?', 'Det beror på försäkringen och bosättningslandet. I vår jämförelse i december 2026 kunde boende i EU, EES och Schweiz välja Mutuaide Go Protect (till 99 år) och AIG SafeTrip Tourism (till 98 år); för boende i Storbritannien och andra länder gick enkelresförsäkringar upp till 84 år. Ange varje resenärs exakta ålder för att se dagens utbud.'],
             ['Kan jag försäkra mig med en befintlig sjukdom?', 'Ja. Flera försäkringar i vår jämförelse anger befintliga sjukdomar som täckta, på villkoren i deras IPID, ofta att sjukdomen är uppgiven och stabil. Svara ärligt på hälsofrågorna: en sjukdom du inte uppgett kan leda till avslag, även vid en annan akut händelse.'],
-            ['Blir reseförsäkringen dyrare efter 65 eller 70?', 'Ofta mindre än man tror. Den 12 december 2026 kostade 14 dagar i Spanien för en person bosatt i Sverige minst 391,91 kr vid 65 och vid 70, och 573,28 kr vid 80. Det som ändras mer är hur många försäkringar som godtar dig.'],
+            ['Blir reseförsäkringen dyrare efter 65 eller 70?', 'Ofta mindre än man tror. Den 12 december 2026 kostade 14 dagar i Spanien för en person bosatt i Sverige minst 391,91 kr vid 65, 70 och 75, och 573,28 kr vid 80. Det som ändras mer är hur många försäkringar som godtar dig.'],
             ['Kan seniorer teckna en årsreseförsäkring?', 'Ja, men årsförsäkringar slutar godta resenärer tidigare än enkelresförsäkringar: 74 eller 79 år i vår jämförelse, med resor på högst 90 dagar. Efter 80 jämför du varje resa för sig.'],
             ['Kan jag köpa reseförsäkring åt mina föräldrar?', 'Ja. Ange deras exakta ålder och bosättningsland i jämförelsen. Den som köper behöver inte resa, men hälsofrågorna gäller resenärerna: besvara dem tillsammans med dina föräldrar.']
         ]
@@ -641,14 +641,14 @@ const da: SeniorCopy = {
     meta: {
         homeTitle: 'Rejseforsikring 65+ fra 260 kr',
         homeDescription:
-            'Rejseforsikring fra 65 til 99. En person bosat i Danmark betalte 260,08 kr. for 14 dage i Spanien som 65-årig og som 70-årig, og 380,45 kr. som 80-årig (12. december 2026). Se hvilke forsikringer der accepterer din alder. Prisen, du ser, er prisen, du betaler.'
+            'Rejseforsikring fra 65 til 99. En person bosat i Danmark betalte 260,08 kr. for 14 dage i Spanien som 65-, 70- og 75-årig, og 380,45 kr. som 80-årig (12. december 2026). Se hvilke forsikringer der accepterer din alder. Prisen, du ser, er prisen, du betaler.'
     },
     tagline: 'Sammenligningen af rejseforsikringer til seniorer, hvor beskyttelse kommer før pris.',
     home: {
         eyebrow: 'Rejseforsikring til seniorer',
         title: 'Rejseforsikring fra 65 til 99.',
         accent: '14 dage i Spanien fra 260 kr.',
-        intro: 'Se først hvilke forsikringer der accepterer din præcise alder, og derefter prisen. For en person bosat i Danmark kostede 14 dage i Spanien den 12. december 2026 mindst 260,08 kr. som 65-årig og som 70-årig, og 380,45 kr. som 80-årig.',
+        intro: 'Se først hvilke forsikringer der accepterer din præcise alder, og derefter prisen. For en person bosat i Danmark kostede 14 dage i Spanien den 12. december 2026 mindst 260,08 kr. som 65-, 70- og 75-årig, og 380,45 kr. som 80-årig.',
         trust: ['Kun forsikringer, der accepterer din alder', 'Mutuaide og AIG var med i den sammenligning', 'Prisen, du ser, er prisen, du betaler'],
         steps: [
             ['Angiv hver rejsendes alder', 'Rejsemål, datoer og hver rejsendes præcise alder på afrejsedagen: sammenligningen viser kun tilbud for de aldre.'],
@@ -687,7 +687,7 @@ const da: SeniorCopy = {
         faqs: [
             ['Er der en øvre aldersgrænse for rejseforsikring?', 'Det afhænger af forsikringen og bopælslandet. I vores sammenligning i december 2026 kunne bosatte i EU, EØS og Schweiz vælge Mutuaide Go Protect (op til 99 år) og AIG SafeTrip Tourism (op til 98 år); for bosatte i Storbritannien og andre lande gik enkeltrejseforsikringer op til 84 år. Angiv hver rejsendes præcise alder for at se dagens udbud.'],
             ['Kan jeg forsikre mig med en eksisterende sygdom?', 'Ja. Flere forsikringer i vores sammenligning angiver eksisterende sygdomme som dækket på betingelserne i deres IPID, ofte at sygdommen er oplyst og stabil. Svar ærligt på helbredsspørgsmålene: en sygdom, du ikke har oplyst, kan føre til afslag, selv ved en anden akut hændelse.'],
-            ['Bliver rejseforsikringen dyrere efter 65 eller 70?', 'Ofte mindre end man tror. Den 12. december 2026 kostede 14 dage i Spanien for en person bosat i Danmark mindst 260,08 kr. som 65-årig og som 70-årig, og 380,45 kr. som 80-årig. Det, der ændrer sig mere, er hvor mange forsikringer der accepterer dig.'],
+            ['Bliver rejseforsikringen dyrere efter 65 eller 70?', 'Ofte mindre end man tror. Den 12. december 2026 kostede 14 dage i Spanien for en person bosat i Danmark mindst 260,08 kr. som 65-, 70- og 75-årig, og 380,45 kr. som 80-årig. Det, der ændrer sig mere, er hvor mange forsikringer der accepterer dig.'],
             ['Kan seniorer købe en årsrejseforsikring?', 'Ja, men årsforsikringer stopper med at acceptere rejsende tidligere end enkeltrejseforsikringer: 74 eller 79 år i vores sammenligning, med rejser på højst 90 dage. Over 80 sammenligner du hver rejse for sig.'],
             ['Kan jeg købe rejseforsikring til mine forældre?', 'Ja. Angiv deres præcise alder og bopælsland i sammenligningen. Den, der køber, behøver ikke rejse med, men helbredsspørgsmålene gælder de rejsende: besvar dem sammen med dine forældre.']
         ]
