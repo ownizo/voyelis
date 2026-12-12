@@ -1,0 +1,21 @@
+{
+  "collected_at": "2026-12-12",
+  "source": "https://voyelis.com/mcp search_travel_insurance (HelloSafe live quotes)",
+  "scenario": {
+    "start_date": "2027-03-01",
+    "end_date": "2027-03-14",
+    "travellers": 1,
+    "trip_type": "holiday",
+    "cancellation_cover": false,
+    "note": "Cheapest offer returned, not filtered by medical limit. Spanish residents are quoted for Italy, not Spain."
+  },
+  "cheapest": {
+    "DE-ES": { "currency": "EUR", "age65": 33.45, "age70": 33.45, "age80": 48.93, "insurer65": "Mutuaide Go Protect", "insurer80": "Mutuaide Go Protect" },
+    "FR-ES": { "currency": "EUR", "age65": 33.45, "age70": 33.45, "age80": 48.93, "insurer65": "Mutuaide Go Protect", "insurer80": "Mutuaide Go Protect" },
+    "ES-IT": { "currency": "EUR", "age65": 21.47, "age70": 21.47, "age80": 48.93, "insurer65": "Vyv International Assistance Silver Plan", "insurer80": "Mutuaide Go Protect" },
+    "NL-ES": { "currency": "EUR", "age65": 33.45, "age70": 33.45, "age80": 48.93, "insurer65": "Mutuaide Go Protect", "insurer80": "Mutuaide Go Protect" },
+    "PL-ES": { "currency": "PLN", "age65": 99.76, "age70": 99.76, "age80": 227.36, "insurer65": "Vyv International Assistance Silver Plan", "insurer80": "Mutuaide Go Protect" },
+    "SE-ES": { "currency": "SEK", "age65": 391.91, "age70": 391.91, "age80": 573.28, "insurer65": "Mutuaide Go Protect", "insurer80": "Mutuaide Go Protect" },
+    "DK-ES": { "currency": "DKK", "age65": 260.08, "age70": 260.08, "age80": 380.45, "insurer65": "Mutuaide Go Protect", "insurer80": "Mutuaide Go Protect" }
+  }
+}

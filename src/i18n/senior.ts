@@ -129,17 +129,17 @@ const en: SeniorCopy = {
 const de: SeniorCopy = {
     nav: 'Senioren 65+',
     meta: {
-        homeTitle: 'Reiseversicherung für Senioren: ab 65, 70 und 80 vergleichen',
+        homeTitle: 'Reiseversicherung über 65 ab 33 €',
         homeDescription:
-            'Reiseversicherung für Senioren ab 60, 65, 70, 75, 80 und älter vergleichen: Altersgrenzen, Vorerkrankungen, Krankenschutz und Rücktransport. Kostenlos, Echtzeitpreise.'
+            'Reiseversicherung von 65 bis 99. Eine in Deutschland wohnende Person zahlte 33,45 € für 14 Tage in Spanien mit 65 und mit 70, und 48,93 € mit 80 (12. Dezember 2026). Sehen Sie, welche Tarife Ihr Alter annehmen. Der Preis, den Sie sehen, ist der Preis, den Sie zahlen.'
     },
     tagline: 'Der Reiseversicherungsvergleich für Senioren, bei dem Schutz vor Preis kommt.',
     home: {
         eyebrow: 'Reiseversicherung für Senioren',
-        title: 'Weiter reisen.',
-        accent: 'In jedem Alter.',
-        intro: 'Vergleichen Sie Reiseversicherungen für Reisende ab 60, 65, 70, 75, 80 Jahren und älter. Sehen Sie, welche Tarife Ihr genaues Alter annehmen, wie sie mit Vorerkrankungen umgehen und was sie für Krankenhaus und Rücktransport zahlen – bevor Sie auf den Preis schauen.',
-        trust: ['Nur Angebote, die Ihr Alter annehmen', 'Vorerkrankungen und Altersgrenzen auf einen Blick', 'Kostenlos, Echtzeitpreise, ohne persönliche Daten'],
+        title: 'Reiseversicherung von 65 bis 99.',
+        accent: '14 Tage Spanien ab 33 €.',
+        intro: 'Sehen Sie zuerst, welche Tarife Ihr genaues Alter annehmen, dann den Preis. Für eine in Deutschland wohnende Person kosteten 14 Tage in Spanien am 12. Dezember 2026 am günstigsten 33,45 € mit 65 und mit 70, und 48,93 € mit 80.',
+        trust: ['Nur Tarife, die Ihr Alter annehmen', 'Mutuaide und AIG waren in diesem Vergleich', 'Der Preis, den Sie sehen, ist der Preis, den Sie zahlen'],
         steps: [
             ['Alter jedes Reisenden angeben', 'Reiseziel, Daten und das genaue Alter jedes Reisenden am Abreisetag: Der Vergleich zeigt nur Angebote, die für dieses Alter verfügbar sind.'],
             ['Krankenschutz prüfen', 'Krankheitskosten, Rücktransport zu tatsächlichen Kosten, Reiserücktritt und Regeln für Vorerkrankungen im direkten Vergleich.'],
@@ -177,21 +177,21 @@ const de: SeniorCopy = {
         faqs: [
             ['Gibt es eine Altersgrenze für Reiseversicherungen?', 'Das hängt vom Tarif und vom Wohnsitzland ab. In unserem Vergleich (Dezember 2026) konnten Einwohner der EU, des EWR und der Schweiz Mutuaide Go Protect (bis 99) und AIG SafeTrip Tourism (bis 98) wählen; für Einwohner des Vereinigten Königreichs und anderer Länder reichten Einzelreisetarife bis 84. Geben Sie das genaue Alter jedes Reisenden ein, um das heutige Angebot zu sehen.'],
             ['Kann ich mich mit Vorerkrankungen versichern?', 'Ja. Mehrere Tarife in unserem Vergleich weisen Vorerkrankungen als versichert aus, unter den Bedingungen ihres IPID – oft, dass die Erkrankung angegeben und stabil ist. Beantworten Sie die Gesundheitsfragen ehrlich: Eine verschwiegene Erkrankung kann zur Ablehnung führen, selbst bei einem anderen Notfall.'],
-            ['Ist die Reiseversicherung ab 65 oder 70 teurer?', 'Meist ja, aber weniger als viele erwarten. Wichtiger ist, wie viele Tarife Sie noch annehmen. Geben Sie Ihr genaues Alter ein: Preise und Auswahl ändern sich an bestimmten Altersstufen, nicht jedes Jahr.'],
+            ['Ist die Reiseversicherung ab 65 oder 70 teurer?', 'Oft weniger als erwartet. Am 12. Dezember 2026 kosteten 14 Tage in Spanien für eine in Deutschland wohnende Person am günstigsten 33,45 € mit 65 und mit 70, und 48,93 € mit 80. Was sich stärker ändert, ist die Zahl der Tarife, die Sie annehmen.'],
             ['Gibt es Jahresreiseversicherungen für Senioren?', 'Ja, aber Jahrespolicen nehmen Reisende früher nicht mehr an als Einzelreisetarife: in unserem Vergleich bis 74 oder 79 Jahre, mit Reisen von bis zu 90 Tagen. Über 80 vergleichen Sie jede Reise einzeln.'],
             ['Kann ich eine Reiseversicherung für meine Eltern abschließen?', 'Ja. Geben Sie ihr genaues Alter und Wohnsitzland im Vergleich ein. Wer abschließt, muss nicht mitreisen, aber die Gesundheitsfragen betreffen die Reisenden: Beantworten Sie sie gemeinsam mit Ihren Eltern.']
         ]
     },
     cta: {
-        title: 'Prüfen Sie, welche Tarife Ihr Alter annehmen',
-        text: 'Geben Sie Reiseziel, Daten und das Alter jedes Reisenden ein und vergleichen Sie den verfügbaren Krankenschutz.',
-        asideTitle: 'Über 65 auf Reisen?',
-        asideText: 'Sehen Sie die Tarife, die Ihr Alter annehmen, und vergleichen Sie Krankenschutz und Rücktransport.'
+        title: 'Meinen Preis sehen',
+        text: 'Reiseziel, Daten und das Alter jedes Reisenden. Es erscheinen nur Tarife, die dieses Alter annehmen.',
+        asideTitle: 'Für jemanden über 65?',
+        asideText: 'Geben Sie das genaue Alter ein. Der Preis auf dem Bildschirm ist der Preis, den Sie zahlen.'
     },
     compare: {
         title: 'Reiseversicherung für Senioren vergleichen',
-        description: 'Reiseversicherungen für Senioren in Echtzeit vergleichen: Tarife für Ihr Alter, Vorerkrankungen, Krankenschutz, Rücktransport und Reiserücktritt.',
-        intro: 'Geben Sie Ihre Reise und das genaue Alter jedes Reisenden ein: Es erscheinen nur Tarife, die dieses Alter annehmen. Vergleichen Sie Krankenschutz, Rücktransport und Regeln für Vorerkrankungen, nicht nur den Preis. Angebot und Abschluss erfolgen direkt hier, über HelloSafe.'
+        description: 'Sehen Sie den Preis für Reisende über 65, 70 oder 80. Es erscheinen nur Tarife, die dieses Alter annehmen.',
+        intro: 'Geben Sie Reiseziel, Daten und das genaue Alter jedes Reisenden ein. Sie sehen nur Tarife, die dieses Alter annehmen. Der Preis auf dem Bildschirm ist der Preis, den Sie zahlen.'
     },
     guides: {
         description: 'Ratgeber zur Reiseversicherung für Senioren und alle Reisenden: Altersgrenzen, Vorerkrankungen, Rücktransport, Reiserücktritt, Kreuzfahrten, Reiseziele und Kosten.',
@@ -214,17 +214,17 @@ const de: SeniorCopy = {
 const fr: SeniorCopy = {
     nav: 'Seniors 65+',
     meta: {
-        homeTitle: 'Assurance voyage senior : comparer dès 65, 70 et 80 ans',
+        homeTitle: 'Assurance voyage senior dès 33 €',
         homeDescription:
-            'Comparez l’assurance voyage pour seniors dès 60, 65, 70, 75, 80 ans et au-delà : limites d’âge, maladies préexistantes, frais médicaux et rapatriement. Gratuit.'
+            'Assurance voyage de 65 à 99 ans. Un résident en France a payé 33,45 € pour 14 jours en Espagne à 65 ans et à 70 ans, et 48,93 € à 80 ans (12 décembre 2026). Voyez quels contrats acceptent votre âge. Le prix affiché est le prix que vous payez.'
     },
     tagline: 'Le comparateur d’assurance voyage pour seniors, où la protection passe avant le prix.',
     home: {
         eyebrow: 'Assurance voyage senior',
-        title: 'Allez plus loin.',
-        accent: 'À tout âge.',
-        intro: 'Comparez les assurances voyage pour les voyageurs de 60, 65, 70, 75, 80 ans et plus. Voyez quels contrats acceptent votre âge exact, comment ils traitent les maladies préexistantes et ce qu’ils paient pour l’hôpital et le rapatriement, avant de regarder le prix.',
-        trust: ['Seulement les offres qui acceptent votre âge', 'Maladies préexistantes et limites d’âge en clair', 'Gratuit, prix en temps réel, sans données personnelles'],
+        title: 'Assurance voyage de 65 à 99 ans.',
+        accent: '14 jours en Espagne dès 33 €.',
+        intro: 'Voyez d’abord quels contrats acceptent votre âge exact, puis le prix. Pour un résident en France, 14 jours en Espagne coûtaient au minimum 33,45 € à 65 ans et à 70 ans, et 48,93 € à 80 ans, le 12 décembre 2026.',
+        trust: ['Seulement les contrats qui acceptent votre âge', 'Mutuaide et IMA figuraient dans ce comparatif', 'Le prix affiché est le prix que vous payez'],
         steps: [
             ['Indiquez l’âge de chaque voyageur', 'Destination, dates et âge exact de chaque voyageur au départ : le comparateur n’affiche que les offres disponibles pour ces âges.'],
             ['Vérifiez la couverture médicale', 'Plafond de frais médicaux, rapatriement aux frais réels, annulation et traitement des maladies préexistantes, côte à côte.'],
@@ -262,21 +262,21 @@ const fr: SeniorCopy = {
         faqs: [
             ['Existe-t-il un âge limite pour l’assurance voyage ?', 'Cela dépend du contrat et du pays de résidence. Dans notre comparateur en décembre 2026, les résidents de l’UE, de l’EEE et de Suisse pouvaient choisir Mutuaide Go Protect (jusqu’à 99 ans) et AIG SafeTrip Tourism (jusqu’à 98 ans) ; pour les résidents du Royaume-Uni et d’autres pays, les contrats au voyage allaient jusqu’à 84 ans. Saisissez l’âge exact de chaque voyageur pour voir l’offre du jour.'],
             ['Puis-je m’assurer avec une maladie préexistante ?', 'Oui. Plusieurs contrats de notre comparateur mentionnent les maladies préexistantes comme couvertes, aux conditions de leur IPID, souvent si la maladie est déclarée et stable. Répondez honnêtement au questionnaire : une maladie non déclarée peut entraîner un refus, même pour une urgence sans rapport.'],
-            ['L’assurance voyage coûte-t-elle plus cher après 65 ou 70 ans ?', 'En général oui, mais moins qu’on ne le pense. Le vrai changement est le nombre de contrats qui vous acceptent. Saisissez votre âge exact : les prix et le choix changent à certains âges, pas chaque année.'],
+            ['L’assurance voyage coûte-t-elle plus cher après 65 ou 70 ans ?', 'Souvent moins qu’on ne le pense. Le 12 décembre 2026, 14 jours en Espagne pour un résident en France coûtaient au minimum 33,45 € à 65 ans et à 70 ans, et 48,93 € à 80 ans. Ce qui change davantage, c’est le nombre de contrats qui vous acceptent.'],
             ['Un senior peut-il souscrire une assurance voyage annuelle ?', 'Oui, mais les contrats annuels cessent d’accepter les voyageurs plus tôt que les contrats au voyage : 74 ou 79 ans dans notre comparateur, avec des voyages de 90 jours maximum. Après 80 ans, comparez voyage par voyage.'],
             ['Puis-je assurer le voyage de mes parents ?', 'Oui. Indiquez leur âge exact et leur pays de résidence dans le comparateur. Le souscripteur n’a pas à voyager, mais le questionnaire médical concerne les voyageurs : remplissez-le avec vos parents.']
         ]
     },
     cta: {
-        title: 'Vérifiez quels contrats acceptent votre âge',
-        text: 'Indiquez votre destination, vos dates et l’âge de chaque voyageur, et comparez la couverture médicale disponible.',
-        asideTitle: 'Vous voyagez après 65 ans ?',
-        asideText: 'Voyez les contrats qui acceptent votre âge et comparez frais médicaux et rapatriement.'
+        title: 'Voir mon prix',
+        text: 'Destination, dates et âge de chaque voyageur. Seuls les contrats qui acceptent ces âges s’affichent.',
+        asideTitle: 'Vous achetez pour quelqu’un de plus de 65 ans ?',
+        asideText: 'Indiquez son âge exact. Le prix à l’écran est le prix que vous payez.'
     },
     compare: {
         title: 'Comparer l’assurance voyage senior',
-        description: 'Comparez l’assurance voyage senior en temps réel : contrats qui acceptent votre âge, maladies préexistantes, frais médicaux, rapatriement et annulation.',
-        intro: 'Indiquez votre voyage et l’âge exact de chaque voyageur : seuls les contrats qui acceptent ces âges s’affichent. Comparez frais médicaux, rapatriement et conditions des maladies préexistantes, pas seulement le prix. Devis et souscription se font ici, via HelloSafe.'
+        description: 'Voyez le prix pour un voyageur de plus de 65, 70 ou 80 ans. Seuls les contrats qui acceptent cet âge s’affichent.',
+        intro: 'Indiquez la destination, les dates et l’âge exact de chaque voyageur. Vous ne voyez que les contrats qui acceptent ces âges. Le prix à l’écran est le prix que vous payez.'
     },
     guides: {
         description: 'Guides d’assurance voyage pour seniors et tous les voyageurs : limites d’âge, maladies préexistantes, rapatriement, annulation, croisières, destinations et prix.',
@@ -299,17 +299,17 @@ const fr: SeniorCopy = {
 const es: SeniorCopy = {
     nav: 'Mayores 65+',
     meta: {
-        homeTitle: 'Seguro de viaje para mayores de 65, 70 y 80: compara',
+        homeTitle: 'Seguro de viaje para mayores desde 21 €',
         homeDescription:
-            'Compara seguros de viaje para mayores de 60, 65, 70, 75, 80 años y más: límites de edad, enfermedades preexistentes, gastos médicos y repatriación. Gratis.'
+            'Seguro de viaje de 65 a 99 años. Un residente en España pagó 21,47 € por 14 días en Italia a los 65 y a los 70, y 48,93 € a los 80 (12 de diciembre de 2026). Mira qué pólizas aceptan tu edad. El precio que ves es el que pagas.'
     },
     tagline: 'El comparador de seguros de viaje para mayores, donde la protección va antes que el precio.',
     home: {
         eyebrow: 'Seguro de viaje para mayores',
-        title: 'Llega más lejos.',
-        accent: 'A cualquier edad.',
-        intro: 'Compara seguros de viaje para viajeros de 60, 65, 70, 75, 80 años y más. Comprueba qué pólizas aceptan tu edad exacta, cómo tratan las enfermedades preexistentes y cuánto pagan por hospital y repatriación, antes de mirar el precio.',
-        trust: ['Solo ofertas que aceptan tu edad', 'Enfermedades preexistentes y límites de edad a la vista', 'Gratis, precios en tiempo real, sin datos personales'],
+        title: 'Seguro de viaje de 65 a 99 años.',
+        accent: '14 días en Italia desde 21 €.',
+        intro: 'Mira primero qué pólizas aceptan tu edad exacta y después el precio. Para un residente en España, 14 días en Italia costaron como mínimo 21,47 € a los 65 y a los 70, y 48,93 € a los 80, el 12 de diciembre de 2026.',
+        trust: ['Solo pólizas que aceptan tu edad', 'Mutuaide y AIG estaban en esa comparación', 'El precio que ves es el que pagas'],
         steps: [
             ['Indica la edad de cada viajero', 'Destino, fechas y edad exacta de cada viajero el día de salida: el comparador solo muestra ofertas disponibles para esas edades.'],
             ['Revisa la cobertura médica', 'Límite de gastos médicos, repatriación a coste real, cancelación y trato de las enfermedades preexistentes, lado a lado.'],
@@ -347,21 +347,21 @@ const es: SeniorCopy = {
         faqs: [
             ['¿Hay una edad máxima para el seguro de viaje?', 'Depende de la póliza y del país de residencia. En nuestro comparador, en diciembre de 2026, los residentes de la UE, el EEE y Suiza podían elegir Mutuaide Go Protect (hasta 99 años) y AIG SafeTrip Tourism (hasta 98); para residentes del Reino Unido y otros países, las pólizas por viaje llegaban hasta los 84. Indica la edad exacta de cada viajero para ver la oferta de hoy.'],
             ['¿Puedo asegurarme con enfermedades preexistentes?', 'Sí. Varias pólizas de nuestro comparador mencionan las enfermedades preexistentes como cubiertas, en las condiciones de su IPID, a menudo si están declaradas y estables. Responde con sinceridad: una enfermedad no declarada puede llevar al rechazo de un siniestro, incluso por una urgencia sin relación.'],
-            ['¿El seguro de viaje es más caro después de los 65 o 70?', 'Normalmente sí, pero menos de lo que muchos creen. El cambio real es el número de pólizas que te aceptan. Indica tu edad exacta: precios y opciones cambian en ciertas edades, no cada año.'],
+            ['¿El seguro de viaje es más caro después de los 65 o 70?', 'A menudo menos de lo que se cree. El 12 de diciembre de 2026, 14 días en Italia para un residente en España costaron como mínimo 21,47 € a los 65 y a los 70, y 48,93 € a los 80. Lo que más cambia es cuántas pólizas te aceptan.'],
             ['¿Pueden los mayores contratar un seguro anual multiviaje?', 'Sí, pero las pólizas anuales dejan de aceptar viajeros antes que las de un solo viaje: 74 o 79 años en nuestro comparador, con viajes de hasta 90 días. Después de los 80, compara viaje por viaje.'],
             ['¿Puedo contratar el seguro de viaje de mis padres?', 'Sí. Indica su edad exacta y su país de residencia en el comparador. Quien contrata no tiene que viajar, pero el cuestionario médico se refiere a los viajeros: complétalo con tus padres.']
         ]
     },
     cta: {
-        title: 'Comprueba qué pólizas aceptan tu edad',
-        text: 'Indica tu destino, fechas y la edad de cada viajero, y compara la cobertura médica disponible.',
-        asideTitle: '¿Viajas con más de 65?',
-        asideText: 'Mira las pólizas que aceptan tu edad y compara gastos médicos y repatriación.'
+        title: 'Ver mi precio',
+        text: 'Destino, fechas y edad de cada viajero. Solo aparecen las pólizas que aceptan esas edades.',
+        asideTitle: '¿Lo contratas para alguien de más de 65?',
+        asideText: 'Indica su edad exacta. El precio en pantalla es el precio que pagas.'
     },
     compare: {
         title: 'Comparar seguros de viaje para mayores',
-        description: 'Compara seguros de viaje para mayores en tiempo real: pólizas que aceptan tu edad, preexistentes, gastos médicos, repatriación y cancelación.',
-        intro: 'Indica tu viaje y la edad exacta de cada viajero: solo aparecen las pólizas que aceptan esas edades. Compara gastos médicos, repatriación y condiciones de las enfermedades preexistentes, no solo el precio. Presupuesto y contratación se hacen aquí, a través de HelloSafe.'
+        description: 'Mira el precio para un viajero de más de 65, 70 u 80 años. Solo aparecen las pólizas que aceptan esa edad.',
+        intro: 'Indica el destino, las fechas y la edad exacta de cada viajero. Solo ves pólizas que aceptan esas edades. El precio en pantalla es el precio que pagas.'
     },
     guides: {
         description: 'Guías de seguro de viaje para mayores y todos los viajeros: límites de edad, preexistentes, repatriación, cancelación, cruceros, destinos y precios.',
@@ -384,17 +384,17 @@ const es: SeniorCopy = {
 const nl: SeniorCopy = {
     nav: 'Senioren 65+',
     meta: {
-        homeTitle: 'Reisverzekering senioren: 65+, 70+ en 80+ vergelijken',
+        homeTitle: 'Reisverzekering 65+ vanaf € 33',
         homeDescription:
-            'Vergelijk reisverzekeringen voor senioren vanaf 60, 65, 70, 75, 80 jaar en ouder: leeftijdsgrenzen, bestaande aandoeningen, medische kosten en repatriëring. Gratis.'
+            'Reisverzekering van 65 tot 99. Een inwoner van Nederland betaalde € 33,45 voor 14 dagen Spanje op 65 en op 70, en € 48,93 op 80 (12 december 2026). Zie welke polissen jouw leeftijd accepteren. De prijs die je ziet, is de prijs die je betaalt.'
     },
     tagline: 'De reisverzekeringsvergelijker voor senioren, waar bescherming vóór prijs gaat.',
     home: {
         eyebrow: 'Reisverzekering voor senioren',
-        title: 'Verder reizen.',
-        accent: 'Op elke leeftijd.',
-        intro: 'Vergelijk reisverzekeringen voor reizigers vanaf 60, 65, 70, 75, 80 jaar en ouder. Zie welke polissen jouw exacte leeftijd accepteren, hoe ze met bestaande aandoeningen omgaan en wat ze betalen voor ziekenhuis en repatriëring, vóór je naar de prijs kijkt.',
-        trust: ['Alleen aanbiedingen die jouw leeftijd accepteren', 'Bestaande aandoeningen en leeftijdsgrenzen in één oogopslag', 'Gratis, actuele prijzen, zonder persoonsgegevens'],
+        title: 'Reisverzekering van 65 tot 99.',
+        accent: '14 dagen Spanje vanaf € 33.',
+        intro: 'Zie eerst welke polissen jouw exacte leeftijd accepteren, daarna de prijs. Voor een inwoner van Nederland kostten 14 dagen Spanje op 12 december 2026 minimaal € 33,45 op 65 en op 70, en € 48,93 op 80.',
+        trust: ['Alleen polissen die jouw leeftijd accepteren', 'Mutuaide en AIG zaten in die vergelijking', 'De prijs die je ziet, is de prijs die je betaalt'],
         steps: [
             ['Vul de leeftijd van elke reiziger in', 'Bestemming, data en de exacte leeftijd van elke reiziger op de vertrekdag: de vergelijker toont alleen aanbiedingen voor die leeftijden.'],
             ['Controleer de medische dekking', 'Medische kosten, repatriëring tegen werkelijke kosten, annulering en de regels voor bestaande aandoeningen naast elkaar.'],
@@ -432,21 +432,21 @@ const nl: SeniorCopy = {
         faqs: [
             ['Is er een maximumleeftijd voor een reisverzekering?', 'Dat hangt af van de polis en je woonland. In onze vergelijker (december 2026) konden inwoners van de EU, de EER en Zwitserland kiezen voor Mutuaide Go Protect (tot 99) en AIG SafeTrip Tourism (tot 98); voor inwoners van het VK en andere landen liepen reispolissen tot 84. Vul de exacte leeftijd van elke reiziger in om het actuele aanbod te zien.'],
             ['Kan ik me verzekeren met een bestaande aandoening?', 'Ja. Verschillende polissen in onze vergelijker vermelden bestaande aandoeningen als gedekt, onder de voorwaarden in hun IPID, vaak als de aandoening gemeld en stabiel is. Beantwoord de medische vragen eerlijk: een niet-gemelde aandoening kan tot afwijzing leiden, zelfs bij een ander noodgeval.'],
-            ['Is een reisverzekering na 65 of 70 duurder?', 'Meestal wel, maar minder dan veel mensen denken. De grootste verandering is het aantal polissen dat je accepteert. Vul je exacte leeftijd in: prijzen en keuze veranderen op bepaalde leeftijden, niet elk jaar.'],
+            ['Is een reisverzekering na 65 of 70 duurder?', 'Vaak minder dan gedacht. Op 12 december 2026 kostten 14 dagen Spanje voor een inwoner van Nederland minimaal € 33,45 op 65 en op 70, en € 48,93 op 80. Wat meer verandert, is hoeveel polissen je accepteren.'],
             ['Kunnen senioren een doorlopende reisverzekering afsluiten?', 'Ja, maar doorlopende polissen stoppen eerder met het accepteren van reizigers dan reispolissen: tot 74 of 79 jaar in onze vergelijker, met reizen van maximaal 90 dagen. Boven de 80 vergelijk je per reis.'],
             ['Kan ik een reisverzekering voor mijn ouders afsluiten?', 'Ja. Vul hun exacte leeftijd en woonland in de vergelijker in. Wie afsluit hoeft niet mee te reizen, maar de medische vragen gaan over de reizigers: beantwoord ze samen met je ouders.']
         ]
     },
     cta: {
-        title: 'Zie welke polissen jouw leeftijd accepteren',
-        text: 'Vul je bestemming, data en de leeftijd van elke reiziger in en vergelijk de medische dekking.',
-        asideTitle: 'Op reis na je 65e?',
-        asideText: 'Zie de polissen die jouw leeftijd accepteren en vergelijk medische kosten en repatriëring.'
+        title: 'Mijn prijs zien',
+        text: 'Bestemming, data en de leeftijd van elke reiziger. Alleen polissen die die leeftijden accepteren verschijnen.',
+        asideTitle: 'Koop je voor iemand ouder dan 65?',
+        asideText: 'Vul de exacte leeftijd in. De prijs op het scherm is de prijs die je betaalt.'
     },
     compare: {
         title: 'Reisverzekering voor senioren vergelijken',
-        description: 'Vergelijk reisverzekeringen voor senioren live: polissen die jouw leeftijd accepteren, bestaande aandoeningen, medische kosten, repatriëring en annulering.',
-        intro: 'Vul je reis en de exacte leeftijd van elke reiziger in: alleen polissen die die leeftijden accepteren verschijnen. Vergelijk medische dekking, repatriëring en de regels voor bestaande aandoeningen, niet alleen de prijs. Offerte en aankoop gebeuren hier, via HelloSafe.'
+        description: 'Zie de prijs voor een reiziger ouder dan 65, 70 of 80. Alleen polissen die die leeftijd accepteren verschijnen.',
+        intro: 'Vul de bestemming, de data en de exacte leeftijd van elke reiziger in. Je ziet alleen polissen die die leeftijden accepteren. De prijs op het scherm is de prijs die je betaalt.'
     },
     guides: {
         description: 'Gidsen over reisverzekeringen voor senioren en alle reizigers: leeftijdsgrenzen, bestaande aandoeningen, repatriëring, annulering, bestemmingen en kosten.',
@@ -469,17 +469,17 @@ const nl: SeniorCopy = {
 const pl: SeniorCopy = {
     nav: 'Seniorzy 65+',
     meta: {
-        homeTitle: 'Ubezpieczenie turystyczne dla seniora 65+, 70+ i 80+',
+        homeTitle: 'Ubezpieczenie seniora od 99 zł',
         homeDescription:
-            'Porównaj ubezpieczenia turystyczne dla seniorów po 60, 65, 70, 75, 80 roku życia i starszych: limity wieku, choroby przewlekłe, koszty leczenia i transport. Bezpłatnie.'
+            'Ubezpieczenie turystyczne od 65 do 99 lat. Osoba mieszkająca w Polsce zapłaciła 99,76 zł za 14 dni w Hiszpanii w wieku 65 i 70 lat oraz 227,36 zł w wieku 80 lat (12 grudnia 2026). Sprawdź, które polisy akceptują Twój wiek. Cena, którą widzisz, to cena, którą płacisz.'
     },
     tagline: 'Porównywarka ubezpieczeń turystycznych dla seniorów, w której ochrona jest ważniejsza niż cena.',
     home: {
         eyebrow: 'Ubezpieczenie turystyczne dla seniora',
-        title: 'Podróżuj dalej.',
-        accent: 'W każdym wieku.',
-        intro: 'Porównaj ubezpieczenia turystyczne dla podróżnych po 60, 65, 70, 75, 80 roku życia i starszych. Sprawdź, które polisy akceptują Twój dokładny wiek, jak traktują choroby przewlekłe i ile płacą za szpital i transport do kraju, zanim spojrzysz na cenę.',
-        trust: ['Tylko oferty akceptujące Twój wiek', 'Choroby przewlekłe i limity wieku jasno pokazane', 'Bezpłatnie, ceny na żywo, bez danych osobowych'],
+        title: 'Ubezpieczenie turystyczne od 65 do 99 lat.',
+        accent: '14 dni w Hiszpanii od 99 zł.',
+        intro: 'Najpierw sprawdź, które polisy akceptują Twój dokładny wiek, a potem cenę. Dla osoby mieszkającej w Polsce 14 dni w Hiszpanii kosztowało 12 grudnia 2026 r. co najmniej 99,76 zł w wieku 65 i 70 lat oraz 227,36 zł w wieku 80 lat.',
+        trust: ['Tylko polisy, które akceptują Twój wiek', 'Mutuaide i AIG były w tym porównaniu', 'Cena, którą widzisz, to cena, którą płacisz'],
         steps: [
             ['Podaj wiek każdego podróżnego', 'Cel, daty i dokładny wiek każdego podróżnego w dniu wyjazdu: porównywarka pokazuje tylko oferty dostępne dla tego wieku.'],
             ['Sprawdź ochronę medyczną', 'Suma kosztów leczenia, transport medyczny według rzeczywistych kosztów, rezygnacja i zasady dla chorób przewlekłych obok siebie.'],
@@ -517,21 +517,21 @@ const pl: SeniorCopy = {
         faqs: [
             ['Czy jest górny limit wieku w ubezpieczeniu turystycznym?', 'To zależy od polisy i kraju zamieszkania. W naszej porównywarce w grudniu 2026 r. mieszkańcy UE, EOG i Szwajcarii mogli wybrać Mutuaide Go Protect (do 99 lat) i AIG SafeTrip Tourism (do 98 lat); dla mieszkańców Wielkiej Brytanii i innych krajów polisy na pojedynczą podróż sięgały 84 lat. Podaj dokładny wiek każdego podróżnego, aby zobaczyć dzisiejszą ofertę.'],
             ['Czy mogę się ubezpieczyć z chorobą przewlekłą?', 'Tak. Kilka polis w naszej porównywarce wymienia choroby przewlekłe jako objęte ochroną, na warunkach z dokumentu IPID, często pod warunkiem zgłoszenia i stabilnego stanu. Odpowiadaj szczerze: niezgłoszona choroba może skutkować odmową, nawet przy innym nagłym zdarzeniu.'],
-            ['Czy po 65. lub 70. roku życia ubezpieczenie jest droższe?', 'Zwykle tak, ale mniej, niż wielu sądzi. Największa zmiana to liczba polis, które Cię przyjmą. Podaj dokładny wiek: ceny i wybór zmieniają się w określonych progach wieku, a nie co roku.'],
+            ['Czy po 65. lub 70. roku życia ubezpieczenie jest droższe?', 'Często mniej, niż się wydaje. 12 grudnia 2026 r. 14 dni w Hiszpanii dla osoby mieszkającej w Polsce kosztowało co najmniej 99,76 zł w wieku 65 i 70 lat oraz 227,36 zł w wieku 80 lat. Bardziej zmienia się liczba polis, które Cię przyjmą.'],
             ['Czy senior może kupić roczne ubezpieczenie turystyczne?', 'Tak, ale polisy roczne przestają przyjmować podróżnych wcześniej niż polisy na pojedynczą podróż: do 74 lub 79 lat w naszej porównywarce, z wyjazdami do 90 dni. Po 80. roku życia porównuj każdą podróż osobno.'],
             ['Czy mogę kupić ubezpieczenie dla rodziców?', 'Tak. Podaj ich dokładny wiek i kraj zamieszkania w porównywarce. Kupujący nie musi podróżować, ale pytania o zdrowie dotyczą podróżnych: odpowiedz na nie razem z rodzicami.']
         ]
     },
     cta: {
-        title: 'Sprawdź, które polisy akceptują Twój wiek',
-        text: 'Podaj cel, daty i wiek każdego podróżnego, a następnie porównaj dostępną ochronę medyczną.',
-        asideTitle: 'Podróżujesz po 65. roku życia?',
-        asideText: 'Zobacz polisy akceptujące Twój wiek i porównaj koszty leczenia oraz transport do kraju.'
+        title: 'Zobacz moją cenę',
+        text: 'Kierunek, daty i wiek każdego podróżnego. Pojawiają się tylko polisy, które akceptują ten wiek.',
+        asideTitle: 'Kupujesz dla kogoś po 65. roku życia?',
+        asideText: 'Podaj dokładny wiek. Cena na ekranie to cena, którą płacisz.'
     },
     compare: {
         title: 'Porównaj ubezpieczenia turystyczne dla seniorów',
-        description: 'Porównaj ubezpieczenia turystyczne dla seniorów na żywo: polisy dla Twojego wieku, choroby przewlekłe, koszty leczenia, transport i rezygnacja.',
-        intro: 'Podaj podróż i dokładny wiek każdego podróżnego: pojawią się tylko polisy, które akceptują ten wiek. Porównuj koszty leczenia, transport medyczny i zasady dla chorób przewlekłych, nie tylko cenę. Wycena i zakup odbywają się tutaj, przez HelloSafe.'
+        description: 'Zobacz cenę dla podróżnego po 65., 70. lub 80. roku życia. Pojawiają się tylko polisy, które akceptują ten wiek.',
+        intro: 'Podaj kierunek, daty i dokładny wiek każdego podróżnego. Widzisz tylko polisy, które akceptują ten wiek. Cena na ekranie to cena, którą płacisz.'
     },
     guides: {
         description: 'Poradniki o ubezpieczeniach turystycznych dla seniorów i wszystkich podróżnych: limity wieku, choroby przewlekłe, transport, rezygnacja, kierunki i koszty.',
@@ -554,17 +554,17 @@ const pl: SeniorCopy = {
 const sv: SeniorCopy = {
     nav: 'Seniorer 65+',
     meta: {
-        homeTitle: 'Reseförsäkring för seniorer 65+, 70+ och 80+ – jämför',
+        homeTitle: 'Reseförsäkring 65+ från 391 kr',
         homeDescription:
-            'Jämför reseförsäkringar för seniorer från 60, 65, 70, 75, 80 år och äldre: åldersgränser, befintliga sjukdomar, sjukvårdskostnader och hemtransport. Gratis.'
+            'Reseförsäkring från 65 till 99. En person bosatt i Sverige betalade 391,91 kr för 14 dagar i Spanien vid 65 och vid 70, och 573,28 kr vid 80 (12 december 2026). Se vilka försäkringar som godtar din ålder. Priset du ser är priset du betalar.'
     },
     tagline: 'Jämförelsen av reseförsäkringar för seniorer, där skyddet går före priset.',
     home: {
         eyebrow: 'Reseförsäkring för seniorer',
-        title: 'Res längre.',
-        accent: 'I alla åldrar.',
-        intro: 'Jämför reseförsäkringar för resenärer från 60, 65, 70, 75, 80 år och äldre. Se vilka försäkringar som godtar din exakta ålder, hur de hanterar befintliga sjukdomar och vad de betalar för sjukhus och hemtransport, innan du tittar på priset.',
-        trust: ['Bara erbjudanden som godtar din ålder', 'Befintliga sjukdomar och åldersgränser tydligt redovisade', 'Gratis, aktuella priser, inga personuppgifter'],
+        title: 'Reseförsäkring från 65 till 99.',
+        accent: '14 dagar i Spanien från 391 kr.',
+        intro: 'Se först vilka försäkringar som godtar din exakta ålder, sedan priset. För en person bosatt i Sverige kostade 14 dagar i Spanien den 12 december 2026 minst 391,91 kr vid 65 och vid 70, och 573,28 kr vid 80.',
+        trust: ['Bara försäkringar som godtar din ålder', 'Mutuaide och AIG fanns med i den jämförelsen', 'Priset du ser är priset du betalar'],
         steps: [
             ['Ange varje resenärs ålder', 'Resmål, datum och varje resenärs exakta ålder på avresedagen: jämförelsen visar bara erbjudanden för de åldrarna.'],
             ['Kontrollera sjukvårdsskyddet', 'Belopp för sjukvård, hemtransport till faktisk kostnad, avbeställning och regler för befintliga sjukdomar sida vid sida.'],
@@ -602,21 +602,21 @@ const sv: SeniorCopy = {
         faqs: [
             ['Finns det en övre åldersgräns för reseförsäkring?', 'Det beror på försäkringen och bosättningslandet. I vår jämförelse i december 2026 kunde boende i EU, EES och Schweiz välja Mutuaide Go Protect (till 99 år) och AIG SafeTrip Tourism (till 98 år); för boende i Storbritannien och andra länder gick enkelresförsäkringar upp till 84 år. Ange varje resenärs exakta ålder för att se dagens utbud.'],
             ['Kan jag försäkra mig med en befintlig sjukdom?', 'Ja. Flera försäkringar i vår jämförelse anger befintliga sjukdomar som täckta, på villkoren i deras IPID, ofta att sjukdomen är uppgiven och stabil. Svara ärligt på hälsofrågorna: en sjukdom du inte uppgett kan leda till avslag, även vid en annan akut händelse.'],
-            ['Blir reseförsäkringen dyrare efter 65 eller 70?', 'Oftast ja, men mindre än många tror. Den stora förändringen är hur många försäkringar som godtar dig. Ange din exakta ålder: pris och utbud ändras vid vissa åldrar, inte varje år.'],
+            ['Blir reseförsäkringen dyrare efter 65 eller 70?', 'Ofta mindre än man tror. Den 12 december 2026 kostade 14 dagar i Spanien för en person bosatt i Sverige minst 391,91 kr vid 65 och vid 70, och 573,28 kr vid 80. Det som ändras mer är hur många försäkringar som godtar dig.'],
             ['Kan seniorer teckna en årsreseförsäkring?', 'Ja, men årsförsäkringar slutar godta resenärer tidigare än enkelresförsäkringar: 74 eller 79 år i vår jämförelse, med resor på högst 90 dagar. Efter 80 jämför du varje resa för sig.'],
             ['Kan jag köpa reseförsäkring åt mina föräldrar?', 'Ja. Ange deras exakta ålder och bosättningsland i jämförelsen. Den som köper behöver inte resa, men hälsofrågorna gäller resenärerna: besvara dem tillsammans med dina föräldrar.']
         ]
     },
     cta: {
-        title: 'Se vilka försäkringar som godtar din ålder',
-        text: 'Ange resmål, datum och varje resenärs ålder och jämför det sjukvårdsskydd som finns för resan.',
-        asideTitle: 'Reser du efter 65?',
-        asideText: 'Se försäkringarna som godtar din ålder och jämför sjukvård och hemtransport.'
+        title: 'Se mitt pris',
+        text: 'Resmål, datum och varje resenärs ålder. Bara försäkringar som godtar de åldrarna visas.',
+        asideTitle: 'Köper du åt någon över 65?',
+        asideText: 'Ange den exakta åldern. Priset på skärmen är priset du betalar.'
     },
     compare: {
         title: 'Jämför reseförsäkring för seniorer',
-        description: 'Jämför reseförsäkringar för seniorer i realtid: försäkringar som godtar din ålder, befintliga sjukdomar, sjukvård, hemtransport och avbeställning.',
-        intro: 'Ange resan och varje resenärs exakta ålder: bara försäkringar som godtar de åldrarna visas. Jämför sjukvårdsskydd, hemtransport och regler för befintliga sjukdomar, inte bara priset. Offert och köp sker här, via HelloSafe.'
+        description: 'Se priset för en resenär över 65, 70 eller 80. Bara försäkringar som godtar den åldern visas.',
+        intro: 'Ange resmål, datum och varje resenärs exakta ålder. Du ser bara försäkringar som godtar de åldrarna. Priset på skärmen är priset du betalar.'
     },
     guides: {
         description: 'Guider om reseförsäkring för seniorer och alla resenärer: åldersgränser, befintliga sjukdomar, hemtransport, avbeställning, resmål och kostnader.',
@@ -639,17 +639,17 @@ const sv: SeniorCopy = {
 const da: SeniorCopy = {
     nav: 'Seniorer 65+',
     meta: {
-        homeTitle: 'Rejseforsikring til seniorer 65+, 70+ og 80+ – sammenlign',
+        homeTitle: 'Rejseforsikring 65+ fra 260 kr',
         homeDescription:
-            'Sammenlign rejseforsikringer til seniorer fra 60, 65, 70, 75, 80 år og ældre: aldersgrænser, eksisterende sygdomme, sygdomsudgifter og hjemtransport. Gratis.'
+            'Rejseforsikring fra 65 til 99. En person bosat i Danmark betalte 260,08 kr. for 14 dage i Spanien som 65-årig og som 70-årig, og 380,45 kr. som 80-årig (12. december 2026). Se hvilke forsikringer der accepterer din alder. Prisen, du ser, er prisen, du betaler.'
     },
     tagline: 'Sammenligningen af rejseforsikringer til seniorer, hvor beskyttelse kommer før pris.',
     home: {
         eyebrow: 'Rejseforsikring til seniorer',
-        title: 'Rejs længere.',
-        accent: 'I alle aldre.',
-        intro: 'Sammenlign rejseforsikringer for rejsende fra 60, 65, 70, 75, 80 år og ældre. Se hvilke forsikringer der accepterer din præcise alder, hvordan de håndterer eksisterende sygdomme, og hvad de betaler for hospital og hjemtransport, før du ser på prisen.',
-        trust: ['Kun tilbud, der accepterer din alder', 'Eksisterende sygdomme og aldersgrænser tydeligt vist', 'Gratis, aktuelle priser, ingen personoplysninger'],
+        title: 'Rejseforsikring fra 65 til 99.',
+        accent: '14 dage i Spanien fra 260 kr.',
+        intro: 'Se først hvilke forsikringer der accepterer din præcise alder, og derefter prisen. For en person bosat i Danmark kostede 14 dage i Spanien den 12. december 2026 mindst 260,08 kr. som 65-årig og som 70-årig, og 380,45 kr. som 80-årig.',
+        trust: ['Kun forsikringer, der accepterer din alder', 'Mutuaide og AIG var med i den sammenligning', 'Prisen, du ser, er prisen, du betaler'],
         steps: [
             ['Angiv hver rejsendes alder', 'Rejsemål, datoer og hver rejsendes præcise alder på afrejsedagen: sammenligningen viser kun tilbud for de aldre.'],
             ['Tjek sygdomsdækningen', 'Sum for sygdomsudgifter, hjemtransport til faktiske omkostninger, afbestilling og reglerne for eksisterende sygdomme side om side.'],
@@ -687,21 +687,21 @@ const da: SeniorCopy = {
         faqs: [
             ['Er der en øvre aldersgrænse for rejseforsikring?', 'Det afhænger af forsikringen og bopælslandet. I vores sammenligning i december 2026 kunne bosatte i EU, EØS og Schweiz vælge Mutuaide Go Protect (op til 99 år) og AIG SafeTrip Tourism (op til 98 år); for bosatte i Storbritannien og andre lande gik enkeltrejseforsikringer op til 84 år. Angiv hver rejsendes præcise alder for at se dagens udbud.'],
             ['Kan jeg forsikre mig med en eksisterende sygdom?', 'Ja. Flere forsikringer i vores sammenligning angiver eksisterende sygdomme som dækket på betingelserne i deres IPID, ofte at sygdommen er oplyst og stabil. Svar ærligt på helbredsspørgsmålene: en sygdom, du ikke har oplyst, kan føre til afslag, selv ved en anden akut hændelse.'],
-            ['Bliver rejseforsikringen dyrere efter 65 eller 70?', 'Som regel ja, men mindre end mange tror. Den store ændring er, hvor mange forsikringer der accepterer dig. Angiv din præcise alder: pris og udvalg ændres ved bestemte aldre, ikke hvert år.'],
+            ['Bliver rejseforsikringen dyrere efter 65 eller 70?', 'Ofte mindre end man tror. Den 12. december 2026 kostede 14 dage i Spanien for en person bosat i Danmark mindst 260,08 kr. som 65-årig og som 70-årig, og 380,45 kr. som 80-årig. Det, der ændrer sig mere, er hvor mange forsikringer der accepterer dig.'],
             ['Kan seniorer købe en årsrejseforsikring?', 'Ja, men årsforsikringer stopper med at acceptere rejsende tidligere end enkeltrejseforsikringer: 74 eller 79 år i vores sammenligning, med rejser på højst 90 dage. Over 80 sammenligner du hver rejse for sig.'],
             ['Kan jeg købe rejseforsikring til mine forældre?', 'Ja. Angiv deres præcise alder og bopælsland i sammenligningen. Den, der køber, behøver ikke rejse med, men helbredsspørgsmålene gælder de rejsende: besvar dem sammen med dine forældre.']
         ]
     },
     cta: {
-        title: 'Se hvilke forsikringer der accepterer din alder',
-        text: 'Angiv rejsemål, datoer og hver rejsendes alder, og sammenlign den sygdomsdækning, der findes til rejsen.',
-        asideTitle: 'Rejser du efter 65?',
-        asideText: 'Se forsikringerne, der accepterer din alder, og sammenlign sygdomsudgifter og hjemtransport.'
+        title: 'Se min pris',
+        text: 'Rejsemål, datoer og hver rejsendes alder. Kun forsikringer, der accepterer de aldre, vises.',
+        asideTitle: 'Køber du til en over 65?',
+        asideText: 'Angiv den præcise alder. Prisen på skærmen er prisen, du betaler.'
     },
     compare: {
         title: 'Sammenlign rejseforsikring til seniorer',
-        description: 'Sammenlign rejseforsikringer til seniorer i realtid: forsikringer der accepterer din alder, eksisterende sygdomme, sygdomsudgifter, hjemtransport og afbestilling.',
-        intro: 'Angiv rejsen og hver rejsendes præcise alder: kun forsikringer, der accepterer de aldre, vises. Sammenlign sygdomsdækning, hjemtransport og reglerne for eksisterende sygdomme, ikke kun prisen. Tilbud og køb sker her, via HelloSafe.'
+        description: 'Se prisen for en rejsende over 65, 70 eller 80. Kun forsikringer, der accepterer den alder, vises.',
+        intro: 'Angiv rejsemål, datoer og hver rejsendes præcise alder. Du ser kun forsikringer, der accepterer de aldre. Prisen på skærmen er prisen, du betaler.'
     },
     guides: {
         description: 'Guider om rejseforsikring til seniorer og alle rejsende: aldersgrænser, eksisterende sygdomme, hjemtransport, afbestilling, rejsemål og priser.',

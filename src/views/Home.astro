@@ -40,6 +40,16 @@ const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)
 const allGuides = await guidesFor(locale);
 const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
 const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado', nl: 'Meest gezocht', pl: 'Najczęściej wyszukiwane', sv: 'Mest sökt', da: 'Mest søgt' };
+const QUOTE_NOTE: Record<Locale, string> = {
+    en: 'Quoted 10 December 2026, one traveller, no cancellation cover. Mutuaide and AIG were among the insurers. The price you see below is the price you pay.',
+    de: 'Angebot vom 12. Dezember 2026, eine reisende Person, ohne Reiserücktritt. Mutuaide und AIG waren unter den Versicherern. Der Preis unten ist der Preis, den Sie zahlen.',
+    fr: 'Devis du 12 décembre 2026, un voyageur, sans garantie annulation. Mutuaide et IMA figuraient parmi les assureurs. Le prix affiché ci-dessous est le prix que vous payez.',
+    es: 'Presupuesto del 12 de diciembre de 2026, un viajero, sin cancelación. Mutuaide y AIG estaban entre las aseguradoras. El precio de abajo es el precio que pagas.',
+    nl: 'Offerte van 12 december 2026, één reiziger, zonder annuleringsdekking. Mutuaide en AIG zaten bij de verzekeraars. De prijs hieronder is de prijs die je betaalt.',
+    pl: 'Wycena z 12 grudnia 2026 r., jeden podróżny, bez ochrony od rezygnacji. Mutuaide i AIG były wśród ubezpieczycieli. Cena poniżej to cena, którą płacisz.',
+    sv: 'Offert den 12 december 2026, en resenär, utan avbeställningsskydd. Mutuaide och AIG fanns bland försäkringsbolagen. Priset nedan är priset du betalar.',
+    da: 'Tilbud den 12. december 2026, én rejsende, uden afbestillingsdækning. Mutuaide og AIG var blandt forsikringsselskaberne. Prisen herunder er prisen, du betaler.'
+};
 const popular = [
     ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
     ...['over-80', 'pre-existing', 'annual-over-65', 'cruise', 'evacuation-repatriation', 'cost']
@@ -58,13 +68,7 @@ const popular = [
                     {h.title}<br /><span class="accent">{h.accent}</span>
                 </h1>
                 <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft">{h.intro}</p>
-                {
-                    locale === 'en' && (
-                        <p class="mt-4 max-w-xl text-sm leading-relaxed text-ink-soft">
-                            Quoted 10 December 2026, one traveller, no cancellation cover. Mutuaide and AIG were among the insurers. The price you see below is the price you pay.
-                        </p>
-                    )
-                }
+                <p class="mt-4 max-w-xl text-sm leading-relaxed text-ink-soft">{QUOTE_NOTE[locale]}</p>
                 <ul class="mt-6 hidden space-y-3 lg:block">
                     {
                         h.trust.map((item) => (
