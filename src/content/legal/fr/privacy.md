@@ -33,7 +33,7 @@ Si vous nous écrivez, nous traitons les données transmises (nom, e-mail et mes
 
 ### e) Rappel de devis
 
-Après avoir vu un prix, et seulement si vous n’avez pas acheté, vous pouvez laisser une adresse e-mail pour que nous vous renvoyions la page. Nous conservons l’adresse, la page, le pays de résidence, les codes de destination et les âges indiqués. Nous ne demandons pas de téléphone et nous ne gérons ni le contrat ni le sinistre. Vous pouvez demander l’effacement à tout moment.
+Après avoir vu un prix, et seulement si vous n’avez pas acheté, vous pouvez laisser une adresse e-mail. Nous vous envoyons alors deux e-mails et aucun autre : tout de suite, le lien vers cette comparaison et un code promo HelloSafe (5 % sur les frais de service de HelloSafe) ; et 24 heures plus tard, un rappel, sauf si un achat a été constaté dans votre navigateur. Nous conservons l’adresse, la langue, la page, le pays de résidence, les codes de destination et les âges saisis, et les supprimons après 30 jours ou dès que vous utilisez le lien de désinscription de l’un des e-mails. Pas de newsletter, pas de marketing, pas d’appel ; nous ne gérons ni le contrat ni les sinistres.
 
 ### f) Cookies et stockage local
 
@@ -69,6 +69,7 @@ Certains prestataires peuvent traiter des données hors de l’EEE, notamment au
 - Compteurs anonymes d’usage du serveur MCP (outil, nom de l’assistant, date, codes pays, langue) : jusqu’à 400 jours.
 - Ventes et annulations communiquées par HelloSafe : pendant la durée légale de conservation des pièces comptables (10 ans).
 - E-mails : le temps nécessaire au traitement de la demande, puis jusqu’à 3 ans.
+- Adresse de rappel de devis : 30 jours, ou moins si vous vous désinscrivez.
 - Journaux techniques de l’hébergeur : selon les délais du prestataire, généralement courts.
 
 ## 7. Vos droits

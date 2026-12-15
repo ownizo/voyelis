@@ -8,7 +8,8 @@ import type { ComparePrefill } from '../lib/markdown';
  * HelloSafe comparison widget (embedded iframe, loaded by https://atlas.hellosafe.com/widget.js).
  * Quotes and purchase happen inside the widget. Residence follows ?residence=, then the visitor's country, then the site language.
  * ?destinations=, ?ages=, ?purpose= and the page's `defaults` are copied onto the iframe URL (the loader itself only forwards residence and trip type).
- * After a quote, and only if the visitor has not paid, a single email field asks for a reminder. Voyelis does not phone and does not handle claims.
+ * After a quote, and only if the visitor has not paid, a single email field offers the comparison link and a 5% promo code by email
+ * (src/pages/api/lead.ts), with one reminder 24 hours later and nothing else. Voyelis does not phone and does not handle claims.
  */
 interface Props {
     locale: Locale;
@@ -197,6 +198,9 @@ const lead = ui.lead;
                 follow.classList.add('hidden');
                 try {
                     sessionStorage.setItem('vy-lead-bought', '1');
+                    // An email was left earlier in this session: tell the server, so the 24-hour reminder is skipped.
+                    const leadEmail = sessionStorage.getItem('vy-lead-email');
+                    if (leadEmail) fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: leadEmail, bought: true }), keepalive: true }).catch(() => {});
                 } catch {
                     /* storage unavailable */
                 }
@@ -228,6 +232,7 @@ const lead = ui.lead;
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
                         email,
+                        locale: root.dataset.lang || 'en',
                         path: location.pathname,
                         residence: (window as any).vyResidence || root.dataset.residence || '',
                         purpose,
@@ -238,6 +243,7 @@ const lead = ui.lead;
                 if (!res.ok) throw new Error('lead');
                 try {
                     sessionStorage.setItem('vy-lead-sent', '1');
+                    sessionStorage.setItem('vy-lead-email', email);
                 } catch {
                     /* storage unavailable */
                 }

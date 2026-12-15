@@ -83,13 +83,13 @@ export const nl: UI = {
         asideText: 'Bekijk de polissen voor je reis en vergelijk de medische dekking.'
     },
     lead: {
-        title: 'Nog niet klaar om te kopen?',
-        text: 'Laat je e-mail achter en we sturen deze pagina terug. Geen telefoontje. Wij behandelen de polis en de schade niet.',
+        title: 'Nog niet klaar? Krijg 5% korting',
+        text: 'Laat je e-mail achter en we sturen je deze vergelijking en een code voor 5% korting op de servicekosten van HelloSafe. Geen telefoontjes, geen nieuwsbrief.',
         placeholder: 'E-mailadres',
-        button: 'Mail me de prijs',
-        thanks: 'Opgeslagen. We mailen je deze pagina zodat je de vergelijking kunt afmaken.',
+        button: 'Mail me mijn 5%-code',
+        thanks: 'Klaar. In je inbox vind je de link naar deze vergelijking en je code.',
         error: 'Vul een geldig e-mailadres in.',
-        privacy: 'We bewaren dit adres alleen om op deze vergelijking terug te komen.'
+        privacy: 'We gebruiken je adres alleen om je deze vergelijking en één herinnering te sturen, en wissen het na 30 dagen.'
     },
     compare: {
         title: 'Reisverzekeringen vergelijken',

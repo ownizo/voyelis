@@ -33,7 +33,7 @@ If you write to us, we process the data you send (name, email and message) in or
 
 ### e) Quote reminder
 
-After you have seen a price, and only if you have not bought, you can leave an email address so we can send that page back to you. We store the address, the page, the country of residence, the destination codes and the ages you had entered. We do not ask for a phone number and we do not handle the policy or any claim. You can ask us to delete the address at any time.
+After you have seen a price, and only if you have not bought, you can leave an email address. We then send you two emails and no others: straight away, the link back to that comparison and a HelloSafe promo code (5% off HelloSafe's service fee); and 24 hours later, one reminder, unless a purchase was seen in your browser. We store the address, the language, the page, the country of residence, the destination codes and the ages you had entered, and delete them after 30 days or as soon as you use the unsubscribe link in either email. No newsletter, no marketing, no phone calls, and we do not handle the policy or any claim.
 
 ### f) Cookies and local storage
 
@@ -47,7 +47,7 @@ See the [cookie policy](/cookies).
 | Receive from HelloSafe the sales linked to our reference to invoice our commission | Legitimate interest (Art. 6(1)(f)) |
 | Site operation, security and fraud prevention | Legitimate interest (Art. 6(1)(f)) |
 | Reply to messages you send us | Legitimate interest and steps taken at your request |
-| Send the comparison page back to an email you gave us after a quote | Consent (Art. 6(1)(a)), given by submitting the form |
+| Send the comparison page, a promo code and one reminder to an email you gave us after a quote | Consent (Art. 6(1)(a)), given by submitting the form |
 | Cookie-free visit counting without identifying data | Legitimate interest in measuring the site audience (Art. 6(1)(f)) |
 | Session identifier for statistics and marketing (only if enabled) | Consent (Art. 6(1)(a)), given in the cookie banner |
 | Legal, tax and accounting obligations | Legal obligation (Art. 6(1)(c)) |
@@ -69,7 +69,8 @@ Some service providers may process data outside the EEA, in particular in the Un
 - Trip details received through the MCP server: up to 6 hours.
 - Anonymous MCP usage counters (tool, assistant name, date, country codes, language): up to 400 days.
 - Sales and cancellation records reported by HelloSafe: for the legal retention period for accounting records (10 years).
-- Emails you send us, and a quote-reminder address: until the matter is finished and then for up to 3 years, or sooner if you ask us to delete the reminder address.
+- Emails you send us: until the matter is finished and then for up to 3 years.
+- Quote-reminder address: 30 days, or sooner if you unsubscribe.
 - Hosting technical logs: for the provider's periods, usually short.
 
 ## 7. Your rights
