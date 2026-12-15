@@ -3,7 +3,6 @@ import { nl } from './ui-nl';
 import { pl } from './ui-pl';
 import { sv } from './ui-sv';
 import { da } from './ui-da';
-import { SENIOR } from './senior';
 
 // Interface strings in every language. The English object defines the shape; the others must match it.
 
@@ -955,32 +954,7 @@ const es: UI = {
 
 export const UI_STRINGS: Record<Locale, UI> = { en, de, fr, es, nl, pl, sv, da };
 
-/**
- * Interface text for a language, with the senior positioning (src/i18n/senior.ts) applied on top of the base strings.
- * Edit senior.ts for the keys it overrides (home hero, metas, FAQs, CTAs…); everything else comes from the objects above.
- */
-export const t = (locale: Locale): UI => {
-    const base = UI_STRINGS[locale];
-    const s = SENIOR[locale];
-    return {
-        ...base,
-        meta: { ...base.meta, ...s.meta },
-        brand: { ...base.brand, tagline: s.tagline },
-        home: {
-            ...base.home,
-            ...s.home,
-            steps: s.home.steps,
-            why: s.home.why,
-            faqs: [...s.home.faqs, ...base.home.faqs.slice(0, 2)]
-        },
-        cta: { ...base.cta, ...s.cta },
-        compare: { ...base.compare, ...s.compare },
-        guides: { ...base.guides, ...s.guides },
-        insurance: { ...base.insurance, ...s.insurance },
-        about: { ...base.about, ...s.about },
-        mobileCta: s.mobileCta
-    } as UI;
-};
+export const t = (locale: Locale): UI => UI_STRINGS[locale];
 
 /** Replaces {placeholders} in a string. */
 export function fill(template: string, values: Record<string, string>): string {
