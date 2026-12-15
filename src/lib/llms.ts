@@ -6,6 +6,7 @@ import { resolveHref } from './links';
 import { UI_STRINGS } from '../i18n/ui';
 import { guidesFor, guideSlug, productsFor, productSlug } from './content';
 import { ASSISTANTS } from '../i18n/assistants';
+import { eeat } from '../i18n/eeat';
 
 const url = (path: string) => (path === '/' ? `${SITE.url}/` : `${SITE.url}${path}`);
 
@@ -54,6 +55,9 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     const asst = ASSISTANTS[locale] ?? ASSISTANTS.en;
     out.push(`- [${asst.seoTitle}](${url(pagePath('assistants', locale))}): ${asst.description}`);
     out.push(`- [${ui.about.title}](${url(pagePath('about', locale))}): ${ui.about.description}`);
+    const ee = eeat(locale);
+    out.push(`- [${ee.method.h1}](${url(pagePath('methodology', locale))}): ${ee.method.description}`);
+    out.push(`- [${ee.author.title}](${url(pagePath('author', locale))}): ${ee.author.description}`);
     out.push('');
     out.push(`### ${ui.insurance.title}`, '');
     const products = await productsFor(locale);

@@ -4,6 +4,7 @@ import InstallApp from './InstallApp.astro';
 import { SITE, OPERATOR, PARTNER, SOCIAL } from '../site';
 import { t, fill } from '../i18n/ui';
 import { pagePath, guidePath, type Locale } from '../i18n/routes';
+import { eeat } from '../i18n/eeat';
 import { guidesFor, guideSlug } from '../lib/content';
 import { ASSISTANTS } from '../i18n/assistants';
 
@@ -90,6 +91,8 @@ const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Port
                 <li><a class="hover:text-peach" href={pagePath('simulator', locale)}>{ui.nav.simulator}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('assistants', locale)}>{(ASSISTANTS[locale] ?? ASSISTANTS.en).footer}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('about', locale)}>{ui.footer.about}</a></li>
+                <li><a class="hover:text-peach" href={pagePath('methodology', locale)}>{eeat(locale).footer.methodology}</a></li>
+                <li><a class="hover:text-peach" href={pagePath('author', locale)}>{eeat(locale).footer.author}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('terms', locale)}>{ui.footer.terms}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('privacy', locale)}>{ui.footer.privacy}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('cookies', locale)}>{ui.footer.cookies}</a></li>

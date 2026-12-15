@@ -12,7 +12,8 @@ import ExcessNote from '../components/ExcessNote.astro';
 import { t } from '../i18n/ui';
 import { LOCALE_META, guidePath, pagePath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug } from '../lib/content';
-import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
+import { absoluteUrl, breadcrumbLd, faqLd, personLd } from '../lib/seo';
+import { eeat, AUTHOR_NAME } from '../i18n/eeat';
 import { SITE } from '../site';
 import { compareHref, enrichCompare } from '../lib/markdown';
 import { imageFor } from '../lib/images';
@@ -34,6 +35,8 @@ const all = (await guidesFor(locale)).filter((p) => p.id !== post.id);
 const picked = post.data.related.map((k) => all.find((p) => p.data.translationKey === k)).filter((p): p is (typeof all)[number] => !!p);
 const related = [...picked, ...all.filter((p) => !picked.includes(p) && p.data.category === post.data.category), ...all.filter((p) => !picked.includes(p) && p.data.category !== post.data.category)].slice(0, 3);
 const a = ui.article;
+const e = eeat(locale);
+const authorPath = pagePath('author', locale);
 const image = imageFor('guide', post.data.translationKey);
 // Guides that embed the comparator send every call to action to it instead of the compare page.
 const compare = enrichCompare(post.data.compare, post.data.translationKey);
@@ -50,7 +53,7 @@ const articleLd = {
     inLanguage: LOCALE_META[locale].htmlLang,
     mainEntityOfPage: absoluteUrl(self),
     ...(image ? { image: [absoluteUrl(image.src)] } : {}),
-    author: { '@type': 'Organization', name: a.author, url: SITE.url },
+    author: personLd(authorPath, e.author.role),
     ...(post.data.sources.length ? { citation: post.data.sources.map((s) => s.url) } : {}),
     publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/brand/logo.png` } },
     articleSection: g.categories[post.data.category]
@@ -74,9 +77,10 @@ const crumbs = breadcrumbLd([
                 <h1 class="mt-6 max-w-4xl !text-[2.1rem] sm:!text-[3.3rem]">{post.data.title}</h1>
                 <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">{post.data.description}</p>
                 <p class="mt-6 text-sm text-ink/50">
-                    {a.author} · {post.data.updatedDate ? a.reviewed : a.published}
+                    {e.byline.by} <a href={authorPath} class="font-semibold text-ink/70 underline underline-offset-4 hover:text-lagoon-deep">{AUTHOR_NAME}</a> · {post.data.updatedDate ? a.reviewed : a.published}
                     <time datetime={(post.data.updatedDate ?? post.data.pubDate).toISOString()}>{dateFmt.format(post.data.updatedDate ?? post.data.pubDate)}</time> · {post.data.readingTime}
                     {g.minRead}
+                    · <a href={pagePath('methodology', locale)} class="underline underline-offset-4 hover:text-lagoon-deep">{e.byline.howWeWrite}</a>
                 </p>
             </div>
         </header>

@@ -5,6 +5,7 @@ import CtaBanner from '../components/CtaBanner.astro';
 import { t, fill } from '../i18n/ui';
 import { LOCALES, pagePath, type Locale } from '../i18n/routes';
 import { SITE, OPERATOR, PARTNER } from '../site';
+import { eeat, AUTHOR_NAME } from '../i18n/eeat';
 
 interface Props {
     locale: Locale;
@@ -13,6 +14,10 @@ const { locale } = Astro.props;
 const ui = t(locale);
 const a = ui.about;
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('about', l)]));
+const e = eeat(locale);
+const editorHtml = e.aboutEditor
+    .replace('{author}', `<a href="${pagePath('author', locale)}">${AUTHOR_NAME}</a>`)
+    .replace('{method}', `<a href="${pagePath('methodology', locale)}">${e.methodLink}</a>`);
 const values = { operator: OPERATOR.legalName, partner: PARTNER.name, partnerLegal: PARTNER.legalName, orias: PARTNER.orias };
 ---
 
@@ -24,6 +29,7 @@ const values = { operator: OPERATOR.legalName, partner: PARTNER.name, partnerLeg
             <p set:html={fill(a.p1, values)} />
             <p set:html={fill(a.p2, values)} />
             <p set:html={fill(a.p3, values)} />
+            <p set:html={editorHtml} />
         </div>
         <div class="grid gap-5 sm:grid-cols-2">
             {
