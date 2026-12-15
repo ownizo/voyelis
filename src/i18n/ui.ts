@@ -8,7 +8,7 @@ import { da } from './ui-da';
 
 const en = {
     meta: {
-        homeTitle: 'Voyelis — Compare travel insurance, protection first',
+        homeTitle: 'Compare Travel Insurance from Several Insurers | Voyelis',
         homeDescription:
             'Compare travel insurance from several insurers in real time: medical cover, repatriation, cancellation and 24/7 assistance. Free, no personal details.',
         skip: 'Skip to content'
@@ -21,11 +21,13 @@ const en = {
     langSuggest: { text: 'This page is also available in English.', go: 'Switch', dismiss: 'Dismiss' },
     home: {
         eyebrow: 'Travel insurance comparison',
-        title: 'Go further.',
-        accent: 'Fully covered.',
-        intro: 'Compare travel insurance from several insurers in a few clicks. Compare medical cover first, not just price — because the cheapest policy is worth nothing if it fails you in a hospital abroad.',
+        title: 'Compare travel insurance',
+        accent: 'from several insurers in minutes',
+        intro: 'Real-time prices, medical limits and exclusions side by side. Free, no personal details, and the price you see is the price you pay.',
         trust: ['Free and no personal details', 'Real-time prices from several insurers', 'Policy documents shown with every offer'],
         formTitle: 'See my price',
+        broker: 'Policies are sold by HelloSafe, a regulated insurance broker (ORIAS no. 21008038). We earn a commission if you buy, at no extra cost to you.',
+        brokerMore: 'How Voyelis is paid',
         stepsEyebrow: 'How it works',
         stepsTitle: 'Three steps,',
         stepsAccent: 'no paperwork',
@@ -125,8 +127,8 @@ const en = {
         h1: 'Travel insurance compared',
         accent: 'with judgement',
         intro: 'Voyelis was born from a simple conviction: a travel policy is only worth the assistance you get on the day you need it. That is why we put protection before price.',
-        p1: 'We compare travel insurance for travellers over 65: which policies accept your age, how they treat conditions you already have, and what they pay for a hospital and a flight home. You see the price before you decide.',
-        p2: 'When you choose an offer, you pay on {partner}, a regulated insurance broker (ORIAS no. {orias}). The price on the comparison is the price you pay, and your contract is with the insurer named in the offer. Payment and claims are handled there, not by Voyelis.',
+        p1: 'Voyelis is a <strong>digital marketing and information platform</strong> for travel insurance, run by {operator}, part of the Ownizo group. We publish practical guides and let you compare the cover and prices of several insurers on one page, in eight languages.',
+        p2: '<strong>Compare here for free, buy securely from a licensed broker.</strong> The policies shown are sold by {partnerLegal} ("{partner}"), an insurance broker registered in France with ORIAS under no. {orias}. When you choose an offer, purchase, payment and customer service take place on the {partner} platform, and your contract is with the insurer named in the offer.',
         p3: 'We are paid by {partner} for each policy purchased through the site. This never changes the order: the comparison is provided by HelloSafe, and you can sort offers by price or by cover.',
         cards: [
             ['Independent information', 'Guides on cover, destinations and cancellation, written to help you compare.'],
@@ -246,7 +248,7 @@ export type UI = typeof en;
 
 const de: UI = {
     meta: {
-        homeTitle: 'Voyelis — Reiseversicherungen vergleichen',
+        homeTitle: 'Reiseversicherung vergleichen: mehrere Versicherer | Voyelis',
         homeDescription:
             'Reiseversicherungen mehrerer Versicherer vergleichen: Krankenschutz, Rücktransport, Reiserücktritt und Assistance. Kostenlos, ohne persönliche Daten.',
         skip: 'Zum Inhalt springen'
@@ -259,11 +261,13 @@ const de: UI = {
     langSuggest: { text: 'Diese Seite gibt es auch auf Deutsch.', go: 'Wechseln', dismiss: 'Schließen' },
     home: {
         eyebrow: 'Reiseversicherungsvergleich',
-        title: 'Weiter reisen.',
-        accent: 'Rundum geschützt.',
-        intro: 'Vergleichen Sie Reiseversicherungen mehrerer Versicherer mit wenigen Klicks. Vergleichen Sie zuerst den Krankenschutz, nicht nur den Preis – denn die günstigste Police nützt nichts, wenn sie im Krankenhaus im Ausland versagt.',
+        title: 'Reiseversicherung vergleichen',
+        accent: 'bei mehreren Versicherern in wenigen Minuten',
+        intro: 'Preise in Echtzeit, Krankenschutz-Limits und Ausschlüsse im direkten Vergleich. Kostenlos, ohne persönliche Daten – und der angezeigte Preis ist der Preis, den Sie zahlen.',
         trust: ['Kostenlos und ohne persönliche Daten', 'Echtzeitpreise mehrerer Versicherer', 'Vertragsunterlagen bei jedem Angebot'],
         formTitle: 'Meinen Preis sehen',
+        broker: 'Die Policen vermittelt HelloSafe, ein regulierter Versicherungsmakler (ORIAS-Nr. 21008038). Wir erhalten eine Provision, wenn Sie abschließen – für Sie entstehen keine Mehrkosten.',
+        brokerMore: 'So verdient Voyelis',
         stepsEyebrow: 'So funktioniert es',
         stepsTitle: 'Drei Schritte,',
         stepsAccent: 'kein Papierkram',
@@ -482,7 +486,7 @@ const de: UI = {
 
 const fr: UI = {
     meta: {
-        homeTitle: 'Voyelis — Comparateur d’assurance voyage',
+        homeTitle: 'Comparateur d’assurance voyage : prix et garanties | Voyelis',
         homeDescription:
             'Comparez les assurances voyage de plusieurs assureurs : frais médicaux, rapatriement, annulation et assistance 24 h/24. Gratuit, sans données personnelles.',
         skip: 'Aller au contenu'
@@ -495,11 +499,13 @@ const fr: UI = {
     langSuggest: { text: 'Cette page existe aussi en français.', go: 'Changer', dismiss: 'Fermer' },
     home: {
         eyebrow: 'Comparateur d’assurance voyage',
-        title: 'Partez loin.',
-        accent: 'Partez couvert.',
-        intro: 'Comparez les assurances voyage de plusieurs assureurs en quelques clics. Comparez d’abord la couverture médicale, pas seulement le prix — car le contrat le moins cher ne vaut rien s’il vous lâche dans un hôpital à l’étranger.',
+        title: 'Comparez les assurances voyage',
+        accent: 'de plusieurs assureurs en quelques minutes',
+        intro: 'Tarifs en temps réel, plafonds de frais médicaux et exclusions côte à côte. Comparaison gratuite, sans données personnelles – et le prix affiché est celui que vous payez.',
         trust: ['Gratuit et sans données personnelles', 'Prix en temps réel de plusieurs assureurs', 'Documents contractuels avec chaque offre'],
         formTitle: 'Voir mon prix',
+        broker: 'Les contrats sont vendus par HelloSafe, courtier en assurance immatriculé à l’ORIAS sous le n° 21008038. Nous percevons une commission si vous souscrivez, sans frais supplémentaires pour vous.',
+        brokerMore: 'Comment Voyelis est rémunéré',
         stepsEyebrow: 'Comment ça marche',
         stepsTitle: 'Trois étapes,',
         stepsAccent: 'zéro paperasse',
@@ -718,7 +724,7 @@ const fr: UI = {
 
 const es: UI = {
     meta: {
-        homeTitle: 'Voyelis — Compara seguros de viaje',
+        homeTitle: 'Comparar seguros de viaje: precios y coberturas | Voyelis',
         homeDescription:
             'Compara seguros de viaje de varias aseguradoras: gastos médicos, repatriación, cancelación y asistencia 24 h. Gratis y sin datos personales.',
         skip: 'Ir al contenido'
@@ -731,11 +737,13 @@ const es: UI = {
     langSuggest: { text: 'Esta página también está en español.', go: 'Cambiar', dismiss: 'Cerrar' },
     home: {
         eyebrow: 'Comparador de seguros de viaje',
-        title: 'Viaja más lejos.',
-        accent: 'Siempre cubierto.',
-        intro: 'Compara seguros de viaje de varias aseguradoras en pocos clics. Compara primero la cobertura médica, no solo el precio, porque la póliza más barata no vale nada si te falla en un hospital en el extranjero.',
+        title: 'Compara seguros de viaje',
+        accent: 'de varias aseguradoras en minutos',
+        intro: 'Precios en tiempo real, límites médicos y exclusiones lado a lado. Gratis, sin datos personales, y el precio que ves es el que pagas.',
         trust: ['Gratis y sin datos personales', 'Precios en tiempo real de varias aseguradoras', 'Documentación de la póliza en cada oferta'],
         formTitle: 'Ver mi precio',
+        broker: 'Las pólizas las vende HelloSafe, un corredor de seguros regulado (ORIAS n.º 21008038). Recibimos una comisión si contratas, sin coste adicional para ti.',
+        brokerMore: 'Cómo gana dinero Voyelis',
         stepsEyebrow: 'Cómo funciona',
         stepsTitle: 'Tres pasos,',
         stepsAccent: 'sin papeleo',

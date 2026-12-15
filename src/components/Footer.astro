@@ -12,7 +12,8 @@ interface Props {
 }
 const { locale } = Astro.props;
 const ui = t(locale);
-const guides = (await guidesFor(locale)).slice(0, 6);
+const SENIOR_KEYS = new Set(['over-80', 'annual-over-65']);
+const guides = (await guidesFor(locale)).filter((g) => !SENIOR_KEYS.has(g.data.translationKey)).slice(0, 6);
 const year = new Date().getFullYear();
 const values = { site: SITE.name, operator: OPERATOR.legalName, address: OPERATOR.address, partner: PARTNER.name, partnerLegal: PARTNER.legalName, orias: PARTNER.orias };
 const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Portugal)', fr: 'Livre de réclamations (Portugal)', es: 'Libro de reclamaciones (Portugal)', nl: 'Klachtenboek (Portugal)', pl: 'Księga skarg (Portugalia)', sv: 'Klagomålsbok (Portugal)', da: 'Klagebog (Portugal)' }[locale];

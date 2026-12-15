@@ -3,7 +3,7 @@ import type { UI } from './ui';
 // Polish interface strings (same shape as the English object in ui.ts).
 export const pl: UI = {
     meta: {
-        homeTitle: 'Voyelis — Porównaj ubezpieczenia turystyczne',
+        homeTitle: 'Porównywarka ubezpieczeń turystycznych | Voyelis',
         homeDescription:
             'Porównaj ubezpieczenia turystyczne kilku ubezpieczycieli: koszty leczenia, transport medyczny, rezygnacja z podróży i assistance 24/7. Bezpłatnie, bez danych osobowych.',
         skip: 'Przejdź do treści'
@@ -16,11 +16,13 @@ export const pl: UI = {
     langSuggest: { text: 'Ta strona jest też dostępna po polsku.', go: 'Przejdź', dismiss: 'Zamknij' },
     home: {
         eyebrow: 'Porównywarka ubezpieczeń turystycznych',
-        title: 'Podróżuj dalej.',
-        accent: 'W pełni chroniony.',
-        intro: 'Porównaj w kilka kliknięć ubezpieczenia turystyczne kilku ubezpieczycieli. Najpierw sprawdź sumę kosztów leczenia, a nie tylko cenę: najtańsza polisa nic nie jest warta, jeśli zawiedzie w szpitalu za granicą.',
+        title: 'Porównaj ubezpieczenia turystyczne',
+        accent: 'od kilku ubezpieczycieli w kilka minut',
+        intro: 'Ceny na żywo, limity kosztów leczenia i wyłączenia obok siebie. Bezpłatnie, bez danych osobowych, a cena, którą widzisz, to cena, którą płacisz.',
         trust: ['Bezpłatnie i bez danych osobowych', 'Aktualne ceny kilku ubezpieczycieli', 'Dokumenty polisy przy każdej ofercie'],
         formTitle: 'Zobacz moją cenę',
+        broker: 'Polisy sprzedaje HelloSafe, regulowany pośrednik ubezpieczeniowy (ORIAS nr 21008038). Jeśli wykupisz polisę, otrzymujemy prowizję – bez dodatkowych kosztów dla Ciebie.',
+        brokerMore: 'Jak zarabia Voyelis',
         stepsEyebrow: 'Jak to działa',
         stepsTitle: 'Trzy kroki,',
         stepsAccent: 'bez papierów',

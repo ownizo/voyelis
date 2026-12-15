@@ -3,7 +3,7 @@ import type { UI } from './ui';
 // Swedish interface strings (same shape as the English object in ui.ts).
 export const sv: UI = {
     meta: {
-        homeTitle: 'Voyelis — Jämför reseförsäkringar, skyddet först',
+        homeTitle: 'Jämför reseförsäkringar: priser och skydd | Voyelis',
         homeDescription:
             'Jämför reseförsäkringar från flera försäkringsbolag i realtid: sjukvård, hemtransport, avbeställning och assistans 24/7. Gratis, utan personuppgifter.',
         skip: 'Till innehållet'
@@ -16,11 +16,13 @@ export const sv: UI = {
     langSuggest: { text: 'Den här sidan finns också på svenska.', go: 'Byt', dismiss: 'Stäng' },
     home: {
         eyebrow: 'Jämför reseförsäkringar',
-        title: 'Res längre.',
-        accent: 'Fullt skyddad.',
-        intro: 'Jämför reseförsäkringar från flera försäkringsbolag med några klick. Titta först på sjukvårdsskyddet, inte bara priset: den billigaste försäkringen är värdelös om den sviker dig på ett sjukhus utomlands.',
+        title: 'Jämför reseförsäkringar',
+        accent: 'från flera försäkringsbolag på några minuter',
+        intro: 'Priser i realtid, sjukvårdsgränser och undantag sida vid sida. Gratis, utan personuppgifter, och priset du ser är priset du betalar.',
         trust: ['Gratis och utan personuppgifter', 'Aktuella priser från flera bolag', 'Villkor och IPID vid varje erbjudande'],
         formTitle: 'Se mitt pris',
+        broker: 'Försäkringarna säljs av HelloSafe, en reglerad försäkringsförmedlare (ORIAS nr 21008038). Vi får en provision om du köper, utan extra kostnad för dig.',
+        brokerMore: 'Så tjänar Voyelis pengar',
         stepsEyebrow: 'Så fungerar det',
         stepsTitle: 'Tre steg,',
         stepsAccent: 'inget pappersarbete',

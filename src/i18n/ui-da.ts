@@ -3,7 +3,7 @@ import type { UI } from './ui';
 // Danish interface strings (same shape as the English object in ui.ts).
 export const da: UI = {
     meta: {
-        homeTitle: 'Voyelis — Sammenlign rejseforsikringer, dækning først',
+        homeTitle: 'Sammenlign rejseforsikringer: priser og dækning | Voyelis',
         homeDescription:
             'Sammenlign rejseforsikringer fra flere selskaber i realtid: sygdom, hjemtransport, afbestilling og alarmcentral 24/7. Gratis, uden personoplysninger.',
         skip: 'Gå til indholdet'
@@ -16,11 +16,13 @@ export const da: UI = {
     langSuggest: { text: 'Denne side findes også på dansk.', go: 'Skift', dismiss: 'Luk' },
     home: {
         eyebrow: 'Sammenlign rejseforsikringer',
-        title: 'Rejs længere.',
-        accent: 'Fuldt dækket.',
-        intro: 'Sammenlign rejseforsikringer fra flere selskaber med få klik. Se først på sygedækningen, ikke kun prisen: den billigste forsikring er intet værd, hvis den svigter dig på et hospital i udlandet.',
+        title: 'Sammenlign rejseforsikringer',
+        accent: 'fra flere selskaber på få minutter',
+        intro: 'Priser i realtid, grænser for sygedækning og undtagelser side om side. Gratis, uden personoplysninger, og prisen du ser er prisen du betaler.',
         trust: ['Gratis og uden personoplysninger', 'Aktuelle priser fra flere selskaber', 'Vilkår og IPID ved hvert tilbud'],
         formTitle: 'Se min pris',
+        broker: 'Forsikringerne sælges af HelloSafe, en reguleret forsikringsformidler (ORIAS nr. 21008038). Vi får en provision, hvis du køber, uden ekstra omkostninger for dig.',
+        brokerMore: 'Sådan tjener Voyelis',
         stepsEyebrow: 'Sådan virker det',
         stepsTitle: 'Tre trin,',
         stepsAccent: 'intet papirarbejde',
