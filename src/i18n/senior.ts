@@ -44,7 +44,7 @@ export interface SeniorCopy {
 const en: SeniorCopy = {
     nav: 'Seniors 65+',
     meta: {
-        homeTitle: 'Travel insurance over 65 from £39',
+        homeTitle: 'Compare travel insurance — specialists in over-65s',
         homeDescription:
             'Travel insurance from 65 to 99. A UK resident paid £39.22 for 14 days in Spain at 65, and £52.94 from 70 to 80 (10 December 2026). See which policies accept your age. The price you see is the price you pay.'
     },
@@ -129,7 +129,7 @@ const en: SeniorCopy = {
 const de: SeniorCopy = {
     nav: 'Senioren 65+',
     meta: {
-        homeTitle: 'Reiseversicherung über 65 ab 33 €',
+        homeTitle: 'Reiseversicherung vergleichen – auch ab 65',
         homeDescription:
             'Reiseversicherung von 65 bis 99. Eine in Deutschland wohnende Person zahlte 33,45 € für 14 Tage in Spanien mit 65, 70 und 75, und 48,93 € mit 80 (12. Dezember 2026). Sehen Sie, welche Tarife Ihr Alter annehmen. Der Preis, den Sie sehen, ist der Preis, den Sie zahlen.'
     },
@@ -214,7 +214,7 @@ const de: SeniorCopy = {
 const fr: SeniorCopy = {
     nav: 'Seniors 65+',
     meta: {
-        homeTitle: 'Assurance voyage senior dès 33 €',
+        homeTitle: 'Comparateur d’assurance voyage, seniors inclus',
         homeDescription:
             'Assurance voyage de 65 à 99 ans. Un résident en France a payé 33,45 € pour 14 jours en Espagne à 65, 70 et 75 ans, et 48,93 € à 80 ans (12 décembre 2026). Voyez quels contrats acceptent votre âge. Le prix affiché est le prix que vous payez.'
     },
@@ -299,7 +299,7 @@ const fr: SeniorCopy = {
 const es: SeniorCopy = {
     nav: 'Mayores 65+',
     meta: {
-        homeTitle: 'Seguro de viaje para mayores desde 33 €',
+        homeTitle: 'Compara seguros de viaje, también para mayores',
         homeDescription:
             'Seguro de viaje de 65 a 99 años. Un residente en España pagó 33,45 € por 14 días en Italia con al menos 300.000 € de gastos médicos a los 65, 70 y 75, y 48,93 € a los 80 (12 de diciembre de 2026). El precio que ves es el que pagas.'
     },
@@ -384,7 +384,7 @@ const es: SeniorCopy = {
 const nl: SeniorCopy = {
     nav: 'Senioren 65+',
     meta: {
-        homeTitle: 'Reisverzekering 65+ vanaf € 33',
+        homeTitle: 'Reisverzekeringen vergelijken, ook voor 65-plussers',
         homeDescription:
             'Reisverzekering van 65 tot 99. Een inwoner van Nederland betaalde € 33,45 voor 14 dagen Spanje op 65, 70 en 75, en € 48,93 op 80 (12 december 2026). Zie welke polissen jouw leeftijd accepteren. De prijs die je ziet, is de prijs die je betaalt.'
     },
@@ -469,7 +469,7 @@ const nl: SeniorCopy = {
 const pl: SeniorCopy = {
     nav: 'Seniorzy 65+',
     meta: {
-        homeTitle: 'Ubezpieczenie seniora od 155 zł',
+        homeTitle: 'Porównaj ubezpieczenia turystyczne, także dla seniorów',
         homeDescription:
             'Ubezpieczenie turystyczne od 65 do 99 lat. Osoba mieszkająca w Polsce zapłaciła 155,43 zł za 14 dni w Hiszpanii z co najmniej 300 000 € kosztów leczenia w wieku 65, 70 i 75 lat oraz 227,36 zł w wieku 80 lat (12 grudnia 2026). Cena, którą widzisz, to cena, którą płacisz.'
     },
@@ -554,7 +554,7 @@ const pl: SeniorCopy = {
 const sv: SeniorCopy = {
     nav: 'Seniorer 65+',
     meta: {
-        homeTitle: 'Reseförsäkring 65+ från 391 kr',
+        homeTitle: 'Jämför reseförsäkringar, även för dig över 65',
         homeDescription:
             'Reseförsäkring från 65 till 99. En person bosatt i Sverige betalade 391,91 kr för 14 dagar i Spanien vid 65, 70 och 75, och 573,28 kr vid 80 (12 december 2026). Se vilka försäkringar som godtar din ålder. Priset du ser är priset du betalar.'
     },
@@ -639,7 +639,7 @@ const sv: SeniorCopy = {
 const da: SeniorCopy = {
     nav: 'Seniorer 65+',
     meta: {
-        homeTitle: 'Rejseforsikring 65+ fra 260 kr',
+        homeTitle: 'Sammenlign rejseforsikringer, også over 65',
         homeDescription:
             'Rejseforsikring fra 65 til 99. En person bosat i Danmark betalte 260,08 kr. for 14 dage i Spanien som 65-, 70- og 75-årig, og 380,45 kr. som 80-årig (12. december 2026). Se hvilke forsikringer der accepterer din alder. Prisen, du ser, er prisen, du betaler.'
     },
