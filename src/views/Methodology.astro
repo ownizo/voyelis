@@ -1,0 +1,58 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import { LOCALES, LOCALE_META, pagePath, type Locale } from '../i18n/routes';
+import { eeat, AUTHOR_NAME, METHODOLOGY_REVIEWED } from '../i18n/eeat';
+import { absoluteUrl, personLd } from '../lib/seo';
+import { SITE } from '../site';
+
+interface Props {
+    locale: Locale;
+}
+const { locale } = Astro.props;
+const text = eeat(locale);
+const m = text.method;
+const self = pagePath('methodology', locale);
+const authorPath = pagePath('author', locale);
+const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('methodology', l)]));
+const reviewed = new Date(METHODOLOGY_REVIEWED);
+const dateFmt = new Intl.DateTimeFormat(LOCALE_META[locale].intl, { day: 'numeric', month: 'long', year: 'numeric' });
+const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: m.h1,
+    url: absoluteUrl(self),
+    inLanguage: LOCALE_META[locale].htmlLang,
+    dateModified: METHODOLOGY_REVIEWED,
+    author: personLd(authorPath, text.author.role),
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }
+};
+const [first, second, ...rest] = m.sections;
+const [mistakeBefore, mistakeAfter] = m.mistakeText.split('{email}');
+---
+
+<Layout locale={locale} title={m.title} description={m.description} alternates={alternates} jsonLd={[ld]}>
+    <PageHeader eyebrow={m.eyebrow} title={m.h1}>
+        <p class="mt-6 text-sm text-ink/60">
+            {m.reviewed} <time datetime={METHODOLOGY_REVIEWED}>{dateFmt.format(reviewed)}</time> {m.by}
+            <a href={authorPath} class="font-semibold text-lagoon-deep underline">{AUTHOR_NAME}</a>
+        </p>
+    </PageHeader>
+
+    <section class="container-vy">
+        <div class="prose-vy max-w-[720px]">
+            {[first, second].map(([h, p]) => (<><h2>{h}</h2><p>{p}</p></>))}
+            <h2>{m.checksTitle}</h2>
+            <ul>
+                {m.checks.map(([t, d]) => <li><strong>{t}.</strong> {d}</li>)}
+            </ul>
+            <p>{m.checksNote}</p>
+            {rest.map(([h, p]) => (<><h2>{h}</h2><p>{p}</p></>))}
+            <h2>{m.mistakeTitle}</h2>
+            <p>{mistakeBefore}<a href={`mailto:${SITE.email}`}>{SITE.email}</a>{mistakeAfter}</p>
+        </div>
+    </section>
+
+    <CtaBanner locale={locale} />
+</Layout>

@@ -20,7 +20,7 @@ export const LOCALE_META: Record<Locale, { label: string; short: string; htmlLan
 /** Languages whose legal pages and AI-assistants page are not translated yet: they link to the English pages. */
 export const ENGLISH_FALLBACK: readonly Locale[] = ['nl', 'pl', 'sv', 'da'];
 
-export type PageKey = 'home' | 'compare' | 'guides' | 'insurance' | 'simulator' | 'assistants' | 'about' | 'privacy' | 'terms' | 'cookies' | 'notice';
+export type PageKey = 'home' | 'compare' | 'guides' | 'insurance' | 'simulator' | 'assistants' | 'about' | 'author' | 'methodology' | 'privacy' | 'terms' | 'cookies' | 'notice';
 
 /** Path (without leading slash) of each page in each language. */
 export const PAGE_PATHS: Record<PageKey, Record<Locale, string>> = {
@@ -34,6 +34,10 @@ export const PAGE_PATHS: Record<PageKey, Record<Locale, string>> = {
     /** How to connect the Voyelis MCP server to Claude, ChatGPT, Grok, Cursor and other AI assistants. */
     assistants: { en: 'ai-assistants', de: 'de/ki-assistenten', fr: 'fr/assistants-ia', es: 'es/asistentes-ia', nl: 'ai-assistants', pl: 'ai-assistants', sv: 'ai-assistants', da: 'ai-assistants' },
     about: { en: 'about', de: 'de/ueber-uns', fr: 'fr/a-propos', es: 'es/quienes-somos', nl: 'nl/over-ons', pl: 'pl/o-nas', sv: 'sv/om-oss', da: 'da/om-os' },
+    /** Page of the editor who writes and reviews the guides (E-E-A-T). */
+    author: { en: 'authors/hugo-goncalves', de: 'de/autoren/hugo-goncalves', fr: 'fr/auteurs/hugo-goncalves', es: 'es/autores/hugo-goncalves', nl: 'nl/auteurs/hugo-goncalves', pl: 'pl/autorzy/hugo-goncalves', sv: 'sv/forfattare/hugo-goncalves', da: 'da/forfattere/hugo-goncalves' },
+    /** Where offers come from, how they are sorted, how guides are written and reviewed, how Voyelis is paid. */
+    methodology: { en: 'methodology', de: 'de/methodik', fr: 'fr/methodologie', es: 'es/metodologia', nl: 'nl/methodologie', pl: 'pl/metodologia', sv: 'sv/metod', da: 'da/metode' },
     privacy: { en: 'privacy', de: 'de/datenschutz', fr: 'fr/confidentialite', es: 'es/privacidad', nl: 'privacy', pl: 'privacy', sv: 'privacy', da: 'privacy' },
     terms: { en: 'terms', de: 'de/agb', fr: 'fr/conditions-generales', es: 'es/condiciones', nl: 'terms', pl: 'terms', sv: 'terms', da: 'terms' },
     cookies: { en: 'cookies', de: 'de/cookies', fr: 'fr/cookies', es: 'es/cookies', nl: 'cookies', pl: 'cookies', sv: 'cookies', da: 'cookies' },
