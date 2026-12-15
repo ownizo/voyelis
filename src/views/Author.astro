@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { LOCALES, pagePath, type Locale } from '../i18n/routes';
-import { eeat, AUTHOR_NAME } from '../i18n/eeat';
+import { eeat, AUTHOR_NAME, AUTHOR_LINKEDIN, AUTHOR_PHOTO, AUTHOR_PHOTO_WEBP } from '../i18n/eeat';
 import { absoluteUrl, personLd } from '../lib/seo';
 
 interface Props {
@@ -18,7 +18,13 @@ const ld = { '@context': 'https://schema.org', '@type': 'ProfilePage', url: abso
 
 <Layout locale={locale} title={e.title} description={e.description} alternates={alternates} jsonLd={[ld]}>
     <PageHeader eyebrow={e.eyebrow} title={AUTHOR_NAME} intro={e.role}>
-        <span class="mt-8 flex h-16 w-16 items-center justify-center rounded-full bg-ink text-xl font-bold text-paper" aria-hidden="true">HG</span>
+        <div class="mt-8 flex items-center gap-5">
+            <picture>
+                <source srcset={AUTHOR_PHOTO_WEBP} type="image/webp" />
+                <img src={AUTHOR_PHOTO} alt={AUTHOR_NAME} width="120" height="160" class="h-40 w-30 rounded-2xl object-cover" style="width:120px" />
+            </picture>
+            <a href={AUTHOR_LINKEDIN} target="_blank" rel="me noopener" class="font-semibold text-lagoon-deep underline underline-offset-4">LinkedIn</a>
+        </div>
     </PageHeader>
 
     <section class="container-vy grid gap-14 lg:grid-cols-[1fr_380px]">

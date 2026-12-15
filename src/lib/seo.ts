@@ -1,5 +1,5 @@
 import { SITE } from '../site';
-import { AUTHOR_NAME, AUTHOR_SAME_AS } from '../i18n/eeat';
+import { AUTHOR_NAME, AUTHOR_SAME_AS, AUTHOR_PHOTO } from '../i18n/eeat';
 
 export const absoluteUrl = (path: string) => (path === '/' ? `${SITE.url}/` : `${SITE.url}${path}`);
 
@@ -27,6 +27,7 @@ export function personLd(authorPath: string, jobTitle: string) {
         '@id': `${SITE.url}/authors/hugo-goncalves#person`,
         name: AUTHOR_NAME,
         url: absoluteUrl(authorPath),
+        image: absoluteUrl(AUTHOR_PHOTO),
         jobTitle,
         knowsAbout: ['Travel insurance', 'Tourism and hospitality', 'Insurance distribution'],
         hasCredential: {

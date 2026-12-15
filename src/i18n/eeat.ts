@@ -4,8 +4,12 @@
 import type { Locale } from './routes';
 
 export const AUTHOR_NAME = 'Hugo Gonçalves';
-/** Public profiles that prove the person exists (sameAs). Add the LinkedIn URL here when confirmed. */
-export const AUTHOR_SAME_AS: string[] = [];
+export const AUTHOR_LINKEDIN = 'https://www.linkedin.com/in/hugogon%C3%A7alvestech/';
+/** Public profiles that prove the person exists (sameAs). */
+export const AUTHOR_SAME_AS: string[] = [AUTHOR_LINKEDIN];
+export const AUTHOR_PHOTO = '/images/hugo-goncalves-640.jpg';
+export const AUTHOR_PHOTO_WEBP = '/images/hugo-goncalves-640.webp';
+export const AUTHOR_AVATAR = '/images/hugo-goncalves-avatar.webp';
 /** ISO date of the last review of the methodology page. */
 export const METHODOLOGY_REVIEWED = '2026-12-15';
 
