@@ -83,13 +83,13 @@ export const da: UI = {
         asideText: 'Se forsikringerne til din rejse og sammenlign sygedækningen.'
     },
     lead: {
-        title: 'Ikke klar til at købe?',
-        text: 'Skriv din e-mail, så sender vi denne side tilbage. Intet opkald. Vi håndterer hverken policen eller skaden.',
+        title: 'Ikke klar endnu? Få 5 % rabat',
+        text: 'Skriv din e-mail, så sender vi dig sammenligningen og en kode til 5 % rabat på HelloSafes servicegebyr. Ingen opkald, intet nyhedsbrev.',
         placeholder: 'E-mailadresse',
-        button: 'Send mig prisen',
-        thanks: 'Gemt. Vi sender denne side, så du kan gøre sammenligningen færdig.',
+        button: 'Send min 5 %-kode',
+        thanks: 'Færdig. I din indbakke finder du linket til sammenligningen og din kode.',
         error: 'Skriv en gyldig e-mailadresse.',
-        privacy: 'Vi gemmer kun adressen for at følge op på den sammenligning, du lige har set.'
+        privacy: 'Vi bruger kun adressen til at sende sammenligningen og én påmindelse, og sletter den efter 30 dage.'
     },
     compare: {
         title: 'Sammenlign rejseforsikringer',

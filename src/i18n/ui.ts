@@ -88,13 +88,13 @@ const en = {
         asideText: 'See the policies available for your trip and compare their medical cover.'
     },
     lead: {
-        title: 'Not ready to buy?',
-        text: 'Leave your email and we will send this page back to you. No phone call. We do not handle the policy or any claim.',
+        title: 'Not ready to buy? Get 5% off',
+        text: 'Leave your email and we\'ll send you this comparison and a promo code for 5% off HelloSafe\'s service fee. No phone calls, no newsletter.',
         placeholder: 'Email address',
-        button: 'Email me the price',
-        thanks: 'Saved. We will email you this page so you can finish the quote.',
+        button: 'Email me my 5% code',
+        thanks: 'Done. Check your inbox for the link back to this comparison and your code.',
         error: 'Enter a valid email address.',
-        privacy: 'We keep this address only to follow up on the quote you just saw.'
+        privacy: 'We use your address only to send this comparison and one reminder about it, then delete it after 30 days.'
     },
     compare: {
         title: 'Compare travel insurance',
@@ -328,13 +328,13 @@ const de: UI = {
         asideText: 'Sehen Sie die verfügbaren Policen für Ihre Reise und vergleichen Sie den Krankenschutz.'
     },
     lead: {
-        title: 'Noch nicht bereit?',
-        text: 'Hinterlassen Sie Ihre E-Mail und wir schicken Ihnen diese Seite zurück. Kein Anruf. Police und Schaden laufen nicht über uns.',
+        title: 'Noch nicht bereit? 5 % Rabatt sichern',
+        text: 'Hinterlassen Sie Ihre E-Mail: Wir schicken Ihnen diesen Vergleich und einen Code für 5 % Rabatt auf die Servicegebühr von HelloSafe. Kein Anruf, kein Newsletter.',
         placeholder: 'E-Mail-Adresse',
-        button: 'Preis per E-Mail',
-        thanks: 'Gespeichert. Wir schicken Ihnen diese Seite, damit Sie den Vergleich abschließen können.',
+        button: 'Meinen 5-%-Code senden',
+        thanks: 'Erledigt. In Ihrem Postfach finden Sie den Link zu diesem Vergleich und Ihren Code.',
         error: 'Geben Sie eine gültige E-Mail-Adresse ein.',
-        privacy: 'Wir speichern diese Adresse nur, um diesem Vergleich nachzugehen.'
+        privacy: 'Wir nutzen die Adresse nur, um Ihnen diesen Vergleich und eine Erinnerung daran zu senden, und löschen sie nach 30 Tagen.'
     },
     compare: {
         title: 'Reiseversicherung vergleichen',
@@ -566,13 +566,13 @@ const fr: UI = {
         asideText: 'Découvrez les contrats disponibles pour votre voyage et comparez leur couverture médicale.'
     },
     lead: {
-        title: 'Pas encore prêt à acheter ?',
-        text: 'Laissez votre e-mail et nous vous renvoyons cette page. Pas d’appel. Nous ne gérons ni le contrat ni le sinistre.',
+        title: 'Pas encore prêt ? Profitez de 5 %',
+        text: 'Laissez votre e-mail : nous vous envoyons cette comparaison et un code de 5 % de réduction sur les frais de service de HelloSafe. Pas d’appel, pas de newsletter.',
         placeholder: 'Adresse e-mail',
-        button: 'Recevoir le prix',
-        thanks: 'Enregistré. Nous vous envoyons cette page pour terminer le devis.',
+        button: 'Recevoir mon code de 5 %',
+        thanks: 'C’est fait. Vous trouverez dans votre boîte le lien vers cette comparaison et votre code.',
         error: 'Indiquez une adresse e-mail valide.',
-        privacy: 'Nous conservons cette adresse uniquement pour faire suite au devis que vous venez de voir.'
+        privacy: 'Nous utilisons votre adresse uniquement pour vous envoyer cette comparaison et un rappel, puis nous la supprimons après 30 jours.'
     },
     compare: {
         title: 'Comparer les assurances voyage',
@@ -804,13 +804,13 @@ const es: UI = {
         asideText: 'Consulta las pólizas disponibles para tu viaje y compara su cobertura médica.'
     },
     lead: {
-        title: '¿Todavía no compras?',
-        text: 'Deja tu email y te devolvemos esta página. Sin llamada. No gestionamos la póliza ni el siniestro.',
+        title: '¿Todavía no compras? Llévate un 5 %',
+        text: 'Deja tu email y te enviamos esta comparación y un código con un 5 % de descuento en la tarifa de servicio de HelloSafe. Sin llamadas, sin newsletter.',
         placeholder: 'Email',
-        button: 'Enviarme el precio',
-        thanks: 'Guardado. Te enviamos esta página para terminar el presupuesto.',
+        button: 'Enviarme mi código del 5 %',
+        thanks: 'Listo. En tu correo tienes el enlace a esta comparación y tu código.',
         error: 'Escribe un email válido.',
-        privacy: 'Guardamos esta dirección solo para retomar el presupuesto que acabas de ver.'
+        privacy: 'Usamos tu dirección solo para enviarte esta comparación y un recordatorio, y la borramos a los 30 días.'
     },
     compare: {
         title: 'Comparar seguros de viaje',

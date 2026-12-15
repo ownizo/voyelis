@@ -33,7 +33,7 @@ Si nos escribes, tratamos los datos que nos envíes (nombre, email y contenido d
 
 ### e) Recordatorio de presupuesto
 
-Después de ver un precio, y solo si no has comprado, puedes dejar un email para que te devolvamos la página. Guardamos la dirección, la página, el país de residencia, los códigos de destino y las edades indicadas. No pedimos teléfono y no gestionamos la póliza ni el siniestro. Puedes pedir que borremos la dirección en cualquier momento.
+Después de ver un precio, y solo si no has comprado, puedes dejar una dirección de email. Te enviamos entonces dos emails y ninguno más: al momento, el enlace a esa comparación y un código promocional de HelloSafe (5 % sobre la tarifa de servicio de HelloSafe); y 24 horas después, un recordatorio, salvo que se haya detectado una compra en tu navegador. Guardamos la dirección, el idioma, la página, el país de residencia, los códigos de destino y las edades introducidas, y los borramos a los 30 días o en cuanto uses el enlace de baja de cualquiera de los emails. Sin newsletter, sin marketing, sin llamadas; no gestionamos la póliza ni los siniestros.
 
 ### f) Cookies y almacenamiento local
 
@@ -69,6 +69,7 @@ Algunos proveedores pueden tratar datos fuera del EEE, en particular en Estados 
 - Contadores anónimos de uso del servidor MCP (herramienta, nombre del asistente, fecha, códigos de país, idioma): hasta 400 días.
 - Ventas y anulaciones comunicadas por HelloSafe: durante el plazo legal de conservación de la documentación contable (10 años).
 - Emails: el tiempo necesario para gestionar el asunto y, después, hasta 3 años.
+- Dirección del recordatorio de presupuesto: 30 días, o menos si te das de baja.
 - Registros técnicos del alojamiento: según los plazos del proveedor, normalmente cortos.
 
 ## 7. Tus derechos

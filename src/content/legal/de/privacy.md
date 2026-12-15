@@ -33,7 +33,7 @@ Wenn Sie uns schreiben, verarbeiten wir die übermittelten Daten (Name, E-Mail u
 
 ### e) Erinnerung an einen Vergleich
 
-Nachdem Sie einen Preis gesehen haben und noch nicht gekauft haben, können Sie eine E-Mail-Adresse hinterlassen, damit wir Ihnen die Seite zurückschicken. Wir speichern die Adresse, die Seite, das Wohnsitzland, die Zielland-Codes und die angegebenen Alter. Wir fragen nicht nach einer Telefonnummer und bearbeiten weder den Vertrag noch einen Schaden. Sie können die Löschung jederzeit verlangen.
+Nachdem Sie einen Preis gesehen haben, und nur wenn Sie nicht gekauft haben, können Sie eine E-Mail-Adresse hinterlassen. Wir senden Ihnen dann zwei E-Mails und keine weiteren: sofort den Link zu diesem Vergleich und einen HelloSafe-Rabattcode (5 % auf die Servicegebühr von HelloSafe) und 24 Stunden später eine Erinnerung, außer in Ihrem Browser wurde ein Kauf festgestellt. Wir speichern Adresse, Sprache, Seite, Wohnsitzland, Reiseziel-Codes und eingegebene Alter und löschen sie nach 30 Tagen oder sobald Sie den Abmeldelink in einer der E-Mails nutzen. Kein Newsletter, kein Marketing, keine Anrufe; Police und Schadenfälle laufen nicht über uns.
 
 ### f) Cookies und lokaler Speicher
 
@@ -69,6 +69,7 @@ Einige Dienstleister können Daten außerhalb des EWR verarbeiten, insbesondere 
 - Anonyme Nutzungszähler des MCP-Servers (Tool, Name des Assistenten, Datum, Ländercodes, Sprache): bis zu 400 Tage.
 - Von HelloSafe gemeldete Verkäufe und Stornierungen: für die gesetzliche Aufbewahrungsfrist für Buchhaltungsunterlagen (10 Jahre).
 - E-Mails: so lange wie für die Bearbeitung nötig, danach bis zu 3 Jahre.
+- Adresse für die Vergleichserinnerung: 30 Tage oder früher, wenn Sie sich abmelden.
 - Technische Hosting-Protokolle: nach den Fristen des Anbieters, in der Regel kurz.
 
 ## 7. Ihre Rechte

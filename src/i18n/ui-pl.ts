@@ -83,13 +83,13 @@ export const pl: UI = {
         asideText: 'Zobacz polisy dostępne na Twój wyjazd i porównaj sumy kosztów leczenia.'
     },
     lead: {
-        title: 'Jeszcze nie kupujesz?',
-        text: 'Zostaw e-mail, a odeślemy Ci tę stronę. Bez telefonu. Nie obsługujemy polisy ani szkody.',
+        title: 'Jeszcze nie kupujesz? Odbierz 5%',
+        text: 'Zostaw e-mail, a wyślemy Ci to porównanie i kod na 5% zniżki na opłatę serwisową HelloSafe. Bez telefonów, bez newslettera.',
         placeholder: 'Adres e-mail',
-        button: 'Wyślij mi cenę',
-        thanks: 'Zapisane. Wyślemy tę stronę, żebyś mógł dokończyć porównanie.',
+        button: 'Wyślij mi kod 5%',
+        thanks: 'Gotowe. W skrzynce znajdziesz link do porównania i swój kod.',
         error: 'Podaj prawidłowy adres e-mail.',
-        privacy: 'Zachowujemy ten adres tylko po to, by wrócić do porównania, które właśnie widziałeś.'
+        privacy: 'Używamy adresu tylko do wysłania tego porównania i jednego przypomnienia, a po 30 dniach go usuwamy.'
     },
     compare: {
         title: 'Porównaj ubezpieczenia turystyczne',
