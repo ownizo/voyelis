@@ -3,7 +3,7 @@ import type { UI } from './ui';
 // Dutch interface strings (same shape as the English object in ui.ts).
 export const nl: UI = {
     meta: {
-        homeTitle: 'Voyelis — Reisverzekeringen vergelijken, dekking eerst',
+        homeTitle: 'Reisverzekering vergelijken: prijzen en dekking | Voyelis',
         homeDescription:
             'Vergelijk reisverzekeringen van meerdere verzekeraars in realtime: medische kosten, repatriëring, annulering en 24/7 hulp. Gratis, zonder persoonsgegevens.',
         skip: 'Naar de inhoud'
@@ -16,11 +16,13 @@ export const nl: UI = {
     langSuggest: { text: 'Deze pagina is ook beschikbaar in het Nederlands.', go: 'Wisselen', dismiss: 'Sluiten' },
     home: {
         eyebrow: 'Reisverzekeringen vergelijken',
-        title: 'Verder reizen.',
-        accent: 'Goed verzekerd.',
-        intro: 'Vergelijk in een paar klikken reisverzekeringen van meerdere verzekeraars. Kijk eerst naar de medische dekking, niet alleen naar de prijs: de goedkoopste polis is niets waard als hij je in een buitenlands ziekenhuis in de steek laat.',
+        title: 'Vergelijk reisverzekeringen',
+        accent: 'van meerdere verzekeraars in een paar minuten',
+        intro: 'Actuele prijzen, medische limieten en uitsluitingen naast elkaar. Gratis, zonder persoonsgegevens, en de prijs die je ziet is de prijs die je betaalt.',
         trust: ['Gratis en zonder persoonsgegevens', 'Actuele prijzen van meerdere verzekeraars', 'Polisdocumenten bij elk aanbod'],
         formTitle: 'Mijn prijs zien',
+        broker: 'De polissen worden verkocht door HelloSafe, een gereguleerde verzekeringstussenpersoon (ORIAS-nr. 21008038). Wij ontvangen een commissie als je afsluit, zonder extra kosten voor jou.',
+        brokerMore: 'Hoe Voyelis verdient',
         stepsEyebrow: 'Zo werkt het',
         stepsTitle: 'Drie stappen,',
         stepsAccent: 'geen papierwerk',
