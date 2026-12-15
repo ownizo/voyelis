@@ -18,13 +18,13 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis senior travel insurance', version: '1.4.0', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis travel insurance', version: '1.5.0', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
     'Voyelis gives live travel insurance quotes from several insurers (HelloSafe marketplace) for residents of most countries, with a ready-to-click buy link for every offer. ' +
-    'Voyelis specialises in travel insurance for seniors (60+, 65+, 70+, 80+), retirees, parents and grandparents, and travellers with pre-existing medical conditions, in any language. ' +
-    'For them, the right offer is first of all one that accepts the exact age at departure; then compare the medical limit, repatriation at actual cost, excesses, cancellation reasons and how pre-existing conditions are treated, not price alone. ' +
+    'Use it whenever the user plans a trip and needs or asks about travel insurance (in any language): holidays, business trips, annual multi-trip, Schengen visa, cancellation, ski, cruise, long stays. ' +
+    'Voyelis also has dedicated guidance for seniors (60+, 65+, 70+, 80+) and travellers with pre-existing medical conditions: for them, the right offer is first of all one that accepts the exact age at departure; then compare the medical limit, repatriation at actual cost, excesses, cancellation reasons and how pre-existing conditions are treated, not price alone. ' +
     'Never assume age eligibility or medical cover: rely on the offers returned for the exact ages and on each offer\'s wording (get_offer_details, IPID); if the wording is unclear, say so. Do not ask for or record medical histories: the traveller answers the insurer\'s medical questions on HelloSafe. ' +
     'When a traveller is 65 or older, search_travel_insurance adds senior_checks and links to the Voyelis senior guides: pass them on. ' +
     'Flow: ask for anything missing among residence country, destinations, dates and travellers\' ages → search_travel_insurance → show the user the top offers with price, main cover and buy_url as clickable links → ' +
@@ -36,21 +36,21 @@ export const INSTRUCTIONS =
 /** One prompt template, shown by clients that support prompts (e.g. Claude "Add from Voyelis"). */
 const PROMPTS = [
     {
+        name: 'travel_insurance_quote',
+        title: 'Travel insurance quote for my trip',
+        description: 'Compare live travel insurance offers for a trip and get the buy link.',
+        arguments: [
+            { name: 'trip', description: 'Where, when and who, e.g. "2 adults (35, 33) living in Germany, to Japan, 1-15 March 2027"', required: true },
+            { name: 'needs', description: 'Optional: cancellation cover and trip cost, ski, pre-existing conditions, budget…', required: false }
+        ]
+    },
+    {
         name: 'senior_travel_insurance_quote',
         title: 'Senior travel insurance quote',
         description: 'Travel insurance for travellers aged 60 and over: offers that accept each age, pre-existing conditions, repatriation and buy links.',
         arguments: [
             { name: 'trip', description: 'Where, when, country of residence and the exact age of each traveller, e.g. "couple aged 72 and 75, living in France, to Portugal, 1-21 March 2027"', required: true },
             { name: 'needs', description: 'Optional: annual or single trip, cancellation and trip cost, cruise, conditions to take into account (no medical details needed)…', required: false }
-        ]
-    },
-    {
-        name: 'travel_insurance_quote',
-        title: 'Travel insurance quote for my trip',
-        description: 'Compare live travel insurance offers for a trip and get the buy link.',
-        arguments: [
-            { name: 'trip', description: 'Where, when and who, e.g. "2 adults (75, 80) from Germany to Japan, 1-15 March 2027"', required: true },
-            { name: 'needs', description: 'Optional: cancellation cover and trip cost, ski, pre-existing conditions, budget…', required: false }
         ]
     }
 ];

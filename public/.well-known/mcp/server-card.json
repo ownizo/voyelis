@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "io.github.ownizo/voyelis",
-  "title": "Voyelis senior travel insurance",
-  "version": "1.4.0",
-  "description": "Compare live travel insurance for seniors. Operator: Ownizo, Unipessoal Lda. (Lisbon). Privacy: https://voyelis.com/privacy. Documentation: https://voyelis.com/ai-assistants. Quotes and checkout are handled by HelloSafe (ORIAS 21008038); Voyelis does not sell the policy.",
+  "title": "Voyelis travel insurance",
+  "version": "1.5.0",
+  "description": "Compare live travel insurance from several insurers for every traveller, seniors included. Operator: Ownizo, Unipessoal Lda. (Lisbon). Privacy: https://voyelis.com/privacy. Documentation: https://voyelis.com/ai-assistants. Quotes and checkout are handled by HelloSafe (ORIAS 21008038); Voyelis does not sell the policy.",
   "websiteUrl": "https://voyelis.com",
   "icons": [
     {

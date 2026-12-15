@@ -3,7 +3,7 @@ import type { UI } from './ui';
 // Polish interface strings (same shape as the English object in ui.ts).
 export const pl: UI = {
     meta: {
-        homeTitle: 'Voyelis — Porównaj ubezpieczenia turystyczne, ochrona przede wszystkim',
+        homeTitle: 'Voyelis — Porównaj ubezpieczenia turystyczne',
         homeDescription:
             'Porównaj ubezpieczenia turystyczne kilku ubezpieczycieli: koszty leczenia, transport medyczny, rezygnacja z podróży i assistance 24/7. Bezpłatnie, bez danych osobowych.',
         skip: 'Przejdź do treści'

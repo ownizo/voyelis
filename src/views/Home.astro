@@ -34,6 +34,18 @@ const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)
 const allGuides = await guidesFor(locale);
 const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
 const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado', nl: 'Meest gezocht', pl: 'Najczęściej wyszukiwane', sv: 'Mest sökt', da: 'Mest søgt' };
+// Price example under the hero: live quote, one traveller aged 35, 14 days (1-14 April 2027), no cancellation cover,
+// cheapest offer with at least 300,000 EUR of medical cover. Quoted 15 December 2026 (docs/price-reference-2026-12-15.json).
+const PRICE_EXAMPLE: Record<Locale, string> = {
+    en: 'Example: 14 days in Spain from £29 for one traveller aged 35 living in the UK, with €300,000 of medical cover (MGEN WorldSecure Basic, quoted 15 December 2026). The price in the comparison is the price you pay.',
+    de: 'Beispiel: 14 Tage Spanien ab 33 € für eine Person (35 Jahre) mit Wohnsitz in Deutschland, mit 300.000 € Krankenschutz (MGEN WorldSecure Basic, Angebot vom 15. Dezember 2026). Der Preis im Vergleich ist der Preis, den Sie zahlen.',
+    fr: 'Exemple : 14 jours en Espagne dès 33 € pour un voyageur de 35 ans résidant en France, avec 300 000 € de frais médicaux (MGEN WorldSecure Basic, devis du 15 décembre 2026). Le prix affiché dans la comparaison est le prix que vous payez.',
+    es: 'Ejemplo: 14 días en Italia desde 33 € para un viajero de 35 años residente en España, con 300.000 € de gastos médicos (MGEN WorldSecure Basic, presupuesto del 15 de diciembre de 2026). Hay pólizas más baratas con solo 30.000 €. El precio del comparador es el precio que pagas.',
+    nl: 'Voorbeeld: 14 dagen Spanje vanaf € 33 voor één reiziger van 35 die in Nederland woont, met € 300.000 medische kosten (MGEN WorldSecure Basic, offerte van 15 december 2026). De prijs in de vergelijking is de prijs die je betaalt.',
+    pl: 'Przykład: 14 dni w Hiszpanii od 155 zł dla jednej osoby w wieku 35 lat mieszkającej w Polsce, z 300 000 € kosztów leczenia (MGEN WorldSecure Basic, wycena z 15 grudnia 2026 r.). Tańsze polisy mają tylko 30 000 €. Cena w porównaniu to cena, którą płacisz.',
+    sv: 'Exempel: 14 dagar i Spanien från 393 kr för en resenär på 35 år bosatt i Sverige, med 300 000 € i sjukvårdskostnader (MGEN WorldSecure Basic, offert den 15 december 2026). Priset i jämförelsen är priset du betalar.',
+    da: 'Eksempel: 14 dage i Spanien fra 259 kr for én rejsende på 35 år bosat i Danmark, med 300.000 € i sygdomsudgifter (MGEN WorldSecure Basic, tilbud den 15. december 2026). Prisen i sammenligningen er prisen, du betaler.'
+};
 const popular = [
     ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
     ...['cost', 'schengen', 'pre-existing', locale === 'en' ? 'annual-over-65' : 'annual', 'over-80']
@@ -52,6 +64,7 @@ const popular = [
                     {h.title}<br /><span class="accent">{h.accent}</span>
                 </h1>
                 <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft">{h.intro}</p>
+                <p class="mt-4 max-w-xl rounded-2xl border border-lagoon/20 bg-white/70 px-4 py-3 text-sm leading-relaxed text-ink" data-price-example>{PRICE_EXAMPLE[locale]}</p>
                 <ul class="mt-6 hidden space-y-3 lg:block">
                     {
                         h.trust.map((item) => (

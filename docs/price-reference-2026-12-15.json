@@ -1,0 +1,21 @@
+{
+  "quoted": "2026-12-15",
+  "trip": {
+    "start": "2027-04-01",
+    "end": "2027-04-14",
+    "travellers": [
+      35
+    ],
+    "cancellation": false
+  },
+  "results": {
+    "GB->ES": "29.01 GBP MGEN WorldSecure Basic (300k)",
+    "DE->ES": "33.34 EUR MGEN WorldSecure Basic (300k)",
+    "FR->ES": "33.34 EUR MGEN WorldSecure Basic (300k)",
+    "ES->IT": "33.34 EUR MGEN WorldSecure Basic (300k); cheapest 21.47 EUR Vyv Silver (30k)",
+    "NL->ES": "33.34 EUR MGEN WorldSecure Basic (300k)",
+    "PL->ES": "154.83 PLN MGEN WorldSecure Basic (300k); cheapest 99.71 PLN Vyv Silver (30k)",
+    "SE->ES": "393.15 SEK MGEN WorldSecure Basic (300k)",
+    "DK->ES": "259.21 DKK MGEN WorldSecure Basic (300k)"
+  }
+}
