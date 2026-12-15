@@ -1,6 +1,6 @@
 import type { Locale } from '../i18n/routes';
 
-// "Travelling over 65" section added to every guide and commercial page (senior positioning, December 2026).
+// "Travelling over 65" section on guides and commercial pages that have a topic-specific text (senior positioning, December 2026).
 // The text is chosen by translationKey first, then by the guide category (or "product:<key>" for commercial pages).
 // Pages listed in SKIP already are senior pages, or are about a profile where the note would not make sense.
 
@@ -315,6 +315,9 @@ export function seniorNoteText(locale: Locale, kind: 'guide' | 'product', transl
     if (SENIOR_NOTE_SKIP.has(translationKey)) return undefined;
     const notes = SENIOR_NOTES[locale];
     if (kind === 'product') return notes.keys[`product:${translationKey}`];
-    if (translationKey.startsWith('market-')) return notes.keys[translationKey] ?? notes.categories.markets;
-    return notes.keys[translationKey] ?? (category ? notes.categories[category as Category] : undefined);
+    // December 2026: only pages with their own, topic-specific text get the note. The generic per-category
+    // fallback repeated the same paragraph across most guides in every language (near-duplicate boilerplate),
+    // so it is no longer used. `category` is kept in the signature for callers.
+    void category;
+    return notes.keys[translationKey];
 }
