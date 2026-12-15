@@ -15,13 +15,7 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const h = ui.home;
-// Senior positioning: senior guides first, then the featured guides of the language.
-const SENIOR_GUIDES = ['over-80', 'pre-existing', 'annual-over-65', 'cruise', 'evacuation-repatriation'];
-const localeGuides = await guidesFor(locale);
-const guides = [
-    ...SENIOR_GUIDES.map((k) => localeGuides.find((g) => g.data.translationKey === k)).filter((g): g is (typeof localeGuides)[number] => !!g),
-    ...localeGuides.filter((g) => g.data.featured && !SENIOR_GUIDES.includes(g.data.translationKey))
-].slice(0, 3);
+const guides = (await guidesFor(locale)).filter((g) => g.data.featured).slice(0, 3);
 // Trip types: a comparator purpose, or key:/product: links tried in order ("key:over-80|product:senior|leisure").
 const typeHref = (target: string): string => {
     for (const option of target.split('|')) {
@@ -36,23 +30,13 @@ const typeHref = (target: string): string => {
 };
 const compare = pagePath('compare', locale);
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)]));
-// "Most searched" links: senior page and senior guides first, then the price guide.
+// "Most searched" links: the pages with the most search demand (senior cover, price, Schengen visa, pre-existing conditions, annual).
 const allGuides = await guidesFor(locale);
 const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
 const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado', nl: 'Meest gezocht', pl: 'Najczęściej wyszukiwane', sv: 'Mest sökt', da: 'Mest søgt' };
-const QUOTE_NOTE: Record<Locale, string> = {
-    en: 'Quoted 10 December 2026, one traveller, no cancellation cover. Mutuaide and AIG were among the insurers. The price you see below is the price you pay.',
-    de: 'Angebot vom 12. Dezember 2026, eine Person, 14 Tage in Spanien. Günstigster Tarif: Mutuaide Go Protect (300.000 € Krankenschutz). AIG war im selben Vergleich. Der Preis unten ist der Preis, den Sie zahlen.',
-    fr: 'Devis du 12 décembre 2026, un voyageur, 14 jours en Espagne. Contrat le moins cher : Mutuaide Go Protect (300 000 € de frais médicaux). AIG figurait dans la même comparaison. Le prix affiché ci-dessous est le prix que vous payez.',
-    es: 'Presupuesto del 12 de diciembre de 2026, un viajero, 14 días en Italia. Precio más bajo con al menos 300.000 € de gastos médicos: Mutuaide Go Protect. Hay pólizas más baratas con solo 30.000 €. El precio de abajo es el precio que pagas.',
-    nl: 'Offerte van 12 december 2026, één reiziger, 14 dagen Spanje. Goedkoopste polis: Mutuaide Go Protect (€ 300.000 medische kosten). AIG zat in dezelfde vergelijking. De prijs hieronder is de prijs die je betaalt.',
-    pl: 'Wycena z 12 grudnia 2026 r., jeden podróżny, 14 dni w Hiszpanii. Najniższa cena z co najmniej 300 000 € kosztów leczenia: Mutuaide Go Protect. Tańsze polisy mają tylko 30 000 €. Cena poniżej to cena, którą płacisz.',
-    sv: 'Offert den 12 december 2026, en resenär, 14 dagar i Spanien. Billigaste försäkringen: Mutuaide Go Protect (300 000 € i sjukvård). AIG fanns i samma jämförelse. Priset nedan är priset du betalar.',
-    da: 'Tilbud den 12. december 2026, én rejsende, 14 dage i Spanien. Billigste forsikring: Mutuaide Go Protect (300.000 € i sygdomsudgifter). AIG var i samme sammenligning. Prisen herunder er prisen, du betaler.'
-};
 const popular = [
     ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
-    ...['over-80', 'pre-existing', 'annual-over-65', 'cruise', 'evacuation-repatriation', 'cost']
+    ...['cost', 'schengen', 'pre-existing', locale === 'en' ? 'annual-over-65' : 'annual', 'over-80']
         .map((k) => allGuides.find((g) => g.data.translationKey === k))
         .filter((g): g is (typeof allGuides)[number] => !!g)
         .map((g) => ({ href: guidePath(locale, guideSlug(g)), title: g.data.title }))
@@ -68,7 +52,6 @@ const popular = [
                     {h.title}<br /><span class="accent">{h.accent}</span>
                 </h1>
                 <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft">{h.intro}</p>
-                <p class="mt-4 max-w-xl text-sm leading-relaxed text-ink-soft">{QUOTE_NOTE[locale]}</p>
                 <ul class="mt-6 hidden space-y-3 lg:block">
                     {
                         h.trust.map((item) => (
