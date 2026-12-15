@@ -13,14 +13,16 @@ import type { ComparePrefill } from '../lib/markdown';
 interface Props {
     locale: Locale;
     defaults?: ComparePrefill;
+    /** Hero use: hide the price-promise line on small screens so the first fields sit higher. */
+    compact?: boolean;
 }
-const { locale, defaults = {} } = Astro.props;
+const { locale, defaults = {}, compact = false } = Astro.props;
 const RESIDENCE: Record<Locale, string> = { en: 'GB', de: 'DE', fr: 'FR', es: 'ES', nl: 'NL', pl: 'PL', sv: 'SE', da: 'DK' };
 const ui = t(locale);
 const lead = ui.lead;
 ---
 
-<p class="mb-3 text-sm font-semibold text-ink">{ui.cta.secure}</p>
+<p class:list={['mb-3 text-sm font-semibold text-ink', compact && 'hidden sm:block']}>{ui.cta.secure}</p>
 <div id="quote-widget" class="card relative min-h-[420px] overflow-hidden bg-white p-1.5 sm:p-4" data-lang={locale} data-residence={RESIDENCE[locale]} data-purpose={defaults.purpose ?? ''} data-cancellation={defaults.cancellation ? '1' : ''} data-extreme={defaults.extreme ? '1' : ''} data-destinations={(defaults.destinations ?? []).join(',')} data-ages={(defaults.ages ?? []).join(',')}>
     <div data-loader class="pointer-events-none absolute inset-x-0 top-24 flex justify-center" aria-hidden="true">
         <span class="h-8 w-8 animate-spin rounded-full border-[3px] border-lagoon/20 border-t-lagoon"></span>

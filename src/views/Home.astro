@@ -37,34 +37,37 @@ const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am hä
 // Price example under the hero: live quote, one traveller aged 35, 14 days (1-14 April 2027), no cancellation cover,
 // cheapest offer with at least 300,000 EUR of medical cover. Quoted 15 December 2026 (docs/price-reference-2026-12-15.json).
 const PRICE_EXAMPLE: Record<Locale, string> = {
-    en: 'Example: 14 days in Spain from £29 for one traveller aged 35 living in the UK, with €300,000 of medical cover (MGEN WorldSecure Basic, quoted 15 December 2026). The price in the comparison is the price you pay.',
-    de: 'Beispiel: 14 Tage Spanien ab 33 € für eine Person (35 Jahre) mit Wohnsitz in Deutschland, mit 300.000 € Krankenschutz (MGEN WorldSecure Basic, Angebot vom 15. Dezember 2026). Der Preis im Vergleich ist der Preis, den Sie zahlen.',
-    fr: 'Exemple : 14 jours en Espagne dès 33 € pour un voyageur de 35 ans résidant en France, avec 300 000 € de frais médicaux (MGEN WorldSecure Basic, devis du 15 décembre 2026). Le prix affiché dans la comparaison est le prix que vous payez.',
-    es: 'Ejemplo: 14 días en Italia desde 33 € para un viajero de 35 años residente en España, con 300.000 € de gastos médicos (MGEN WorldSecure Basic, presupuesto del 15 de diciembre de 2026). Hay pólizas más baratas con solo 30.000 €. El precio del comparador es el precio que pagas.',
-    nl: 'Voorbeeld: 14 dagen Spanje vanaf € 33 voor één reiziger van 35 die in Nederland woont, met € 300.000 medische kosten (MGEN WorldSecure Basic, offerte van 15 december 2026). De prijs in de vergelijking is de prijs die je betaalt.',
-    pl: 'Przykład: 14 dni w Hiszpanii od 155 zł dla jednej osoby w wieku 35 lat mieszkającej w Polsce, z 300 000 € kosztów leczenia (MGEN WorldSecure Basic, wycena z 15 grudnia 2026 r.). Tańsze polisy mają tylko 30 000 €. Cena w porównaniu to cena, którą płacisz.',
-    sv: 'Exempel: 14 dagar i Spanien från 393 kr för en resenär på 35 år bosatt i Sverige, med 300 000 € i sjukvårdskostnader (MGEN WorldSecure Basic, offert den 15 december 2026). Priset i jämförelsen är priset du betalar.',
-    da: 'Eksempel: 14 dage i Spanien fra 259 kr for én rejsende på 35 år bosat i Danmark, med 300.000 € i sygdomsudgifter (MGEN WorldSecure Basic, tilbud den 15. december 2026). Prisen i sammenligningen er prisen, du betaler.'
+    en: 'Example: 14 days in Spain from £29 with €300,000 medical cover (age 35, UK resident, quote of 15 Dec 2026).',
+    de: 'Beispiel: 14 Tage Spanien ab 33 € mit 300.000 € Krankenschutz (35 Jahre, Wohnsitz Deutschland, Angebot vom 15.12.2026).',
+    fr: 'Exemple : 14 jours en Espagne dès 33 € avec 300 000 € de frais médicaux (35 ans, résident en France, devis du 15 déc. 2026).',
+    es: 'Ejemplo: 14 días en Italia desde 33 € con 300.000 € de gastos médicos (35 años, residente en España, presupuesto del 15 dic 2026).',
+    nl: 'Voorbeeld: 14 dagen Spanje vanaf € 33 met € 300.000 medische kosten (35 jaar, woonachtig in Nederland, offerte van 15 dec 2026).',
+    pl: 'Przykład: 14 dni w Hiszpanii od 155 zł z 300 000 € kosztów leczenia (35 lat, mieszkaniec Polski, wycena z 15.12.2026).',
+    sv: 'Exempel: 14 dagar i Spanien från 393 kr med 300 000 € i sjukvårdskostnader (35 år, bosatt i Sverige, offert 15 dec 2026).',
+    da: 'Eksempel: 14 dage i Spanien fra 259 kr med 300.000 € i sygdomsudgifter (35 år, bosat i Danmark, tilbud 15. dec. 2026).'
 };
+// Generic, high-demand guides first (cost, cover, cancellation, annual, USA, pre-existing, Schengen, Southeast Asia where it exists).
+// At most one senior link, always last.
+const POPULAR_KEYS = ['cost', 'what-it-covers', 'cancellation', 'annual', 'usa', 'pre-existing', 'schengen'];
+const popularGuides = POPULAR_KEYS.map((k) => allGuides.find((g) => g.data.translationKey === k)).filter((g): g is (typeof allGuides)[number] => !!g);
+const asiaGuide = ['southeast-asia', 'thailand'].map((k) => allGuides.find((g) => g.data.translationKey === k)).find(Boolean);
 const popular = [
-    ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
-    ...['cost', 'schengen', 'pre-existing', locale === 'en' ? 'annual-over-65' : 'annual', 'over-80']
-        .map((k) => allGuides.find((g) => g.data.translationKey === k))
-        .filter((g): g is (typeof allGuides)[number] => !!g)
-        .map((g) => ({ href: guidePath(locale, guideSlug(g)), title: g.data.title }))
-];
+    ...popularGuides.map((g) => ({ href: guidePath(locale, guideSlug(g)), title: g.data.title })),
+    ...(asiaGuide ? [{ href: guidePath(locale, guideSlug(asiaGuide)), title: asiaGuide.data.title }] : []),
+    ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : [])
+].slice(0, 9);
 ---
 
 <Layout locale={locale} title={ui.meta.homeTitle} description={ui.meta.homeDescription} alternates={alternates} jsonLd={faqLd(h.faqs.map(([q, a]) => ({ q, a })))}>
     <section class="horizon relative overflow-hidden">
-        <div class="container-vy grid gap-10 pb-16 pt-10 sm:gap-12 sm:pb-20 sm:pt-20 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
+        <div class="container-vy grid gap-4 pb-10 pt-3 sm:gap-12 sm:pb-20 sm:pt-20 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
             <div class="lg:sticky lg:top-28 lg:self-start">
-                <span class="eyebrow">{h.eyebrow}</span>
-                <h1 class="mt-6">
+                <span class="eyebrow hidden sm:inline-flex">{h.eyebrow}</span>
+                <h1 class="text-[1.5rem] leading-[1.1] sm:mt-6 sm:text-6xl sm:leading-[1.04]">
                     {h.title}<br /><span class="accent">{h.accent}</span>
                 </h1>
-                <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft">{h.intro}</p>
-                <p class="mt-4 max-w-xl rounded-2xl border border-lagoon/20 bg-white/70 px-4 py-3 text-sm leading-relaxed text-ink" data-price-example>{PRICE_EXAMPLE[locale]}</p>
+                <p class="mt-2 max-w-xl text-[13.5px] leading-snug text-ink-soft sm:mt-5 sm:text-base sm:leading-relaxed">{h.intro}</p>
+                <p class="mt-4 hidden max-w-xl rounded-2xl border border-lagoon/20 bg-white/70 px-4 py-3 text-sm leading-relaxed text-ink lg:block" data-price-example>{PRICE_EXAMPLE[locale]}</p>
                 <ul class="mt-6 hidden space-y-3 lg:block">
                     {
                         h.trust.map((item) => (
@@ -87,25 +90,32 @@ const popular = [
                     <span class="h-3 w-3 rounded-full bg-coral"></span>
                 </div>
             </div>
-            <div id="compare" class="scroll-mt-24">
-                <h2 class="mb-3 text-2xl">{h.formTitle}</h2>
-                <QuoteForm locale={locale} />
+            <div id="compare" class="scroll-mt-20 sm:scroll-mt-24">
+                <h2 class="mb-3 sr-only text-2xl sm:not-sr-only">{h.formTitle}</h2>
+                <QuoteForm locale={locale} compact />
+                <p class="mt-4 text-xs leading-relaxed text-ink-soft" data-broker-note>
+                    {h.broker}
+                    <a href={pagePath('about', locale)} class="font-semibold text-lagoon-deep underline">{h.brokerMore}</a>
+                </p>
             </div>
         </div>
-        <ul class="container-vy mt-6 space-y-3 pb-6 lg:hidden">
-            {
-                h.trust.map((item) => (
-                    <li class="flex items-center gap-3 text-sm font-semibold">
-                        <span class="flex h-6 w-6 items-center justify-center rounded-full bg-lagoon text-white">
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                                <path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-                            </svg>
-                        </span>
-                        {item}
-                    </li>
-                ))
-            }
-        </ul>
+        <div class="container-vy space-y-4 pb-6 lg:hidden">
+            <p class="rounded-2xl border border-lagoon/20 bg-white/70 px-4 py-3 text-xs leading-relaxed text-ink sm:text-sm" data-price-example-mobile>{PRICE_EXAMPLE[locale]}</p>
+            <ul class="space-y-3">
+                {
+                    h.trust.map((item) => (
+                        <li class="flex items-center gap-3 text-sm font-semibold">
+                            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-lagoon text-white">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            {item}
+                        </li>
+                    ))
+                }
+            </ul>
+        </div>
     </section>
 
     <section class="container-vy mt-8">
@@ -230,5 +240,5 @@ const popular = [
         </div>
     </section>
 
-    <CtaBanner locale={locale} />
+    <CtaBanner locale={locale} href="#compare" />
 </Layout>
