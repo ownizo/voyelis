@@ -403,7 +403,8 @@ const jsonLd = {
     const isoDay = (y: number, m: number, d: number) => `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
     const fmtDate = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString(cfg.intl, { day: 'numeric', month: 'long' });
     function bands(p: Detail) {
-        return p.ageBands.length ? p.ageBands : [{ band: 'ADULT', startAge: null, endAge: null, min: 1, max: 15 }];
+        const order = ['ADULT', 'TRAVELER', 'SENIOR', 'YOUTH', 'CHILD', 'INFANT'];
+        return (p.ageBands.length ? [...p.ageBands] : [{ band: 'ADULT', startAge: null, endAge: null, min: 1, max: 15 }]).sort((x, y) => order.indexOf(x.band) - order.indexOf(y.band));
     }
     function initBooking(p: Detail) {
         const now = new Date();
