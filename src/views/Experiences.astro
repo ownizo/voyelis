@@ -91,7 +91,9 @@ const jsonLd = {
         minutes: [number, number] | null; durationText: string | null; price: number | null; priceBefore: number | null;
         currency: string; url: string | null; flags: string[];
     };
-    type Detail = Card & { description: string; images: string[]; inclusions: string[]; exclusions: string[]; info: string[]; cancellation: string | null; meetingPoint: string | null; perPerson: boolean; languages: string[] };
+    type Detail = Card & { description: string; images: string[]; inclusions: string[]; exclusions: string[]; info: string[]; cancellation: string | null; meetingPoint: string | null; perPerson: boolean; languages: string[]; ageBands: { band: string; startAge: number | null; endAge: number | null; min: number; max: number }[]; options: { code: string; title: string }[] };
+    type OptionPrice = { optionCode: string; startTime: string | null; available: boolean; total: number | null; totalBefore: number | null; remaining: number | null };
+    type Review = { rating: number; title: string; text: string; author: string; date: string; provider: string; photos: string[]; translated: boolean };
     type Dest = { id: string; name: string; path: string };
     type Config = { locale: string; intl: string; defaultCurrency: string; compare: string; base: string; s: ExperiencesStrings };
 
@@ -372,22 +374,149 @@ const jsonLd = {
                     ${p.inclusions.length || p.exclusions.length ? `<div class="mt-8 grid gap-6 sm:grid-cols-2">${p.inclusions.length ? `<div><h3 class="!font-sans text-base font-bold">${esc(s.detail.included)}</h3>${list(p.inclusions, true)}</div>` : ''}${p.exclusions.length ? `<div><h3 class="!font-sans text-base font-bold">${esc(s.detail.excluded)}</h3>${list(p.exclusions, false)}</div>` : ''}</div>` : ''}
                     ${p.meetingPoint ? `<h3 class="mt-8 !font-sans text-base font-bold">${esc(s.detail.start)}</h3><p class="mt-2 text-sm text-ink">${esc(p.meetingPoint)}</p>` : ''}
                     ${p.info.length ? `<h3 class="mt-8 !font-sans text-base font-bold">${esc(s.detail.info)}</h3><ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-ink">${p.info.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
+                    <div data-reviews data-nosnippet></div>
                   </div>
                   <aside class="lg:sticky lg:top-28 lg:self-start">
                     <div class="rounded-3xl border border-ink/10 bg-white p-5">
                       ${price ? `<p class="text-sm text-ink-soft">${esc(s.card.from)} ${before ? `<s class="mr-1">${esc(before)}</s>` : ''}<span class="font-serif text-3xl text-ink">${esc(price)}</span> ${esc(p.perPerson ? s.detail.perPerson : s.detail.perGroup)}</p>` : `<p class="text-sm text-ink-soft">${esc(s.detail.pickDate)}</p>`}
                       <div class="mt-2">${currencySelect(s.detail.showIn)}</div>
                       ${p.cancellation ? `<p class="mt-3 text-sm text-emerald-800">${esc(p.cancellation)}</p>` : ''}
-                      ${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="sponsored noopener" class="btn-cta mt-5 w-full justify-center">${esc(s.detail.book)} ↗</a>` : ''}
-                      <p class="mt-3 text-xs leading-relaxed text-ink-soft">${esc(s.detail.bookNote)}</p>
                     </div>
+                    <div class="mt-4 rounded-3xl border border-ink/10 bg-white p-5" data-booking></div>
+                    <p class="mt-3 px-1 text-xs leading-relaxed text-ink-soft">${esc(s.detail.bookNote)}</p>
                     <div class="mt-4">${nudgeHtml(false)}</div>
                   </aside>
                 </div>
               </article>`;
+            initBooking(p);
+            loadReviews(p.code, 1, p.rating);
         } catch {
             if (my !== seq) return;
             detailEl.innerHTML = back + `<div class="mt-6">${notice(s.states.errTitle, s.states.errBody)}</div>`;
+        }
+    }
+
+
+    /* ---------- availability calendar and exact prices (Viator Full Access) ---------- */
+    type Booking = { p: Detail; dates: Set<string> | null; y: number; m: number; date: string | null; pax: Record<string, number>; result: { currency: string; items: OptionPrice[] } | null; state: 'idle' | 'loading' | 'error'; picked: string | null };
+    let bk: Booking | null = null;
+    const isoDay = (y: number, m: number, d: number) => `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    const fmtDate = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString(cfg.intl, { day: 'numeric', month: 'long' });
+    function bands(p: Detail) {
+        return p.ageBands.length ? p.ageBands : [{ band: 'ADULT', startAge: null, endAge: null, min: 1, max: 15 }];
+    }
+    function initBooking(p: Detail) {
+        const now = new Date();
+        const bs = bands(p);
+        bk = { p, dates: null, y: now.getFullYear(), m: now.getMonth(), date: null, pax: Object.fromEntries(bs.map((b, i) => [b.band, i === 0 ? Math.max(b.min || 1, Math.min(2, b.max || 2)) : 0])), result: null, state: 'idle', picked: null };
+        drawBooking();
+        const mine = bk;
+        fetch(`${API}/availability?code=${encodeURIComponent(p.code)}`)
+            .then((r) => (r.ok ? r.json() : { dates: [] }))
+            .then((d: { dates?: string[] }) => {
+                if (bk !== mine) return;
+                mine.dates = new Set(d.dates ?? []);
+                const first = [...mine.dates][0];
+                if (first) { mine.y = Number(first.slice(0, 4)); mine.m = Number(first.slice(5, 7)) - 1; }
+                drawBooking();
+            })
+            .catch(() => { if (bk === mine) { mine.dates = new Set(); drawBooking(); } });
+    }
+    let checkSeq = 0;
+    function checkPrice() {
+        if (!bk || !bk.date) return;
+        const paxKey = Object.entries(bk.pax).filter(([, n]) => n > 0).map(([b, n]) => `${b}:${n}`).join(',');
+        if (!paxKey) return;
+        const my = ++checkSeq;
+        bk.state = 'loading';
+        bk.picked = null;
+        drawBooking();
+        fetch(`${API}/availability?code=${encodeURIComponent(bk.p.code)}&date=${bk.date}&pax=${paxKey}&cur=${currency}`)
+            .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+            .then((d: { currency: string; items: OptionPrice[] }) => { if (my === checkSeq && bk) { bk.result = d; bk.state = 'idle'; drawBooking(); } })
+            .catch(() => { if (my === checkSeq && bk) { bk.state = 'error'; drawBooking(); } });
+    }
+    function drawBooking() {
+        const el = document.querySelector<HTMLElement>('[data-booking]');
+        if (!el || !bk) return;
+        const b = s.booking;
+        const start = new Date(bk.y, bk.m, 1);
+        const offset = (start.getDay() + 6) % 7;
+        const days = new Date(bk.y, bk.m + 1, 0).getDate();
+        const weekdays = Array.from({ length: 7 }, (_, i) => new Date(2024, 0, 1 + i).toLocaleDateString(cfg.intl, { weekday: 'narrow' }));
+        const monthName = start.toLocaleDateString(cfg.intl, { month: 'long', year: 'numeric' });
+        const cells = [...Array.from({ length: offset }, () => '<span></span>'), ...Array.from({ length: days }, (_, i) => {
+            const day = isoDay(bk!.y, bk!.m, i + 1);
+            const open = bk!.dates?.has(day);
+            const cls = day === bk!.date ? 'bg-ink font-bold text-paper' : open ? 'bg-mist font-semibold hover:bg-lagoon hover:text-white' : 'text-ink/25';
+            return `<button type="button" data-day="${day}" ${open ? '' : 'disabled'} class="aspect-square rounded-lg text-sm ${cls}">${i + 1}</button>`;
+        })].join('');
+        const total = Object.values(bk.pax).reduce((a, n) => a + n, 0);
+        const paxRows = bands(bk.p).map((band) => {
+            const n = bk!.pax[band.band] ?? 0;
+            const ages = band.startAge != null && band.endAge != null && band.band !== 'TRAVELER' ? ` <span class="text-ink-soft">(${band.startAge}–${band.endAge})</span>` : '';
+            return `<div class="flex items-center justify-between gap-3 text-sm"><span>${esc(b.bands[band.band as keyof typeof b.bands] ?? band.band)}${ages}</span><span class="flex items-center gap-2">
+                <button type="button" data-pax="${band.band}" data-delta="-1" ${n <= 0 || total <= 1 ? 'disabled' : ''} aria-label="−" class="flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 disabled:opacity-30">−</button>
+                <span class="w-5 text-center font-bold">${n}</span>
+                <button type="button" data-pax="${band.band}" data-delta="1" ${n >= (band.max || 15) ? 'disabled' : ''} aria-label="+" class="flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 disabled:opacity-30">+</button></span></div>`;
+        }).join('');
+        const titles = Object.fromEntries(bk.p.options.map((o) => [o.code, o.title]));
+        let prices = '';
+        if (!bk.date) prices = `<p class="text-sm text-ink-soft">${esc(b.pickDate)}</p>`;
+        else if (bk.state === 'loading') prices = `<p class="text-sm text-ink-soft">${esc(b.asking)}</p>`;
+        else if (bk.state === 'error') prices = `<p class="text-sm text-ink-soft">${esc(b.error)}</p>`;
+        else if (bk.result?.items.length) {
+            const cur = bk.result.currency;
+            prices = `<ul class="space-y-2">${bk.result.items.map((it) => {
+                const key = `${it.optionCode}|${it.startTime}`;
+                const meta = [it.startTime ? fill(b.starts, { t: it.startTime }) : b.flexible, it.available && it.remaining != null && it.remaining <= 10 ? fill(b.spotsLeft, { n: it.remaining }) : '', it.available ? '' : b.unavailable].filter(Boolean).join(' · ');
+                return `<li><button type="button" data-opt="${esc(key)}" ${it.available ? '' : 'disabled'} class="w-full rounded-2xl border p-3 text-left text-sm disabled:opacity-50 ${bk!.picked === key ? 'border-ink bg-mist' : 'border-ink/10'}">
+                    <span class="flex items-start justify-between gap-3"><span><span class="block font-bold">${esc(titles[it.optionCode] || bk!.p.title)}</span><span class="text-xs text-ink-soft">${esc(meta)}</span></span>
+                    ${it.total != null ? `<span class="shrink-0 text-right">${it.totalBefore && it.totalBefore > it.total ? `<s class="block text-xs text-ink-soft">${esc(money(it.totalBefore, cur))}</s>` : ''}<span class="font-bold">${esc(money(it.total, cur))}</span></span>` : ''}</span></button></li>`;
+            }).join('')}</ul>`;
+        } else prices = `<p class="text-sm text-ink-soft">${esc(b.none)}</p>`;
+        const chosen = bk.result?.items.find((i) => `${i.optionCode}|${i.startTime}` === bk!.picked);
+        const cta = bk.p.url
+            ? `<a href="${esc(bk.p.url)}" target="_blank" rel="sponsored noopener" class="btn-cta mt-5 w-full justify-center">${esc(chosen && chosen.total != null ? fill(b.bookFor, { x: money(chosen.total, bk.result!.currency)! }) : s.detail.book)} ↗</a>`
+            : '';
+        const hint = chosen && bk.date ? `<p class="mt-2 text-xs leading-relaxed text-ink-soft">${esc(fill(b.onViator, { date: fmtDate(bk.date), time: chosen.startTime ? fill(b.at, { t: chosen.startTime }) : '' }))}</p>` : '';
+        el.innerHTML = `<p class="text-xs font-bold uppercase tracking-[0.2em] text-lagoon-deep">${esc(b.title)}</p>
+            <div class="mt-3 flex items-center justify-between"><button type="button" data-month="-1" aria-label="${esc(b.prev)}" class="flex h-9 w-9 items-center justify-center rounded-full hover:bg-mist">‹</button><span class="text-sm font-bold capitalize">${esc(monthName)}</span><button type="button" data-month="1" aria-label="${esc(b.next)}" class="flex h-9 w-9 items-center justify-center rounded-full hover:bg-mist">›</button></div>
+            <div class="mt-2 grid grid-cols-7 gap-1 text-center text-xs">${weekdays.map((w) => `<span class="py-1 uppercase text-ink-soft">${esc(w)}</span>`).join('')}${cells}</div>
+            ${!bk.dates ? `<p class="mt-2 text-xs text-ink-soft">${esc(b.loadingDates)}</p>` : bk.dates.size === 0 ? `<p class="mt-2 text-xs text-ink-soft">${esc(b.noDates)}</p>` : ''}
+            <div class="mt-4 space-y-2 border-t border-ink/10 pt-4">${paxRows}</div>
+            <div class="mt-4 border-t border-ink/10 pt-4">${prices}</div>${cta}${hint}`;
+    }
+
+    /* ---------- traveller reviews and photos: loaded in the browser only, never in the page source ---------- */
+    let reviewList: Review[] = [];
+    let reviewRating: number | null = null;
+    async function loadReviews(code: string, start: number, rating?: number | null) {
+        if (rating !== undefined) reviewRating = rating;
+        const el = document.querySelector<HTMLElement>('[data-reviews]');
+        if (!el) return;
+        if (start === 1) { reviewList = []; el.innerHTML = '<div class="mt-10 h-40 animate-pulse rounded-3xl bg-shell"></div>'; }
+        else el.querySelector('[data-more-reviews]')?.replaceWith(Object.assign(document.createElement('p'), { className: 'mt-4 text-sm text-ink-soft', textContent: s.reviews.loading }));
+        try {
+            const r = await fetch(`${API}/reviews?code=${encodeURIComponent(code)}&start=${start}&lang=${cfg.locale}`);
+            if (!r.ok) throw new Error(String(r.status));
+            const d = (await r.json()) as { total: number; counts: Record<string, number>; reviews: Review[] };
+            reviewList = [...reviewList, ...d.reviews];
+            if (!reviewList.length) { el.innerHTML = ''; return; }
+            const totalCount = Object.values(d.counts).reduce((a, n) => a + n, 0) || d.total;
+            const avg = totalCount ? Object.entries(d.counts).reduce((a, [k, n]) => a + Number(k) * n, 0) / totalCount : 0;
+            const photos = reviewList.flatMap((x) => x.photos).slice(0, 10);
+            const stars = (n: number) => Array.from({ length: 5 }, (_, k) => `<span class="${k < n ? 'text-coral' : 'text-ink/20'}">★</span>`).join('');
+            el.innerHTML = `<section class="mt-10"><h2 class="text-2xl">${esc(s.reviews.title)}</h2>
+                <div class="mt-4 grid gap-6 sm:grid-cols-[12rem_1fr]"><div><p class="font-serif text-5xl">${reviewRating ? reviewRating.toFixed(1) : avg ? avg.toFixed(1) : '–'}</p><p class="text-sm text-ink-soft">${esc(fill(s.reviews.total, { n: nf.format(d.total) }))}</p>
+                <div class="mt-3 space-y-1">${[5, 4, 3, 2, 1].map((n) => `<div class="flex items-center gap-2 text-xs"><span class="w-3">${n}</span><span class="h-2 flex-1 overflow-hidden rounded-full bg-shell"><span class="block h-full bg-coral" style="width:${totalCount ? ((d.counts[String(n)] ?? 0) / totalCount) * 100 : 0}%"></span></span></div>`).join('')}</div></div>
+                ${photos.length ? `<div class="flex gap-2 overflow-x-auto pb-1">${photos.map((src) => `<img src="${esc(src)}" alt="" loading="lazy" class="h-28 w-36 shrink-0 rounded-xl object-cover">`).join('')}</div>` : '<div></div>'}</div>
+                <ul class="mt-6 space-y-4">${reviewList.map((x) => `<li class="rounded-3xl border border-ink/10 bg-white p-4"><div class="flex flex-wrap items-center gap-2 text-sm"><span>${stars(x.rating)}</span><span class="font-bold">${esc(x.author || s.reviews.traveller)}</span><span class="text-xs text-ink-soft">${esc(x.date ? new Date(`${x.date}T12:00:00`).toLocaleDateString(cfg.intl, { day: 'numeric', month: 'short', year: 'numeric' }) : '')} · ${x.provider === 'TRIPADVISOR' ? 'Tripadvisor' : 'Viator'}${x.translated ? ' · ' + esc(s.reviews.translated) : ''}</span></div>
+                    ${x.title ? `<p class="mt-2 font-bold">${esc(x.title)}</p>` : ''}<p class="mt-1 text-sm leading-relaxed text-ink">${esc(x.text)}</p>
+                    ${x.photos.length ? `<div class="mt-3 flex gap-2">${x.photos.slice(0, 4).map((src) => `<img src="${esc(src)}" alt="" loading="lazy" class="h-16 w-16 rounded-lg object-cover">`).join('')}</div>` : ''}</li>`).join('')}</ul>
+                ${reviewList.length < d.total ? `<button type="button" data-more-reviews="${esc(code)}" class="btn-ghost mt-4">${esc(s.reviews.more)}</button>` : ''}</section>`;
+        } catch {
+            if (start === 1) el.innerHTML = '';
         }
     }
 
@@ -405,7 +534,10 @@ const jsonLd = {
             robots.setAttribute('content', 'noindex, follow');
             renderDetail(code);
             detailEl.scrollIntoView({ block: 'start' });
-        } else if (active) renderResults(p);
+        } else {
+            bk = null;
+            if (active) renderResults(p);
+        }
     }
 
     /* ---------- delegated events ---------- */
@@ -417,6 +549,18 @@ const jsonLd = {
     });
     document.addEventListener('click', (e) => {
         const t = e.target as HTMLElement;
+        if (bk) {
+            const mo = t.closest<HTMLButtonElement>('[data-month]');
+            if (mo) { const n = bk.m + Number(mo.dataset.month); bk.y += n < 0 ? -1 : n > 11 ? 1 : 0; bk.m = (n + 12) % 12; return drawBooking(); }
+            const day = t.closest<HTMLButtonElement>('[data-day]');
+            if (day && !day.disabled) { bk.date = day.dataset.day!; return checkPrice(); }
+            const px = t.closest<HTMLButtonElement>('[data-pax]');
+            if (px && !px.disabled) { const k = px.dataset.pax!; bk.pax[k] = Math.max(0, (bk.pax[k] ?? 0) + Number(px.dataset.delta)); if (bk.date) return checkPrice(); return drawBooking(); }
+            const opt = t.closest<HTMLButtonElement>('[data-opt]');
+            if (opt && !opt.disabled) { bk.picked = opt.dataset.opt!; return drawBooking(); }
+        }
+        const more = t.closest<HTMLButtonElement>('[data-more-reviews]');
+        if (more) return void loadReviews(more.dataset.moreReviews!, reviewList.length + 1);
         const flag = t.closest<HTMLButtonElement>('[data-flag]');
         if (flag) {
             const cur = (params().get('flags') ?? '').split(',').filter(Boolean);

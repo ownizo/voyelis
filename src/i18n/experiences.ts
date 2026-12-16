@@ -31,6 +31,26 @@ export interface ExperiencesStrings {
         bookNote: string;
         showIn: string;
     };
+    booking: {
+        title: string;
+        loadingDates: string;
+        noDates: string;
+        bands: Record<'ADULT' | 'SENIOR' | 'YOUTH' | 'CHILD' | 'INFANT' | 'TRAVELER', string>;
+        pickDate: string;
+        asking: string;
+        error: string;
+        none: string;
+        starts: string;
+        flexible: string;
+        spotsLeft: string;
+        unavailable: string;
+        bookFor: string;
+        onViator: string;
+        at: string;
+        prev: string;
+        next: string;
+    };
+    reviews: { title: string; total: string; more: string; loading: string; translated: string; traveller: string };
     nudge: { kicker: string; title: string; body: string; cta: string };
     disclaimer: string;
     footer: string;
@@ -91,6 +111,40 @@ const en: ExperiencesStrings = {
         book: 'Check availability and book',
         bookNote: 'You book and pay on Viator, which issues the tickets and handles changes and refunds. Voyelis may earn a commission, at no extra cost to you.',
         showIn: 'Show prices in'
+    },
+    booking: {
+        title: "Check dates and prices",
+        loadingDates: "Loading dates…",
+        noDates: "No dates published here. Check them on Viator.",
+        bands: {
+            ADULT: "Adults",
+            SENIOR: "Seniors",
+            YOUTH: "Youth",
+            CHILD: "Children",
+            INFANT: "Infants",
+            TRAVELER: "Travellers"
+        },
+        pickDate: "Choose a date to see the exact price for your group.",
+        asking: "Checking availability…",
+        error: "Availability could not be checked for this date. Try another date or check on Viator.",
+        none: "Nothing available on this date for this group. Try another day.",
+        starts: "Starts {t}",
+        flexible: "Flexible time",
+        spotsLeft: "{n} places left",
+        unavailable: "Not available",
+        bookFor: "Book for {x} on Viator",
+        onViator: "On Viator, choose {date}{time} and the same travellers. The total includes the taxes and fees shown by Viator.",
+        at: " at {t}",
+        prev: "Previous month",
+        next: "Next month"
+    },
+    reviews: {
+        title: "What travellers say",
+        total: "{n} reviews on Viator and Tripadvisor",
+        more: "More reviews",
+        loading: "Loading…",
+        translated: "machine-translated",
+        traveller: "Traveller"
     },
     nudge: {
         kicker: 'Before you go',
@@ -176,6 +230,40 @@ const de: ExperiencesStrings = {
         bookNote: 'Sie buchen und bezahlen bei Viator, das die Tickets ausstellt und Änderungen und Erstattungen abwickelt. Voyelis erhält ggf. eine Provision, ohne Mehrkosten für Sie.',
         showIn: 'Preise anzeigen in'
     },
+    booking: {
+        title: "Termine und Preise prüfen",
+        loadingDates: "Termine werden geladen…",
+        noDates: "Hier sind keine Termine veröffentlicht. Bitte bei Viator prüfen.",
+        bands: {
+            ADULT: "Erwachsene",
+            SENIOR: "Senioren",
+            YOUTH: "Jugendliche",
+            CHILD: "Kinder",
+            INFANT: "Kleinkinder",
+            TRAVELER: "Reisende"
+        },
+        pickDate: "Wählen Sie ein Datum, um den genauen Preis für Ihre Gruppe zu sehen.",
+        asking: "Verfügbarkeit wird geprüft…",
+        error: "Die Verfügbarkeit konnte für dieses Datum nicht geprüft werden. Wählen Sie ein anderes Datum oder prüfen Sie bei Viator.",
+        none: "An diesem Tag ist für diese Gruppe nichts frei. Versuchen Sie einen anderen Tag.",
+        starts: "Beginn {t}",
+        flexible: "Flexible Zeit",
+        spotsLeft: "Noch {n} Plätze",
+        unavailable: "Nicht verfügbar",
+        bookFor: "Für {x} bei Viator buchen",
+        onViator: "Wählen Sie bei Viator den {date}{time} und dieselben Reisenden. Der Gesamtpreis enthält die von Viator angezeigten Steuern und Gebühren.",
+        at: " um {t}",
+        prev: "Vorheriger Monat",
+        next: "Nächster Monat"
+    },
+    reviews: {
+        title: "Das sagen Reisende",
+        total: "{n} Bewertungen bei Viator und Tripadvisor",
+        more: "Weitere Bewertungen",
+        loading: "Wird geladen…",
+        translated: "maschinell übersetzt",
+        traveller: "Reisende/r"
+    },
     nudge: {
         kicker: 'Vor der Reise',
         title: 'Aktivität gebucht? Prüfen Sie Ihren Reiseschutz.',
@@ -259,6 +347,40 @@ const fr: ExperiencesStrings = {
         book: 'Voir les disponibilités et réserver',
         bookNote: 'Vous réservez et payez sur Viator, qui émet les billets et gère les modifications et remboursements. Voyelis peut percevoir une commission, sans frais supplémentaires pour vous.',
         showIn: 'Afficher les prix en'
+    },
+    booking: {
+        title: "Dates et prix",
+        loadingDates: "Chargement des dates…",
+        noDates: "Aucune date publiée ici. Consultez-les sur Viator.",
+        bands: {
+            ADULT: "Adultes",
+            SENIOR: "Seniors",
+            YOUTH: "Jeunes",
+            CHILD: "Enfants",
+            INFANT: "Bébés",
+            TRAVELER: "Voyageurs"
+        },
+        pickDate: "Choisissez une date pour voir le prix exact pour votre groupe.",
+        asking: "Vérification des disponibilités…",
+        error: "Impossible de vérifier les disponibilités pour cette date. Essayez une autre date ou consultez Viator.",
+        none: "Rien de disponible à cette date pour ce groupe. Essayez un autre jour.",
+        starts: "Départ {t}",
+        flexible: "Horaire flexible",
+        spotsLeft: "Plus que {n} places",
+        unavailable: "Indisponible",
+        bookFor: "Réserver pour {x} sur Viator",
+        onViator: "Sur Viator, choisissez le {date}{time} et les mêmes voyageurs. Le total comprend les taxes et frais affichés par Viator.",
+        at: " à {t}",
+        prev: "Mois précédent",
+        next: "Mois suivant"
+    },
+    reviews: {
+        title: "L’avis des voyageurs",
+        total: "{n} avis sur Viator et Tripadvisor",
+        more: "Plus d’avis",
+        loading: "Chargement…",
+        translated: "traduction automatique",
+        traveller: "Voyageur"
     },
     nudge: {
         kicker: 'Avant de partir',
@@ -344,6 +466,40 @@ const es: ExperiencesStrings = {
         bookNote: 'Reservas y pagas en Viator, que emite las entradas y gestiona cambios y reembolsos. Voyelis puede recibir una comisión, sin coste adicional para ti.',
         showIn: 'Mostrar precios en'
     },
+    booking: {
+        title: "Fechas y precios",
+        loadingDates: "Cargando fechas…",
+        noDates: "No hay fechas publicadas aquí. Consúltalas en Viator.",
+        bands: {
+            ADULT: "Adultos",
+            SENIOR: "Mayores",
+            YOUTH: "Jóvenes",
+            CHILD: "Niños",
+            INFANT: "Bebés",
+            TRAVELER: "Viajeros"
+        },
+        pickDate: "Elige una fecha para ver el precio exacto para tu grupo.",
+        asking: "Comprobando disponibilidad…",
+        error: "No se ha podido comprobar la disponibilidad para esta fecha. Prueba otra fecha o consulta en Viator.",
+        none: "No hay nada disponible ese día para este grupo. Prueba otro día.",
+        starts: "Empieza a las {t}",
+        flexible: "Horario flexible",
+        spotsLeft: "Quedan {n} plazas",
+        unavailable: "No disponible",
+        bookFor: "Reservar por {x} en Viator",
+        onViator: "En Viator, elige el {date}{time} y los mismos viajeros. El total incluye los impuestos y tasas que muestra Viator.",
+        at: " a las {t}",
+        prev: "Mes anterior",
+        next: "Mes siguiente"
+    },
+    reviews: {
+        title: "Lo que dicen los viajeros",
+        total: "{n} opiniones en Viator y Tripadvisor",
+        more: "Más opiniones",
+        loading: "Cargando…",
+        translated: "traducción automática",
+        traveller: "Viajero"
+    },
     nudge: {
         kicker: 'Antes de viajar',
         title: '¿Has reservado una actividad? Comprueba tu seguro de viaje.',
@@ -427,6 +583,40 @@ const nl: ExperiencesStrings = {
         book: 'Beschikbaarheid bekijken en boeken',
         bookNote: 'U boekt en betaalt bij Viator, dat de tickets uitgeeft en wijzigingen en terugbetalingen afhandelt. Voyelis kan een commissie ontvangen, zonder extra kosten voor u.',
         showIn: 'Prijzen tonen in'
+    },
+    booking: {
+        title: "Data en prijzen bekijken",
+        loadingDates: "Data laden…",
+        noDates: "Hier zijn geen data gepubliceerd. Bekijk ze op Viator.",
+        bands: {
+            ADULT: "Volwassenen",
+            SENIOR: "Senioren",
+            YOUTH: "Jongeren",
+            CHILD: "Kinderen",
+            INFANT: "Baby’s",
+            TRAVELER: "Reizigers"
+        },
+        pickDate: "Kies een datum om de exacte prijs voor uw groep te zien.",
+        asking: "Beschikbaarheid controleren…",
+        error: "De beschikbaarheid voor deze datum kon niet worden gecontroleerd. Probeer een andere datum of kijk op Viator.",
+        none: "Op deze datum is niets beschikbaar voor deze groep. Probeer een andere dag.",
+        starts: "Begint om {t}",
+        flexible: "Flexibele tijd",
+        spotsLeft: "Nog {n} plaatsen",
+        unavailable: "Niet beschikbaar",
+        bookFor: "Boek voor {x} op Viator",
+        onViator: "Kies op Viator {date}{time} en dezelfde reizigers. Het totaal is inclusief de belastingen en kosten die Viator toont.",
+        at: " om {t}",
+        prev: "Vorige maand",
+        next: "Volgende maand"
+    },
+    reviews: {
+        title: "Wat reizigers zeggen",
+        total: "{n} beoordelingen op Viator en Tripadvisor",
+        more: "Meer beoordelingen",
+        loading: "Laden…",
+        translated: "machinaal vertaald",
+        traveller: "Reiziger"
     },
     nudge: {
         kicker: 'Voor vertrek',
@@ -512,6 +702,40 @@ const pl: ExperiencesStrings = {
         bookNote: 'Rezerwujesz i płacisz w Viator, który wystawia bilety i obsługuje zmiany oraz zwroty. Voyelis może otrzymać prowizję, bez dodatkowych kosztów dla Ciebie.',
         showIn: 'Pokaż ceny w'
     },
+    booking: {
+        title: "Sprawdź terminy i ceny",
+        loadingDates: "Wczytywanie terminów…",
+        noDates: "Brak opublikowanych terminów. Sprawdź je w Viator.",
+        bands: {
+            ADULT: "Dorośli",
+            SENIOR: "Seniorzy",
+            YOUTH: "Młodzież",
+            CHILD: "Dzieci",
+            INFANT: "Niemowlęta",
+            TRAVELER: "Podróżni"
+        },
+        pickDate: "Wybierz datę, aby zobaczyć dokładną cenę dla swojej grupy.",
+        asking: "Sprawdzanie dostępności…",
+        error: "Nie udało się sprawdzić dostępności na ten dzień. Wybierz inną datę lub sprawdź w Viator.",
+        none: "W tym dniu brak miejsc dla tej grupy. Wybierz inny dzień.",
+        starts: "Start {t}",
+        flexible: "Elastyczna godzina",
+        spotsLeft: "Zostało {n} miejsc",
+        unavailable: "Niedostępne",
+        bookFor: "Zarezerwuj za {x} w Viator",
+        onViator: "W Viator wybierz {date}{time} i tych samych podróżnych. Suma obejmuje podatki i opłaty pokazane przez Viator.",
+        at: " o {t}",
+        prev: "Poprzedni miesiąc",
+        next: "Następny miesiąc"
+    },
+    reviews: {
+        title: "Opinie podróżnych",
+        total: "{n} opinii w Viator i Tripadvisor",
+        more: "Więcej opinii",
+        loading: "Wczytywanie…",
+        translated: "tłumaczenie maszynowe",
+        traveller: "Podróżny"
+    },
     nudge: {
         kicker: 'Przed wyjazdem',
         title: 'Zarezerwowana atrakcja? Sprawdź ubezpieczenie turystyczne.',
@@ -596,6 +820,40 @@ const sv: ExperiencesStrings = {
         bookNote: 'Du bokar och betalar hos Viator, som utfärdar biljetterna och sköter ändringar och återbetalningar. Voyelis kan få provision, utan extra kostnad för dig.',
         showIn: 'Visa priser i'
     },
+    booking: {
+        title: "Se datum och priser",
+        loadingDates: "Laddar datum…",
+        noDates: "Inga datum publicerade här. Se dem hos Viator.",
+        bands: {
+            ADULT: "Vuxna",
+            SENIOR: "Seniorer",
+            YOUTH: "Ungdomar",
+            CHILD: "Barn",
+            INFANT: "Spädbarn",
+            TRAVELER: "Resenärer"
+        },
+        pickDate: "Välj ett datum för att se det exakta priset för din grupp.",
+        asking: "Kontrollerar tillgänglighet…",
+        error: "Tillgängligheten kunde inte kontrolleras för det här datumet. Prova ett annat datum eller se hos Viator.",
+        none: "Inget ledigt det här datumet för gruppen. Prova en annan dag.",
+        starts: "Start {t}",
+        flexible: "Flexibel tid",
+        spotsLeft: "{n} platser kvar",
+        unavailable: "Inte tillgänglig",
+        bookFor: "Boka för {x} hos Viator",
+        onViator: "Välj {date}{time} och samma resenärer hos Viator. Totalpriset inkluderar de skatter och avgifter som Viator visar.",
+        at: " kl. {t}",
+        prev: "Föregående månad",
+        next: "Nästa månad"
+    },
+    reviews: {
+        title: "Vad resenärer säger",
+        total: "{n} omdömen på Viator och Tripadvisor",
+        more: "Fler omdömen",
+        loading: "Laddar…",
+        translated: "maskinöversatt",
+        traveller: "Resenär"
+    },
     nudge: {
         kicker: 'Före resan',
         title: 'Bokat en aktivitet? Kontrollera din reseförsäkring.',
@@ -679,6 +937,40 @@ const da: ExperiencesStrings = {
         book: 'Se ledighed og book',
         bookNote: 'Du booker og betaler hos Viator, som udsteder billetterne og klarer ændringer og refusioner. Voyelis kan modtage provision, uden ekstra omkostninger for dig.',
         showIn: 'Vis priser i'
+    },
+    booking: {
+        title: "Se datoer og priser",
+        loadingDates: "Indlæser datoer…",
+        noDates: "Ingen datoer offentliggjort her. Se dem hos Viator.",
+        bands: {
+            ADULT: "Voksne",
+            SENIOR: "Seniorer",
+            YOUTH: "Unge",
+            CHILD: "Børn",
+            INFANT: "Spædbørn",
+            TRAVELER: "Rejsende"
+        },
+        pickDate: "Vælg en dato for at se den præcise pris for din gruppe.",
+        asking: "Tjekker ledighed…",
+        error: "Ledigheden kunne ikke tjekkes for denne dato. Prøv en anden dato, eller se hos Viator.",
+        none: "Intet ledigt denne dag for gruppen. Prøv en anden dag.",
+        starts: "Start {t}",
+        flexible: "Fleksibelt tidspunkt",
+        spotsLeft: "{n} pladser tilbage",
+        unavailable: "Ikke ledig",
+        bookFor: "Book for {x} hos Viator",
+        onViator: "Vælg {date}{time} og de samme rejsende hos Viator. Totalprisen inkluderer de skatter og gebyrer, som Viator viser.",
+        at: " kl. {t}",
+        prev: "Forrige måned",
+        next: "Næste måned"
+    },
+    reviews: {
+        title: "Det siger de rejsende",
+        total: "{n} anmeldelser på Viator og Tripadvisor",
+        more: "Flere anmeldelser",
+        loading: "Indlæser…",
+        translated: "maskinoversat",
+        traveller: "Rejsende"
     },
     nudge: {
         kicker: 'Før rejsen',
