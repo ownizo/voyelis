@@ -2,6 +2,7 @@
 import Logo from './Logo.astro';
 import InstallApp from './InstallApp.astro';
 import { t } from '../i18n/ui';
+import { EXPERIENCES } from '../i18n/experiences';
 import { LOCALES, LOCALE_META, pagePath, type Locale } from '../i18n/routes';
 
 interface Props {
@@ -13,6 +14,7 @@ const ui = t(locale);
 const path = Astro.url.pathname.replace(/\.html$/, '');
 const nav = [
     { href: pagePath('compare', locale), label: ui.nav.compare },
+    { href: pagePath('experiences', locale), label: EXPERIENCES[locale].nav },
     { href: pagePath('insurance', locale), label: ui.nav.insurance },
     { href: pagePath('guides', locale), label: ui.nav.guides },
     { href: pagePath('about', locale), label: ui.nav.about }

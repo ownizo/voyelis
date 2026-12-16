@@ -57,6 +57,12 @@ Die Inhalte der Website (Texte, Ratgeber, Marke, Logo und Design) gehören der O
 - Zu einem Abschluss oder Versicherungsvertrag: Wenden Sie sich an HelloSafe oder den Versicherer über die in deren Unterlagen genannten Beschwerdewege.
 - Bei Verbraucherstreitigkeiten zur Website können Sie eine Stelle zur alternativen Streitbeilegung anrufen, etwa das Lissabonner Verbraucher-Schiedszentrum ([centroarbitragemlisboa.pt](https://www.centroarbitragemlisboa.pt)) oder CNIACC ([cniacc.pt](https://www.cniacc.pt)). Wohnen Sie in einem anderen EU-Land, hilft Ihnen das Netz der Europäischen Verbraucherzentren, die zuständige Stelle zu finden.
 
-## 11. Anwendbares Recht und Änderungen
+## 11. Touren, Tickets und Aktivitäten
+
+Der Bereich „Aktivitäten“ zeigt Touren, Eintrittskarten, Tagesausflüge, Flughafentransfers und andere Erlebnisse aus dem Katalog von **Viator, Inc.**, einem Unternehmen von Tripadvisor. Wenn Sie ein Erlebnis wählen, werden Sie zur Buchung an Viator weitergeleitet. Viator verkauft und erbringt das Erlebnis zusammen mit dem örtlichen Anbieter, nimmt die Zahlung entgegen, stellt die Tickets aus und wickelt Änderungen, Stornierungen, Erstattungen und den Kundenservice nach seinen eigenen Bedingungen und seiner Datenschutzerklärung ab.
+
+Voyelis ist weder Reisebüro noch Reiseveranstalter oder Anbieter von Pauschalreisen und ist nicht Partei der Buchung. Beschreibungen, Fotos, Bewertungen und „ab“-Preise stammen von Viator und können sich ändern; maßgeblich sind Preis und Bedingungen, die Viator bei der Buchung anzeigt. Voyelis kann für Buchungen über die Website eine Provision von Viator erhalten, ohne Mehrkosten für Sie. Nicht jede Reiseversicherung deckt jede Aktivität ab: Prüfen Sie den Umfang Ihres Tarifs vor der Reise.
+
+## 12. Anwendbares Recht und Änderungen
 
 Es gilt portugiesisches Recht, unbeschadet zwingender Verbraucherschutzvorschriften Ihres Wohnsitzlandes. Wir können diese Bedingungen ändern; maßgeblich ist die auf dieser Seite veröffentlichte Fassung.

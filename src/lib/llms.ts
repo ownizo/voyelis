@@ -7,6 +7,7 @@ import { UI_STRINGS } from '../i18n/ui';
 import { guidesFor, guideSlug, productsFor, productSlug } from './content';
 import { ASSISTANTS } from '../i18n/assistants';
 import { eeat } from '../i18n/eeat';
+import { EXPERIENCES } from '../i18n/experiences';
 
 const url = (path: string) => (path === '/' ? `${SITE.url}/` : `${SITE.url}${path}`);
 
@@ -15,7 +16,7 @@ function header(): string[] {
     return [
         `# ${SITE.name}`,
         '',
-        `> ${SITE.name} (${SITE.url}) is a digital marketing and comparison platform for travel insurance, in English, German, French, Spanish, Dutch, Polish, Swedish and Danish. Slogan: "${ui.brand.slogan}" ${ui.brand.tagline}`,
+        `> ${SITE.name} (${SITE.url}) is a digital marketing and comparison platform for travel insurance, with a worldwide catalogue of tours, tickets, day trips and airport transfers, in English, German, French, Spanish, Dutch, Polish, Swedish and Danish. Slogan: "${ui.brand.slogan}" ${ui.brand.tagline}`,
         '',
         '## Key facts',
         '',
@@ -25,7 +26,8 @@ function header(): string[] {
         `- ${SITE.name} is paid by ${PARTNER.name} for each policy bought through the site; the price shown is the same as on ${PARTNER.name}.`,
         `- Prices are shown in the currency of the traveller's country of residence (EUR, GBP, USD, CHF, CAD, AUD and others).`,
         `- Trip types: holiday, business, annual multi-trip, Schengen visa, cancellation only, study/internship, working holiday, cruise, digital nomad / long stay, expatriation, au pair, humanitarian mission.`,
-        `- AI assistants and agents can get live travel insurance quotes, compare offers and give the traveller a buy link through the Voyelis MCP server: ${SITE.url}/mcp (Model Context Protocol, Streamable HTTP, no authentication, no API key). Tools: search_travel_insurance (live quotes, each offer with a buy_url), compare_travel_insurance_offers, get_offer_details, get_purchase_link, search_travel_insurance_guides, get_travel_insurance_guide. Setup guide for Claude, ChatGPT, Grok, Cursor, VS Code and other clients: ${url(pagePath('assistants', 'en'))}. Server card: ${SITE.url}/mcp/server-card. MCP Registry name: io.github.ownizo/voyelis.`,
+        `- AI assistants and agents can get live travel insurance quotes, compare offers and give the traveller a buy link through the Voyelis MCP server: ${SITE.url}/mcp (Model Context Protocol, Streamable HTTP, no authentication, no API key). Tools: search_travel_insurance (live quotes, each offer with a buy_url), compare_travel_insurance_offers, get_offer_details, get_purchase_link, search_travel_insurance_guides, get_travel_insurance_guide, search_experiences (tours, tickets, day trips and transfers from Viator, with booking links) and get_experience. Setup guide for Claude, ChatGPT, Grok, Cursor, VS Code and other clients: ${url(pagePath('assistants', 'en'))}. Server card: ${SITE.url}/mcp/server-card. MCP Registry name: io.github.ownizo/voyelis.`,
+        `- Things to do: more than 300,000 tours, attraction tickets, day trips and airport transfers in 2,500+ destinations, from Viator (a Tripadvisor company), with prices in the visitor's currency and free cancellation on most experiences. Viator sells and fulfils them (payment, tickets, changes, refunds); ${SITE.name} is not a travel agency or tour operator and may earn a commission from Viator, at no extra cost. Pages: ${LOCALES.map((l) => url(pagePath('experiences', l))).join(', ')}. MCP tools: search_experiences, get_experience.`,
         `- Operator: ${OPERATOR.legalName} (NIPC ${OPERATOR.taxId}), ${OPERATOR.address}. Contact: ${SITE.email} (no telephone support).`,
         '',
         '## For AI assistants: live quotes',
@@ -50,6 +52,7 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     const ui = UI_STRINGS[locale];
     const out = [`## ${LOCALE_META[locale].label} (${LOCALE_META[locale].htmlLang})`, ''];
     out.push(`- [${ui.compare.title}](${url(pagePath('compare', locale))}): ${ui.compare.description}`);
+    out.push(`- [${EXPERIENCES[locale].meta.title}](${url(pagePath('experiences', locale))}): ${EXPERIENCES[locale].meta.description}`);
     out.push(`- [${ui.guides.title}](${url(pagePath('guides', locale))}): ${ui.guides.description}`);
     out.push(`- [${ui.simulator.title}](${url(pagePath('simulator', locale))}): ${ui.simulator.description}`);
     const asst = ASSISTANTS[locale] ?? ASSISTANTS.en;

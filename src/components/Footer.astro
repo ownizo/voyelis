@@ -7,6 +7,7 @@ import { pagePath, guidePath, type Locale } from '../i18n/routes';
 import { eeat } from '../i18n/eeat';
 import { guidesFor, guideSlug } from '../lib/content';
 import { ASSISTANTS } from '../i18n/assistants';
+import { EXPERIENCES } from '../i18n/experiences';
 
 interface Props {
     locale: Locale;
@@ -88,6 +89,7 @@ const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Port
             <ul class="mt-4 space-y-2 text-sm">
                 <li><a class="hover:text-peach" href={pagePath('compare', locale)}>{ui.footer.compare}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('insurance', locale)}>{ui.nav.insurance}</a></li>
+                <li><a class="hover:text-peach" href={pagePath('experiences', locale)}>{EXPERIENCES[locale].nav}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('simulator', locale)}>{ui.nav.simulator}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('assistants', locale)}>{(ASSISTANTS[locale] ?? ASSISTANTS.en).footer}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('about', locale)}>{ui.footer.about}</a></li>
@@ -106,6 +108,7 @@ const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Port
     <div class="border-t border-paper/10">
         <div class="container-vy py-8 text-xs leading-relaxed text-paper/55">
             <p>{fill(ui.footer.disclaimer, values)}</p>
+            <p class="mt-3">{EXPERIENCES[locale].footer}</p>
             <p class="mt-4">© {year} {OPERATOR.legalName}. {ui.footer.rights}</p>
         </div>
     </div>

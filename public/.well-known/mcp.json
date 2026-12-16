@@ -1,8 +1,8 @@
 {
   "name": "voyelis",
   "title": "Voyelis travel insurance",
-  "description": "Compare live travel insurance from several insurers for every traveller, seniors included. Operator: Ownizo, Unipessoal Lda. (Lisbon). Privacy: https://voyelis.com/privacy. Documentation: https://voyelis.com/ai-assistants. Quotes and checkout by HelloSafe (ORIAS 21008038).",
-  "version": "1.5.0",
+  "description": "Compare live travel insurance from several insurers for every traveller, seniors included, and find tours, attraction tickets, day trips and airport transfers (Viator). Operator: Ownizo, Unipessoal Lda. (Lisbon). Privacy: https://voyelis.com/privacy. Documentation: https://voyelis.com/ai-assistants. Quotes and checkout by HelloSafe (ORIAS 21008038).",
+  "version": "1.6.0",
   "websiteUrl": "https://voyelis.com",
   "remotes": [
     {
@@ -17,7 +17,9 @@
     "get_offer_details",
     "get_purchase_link",
     "search_travel_insurance_guides",
-    "get_travel_insurance_guide"
+    "get_travel_insurance_guide",
+    "search_experiences",
+    "get_experience"
   ],
   "contact": "info@voyelis.com",
   "privacyPolicy": "https://voyelis.com/privacy",

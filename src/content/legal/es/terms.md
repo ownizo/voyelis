@@ -57,6 +57,12 @@ Los contenidos del sitio (textos, guías, marca, logotipo y diseño) pertenecen 
 - Sobre una contratación o un contrato de seguro: dirígete a HelloSafe o a la aseguradora, mediante los procedimientos de reclamación indicados en su documentación.
 - En caso de litigio de consumo relacionado con el sitio, puedes acudir a una entidad de resolución alternativa de litigios, como el Centro de Arbitraje de Conflictos de Consumo de Lisboa ([centroarbitragemlisboa.pt](https://www.centroarbitragemlisboa.pt)) o el CNIACC ([cniacc.pt](https://www.cniacc.pt)). Si resides en otro país de la UE, la red de Centros Europeos del Consumidor puede orientarte hacia la entidad competente.
 
-## 11. Ley aplicable y modificaciones
+## 11. Tours, entradas y actividades
+
+La sección «Actividades» muestra tours, entradas, excursiones, traslados al aeropuerto y otras experiencias del catálogo de **Viator, Inc.**, una empresa de Tripadvisor. Cuando eliges una experiencia, se te redirige a Viator para reservarla. Viator vende y presta la experiencia junto con el operador local, cobra el pago, emite las entradas y gestiona los cambios, cancelaciones, reembolsos y la atención al cliente según sus propias condiciones y su política de privacidad.
+
+Voyelis no es una agencia de viajes, ni un operador turístico ni organizador de viajes combinados, y no es parte de la reserva. Las descripciones, fotos, valoraciones y precios «desde» proceden de Viator y pueden cambiar; el precio y las condiciones finales son los que muestra Viator en el momento de la reserva. Voyelis puede recibir una comisión de Viator por las reservas realizadas desde el sitio, sin coste adicional para ti. No todos los seguros de viaje cubren todas las actividades: comprueba la cobertura de tu póliza antes de viajar.
+
+## 12. Ley aplicable y modificaciones
 
 Estas condiciones se rigen por la ley portuguesa, sin perjuicio de las normas imperativas de protección de los consumidores de tu país de residencia. Podemos modificar estas condiciones; la versión vigente es la publicada en esta página.

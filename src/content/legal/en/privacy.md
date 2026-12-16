@@ -56,6 +56,7 @@ See the [cookie policy](/cookies).
 
 - **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, France): receives directly, through the widget embedded on the site, the trip details you enter to calculate prices and, if you choose an offer, the data needed for the purchase (identity, contact details, payment, any health data). This data is processed exclusively by HelloSafe and the insurers under their own privacy policies. HelloSafe informs us of the sales and cancellations linked to our reference (sale identifier, insurer, amounts and status), without the traveller's personal data.
 - **Service providers** acting on our behalf (processors): website hosting and server functions (Netlify), visit statistics database (Supabase), tag management and statistics with consent (Google Tag Manager / Google Analytics, Google Ireland Ltd., only if enabled) and service emails (Resend).
+- **Viator** (Viator, Inc., a Tripadvisor company): on the "Things to do" pages, photos of the experiences are loaded from Tripadvisor's servers, which receive your IP address as for any image request. Your searches on those pages are sent to Viator by our server without any personal data. If you click through to book, Viator processes your booking, payment and contact details as an independent controller under its own privacy policy, and may use cookies to attribute the booking to Voyelis.
 - **Authorities**, where required by law.
 
 We do not sell personal data.

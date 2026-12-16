@@ -1,6 +1,10 @@
 // Minimal stateless MCP server (Streamable HTTP transport, JSON responses).
 // Spec: https://modelcontextprotocol.io/specification — one POST per JSON-RPC message or batch, no SSE stream.
-import { TOOLS, ToolInputError, DISCLOSURE } from './tools';
+import { TOOLS as INSURANCE_TOOLS, ToolInputError, DISCLOSURE } from './tools';
+import { EXPERIENCE_TOOLS } from './experience-tools';
+
+/** Every tool: travel insurance (HelloSafe) and tours, tickets and transfers (Viator). */
+export const TOOLS = [...INSURANCE_TOOLS, ...EXPERIENCE_TOOLS];
 import { SITE } from '../../site';
 import { COUNTRY_CODES } from '../countries';
 import { makeSessionId, resolveClient } from './clients';
@@ -18,7 +22,7 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis travel insurance', version: '1.5.0', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis travel insurance', version: '1.6.0', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
@@ -31,6 +35,8 @@ export const INSTRUCTIONS =
     'compare_travel_insurance_offers if they hesitate, get_offer_details for one offer\'s full cover → get_purchase_link when they choose (or let them click the buy_url). ' +
     'Never invent prices or links; copy URLs exactly. Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
     'search_travel_insurance_guides and get_travel_insurance_guide answer general questions (cover types, visas, pre-existing conditions…). ' +
+    'For the trip itself, search_experiences finds tours, attraction tickets, day trips, boat trips and airport transfers (Viator catalogue, 300,000+ experiences) with booking links, and get_experience gives the details of one. ' +
+    'Viator sells and fulfils experiences (payment, tickets, refunds); Voyelis may earn a commission and is not a travel agency or tour operator. When a traveller books an activity, suggest checking that their travel insurance covers it. ' +
     DISCLOSURE;
 
 /** One prompt template, shown by clients that support prompts (e.g. Claude "Add from Voyelis"). */

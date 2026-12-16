@@ -4,6 +4,7 @@
 import { getCollection } from 'astro:content';
 import Home from '../views/Home.astro';
 import Compare from '../views/Compare.astro';
+import Experiences from '../views/Experiences.astro';
 import Guides from '../views/Guides.astro';
 import Guide from '../views/Guide.astro';
 import About from '../views/About.astro';
@@ -30,6 +31,7 @@ export async function getStaticPaths() {
     for (const locale of LOCALES) {
         add(PAGE_PATHS.home[locale], { view: 'home', locale });
         add(PAGE_PATHS.compare[locale], { view: 'compare', locale });
+        add(PAGE_PATHS.experiences[locale], { view: 'experiences', locale });
         add(PAGE_PATHS.guides[locale], { view: 'guides', locale });
         add(PAGE_PATHS.about[locale], { view: 'about', locale });
         add(PAGE_PATHS.author[locale], { view: 'author', locale });
@@ -68,6 +70,7 @@ const props = Astro.props as any;
 
 {props.view === 'home' && <Home locale={props.locale} />}
 {props.view === 'compare' && <Compare locale={props.locale} />}
+{props.view === 'experiences' && <Experiences locale={props.locale} />}
 {props.view === 'guides' && <Guides locale={props.locale} />}
 {props.view === 'about' && <About locale={props.locale} />}
 {props.view === 'author' && <Author locale={props.locale} />}

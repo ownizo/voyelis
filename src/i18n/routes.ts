@@ -20,12 +20,14 @@ export const LOCALE_META: Record<Locale, { label: string; short: string; htmlLan
 /** Languages whose legal pages and AI-assistants page are not translated yet: they link to the English pages. */
 export const ENGLISH_FALLBACK: readonly Locale[] = ['nl', 'pl', 'sv', 'da'];
 
-export type PageKey = 'home' | 'compare' | 'guides' | 'insurance' | 'simulator' | 'assistants' | 'about' | 'author' | 'methodology' | 'privacy' | 'terms' | 'cookies' | 'notice';
+export type PageKey = 'home' | 'compare' | 'experiences' | 'guides' | 'insurance' | 'simulator' | 'assistants' | 'about' | 'author' | 'methodology' | 'privacy' | 'terms' | 'cookies' | 'notice';
 
 /** Path (without leading slash) of each page in each language. */
 export const PAGE_PATHS: Record<PageKey, Record<Locale, string>> = {
     home: { en: '', de: 'de', fr: 'fr', es: 'es', nl: 'nl', pl: 'pl', sv: 'sv', da: 'da' },
     compare: { en: 'compare', de: 'de/vergleich', fr: 'fr/comparer', es: 'es/comparar', nl: 'nl/vergelijken', pl: 'pl/porownaj', sv: 'sv/jamfor', da: 'da/sammenlign' },
+    /** Tours, tickets, day trips and airport transfers (Viator catalogue). */
+    experiences: { en: 'things-to-do', de: 'de/aktivitaeten', fr: 'fr/activites', es: 'es/actividades', nl: 'nl/activiteiten', pl: 'pl/atrakcje', sv: 'sv/aktiviteter', da: 'da/oplevelser' },
     guides: { en: 'guides', de: 'de/ratgeber', fr: 'fr/guides', es: 'es/guias', nl: 'nl/gidsen', pl: 'pl/poradniki', sv: 'sv/guider', da: 'da/guides' },
     /** Hub of the commercial pages (travel insurance by traveller profile). */
     insurance: { en: 'travel-insurance', de: 'de/reiseversicherung', fr: 'fr/assurance-voyage', es: 'es/seguro-de-viaje', nl: 'nl/reisverzekering', pl: 'pl/ubezpieczenie-turystyczne', sv: 'sv/reseforsakring', da: 'da/rejseforsikring' },

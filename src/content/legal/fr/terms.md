@@ -57,6 +57,12 @@ Les contenus du site (textes, guides, marque, logo et design) appartiennent à O
 - Concernant une souscription ou un contrat d’assurance : adressez-vous à HelloSafe ou à l’assureur, selon les procédures de réclamation figurant dans leurs documents.
 - En cas de litige de consommation lié au site, vous pouvez recourir à un organisme de règlement extrajudiciaire, comme le Centre d’arbitrage des litiges de consommation de Lisbonne ([centroarbitragemlisboa.pt](https://www.centroarbitragemlisboa.pt)) ou le CNIACC ([cniacc.pt](https://www.cniacc.pt)). Si vous résidez dans un autre pays de l’UE, le réseau des Centres européens des consommateurs peut vous orienter vers l’organisme compétent.
 
-## 11. Droit applicable et modifications
+## 11. Visites, billets et activités
+
+La rubrique « Activités » présente des visites, billets d’entrée, excursions, transferts aéroport et autres expériences issus du catalogue de **Viator, Inc.**, une société de Tripadvisor. Lorsque vous choisissez une activité, vous êtes redirigé vers Viator pour la réserver. Viator vend et fournit l’activité avec le prestataire local, encaisse le paiement, émet les billets et gère les modifications, annulations, remboursements et le service client selon ses propres conditions et sa politique de confidentialité.
+
+Voyelis n’est ni une agence de voyages, ni un organisateur de voyages ou de forfaits touristiques, et n’est pas partie à la réservation. Les descriptions, photos, notes et prix « à partir de » proviennent de Viator et peuvent changer ; le prix et les conditions définitifs sont ceux affichés par Viator au moment de la réservation. Voyelis peut percevoir une commission de Viator pour les réservations effectuées depuis le site, sans frais supplémentaires pour vous. Toutes les assurances voyage ne couvrent pas toutes les activités : vérifiez les garanties de votre contrat avant de partir.
+
+## 12. Droit applicable et modifications
 
 Les présentes conditions sont régies par le droit portugais, sans préjudice des règles impératives de protection des consommateurs de votre pays de résidence. Nous pouvons modifier ces conditions ; la version en vigueur est celle publiée sur cette page.

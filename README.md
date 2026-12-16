@@ -27,7 +27,8 @@ npm run build
 | `src/i18n/ui.ts` | All interface text, per language (slogan, home page, form, footer, cookie banner) |
 | `src/i18n/senior.ts` | Senior positioning: home hero, metas, FAQs, CTAs and menu entry, applied on top of `ui.ts` by `t()` |
 | `src/data/senior-notes.ts` | “Travelling over 65” section shown on every guide and commercial page (`SeniorNote.astro`), by translationKey or category |
-| `src/views/` | Page templates (home, compare, guides, guide, about, legal) |
+| `src/views/` | Page templates (home, compare, experiences, guides, guide, about, legal) |
+| `src/views/Experiences.astro`, `src/lib/viator.ts`, `src/pages/api/experiences/` | Tours, tickets, day trips and transfers from the Viator Partner API (affiliate). Env: `VIATOR_API_KEY`; strings in `src/i18n/experiences.ts` |
 | `src/content/guides/<lang>/` | Guides (Markdown). `translationKey` links translations for hreflang |
 | `src/content/legal/<lang>/` | Privacy policy, terms, cookie policy, legal notice |
 | `src/components/QuoteForm.astro` | HelloSafe comparison widget (ref, language, residence, trip type, events) |
@@ -58,6 +59,8 @@ Step-by-step guide in EN/DE/FR/ES: [voyelis.com/ai-assistants](https://voyelis.c
 | `search_travel_insurance` | Real-time quotes (HelloSafe Atlas `/api/v1/travel/quotes`); every offer has `key_cover` (readable main cover) and a tracked `buy_url` (`https://voyelis.com/go/<key>/<offer_id>`) |
 | `compare_travel_insurance_offers` | 2-5 offers side by side (price, medical, repatriation, cancellation, baggage, liability, excesses) with buy links |
 | `get_offer_details` | Full cover of one offer from the cached quote session (Netlify Blobs, trip data only) |
+| `search_experiences` | Tours, attraction tickets, day trips, boat trips and airport transfers in a destination (Viator Partner API, affiliate), with ratings, from-prices in the chosen currency and Viator booking links |
+| `get_experience` | Details of one experience (description, inclusions, meeting point, cancellation, price, booking link) |
 | `get_purchase_link` | Tracked purchase link (`/api/v1/travel/links`, `clickRef` = `mcp:<assistant>:<random>`) behind a short `voyelis.com/go/…` URL |
 | `search_travel_insurance_guides` / `get_travel_insurance_guide` | Voyelis guides and insurance pages (8 languages) |
 

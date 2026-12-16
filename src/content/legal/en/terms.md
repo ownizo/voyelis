@@ -2,7 +2,7 @@
 lang: en
 key: terms
 title: Terms and conditions
-description: Terms of use of Voyelis, a digital marketing and comparison platform for travel insurance. Policies are sold by HelloSafe.
+description: Terms of use of Voyelis, a digital marketing and comparison platform for travel insurance. Policies are sold by HelloSafe; tours and activities by Viator.
 ---
 
 ## 1. Who we are
@@ -57,6 +57,12 @@ The content of the site (texts, guides, brand, logo and design) belongs to Owniz
 - About a purchase or an insurance contract: contact HelloSafe or the insurer, using the complaint procedures set out in their documents.
 - For consumer disputes about the site, you may use an alternative dispute resolution body, such as the Lisbon Consumer Arbitration Centre ([centroarbitragemlisboa.pt](https://www.centroarbitragemlisboa.pt)) or CNIACC ([cniacc.pt](https://www.cniacc.pt)). If you live in another EU country, the European Consumer Centres network can help you find the competent body.
 
-## 11. Governing law and changes
+## 11. Tours, tickets and activities
+
+The "Things to do" section shows tours, attraction tickets, day trips, airport transfers and other experiences from the catalogue of **Viator, Inc.**, a Tripadvisor company. When you choose an experience, you are sent to Viator to book it. Viator sells and provides the experience together with the local operator, takes the payment, issues the tickets and handles changes, cancellations, refunds and customer service under its own terms and privacy policy.
+
+Voyelis is not a travel agency, tour operator or organiser of package travel, and is not a party to the booking. Descriptions, photos, ratings and "from" prices come from Viator and may change; the final price and conditions are those shown by Viator at the time of booking. Voyelis may be paid a commission by Viator for bookings made through the site, at no extra cost to you. Activities may not be covered by every travel insurance policy: check the cover of your policy before you travel.
+
+## 12. Governing law and changes
 
 These terms are governed by Portuguese law, without prejudice to the mandatory consumer protection rules of the country where you live. We may change these terms; the version in force is the one published on this page.
