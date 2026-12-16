@@ -18,7 +18,8 @@ export const GET: APIRoute = async ({ url }) => {
             headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' }
         });
     if (!token || url.searchParams.get('t') !== token) return out({ error: 'forbidden' }, 403);
-    const key = env('VIATOR_SANDBOX_API_KEY');
+    const rawKey = env('VIATOR_SANDBOX_API_KEY');
+    const key = rawKey?.trim().replace(/^['"]|['"]$/g, '');
     if (!key) return out({ error: 'VIATOR_SANDBOX_API_KEY not available to functions' }, 503);
 
     const results: Result[] = [];
@@ -156,5 +157,6 @@ export const GET: APIRoute = async ({ url }) => {
     );
 
     const passed = results.filter((r) => r.ok).length;
-    return out({ environment: 'sandbox', ranAt: new Date().toISOString(), product: code, passed, total: results.length, results });
+    const keyShape = { length: rawKey?.length, trimmedLength: key?.length, looksLikeUuid: /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(key ?? ''), sameAsProductionKey: key === env('VIATOR_API_KEY')?.trim() };
+    return out({ environment: 'sandbox', keyShape, ranAt: new Date().toISOString(), product: code, passed, total: results.length, results });
 };
