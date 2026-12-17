@@ -1,3 +1,12 @@
+# Sitemap discovery and existing links: the canonical index remains unchanged.
+/sitemap.xml          /sitemap-index.xml 301
+/sitemap-0.xml        /sitemap-index.xml 301
+# Legacy social-card paths for locales without a dedicated asset.
+/brand/og-nl.png      /brand/og-en.png    301
+/brand/og-pl.png      /brand/og-en.png    301
+/brand/og-sv.png      /brand/og-en.png    301
+/brand/og-da.png      /brand/og-en.png    301
+
 # Vulnerability scanners probe WordPress/PHP paths that do not exist on this site (Astro, no PHP).
 # Answer them with the static 404 page so they never reach the SSR function (cheaper, no error logs).
 /wp-login.php        /404.html  404!

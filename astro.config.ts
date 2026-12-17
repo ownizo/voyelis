@@ -6,6 +6,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { LOCALES, LOCALE_META, PAGE_PATHS, guidePath, productPath, type Locale } from './src/i18n/routes';
 import { GROWTH_LOCALES, GROWTH, TOOL_KEYS, toolPath } from './src/i18n/travel-growth';
 import { remarkKeyLinks, rehypeContextualCta } from './src/lib/markdown';
+import { sitemapGroup } from './src/lib/sitemap-group';
 
 const SITE = 'https://voyelis.com';
 
@@ -46,14 +47,15 @@ for (const g of guides) {
     alternates.set(abs(g.path), links);
 }
 const guideDate = new Map(guides.map((g) => [abs(g.path), g.date]));
-// Hubs (home, compare, guides, insurance) change whenever a guide in their language changes: they take the most
-// recent guide date of that language. Other static pages get no <lastmod> (a build timestamp would claim a change
-// on every deploy, and Google stops trusting lastmod that is always "now").
-const latestByLang = new Map<string, string>();
-for (const g of guides) if (g.date && g.date > (latestByLang.get(g.lang) ?? '')) latestByLang.set(g.lang, g.date);
-const HUBS = new Map<string, string>(
-    (['home', 'compare', 'guides', 'insurance'] as const).flatMap((k) => LOCALES.map((l) => [abs('/' + PAGE_PATHS[k][l]), l] as [string, string]))
-);
+// Static pages have no reliable per-page revision date. Do not infer their lastmod from unrelated guides.
+const sitemapLocales = LOCALES.map(locale => ({ locale, guides: PAGE_PATHS.guides[locale], insurance: PAGE_PATHS.insurance[locale] }));
+const sitemapChunks = Object.fromEntries(LOCALES.flatMap(locale =>
+    ['pages', 'guides', 'products'].map(type => {
+        const name = `${locale}-${type}`;
+        return [name, <T extends { url: string }>(item: T) =>
+            sitemapGroup(item.url, sitemapLocales) === name ? item : undefined];
+    })
+));
 const HOMES = new Set(LOCALES.map((l) => abs('/' + PAGE_PATHS.home[l])));
 const COMPARE = new Set(LOCALES.map((l) => abs('/' + PAGE_PATHS.compare[l])));
 const LEGAL = new Set((['privacy', 'terms', 'cookies', 'notice'] as const).flatMap((k) => LOCALES.map((l) => abs('/' + PAGE_PATHS[k][l]))));
@@ -76,10 +78,11 @@ export default defineConfig({
     integrations: [
         sitemap({
             filter: (page) => !page.includes('/404'),
+            chunks: sitemapChunks,
             serialize(item) {
                 const url = item.url.replace(/\/$/, '') || item.url;
                 const key = url === SITE ? `${SITE}/` : url;
-                const date = guideDate.get(key) ?? (HUBS.has(key) ? latestByLang.get(HUBS.get(key)!) : undefined);
+                const date = guideDate.get(key);
                 const isGuide = guideDate.has(key);
                 const links = alternates.get(key);
                 return {
@@ -88,9 +91,9 @@ export default defineConfig({
                     ...(date ? { lastmod: new Date(date).toISOString() } : { lastmod: undefined }),
                     changefreq: isGuide ? 'monthly' : LEGAL.has(key) ? 'yearly' : 'weekly',
                     priority: HOMES.has(key) ? 1.0 : COMPARE.has(key) ? 0.9 : isGuide ? 0.8 : LEGAL.has(key) ? 0.2 : 0.6,
-                    // hreflang: each URL lists its versions in the other languages, plus x-default (English)
+                    // Match the HTML layout: x-default only when an English version exists.
                     ...(links && links.length > 1
-                        ? { links: [...links, { lang: 'x-default', url: links.find((l) => l.lang === 'en')?.url ?? links[0].url }] }
+                        ? { links: [...links, ...links.filter(l => l.lang === 'en').map(l => ({ lang: 'x-default', url: l.url }))] }
                         : {})
                 };
             }
