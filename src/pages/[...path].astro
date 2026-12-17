@@ -7,6 +7,9 @@ import Compare from '../views/Compare.astro';
 import Experiences from '../views/Experiences.astro';
 import Guides from '../views/Guides.astro';
 import Guide from '../views/Guide.astro';
+import TravelHub from '../views/TravelHub.astro';
+import TravelTool from '../views/TravelTool.astro';
+import { GROWTH_LOCALES, GROWTH, TOOL_KEYS, toolPath } from '../i18n/travel-growth';
 import About from '../views/About.astro';
 import Legal from '../views/Legal.astro';
 import Insurance from '../views/Insurance.astro';
@@ -39,6 +42,12 @@ export async function getStaticPaths() {
         add(PAGE_PATHS.insurance[locale], { view: 'insurance', locale });
         add(PAGE_PATHS.simulator[locale], { view: 'simulator', locale });
         add(PAGE_PATHS.assistants[locale], { view: 'assistants', locale });
+    }
+
+    for (const locale of GROWTH_LOCALES) {
+        add(GROWTH[locale].hub.slice(1), { view: 'travel-hub', locale });
+        add(GROWTH[locale].tools.slice(1), { view: 'travel-tools', locale });
+        for (const key of TOOL_KEYS) add(toolPath(locale,key).slice(1), { view: 'travel-tool', locale, key });
     }
 
     for (const doc of await getCollection('legal')) {
@@ -81,3 +90,7 @@ const props = Astro.props as any;
 {props.view === 'simulator' && <Simulator locale={props.locale} />}
 {props.view === 'assistants' && <Assistants locale={props.locale} />}
 {props.view === 'product' && <Product post={props.post} alternates={props.alternates} />}
+
+{props.view === 'travel-hub' && <TravelHub locale={props.locale} />}
+{props.view === 'travel-tools' && <TravelHub locale={props.locale} toolsOnly />}
+{props.view === 'travel-tool' && <TravelTool locale={props.locale} tool={props.key} />}

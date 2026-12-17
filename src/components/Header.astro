@@ -1,5 +1,6 @@
 ---
 import Logo from './Logo.astro';
+import { GROWTH, isGrowthLocale } from '../i18n/travel-growth';
 import InstallApp from './InstallApp.astro';
 import { t } from '../i18n/ui';
 import { EXPERIENCES } from '../i18n/experiences';
@@ -17,6 +18,7 @@ const nav = [
     { href: pagePath('experiences', locale), label: EXPERIENCES[locale].nav },
     { href: pagePath('insurance', locale), label: ui.nav.insurance },
     { href: pagePath('guides', locale), label: ui.nav.guides },
+    ...(isGrowthLocale(locale) ? [{ href: GROWTH[locale].hub, label: locale === 'fr' ? 'Voyages' : 'Viajes' }] : []),
     { href: pagePath('about', locale), label: ui.nav.about }
 ];
 // Language switcher: same page in the other language, or that language's home page.
@@ -27,7 +29,7 @@ const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l
     <div class="container-vy flex h-[76px] items-center justify-between gap-6">
         <a href={pagePath('home', locale)} class="no-underline" aria-label="Voyelis"><Logo /></a>
 
-        <nav class="hidden items-center gap-7 lg:flex" aria-label="Main">
+        <nav class="hidden items-center gap-4 xl:gap-7 lg:flex" aria-label="Main">
             {
                 nav.map((item) => (
                     <a href={item.href} class:list={['text-sm font-semibold transition hover:text-lagoon-deep', path.startsWith(item.href) ? 'text-lagoon-deep' : 'text-ink']}>

@@ -6,7 +6,7 @@ title: "Seguro de viaje para mayores de 65 y de 70 años: qué revisar"
 seoTitle: "Seguro de viaje para mayores de 65 y 70: comparar"
 description: "Seguro de viaje para mayores de 65 y 70 años: pólizas hasta 99 años, enfermedades previas, cancelación y repatriación. Mira qué seguros aceptan tu edad y compara."
 pubDate: 2026-11-29
-updatedDate: 2026-12-11
+updatedDate: 2026-12-17
 order: 2
 ctaLabel: Ver seguros que aceptan mi edad
 compare:
@@ -114,3 +114,7 @@ Después de los 80, la elección se reduce rápido: lee nuestra guía del [segur
 ## Cómo comparar
 
 Indica la edad exacta de cada viajero en el formulario: verás las ofertas disponibles para esa edad. Lee el IPID y las condiciones, sobre todo el cuestionario médico. Voyelis no vende seguros: las pólizas las vende HelloSafe.
+
+## Prepara tu próximo viaje después de los 50
+
+[Rutas y destinos](/es/viajes), [buscar ofertas según tu edad](/es/herramientas-viaje/seguro-de-viaje-por-edad), [cruceros después de los 75](key:senior-cruise-75), [enfermedades crónicas](key:senior-chronic) y [seguros sin límite de edad: qué significa](key:senior-no-age-limit).

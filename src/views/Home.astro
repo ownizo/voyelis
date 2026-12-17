@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { GROWTH, isGrowthLocale, toolPath } from '../i18n/travel-growth';
 import QuoteForm from '../components/QuoteForm.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
@@ -124,6 +125,17 @@ const popular = [
         </div>
     </section>
 
+    {isGrowthLocale(locale) && <section class="container-vy mt-8 mb-10">
+        <div class="rounded-3xl border border-lagoon/20 bg-mist p-6 sm:p-8">
+            <h2 class="text-2xl">{GROWTH[locale].hubTitle}</h2>
+            <p class="mt-2 max-w-3xl text-ink-soft">{GROWTH[locale].hubDescription}</p>
+            <div class="mt-4 flex flex-wrap gap-3">
+                <a class="btn-cta" href={GROWTH[locale].hub}>{locale === 'fr' ? 'Itinéraires et destinations' : 'Rutas y destinos'}</a>
+                <a class="btn-ghost" href={toolPath(locale,'age')}>{GROWTH[locale].entries.age.title}</a>
+                <a class="btn-ghost" href={GROWTH[locale].tools}>{locale === 'fr' ? 'Tous les outils' : 'Todas las herramientas'}</a>
+            </div>
+        </div>
+    </section>}
     <section class="container-vy mt-8">
         <span class="eyebrow">{h.stepsEyebrow}</span>
         <h2 class="mt-5 max-w-2xl">{h.stepsTitle} <span class="accent">{h.stepsAccent}</span></h2>

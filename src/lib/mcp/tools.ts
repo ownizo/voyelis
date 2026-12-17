@@ -524,7 +524,7 @@ const guidesTool: Tool = {
     title: 'Search Voyelis travel insurance guides',
     description:
         'Use for general travel insurance questions that are not a price quote: "is there an age limit for travel insurance?", "travel insurance over 80", "annual cover over 70", "do I need travel insurance for the USA?", "what does cancel for any reason cover?", "is my credit card insurance enough?", "travel insurance with pre-existing conditions / for seniors / when pregnant", Schengen visa insurance rules, ESTA, ski or cruise cover, buying after departure, claims. ' +
-        'Searches the Voyelis guides (English, German, French, Spanish, Dutch, Polish, Swedish, Danish) and returns titles, summaries, slugs and URLs; read one with get_travel_insurance_guide. ' +
+        'Searches the Voyelis guides (English, German, French, Spanish, Dutch, Polish, Swedish, Danish), including French and Spanish trip-planning itineraries, senior travel, country-specific advice and bank-card comparisons; returns titles, summaries, slugs and URLs; read one with get_travel_insurance_guide. ' +
         'When the traveller has a concrete trip, follow up with search_travel_insurance to show live prices and buy links.',
     inputSchema: {
         type: 'object',
@@ -538,8 +538,8 @@ const guidesTool: Tool = {
     annotations: { title: 'Search Voyelis travel insurance guides', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     async run(a) {
         const locale = siteLocale(a.language);
-        const terms = String(a.query ?? '')
-            .toLowerCase()
+        const normalize = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+        const terms = normalize(String(a.query ?? ''))
             .split(/[^\p{L}\p{N}]+/u)
             .filter((t) => t.length > 1);
         // Senior wording in any language also matches the senior pages (senior, over 80, annual over 65, pre-existing).
@@ -552,8 +552,8 @@ const guidesTool: Tool = {
         ];
         const scored = items
             .map((it) => {
-                const hay = `${it.title} ${it.description} ${it.key} ${it.slug}`.toLowerCase();
-                return { it, score: terms.length ? terms.reduce((n, t) => n + (hay.includes(t) ? (it.title.toLowerCase().includes(t) ? 3 : 1) : 0), 0) : 1 };
+                const hay = normalize(`${it.title} ${it.description} ${it.key} ${it.slug}`);
+                return { it, score: terms.length ? terms.reduce((n, t) => n + (hay.includes(t) ? (normalize(it.title).includes(t) ? 3 : 1) : 0), 0) : 1 };
             })
             .filter((x) => x.score > 0)
             .sort((x, y) => y.score - x.score)
@@ -589,7 +589,8 @@ const guideTool: Tool = {
         if (!entry) throw new ToolInputError(`No guide "${slug}" in language "${locale}". Use search_travel_insurance_guides to find slugs.`, 'not_found');
         const url = SITE.url + (g ? guidePath(locale, slug) : productPath(locale, slug));
         const faqs = entry.data.faqs ?? [];
-        const body = [`# ${entry.data.title}`, '', `Source: ${url}`, '', entry.data.description, '', await absoluteLinks(entry.body ?? '', locale), ...(faqs.length ? ['', '## FAQ', '', ...faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : [])].join('\n');
+        const sources = entry.data.sources ?? [];
+        const body = [`# ${entry.data.title}`, '', `Source: ${url}`, '', entry.data.description, '', await absoluteLinks(entry.body ?? '', locale), ...(faqs.length ? ['', '## FAQ', '', ...faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : []), ...(sources.length ? ['', '## Sources', ...sources.map(s => `- ${s.title}: ${s.url}`)] : [])].join('\n');
         return { text: body, structured: { title: entry.data.title, url, language: locale, updated: (entry.data.updatedDate ?? entry.data.pubDate)?.toISOString?.().slice(0, 10) } };
     }
 };
