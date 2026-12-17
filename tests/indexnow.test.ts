@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, writeFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { buildSnapshot, changedUrls, sitemapEntries, submitUrls, onPostBuild, onSuccess } from '../netlify/plugins/indexnow/index.js';
+import { buildSnapshot, changedUrls, sitemapEntries, submitUrls, onPostBuild, onSuccess } from '../netlify/plugins/indexnow/core.js';
 
 const site = 'https://voyelis.com';
 const url = (path) => `${site}${path}`;
@@ -72,4 +72,11 @@ test('local builds and deploy previews do not run the integration', async () => 
         if (old === undefined) delete process.env.CONTEXT;
         else process.env.CONTEXT = old;
     }
+});
+
+test('Netlify entry exports only recognized lifecycle hooks', async () => {
+    const entry = await import('../netlify/plugins/indexnow/index.js');
+    assert.deepEqual(Object.keys(entry).sort(), ['onPostBuild', 'onSuccess']);
+    assert.equal(typeof entry.onPostBuild, 'function');
+    assert.equal(typeof entry.onSuccess, 'function');
 });
