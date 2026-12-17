@@ -2,7 +2,7 @@
 lang: fr
 translationKey: card-visa-premier
 title: "Assurance voyage Visa Premier : garanties et limites"
-description: "Verifiez les garanties voyage de votre carte Visa Premier émise en France : paiement, bénéficiaires, limites et assurance complémentaire."
+description: "Vérifiez les garanties voyage de votre carte Visa Premier émise en France : paiement, bénéficiaires, limites et assurance complémentaire."
 category: essentials
 pubDate: 2026-12-17
 readingTime: 3

@@ -1,5 +1,6 @@
 // Content of /llms.txt and /llms-full.txt (llmstxt.org): a plain-text map of the site for AI assistants and AI search engines.
 import { getCollection } from 'astro:content';
+import { GROWTH, TOOL_KEYS, isGrowthLocale, toolPath } from '../i18n/travel-growth';
 import { SITE, OPERATOR, PARTNER } from '../site';
 import { LOCALES, LOCALE_META, pagePath, guidePath, productPath, type Locale } from '../i18n/routes';
 import { resolveHref } from './links';
@@ -54,6 +55,12 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     out.push(`- [${ui.compare.title}](${url(pagePath('compare', locale))}): ${ui.compare.description}`);
     out.push(`- [${EXPERIENCES[locale].meta.title}](${url(pagePath('experiences', locale))}): ${EXPERIENCES[locale].meta.description}`);
     out.push(`- [${ui.guides.title}](${url(pagePath('guides', locale))}): ${ui.guides.description}`);
+    if (isGrowthLocale(locale)) {
+        const growth = GROWTH[locale];
+        out.push(`- [${growth.hubTitle}](${url(growth.hub)}): ${growth.hubDescription}`);
+        out.push(`- [${growth.toolsTitle}](${url(growth.tools)})`);
+        for (const key of TOOL_KEYS) out.push(`- [${growth.entries[key].title}](${url(toolPath(locale,key))}): ${growth.entries[key].description}`);
+    }
     out.push(`- [${ui.simulator.title}](${url(pagePath('simulator', locale))}): ${ui.simulator.description}`);
     const asst = ASSISTANTS[locale] ?? ASSISTANTS.en;
     out.push(`- [${asst.seoTitle}](${url(pagePath('assistants', locale))}): ${asst.description}`);

@@ -5,6 +5,7 @@ title: "Assurance voyage au départ de la France : destinations préférées et 
 seoTitle: "Assurance voyage 2027 : vacances scolaires et destinations"
 description: "Espagne, Italie, Portugal et Maroc en tête des voyages des Français. Les vacances scolaires 2027 par zone, les ponts et les événements qui font partir, et quoi assurer."
 category: markets
+updatedDate: 2026-12-17
 pubDate: 2026-12-05
 readingTime: 7
 order: 6
@@ -93,3 +94,7 @@ La Toussaint (lundi 1er novembre 2027) et le 11 novembre (un jeudi) ouvrent de c
 ## En résumé
 
 Partez selon votre zone, assurez chaque voyage le jour de la réservation et adaptez le plafond médical à la destination. Comparez ci-dessous : prix, garanties et documents arrivent en temps réel des assureurs.
+
+## Aller plus loin selon votre destination
+
+Comparez les guides [Maroc](key:morocco), [Tunisie](key:tunisia), [Royaume-Uni](key:united-kingdom), [Égypte](key:egypt) et [Grèce](key:greece). Préparez aussi votre séjour avec les [itinéraires après 50 ans](/fr/voyages) et le [calendrier des vacances 2027](/fr/outils-voyage/calendrier-vacances-ponts-2027).

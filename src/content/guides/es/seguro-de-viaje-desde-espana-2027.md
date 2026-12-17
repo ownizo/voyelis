@@ -5,6 +5,7 @@ title: "Seguro de viaje desde España: destinos y calendario de vacaciones 2027"
 seoTitle: "Seguro de viaje desde España en 2027: guía de vacaciones"
 description: "Organiza tus vacaciones desde España: destinos europeos y de largo recorrido, Semana Santa, verano y puentes. Compara la protección según tu viaje."
 category: markets
+updatedDate: 2026-12-17
 pubDate: 2026-12-17
 readingTime: 5
 order: 6
@@ -55,3 +56,7 @@ Si tienes libertad para elegir fechas, compara viajar fuera de vacaciones escola
 ## Antes de pagar
 
 Guarda presupuestos y contratos del viaje. Separa el precio reembolsable del que perderías si no pudieras salir. Compara con el importe real, tus fechas y la edad de cada viajero. Las pólizas del comparador son comercializadas por HelloSafe; no son una muestra de todo el mercado.
+
+## Más destinos y preparativos
+
+Consulta [Reino Unido](key:united-kingdom), [Marruecos](key:morocco), [Argentina](key:argentina), [Cuba](key:cuba), [Grecia](key:greece) y [Semana Santa 2027](key:holy-week-insurance). Organiza la estancia con las [rutas después de los 50](/es/viajes) y el [calendario de puentes](/es/herramientas-viaje/calendario-vacaciones-puentes-2027).

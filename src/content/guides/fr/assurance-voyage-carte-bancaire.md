@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
-updatedDate: 2026-12-10
+updatedDate: 2026-12-17
 ctaLabel: "Comparer une assurance voyage dédiée"
 related: [annual, cost, what-it-covers, medical-cover, two-policies]
 sources:
@@ -83,3 +83,7 @@ Si la couverture médicale de votre carte est solide, une **assurance annulation
 ## À lire aussi
 
 Comparez avec un [contrat annuel](key:annual), vérifiez [le plafond de frais médicaux nécessaire](key:medical-cover) et si l’on peut [cumuler deux assurances](key:two-policies).
+
+## Vérifier sa carte séparément
+
+Consultez nos fiches [Visa Premier](key:card-visa-premier), [Gold Mastercard](key:card-gold-mastercard), [Visa Infinite](key:card-visa-infinite), [World Elite](key:card-mastercard-world-elite), [Amex Gold](key:card-american-express-gold) et [Amex Platinum](key:card-american-express-platinum). [Comparez les valeurs de vos notices](/fr/outils-voyage/comparateur-cartes-bancaires) ; l’émetteur fait foi.

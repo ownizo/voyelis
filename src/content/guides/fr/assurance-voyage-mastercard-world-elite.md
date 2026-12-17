@@ -2,7 +2,7 @@
 lang: fr
 translationKey: card-mastercard-world-elite
 title: "Assurance voyage Mastercard World Elite : garanties et limites"
-description: "Verifiez les garanties voyage de votre carte Mastercard World Elite émise en France : paiement, bénéficiaires, limites et assurance complémentaire."
+description: "Vérifiez les garanties voyage de votre carte Mastercard World Elite émise en France : paiement, bénéficiaires, limites et assurance complémentaire."
 category: essentials
 pubDate: 2026-12-17
 readingTime: 3

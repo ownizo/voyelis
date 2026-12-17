@@ -63,6 +63,8 @@ const guides = defineCollection({
         updatedDate: z.coerce.date().optional(),
         readingTime: z.number().int(),
         featured: z.boolean().default(false),
+        /** Editorial trip-planning guide, shown in the French/Spanish travel hub. */
+        planning: z.boolean().default(false),
         order: z.number().int().default(100),
         /** Label of the contextual CTA, e.g. "Compare travel insurance for Japan". */
         ctaLabel: z.string().optional(),

@@ -34,7 +34,7 @@ export const INSTRUCTIONS =
     'Flow: ask for anything missing among residence country, destinations, dates and travellers\' ages → search_travel_insurance → show the user the top offers with price, main cover and buy_url as clickable links → ' +
     'compare_travel_insurance_offers if they hesitate, get_offer_details for one offer\'s full cover → get_purchase_link when they choose (or let them click the buy_url). ' +
     'Never invent prices or links; copy URLs exactly. Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
-    'search_travel_insurance_guides and get_travel_insurance_guide answer general questions (cover types, visas, pre-existing conditions…). ' +
+    'search_travel_insurance_guides and get_travel_insurance_guide answer general questions (cover types, visas, pre-existing conditions, French and Spanish bank cards, local destinations and senior itineraries). ' +
     'For the trip itself, search_experiences finds tours, attraction tickets, day trips, boat trips and airport transfers (Viator catalogue, 300,000+ experiences) with booking links, and get_experience gives the details of one. ' +
     'Viator sells and fulfils experiences (payment, tickets, refunds); Voyelis may earn a commission and is not a travel agency or tour operator. When a traveller books an activity, suggest checking that their travel insurance covers it. ' +
     DISCLOSURE;

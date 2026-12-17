@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 6
 featured: false
 order: 7
-updatedDate: 2026-12-10
+updatedDate: 2026-12-17
 ctaLabel: "Comparar un seguro de viaje específico"
 related: [annual, cost, what-it-covers, medical-cover, two-policies]
 sources:
@@ -83,3 +83,7 @@ Si la cobertura médica de tu tarjeta es sólida, un seguro **solo de cancelaci�
 ## Sigue leyendo
 
 Compara con una [póliza anual](key:annual), revisa [cuánta cobertura médica necesitas](key:medical-cover) y si puedes [tener dos seguros](key:two-policies).
+
+## Comprueba las condiciones de tu tarjeta
+
+Consulta la [guía de Revolut en España](key:revolut-travel-spain) o utiliza el [comparador de límites y franquicias de tus documentos](/es/herramientas-viaje/comparador-seguros-tarjetas). Las condiciones dependen del emisor y del producto.

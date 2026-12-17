@@ -2,7 +2,7 @@
 lang: fr
 translationKey: card-american-express-platinum
 title: "Assurance voyage American Express Platinum : garanties et limites"
-description: "Verifiez les garanties voyage de votre carte American Express Platinum émise en France : paiement, bénéficiaires, limites et assurance complémentaire."
+description: "Vérifiez les garanties voyage de votre carte American Express Platinum émise en France : paiement, bénéficiaires, limites et assurance complémentaire."
 category: essentials
 pubDate: 2026-12-17
 readingTime: 3

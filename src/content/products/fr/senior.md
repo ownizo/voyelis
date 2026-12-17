@@ -6,7 +6,7 @@ title: "Assurance voyage senior après 65 et 70 ans : ce qu’il faut vérifier"
 seoTitle: "Assurance voyage senior 65, 70, 75 ans et plus : comparer"
 description: "Assurance voyage senior 65, 70, 75 ans et plus : offres jusqu’à 99 ans, maladies préexistantes, annulation, rapatriement. Voyez les contrats qui acceptent votre âge."
 pubDate: 2026-11-29
-updatedDate: 2026-12-11
+updatedDate: 2026-12-17
 order: 2
 ctaLabel: Voir les offres qui acceptent mon âge
 compare:
@@ -118,3 +118,7 @@ Si vous voyagez plusieurs fois par an, les limites d’âge des contrats annuels
 ## Comment comparer
 
 Indiquez l’âge exact de chaque voyageur dans le formulaire ci-dessous : les offres affichées sont celles disponibles pour cet âge. Lisez l’IPID et les conditions, surtout le questionnaire médical. Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe. Pour comparer selon votre voyage plutôt que votre âge, utilisez le [comparateur d’assurance voyage](page:compare).
+
+## Préparer le prochain voyage après 50 ans
+
+[Itinéraires et idées de voyage](/fr/voyages), [vérifier les offres pour votre âge](/fr/outils-voyage/assurance-voyage-par-age), [croisières après 75 ans](key:senior-cruise-75) et [voyager avec un diabète](key:senior-diabetes). Si vous voyagez plusieurs mois, vérifiez l’hivernage [au Maroc](key:retired-winter-morocco) ou [au Portugal](key:retired-winter-portugal).

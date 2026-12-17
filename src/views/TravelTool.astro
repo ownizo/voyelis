@@ -1,0 +1,186 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { GROWTH, TOOL_KEYS, toolPath, growthAlternates, type GrowthLocale, type ToolKey } from '../i18n/travel-growth';
+import { pagePath, LOCALE_META } from '../i18n/routes';
+import { countries } from '../lib/countries';
+import { resolveHref } from '../lib/links';
+import { breadcrumbLd } from '../lib/seo';
+
+const { locale, tool } = Astro.props as {locale: GrowthLocale; tool: ToolKey};
+const g = GROWTH[locale], item = g.entries[tool], fr = locale === 'fr';
+const l = (a: string,b: string) => fr?a:b;
+const intl = LOCALE_META[locale].intl;
+const list = countries(intl);
+const compare = pagePath('compare',locale);
+const defaultResidence = fr?'FR':'ES';
+const consular = fr ? 'https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/' : 'https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx';
+const schengen = 'https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en';
+const cardLinks = fr ? [
+    ['Visa Premier','card-visa-premier'],['Gold Mastercard','card-gold-mastercard'],['Visa Infinite','card-visa-infinite'],['World Elite','card-mastercard-world-elite'],['Amex Gold','card-american-express-gold'],['Amex Platinum','card-american-express-platinum'],['Comparatif','card-compare']
+] : [['Revolut','revolut-travel-spain'],['Tarjetas bancarias','credit-card']];
+const calendarUrl = fr ? 'https://www.service-public.gouv.fr/particuliers/vosdroits/F31952' : 'https://www.boe.es/eli/es/res/2026/10/08/(1)';
+const destinations = fr ? [
+    {type:'culture',near:true,name:'Lisbonne et Porto',key:'plan-europe-offseason',code:'PT',reason:'Deux bases bien reliées, quartiers historiques et excursions à la journée.'},
+    {type:'culture',near:true,name:'Maroc',key:'plan-morocco-10-days',code:'MA',reason:'Circuit culturel à quelques heures de vol ; prévoyez les trajets terrestres.'},
+    {type:'culture',near:false,name:'Japon',key:'plan-japan-after-65',code:'JP',reason:'Quelques bases reliées en train et visites réparties par quartier.'},
+    {type:'culture',near:false,name:'Vietnam',key:'plan-vietnam-senior-tour',code:'VN',reason:'Circuit de 15 jours avec plusieurs nuits par étape.'},
+    {type:'relax',near:true,name:'Portugal',key:'plan-winter-portugal-retirement',code:'PT',reason:'Séjour en une seule base près des services et des commerces.'},
+    {type:'relax',near:true,name:'Canaries ou Maroc',key:'plan-winter-sun-retired',code:'ES',reason:'Comparer accès, météo, logement et soins avant de réserver.'},
+    {type:'relax',near:false,name:'Caraïbes',key:'dominican-republic',code:'DO',reason:'Séjour en hôtel et excursions facultatives, vérifier l’accès aux soins.'},
+    {type:'cruise',near:true,name:'Méditerranée',key:'plan-senior-best-cruises',code:'GR',reason:'Escales à choisir selon leur durée et l’accès au port.'},
+    {type:'cruise',near:false,name:'Nil',key:'plan-nile-cruise-seniors',code:'EG',reason:'Navigation et sites historiques, contrôler les accès au navire.'}
+] : [
+    {type:'culture',near:true,name:'Lisboa y Oporto',key:'plan-autumn-lowcrowd',code:'PT',reason:'Una base bien comunicada y visitas urbanas.'},
+    {type:'culture',near:true,name:'Londres o Roma',key:'plan-europe-3-day-break',code:'GB',reason:'Escapada urbana con visitas agrupadas por zona.'},
+    {type:'culture',near:false,name:'Japón',key:'plan-japan-15-day',code:'JP',reason:'Trayectos en tren y varios días por ciudad.'},
+    {type:'culture',near:false,name:'Tailandia',key:'plan-thailand-15-day',code:'TH',reason:'Circuito cultural con una estancia final de descanso.'},
+    {type:'relax',near:true,name:'Costa española',key:'plan-alternatives-imserso',code:'ES',reason:'Estancia fija fuera de temporada, cerca de servicios.'},
+    {type:'relax',near:true,name:'Portugal',key:'plan-senior-destinations-2027',code:'PT',reason:'Desplazamiento cercano y visitas de distinta duración.'},
+    {type:'relax',near:false,name:'Caribe',key:'plan-caribbean-senior',code:'DO',reason:'Hotel como base y excursiones opcionales; consulta la estación.'},
+    {type:'cruise',near:true,name:'Mediterráneo',key:'plan-senior-best-cruises',code:'GR',reason:'Compara puertos de salida y excursiones por escala.'},
+    {type:'cruise',near:false,name:'Nilo',key:'plan-egypt-8-day',code:'EG',reason:'Navegación y visitas culturales; verifica acceso al barco.'}
+];
+const config = {
+    lang:locale, tool, intl, compare, consular, schengen, calendarUrl,
+    destinations:destinations.map(d=>({...d,href:resolveHref('key:'+d.key,locale)})),
+    txt: {
+        total:l('Total estimé','Total estimado'), perPerson:l('Par voyageur','Por viajero'), nonRefundable:l('Somme non remboursable estimée','Importe no reembolsable estimado'),
+        cardA:l('Carte A : plafond déclaré','Tarjeta A: límite declarado'),
+        cardB:l('Carte B : plafond déclaré','Tarjeta B: límite declarado'),
+        cardNote:l('Cette comparaison ne confirme aucune prise en charge : contrôlez paiement, durée, pays, âge, bénéficiaires, mode de franchise et exclusions.','Esta comparación no confirma ninguna cobertura: verifica pago, duración, país, edad, beneficiarios, forma de franquicia y exclusiones.'),
+        cardUnknown:l('Vous avez indiqué au moins une condition non vérifiée. Demandez les notices avant de comparer.','Has indicado condiciones sin verificar. Solicita los documentos antes de comparar.'),
+        cardChecked:l('Vous avez coché vos vérifications. Vérifiez aussi l’évacuation et l’annulation séparément.','Has marcado las comprobaciones. Revisa también evacuación y cancelación por separado.'),
+        entryUnknown:l('Aucun verdict automatique : vérifiez les conseils officiels et le consulat selon votre nationalité, résidence, motif de voyage et dates. L’absence de règle recensée ici ne signifie pas que l’assurance est facultative.','No hay veredicto automático: verifica la información oficial y el consulado según nacionalidad, residencia, motivo y fechas. Que no aparezca una regla aquí no significa que el seguro sea opcional.'),
+        entrySchengen:l('Si vous déposez une demande de visa Schengen, une assurance médicale de voyage est normalement exigée. Vérifiez le certificat demandé auprès du consulat.','Si solicitas un visado Schengen, normalmente se exige un seguro médico de viaje. Verifica el certificado requerido con el consulado.'),
+        entryCuba:l('Cuba : vérifiez l’exigence d’assurance médicale et les avis officiels avant toute réservation ; la validité du certificat et les conditions du contrat doivent être confirmées.','Cuba: verifica la exigencia de seguro médico y los avisos oficiales antes de reservar; debes confirmar las condiciones y la validez del certificado.'),
+        checkBase:fr?['Passeport ou pièce d’identité valable selon le trajet','Réservations et conditions de remboursement','Numéros d’assistance et documents d’assurance hors ligne','Moyens de paiement et coordonnées d’urgence','Marge pour transferts et correspondances']:['Pasaporte o documento válido según el trayecto','Reservas y condiciones de devolución','Teléfonos de asistencia y documentos sin conexión','Medios de pago y contactos de emergencia','Margen para traslados y conexiones'],
+        checkAbroad:l('Formalités d’entrée et conseils officiels de destination','Requisitos de entrada y avisos oficiales'),
+        checkEurope:l('CEAM si vous êtes éligible ; complément pour assistance et rapatriement','TSE si tienes derecho; asistencia complementaria y repatriación'),
+        checkSenior:l('Vérifier âges, durée et conditions relatives aux maladies préexistantes','Revisar edades, duración y enfermedades preexistentes'),
+        checkCruise:l('Confirmer soins à bord, escales, excursions et évacuation','Confirmar atención a bordo, escalas, excursiones y evacuación'),
+        checkSports:l('Vérifier disciplines, altitude ou profondeur, secours et restrictions','Verificar deporte, altitud o profundidad, rescate y restricciones'),
+        official:l('Source officielle à consulter','Fuente oficial que debes consultar'),
+        noDestination:l('Aucune idée dans ce filtre : élargissez la durée ou le type de voyage.','No hay ideas con este filtro: amplía duración o tipo de viaje.'),
+        view:l('Lire le guide','Leer guía'),
+        cancellationNote:l('Montant indicatif à déclarer : vérifiez les plafonds, les motifs couverts et le délai de souscription. Il ne s’agit pas d’un remboursement garanti.','Importe orientativo a declarar: comprueba límites, motivos cubiertos y plazo de contratación. No representa un reembolso garantizado.')
+    }
+};
+const fields = tool==='budget' ? [
+    ['transport',l('Transport aller-retour et local (€)','Transporte ida y vuelta y local (€)'),300],
+    ['nights',l('Nombre de nuits','Número de noches'),7],
+    ['hotel',l('Hébergement total par nuit (€)','Alojamiento total por noche (€)'),100],
+    ['days',l('Nombre de jours','Número de días'),8],
+    ['food',l('Repas par personne et par jour (€)','Comidas por persona y día (€)'),35],
+    ['people',l('Voyageurs','Viajeros'),2],
+    ['activities',l('Activités et billets, total (€)','Actividades y entradas, total (€)'),150],
+    ['insurance',l('Assurance, total (€)','Seguro, total (€)'),50],
+    ['reserve',l('Marge pour imprévus (%)','Margen para imprevistos (%)'),10]
+] : [
+    ['transport',l('Billets et transport payés ou engagés (€)','Billetes y transporte pagados o comprometidos (€)'),800],
+    ['hotel',l('Hébergement payé ou engagé (€)','Alojamiento pagado o comprometido (€)'),700],
+    ['activities',l('Autres réservations fermes (€)','Otras reservas firmes (€)'),200],
+    ['refund',l('Remboursements dus par les prestataires (€)','Devoluciones que corresponden de proveedores (€)'),400]
+];
+---
+<Layout locale={locale} title={item.title} description={item.description} alternates={growthAlternates(tool)} jsonLd={breadcrumbLd([[l('Accueil','Inicio'),pagePath('home',locale)],[g.toolsTitle,g.tools],[item.title,toolPath(locale,tool)]])}>
+    <PageHeader eyebrow={l('Outils de voyage','Herramientas de viaje')} title={item.title} intro={item.description}>
+        <a href={g.tools} class="mt-4 inline-block text-sm font-bold text-lagoon-deep underline">{g.toolsTitle}</a>
+    </PageHeader>
+    <section class="container-vy max-w-4xl">
+        {tool==='age' ? <form class="card space-y-5" action={compare} method="get">
+            <label class="block"><span class="field-label">{l('Votre âge au départ','Tu edad al salir')}</span><input class="field" type="number" min="0" max="120" name="ages" value="70" required/></label>
+            <label class="block"><span class="field-label">{l('Pays de résidence réelle','País de residencia real')}</span><select name="residence" class="field" required>{list.map(c=><option value={c.code} selected={c.code===defaultResidence}>{c.name}</option>)}</select></label>
+            <label class="block"><span class="field-label">{l('Destination','Destino')}</span><select name="destinations" class="field" required><option value="">{l('Choisir','Elegir')}</option>{list.map(c=><option value={c.code}>{c.name}</option>)}</select></label>
+            <label class="block"><span class="field-label">{l('Type de voyage','Tipo de viaje')}</span><select name="purpose" class="field"><option value="leisure">{l('Voyage unique','Viaje único')}</option><option value="annual">{l('Annuel multivoyages','Anual multiviaje')}</option><option value="cruise">{l('Croisière','Crucero')}</option></select></label>
+            <p class="text-sm text-ink-soft">{l('Vous saisirez vos dates exactes et les autres voyageurs dans le comparateur. Seules les offres réellement retournées par HelloSafe indiquent la disponibilité ; cet outil ne garantit pas une acceptation.','Introduce las fechas exactas y otros viajeros en el comparador. Solo las ofertas realmente devueltas por HelloSafe indican disponibilidad; esta herramienta no garantiza aceptación.')}</p>
+            <button type="submit" class="btn-cta w-full">{l('Voir les offres réelles pour mon âge','Ver ofertas reales para mi edad')}</button>
+        </form> : <form id="growth-form" class="card space-y-5" data-config={JSON.stringify(config)}>
+            {tool==='budget'||tool==='cancellation' ? <div class="grid gap-4 sm:grid-cols-2">{fields.map(([id,label,value])=><label class="block"><span class="field-label">{label}</span><input class="field" name={id} type="number" min={id==='people'||id==='days'?1:0} max={id==='people'?50:id==='days'||id==='nights'?730:id==='reserve'?100:10000000} step={['people','days','nights','reserve'].includes(String(id))?'1':'0.01'} value={value} required/></label>)}</div> : null}
+            {tool==='cards' && <>
+                <p class="text-sm text-ink-soft">{l('Saisissez les plafonds et franchises médicales figurant dans vos notices. Aucune valeur de marque n’est présumée.','Introduce los límites y franquicias médicas de tus documentos. No se presupone ningún importe por marca.')}</p>
+                <div class="flex flex-wrap gap-3">{cardLinks.map(([label,key])=><a href={resolveHref('key:'+key,locale)} class="btn-ghost">{label}</a>)}</div>
+                <div class="grid gap-4 sm:grid-cols-2">{['a','b'].map(c=><fieldset class="rounded-xl border border-ink/15 p-4 space-y-3"><legend class="px-2 font-semibold">{l('Carte','Tarjeta')} {c.toUpperCase()}</legend><label class="block"><span class="field-label">{l('Plafond médical en euros','Límite médico en euros')}</span><input class="field" type="number" name={c+'limit'} min="0" max="10000000" step="0.01" required/></label><label class="block"><span class="field-label">{l('Franchise fixe indicative (€)','Franquicia fija orientativa (€)')}</span><input class="field" type="number" name={c+'excess'} min="0" max="10000000" step="0.01" value="0" required/></label></fieldset>)}</div>
+                {[[l('Paiement conforme aux deux notices','Pago conforme a ambos contratos'),'paid'],[l('Âge, bénéficiaires et durée vérifiés','Edad, beneficiarios y duración verificados'),'eligible'],[l('Pays et exclusions examinés','País y exclusiones comprobados'),'terms']].map(([label,id])=><label class="flex gap-3"><input type="checkbox" name={id} class="h-5 w-5"/>{label}</label>)}
+            </>}
+            {tool==='entry' && <>
+                <label class="block"><span class="field-label">{l('Destination','Destino')}</span><select name="dest" class="field" required><option value="">{l('Choisir','Elegir')}</option>{list.map(c=><option value={c.code}>{c.name}</option>)}</select></label>
+                <label class="block"><span class="field-label">{l('Demandez-vous un visa Schengen ?','¿Solicitas un visado Schengen?')}</span><select name="visa" class="field"><option value="no">{l('Non ou je ne sais pas','No o no lo sé')}</option><option value="yes">{l('Oui','Sí')}</option></select></label>
+                <p class="text-sm text-ink-soft">{l('Vérifications ciblées uniquement ; cet outil ne détermine pas vos droits d’entrée ou votre besoin de visa.','Comprobaciones limitadas: no determina tus derechos de entrada ni la necesidad de visado.')}</p>
+            </>}
+            {tool==='calendar' && <>
+                {fr ? <label class="block"><span class="field-label">Zone scolaire en métropole</span><select name="zone" class="field"><option value="A">A — Lyon, Bordeaux...</option><option value="B">B — Lille, Nantes...</option><option value="C">C — Paris, Toulouse...</option><option value="Corse">Corse</option></select></label> : <p>{'Fechas nacionales destacadas. Los días autonómicos, locales y escolares varían por territorio.'}</p>}
+                <p class="text-sm text-ink-soft">{l('Dates pour l’année 2027 ; les vacances locales et d’outre-mer font l’objet de calendriers distincts.','Fechas destacadas, no un calendario regional completo.')}</p>
+                <a class="text-lagoon-deep underline" href={calendarUrl} target="_blank" rel="noopener">{l('Calendrier officiel','Calendario oficial')}</a>
+            </>}
+            {tool==='checklist' && <>
+                <label class="block"><span class="field-label">{l('Zone du voyage','Zona del viaje')}</span><select class="field" name="zone"><option value="domestic">{l('Dans mon pays','En mi país')}</option><option value="europe">{l('Europe (CEAM/TSE si éligible)','Europa (TSE si elegible)')}</option><option value="other">{l('Autre destination étrangère','Otro destino extranjero')}</option></select></label>
+                {[[l('Voyageur de 65 ans ou plus, ou besoin médical particulier','Viajero de 65 años o más, o necesidad médica particular'),'senior'],[l('Croisière','Crucero'),'cruise'],[l('Activités sportives','Actividades deportivas'),'sports']].map(([label,id])=><label class="flex gap-3"><input type="checkbox" name={id} class="h-5 w-5"/>{label}</label>)}
+            </>}
+            {tool==='destinations' && <>
+                <label class="block"><span class="field-label">{l('Type de séjour','Tipo de viaje')}</span><select name="type" class="field"><option value="culture">{l('Culture et villes','Cultura y ciudades')}</option><option value="relax">{l('Repos et séjour fixe','Descanso y estancia fija')}</option><option value="cruise">{l('Croisière','Crucero')}</option></select></label>
+                <label class="block"><span class="field-label">{l('Temps de trajet souhaité','Tiempo de trayecto deseado')}</span><select name="distance" class="field"><option value="near">{l('Proximité','Cercanía')}</option><option value="far">{l('Long-courrier ou circuit lointain','Larga distancia o circuito lejano')}</option></select></label>
+                <label class="flex items-center gap-3"><input type="checkbox" name="slow" class="h-5 w-5"/>{l('Je préfère un rythme calme, avec peu de transferts','Prefiero un ritmo tranquilo, con pocos traslados')}</label>
+                <p class="text-sm text-ink-soft">{l('Idées éditoriales non personnalisées médicalement : confirmez l’accessibilité et les transports auprès des fournisseurs.','Ideas editoriales, no valoración médica: confirma accesibilidad y transportes con los proveedores.')}</p>
+            </>}
+            <button type="submit" class="btn-cta w-full">{l('Afficher le résultat','Ver resultado')}</button>
+        </form>}
+        {tool!=='age' && <section id="growth-result" hidden class="card mt-6 space-y-3" aria-live="polite"></section>}
+        <div class="mt-8 flex flex-wrap gap-3">
+            <a href={compare + (tool==='cancellation'?'?purpose=cancellation':'')} class="btn-cta">{l('Comparer les assurances voyage','Comparar seguros de viaje')}</a>
+            <a href={pagePath('experiences',locale)} class="btn-ghost">{l('Visites et activités','Visitas y actividades')}</a>
+        </div>
+        <p class="mt-5 text-sm text-ink-soft">{l('Outils informatifs. Les calculs utilisent vos saisies ; aucune prime ni indemnité n’est calculée. Les contrats sont commercialisés par HelloSafe et les activités par Viator.','Herramientas informativas. Los cálculos usan tus datos; no calculan primas ni indemnizaciones. HelloSafe comercializa las pólizas y Viator las actividades.')}</p>
+    </section>
+    <section class="container-vy max-w-4xl mt-16"><h2 class="mb-5 text-2xl">{g.toolsTitle}</h2><ul class="grid sm:grid-cols-2 gap-3">{TOOL_KEYS.filter(k=>k!==tool).map(k=><li><a href={toolPath(locale,k)} class="text-lagoon-deep font-semibold underline">{g.entries[k].title}</a></li>)}</ul></section>
+</Layout>
+<script>
+    const form = document.querySelector<HTMLFormElement>('#growth-form');
+    if(form){
+        const c = JSON.parse(form.dataset.config!);
+        const box = document.querySelector<HTMLElement>('#growth-result')!;
+        const fmt = new Intl.NumberFormat(c.intl,{ style:'currency',currency:'EUR' });
+        const add = (value:string, tag='p')=>{const el=document.createElement(tag);el.textContent=value;box.append(el);return el};
+        const link=(text:string,href:string)=>{const a=document.createElement('a');a.textContent=text;a.href=href;a.className='block font-semibold text-lagoon-deep underline';box.append(a)};
+        form.addEventListener('submit',e=>{
+            e.preventDefault();
+            const d=new FormData(form), n=(k:string)=>Number(d.get(k)||0), get=(k:string)=>String(d.get(k)||'');
+            box.replaceChildren(); box.hidden=false;
+            const t=c.txt, fr=c.lang==='fr';
+            if(c.tool==='budget'){
+                const total=(n('transport')+n('nights')*n('hotel')+n('days')*n('people')*n('food')+n('activities')+n('insurance'))*(1+n('reserve')/100);
+                add(t.total+': '+fmt.format(total),'h2'); add(t.perPerson+': '+fmt.format(total/n('people')));
+            } else if(c.tool==='cancellation'){
+                add(t.nonRefundable+': '+fmt.format(Math.max(0,n('transport')+n('hotel')+n('activities')-n('refund'))),'h2'); if(n('refund')>n('transport')+n('hotel')+n('activities')) add(fr?'Les remboursements saisis dépassent le total. Vérifiez vos montants.':'Los reembolsos introducidos superan el total. Revisa los importes.'); add(t.cancellationNote);
+            } else if(c.tool==='cards'){
+                add(t.cardA+': '+fmt.format(n('alimit'))+' · '+(fr?'Franchise':'Franquicia')+': '+fmt.format(n('aexcess')));add(t.cardB+': '+fmt.format(n('blimit'))+' · '+(fr?'Franchise':'Franquicia')+': '+fmt.format(n('bexcess')));add((fr?'Écart de plafond absolu':'Diferencia absoluta de límite')+': '+fmt.format(Math.abs(n('alimit')-n('blimit'))));add(t.cardNote);add(d.has('paid')&&d.has('eligible')&&d.has('terms')?t.cardChecked:t.cardUnknown);
+            } else if(c.tool==='entry'){
+                if(get('visa')==='yes'){add(t.entrySchengen);link(t.official,c.schengen);}
+                else if(get('dest')==='CU'){add(t.entryCuba);link(t.official,c.consular);}
+                else {add(t.entryUnknown);link(t.official,c.consular);}
+            } else if(c.tool==='calendar'){
+                if(fr){
+                    const periods:Record<string,string[]>={A:['13 février – 1er mars','10 – 26 avril'],B:['20 février – 8 mars','17 avril – 3 mai'],C:['6 – 22 février','3 – 19 avril'],Corse:['13 février – 1er mars','10 – 26 avril']};
+                    const p=periods[get('zone')]||periods.A;
+                    add('Vacances d’hiver : '+p[0]);add('Vacances de printemps : '+p[1]);add('Ascension : jeudi 6 mai (pas de cours vendredi 7 mai)');add('Pentecôte : lundi 17 mai');add('Vacances d’été : à partir du samedi 3 juillet');add('Toussaint : lundi 1er novembre ; 11 novembre : jeudi. Confirmez les périodes scolaires 2027–2028 sur le calendrier officiel.');
+                } else {
+                    add('Viernes Santo: 26 de marzo; domingo de Pascua: 28 de marzo.');add('1 de mayo: sábado; 15 de agosto: domingo. Comprueba los traslados y fiestas autonómicas.');add('12 de octubre: martes; 1 de noviembre: lunes.');add('6 de diciembre: lunes; 8 de diciembre: miércoles; 25 de diciembre: sábado.');add('Consulta el calendario de tu comunidad, municipio y centro escolar.');
+                }
+                link(t.official,c.calendarUrl);
+            } else if(c.tool==='checklist'){
+                const items=[...t.checkBase];
+                if(get('zone')!=='domestic')items.push(t.checkAbroad);
+                if(get('zone')==='europe')items.push(t.checkEurope);
+                if(d.has('senior'))items.push(t.checkSenior);
+                if(d.has('cruise'))items.push(t.checkCruise);
+                if(d.has('sports'))items.push(t.checkSports);
+                for(const value of items){const label=document.createElement('label');label.className='flex items-start gap-3';const input=document.createElement('input');input.type='checkbox';input.className='h-5 w-5 shrink-0';label.append(input,document.createTextNode(value));box.append(label);}
+            } else if(c.tool==='destinations'){
+                const matches=c.destinations.filter((x:any)=>x.type===get('type')&&x.near===(get('distance')==='near'));
+                if(!matches.length)add(t.noDestination);
+                for(const x of matches){add(x.name,'h2');add(x.reason);link(t.view,x.href);link(fr?'Comparer les assurances':'Comparar seguros',c.compare+'?destinations='+encodeURIComponent(x.code));}
+                if(d.has('slow'))add(fr?'Privilégiez une seule base, des visites courtes et du temps libre ; demandez les accès sans marche.':'Prioriza una base, visitas cortas y tiempo libre; consulta accesos sin escalones.');
+            }
+        });
+    }
+</script>
