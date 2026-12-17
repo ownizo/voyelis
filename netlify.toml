@@ -1,0 +1,10 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[[plugins]]
+package = "./netlify/plugins/indexnow"
+
+[[headers]]
+for = "/indexnow-manifest.json"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Cache-Control = "no-cache"
