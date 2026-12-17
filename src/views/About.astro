@@ -13,6 +13,16 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const a = ui.about;
+const seoTitles: Record<Locale, string> = {
+    en: 'About Voyelis – travel insurance comparison',
+    de: 'Über Voyelis – Reiseversicherungen vergleichen',
+    fr: 'À propos de Voyelis – comparateur d’assurance voyage',
+    es: 'Quiénes somos – Comparador de seguros de viaje Voyelis',
+    nl: 'Over Voyelis – Reisverzekeringen vergelijken',
+    pl: 'O Voyelis – porównywarka ubezpieczeń podróżnych',
+    sv: 'Om Voyelis – jämför reseförsäkringar',
+    da: 'Om Voyelis – sammenlign rejseforsikringer'
+};
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('about', l)]));
 const e = eeat(locale);
 const editorHtml = e.aboutEditor
@@ -21,7 +31,7 @@ const editorHtml = e.aboutEditor
 const values = { operator: OPERATOR.legalName, partner: PARTNER.name, partnerLegal: PARTNER.legalName, orias: PARTNER.orias };
 ---
 
-<Layout locale={locale} title={a.title} description={a.description} alternates={alternates}>
+<Layout locale={locale} title={seoTitles[locale]} description={a.description} alternates={alternates}>
     <PageHeader eyebrow={a.eyebrow} title={a.h1} accent={a.accent} intro={a.intro} />
 
     <section class="container-vy grid gap-14 lg:grid-cols-2">
