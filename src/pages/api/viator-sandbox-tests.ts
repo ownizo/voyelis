@@ -23,7 +23,18 @@ export const GET: APIRoute = async ({ url }) => {
     if (!key) return out({ error: 'VIATOR_SANDBOX_API_KEY not available to functions' }, 503);
 
     const results: Result[] = [];
+    const only = (url.searchParams.get('n') ?? '1-10').split(',').flatMap((x) => {
+        const [a, b] = x.split('-').map(Number);
+        return b ? Array.from({ length: b - a + 1 }, (_, i) => a + i) : [a];
+    });
+    const started = Date.now();
+    const perCall = Math.min(20, Number(url.searchParams.get('timeout')) || 9) * 1000;
     async function call(n: number, name: string, method: 'GET' | 'POST', path: string, body?: unknown, summarize?: (j: any) => unknown) {
+        if (!only.includes(n)) return null;
+        if (Date.now() - started > 21_000) {
+            results.push({ n, name, method, path, status: 0, ms: 0, ok: false, summary: 'skipped: run it alone with ?n=' + n });
+            return null;
+        }
         const t0 = Date.now();
         let status = 0;
         let j: any = null;
@@ -38,7 +49,7 @@ export const GET: APIRoute = async ({ url }) => {
                     ...(body ? { 'Content-Type': 'application/json' } : {})
                 },
                 body: body ? JSON.stringify(body) : undefined,
-                signal: AbortSignal.timeout(120_000)
+                signal: AbortSignal.timeout(perCall)
             });
             status = res.status;
             text = await res.text();
@@ -73,11 +84,11 @@ export const GET: APIRoute = async ({ url }) => {
     const codes: string[] = (search?.products ?? []).map((p: any) => p.productCode);
 
     // 3–5. Product, schedules, availability check: find a product with a bookable slot
-    let code = codes[0] ?? '5383GOURMET';
+    let code = url.searchParams.get('code') ?? codes[0] ?? '5383GOURMET';
     let slot: { option?: string; time?: string; date: string; paxMix: { ageBand: string; numberOfTravelers: number }[] } | null = null;
     let product: any = null;
-    for (const c of [code, ...codes.slice(1, 4)]) {
-        product = await fetch(`${BASE}/products/${c}`, { headers: { 'exp-api-key': key, Accept: 'application/json;version=2.0', 'Accept-Language': 'en-GB' } })
+    for (const c of only.some((x) => x >= 3) ? [code] : []) {
+        product = await fetch(`${BASE}/products/${c}`, { headers: { 'exp-api-key': key!, Accept: 'application/json;version=2.0', 'Accept-Language': 'en-GB' }, signal: AbortSignal.timeout(perCall) })
             .then((r) => (r.ok ? r.json() : null))
             .catch(() => null);
         if (product) {
@@ -102,12 +113,13 @@ export const GET: APIRoute = async ({ url }) => {
         items: j?.bookableItems?.length
     }));
 
-    const day = new Date(Date.now() + 21 * 86400_000).toISOString().slice(0, 10);
+    const day = url.searchParams.get('date') ?? new Date(Date.now() + 21 * 86400_000).toISOString().slice(0, 10);
     const check = await call(5, 'Availability check (2 travellers, +21 days)', 'POST', '/availability/check', { productCode: code, travelDate: day, currency: 'EUR', paxMix }, (j) => ({
         currency: j?.currency,
         items: j?.bookableItems?.slice(0, 4).map((b: any) => ({ option: b.productOptionCode, start: b.startTime, available: b.available, total: b.totalPrice?.price?.recommendedRetailPrice }))
     }));
     const free = check?.bookableItems?.find((b: any) => b.available);
+    if (!check && url.searchParams.get('option')) slot = { option: url.searchParams.get('option')!, time: url.searchParams.get('time') ?? undefined, date: day, paxMix };
     if (free) slot = { option: free.productOptionCode, time: free.startTime, date: day, paxMix };
 
     // 6. Reviews
