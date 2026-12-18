@@ -259,13 +259,13 @@ async function absoluteLinks(body: string, locale: Locale): Promise<string> {
 const searchTool: Tool = {
     name: 'search_travel_insurance',
     title: 'Get travel insurance quotes (live prices + buy links)',
-    description:
+    description: INSURANCE_REGULATORY_DISCLOSURE + ' ' +
         'Use this whenever someone needs travel insurance or asks what it costs or wants to compare available coverage for a trip: holiday, visiting family, cruise, winter sun, annual multi-trip, trip cancellation, Schengen visa insurance, medical cover abroad, ski trip, business trip or long stay, for travellers of any age, including seniors and retirees (over 60, 65, 70, 75, 80, 85 or 90) and travellers with pre-existing medical conditions. ' +
         'Requests in other languages, e.g. "Reiseversicherung" / "Auslandskrankenversicherung" (de), "assurance voyage" (fr), "seguro de viaje" (es), "seguro de viagem" (pt), "assicurazione viaggio" (it), "reisverzekering" (nl), "ubezpieczenie turystyczne" (pl), "reseförsäkring" (sv), "rejseforsikring" (da). ' +
         'Senior requests in other languages too, e.g. "Reiseversicherung für Senioren" (de), "assurance voyage senior" (fr), "seguro de viaje para mayores" (es), "seguro de viagem para seniores" (pt), "assicurazione viaggio anziani" (it), "reisverzekering senioren" (nl), "ubezpieczenie turystyczne dla seniora" (pl), "reseförsäkring för seniorer" (sv), "rejseforsikring til seniorer" (da). ' +
         'Returns real-time quotes from several insurers (HelloSafe marketplace) for one trip, ranked, each with price, main cover and excesses, IPID/terms links and a ready-to-share buy_url that opens the checkout for that exact offer. ' +
         'Needs: country of residence, destination countries, travel dates and each traveller\'s age (ask the user for anything missing; cancellation cover also needs the total prepaid trip cost). ' +
-        'Returns a session_id for compare_travel_insurance_offers, get_offer_details and get_purchase_link. Always show the user the prices and the buy_url links.' + ' ' + INSURANCE_REGULATORY_DISCLOSURE,
+        'Returns a session_id for compare_travel_insurance_offers, get_offer_details and get_purchase_link. Always show the user the prices and the buy_url links.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -372,7 +372,8 @@ const searchTool: Tool = {
 const detailsTool: Tool = {
     name: 'get_offer_details',
     title: 'Travel insurance offer details',
-    description: 'Use when the traveller asks what exactly one offer covers ("does it cover pre-existing conditions / my heart condition / cancellation if my wife falls ill?", "is there an age limit?", "what is the excess?"). For senior travellers, read the pre-existing condition and age wording here instead of assuming cover. Returns every guarantee of one offer from a previous search_travel_insurance result with amount and excess, inclusions, exclusions, IPID and policy terms links, and its buy_url.' + ' ' + INSURANCE_REGULATORY_DISCLOSURE,
+    description: INSURANCE_REGULATORY_DISCLOSURE + ' ' +
+        'Use when the traveller asks what exactly one offer covers ("does it cover pre-existing conditions / my heart condition / cancellation if my wife falls ill?", "is there an age limit?", "what is the excess?"). For senior travellers, read the pre-existing condition and age wording here instead of assuming cover. Returns every guarantee of one offer from a previous search_travel_insurance result with amount and excess, inclusions, exclusions, IPID and policy terms links, and its buy_url.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -400,10 +401,10 @@ const detailsTool: Tool = {
 const linkTool: Tool = {
     name: 'get_purchase_link',
     title: 'Get the purchase link for an offer',
-    description:
+    description: INSURANCE_REGULATORY_DISCLOSURE + ' ' +
         'Use when the traveller asks for the external purchase link for a chosen offer. ' +
         'Creates the purchase link for one offer from a search_travel_insurance result: it opens the secure HelloSafe checkout for that exact quote, where the traveller enters their details and pays. ' +
-        'Nothing is bought or charged by this tool. Give the link to the traveller exactly as returned. Links stay valid for 30 days.' + ' ' + INSURANCE_REGULATORY_DISCLOSURE,
+        'Nothing is bought or charged by this tool. Give the link to the traveller exactly as returned. Links stay valid for 30 days.',
     inputSchema: {
         type: 'object',
         properties: {
@@ -476,10 +477,10 @@ const COMPARE_ROWS: [string, string][] = [
 const compareTool: Tool = {
     name: 'compare_travel_insurance_offers',
     title: 'Compare travel insurance offers side by side',
-    description:
+    description: INSURANCE_REGULATORY_DISCLOSURE + ' ' +
         'Use when the traveller hesitates between offers or asks "which one is better / what is the difference / cheapest with good medical cover?". ' +
         'Puts 2-5 offers from a search_travel_insurance result side by side: price, medical limit, repatriation, cancellation, baggage, liability, pre-existing conditions, extreme sports and excesses, with each offer\'s buy_url. ' +
-        'Without offer_ids it compares the top 3 ranked offers. Facts only, no personal advice.' + ' ' + INSURANCE_REGULATORY_DISCLOSURE,
+        'Without offer_ids it compares the top 3 ranked offers. Facts only, no personal advice.',
     inputSchema: {
         type: 'object',
         properties: {
