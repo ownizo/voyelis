@@ -1,0 +1,13 @@
+{
+  "name": "voyelis-travel-insurance",
+  "displayName": "Voyelis – Travel Insurance & Experiences",
+  "version": "1.6.1",
+  "description": "Compare HelloSafe travel insurance offers and discover Viator tours, activities and transfers.",
+  "author": {
+    "name": "Ownizo, Unipessoal Lda.",
+    "email": "info@voyelis.com",
+    "url": "https://voyelis.com"
+  },
+  "homepage": "https://voyelis.com/ai-assistants",
+  "repository": "https://github.com/ownizo/voyelis"
+}
