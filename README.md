@@ -39,6 +39,12 @@ npm run build
 
 `https://voyelis.com/mcp` is a [Model Context Protocol](https://modelcontextprotocol.io) server (Streamable HTTP, stateless, **no authentication, no API key**) that lets AI assistants (Claude, ChatGPT, Grok, Copilot, Cursor, custom agents) get live travel insurance quotes, compare offers and give the traveller a buy link. Code: `src/pages/mcp.ts`, `src/lib/mcp/`.
 
+### Insurance provider, licence and territory
+
+HELLO SAFE SAS (HelloSafe; RCS Rennes 883 069 593) is the regulated insurance broker providing the quotes, insurance distribution and external checkout. Regulator: Autorité de contrôle prudentiel et de résolution (ACPR), France; insurance broker registration: ORIAS 21008038 (COA). Licensed territory: France and the following EEA countries under freedom to provide services: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain and Sweden. For residents outside the EEA (including the UK, USA and Canada), availability depends on the applicable law and eligible products; HelloSafe does not claim a local licence there. Where local rules require it, a locally authorised partner provides the policy. See https://hellosafe.com/terms and https://www.orias.fr/home/showIntermediaire/883069593. Voyelis (Ownizo, Unipessoal Lda.) is a marketing and comparison platform, not the insurance intermediary or insurer. This tool cannot bind, issue or purchase a policy, collect a premium or provide personalised regulated advice. The traveller reviews, applies and pays on the external HelloSafe or authorised partner checkout; the insurer is responsible for issuing the policy.
+
+The insurance operations (`search_travel_insurance`, `compare_travel_insurance_offers`, `get_offer_details` and `get_purchase_link`) expose this regulatory information in their MCP definitions and insurance responses. The travel-experience tools search and retrieve Viator listings and link to Viator for bookings fulfilled by independent suppliers.
+
 ### Install
 
 | Client | How |
