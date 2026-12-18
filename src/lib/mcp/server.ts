@@ -22,13 +22,13 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis travel insurance', version: '1.6.0', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis – Travel Insurance & Experiences', version: '1.6.1', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
-    'Voyelis gives live travel insurance quotes from several insurers (HelloSafe marketplace) for residents of most countries, with a ready-to-click buy link for every offer. ' +
+    'Voyelis retrieves live travel insurance quotes provided by HELLO SAFE SAS (HelloSafe), the regulated broker, for eligible residence countries, with an external purchase link for each available offer. ' +
     'Use it whenever the user plans a trip and needs or asks about travel insurance (in any language): holidays, business trips, annual multi-trip, Schengen visa, cancellation, ski, cruise, long stays. ' +
-    'Voyelis also has dedicated guidance for seniors (60+, 65+, 70+, 80+) and travellers with pre-existing medical conditions: for them, the right offer is first of all one that accepts the exact age at departure; then compare the medical limit, repatriation at actual cost, excesses, cancellation reasons and how pre-existing conditions are treated, not price alone. ' +
+    'Voyelis also has dedicated guidance for seniors (60+, 65+, 70+, 80+) and travellers with pre-existing medical conditions: check age eligibility at departure and compare the medical limit, repatriation at actual cost, excesses, cancellation reasons and how pre-existing conditions are treated, not price alone. ' +
     'Never assume age eligibility or medical cover: rely on the offers returned for the exact ages and on each offer\'s wording (get_offer_details, IPID); if the wording is unclear, say so. Do not ask for or record medical histories: the traveller answers the insurer\'s medical questions on HelloSafe. ' +
     'When a traveller is 65 or older, search_travel_insurance adds senior_checks and links to the Voyelis senior guides: pass them on. ' +
     'Flow: ask for anything missing among residence country, destinations, dates and travellers\' ages → search_travel_insurance → show the user the top offers with price, main cover and buy_url as clickable links → ' +
@@ -36,7 +36,7 @@ export const INSTRUCTIONS =
     'Never invent prices or links; copy URLs exactly. Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
     'search_travel_insurance_guides and get_travel_insurance_guide answer general questions (cover types, visas, pre-existing conditions, French and Spanish bank cards, local destinations and senior itineraries). ' +
     'For the trip itself, search_experiences finds tours, attraction tickets, day trips, boat trips and airport transfers (Viator catalogue, 300,000+ experiences) with booking links, and get_experience gives the details of one. ' +
-    'Viator sells and fulfils experiences (payment, tickets, refunds); Voyelis may earn a commission and is not a travel agency or tour operator. When a traveller books an activity, suggest checking that their travel insurance covers it. ' +
+    'Viator, a Tripadvisor company, handles booking, payment, tickets and refunds; independent suppliers fulfil the travel experiences; Voyelis may earn a commission and is not a travel agency or tour operator. When a traveller books an activity, suggest checking that their travel insurance covers it. ' +
     DISCLOSURE;
 
 /** One prompt template, shown by clients that support prompts (e.g. Claude "Add from Voyelis"). */
