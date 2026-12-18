@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "voyelis": {
+      "type": "http",
+      "url": "https://voyelis.com/mcp"
+    }
+  }
+}
