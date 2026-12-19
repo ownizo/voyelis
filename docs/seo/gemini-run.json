@@ -1,6 +1,6 @@
 {
   "locale": "both",
-  "limit": 40,
-  "batches": 3,
-  "request": "Revalidate 25 repaired retained EN/FR Gemini drafts at checkpoint 203/228, retry only still-pending candidates; preserve approvals and mandatory editorial review; free quota only"
+  "limit": 1,
+  "batches": 1,
+  "request": "Apply 94 staged editorial review checkpoints to the completed 228 EN/FR drafts and revalidate build; zero pending generation, no publication"
 }
