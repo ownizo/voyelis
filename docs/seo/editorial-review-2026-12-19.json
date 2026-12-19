@@ -3099,5 +3099,1184 @@
       "expected": "a ski week carries a higher accident risk than a beach holiday, and the expensive part is often the rescue, not the treatment. Choose a policy that names skiing as covered, with high medical limits, a separate **search and rescue** limit, repatriation and personal liability. Check the off-piste rules and the **excess** on each guarantee.",
       "value": "When choosing ski and winter sports travel insurance, check the exact activities insured, separate search and rescue limits, repatriation, personal liability and excesses. Off-piste cover and cancellation depend on the policy terms."
     }
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-visa-schengen",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage visa Schengen : guide et attestation",
+        "value": "Assurance médicale visa Schengen : vérifier l’attestation du court séjour"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance visa Schengen : guide et attestation obligatoire",
+        "value": "Visa Schengen : attestation d’assurance et couverture"
+      },
+      {
+        "field": "description",
+        "expected": "Obtenez votre attestation d'assurance visa Schengen : 30 000 € de frais médicaux, rapatriement et validité dans les 29 pays. Conseils pour éviter le refus de visa.",
+        "value": "Vérifiez le minimum de 30 000 €, les garanties exigées, les dates, le territoire et les règles des visas à entrées multiples avant de déposer un dossier."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "une attestation non conforme est une cause fréquente de retard ou de refus de visa.",
+        "value": "une attestation non conforme peut entraîner un retard ou un refus. Le respect des critères d’assurance ne garantit pas la délivrance du visa."
+      },
+      {
+        "expected": "doivent impérativement joindre une attestation d'assurance à leur dossier.",
+        "value": "doivent en principe joindre une attestation d’assurance à leur dossier, sous réserve des exemptions applicables."
+      },
+      {
+        "expected": "Une couverture couvrant la totalité de la durée de votre séjour, du jour de l'entrée jusqu'à celui de la sortie.",
+        "value": "Une couverture de la totalité du séjour prévu ; pour un visa à entrées multiples, preuve d’assurance pour le premier séjour et déclaration pour les suivants."
+      },
+      {
+        "expected": "Le consulat vérifiera systématiquement que l'attestation est nominative, mentionne le numéro de contrat et correspond aux dates exactes de votre voyage.",
+        "value": "Vérifiez que l’attestation identifie les assurés, le contrat, le territoire, les dates et les garanties demandées par le consulat."
+      },
+      {
+        "expected": "Souscrivez via HelloSafe et téléchargez immédiatement votre attestation officielle à joindre à votre demande de visa.",
+        "value": "Souscrivez via l’intermédiaire HelloSafe ou le partenaire autorisé applicable, puis obtenez l’attestation auprès du distributeur ou de l’assureur. Voyelis est un site de marketing et de comparaison."
+      },
+      {
+        "expected": "les assurances de cartes bancaires fournissent rarement une attestation nominative répondant aux exigences spécifiques de 30 000 €.",
+        "value": "vérifiez que l’attestation nominative de la carte remplit toutes les exigences, dont le seuil de 30 000 €."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Les voyageurs exemptés de visa ne doivent pas présenter d’assurance à la frontière selon les règles communes, mais les soins en Europe coûtent cher aux non-résidents. L’assurance reste fortement recommandée.",
+        "value": "    a: \"Les visiteurs ordinaires exemptés de visa ne relèvent généralement pas de l’obligation d’assurance de l’article 15. Vérifiez les règles du séjour ; une protection médicale reste utile.\""
+      },
+      {
+        "expected": "    a: Certains assureurs remboursent la prime sur présentation de la lettre de refus. Vérifiez les conditions de l’offre avant de souscrire.",
+        "value": "    a: \"Certains contrats prévoient un remboursement de prime sous conditions : date d’effet, durée minimale, justificatifs et frais éventuels. Ce remboursement est distinct de l’annulation.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour.\"",
+        "value": "  intro: \"Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Rapatriement aux frais réels, assistance 24 h/24\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"Rapatriement et assistance 24 h/24 indiqués, selon les conditions\"\n            - \"Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions\"\n            - \"Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "            - \"80 000 € de frais médicaux\"\n            - \"Attestation Schengen, valable dans tous les États Schengen\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités\"\n            - \"Attestation Schengen indiquée ; vérifier territoire et exigences du consulat\"\n            - \"Remboursement de prime sur refus indiqué ; vérifier les conditions\"\n            - \"Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "          badge: \"Maladies préexistantes\"",
+        "value": "          badge: \"Antécédents à vérifier\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions\""
+      },
+      {
+        "expected": "            - \"Voyageurs jusqu’à 69 ans\"",
+        "value": "            - \"Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "      note: \"Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation.\"",
+        "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-visa-schengen-famille",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance visa Schengen : guide pratique pour les demandes en famille",
+        "value": "Visa Schengen en famille : attestations pour enfants et parents"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance visa Schengen famille : enfants et parents",
+        "value": "Visa Schengen famille : assurance et attestation des proches"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre demande de visa Schengen en famille : règles d'assurance pour enfants et parents, attestations collectives et spécificités pour les proches de citoyens de l'UE.",
+        "value": "Vérifiez l’assurance des membres de la famille, l’attestation nominative, les dates, les parents âgés et l’exception de libre circulation des proches de citoyens UE."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Chaque membre du groupe, quel que soit son âge, doit être couvert par une assurance voyage conforme aux exigences du",
+        "value": "Chaque demandeur concerné, quel que soit son âge, doit disposer d’une assurance conforme, sous réserve des exemptions applicables. Consultez le"
+      },
+      {
+        "expected": "Il est tout à fait possible pour un hôte résidant en France de souscrire et de régler le contrat d'assurance pour ses invités.",
+        "value": "Un hôte en France peut en principe souscrire pour ses invités si l’assureur accepte ce montage et si l’assurance satisfait aux critères de l’article 15."
+      },
+      {
+        "expected": "En principe, ces demandeurs ne peuvent se voir exiger une assurance médicale de voyage.",
+        "value": "Si le proche bénéficie effectivement de la directive sur la libre circulation et accompagne ou rejoint le citoyen de l’UE dans l’État membre d’accueil, la procédure facilitée ne peut exiger cette assurance."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, le souscripteur peut être l’hôte et les assurés les visiteurs, si le contrat remplit les critères du visa. Le prix et la disponibilité dépendent du pays de résidence des visiteurs.",
+        "value": "    a: \"Un tiers peut en principe souscrire pour les visiteurs si le contrat le permet. Vérifiez leur identité, résidence et éligibilité ainsi que les critères du visa.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour.\"",
+        "value": "  intro: \"Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Rapatriement aux frais réels, assistance 24 h/24\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"Rapatriement et assistance 24 h/24 indiqués, selon les conditions\"\n            - \"Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions\"\n            - \"Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "            - \"80 000 € de frais médicaux\"\n            - \"Attestation Schengen, valable dans tous les États Schengen\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités\"\n            - \"Attestation Schengen indiquée ; vérifier territoire et exigences du consulat\"\n            - \"Remboursement de prime sur refus indiqué ; vérifier les conditions\"\n            - \"Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "          badge: \"Maladies préexistantes\"",
+        "value": "          badge: \"Antécédents à vérifier\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions\""
+      },
+      {
+        "expected": "            - \"Voyageurs jusqu’à 69 ans\"",
+        "value": "            - \"Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "      note: \"Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation.\"",
+        "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/schengen-visa-insurance-family",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Schengen Visa Insurance for Families: A Practical Guide",
+        "value": "Schengen visa insurance for families: certificates for every eligible applicant"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Schengen Visa Insurance for Families: Requirements",
+        "value": "Schengen family visa insurance: children and parents"
+      },
+      {
+        "field": "description",
+        "expected": "Learn how to manage Schengen visa insurance for your family, including requirements for children, elderly parents, and group certificates.",
+        "value": "Check the certificate for children, older parents and guests, residence rules and the EU free-movement family exemption."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "When applying for a Schengen visa as a family, every individual traveller must be covered by a compliant travel medical insurance policy.",
+        "value": "Every applicant subject to Article 15 needs adequate travel medical insurance, including children and older relatives; check applicable exemptions."
+      },
+      {
+        "expected": "This requirement applies to everyone, including infants and elderly relatives. To ensure your application is successful,",
+        "value": "For ordinary applicants, including infants and elderly relatives,"
+      },
+      {
+        "expected": "a minimum of 30,000 in coverage",
+        "value": "a minimum of €30,000 in coverage"
+      },
+      {
+        "expected": "[30,000 vs 50,000]",
+        "value": "[€30,000 vs €50,000]"
+      },
+      {
+        "expected": "It is entirely acceptable for a host residing in Europe to purchase and pay for the insurance policy on behalf of the visitors.",
+        "value": "The Visa Code allows another person to arrange insurance for an applicant, subject to the insurer’s eligibility rules and compliance with the insurance requirement."
+      },
+      {
+        "expected": "In many cases, these individuals cannot be strictly required to present travel medical insurance as part of their visa application.",
+        "value": "Where the applicant qualifies under EU free-movement law and accompanies or joins the EU citizen in the host Member State, additional insurance proof cannot be required for the facilitated visa."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, the policyholder can be the host, as long as the visitors are the insured persons and the policy meets the visa criteria. Pricing depends on the visitors' country of residence.",
+        "value": "    a: \"A host may arrange insurance for visitors where the policy permits it and the applicants are properly insured. Confirm their residence, eligibility and visa requirements.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay.\"",
+        "value": "  intro: \"Illustrative offers returned on 19 December 2026 for a 40-year-old resident of India travelling to France. Check availability for your own country of residence, age, dates and consulate; these are not offers for every nationality or age.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples from this comparison only. Certificate acceptance, availability and benefits depend on your profile and the policy terms. Check the IPID, excesses and full terms. Voyelis is a marketing and comparison site; HelloSafe distributes policies and insurers provide cover.\""
+      },
+      {
+        "expected": "            - \"Repatriation at actual cost and 24/7 assistance\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"Repatriation and 24/7 assistance listed, subject to policy conditions\"\n            - \"Visa refusal premium refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted\"\n            - \"Age limit field 74 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"€80,000 medical cover\"\n            - \"Schengen certificate, valid in every Schengen state\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted\"\n            - \"Schengen certificate listed; confirm territory and suitability with consulate\"\n            - \"Visa refusal refund listed; check conditions before purchase\"\n            - \"Age limit field 75 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "          badge: \"Pre-existing conditions\"",
+        "value": "          badge: \"Check medical history\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"",
+        "value": "            - \"Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy\""
+      },
+      {
+        "expected": "            - \"Travellers up to age 69\"",
+        "value": "            - \"Age limit field 69 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "      note: \"Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation.\"",
+        "value": "      note: \"These examples were obtained without trip cancellation cover. Availability depends on residence, age and dates; a visa refusal premium refund is distinct from trip cancellation.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-visa-schengen-ressortissants-indiens",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance visa Schengen pour les ressortissants indiens : guide pratique",
+        "value": "Visa Schengen pour les ressortissants indiens : assurance et cascade"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance visa Schengen : guide pour les citoyens indiens",
+        "value": "Visa Schengen Inde : assurance et visas à entrées multiples"
+      },
+      {
+        "field": "description",
+        "expected": "Obtenez votre visa Schengen en respectant les critères d'assurance médicale de 30 000 €. Découvrez les règles de la cascade 2024 et les conditions d'attestation pour vos séjours en Europe.",
+        "value": "Attestation de 30 000 €, territoire, dates et cascade applicable aux demandeurs indiens résidant en Inde : vérifiez les critères avant de comparer."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "garantit que vous disposez d’une protection financière suffisante",
+        "value": "fixe un seuil minimal de garanties"
+      },
+      {
+        "expected": "Si vous avez utilisé légalement deux visas Schengen au cours des trois dernières années, vous pouvez obtenir un visa à entrées multiples de deux ans, voire cinq ans selon la validité de votre passeport.",
+        "value": "Si vous avez obtenu et utilisé légalement deux visas Schengen au cours des trois dernières années, un visa à entrées multiples de deux ans peut être délivré selon les conditions applicables ; il est normalement suivi d’un visa de cinq ans si la validité du passeport le permet."
+      },
+      {
+        "expected": "Vérifiez cette clause dans l’IPID avant de souscrire.",
+        "value": "Vérifiez dans les conditions complètes la date d’effet, la durée minimale, les justificatifs et les déductions éventuelles avant de souscrire."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour.\"",
+        "value": "  intro: \"Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Rapatriement aux frais réels, assistance 24 h/24\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"Rapatriement et assistance 24 h/24 indiqués, selon les conditions\"\n            - \"Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions\"\n            - \"Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "            - \"80 000 € de frais médicaux\"\n            - \"Attestation Schengen, valable dans tous les États Schengen\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités\"\n            - \"Attestation Schengen indiquée ; vérifier territoire et exigences du consulat\"\n            - \"Remboursement de prime sur refus indiqué ; vérifier les conditions\"\n            - \"Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "          badge: \"Maladies préexistantes\"",
+        "value": "          badge: \"Antécédents à vérifier\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions\""
+      },
+      {
+        "expected": "            - \"Voyageurs jusqu’à 69 ans\"",
+        "value": "            - \"Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "      note: \"Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation.\"",
+        "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-visa-schengen-ressortissants-pakistanais",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance visa Schengen pour les ressortissants pakistanais : guide complet",
+        "value": "Visa Schengen pour les demandeurs pakistanais : vérifier l’assurance"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Visa Schengen : Assurance voyage pour le Pakistan",
+        "value": "Visa Schengen Pakistan : assurance médicale et attestation"
+      },
+      {
+        "field": "description",
+        "expected": "Les demandeurs pakistanais doivent présenter une assurance d’au moins 30 000 € valable dans l’espace Schengen. Découvrez les critères essentiels pour votre attestation.",
+        "value": "Pour une demande de visa Schengen, vérifiez l’attestation de 30 000 €, la résidence, les assureurs acceptés et les conditions du consulat."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "cette couverture doit garantir une prise en charge minimale de 30 000 €",
+        "value": "cette assurance doit présenter un plafond minimal de 30 000 €"
+      },
+      {
+        "expected": "Vérifiez systématiquement les conditions générales (IPID) de votre contrat",
+        "value": "Vérifiez systématiquement l’IPID et les conditions générales de votre contrat"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour.\"",
+        "value": "  intro: \"Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Rapatriement aux frais réels, assistance 24 h/24\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"Rapatriement et assistance 24 h/24 indiqués, selon les conditions\"\n            - \"Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions\"\n            - \"Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "            - \"80 000 € de frais médicaux\"\n            - \"Attestation Schengen, valable dans tous les États Schengen\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités\"\n            - \"Attestation Schengen indiquée ; vérifier territoire et exigences du consulat\"\n            - \"Remboursement de prime sur refus indiqué ; vérifier les conditions\"\n            - \"Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "          badge: \"Maladies préexistantes\"",
+        "value": "          badge: \"Antécédents à vérifier\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions\""
+      },
+      {
+        "expected": "            - \"Voyageurs jusqu’à 69 ans\"",
+        "value": "            - \"Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "      note: \"Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation.\"",
+        "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/schengen-visa-insurance-pakistani-citizens",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Schengen Visa Insurance for Pakistani Citizens: Essential Guide",
+        "value": "Schengen visa medical insurance for Pakistani applicants: certificate checklist"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Schengen Insurance Guide for Pakistani Passport Holders",
+        "value": "Schengen visa Pakistan: medical insurance certificate"
+      },
+      {
+        "field": "description",
+        "expected": "Pakistani applicants need travel medical insurance of at least €30,000 for the Schengen Area. Learn how to verify your certificate and avoid common application delays.",
+        "value": "Check the €30,000 requirement, passport name, dates, territory and the checklist of your competent consulate before buying insurance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "a minimum of 30,000 in medical coverage to be accepted.",
+        "value": "a minimum of €30,000 in travel medical cover; the other Visa Code and consulate requirements must also be met."
+      },
+      {
+        "expected": "To ensure your application is processed without issue",
+        "value": "For the insurance component of your application"
+      },
+      {
+        "expected": "A minimum coverage of 30,000,",
+        "value": "A minimum coverage of €30,000,"
+      },
+      {
+        "expected": "[30,000 or 50,000]",
+        "value": "[€30,000 or €50,000]"
+      },
+      {
+        "expected": "Your insurance premium and eligibility are determined by your country of residence, not your nationality.",
+        "value": "The country of residence is a key input for insurance eligibility and pricing; nationality determines many visa rules."
+      },
+      {
+        "expected": "Purchase your insurance only after your travel dates and bookings are confirmed.",
+        "value": "Confirm the intended travel dates and consulate requirements; use refundable bookings where possible before visa issuance."
+      },
+      {
+        "expected": "Selecting the correct 'Schengen visa' trip type during your comparison is the most effective way to ensure your policy includes the necessary certificate for your application.",
+        "value": "Select the Schengen visa trip type when comparing, then independently verify the certificate and policy against the consulate checklist."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay.\"",
+        "value": "  intro: \"Illustrative offers returned on 19 December 2026 for a 40-year-old resident of India travelling to France. Check availability for your own country of residence, age, dates and consulate; these are not offers for every nationality or age.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples from this comparison only. Certificate acceptance, availability and benefits depend on your profile and the policy terms. Check the IPID, excesses and full terms. Voyelis is a marketing and comparison site; HelloSafe distributes policies and insurers provide cover.\""
+      },
+      {
+        "expected": "            - \"Repatriation at actual cost and 24/7 assistance\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"Repatriation and 24/7 assistance listed, subject to policy conditions\"\n            - \"Visa refusal premium refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted\"\n            - \"Age limit field 74 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"€80,000 medical cover\"\n            - \"Schengen certificate, valid in every Schengen state\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted\"\n            - \"Schengen certificate listed; confirm territory and suitability with consulate\"\n            - \"Visa refusal refund listed; check conditions before purchase\"\n            - \"Age limit field 75 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "          badge: \"Pre-existing conditions\"",
+        "value": "          badge: \"Check medical history\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"",
+        "value": "            - \"Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy\""
+      },
+      {
+        "expected": "            - \"Travellers up to age 69\"",
+        "value": "            - \"Age limit field 69 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "      note: \"Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation.\"",
+        "value": "      note: \"These examples were obtained without trip cancellation cover. Availability depends on residence, age and dates; a visa refusal premium refund is distinct from trip cancellation.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/schengen-visa-insurance-chinese-citizens",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Schengen Visa Insurance Requirements for Chinese Citizens",
+        "value": "Schengen visa medical insurance for Chinese passport holders"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Schengen Visa Insurance Guide for Chinese Citizens",
+        "value": "Schengen visa China: certificate and multiple-entry rules"
+      },
+      {
+        "field": "description",
+        "expected": "Essential guide for Chinese travellers applying for a Schengen visa, covering the €30,000 medical insurance requirement, certificate standards, and multiple-entry visa rules.",
+        "value": "Check the €30,000 minimum, certificate details and multiple-entry insurance rules for ordinary Chinese passport holders applying for a Schengen visa."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "This coverage is mandatory to cover emergency medical treatment, hospitalisation, and repatriation, including medical repatriation as required by the Visa Code. Check additional assistance benefits in the contract.",
+        "value": "The Visa Code requires coverage for urgent medical attention, emergency hospital treatment and repatriation for medical reasons or in the event of death. Check additional assistance benefits in the contract."
+      },
+      {
+        "expected": "Insurance remains a mandatory requirement for every individual entry into the Schengen Area.",
+        "value": "For travellers subject to this visa requirement, insurance must cover every stay. Some applicants, including qualifying family members of EU citizens exercising free-movement rights, may be exempt; check your consulate’s guidance."
+      },
+      {
+        "expected": "Please note that while HelloSafe acts as the intermediary for these policies, the final decision regarding visa issuance rests solely with the consulate.",
+        "value": "Voyelis provides a comparison tool, with insurance distributed by HelloSafe. Check your eligibility and the wording of the contract; the consulate decides whether to issue your visa."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay.\"",
+        "value": "  intro: \"Illustrative offers returned on 19 December 2026 for a 40-year-old resident of India travelling to France. Check availability for your own country of residence, age, dates and consulate; these are not offers for every nationality or age.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples from this comparison only. Certificate acceptance, availability and benefits depend on your profile and the policy terms. Check the IPID, excesses and full terms. Voyelis is a marketing and comparison site; HelloSafe distributes policies and insurers provide cover.\""
+      },
+      {
+        "expected": "            - \"Repatriation at actual cost and 24/7 assistance\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"Repatriation and 24/7 assistance listed, subject to policy conditions\"\n            - \"Visa refusal premium refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted\"\n            - \"Age limit field 74 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"€80,000 medical cover\"\n            - \"Schengen certificate, valid in every Schengen state\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted\"\n            - \"Schengen certificate listed; confirm territory and suitability with consulate\"\n            - \"Visa refusal refund listed; check conditions before purchase\"\n            - \"Age limit field 75 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "          badge: \"Pre-existing conditions\"",
+        "value": "          badge: \"Check medical history\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"",
+        "value": "            - \"Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy\""
+      },
+      {
+        "expected": "            - \"Travellers up to age 69\"",
+        "value": "            - \"Age limit field 69 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "      note: \"Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation.\"",
+        "value": "      note: \"These examples were obtained without trip cancellation cover. Availability depends on residence, age and dates; a visa refusal premium refund is distinct from trip cancellation.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-visa-schengen-ressortissants-chinois",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance visa Schengen pour les ressortissants chinois : exigences consulaires",
+        "value": "Visa Schengen depuis la Chine : assurance et attestation médicale"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Visa Schengen : assurance des demandeurs chinois",
+        "value": "Visa Schengen Chine : assurance et entrées multiples"
+      },
+      {
+        "field": "description",
+        "expected": "Les demandeurs chinois doivent présenter une assurance d’au moins 30 000 € pour l'espace Schengen. Découvrez les règles pour les visas à entrées multiples et les attestations.",
+        "value": "Vérifiez le plafond de 30 000 €, les noms des voyageurs, la validité dans l’espace Schengen et les règles des visas à entrées multiples."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Cette couverture doit atteindre un montant minimum de 30 000 € pour couvrir les frais médicaux d'urgence, l'hospitalisation et le rapatriement sanitaire.",
+        "value": "Le contrat doit prévoir une couverture minimale de 30 000 € pour les soins médicaux urgents, l’hospitalisation d’urgence et le rapatriement pour raison médicale ou en cas de décès."
+      },
+      {
+        "expected": "Cette obligation s'applique également si vous invitez des proches ou des partenaires venant de Chine.",
+        "value": "Si vous invitez des proches ou des partenaires soumis à cette obligation de visa, vérifiez leur situation. Certains demandeurs, notamment les membres de famille éligibles d’un citoyen de l’UE exerçant son droit de libre circulation, peuvent en être dispensés."
+      },
+      {
+        "expected": "Note : Les contrats présentés via notre comparateur sont distribués par HelloSafe.",
+        "value": "Voyelis est un outil de comparaison ; les contrats présentés sont distribués par HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour.\"",
+        "value": "  intro: \"Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Rapatriement aux frais réels, assistance 24 h/24\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"Rapatriement et assistance 24 h/24 indiqués, selon les conditions\"\n            - \"Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions\"\n            - \"Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "            - \"80 000 € de frais médicaux\"\n            - \"Attestation Schengen, valable dans tous les États Schengen\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités\"\n            - \"Attestation Schengen indiquée ; vérifier territoire et exigences du consulat\"\n            - \"Remboursement de prime sur refus indiqué ; vérifier les conditions\"\n            - \"Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "          badge: \"Maladies préexistantes\"",
+        "value": "          badge: \"Antécédents à vérifier\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions\""
+      },
+      {
+        "expected": "            - \"Voyageurs jusqu’à 69 ans\"",
+        "value": "            - \"Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "      note: \"Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation.\"",
+        "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-schengen-30000-ou-50000",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance visa Schengen : faut-il choisir 30 000 € ou 50 000 € de garantie ?",
+        "value": "Visa Schengen : comparer les plafonds médicaux de 30 000 € et 50 000 €"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance Schengen : 30 000 € ou 50 000 € de plafond ?",
+        "value": "Visa Schengen : 30 000 € ou 50 000 € de frais médicaux ?"
+      },
+      {
+        "field": "description",
+        "expected": "Le seuil de 30 000 € est requis pour votre visa Schengen. Découvrez quand privilégier une couverture de 50 000 € ou plus pour mieux protéger les seniors et les longs séjours en Europe.",
+        "value": "Le seuil de 30 000 € ne suffit pas à lui seul : comparez les garanties, la franchise, le rapatriement et les exclusions avant de choisir un plafond."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ce montant est suffisant pour que votre dossier soit jugé conforme par le consulat.",
+        "value": "Ce montant satisfait uniquement au seuil financier ; l’attestation doit respecter l’ensemble des exigences et ne garantit pas la délivrance du visa."
+      },
+      {
+        "expected": "Si le minimum légal suffit pour le visa,",
+        "value": "Si le contrat satisfait aux critères de l’article 15,"
+      },
+      {
+        "expected": "| Accepté pour le visa | Oui | Oui |",
+        "value": "| Seuil financier du visa | Atteint | Atteint, sous réserve des autres critères |"
+      },
+      {
+        "expected": "| Protection hospitalisation | Standard | Renforcée |",
+        "value": "| Protection hospitalisation | Dépend des conditions | Plafond supérieur, conditions à vérifier |"
+      },
+      {
+        "expected": "| Adapté aux seniors | Limité | Recommandé |",
+        "value": "| Adaptation au profil senior | Vérifier limites et antécédents | Vérifier limites et antécédents |"
+      },
+      {
+        "expected": "| Impact sur le prix | Économique | Souvent légèrement supérieur |",
+        "value": "| Impact sur le prix | Comparer les devis | Comparer les devis |"
+      },
+      {
+        "expected": "Il doit idéalement être couvert aux frais réels, et non plafonné, pour éviter tout reste à charge en cas d'évacuation sanitaire complexe.",
+        "value": "Le code des visas exige la couverture du rapatriement médical et en cas de décès ; vérifiez la portée, les plafonds et les conditions du transfert."
+      },
+      {
+        "expected": "Les consulats privilégient souvent les polices sans franchise ou avec des montants très faibles.",
+        "value": "Vérifiez les instructions du consulat concernant les franchises et les conditions du contrat."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. Le consulat vérifie le respect des critères minimaux ; 30 000 € conformes sur tous les points suffisent. Un plafond plus élevé améliore votre protection, pas votre dossier.",
+        "value": "    a: \"Un plafond supérieur ne garantit pas le visa. Le contrat doit remplir tous les critères de l’article 15 ; le consulat statue sur l’ensemble du dossier.\""
+      },
+      {
+        "expected": "    a: Pour les voyageurs âgés, les longs séjours, les personnes avec une maladie préexistante et les voyages dans des pays ou avec des activités coûteuses. L’écart de prix est souvent faible.",
+        "value": "    a: \"Un plafond supérieur peut être pertinent selon les risques, la destination et la durée. Comparez les tarifs ainsi que les exclusions et sous-limites, notamment pour les affections préexistantes.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour.\"",
+        "value": "  intro: \"Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Rapatriement aux frais réels, assistance 24 h/24\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"Rapatriement et assistance 24 h/24 indiqués, selon les conditions\"\n            - \"Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions\"\n            - \"Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "            - \"80 000 € de frais médicaux\"\n            - \"Attestation Schengen, valable dans tous les États Schengen\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités\"\n            - \"Attestation Schengen indiquée ; vérifier territoire et exigences du consulat\"\n            - \"Remboursement de prime sur refus indiqué ; vérifier les conditions\"\n            - \"Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "          badge: \"Maladies préexistantes\"",
+        "value": "          badge: \"Antécédents à vérifier\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions\""
+      },
+      {
+        "expected": "            - \"Voyageurs jusqu’à 69 ans\"",
+        "value": "            - \"Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "      note: \"Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation.\"",
+        "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-schengen-citoyens-americains",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour citoyens américains en Europe : Guide 2027",
+        "value": "Citoyens américains en Europe : assurance voyage, Schengen et ETIAS"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage pour citoyens américains en Europe",
+        "value": "Citoyens américains : assurance Schengen et visa"
+      },
+      {
+        "field": "description",
+        "expected": "Les citoyens américains n'ont pas besoin d'assurance pour entrer dans l'espace Schengen. Découvrez pourquoi elle reste indispensable et le point sur ETIAS.",
+        "value": "Court séjour sans visa pour les passeports américains ordinaires, assurance médicale, ETIAS et exigences nationales de séjour prolongé : faites la distinction."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Vous pouvez séjourner jusqu'à 90 jours sur une période de 180 jours sans avoir à présenter de justificatif d'assurance à l'arrivée. Aucune autorité frontalière ne vous demandera de preuve de couverture médicale.",
+        "value": "Pour un court séjour ordinaire, les titulaires de passeports américains admissibles peuvent séjourner jusqu’à 90 jours sur 180 ; ils ne relèvent généralement pas de l’obligation d’assurance de l’article 15 applicable aux demandeurs de visa."
+      },
+      {
+        "expected": "La plupart des régimes d'assurance santé américains, y compris Medicare, offrent une couverture très limitée, voire inexistante, en dehors des États-Unis.",
+        "value": "Les garanties des régimes privés américains varient ; Medicare ne couvre généralement pas les soins hors des États-Unis, sauf exceptions limitées. Vérifiez votre propre régime."
+      },
+      {
+        "expected": "la plupart des pays membres exigent une assurance santé couvrant l'intégralité de votre séjour.",
+        "value": "les exigences de santé et d’assurance varient selon le pays et le type de visa ou titre."
+      },
+      {
+        "expected": "| Citoyen américain, visa long séjour | Oui, selon les exigences du pays d'accueil |",
+        "value": "| Citoyen américain, visa long séjour | Selon les exigences nationales |"
+      },
+      {
+        "expected": "ETIAS coûtera 20 € et sera valable trois ans.",
+        "value": "ETIAS coûtera 20 € sauf exemptions et sera valable jusqu’à trois ans ou à l’expiration du passeport associé, selon la première échéance."
+      },
+      {
+        "expected": "Certains pays imposent une assurance à tous les visiteurs, quelle que soit leur nationalité :",
+        "value": "Certaines destinations imposent des assurances selon l’itinéraire, le visa et les catégories de voyageurs :"
+      },
+      {
+        "expected": "Cuba, le Kenya, la Tanzanie continentale et Zanzibar exigent des assurances spécifiques, parfois gérées par des organismes publics locaux.",
+        "value": "Cuba applique ses propres règles ; celles du Kenya, de la Tanzanie continentale et de Zanzibar diffèrent selon la destination, leur mise en œuvre et les exceptions. Vérifiez les règles officielles actuelles."
+      },
+      {
+        "expected": "le tarif dépend de votre pays de résidence et non de votre nationalité.",
+        "value": "le pays de résidence est un critère important de tarification et d’éligibilité ; la nationalité peut déterminer les formalités de visa."
+      },
+      {
+        "expected": "Une garantie annulation : indispensable si vos réservations de vols et d'hôtels ne sont pas remboursables.",
+        "value": "Une garantie annulation à examiner pour les réservations non remboursables : motifs couverts, date de souscription, plafond et franchise."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Pas pour entrer. Ils peuvent séjourner jusqu’à 90 jours sur 180 dans l’espace Schengen sans visa et sans présenter d’assurance à la frontière. Elle reste vivement recommandée, les assurances santé américaines et Medicare couvrant rarement les soins en Europe.",
+        "value": "    a: \"Les visiteurs ordinaires titulaires d’un passeport américain admissible sont en général exemptés du visa de court séjour (90 jours sur 180), et ne relèvent pas de l’obligation d’assurance de l’article 15. Vérifiez les garanties réelles de votre régime médical.\""
+      },
+      {
+        "expected": "    a: Pour un visa national de long séjour ou un titre de séjour (études, retraite, travail à distance), la plupart des pays Schengen exigent une assurance santé couvrant le séjour, selon leurs propres règles.",
+        "value": "    a: \"Les règles de santé et d’assurance dépendent du visa national ou du titre de séjour demandé. Consultez le consulat compétent.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-visa-schengen-plus-de-75-ans",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance visa Schengen après 75 ans : obtenir votre attestation",
+        "value": "Visa Schengen après 75 ans : vérifier l’éligibilité et l’attestation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance visa Schengen après 75 ans : solutions",
+        "value": "Visa Schengen après 75 ans : assurance et limites d’âge"
+      },
+      {
+        "field": "description",
+        "expected": "Vous avez plus de 75 ans et préparez un voyage en Europe ? Découvrez comment obtenir une attestation d'assurance conforme aux exigences consulaires (30 000 €).",
+        "value": "Après 75 ans, comparez selon votre résidence et votre âge exact. Vérifiez la disponibilité, les antécédents et l’attestation de 30 000 € requise."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La sélection d'assurances dans notre comparateur varie selon votre âge au moment du départ :",
+        "value": "Les offres varient selon la résidence, l’âge exact et les dates. À titre d’exemple, une recherche le 19 décembre 2026 pour un résident d’Inde âgé de 78 ans voyageant en France du 1er au 14 mars 2027 n’a retourné aucune offre tarifée. Le tableau suivant est un repère de limites observées, pas une liste de contrats garantie :"
+      },
+      {
+        "expected": "| Jusqu’à 69 ans | Go Schengen et Go Schengen + (Mutuaide), Silver et Gold Plan (Vyv), Schengen Start (AIG) |",
+        "value": "| Jusqu’à 69 ans | Exemples historiques : Go Schengen (Mutuaide), Silver/Gold (Vyv), Schengen Start (AIG) ; vérifier les offres du jour |"
+      },
+      {
+        "expected": "| 70 à 75 ans | Go Schengen et Go Schengen + (Mutuaide), Silver et Gold Plan (Vyv) |",
+        "value": "| 70 à 75 ans | Certaines offres ont une limite de 74 ou 75 ans selon le contrat et le profil |"
+      },
+      {
+        "expected": "| Plus de 75 ans | Aucune actuellement |",
+        "value": "| Plus de 75 ans | Aucune offre tarifée dans l’exemple ci-dessus ; interroger d’autres assureurs si nécessaire |"
+      },
+      {
+        "expected": "des contrats de voyage classiques (comme World Travel de Mutuaide, accessible jusqu'à 84 ans) peuvent être proposés.",
+        "value": "certains contrats de voyage classiques peuvent être proposés, sous réserve de leurs limites d’âge et conditions."
+      },
+      {
+        "expected": "dont les attestations sont systématiquement acceptées.",
+        "value": "dont il convient de vérifier l’attestation et les critères exacts."
+      },
+      {
+        "expected": "après 75 ans, les maladies préexistantes sont souvent exclues.",
+        "value": "la couverture des maladies préexistantes dépend du contrat ; vérifiez les définitions et conditions de stabilité."
+      },
+      {
+        "expected": "Voyelis est un comparateur indépendant ; les contrats sont commercialisés par HelloSafe.",
+        "value": "Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Le Code des visas n’en fixe pas : l’assurance est exigée quel que soit l’âge. Ce sont les assureurs qui fixent des limites. Dans notre comparateur, les assurances visa Schengen acceptent les voyageurs jusqu’à 75 ans.\"",
+        "value": "    a: \"Le Code des visas ne fixe pas de limite d’âge à l’obligation d’assurance. Les limites des contrats varient. Une recherche pour un résident d’Inde de 78 ans allant en France n’a retourné aucune offre tarifée le 19 décembre 2026 ; comparez selon votre propre profil.\""
+      },
+      {
+        "expected": "    a: \"Rarement dans les assurances visa. Dans notre comparateur, la seule assurance visa Schengen qui indique couvrir les maladies préexistantes, Schengen Start d’AIG, accepte les voyageurs jusqu’à 69 ans.\"",
+        "value": "    a: \"La couverture dépend de la police : lors d’une recherche pour un résident d’Inde de 40 ans, Schengen Start affichait une mention de couverture des maladies préexistantes et une limite d’âge de 69 ans ; vérifiez la portée exacte et votre éligibilité.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/refus-visa-schengen-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Visa Schengen refusé : que deviennent votre assurance et vos frais ?",
+        "value": "Visa Schengen refusé : demander un remboursement de prime"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Visa Schengen refusé : récupérer votre prime d'assurance",
+        "value": "Visa Schengen refusé : remboursement de prime et recours"
+      },
+      {
+        "field": "description",
+        "expected": "Votre visa Schengen a été refusé ? Découvrez comment demander le remboursement de votre assurance voyage et les conditions contractuelles à vérifier pour vos frais de séjour déjà engagés.",
+        "value": "Séparez le remboursement de prime, les frais de visa et l’annulation du voyage. Vérifiez la lettre de refus, la durée de couverture et les délais du contrat."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La possibilité de récupérer votre prime dépend de la politique commerciale de l'assureur.",
+        "value": "La possibilité de récupérer votre prime dépend de la clause de remboursement et des conditions applicables."
+      },
+      {
+        "expected": "Prime souvent remboursée sur justificatif, parfois moins des frais",
+        "value": "Remboursement possible selon les conditions, justificatifs et frais"
+      },
+      {
+        "expected": "vérifiez systématiquement la présence d'une clause de remboursement en cas de refus de visa dans l'IPID.",
+        "value": "vérifiez la clause dans l’IPID et les conditions complètes, notamment la durée minimale, la date d’effet et les éventuels frais de dossier."
+      },
+      {
+        "expected": "ces pertes ne sont prises en charge que si votre contrat inclut une garantie annulation spécifique au motif de refus de visa.",
+        "value": "les pertes non remboursées par les prestataires peuvent être indemnisées si une garantie annulation couvre le motif de refus de visa et que ses conditions sont remplies."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Souvent, mais pas automatiquement. Beaucoup de contrats destinés aux demandes de visa remboursent la prime si vous envoyez la lettre de refus avant la date d’effet, parfois moins des frais de dossier. Vérifiez la clause de remboursement avant de souscrire.\"",
+        "value": "    a: \"Certains contrats prévoient un remboursement de prime si les conditions sont remplies. Vérifiez le délai, la durée minimale de couverture, la lettre officielle et les frais éventuels.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour.\"",
+        "value": "  intro: \"Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Rapatriement aux frais réels, assistance 24 h/24\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"Rapatriement et assistance 24 h/24 indiqués, selon les conditions\"\n            - \"Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions\"\n            - \"Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "            - \"80 000 € de frais médicaux\"\n            - \"Attestation Schengen, valable dans tous les États Schengen\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités\"\n            - \"Attestation Schengen indiquée ; vérifier territoire et exigences du consulat\"\n            - \"Remboursement de prime sur refus indiqué ; vérifier les conditions\"\n            - \"Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "          badge: \"Maladies préexistantes\"",
+        "value": "          badge: \"Antécédents à vérifier\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions\""
+      },
+      {
+        "expected": "            - \"Voyageurs jusqu’à 69 ans\"",
+        "value": "            - \"Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "      note: \"Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation.\"",
+        "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/schengen-visa-refused-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Schengen visa refusal: insurance refunds and next steps",
+        "value": "Schengen visa refused: premium refunds, trip costs and reapplication"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Schengen Visa Refusal: Insurance Refunds and Next Steps",
+        "value": "Schengen visa refused: insurance premium refund rules"
+      },
+      {
+        "field": "description",
+        "expected": "If your Schengen visa is refused, learn how to handle your insurance premium, recover trip costs, and navigate the steps for reapplying or appealing your decision.",
+        "value": "Find out what a visa refusal premium refund covers, how it differs from trip cancellation, and which deadlines and documents to check."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While many insurers offer a premium refund if you present an official refusal letter before your coverage period begins,",
+        "value": "Some insurers provide a conditional premium refund, for example on receipt of a refusal letter before cover begins;"
+      },
+      {
+        "expected": "your travel expenses—such as flights and hotels—are only recoverable if your specific policy includes visa refusal as a defined reason for cancellation.",
+        "value": "unreimbursed travel costs may be covered by insurance only where the policy includes visa refusal as a covered cancellation reason and the conditions are met."
+      },
+      {
+        "expected": "Premium often refunded upon receipt of refusal, sometimes minus an admin fee",
+        "value": "Possible refund subject to terms, evidence, duration and applicable fees"
+      },
+      {
+        "expected": "As of December 2026, the Schengen visa policies featured in our comparison—including Go Schengen from Mutuaide, the Gold Plan from Vyv International Assistance, and Schengen Start from AIG—all provide for a premium refund if a visa is refused. However, these policies do not inherently include trip cancellation cover.",
+        "value": "A comparison on 19 December 2026 for a resident of India travelling to France showed policies with conditional premium refunds. For example, Go Schengen listed a refund before cover starts, requiring at least 30 days of cover and a €20 deduction. The Gold Plan and Schengen Start must each be checked against their own terms. Premium refunds are not trip cancellation cover."
+      },
+      {
+        "expected": "a minimum coverage of 30,000,",
+        "value": "a minimum coverage of €30,000,"
+      },
+      {
+        "expected": "[30,000 or 50,000?]",
+        "value": "[€30,000 or €50,000?]"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Often, but not automatically. Many policies sold for visa applications refund the premium if you send the refusal letter before the cover starts, sometimes minus an administration fee. Check the refund clause in the conditions before you buy.\"",
+        "value": "    a: \"Some policies provide a conditional premium refund; check whether the cover must not have started, the minimum duration, evidence and fees. Read the full policy terms.\""
+      },
+      {
+        "expected": "    a: \"Yes, in the sense that the premium is refunded if the visa is refused: every Schengen visa policy in our comparison lists that refund. They do not reimburse flights or hotels: that needs cancellation cover that names visa refusal as a reason.\"",
+        "value": "    a: \"A premium refund on visa refusal is possible only if the policy provides for it and the conditions are satisfied. Flights and hotels require separate cancellation cover for an eligible reason.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay.\"",
+        "value": "  intro: \"Illustrative offers returned on 19 December 2026 for a 40-year-old resident of India travelling to France. Check availability for your own country of residence, age, dates and consulate; these are not offers for every nationality or age.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples from this comparison only. Certificate acceptance, availability and benefits depend on your profile and the policy terms. Check the IPID, excesses and full terms. Voyelis is a marketing and comparison site; HelloSafe distributes policies and insurers provide cover.\""
+      },
+      {
+        "expected": "            - \"Repatriation at actual cost and 24/7 assistance\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"Repatriation and 24/7 assistance listed, subject to policy conditions\"\n            - \"Visa refusal premium refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted\"\n            - \"Age limit field 74 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"€80,000 medical cover\"\n            - \"Schengen certificate, valid in every Schengen state\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted\"\n            - \"Schengen certificate listed; confirm territory and suitability with consulate\"\n            - \"Visa refusal refund listed; check conditions before purchase\"\n            - \"Age limit field 75 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "          badge: \"Pre-existing conditions\"",
+        "value": "          badge: \"Check medical history\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"",
+        "value": "            - \"Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy\""
+      },
+      {
+        "expected": "            - \"Travellers up to age 69\"",
+        "value": "            - \"Age limit field 69 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "      note: \"Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation.\"",
+        "value": "      note: \"These examples were obtained without trip cancellation cover. Availability depends on residence, age and dates; a visa refusal premium refund is distinct from trip cancellation.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/schengen-visa-insurance-russian-citizens",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Schengen Visa Insurance for Russian Citizens: 2025 Rules",
+        "value": "Schengen visa insurance for Russian applicants: residence and single-entry rules"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Schengen Insurance Guide for Russian Citizens 2025",
+        "value": "Schengen visa Russia: insurance and residence rules"
+      },
+      {
+        "field": "description",
+        "expected": "Russian applicants require €30,000 medical insurance for Schengen visas. Since late 2025, single-entry visas are standard, necessitating a new policy for every trip.",
+        "value": "Check the €30,000 insurance requirement, consular restrictions and rules for Russian residents applying in Russia, including the November 2025 decision."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "when the EU introduced stricter regulations that generally limit Russian nationals to single-entry visas. Consequently, every journey now necessitates a fresh visa application and a corresponding, valid insurance certificate.",
+        "value": "when the Commission introduced adapted rules for Russian nationals residing and applying in Russia. Single-entry visas are generally issued to this group, with limited exceptions; each separate application requires insurance for the intended stay."
+      },
+      {
+        "expected": "Russian applicants typically receive single-entry visas, subject to enhanced verification processes.",
+        "value": "Russian nationals residing in Russia and applying there generally receive single-entry visas subject to exceptions and enhanced verification. On 17 December 2026 the Commission also published updated guidelines; check the current consulate rules and recognised passport types."
+      },
+      {
+        "expected": "Insurance availability and premium calculations are strictly tied to your residency status.",
+        "value": "Residence is an important factor for insurance availability and premium; other eligibility criteria also apply."
+      },
+      {
+        "expected": "If you are aged over 75, please be aware that our current comparison tool may not display available Schengen-compliant policies for your demographic.",
+        "value": "If you are over 75, check offers for your exact age and residence; a comparison result for another profile does not establish eligibility."
+      },
+      {
+        "expected": "Because the current policy environment favours single-entry visas, you should plan to secure a new insurance certificate for every trip.",
+        "value": "For a new single-entry visa application, check that the insurance covers the new planned stay; a multiple-entry visa follows the insurance rules for each intended visit."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, but with stricter rules. Since a Commission decision in November 2025, Russian nationals generally receive single-entry visas only, with limited exceptions, and applications undergo enhanced checks. Several member states apply additional national restrictions on entry or visa issuance.",
+        "value": "    a: \"Russian nationals residing and applying in Russia are generally subject to single-entry visa rules introduced in November 2025, with exceptions. National restrictions and the updated December 2026 Commission guidance may also apply.\""
+      },
+      {
+        "expected": "    a: \"In practice yes: with single-entry visas, each application needs a certificate covering that stay, with at least €30,000 valid in all Schengen states.\"",
+        "value": "    a: \"For a new single-entry application, prove insurance for that intended stay. An existing policy may meet the requirement if its coverage and certificate comply. For multiple-entry visas, proof for the first visit and a declaration for the others are required.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay.\"",
+        "value": "  intro: \"Illustrative offers returned on 19 December 2026 for a 40-year-old resident of India travelling to France. Check availability for your own country of residence, age, dates and consulate; these are not offers for every nationality or age.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples from this comparison only. Certificate acceptance, availability and benefits depend on your profile and the policy terms. Check the IPID, excesses and full terms. Voyelis is a marketing and comparison site; HelloSafe distributes policies and insurers provide cover.\""
+      },
+      {
+        "expected": "            - \"Repatriation at actual cost and 24/7 assistance\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"Repatriation and 24/7 assistance listed, subject to policy conditions\"\n            - \"Visa refusal premium refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted\"\n            - \"Age limit field 74 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"€80,000 medical cover\"\n            - \"Schengen certificate, valid in every Schengen state\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted\"\n            - \"Schengen certificate listed; confirm territory and suitability with consulate\"\n            - \"Visa refusal refund listed; check conditions before purchase\"\n            - \"Age limit field 75 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "          badge: \"Pre-existing conditions\"",
+        "value": "          badge: \"Check medical history\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"",
+        "value": "            - \"Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy\""
+      },
+      {
+        "expected": "            - \"Travellers up to age 69\"",
+        "value": "            - \"Age limit field 69 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "      note: \"Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation. Residents of Russia: the comparison currently shows only the Vyv International Assistance plans (Silver and Gold) for a Schengen visa.\"",
+        "value": "      note: \"These examples were obtained without trip cancellation cover. Availability depends on residence, age and dates; a visa refusal premium refund is distinct from trip cancellation.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-visa-schengen-ressortissants-russes",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance visa Schengen pour ressortissants russes : les nouvelles règles de 2025",
+        "value": "Visa Schengen des ressortissants russes : assurance, résidence et entrées"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Visa Schengen 2025 : Assurance pour citoyens russes",
+        "value": "Visa Schengen Russie : assurance et règles de résidence"
+      },
+      {
+        "field": "description",
+        "expected": "Les ressortissants russes doivent présenter une assurance de 30 000 € pour chaque visa Schengen. Depuis fin 2025, le passage aux visas à entrée unique impose une attestation par voyage.",
+        "value": "Vérifiez l’assurance de 30 000 €, les règles des demandeurs russes résidant en Russie, les exceptions et les restrictions consulaires applicables."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "depuis novembre 2025, l'Union européenne privilégie l'octroi de visas à entrée unique pour les ressortissants russes. Chaque projet de voyage nécessite donc une nouvelle demande de visa et, systématiquement, une nouvelle attestation d'assurance dédiée.",
+        "value": "depuis novembre 2025, des règles adaptées visent les ressortissants russes qui résident en Russie et y déposent leur demande. Des visas à entrée unique sont généralement délivrés à ces demandeurs, sauf exceptions ; vérifiez l’assurance pour chaque séjour concerné."
+      },
+      {
+        "expected": "une décision de la Commission européenne impose la délivrance de visas à entrée unique, sauf exceptions limitées, avec des contrôles renforcés.",
+        "value": "une décision de la Commission européenne encadre les visas à entrées multiples des ressortissants russes résidant et demandant leur visa en Russie. Le 17 décembre 2026, la Commission a également publié des orientations actualisées ; vérifiez les exigences actuelles du consulat et les passeports reconnus."
+      },
+      {
+        "expected": "le minimum légal est suffisant pour valider la demande.",
+        "value": "ce minimum ne garantit pas l’acceptation du dossier : les autres critères d’assurance et de visa restent applicables."
+      },
+      {
+        "expected": "Si aucune offre n'est affichée pour votre profil, cela signifie qu'aucun contrat n'est actuellement disponible à la souscription pour votre situation.",
+        "value": "Si aucune offre n’est affichée, cela signifie qu’aucune offre tarifée n’a été retournée pour la recherche ; d’autres assureurs peuvent avoir leurs propres critères."
+      },
+      {
+        "expected": "Le système de visa à entrée unique impose une nouvelle preuve d'assurance pour chaque séjour.",
+        "value": "Pour une nouvelle demande à entrée unique, vérifiez l’attestation couvrant le séjour ; une police existante peut convenir si elle respecte les exigences. Pour les visas à entrées multiples, vérifiez les obligations pour les séjours ultérieurs."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, avec des règles plus strictes. Depuis une décision de la Commission de novembre 2025, ils reçoivent en principe des visas à entrée unique, sauf exceptions limitées, avec des vérifications renforcées. Plusieurs États membres appliquent en plus des restrictions nationales.",
+        "value": "    a: \"Les ressortissants russes résidant et déposant leur demande en Russie sont généralement soumis aux règles de novembre 2025 sur l’entrée unique, sous réserve d’exceptions. Vérifiez les orientations de décembre 2026 et les restrictions nationales.\""
+      },
+      {
+        "expected": "    a: \"En pratique oui : avec un visa à entrée unique, chaque demande exige une attestation couvrant ce séjour, d’au moins 30 000 € valable dans tous les États Schengen.\"",
+        "value": "    a: \"Une nouvelle demande à entrée unique exige une preuve d’assurance pour le séjour prévu. Une police déjà souscrite peut convenir si elle satisfait aux critères ; le visa à entrées multiples suit les règles propres à chaque séjour.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour.\"",
+        "value": "  intro: \"Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Rapatriement aux frais réels, assistance 24 h/24\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"Rapatriement et assistance 24 h/24 indiqués, selon les conditions\"\n            - \"Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions\"\n            - \"Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "            - \"80 000 € de frais médicaux\"\n            - \"Attestation Schengen, valable dans tous les États Schengen\"\n            - \"Prime remboursée en cas de refus de visa (voir IPID)\"\n            - \"Voyageurs jusqu’à 75 ans\"",
+        "value": "            - \"80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités\"\n            - \"Attestation Schengen indiquée ; vérifier territoire et exigences du consulat\"\n            - \"Remboursement de prime sur refus indiqué ; vérifier les conditions\"\n            - \"Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "          badge: \"Maladies préexistantes\"",
+        "value": "          badge: \"Antécédents à vérifier\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions\""
+      },
+      {
+        "expected": "            - \"Voyageurs jusqu’à 69 ans\"",
+        "value": "            - \"Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité\""
+      },
+      {
+        "expected": "      note: \"Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation. Résidents en Russie : pour un visa Schengen, le comparateur n’affiche actuellement que les formules de Vyv International Assistance (Silver et Gold).\"",
+        "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
+      }
+    ]
   }
 ]
