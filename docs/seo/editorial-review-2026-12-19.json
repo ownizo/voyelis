@@ -4278,5 +4278,450 @@
         "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
       }
     ]
+  },
+  {
+    "from": "/guides/travel-insurance-over-75",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance over 75: prices, eligibility and medical cover",
+        "expected": "Travel Insurance for Travellers Aged 75 and Over"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Travel Insurance Over 75: Quotes and Age Limits",
+        "expected": "Travel Insurance Over 75: Costs and Policy Limits"
+      },
+      {
+        "field": "description",
+        "value": "Compare example prices at age 75 from the UK and France. Check medical exclusions, excesses, trip duration, repatriation and eligibility before choosing a policy.",
+        "expected": "Planning a trip at 75? Discover how age impacts your travel insurance options, pricing, and the essential medical coverage details you need to check before you book."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While you can still secure comprehensive cover, the market becomes more selective, and premiums often reflect the increased risk insurers associate with older age groups.",
+        "value": "Some insurers continue to offer single-trip cover, while others set age limits or apply different premiums and conditions."
+      },
+      {
+        "expected": "based on data from 15 December 2026.",
+        "value": "using live comparison results from 19 December 2026, for one hypothetical traveller per quote."
+      },
+      {
+        "expected": "| UK resident, aged 35 | 6 | £29 (MGEN WorldSecure Basic) | €300,000 |",
+        "value": "| UK resident, aged 35 | 6 | £28.96 (MGEN WorldSecure Basic) | €300,000 |"
+      },
+      {
+        "expected": "| UK resident, aged 75 | 3 | £53 (Mutuaide World Travel) | €300,000, excess €50 |",
+        "value": "| UK resident, aged 75 | 3 | £53.01 (Mutuaide World Travel) | €300,000, excess €50 |"
+      },
+      {
+        "expected": "| French resident, aged 75 | 6 | €33 (Mutuaide Go Protect) | €300,000, excess €30 |",
+        "value": "| French resident, aged 75 | 6 | €33.45 (Mutuaide Go Protect) | €300,000, excess €30 |"
+      },
+      {
+        "expected": "For instance, in France, providers like AIG SafeTrip Tourism and MGEN Go Explore+ offer higher medical expense limits of €500,000 for premiums between €90 and €101.",
+        "value": "In the French quote, AIG SafeTrip Tourism (€90.40) and MGEN Go Explore + (€100.57) listed €500,000 in medical expenses. That higher limit does not establish that a particular existing illness is covered."
+      },
+      {
+        "expected": "Your age on the day you travel is what determines eligibility, not your age at the time of booking.",
+        "value": "Check whether the policy uses age at departure or another date, particularly for annual renewals."
+      },
+      {
+        "expected": "Ensure this is covered at actual cost and includes a medical escort if required;",
+        "value": "Check the limits, authorisation process and whether a medical escort is included if medically necessary;"
+      },
+      {
+        "expected": "You must declare these accurately. Check if they are accepted or excluded;",
+        "value": "Answer the insurer's questions accurately. Ask which conditions and complications are covered or excluded;"
+      },
+      {
+        "expected": "Verify that the policy covers the illness of family members, such as a spouse, child, or grandchild.",
+        "value": "If cancellation matters, check whether illness of a spouse, child or grandchild qualifies and whether pre-existing conditions are excluded."
+      },
+      {
+        "expected": "Be aware that many policies for this age group include a small excess, typically between €30 and €50, for medical claims.",
+        "value": "In these quotes, the cheapest options for age 75 had medical excesses of €30 or €50. Other policies can differ."
+      },
+      {
+        "expected": "single-trip policies remain a reliable and accessible alternative.",
+        "value": "compare single-trip policies, which may have different eligibility rules."
+      },
+      {
+        "expected": "the quotes provided here were accurate as of 15 December 2026. Voyelis does not sell insurance; all policies are provided by HelloSafe.",
+        "value": "the illustrative quotes were obtained on 19 December 2026 and are not binding. Voyelis provides a comparison tool; insurance is distributed by HelloSafe or authorised partners where required and issued by the insurer. Check the contract before purchasing."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Each policy sets its own maximum age at departure. Some stop at 70 or 75, others accept travellers into their 90s. The comparison only shows the policies that accept the exact age you enter.\"",
+        "value": "    a: \"Age criteria vary by insurer, product, trip duration and residence. Enter your actual age and review the insurer’s eligibility rules; a displayed offer is not confirmation of acceptance.\""
+      },
+      {
+        "expected": "    a: \"Medical claims abroad are more frequent and hospital stays longer with age, so insurers price the risk higher. The gap also depends on where you live: in our quotes, the cheapest offer at 75 was the same price as at 35 for a French resident, but almost double for a UK resident.\"",
+        "value": "    a: \"Premiums can reflect age and the products available. In our 19 December 2026 UK-to-Spain example, the cheapest offer at 75 was £53.01 compared with £28.96 at 35. Prices vary across trips and residence countries.\""
+      },
+      {
+        "expected": "    a: \"Sometimes, but many annual multi-trip policies stop accepting new travellers at 74 or 79. If you are close to the limit, compare single-trip policies too.\"",
+        "value": "    a: \"Some annual policies set different age and duration limits from single-trip plans. Check the policy’s enrolment and renewal rules and compare both options.\""
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "**Yes, you can still buy travel insurance at 75**, but fewer policies accept you and the price is higher. In our comparison on 15 December 2026, a UK resident aged 75 going to Spain for 14 days had **3 offers from £53**, against 6 offers from £29 at 35. A French resident aged 75 on the same trip still had **6 offers from €33**.",
+      "value": "In hypothetical quotes on 19 December 2026 for one traveller to Spain (1–14 April 2027, no cancellation option), a UK resident aged 75 had 3 offers from £53.01; age 35 had 6 from £28.96. A French resident aged 75 had 6 from €33.45. Eligibility, price, medical exclusions and repatriation depend on the policy and details entered."
+    }
+  },
+  {
+    "from": "/fr/guides/assurance-croisiere-seniors-plus-75-ans",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Croisière après 75 ans : vérifier son assurance voyage avant de réserver",
+        "expected": "Assurance croisière pour les seniors de 75 ans et plus"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance croisière après 75 ans : les garanties à vérifier",
+        "expected": "Assurance croisière seniors 75 ans et plus : Guide"
+      },
+      {
+        "field": "description",
+        "value": "Préparez votre croisière après 75 ans : soins à bord, évacuation en mer, escales, annulation, âge limite et exclusions médicales à examiner.",
+        "expected": "Vous avez 75 ans ou plus et prévoyez une croisière ? Découvrez comment choisir une assurance voyage adaptée aux spécificités maritimes et aux limites d'âge des assureurs."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Avant de valider votre réservation, assurez-vous que votre contrat d'assurance voyage couvre explicitement les croisières.",
+        "value": "Avant de réserver, vérifiez que le contrat envisagé accepte le type de croisière et votre âge."
+      },
+      {
+        "expected": "Il est crucial de comprendre les modalités d'organisation des soins médicaux à bord, les conditions de débarquement médicalisé et les procédures d'évacuation sanitaire, souvent complexes en mer.",
+        "value": "Demandez à l’assureur comment sont organisés les soins à bord, le débarquement médicalisé et l’évacuation en mer. Ces prestations peuvent relever de garanties et de plafonds distincts. La CEAM ne couvre pas le sauvetage ni le rapatriement."
+      },
+      {
+        "expected": "Si votre voyage inclut un vol d'approche, une nuit d'hôtel avant l'embarquement et votre cabine, votre assurance doit couvrir l'ensemble de ces prestations.",
+        "value": "Si vous réservez un vol d’approche, une nuit d’hôtel et une cabine, vérifiez quelles prestations sont assurables et si elles entrent toutes dans la base de calcul de l’annulation ou de l’interruption."
+      },
+      {
+        "expected": "En cas de retard de vol entraînant une correspondance manquée, vérifiez que votre contrat prend en charge les nuits d'hôtel perdues et le remboursement des frais non récupérables liés à votre croisière.",
+        "value": "Un retard de vol qui vous fait manquer l’embarquement ne déclenche pas automatiquement un remboursement des nuits perdues ou de la croisière. Lisez les motifs garantis, les seuils et les justificatifs et vérifiez aussi les obligations de l’organisateur."
+      },
+      {
+        "expected": "Le comparateur HelloSafe vous présente les solutions disponibles en fonction des informations que vous avez saisies.",
+        "value": "Le comparateur Voyelis présente des offres distribuées par HelloSafe selon le profil saisi. Une offre affichée ne confirme pas à elle seule l'acceptation d'un état de santé ou d'un sinistre."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-apres-80-ans",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage après 80 ans : comparer à 85 et 90 ans",
+        "expected": "Assurance voyage après 80 ans : les solutions disponibles"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage Après 80 Ans : Offres à 85 et 90 Ans",
+        "expected": "Assurance voyage après 80, 85 et 90 ans : guide pratique"
+      },
+      {
+        "field": "description",
+        "value": "Exemples de devis à 85 et 90 ans pour un voyage en Espagne : âge limite, franchises, rapatriement et exclusions liées aux maladies préexistantes.",
+        "expected": "Voyager après 80 ans est possible. Découvrez les contrats qui acceptent les seniors, comment gérer les maladies préexistantes et comparer les offres selon votre âge exact."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En tant que comparateur, Voyelis vous accompagne pour identifier les offres distribuées par HelloSafe adaptées à votre profil.",
+        "value": "Voyelis est un outil de comparaison ; les offres sont distribuées par HelloSafe. La disponibilité dépend de la résidence, de l’âge et du séjour."
+      },
+      {
+        "expected": "Il est impératif de retenir que l'âge pris en compte par les assureurs est celui que vous aurez le jour de votre départ, et non celui au moment de la réservation.",
+        "value": "Vérifiez la date à laquelle le contrat apprécie votre âge, notamment pour le renouvellement des assurances annuelles."
+      },
+      {
+        "expected": "Les offres ci-dessous sont accessibles via notre comparateur pour les résidents de l'UE, de l'EEE et de Suisse. Les limites d'âge et les garanties peuvent évoluer ; veuillez consulter l'IPID de chaque contrat pour plus de précisions.",
+        "value": "Le 19 décembre 2026, deux devis hypothétiques pour un résident français, âgé de 85 puis de 90 ans, en Espagne du 1er au 14 avril 2027, sans option annulation, ont affiché les mêmes deux offres : Go Protect à 48,93 € et SafeTrip Tourism à 90,40 €. Les limites du catalogue ne sont pas une promesse d’acceptation pour chaque pays ou état de santé. Consultez les conditions du contrat."
+      },
+      {
+        "expected": "| Go Protect | Mutuaide | Jusqu’à 99 ans | Maladies préexistantes couvertes (sous conditions), annulation jusqu’à 12 000 €, frais médicaux jusqu’à 300 000 € |",
+        "value": "| Go Protect | Mutuaide | Catalogue : 99 ans | Frais médicaux en Europe jusqu’à 300 000 €, franchise 30 €. Certaines affections préexistantes sont exclues, notamment non stabilisées ou récemment hospitalisées. Annulation selon option et conditions. |"
+      },
+      {
+        "expected": "| SafeTrip Tourism | AIG | Jusqu’à 98 ans | Maladies préexistantes couvertes (sous conditions), frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels |",
+        "value": "| SafeTrip Tourism | AIG | Catalogue : 98 ans | Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels selon conditions. Les affections préexistantes non consolidées sont exclues ; la prise en charge d’une pathologie précise n’est pas confirmée. |"
+      },
+      {
+        "expected": "Pour les résidents hors UE/EEE et Suisse, le contrat World Travel (Mutuaide) accepte les voyageurs jusqu’à 84 ans. Actuellement, notre comparateur ne propose pas d'offres pour les résidents de ces zones âgés de 85 ans ou plus.",
+        "value": "Pour les résidents d’autres pays, vérifiez la disponibilité selon votre pays. La limite d’âge de World Travel est indiquée à 84 ans dans le catalogue. L’absence d’une offre dans un devis ne signifie pas qu’aucun assureur du marché ne peut couvrir votre voyage."
+      },
+      {
+        "expected": "Questionnaire médical : Il devient souvent plus détaillé. Soyez parfaitement sincère lors de vos déclarations, car une pathologie non déclarée peut entraîner un refus de prise en charge.",
+        "value": "Questionnaire et exclusions médicales : répondez exactement aux questions éventuelles et vérifiez les exclusions, même lorsqu’aucun questionnaire n’est demandé."
+      },
+      {
+        "expected": "Les hospitalisations peuvent être plus longues pour les seniors. Visez un plafond élevé pour éviter tout reste à charge important.",
+        "value": "Comparez les frais de soins dans le pays visité, les plafonds, les franchises et les exclusions ; un plafond élevé n’écarte pas tout reste à charge."
+      },
+      {
+        "expected": "Les offres affichées seront celles réellement disponibles pour votre âge et votre pays de résidence.",
+        "value": "Les offres affichées correspondent à la simulation ; les conditions d’éligibilité et la couverture de chaque pathologie restent à vérifier."
+      },
+      {
+        "expected": "*Note : Voyelis ne vend pas d'assurance ; les contrats sont vendus par HelloSafe. Synthèse établie à partir des données du comparateur en décembre 2026.*",
+        "value": "*Voyelis ne distribue pas d’assurance ; HelloSafe intervient comme intermédiaire et les assureurs fournissent la couverture. Exemples datés du 19 décembre 2026, tarifs variables et non contractuels.*"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Oui, si vous résidez dans l’UE, l’EEE ou en Suisse : dans notre comparateur, Go Protect (Mutuaide) accepte les voyageurs jusqu’à 99 ans et SafeTrip Tourism (AIG) jusqu’à 98 ans.\"",
+        "value": "    a: \"Certaines offres restent accessibles. Nos simulations du 19 décembre 2026 pour un résident français à 85 et 90 ans, allant en Espagne, ont affiché Go Protect et SafeTrip Tourism. Vérifiez votre propre profil et les exclusions.\""
+      },
+      {
+        "expected": "    a: \"En général oui : le prix augmente avec l’âge. Comparez avec l’âge exact de chaque voyageur, car les prix et le nombre d’offres changent à certains âges.\"",
+        "value": "    a: \"Le prix et le nombre d’offres peuvent évoluer avec l’âge, mais pas systématiquement à chaque anniversaire. Comparez le profil exact de chaque voyageur.\""
+      },
+      {
+        "expected": "    a: \"En général non, mais il faut répondre sincèrement au questionnaire médical. Une maladie non déclarée peut entraîner un refus de prise en charge.\"",
+        "value": "    a: \"Les formalités varient. Répondez sincèrement aux questions éventuelles et vérifiez les exclusions même sans examen ni questionnaire.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "          badge: \"Jusqu’à 99 ans\"",
+        "value": "          badge: \"Limite catalogue : 99 ans\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 99 ans\"",
+        "value": "            - \"Limite catalogue : 99 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Annulation pour tout motif justifié, jusqu’à 12 000 €\"",
+        "value": "            - \"Affections non stabilisées ou récemment hospitalisées exclues ; vérifier ses antécédents\"\n            - \"Annulation sur motif garanti, selon option et conditions\""
+      },
+      {
+        "expected": "            - \"Frais médicaux jusqu’à 300 000 €, rapatriement aux frais réels\"",
+        "value": "            - \"Dans le devis Espagne : 300 000 € de frais médicaux, franchise 30 €, rapatriement aux frais réels selon conditions\""
+      },
+      {
+        "expected": "          badge: \"Jusqu’à 98 ans\"",
+        "value": "          badge: \"Limite catalogue : 98 ans\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 98 ans\"",
+        "value": "            - \"Limite catalogue : 98 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels\"",
+        "value": "            - \"Affections préexistantes non consolidées exclues ; couverture précise à confirmer\"\n            - \"Dans le devis Espagne : frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels selon conditions\""
+      },
+      {
+        "expected": "            - \"Annulation jusqu’à 12 000 € et interruption de séjour\"",
+        "value": "            - \"Annulation et interruption selon garanties souscrites et conditions\""
+      },
+      {
+        "expected": "          badge: \"Jusqu’à 84 ans\"",
+        "value": "          badge: \"Limite catalogue : 84 ans\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 84 ans\"",
+        "value": "            - \"Limite catalogue : 84 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Garantie annulation incluse\"",
+        "value": "            - \"Vérifier la garantie annulation et ses motifs\""
+      },
+      {
+        "expected": "      note: \"Résidents hors UE/EEE et Suisse âgés de 85 ans ou plus : le comparateur n’affiche actuellement aucun contrat.\"",
+        "value": "      note: \"Si aucun résultat ne s’affiche pour votre résidence et votre âge, cherchez une solution spécialisée ; ce n’est pas une preuve d’absence d’assurance sur le marché.\""
+      }
+    ]
+  },
+  {
+    "from": "/travel-insurance/seniors",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance for seniors: compare cover over 65, 70 and 80",
+        "expected": "Travel Insurance for Seniors: A Guide to Over 65s and 70s"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Senior Travel Insurance Over 65, 70 and 80",
+        "expected": "Travel Insurance for Over 65s & 70s: Costs & Age Limits"
+      },
+      {
+        "field": "description",
+        "value": "Compare real example quotes for older travellers and check eligibility, medical exclusions, repatriation, cancellation and annual trip limits.",
+        "expected": "Compare senior travel insurance options. See real quotes for travellers aged 65 to 99, including guidance on pre-existing conditions, repatriation, and age-related policy limits."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Medical limit | Prefer high limits; hospital stays tend to last longer with age |",
+        "value": "| Medical limit | Check the cost of medical care at the destination, limits, exclusions and excess |"
+      },
+      {
+        "expected": "| Repatriation | At actual cost, including a medical escort if needed |",
+        "value": "| Repatriation | Check limits, prior approval and the conditions for any medical escort |"
+      },
+      {
+        "expected": "| Cancellation | Illness of a spouse, child or grandchild among the covered reasons |",
+        "value": "| Cancellation | Check whether illness of a spouse, child or grandchild qualifies and any exclusions |"
+      },
+      {
+        "expected": "Premiums do rise with age, but the most significant change is often the narrowing of available policy choices as age limits are reached.",
+        "value": "Premiums and available policies can change with age. The same price can apply at different ages, while the choice of plans narrows."
+      },
+      {
+        "expected": "| --- | --- | --- | --- | --- |\n| 35 (for reference) | 6 | £28.92 | 6 | £41.17 |\n| 65 | 5 | £39.22 | 5 | £84.32 |",
+        "value": "| --- | --- | --- | --- | --- |\n| 65 | 5 | £39.22 | 5 | £84.32 |"
+      },
+      {
+        "expected": "At 65, the cheapest basic policy available to a 35-year-old is no longer offered. The Mutuaide Safe Start policy becomes the entry-level option at £39.22 for Spain, which lists pre-existing conditions as covered. This price point remained consistent for ages 66, 67, 68 and 69.",
+        "value": "In the recorded age-65 Spain quote, Mutuaide Safe Start was the lowest-priced offer at £39.22. The catalogue indicated pre-existing condition cover, but individual conditions and exclusions must be checked. The cited file does not establish prices for each age between 65 and 70."
+      },
+      {
+        "expected": "From 70 onwards, the Safe Start policy is no longer available. For Spain, travellers can choose between",
+        "value": "At the quoted ages 70, 75 and 80, Safe Start was not returned. The Spain quotes listed"
+      },
+      {
+        "expected": "For the USA, the choice is limited to Mutuaide World Travel at £105.89.",
+        "value": "For the USA, these same age profiles returned one offer, Mutuaide World Travel at £105.89."
+      },
+      {
+        "expected": "This demonstrates that once you pass the 70-year threshold, you are not necessarily paying more than a 70-year-old.",
+        "value": "These examples show that the premium does not necessarily rise at each birthday; other trips and profiles may differ."
+      },
+      {
+        "expected": "The table below summarises the availability observed in our comparison as of December 2026, segmented by your country of residence:",
+        "value": "The historical product limits below are indications from the catalogue, not promises of eligibility across every country. For reference, our additional hypothetical France-to-Spain quotes on 19 December 2026 for 1–14 April 2027, with no cancellation option selected, returned six offers at age 75 and two at ages 85 and 90. The two higher-age offers were Mutuaide Go Protect (€48.93) and AIG SafeTrip Tourism (€90.40)."
+      },
+      {
+        "expected": "| 70–74 | Most policies, including IMA Secure Gold (to 74) | World Travel, Go Explore, Go Explore + |",
+        "value": "| 70–74 | Check residence and product age limits | UK example: World Travel, Go Explore, Go Explore + |"
+      },
+      {
+        "expected": "| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (to 79); Safe World annual for UK residents (to 79) |",
+        "value": "| 75–79 | French age-75 example included Go Protect, SafeTrip Tourism, World Travel and Go Explore + | UK age-75 example: World Travel, Go Explore and Go Explore +; check annual eligibility separately |"
+      },
+      {
+        "expected": "| 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (to 84) |",
+        "value": "| 80–84 | Go Protect and SafeTrip Tourism list higher catalogue age limits; availability depends on residence | UK age-80 Spain example: World Travel, Go Explore and Go Explore + |"
+      },
+      {
+        "expected": "| 85 and over | Go Protect (to 99), AIG SafeTrip Tourism (to 98) | No policy currently shown |",
+        "value": "| 85 and over | French examples at 85 and 90: Go Protect (catalogue 99), SafeTrip Tourism (catalogue 98) | Check exact residence and age; seek a specialist if no offer is returned |"
+      },
+      {
+        "expected": "Failing to declare a pre-existing medical condition is the most frequent cause of rejected claims.",
+        "value": "Missing or incorrect medical information can affect cover or a claim. Even without a medical questionnaire, exclusions may apply."
+      },
+      {
+        "expected": "In our current comparison, the Mutuaide Go Protect and AIG SafeTrip Tourism policies offer pre-existing condition coverage for residents of the EU, EEA and Switzerland. UK residents up to age 69 can access the Mutuaide Safe Start single-trip policy, while those up to 79 may consider the annual Safe World policy, both of which list pre-existing condition cover. For residents of the US and Australia, none of the policies currently listed in our comparison includes this coverage.",
+        "value": "In the French quote, Go Protect listed pre-existing conditions as included subject to exclusions, including unstable or recently hospitalised conditions. SafeTrip Tourism excluded non-consolidated pre-existing conditions; its catalogue did not confirm an individual condition as covered. The UK age-65 Safe Start and Safe World examples listed pre-existing cover under conditions. Do not assume the same eligibility for another age, residence or medical history; seek written confirmation if necessary."
+      },
+      {
+        "expected": "always carry your prescriptions in their original packaging and obtain a doctor's letter if you are travelling with injectables or controlled medications.",
+        "value": "check the destination’s rules for medicines and whether the prescription, packaging or a doctor’s letter is required."
+      },
+      {
+        "expected": "the annual policy becomes more cost-effective if you take approximately nine European trips a year, or fewer if your travels include long-haul destinations. Safe World is available to travellers up to age 79.",
+        "value": "nine identical single-trip premiums would exceed the annual premium. Compare equivalent benefits, duration and exclusions before drawing a conclusion. Safe World's catalogue age limit is 79; confirm current eligibility and renewal terms."
+      },
+      {
+        "expected": "which should include provisions for a medical escort or specialised transport if required.",
+        "value": "and ask how the insurer authorises a medical escort or specialised transport when necessary."
+      },
+      {
+        "expected": "Cruises present unique risks, as onboard medical centres are private facilities and emergency evacuations at sea are exceptionally expensive.",
+        "value": "Cruises can involve separate onboard medical charges and costly evacuation at sea. Check that the contract covers the cruise itinerary and relevant assistance."
+      },
+      {
+        "expected": "If you select cancellation cover and no results appear, try searching without it; some policies, such as Mutuaide World Travel, include cancellation as a standard feature.",
+        "value": "If a search with cancellation selected returns no results, check the selection and available alternatives. Do not buy an offer without confirming whether it includes the cancellation protection you require."
+      },
+      {
+        "expected": "Please note that Voyelis does not sell insurance; all policies are provided by HelloSafe.",
+        "value": "Voyelis is a comparison and marketing tool, not an insurance intermediary. Insurance is distributed by HelloSafe or authorised partners where required and issued by the insurer."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Not necessarily. Many standard policies still accept you, but the price rises with age and some limit the trip length or ask more medical questions. We cover over-65 and over-70 travellers on this single page because the checks are the same.\"",
+        "value": "    a: \"Not necessarily. Some standard policies remain available, but eligibility, price, medical exclusions and trip duration vary. Compare your exact profile.\""
+      },
+      {
+        "expected": "    a: \"Yes, when the insurer asks. An undeclared condition can lead to a refused claim, even for an unrelated emergency. Answer the medical questions honestly and keep a copy.\"",
+        "value": "    a: \"Answer every medical question accurately and retain a copy. A condition may be excluded even without a questionnaire; the effect of inaccurate information depends on the contract and applicable law.\""
+      },
+      {
+        "expected": "    a: \"Yes, but fewer policies accept you. In our comparison, residents of the EU, EEA or Switzerland can still choose Go Protect (to 99) or AIG SafeTrip Tourism (to 98); UK residents can choose World Travel up to 84. Enter each traveller's exact age to see what is available.\"",
+        "value": "    a: \"Some policies remain available. French examples at ages 85 and 90 returned Go Protect and SafeTrip Tourism. A UK age-80 quote returned World Travel. Check your actual residence, age, duration and contract exclusions.\""
+      },
+      {
+        "expected": "    a: \"In our live quotes of 10 December 2026 for a UK resident (14 days, 1–14 March 2027, no cancellation cover), the cheapest policy cost £39.22 for Spain and £84.32 for the USA at age 65, against £28.92 and £41.17 at age 35. Prices depend on destination, length, cover and your medical answers.\"",
+        "value": "    a: \"In the recorded quotes of 10 December 2026 for a UK resident (1–14 March 2027, no cancellation option), the cheapest age-65 offer cost £39.22 for Spain and £84.32 for the USA. These are historical examples; actual prices and benefits vary.\""
+      },
+      {
+        "expected": "    a: \"Yes. In our comparison, UK residents up to 69 can choose Mutuaide Safe Start (single trip) and up to 79 the annual Safe World policy, both listing pre-existing conditions as covered under conditions. EU, EEA and Swiss residents have Go Protect (to 99) and AIG SafeTrip Tourism (to 98).\"",
+        "value": "    a: \"Some products list limited cover for pre-existing conditions. For example, Go Protect excludes unstable and recently hospitalised conditions, and SafeTrip Tourism excludes non-consolidated conditions. UK age-65 quotes listed Safe Start and Safe World under conditions. Confirm your condition with the insurer.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Availability depends on your country of residence and on each traveller's age. These are the policies the comparison currently lists for senior travellers.\"",
+        "value": "  intro: \"Examples from December 2026 quotes and catalogue data; availability, medical cover and options depend on the exact traveller and trip.\""
+      },
+      {
+        "expected": "            - Single-trip policy shown to UK residents up to age 69",
+        "value": "            - \"Single-trip policy in the UK age-65 example; catalogue limit 69, eligibility varies\""
+      },
+      {
+        "expected": "            - Pre-existing conditions listed as covered (conditions apply)\n            - Medical expenses up to €500,000, €30 excess",
+        "value": "            - \"Pre-existing conditions listed under conditions; verify individual exclusions\"\n            - \"In the UK age-65 example, €500,000 medical limit, €30 excess\""
+      },
+      {
+        "expected": "            - Accepts travellers up to age 84",
+        "value": "            - \"Catalogue age limit 84, subject to eligibility\""
+      },
+      {
+        "expected": "            - Trip cancellation cover included",
+        "value": "            - \"Check cancellation cover, covered reasons and exclusions\""
+      },
+      {
+        "expected": "            - Repatriation at actual cost and 24/7 assistance",
+        "value": "            - \"Repatriation at actual cost and 24/7 assistance, according to the policy\""
+      },
+      {
+        "expected": "            - Annual multi-trip policy, trips up to 90 days each",
+        "value": "            - \"Annual multi-trip example; verify the maximum trip duration and eligibility\""
+      },
+      {
+        "expected": "            - Pre-existing conditions listed as covered (conditions apply)\n            - Accepts travellers up to age 79\n            - Cancellation for any justified reason",
+        "value": "            - \"Pre-existing conditions listed under conditions; verify individual exclusions\"\n            - \"Catalogue age limit 79; confirm renewal rules\"\n            - \"Check whether cancellation and your reasons are covered\""
+      },
+      {
+        "expected": "      note: \"Tip: if no offer appears when you add cancellation cover, try without it, because World Travel already includes cancellation. For single trips, UK residents up to 69 can choose Safe Start, which lists pre-existing conditions as covered; from 70, the annual Safe World policy (to 79) is the UK option that lists it. None of the policies shown to residents of the US and Australia lists that cover. Declare your conditions when asked and check the exclusions in the IPID before buying.\"",
+        "value": "      note: \"If no offer matches your profile, consider specialist options. Do not remove cancellation from the search and assume it is included. Check the insurer’s medical and cancellation conditions before purchase.\""
+      },
+      {
+        "expected": "            - Accepts travellers up to age 99\n            - Pre-existing conditions listed as covered (conditions apply)\n            - Cancellation for any justified reason, up to €12,000\n            - Medical expenses up to €300,000, repatriation at actual cost",
+        "value": "            - \"Catalogue age limit 99, subject to eligibility\"\n            - \"Unstable and recently hospitalised pre-existing conditions excluded\"\n            - \"Cancellation subject to purchased option and covered reasons\"\n            - \"Spain example: €300,000 medical cover, €30 excess; repatriation according to policy\""
+      },
+      {
+        "expected": "            - Accepts travellers up to age 98\n            - Pre-existing conditions listed as covered (conditions apply)\n            - Medical expenses up to €500,000, repatriation at actual cost\n            - Cancellation up to €12,000 and trip interruption cover",
+        "value": "            - \"Catalogue age limit 98, subject to eligibility\"\n            - \"Non-consolidated pre-existing conditions excluded; individual cover not confirmed\"\n            - \"Spain example: €500,000 medical cover; repatriation according to policy\"\n            - \"Cancellation and trip interruption subject to selected cover and terms\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Yes, you can get travel insurance over 65 and over 70, and it need not cost much: on 10 Dec 2026, 14 days in Spain for a UK resident started at £39.22 at 65 and £52.94 at 70 to 80. But age limits, medical questions and prices vary by insurer and by product; annual and long-stay policies often have stricter age limits than single-trip cover. Choose high medical limits and repatriation at actual cost, declare your conditions exactly as asked, and compare only the offers available for each traveller’s exact age, as the comparison below does.",
+      "value": "Some policies accommodate older travellers. In historical UK-to-Spain quotes of 10 December 2026 (1–14 March 2027, no cancellation option), prices started at £39.22 at 65 and £52.94 at 70, 75 and 80. Check current eligibility, medical exclusions, maximum trip length, repatriation and cancellation terms. The comparison is not confirmation that a specific condition is insured."
+    }
   }
 ]
