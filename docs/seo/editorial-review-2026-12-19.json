@@ -1094,5 +1094,257 @@
         "value": "| Présence d'un proche | Selon la garantie, la durée d’hospitalisation et les plafonds applicables |"
       }
     ]
+  },
+  {
+    "from": "/guides/travel-insurance-pregnancy",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance During Pregnancy: Coverage and Limitations",
+        "value": "Travelling while pregnant: what to check in your insurance"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance During Pregnancy: What is Covered",
+        "value": "Pregnancy travel insurance: complications and exclusions"
+      },
+      {
+        "field": "description",
+        "expected": "Understand how travel insurance handles pregnancy. Learn about coverage for unexpected complications, policy week limits, and why routine care is excluded.",
+        "value": "Compare pregnancy travel cover, emergency complications, policy week limits, cancellation and newborn care. Check your airline rules and ask your clinician."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Pregnancy is not considered an illness, meaning standard policies will not cover routine antenatal care, scans, or a normal birth abroad. Instead, coverage focuses on unforeseen complications.",
+        "value": "Pregnancy itself is not an illness. Routine antenatal care, scans and planned delivery are generally outside standard travel cover. Check the exact wording for unexpected pregnancy complications, premature labour and care for a newborn."
+      },
+      {
+        "expected": "Most travel insurance providers offer cover for unexpected pregnancy complications, provided you are within the specific week limit defined by your policy. Typical inclusions often feature:",
+        "value": "Some policies cover unforeseen pregnancy complications, subject to their definition, week limits and other exclusions. Before booking, check whether these situations are insured:"
+      },
+      {
+        "expected": "- Emergency medical treatment for complications such as pre-eclampsia, bleeding, or premature labour.",
+        "value": "- Emergency medical treatment for complications such as pre-eclampsia, bleeding or premature labour, where specifically covered."
+      },
+      {
+        "expected": "- Repatriation costs, provided your medical team and the insurer agree that travel is unsafe.",
+        "value": "- Medical repatriation if the assistance service authorises it under the contract and the treating clinicians consider the transfer appropriate."
+      },
+      {
+        "expected": "- Any medical expenses incurred after the week limit specified in your policy documentation.",
+        "value": "- Pregnancy-related medical expenses beyond any applicable week limit, or claims affected by an exclusion for travelling against medical advice. Check whether unrelated emergencies remain covered."
+      },
+      {
+        "expected": "- Pregnancies resulting from fertility treatment, which may be subject to different underwriting rules.",
+        "value": "- Some policies apply separate conditions to pregnancies following fertility treatment; ask whether your circumstances affect cover."
+      },
+      {
+        "expected": "Airlines impose strict limits on flying during pregnancy and often require a medical certificate after a certain week, with earlier restrictions typically applied to multiple pregnancies.",
+        "value": "Airlines set their own pregnancy travel limits and may ask for medical documentation. Multiple pregnancies may have earlier restrictions."
+      },
+      {
+        "expected": "| Week limit for complications | Defines the exact point when cover for pregnancy-related issues ceases |",
+        "value": "| Week limit for complications | Check when pregnancy-related cover may end, and what exceptions apply |"
+      },
+      {
+        "expected": "| Medical limit | Neonatal intensive care costs abroad can be extremely high |",
+        "value": "| Medical and newborn care | Check whether neonatal care is insured separately; a high medical limit for the parent does not establish cover for the baby |"
+      },
+      {
+        "expected": "| Pre-existing conditions | Conditions like gestational diabetes must be declared; see [pre-existing conditions](key:pre-existing) |",
+        "value": "| Pre-existing conditions | Answer any required medical questions accurately, including relevant gestational diabetes or earlier complications; see [pre-existing conditions](key:pre-existing) |"
+      },
+      {
+        "expected": "For many, the second trimester is the most comfortable period for travel. Regardless of when you choose to go, ensure you have high medical limits, thoroughly read the definition of pregnancy within your policy, and strictly adhere to the week limits set by both your insurer and your airline.",
+        "value": "Many pregnant travellers find mid-pregnancy more comfortable. Your clinician can advise whether your particular journey is appropriate. Review the insurance and airline conditions separately, including the cost of changing your return trip if necessary."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Pregnancy itself is not an illness, so routine check-ups and a normal birth are not covered. Many policies cover unexpected complications up to a certain week of pregnancy, which varies between insurers; read the definition before buying.",
+        "value": "    a: \"Pregnancy itself is not an illness. Routine care and planned delivery are generally outside standard travel cover. Read the policy definition of an insured complication, including any week limit and exclusions.\""
+      },
+      {
+        "expected": "    a: Becoming pregnant is not usually a covered reason to cancel. A pregnancy complication certified by a doctor, or a destination that becomes medically inadvisable, may be covered depending on the policy.",
+        "value": "    a: \"Becoming pregnant is not usually an insured reason in itself. Check whether medically certified complications qualify under the cancellation wording and whether a change in travel advice affects the cover.\""
+      },
+      {
+        "expected": "    a: Usually not. A baby born during the trip is generally not an insured person under the parent's policy, which is a major reason to avoid travelling late in pregnancy.",
+        "value": "    a: \"Do not assume the baby is automatically insured. Ask whether the policy covers neonatal treatment, premature birth and the baby's transport, and discuss your own travel timing with your clinician.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-senior-apres-infarctus",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage senior : voyager après un infarctus",
+        "value": "Voyager après un infarctus : quelles garanties vérifier chez les seniors ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage senior après un infarctus : nos conseils",
+        "value": "Après un infarctus : assurance voyage senior"
+      },
+      {
+        "field": "description",
+        "expected": "Vous avez fait un infarctus et prévoyez de voyager ? Découvrez comment choisir une assurance voyage adaptée et comprendre les limites des garanties médicales.",
+        "value": "Distinguez l’avis médical de l’acceptation d’assurance après un infarctus. Vérifiez les antécédents, les urgences cardiaques, l’annulation et le rapatriement."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Il est essentiel de distinguer l'avis de votre cardiologue, qui valide votre capacité physique à partir, de l'acceptation de votre dossier par un assureur.",
+        "value": "Il est essentiel de distinguer l’avis de votre cardiologue sur la possibilité de voyager de la décision de l’assureur concernant votre dossier."
+      },
+      {
+        "expected": "Une fois le feu vert médical obtenu, contactez l'assureur pour déclarer votre antécédent. Soyez précis sur la date de l'événement, la nature du suivi actuel et les hospitalisations passées.",
+        "value": "Avant de souscrire, demandez à l’assureur quelles informations médicales il exige et répondez précisément, notamment sur la date de l’infarctus, le suivi et les hospitalisations."
+      },
+      {
+        "expected": "Un rapatriement sanitaire peut être jugé médicalement nécessaire par les autorités locales sans pour autant être pris en charge par votre contrat.",
+        "value": "Un rapatriement sanitaire peut être jugé utile par l’équipe médicale sans être garanti par votre contrat. L’organisation et la prise en charge doivent être examinées avec l’assistance."
+      },
+      {
+        "expected": "les frais resteront à votre charge.",
+        "value": "les frais peuvent rester à votre charge."
+      },
+      {
+        "expected": "Le comparateur HelloSafe vous permet d'identifier les offres disponibles selon les informations que vous saisissez.",
+        "value": "Sur Voyelis, les offres remontées par l’intermédiaire HelloSafe correspondent aux critères saisis ; seule la documentation du produit et la confirmation de l’assureur permettent de vérifier la garantie."
+      },
+      {
+        "expected": "Pour vos déplacements en Europe, n'oubliez pas votre Carte européenne d'assurance maladie, bien qu'elle ne remplace pas une assurance voyage privée pour le rapatriement ou les frais de santé privés :",
+        "value": "Si vous êtes affilié à un régime ouvrant droit à la Carte européenne d’assurance maladie et partez en séjour temporaire dans un pays couvert, demandez votre CEAM. Elle ne couvre pas le rapatriement ni les soins hors du système public local :"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "  - q: \"Ce contrat est-il garanti à mon âge ?\"",
+        "value": "  - q: \"Un infarctus ancien est-il couvert par une assurance voyage ?\""
+      },
+      {
+        "expected": "    a: \"La disponibilité dépend de la résidence, des dates et du produit ; saisissez votre âge réel et vérifiez les critères.\"",
+        "value": "    a: \"Le délai écoulé depuis l’infarctus n’établit pas à lui seul la couverture. Vérifiez les exclusions d’antécédents et les informations médicales exigées par l’assureur.\""
+      },
+      {
+        "expected": "  - q: \"Puis-je me fier au seul tarif affiché ?\"",
+        "value": "  - q: \"L’accord de l’assureur signifie-t-il que je peux voyager ?\""
+      },
+      {
+        "expected": "    a: \"Non. Vérifiez les exclusions, franchises et documents applicables, et demandez une confirmation lorsque votre situation l’exige.\"",
+        "value": "    a: \"Non. La décision médicale appartient au professionnel de santé. La confirmation d’assurance précise uniquement les garanties proposées selon les conditions contractuelles.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-senior-diabete",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage senior avec diabète : conseils et précautions",
+        "value": "Partir à l’étranger avec un diabète : assurance et précautions pour les seniors"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage senior avec diabète : guide pratique",
+        "value": "Diabète et assurance voyage senior : que vérifier ?"
+      },
+      {
+        "field": "description",
+        "expected": "Vous voyagez avec un diabète ? Découvrez comment choisir votre assurance, gérer vos traitements et anticiper les complications imprévues pour un séjour en toute sérénité.",
+        "value": "Avant de partir avec un diabète, vérifiez les complications couvertes, le remplacement du matériel, les exclusions médicales et l’assistance en urgence."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En tant que voyageur senior, il est crucial de distinguer les soins de routine, généralement exclus des garanties, des complications imprévues liées à votre pathologie qui peuvent être couvertes.",
+        "value": "Distinguez le suivi habituel et le renouvellement des traitements des complications imprévues : ces dernières ne sont couvertes que si le contrat le prévoit et qu’aucune exclusion ne s’applique."
+      },
+      {
+        "expected": "Pour vos déplacements en Europe, munissez-vous de votre Carte européenne d'assurance maladie (CEAM), dont les modalités sont accessibles sur [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441).",
+        "value": "Si vous êtes éligible à la CEAM et voyagez temporairement dans un pays couvert, vérifiez les modalités sur [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441). Elle ne remplace pas une assurance de rapatriement."
+      },
+      {
+        "expected": "Renseignez-vous également sur les règles de transport aérien concernant les seringues, lecteurs de glycémie et insulines auprès de votre compagnie.",
+        "value": "Renseignez-vous auprès de la compagnie et des autorités de destination sur le transport des médicaments et du matériel. Avant le départ, demandez à votre médecin ou pharmacien comment préparer le traitement et les justificatifs, en vous aidant des [recommandations de l’Assurance maladie](https://www.ameli.fr/assure/sante/themes/diabete-adulte/diabete-vivre-quotidien/vie-pratique/voyager-securite-diabete)."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "  - q: \"Ce contrat est-il garanti à mon âge ?\"",
+        "value": "  - q: \"Les urgences liées à mon diabète sont-elles assurées ?\""
+      },
+      {
+        "expected": "    a: \"La disponibilité dépend de la résidence, des dates et du produit ; saisissez votre âge réel et vérifiez les critères.\"",
+        "value": "    a: \"Cela dépend des conditions de la police, des exclusions et des informations médicales demandées. Interrogez l’assureur sur les urgences liées au diabète et le rapatriement.\""
+      },
+      {
+        "expected": "  - q: \"Puis-je me fier au seul tarif affiché ?\"",
+        "value": "  - q: \"La perte de mon matériel de mesure ou d’insuline est-elle couverte ?\""
+      },
+      {
+        "expected": "    a: \"Non. Vérifiez les exclusions, franchises et documents applicables, et demandez une confirmation lorsque votre situation l’exige.\"",
+        "value": "    a: \"Vérifiez les garanties de remplacement d’urgence et de bagages, ainsi que les plafonds, franchises et exclusions. Le simple fait d’avoir une garantie bagages ne suffit pas.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-senior-sans-questionnaire-medical",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage senior : l'absence de questionnaire médical",
+        "value": "Assurance voyage senior sans questionnaire médical : les exclusions à lire"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage senior sans questionnaire : guide pratique",
+        "value": "Assurance senior sans questionnaire : quelles exclusions ?"
+      },
+      {
+        "field": "description",
+        "expected": "L'absence de questionnaire médical ne garantit pas la couverture de vos antécédents. Découvrez comment bien choisir votre assurance voyage senior avec nos conseils.",
+        "value": "Une souscription sans questionnaire ne garantit pas les maladies préexistantes. Vérifiez les définitions, les exclusions et les conditions de l’assistance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Une clause générale d'exclusion peut limiter les sinistres, rendant la protection moins étendue qu'il n'y paraît.",
+        "value": "Un contrat peut exclure certaines complications liées à des antécédents même si aucune question de santé n’a été posée. L’absence de questionnaire n’est pas une extension de garantie."
+      },
+      {
+        "expected": "Vérifiez les périodes de référence et demandez si un antécédent médical spécifique déclenche une exclusion automatique.",
+        "value": "Vérifiez les périodes de référence et demandez à l’assureur si la situation médicale envisagée est exclue, couverte dans certaines limites ou soumise à une condition particulière."
+      },
+      {
+        "expected": "Un tarif attractif peut masquer des limites importantes pour les voyageurs, notamment après 80 ans.",
+        "value": "Un tarif inférieur peut donc correspondre à un périmètre de garanties différent ; comparez les exclusions avant de comparer les prix."
+      },
+      {
+        "expected": "Le comparateur donne les offres disponibles via HelloSafe pour les informations saisies.",
+        "value": "Le comparateur Voyelis affiche les offres disponibles via HelloSafe, l’intermédiaire en assurance, selon les informations saisies. Vérifiez le contrat de l’assureur avant de choisir."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "  - q: \"Ce contrat est-il garanti à mon âge ?\"",
+        "value": "  - q: \"Sans questionnaire médical, mes antécédents sont-ils assurés ?\""
+      },
+      {
+        "expected": "    a: \"La disponibilité dépend de la résidence, des dates et du produit ; saisissez votre âge réel et vérifiez les critères.\"",
+        "value": "    a: \"Pas automatiquement. Examinez les définitions et exclusions médicales du contrat, puis demandez une confirmation écrite pour votre situation.\""
+      },
+      {
+        "expected": "  - q: \"Puis-je me fier au seul tarif affiché ?\"",
+        "value": "  - q: \"Puis-je comparer deux contrats uniquement par leur prix ?\""
+      },
+      {
+        "expected": "    a: \"Non. Vérifiez les exclusions, franchises et documents applicables, et demandez une confirmation lorsque votre situation l’exige.\"",
+        "value": "    a: \"Comparez d’abord les antécédents couverts, les limites, la franchise, la résidence requise et la durée du séjour. Le tarif ne suffit pas à comparer les protections.\""
+      }
+    ]
   }
 ]
