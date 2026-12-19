@@ -1586,5 +1586,266 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "medical-cover",
+    "oldSlug": "quel-plafond-frais-medicaux-assurance-voyage",
+    "newSlug": "choisir-plafond-frais-medicaux-assurance-voyage",
+    "from": "/fr/guides/quel-plafond-frais-medicaux-assurance-voyage",
+    "to": "/fr/guides/choisir-plafond-frais-medicaux-assurance-voyage",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "10a9bb45df55d74bc617ec407ce80edde0dde1ac620dfa15180e1091e1f509bb",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "italy",
+    "oldSlug": "travel-insurance-italy",
+    "newSlug": "travel-insurance-italy-guide",
+    "from": "/guides/travel-insurance-italy",
+    "to": "/guides/travel-insurance-italy-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "df52365094b5b50079d6acb6465c7ffd31fd5a8fc61172b3183db46790ac7245",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "evacuation-repatriation",
+    "oldSlug": "rapatriement-evacuation-sanitaire",
+    "newSlug": "rapatriement-evacuation-sanitaire-guide",
+    "from": "/fr/guides/rapatriement-evacuation-sanitaire",
+    "to": "/fr/guides/rapatriement-evacuation-sanitaire-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a4964ac571e732cbe95d3b7c522746bf3859c81dc20b03a4c97ebe06c2a3653c",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "maldives",
+    "oldSlug": "travel-insurance-maldives",
+    "newSlug": "travel-insurance-maldives-essential-guide",
+    "from": "/guides/travel-insurance-maldives",
+    "to": "/guides/travel-insurance-maldives-essential-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "680b00772ebea9531559c454be767928fc86303dc78efe739f84faec4c645aeb",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/maldives",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "missed-flight",
+    "oldSlug": "vol-rate-correspondance-assurance-voyage",
+    "newSlug": "vol-rate-correspondance-manquee-assurance",
+    "from": "/fr/guides/vol-rate-correspondance-assurance-voyage",
+    "to": "/fr/guides/vol-rate-correspondance-manquee-assurance",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "fd4c2298b0f8d3f706fbcd90b3a1411007431d4f35469765ab8e0f5a403729e8",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_fr.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "mexico",
+    "oldSlug": "travel-insurance-mexico",
+    "newSlug": "travel-insurance-mexico-guide",
+    "from": "/guides/travel-insurance-mexico",
+    "to": "/guides/travel-insurance-mexico-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "44fd929632c2105a4705e7cdb02b79b35dab26dd1ae7d26f55970761ffdea35f",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "flight-delay-cancellation",
+    "oldSlug": "vol-retarde-annule-assurance-voyage",
+    "newSlug": "vol-retarde-annule-recours-assurance-voyage",
+    "from": "/fr/guides/vol-retarde-annule-assurance-voyage",
+    "to": "/fr/guides/vol-retarde-annule-recours-assurance-voyage",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "42c19ff8a57cf0748d95a5a67d8de61c5691070e797dadf1d56e2ff48b2672c6",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-grandchildren-travel",
+    "oldSlug": "voyager-avec-petits-enfants",
+    "newSlug": "voyager-avec-ses-petits-enfants-guide-pratique",
+    "from": "/fr/guides/voyager-avec-petits-enfants",
+    "to": "/fr/guides/voyager-avec-ses-petits-enfants-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7aba6d4a291fc7808339cc689b9ff28d2bd802bd8c0dc42f7740fad2b9b20057",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "pregnancy",
+    "oldSlug": "travel-insurance-pregnancy",
+    "newSlug": "travel-insurance-pregnancy-guide",
+    "from": "/guides/travel-insurance-pregnancy",
+    "to": "/guides/travel-insurance-pregnancy-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6f1dde27274e6236ebbd65c19793951a5c0732bc2e0c04e8c6a6992a2e19a288",
+    "referenceChanges": [
+      {
+        "link": "https://www.nhs.uk/pregnancy/keeping-well/travelling/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "solo",
+    "oldSlug": "travel-insurance-solo-travellers",
+    "newSlug": "travel-insurance-for-solo-travellers-guide",
+    "from": "/guides/travel-insurance-solo-travellers",
+    "to": "/guides/travel-insurance-for-solo-travellers-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "149057e4c5706757422752e83a0250d008b22bd705215975d167cdaddc321ef4",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "senior-heart",
+    "oldSlug": "assurance-voyage-senior-apres-infarctus",
+    "newSlug": "assurance-voyage-senior-apres-infarctus-conseils",
+    "from": "/fr/guides/assurance-voyage-senior-apres-infarctus",
+    "to": "/fr/guides/assurance-voyage-senior-apres-infarctus-conseils",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2c1c20d2da459a885c55811b1b0a8ecafbb8d7a78de5013549fd37e31367fb7e",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "spain",
+    "oldSlug": "travel-insurance-spain",
+    "newSlug": "travel-insurance-spain-guide",
+    "from": "/guides/travel-insurance-spain",
+    "to": "/guides/travel-insurance-spain-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1338e0fd746efdadde899001a045c3ae27b583069d245973338f55b8c075850b",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_en.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/spain",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "senior-diabetes",
+    "oldSlug": "assurance-voyage-senior-diabete",
+    "newSlug": "assurance-voyage-senior-diabete-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-senior-diabete",
+    "to": "/fr/guides/assurance-voyage-senior-diabete-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8850520c1dd3ac1c0772e2895d8c814168c0a2c9ad299378a96ea7b211f3ec5e",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "senior-no-questionnaire",
+    "oldSlug": "assurance-voyage-senior-sans-questionnaire-medical",
+    "newSlug": "assurance-voyage-senior-sans-questionnaire-medical-guide",
+    "from": "/fr/guides/assurance-voyage-senior-sans-questionnaire-medical",
+    "to": "/fr/guides/assurance-voyage-senior-sans-questionnaire-medical-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "28da7cd6654f5f8bd632e8250f36a1a61641521a2025ae0449cd59614d06a523",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "usa",
+    "oldSlug": "travel-insurance-usa",
+    "newSlug": "travel-insurance-usa-medical-cover-guide",
+    "from": "/guides/travel-insurance-usa",
+    "to": "/guides/travel-insurance-usa-medical-cover-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "318c49d0d7c28d4e078e3059a3b6fa1b6daf2f826027ecb0016655ec921d7007",
+    "referenceChanges": []
   }
 ]
