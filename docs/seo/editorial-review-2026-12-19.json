@@ -1986,5 +1986,411 @@
         "value": "    a: \"Only if cancellation cover is included and your circumstances meet an insured reason. Check which family members qualify, any required medical evidence, exclusions and the applicable excess.\""
       }
     ]
+  },
+  {
+    "from": "/guides/is-travel-insurance-mandatory",
+    "edits": [
+      {
+        "field": "title",
+        "value": "When is travel insurance a legal entry or visa requirement?",
+        "expected": "Is Travel Insurance Mandatory for International Travel?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Mandatory travel insurance: visa and entry rules",
+        "expected": "Is Travel Insurance Mandatory for International Travel?"
+      },
+      {
+        "field": "description",
+        "value": "Check where travel medical insurance is required for entry or visas, including Schengen, the Canada super visa and statutory visitor schemes.",
+        "expected": "Discover where travel insurance is a legal entry requirement versus where it is a smart financial safety net for your upcoming international trips."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "For the vast majority of international holidays, travel insurance is not a legal requirement imposed by border authorities. However, it functions as a vital financial safeguard. While you are rarely forced to purchase it to gain entry, there are specific scenarios—ranging from visa applications to mandatory national health schemes—where proof of cover is strictly required.",
+        "value": "For ordinary short holidays, many destinations do not generally require travel insurance as a condition of entry. Visa categories and national visitor schemes can impose separate insurance obligations. Check your nationality, residence, visa and itinerary before booking."
+      },
+      {
+        "expected": "| Schengen short-stay visa | At least 30,000 EUR, valid in all Schengen states, with repatriation — see [Schengen visa insurance](key:schengen) |",
+        "value": "| Uniform Schengen short-stay visa | At least €30,000, covering the required territory and stay, urgent treatment and repatriation — see [Schengen visa insurance](key:schengen) |"
+      },
+      {
+        "expected": "| UAE visit or tourist visa | Health insurance valid in the UAE on most visa routes — see [Dubai and the UAE](key:uae) |",
+        "value": "| UAE visit or tourist visa | Health insurance may be required depending on visa route — see [Dubai and the UAE](key:uae) |"
+      },
+      {
+        "expected": "| Canada super visa | At least 100,000 CAD, one year from entry — see [Canada](key:canada) |",
+        "value": "| Canada super visa | At least CAD 100,000 in emergency cover, valid for one year from entry, issued by an eligible insurer and paid as required — see [Canada](key:canada) and [IRCC’s current requirements](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/parent-grandparent-super-visa/forms-documents.html) |"
+      },
+      {
+        "expected": "## Countries Requiring Insurance for Every Visitor",
+        "value": "## Destinations with mandatory visitor insurance schemes"
+      },
+      {
+        "expected": "As of December 2026, several nations have implemented policies requiring all incoming tourists to hold specific insurance. Note that in some African destinations, private travel insurance cannot replace the mandatory government-mandated schemes.",
+        "value": "As of December 2026, the destinations below impose insurance requirements on eligible travellers. Some nationalities, residents and transit passengers may be exempt. A separate private travel policy does not replace the prescribed local scheme where one is required."
+      },
+      {
+        "expected": "| Georgia | 1 January 2026 | Health and accident insurance of at least 30,000 GEL for the whole stay, from any insurer, in English or Georgian — see [Georgia](key:georgia) |",
+        "value": "| Georgia | 1 January 2026 | Tourist health and accident insurance of at least 30,000 GEL for the whole stay, issued by a Georgian or foreign insurer, in English or Georgian — see [Georgia](key:georgia) |"
+      },
+      {
+        "expected": "| Kenya | 5 October 2026 | Kenyan government inbound travel health insurance, bought with the eTA or on the eCitizen portal (up to 44 USD, 90 days) — see [Kenya and Tanzania](key:kenya-tanzania) |",
+        "value": "| Kenya | 5 October 2026 | Prescribed individual inbound health insurance for eligible non-Kenyan arrivals, including children. The [eCitizen portal](https://insurance.ecitizen.go.ke/dashboard/travel/) lists up to USD 44 for 90 days; exemptions apply — see [Kenya and Tanzania](key:kenya-tanzania) |"
+      },
+      {
+        "expected": "| Mainland Tanzania | 1 October 2026 | Inbound travel insurance from the state insurer NIC (44 USD, up to 92 days); EAC and SADC residents exempt |",
+        "value": "| Mainland Tanzania | 1 October 2026 | Prescribed [NIC inbound scheme](https://inbound.nicinsurance.co.tz/) (USD 44 adult reference price, up to 92 days); qualifying EAC and SADC travellers are exempt from the mainland requirement |"
+      },
+      {
+        "expected": "| Zanzibar | 1 October 2024 | Inbound travel insurance from ZIC (44 USD per adult, 22 USD per child); one policy covers mainland Tanzania and Zanzibar |",
+        "value": "| Zanzibar | 1 October 2024 | [ZIC scheme](https://zic.co.tz/inbound-insurance) (USD 44 adult, USD 22 child; qualifying regional travellers have special rates). The [official clarification](https://zic.co.tz/2026/10/07/public-notice-clarification-on-the-implementation-of-mandatoryinbound-travel-insurance-for-foreign-visitors-enteringzanzibar-and-tanzania-mainland) explains acceptance of one applicable policy for both territories and the first-entry rule. |"
+      },
+      {
+        "expected": "| Cuba | 1 May 2010 | Travel medical insurance valid in Cuba for all foreign visitors |",
+        "value": "| Cuba | 1 May 2010 | Proof of medical insurance may be required at entry; [Canada’s travel advice](https://travel.gc.ca/destinations/cuba) confirms this. Check current travel warnings and actual policy territorial cover. |"
+      },
+      {
+        "expected": "| Belarus | In force | Medical insurance of at least 10,000 EUR valid in Belarus, shown at the border or bought at the checkpoint |",
+        "value": "| Belarus | In force | For travellers subject to the requirement, medical insurance of at least €10,000 valid in Belarus; see [Belarus MFA](https://mfa.gov.by/en/visa/useful) for exemptions. Check your government's current travel advice before considering travel. |"
+      },
+      {
+        "expected": "Regarding Qatar, the Ministry of Public Health requires visitor health insurance from those who must secure a visa before travelling. If you are eligible for a visa on arrival, you are exempt for the first 30 days, though you will need coverage if you intend to extend your stay beyond that period.",
+        "value": "Qatar’s [official tourism guidance](https://visitqatar.com/intl-en/plan-your-trip/healthcare/health-insurance) states the registered insurer requirement for stays beyond 30 days. Specific visa routes may impose additional requirements; check the applicable entry procedure and the Ministry of Public Health before travel."
+      },
+      {
+        "expected": "In these regions, medical costs can be astronomical, and without a policy, you are personally liable for every penny of your care.",
+        "value": "Depending on your healthcare entitlement and destination, you may need to pay substantial costs yourself, including expenses not met by a public health arrangement."
+      },
+      {
+        "expected": "Its start is expected in the second quarter of 2027, and it is not an insurance requirement. Similarly, the Entry/Exit System (EES), which has been fully operational since April 2026, focuses on recording border crossings and does not verify your insurance status.",
+        "value": "A [European Commission communication](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en) indicates a planned start in the second quarter of 2027; the exact date is to be announced. ETIAS is not an insurance requirement. EES, operational since April 2026, records eligible border crossings and is separate from the visa insurance rules."
+      },
+      {
+        "expected": "If you are travelling as a senior, ensure your policy covers any pre-existing conditions, as these are often excluded from standard certificates and could invalidate your proof of cover if challenged at the border.",
+        "value": "If you are an older traveller or have a medical history, verify age eligibility and the scope of any exclusions separately. A certificate is not a guarantee that every medical claim is covered or that a visa will be granted."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Visa-exempt visitors are not required to show insurance at the Schengen border under the common rules. ETIAS, the future travel authorisation, is not yet operating (its start is expected in the second quarter of 2027) and is not an insurance requirement.",
+        "value": "    a: \"Ordinary visa-exempt short-stay visitors are not generally subject to the Schengen visa insurance application rule. ETIAS is not active and is a travel authorisation, not an insurance requirement. Check any other visa or national requirements.\""
+      },
+      {
+        "expected": "    a: Common examples include Schengen short-stay visa applications, many UAE visit visa routes, the Canadian super visa, some long-stay, student and working-holiday visas, and a few countries that require insurance from all visitors, such as Georgia, Kenya, mainland Tanzania, Zanzibar, Cuba and Belarus. Rules change, so check the official source for your nationality.",
+        "value": "    a: \"Examples include uniform Schengen short-stay visas, the Canadian super visa and certain student, long-stay or UAE visa routes. Georgia, Kenya, Tanzania, Cuba and Belarus also have visitor insurance requirements, with route or nationality-specific conditions and exemptions. Check the current official requirements.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/schengen-insurance-30000-vs-50000",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Schengen visa insurance: what €30,000 and €50,000 limits actually mean",
+        "expected": "Schengen Visa Insurance: Choosing Between €30,000 and Higher Limits"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Schengen visa insurance: €30,000 or €50,000?",
+        "expected": "Schengen Insurance: €30,000 vs €50,000 Cover Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand the €30,000 uniform Schengen visa minimum, when higher medical limits are useful and why a higher limit does not replace other visa criteria.",
+        "expected": "Understand if you need more than the mandatory €30,000 Schengen visa insurance limit. Learn when higher coverage provides genuine protection for your trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "The EU Visa Code mandates a minimum coverage of 30,000 for emergency medical expenses and repatriation. While 30,000 is the legal threshold for a successful application, you may encounter policies offering 50,000 or higher.",
+        "value": "[Article 15 of the EU Visa Code](https://eur-lex.europa.eu/legal-content/en/TXT/?qid=1720029435317&uri=CELEX%3A02009R0810-20240611) sets a minimum insurance cover of €30,000 for a uniform visa. Policies may offer €50,000 or higher. Meeting the insurance rule does not establish that the visa application will succeed."
+      },
+      {
+        "expected": "The 30,000 limit is a baseline that must include:",
+        "value": "The €30,000 minimum applies to adequate travel medical insurance covering:"
+      },
+      {
+        "expected": "Consulates do not award preference to applicants with higher limits. If your policy meets the 30,000 requirement and all other conditions, it is fully compliant.",
+        "value": "The Visa Code does not impose a preference for €50,000 over €30,000. A policy satisfying the full Article 15 requirements can meet the insurance criterion at the minimum limit, subject to the consulate’s assessment."
+      },
+      {
+        "expected": "| Feature | 30,000 Limit | 50,000 or More |",
+        "value": "| Feature | €30,000 limit | €50,000 or more |"
+      },
+      {
+        "expected": "| Accepted for Visa | Yes, if criteria met | Yes |",
+        "value": "| Meets amount criterion | Yes, if other requirements met | Yes, if other requirements met |"
+      },
+      {
+        "expected": "| Hospital Stay Protection | May be insufficient | Better |",
+        "value": "| Hospital stay protection | Lower overall limit | Higher headline limit; check sublimits and exclusions |"
+      },
+      {
+        "expected": "| Older Travellers | Often too low | Recommended |",
+        "value": "| Older travellers | Check eligibility and medical exclusions | Compare eligibility and actual cover, not only the limit |"
+      },
+      {
+        "expected": "| Price | Lowest | Often slightly higher |",
+        "value": "| Price | Depends on the policy | Compare the actual premium |"
+      },
+      {
+        "expected": "While the 30,000 limit satisfies the authorities, it may not cover the full cost of a major medical emergency in Western Europe.",
+        "value": "The €30,000 minimum may not cover the full cost of a major medical emergency in Western Europe, even when the policy meets the visa criterion."
+      },
+      {
+        "expected": "opting for a 50,000 limit or higher provides a greater safety net.",
+        "value": "consider a €50,000 limit or higher, provided the actual benefits and exclusions suit your needs."
+      },
+      {
+        "expected": "- **Repatriation:** Ensure the policy covers repatriation at actual cost rather than a capped amount.",
+        "value": "- **Repatriation:** Check that medical repatriation and repatriation in the event of death meet Article 15; compare limits and authorisation conditions."
+      },
+      {
+        "expected": "- **Excess:** Be aware that some consulates may view high policy excesses negatively.",
+        "value": "- **Excess:** Review the deductible and whether the certificate meets the processing consulate’s criteria."
+      },
+      {
+        "expected": "Ultimately, use the 30,000 limit to satisfy the consulate's administrative requirements, but choose a higher limit if you want the policy to offer robust financial protection during your travels.",
+        "value": "Choose at least €30,000 for the uniform visa insurance criterion. Compare higher limits alongside restrictions on inpatient and outpatient care, repatriation and pre-existing conditions; a higher headline limit alone does not guarantee broader protection."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Consulates check that the policy meets the minimum criteria; €30,000 that meets all of them is fully compliant. A higher limit improves your protection, not your application.",
+        "value": "    a: \"Article 15 sets a €30,000 minimum, not a preference for a higher amount. A higher limit may improve financial protection if the terms are suitable, but it does not establish eligibility or guarantee a visa.\""
+      },
+      {
+        "expected": "    a: For older travellers, long stays, people with health conditions, and trips including expensive countries or activities. The price difference is often modest.",
+        "value": "    a: \"Consider higher limits for longer trips or expensive medical destinations. For older travellers or those with health conditions, eligibility, exclusions and sublimits are also essential. Compare actual premiums.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay.\"",
+        "value": "  intro: \"Examples returned by the comparison on 19 December 2026 for a 40-year-old resident of India travelling to France. Check your own residence, age, dates, eligibility and consulate requirements.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Illustrative comparison data, not a guarantee of availability or consulate acceptance. Check the IPID, policy wording, excesses and certificate. Voyelis is a marketing and comparison site; HelloSafe is the insurance intermediary and insurers provide the cover.\""
+      },
+      {
+        "expected": "            - \"Repatriation at actual cost and 24/7 assistance\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"Repatriation and 24/7 assistance listed, subject to policy conditions\"\n            - \"Visa refusal refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted\"\n            - \"Age limit shown as 74 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"€80,000 medical cover\"\n            - \"Schengen certificate, valid in every Schengen state\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted\"\n            - \"Schengen certificate listed; confirm territory and suitability with consulate\"\n            - \"Visa refusal refund listed; check conditions before purchase\"\n            - \"Age limit shown as 75 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "          badge: \"Pre-existing conditions\"",
+        "value": "          badge: \"Check medical history\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"",
+        "value": "            - \"Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy\""
+      },
+      {
+        "expected": "            - \"Travellers up to age 69\"",
+        "value": "            - \"Age limit shown as 69 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "      note: \"Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation.\"",
+        "value": "      note: \"Availability depends on age, residence and dates. These examples were returned for a search without cancellation cover. Visa refusal premium refunds are separate from trip cancellation insurance.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/schengen-visa-insurance-indian-citizens",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Schengen visa insurance for Indian applicants and multiple-entry trips",
+        "expected": "Schengen Visa Insurance for Indian Citizens: 2024 Rules"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Indian citizens: Schengen visa insurance requirements",
+        "expected": "Schengen Visa Insurance for Indian Citizens: 2024 Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check the €30,000 medical insurance minimum, certificate rules, residence eligibility and the 2024 cascade regime for Indian Schengen visa applicants.",
+        "expected": "Indian citizens applying for a Schengen visa must hold medical insurance of at least €30,000. Learn about the 2024 cascade regime and essential certificate requirements."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "If you are an Indian citizen planning a trip to Europe, securing the correct travel medical insurance is a mandatory step in your visa application process.",
+        "value": "If you are an Indian citizen applying for a uniform short-stay Schengen visa, travel medical insurance is required under [Article 15 of the EU Visa Code](https://eur-lex.europa.eu/legal-content/en/TXT/?qid=1720029435317&uri=CELEX%3A02009R0810-20240611), subject to the applicable exceptions."
+      },
+      {
+        "expected": "When submitting your visa application, your insurance certificate must explicitly confirm the following details to be accepted by consular authorities:",
+        "value": "When submitting your application, compare the policy certificate against your consulate’s document checklist, including:"
+      },
+      {
+        "expected": "Dates that cover the entire duration of your stay, which must align with your flight reservations.",
+        "value": "Dates that cover the intended stay or transit, consistent with the itinerary. For multiple-entry applications, proof is required for the first intended visit."
+      },
+      {
+        "expected": "Since April 2024, the European Union has implemented a more favourable 'cascade' visa regime for Indian nationals residing in India.",
+        "value": "Since April 2024, the [EU Delegation to India](https://www.eeas.europa.eu/delegations/india/india-benefit-new-cascade-visa-regime_en) describes a more favourable cascade regime for Indian nationals residing in India and applying there."
+      },
+      {
+        "expected": "you must apply according to the regulations of your current country of residence.",
+        "value": "apply in principle to the responsible consulate in the country where you are legally resident, taking account of the relevant exceptions and procedures."
+      },
+      {
+        "expected": "Verify that your policy dates match your travel itinerary exactly.",
+        "value": "Verify that the policy covers the entire intended stay or transit without gaps."
+      },
+      {
+        "expected": "Ensure the certificate provided by the insurer meets all the criteria outlined above before finalising your application.",
+        "value": "Verify the certificate, exclusions, territory and eligibility with the consulate and insurer before submitting your application. Voyelis compares offers via HelloSafe, the insurance intermediary; insurers provide coverage."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, if the policy meets the Visa Code criteria (at least €30,000, valid in all Schengen states, covering emergency treatment, hospitalisation and repatriation, for the whole stay). Some consulates publish lists of accepted insurers; check yours.",
+        "value": "    a: \"The Visa Code generally expects applicants to obtain insurance in their country of residence. An Indian insurer may be suitable if its policy satisfies Article 15 and the consulate’s current insurer and certificate requirements. Confirm before purchasing.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay.\"",
+        "value": "  intro: \"Examples returned by the comparison on 19 December 2026 for a 40-year-old resident of India travelling to France. Check your own residence, age, dates, eligibility and consulate requirements.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Illustrative comparison data, not a guarantee of availability or consulate acceptance. Check the IPID, policy wording, excesses and certificate. Voyelis is a marketing and comparison site; HelloSafe is the insurance intermediary and insurers provide the cover.\""
+      },
+      {
+        "expected": "            - \"Repatriation at actual cost and 24/7 assistance\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"Repatriation and 24/7 assistance listed, subject to policy conditions\"\n            - \"Visa refusal refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted\"\n            - \"Age limit shown as 74 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"€80,000 medical cover\"\n            - \"Schengen certificate, valid in every Schengen state\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted\"\n            - \"Schengen certificate listed; confirm territory and suitability with consulate\"\n            - \"Visa refusal refund listed; check conditions before purchase\"\n            - \"Age limit shown as 75 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "          badge: \"Pre-existing conditions\"",
+        "value": "          badge: \"Check medical history\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"",
+        "value": "            - \"Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy\""
+      },
+      {
+        "expected": "            - \"Travellers up to age 69\"",
+        "value": "            - \"Age limit shown as 69 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "      note: \"Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation.\"",
+        "value": "      note: \"Availability depends on age, residence and dates. These examples were returned for a search without cancellation cover. Visa refusal premium refunds are separate from trip cancellation insurance.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/schengen-visa-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "How to choose travel medical insurance for a Schengen short-stay visa",
+        "expected": "Schengen Visa Travel Insurance: Essential Requirements and How to Apply"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Schengen visa medical insurance: certificate checklist",
+        "expected": "Schengen Visa Insurance: Requirements & How to Apply"
+      },
+      {
+        "field": "description",
+        "value": "Check the €30,000 minimum, required territory, stay dates, repatriation and multiple-entry rules before buying insurance for a uniform Schengen visa.",
+        "expected": "Understand the mandatory Schengen visa insurance rules: 30,000 minimum cover, full area validity, and repatriation. Learn how to secure your certificate for your visa application."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Consulates strictly enforce these requirements, and an incorrect or insufficient policy is a frequent cause for application delays or outright refusal.",
+        "value": "Check the insurance requirement in [Article 15 of the EU Visa Code](https://eur-lex.europa.eu/legal-content/en/TXT/?qid=1720029435317&uri=CELEX%3A02009R0810-20240611) and the official consulate checklist. Insurance is one of several application criteria, not a guarantee of approval."
+      },
+      {
+        "expected": "If you are a citizen of a country that requires a short-stay visa to enter the Schengen Area, you must provide a compliant travel medical insurance certificate. While visa-exempt travellers—such as those from the United Kingdom, the United States, or Canada—are not legally required to present this proof at the border, obtaining comprehensive cover is strongly advised, as medical costs for non-residents in Europe can be substantial.",
+        "value": "Applicants for a uniform short-stay visa must generally submit adequate travel medical insurance, subject to applicable exemptions. Ordinary visa-exempt visitors (for example eligible British citizen, US or Canadian passport holders) are not generally subject to the visa application insurance rule. Appropriate travel insurance is still advisable."
+      },
+      {
+        "expected": "Medical expense coverage of at least 30,000.",
+        "value": "A minimum of €30,000 in travel medical insurance cover."
+      },
+      {
+        "expected": "Coverage for the entire duration of your stay, from your date of entry to your date of exit.",
+        "value": "Cover for the entire intended stay or transit. For a multiple-entry visa, provide evidence for the first intended visit and make the required declaration about insurance for subsequent stays."
+      },
+      {
+        "expected": "Consular officers will verify that your certificate explicitly lists every traveller, the policy number, and the exact dates of travel. A policy providing higher limits is always acceptable, but any policy with lower limits or gaps in coverage dates will be rejected.",
+        "value": "Check that the certificate names every insured applicant and identifies the contract, territory, dates and required guarantees. A higher limit alone does not establish acceptance; the policy must satisfy the complete requirements and the consulate will assess it."
+      },
+      {
+        "expected": "Review the available offers, ensuring each clearly displays the medical limit and repatriation coverage.",
+        "value": "Review offers and their terms, including medical and repatriation cover, excesses, exclusions and whether the certificate is suitable for the application."
+      },
+      {
+        "expected": "Purchase your policy via HelloSafe and download the insurance certificate to include with your visa application.",
+        "value": "Purchase an eligible contract through the HelloSafe insurance intermediary or applicable authorised partner, then obtain the certificate from the insurer or distributor. Voyelis is a marketing and comparison site."
+      },
+      {
+        "expected": "- Relying on [credit card travel insurance](key:credit-card), which often fails to provide a formal, named certificate meeting the 30,000 requirement.",
+        "value": "- Relying on [credit card travel insurance](key:credit-card) without verifying that the certificate, covered travellers, territory and €30,000 minimum satisfy the consulate."
+      },
+      {
+        "expected": "The 30,000 limit is a regulatory baseline rather than a recommendation. Medical costs in Western Europe can quickly escalate, and a prolonged hospital stay may exceed this amount. If the price difference is marginal, we recommend opting for higher medical limits and policies that offer repatriation at actual cost.",
+        "value": "The €30,000 limit is a legal minimum, not a guarantee that all medical costs will be met. Compare higher medical limits, inpatient and outpatient benefits, exclusions, excesses and repatriation terms for your circumstances."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Visa-exempt visitors are not asked for insurance at the border under the common rules, but healthcare in Europe is expensive for non-residents. Insurance is strongly recommended.",
+        "value": "    a: \"Ordinary visa-exempt short-stay visitors are not generally subject to the Article 15 visa insurance requirement. A policy may nevertheless be useful for costs outside your public healthcare entitlement. Check the rules applicable to your journey.\""
+      },
+      {
+        "expected": "    a: Some insurers refund the premium if the visa is refused, on presentation of the refusal letter. Check the conditions of the offer before buying.",
+        "value": "    a: \"Some policies provide a conditional premium refund for visa refusal. Verify the minimum contract duration, timing, evidence required, deductions and exclusions before buying; it is not the same as trip cancellation cover.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay.\"",
+        "value": "  intro: \"Examples returned by the comparison on 19 December 2026 for a 40-year-old resident of India travelling to France. Check your own residence, age, dates, eligibility and consulate requirements.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Illustrative comparison data, not a guarantee of availability or consulate acceptance. Check the IPID, policy wording, excesses and certificate. Voyelis is a marketing and comparison site; HelloSafe is the insurance intermediary and insurers provide the cover.\""
+      },
+      {
+        "expected": "            - \"Repatriation at actual cost and 24/7 assistance\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"Repatriation and 24/7 assistance listed, subject to policy conditions\"\n            - \"Visa refusal refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted\"\n            - \"Age limit shown as 74 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"€80,000 medical cover\"\n            - \"Schengen certificate, valid in every Schengen state\"\n            - \"Premium refunded if the visa is refused (see IPID)\"\n            - \"Travellers up to age 75\"",
+        "value": "            - \"€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted\"\n            - \"Schengen certificate listed; confirm territory and suitability with consulate\"\n            - \"Visa refusal refund listed; check conditions before purchase\"\n            - \"Age limit shown as 75 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "          badge: \"Pre-existing conditions\"",
+        "value": "          badge: \"Check medical history\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"",
+        "value": "            - \"Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy\""
+      },
+      {
+        "expected": "            - \"Travellers up to age 69\"",
+        "value": "            - \"Age limit shown as 69 in the checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "      note: \"Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation.\"",
+        "value": "      note: \"Availability depends on age, residence and dates. These examples were returned for a search without cancellation cover. Visa refusal premium refunds are separate from trip cancellation insurance.\""
+      }
+    ]
   }
 ]
