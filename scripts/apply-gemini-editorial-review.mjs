@@ -28,6 +28,35 @@ export function applyEditorialReview(raw,review) {
         front=front.replace(match[0],()=>lines.map(line=>line===expected?value:line).join('\n'));
         changed=true;
     }
+    // A standalone answer is used for concise/structured summaries in some guides.
+    // Replace only its exact quoted scalar; never alter unrelated frontmatter.
+    if(review.answerReplacement){
+        const {expected,value}=review.answerReplacement;
+        if(typeof expected!=='string'||typeof value!=='string'||!value.trim()||/[\r\n]/.test(value))throw Error('Invalid answer patch in '+review.from);
+        const line=front.match(/^answer: ([^\n]+)$/m);
+        if(!line)throw Error('Missing answer in '+review.from);
+        let current;
+        try{current=JSON.parse(line[1]);}catch{throw Error('Answer is not a quoted scalar in '+review.from);}
+        if(current!==value){
+            if(current!==expected)throw Error('Answer checkpoint drift in '+review.from);
+            front=front.replace(line[0],()=> 'answer: '+JSON.stringify(value));changed=true;
+        }
+    }
+    // Product recommendation text is editorial, but product identifiers, markets,
+    // comparison settings and transactional configuration must not be changed.
+    for(const {expected,value} of review.pickReplacements??[]){
+        const block=front.match(/^picks:[^\n]*(?:\n[ \t]+[^\n]*)*/m);
+        const permitted=/^(\s+(?:(?:intro|disclaimer|note|badge): |- ))"[^\n]+"$/;
+        const before=typeof expected==='string'?expected.split('\n'):[];
+        const after=typeof value==='string'?value.split('\n'):[];
+        if(!block||!before.length||before.length!==after.length||before.some((line,i)=>{
+            const a=line.match(permitted), b=after[i].match(permitted);
+            return !a||!b||a[1]!==b[1];
+        }))throw Error('Invalid picks editorial patch in '+review.from);
+        if(block[0].includes(value))continue;
+        if(block[0].split(expected).length!==2)throw Error('Picks checkpoint drift in '+review.from);
+        front=front.replace(block[0],()=>block[0].replace(expected,value));changed=true;
+    }
     for (const {expected,value} of review.replacements??[]) {
         if (body.includes(value)) continue;
         if(body.split(expected).length!==2)throw Error('Editorial passage changed in '+review.from);

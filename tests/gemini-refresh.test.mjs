@@ -109,3 +109,22 @@ test('editorial FAQ corrections are restricted to exact question or answer lines
     assert.throws(()=>applyEditorialReview(raw,{...review,faqReplacements:[{expected:'translationKey: senior',value:'translationKey: different'}]}),/Invalid FAQ patch/);
     assert.throws(()=>applyEditorialReview(raw,{...review,faqReplacements:[{expected:'    a: Yes',value:'    a: No\nlang: pt'}]}),/Invalid FAQ patch/);
 });
+
+test('editorial answer correction only replaces an exact top-level quoted scalar',()=>{
+    const raw=migratedMarkdown({...original,front:original.front+'\nanswer: "An overly broad guarantee."'},result,'guides','2026-12-19');
+    const review={from:'/guides/old',edits:[],answerReplacement:{expected:'An overly broad guarantee.',value:'Cover depends on the policy terms.'}};
+    const updated=applyEditorialReview(raw,review);
+    assert.match(updated,/answer: "Cover depends on the policy terms\."/);
+    assert.equal(applyEditorialReview(updated,review),updated);
+    assert.throws(()=>applyEditorialReview(raw,{...review,answerReplacement:{expected:'Different',value:'No guarantee.'}}),/drift/);
+    assert.throws(()=>applyEditorialReview(raw,{...review,answerReplacement:{expected:'An overly broad guarantee.',value:'No\nlang: pt'}}),/Invalid answer patch/);
+});
+
+test('picks editorial corrections cannot modify product identity or comparison configuration',()=>{
+    const raw=migratedMarkdown({...original,front:original.front+'\npicks:\n  intro: "Example"\n  groups:\n    - market: all\n      items:\n        - name: "Plan"\n          points:\n            - "Guaranteed"\ncompare:\n  purpose: leisure'},result,'guides','2026-12-19');
+    const review={from:'/guides/old',edits:[],pickReplacements:[{expected:'            - "Guaranteed"',value:'            - "Subject to terms"'}]};
+    const updated=applyEditorialReview(raw,review);
+    assert.match(updated,/Subject to terms/);assert.match(updated,/name: "Plan"/);assert.match(updated,/purpose: leisure/);
+    assert.equal(applyEditorialReview(updated,review),updated);
+    assert.throws(()=>applyEditorialReview(raw,{...review,pickReplacements:[{expected:'        - name: "Plan"',value:'        - name: "Other"'}]}),/Invalid picks/);
+});
