@@ -79,6 +79,12 @@ jobs:
           else
             git checkout -b "$DRAFT_BRANCH"
           fi
+          # Integrate separately reviewed homepage and metadata changes without
+          # modifying main or racing an existing writer on the draft branch.
+          if git ls-remote --exit-code --heads origin automation/voyelis-homepages-en-fr >/dev/null 2>&1; then
+            git fetch origin automation/voyelis-homepages-en-fr
+            git merge --no-edit FETCH_HEAD
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
@@ -92,6 +98,8 @@ jobs:
           LOCALE: ${{ needs.prepare.outputs.locale }}
           LIMIT: ${{ needs.prepare.outputs.limit }}
         run: node scripts/gemini-refresh.mjs --locale "$LOCALE" --limit "$LIMIT"
+      - name: Apply checkpointed editorial review
+        run: node scripts/apply-gemini-editorial-review.mjs
       - name: Validate repository and built URLs
         run: |
           npm test
@@ -100,11 +108,9 @@ jobs:
       - name: Save review branch
         run: |
           git add -- src public docs/seo
-          if git diff --cached --quiet; then
-            echo "No new drafts."
-            exit 0
+          if ! git diff --cached --quiet; then
+            git commit -m "draft: refresh Voyelis EN/FR content with Gemini"
           fi
-          git commit -m "draft: refresh Voyelis EN/FR content with Gemini"
           git push origin "HEAD:refs/heads/$DRAFT_BRANCH"
           echo "Review: https://github.com/${GITHUB_REPOSITORY}/compare/main...${DRAFT_BRANCH}?expand=1" >> "$GITHUB_STEP_SUMMARY"
           echo "Review all claims and language before merging. Only submit sitemap after production is verified." >> "$GITHUB_STEP_SUMMARY"
