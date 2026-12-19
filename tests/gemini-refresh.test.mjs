@@ -119,3 +119,12 @@ test('editorial answer correction only replaces an exact top-level quoted scalar
     assert.throws(()=>applyEditorialReview(raw,{...review,answerReplacement:{expected:'Different',value:'No guarantee.'}}),/drift/);
     assert.throws(()=>applyEditorialReview(raw,{...review,answerReplacement:{expected:'An overly broad guarantee.',value:'No\nlang: pt'}}),/Invalid answer patch/);
 });
+
+test('picks editorial corrections cannot modify product identity or comparison configuration',()=>{
+    const raw=migratedMarkdown({...original,front:original.front+'\npicks:\n  intro: "Example"\n  groups:\n    - market: all\n      items:\n        - name: "Plan"\n          points:\n            - "Guaranteed"\ncompare:\n  purpose: leisure'},result,'guides','2026-12-19');
+    const review={from:'/guides/old',edits:[],pickReplacements:[{expected:'            - "Guaranteed"',value:'            - "Subject to terms"'}]};
+    const updated=applyEditorialReview(raw,review);
+    assert.match(updated,/Subject to terms/);assert.match(updated,/name: "Plan"/);assert.match(updated,/purpose: leisure/);
+    assert.equal(applyEditorialReview(updated,review),updated);
+    assert.throws(()=>applyEditorialReview(raw,{...review,pickReplacements:[{expected:'        - name: "Plan"',value:'        - name: "Other"'}]}),/Invalid picks/);
+});

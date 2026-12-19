@@ -42,6 +42,21 @@ export function applyEditorialReview(raw,review) {
             front=front.replace(line[0],()=> 'answer: '+JSON.stringify(value));changed=true;
         }
     }
+    // Product recommendation text is editorial, but product identifiers, markets,
+    // comparison settings and transactional configuration must not be changed.
+    for(const {expected,value} of review.pickReplacements??[]){
+        const block=front.match(/^picks:[^\n]*(?:\n[ \t]+[^\n]*)*/m);
+        const permitted=/^(\s+(?:(?:intro|disclaimer|note|badge): |- ))"[^\n]+"$/;
+        const before=typeof expected==='string'?expected.split('\n'):[];
+        const after=typeof value==='string'?value.split('\n'):[];
+        if(!block||!before.length||before.length!==after.length||before.some((line,i)=>{
+            const a=line.match(permitted), b=after[i].match(permitted);
+            return !a||!b||a[1]!==b[1];
+        }))throw Error('Invalid picks editorial patch in '+review.from);
+        if(block[0].includes(value))continue;
+        if(block[0].split(expected).length!==2)throw Error('Picks checkpoint drift in '+review.from);
+        front=front.replace(block[0],()=>block[0].replace(expected,value));changed=true;
+    }
     for (const {expected,value} of review.replacements??[]) {
         if (body.includes(value)) continue;
         if(body.split(expected).length!==2)throw Error('Editorial passage changed in '+review.from);
