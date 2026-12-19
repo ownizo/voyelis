@@ -1,12 +1,12 @@
 ---
 lang: en
 translationKey: over-80
-title: "Travel insurance over 80: which policies still accept you"
+title: "Travel Insurance for Travellers Over 80: Finding Coverage"
 seoTitle: "Travel Insurance Over 80: Policies That Accept You"
-description: "Travel insurance over 80 and over 85: which policies still accept you, what changes in the medical questions, and how to compare by your exact age."
+description: "Discover travel insurance options for those over 80 and 85, how medical questions change with age, and how to compare policies based on your exact age."
 category: trip-types
 pubDate: 2026-12-07
-readingTime: 5
+readingTime: 3
 order: 6
 ctaLabel: Check which policies accept your age
 compare:
@@ -57,11 +57,14 @@ faqs:
     a: "Generally yes: the price rises with age because medical claims are more frequent and hospital stays longer. Compare with each traveller's exact age, because prices and the number of offers change at specific ages."
   - q: "Do I need a medical check before buying?"
     a: "Usually not a medical examination, but you must answer the insurer's medical questions honestly. An undeclared condition can lead to a refused claim."
+updatedDate: 2026-12-19
 ---
 
-**Short answer:** yes, travel insurance over 80 exists, but the choice narrows quickly and depends on where you live. In our comparison, residents of the EU, the EEA or Switzerland can still choose two policies up to age 98–99, both listing pre-existing conditions as covered. Residents of the UK, the US and Australia can choose World Travel up to age 84; beyond that, the comparison currently shows nothing.
+Finding appropriate travel insurance once you reach your 80th birthday is entirely possible, though the range of available providers often narrows. Your options are primarily dictated by your country of residence and your exact age at the time of your departure. For residents of the EU, the EEA, or Switzerland, there are specific policies available that cover travellers up to age 98 or 99. Conversely, residents of the UK, the US, Australia, and other non-EU regions may find that options become increasingly limited after age 84.
 
-## What changes after 80
+## Key Considerations After 80
+
+When you are over 80, the insurance landscape shifts. Use this checklist to ensure you are adequately protected:
 
 | Point | What to check |
 | --- | --- |
@@ -71,18 +74,20 @@ faqs:
 | Repatriation | At actual cost, with a medical escort if needed |
 | Trip length | Some policies shorten the maximum trip length with age |
 
-## Pre-existing conditions
+Always ensure you are using your age at the time of travel, as this is the figure insurers use to determine eligibility.
 
-Most travellers over 80 have at least one condition to declare. The two policies shown to EU, EEA and Swiss residents list pre-existing conditions as covered, under conditions set in the IPID. Read our guide to [travel insurance with pre-existing medical conditions](key:pre-existing) before answering the questionnaire.
+## Managing Pre-existing Medical Conditions
 
-## Repatriation and medical cover
+It is common for travellers over 80 to have at least one health condition to declare. Transparency is vital; you must answer all medical questions honestly. Failing to disclose a condition can lead to a rejected claim. For those in the EU, EEA, or Switzerland, certain policies explicitly list pre-existing conditions as covered, subject to the terms in the IPID. Before you begin, review our detailed guide on [travel insurance with pre-existing medical conditions](key:pre-existing) to understand how to approach the questionnaire.
 
-A fracture or a heart problem abroad can mean a stretcher flight or a medical escort. Check that [evacuation and repatriation](key:evacuation-repatriation) is at actual cost, and choose the limit with [how much medical cover you need](key:medical-cover).
+## Medical Cover and Repatriation
 
-## Several trips a year
+Medical emergencies, such as a fracture or cardiac event, can be complex when you are abroad. You need to ensure your policy includes [evacuation and repatriation](key:evacuation-repatriation) at actual cost, which should include the provision of a medical escort or stretcher flight if deemed necessary by medical professionals. When selecting your policy, carefully consider [how much medical cover you need](key:medical-cover) to ensure you are not left with significant out-of-pocket expenses.
 
-Annual policies usually stop accepting new travellers before 80. See [annual travel insurance over 65](key:annual-over-65) for the age limits, and our [senior travel insurance](product:senior) page for single trips from 65.
+## Planning Multiple Trips
 
-## How to compare
+While annual multi-trip policies are popular, many providers stop accepting new applicants before the age of 80. If you are planning several trips throughout the year, you may need to look at single-trip policies instead. For more information on age-related limits, see our [annual travel insurance over 65](key:annual-over-65) guide, or visit our [senior travel insurance](product:senior) page for options tailored to single trips from age 65 onwards.
 
-Enter each traveller's exact age in the comparison: the offers shown are those available for that age and your country of residence. Voyelis does not sell insurance: policies are sold by HelloSafe.
+## How to Compare Policies
+
+To find the most relevant coverage, enter the exact age of each traveller into our comparison tool. The results will be filtered to show only those policies available for your specific age and country of residence. Please note that Voyelis does not sell insurance products directly; all policies are provided and sold by HelloSafe. Always read the individual policy documents to understand the specific exclusions and requirements that apply to your situation.

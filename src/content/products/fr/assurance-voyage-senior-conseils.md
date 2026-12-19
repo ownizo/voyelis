@@ -2,11 +2,11 @@
 lang: fr
 translationKey: senior
 label: Seniors
-title: "Assurance voyage senior après 65 et 70 ans : ce qu’il faut vérifier"
+title: "Assurance voyage senior : guide après 65 et 70 ans"
 seoTitle: "Assurance voyage senior 65, 70, 75 ans et plus : comparer"
 description: "Assurance voyage senior 65, 70, 75 ans et plus : offres jusqu’à 99 ans, maladies préexistantes, annulation, rapatriement. Voyez les contrats qui acceptent votre âge."
 pubDate: 2026-11-29
-updatedDate: 2026-12-17
+updatedDate: 2026-12-19
 order: 2
 ctaLabel: Voir les offres qui acceptent mon âge
 compare:
@@ -73,22 +73,22 @@ answer: "Une assurance voyage reste possible après 65 ans, 70 ans et plus, mais
 quoteWidget: true
 ---
 
-## Après 65 et après 70 ans : ce qui change
+## Après 65 et 70 ans : les points clés à vérifier
 
 | Point | Ce qu’il faut vérifier |
 | --- | --- |
-| Limite d’âge | Âge maximum au départ, parfois plus bas en annuel ou long séjour |
+| Limite d’âge | Âge maximum au départ, souvent plus strict en annuel ou long séjour |
 | Durée | Certains contrats réduisent la durée maximale avec l’âge |
 | Questions médicales | Maladies à déclarer, état « stabilisé », hospitalisations récentes |
-| Frais médicaux | Plafonds élevés ; les hospitalisations durent plus longtemps avec l’âge |
-| Rapatriement | Aux frais réels, avec accompagnement médical si besoin |
+| Frais médicaux | Plafonds élevés requis ; les hospitalisations durent souvent plus longtemps |
+| Rapatriement | Aux frais réels, avec accompagnement médical si nécessaire |
 | Annulation | Maladie du conjoint, des enfants ou petits-enfants parmi les motifs |
 
-Nous regroupons volontairement « plus de 65 ans » et « plus de 70 ans » : les vérifications sont identiques, seuls le prix et le nombre d’offres changent.
+Nous regroupons volontairement les tranches d’âge « plus de 65 ans » et « plus de 70 ans » dans cette analyse : les points de vigilance restent identiques, bien que le tarif et le nombre d’offres disponibles puissent varier selon votre profil.
 
 ## Après 70, 75 et 80 ans : quels contrats vous acceptent
 
-La limite d’âge est le premier filtre. Voici ce qu’affichait notre comparateur en décembre 2026, selon le pays de résidence :
+La limite d’âge constitue le premier filtre de sélection. Voici les disponibilités observées dans notre comparateur en décembre 2026, selon votre pays de résidence :
 
 | Âge au départ | Résidents UE, EEE ou Suisse | Résidents Royaume-Uni, États-Unis, Australie et autres |
 | --- | --- | --- |
@@ -97,28 +97,28 @@ La limite d’âge est le premier filtre. Voici ce qu’affichait notre comparat
 | 80–84 ans | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (jusqu’à 84 ans) |
 | 85 ans et plus | Go Protect (jusqu’à 99 ans), AIG SafeTrip Tourism (jusqu’à 98 ans) | Aucun contrat actuellement |
 
-Après 80 ans, le choix se réduit vite : lisez notre guide [assurance voyage après 80 ans](key:over-80). Pour une demande de visa Schengen, voir [l’assurance visa Schengen après 75 ans](key:schengen-over-75).
+Après 80 ans, le choix se restreint considérablement : consultez notre guide sur l’[assurance voyage après 80 ans](key:over-80). Pour une demande de visa Schengen, référez-vous à [l’assurance visa Schengen après 75 ans](key:schengen-over-75).
 
-## Maladies antérieures
+## La gestion des maladies antérieures
 
-Une maladie existante est la première cause de refus. Lisez notre guide des [maladies préexistantes](key:pre-existing) : il explique ce que signifient « déclarée », « stabilisée » et « exclue ». Transportez vos médicaments dans leur emballage d’origine, avec une ordonnance pour les injectables ou stupéfiants.
+Une pathologie existante est la cause principale de refus de prise en charge. Consultez notre guide dédié aux [maladies préexistantes](key:pre-existing) pour comprendre les notions de « déclarée », « stabilisée » et « exclue ». Veillez à transporter vos médicaments dans leur emballage d’origine, accompagnés d’une ordonnance, particulièrement pour les traitements injectables ou les stupéfiants.
 
-## Rapatriement et assistance
+## Rapatriement et assistance médicale
 
-Un retour après une fracture ou un problème cardiaque peut exiger un siège supplémentaire, une civière ou un médecin accompagnateur. Vérifiez que [le rapatriement et l’évacuation](key:evacuation-repatriation) sont aux frais réels et que l’assistance parle votre langue. Choisissez le plafond avec [quel plafond de frais médicaux](key:medical-cover).
+Un retour en cas de fracture ou d’incident cardiaque peut nécessiter un siège supplémentaire, une civière ou la présence d’un médecin accompagnateur. Assurez-vous que [le rapatriement et l’évacuation](key:evacuation-repatriation) sont garantis aux frais réels et que le service d’assistance est en mesure de communiquer dans votre langue. Pour le choix du plafond, consultez notre page sur [quel plafond de frais médicaux](key:medical-cover) privilégier.
 
 ## Croisières et voyages fréquents
 
-En croisière, les soins à bord sont facturés en privé et une évacuation en mer coûte cher : voir [l’assurance croisière](key:cruise). Si vous voyagez souvent, vérifiez la limite d’âge des [contrats annuels](key:annual). Pour un séjour de plusieurs mois, voir notre page [assurance long séjour](product:long-stay).
+En croisière, les soins prodigués à bord sont facturés en privé et une évacuation en mer représente un coût très élevé : voir [l’assurance croisière](key:cruise). Si vous voyagez régulièrement, vérifiez attentivement la limite d’âge des [contrats annuels](key:annual). Pour un séjour s’étalant sur plusieurs mois, consultez notre page sur l’[assurance long séjour](product:long-stay).
 
 ## Voyages fréquents après 65 ans
 
-Si vous voyagez plusieurs fois par an, les limites d’âge des contrats annuels sont détaillées dans notre guide de l’[assurance voyage annuelle senior](key:annual-over-65).
+Si vous multipliez les escapades chaque année, les limites d’âge spécifiques aux contrats annuels sont détaillées dans notre guide de l’[assurance voyage annuelle senior](key:annual-over-65).
 
-## Comment comparer
+## Comment comparer efficacement
 
-Indiquez l’âge exact de chaque voyageur dans le formulaire ci-dessous : les offres affichées sont celles disponibles pour cet âge. Lisez l’IPID et les conditions, surtout le questionnaire médical. Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe. Pour comparer selon votre voyage plutôt que votre âge, utilisez le [comparateur d’assurance voyage](page:compare).
+Indiquez l’âge exact de chaque voyageur dans le formulaire ci-dessous : les offres présentées sont celles disponibles pour votre âge précis. Prenez le temps de lire l’IPID et les conditions générales, en portant une attention particulière au questionnaire médical. Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe. Pour comparer les offres selon les spécificités de votre voyage plutôt que par âge, utilisez le [comparateur d’assurance voyage](page:compare).
 
-## Préparer le prochain voyage après 50 ans
+## Préparer votre prochain voyage après 50 ans
 
-[Itinéraires et idées de voyage](/fr/voyages), [vérifier les offres pour votre âge](/fr/outils-voyage/assurance-voyage-par-age), [croisières après 75 ans](key:senior-cruise-75) et [voyager avec un diabète](key:senior-diabetes). Si vous voyagez plusieurs mois, vérifiez l’hivernage [au Maroc](key:retired-winter-morocco) ou [au Portugal](key:retired-winter-portugal).
+Découvrez nos [itinéraires et idées de voyage](/fr/voyages), apprenez à [vérifier les offres pour votre âge](/fr/outils-voyage/assurance-voyage-par-age), ou renseignez-vous sur les [croisières après 75 ans](key:senior-cruise-75) et [voyager avec un diabète](key:senior-diabetes). Si vous prévoyez un séjour de plusieurs mois, vérifiez les conditions d’hivernage [au Maroc](key:retired-winter-morocco) ou [au Portugal](key:retired-winter-portugal).

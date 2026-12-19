@@ -52,7 +52,7 @@ Deux logiques existent :
 - **Motifs listés** : seuls les événements énumérés dans les conditions sont couverts.
 - **Tout motif justifié** : couverture plus large de tout événement imprévisible et justifiable.
 
-Tous les détails dans notre [guide de l’assurance annulation](/fr/guides/assurance-annulation-voyage).
+Tous les détails dans notre [guide de l’assurance annulation](/fr/guides/fonctionnement-assurance-annulation-voyage).
 
 ## Retour anticipé et interruption de séjour
 

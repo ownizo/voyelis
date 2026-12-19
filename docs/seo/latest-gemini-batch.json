@@ -1,13 +1,9 @@
 {
-  "generated": 13,
+  "generated": 15,
   "failed": [
     {
       "file": "src/content/products/en/seniors.md",
-      "error": "Unexpected new number: 24"
-    },
-    {
-      "file": "src/content/products/fr/senior.md",
-      "error": "Missing existing link: key:annual-over-65"
+      "error": "Missing existing link: key:over-80"
     },
     {
       "file": "src/content/products/en/family.md",
@@ -15,27 +11,11 @@
     },
     {
       "file": "src/content/guides/en/annual-travel-insurance-over-65.md",
-      "error": "Missing existing link: product:senior"
-    },
-    {
-      "file": "src/content/guides/fr/annuler-voyage-par-peur.md",
-      "error": "Missing existing link: key:cancellation-reasons"
-    },
-    {
-      "file": "src/content/guides/en/medical-evacuation-repatriation.md",
-      "error": "Unexpected new link: key:medical-cover"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-annulation-voyage.md",
-      "error": "Missing existing link: key:cancellation-reasons"
+      "error": "Unexpected new link: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition"
     },
     {
       "file": "src/content/guides/fr/assurance-carte-bancaire-apres-70-ans.md",
-      "error": "Missing existing link: key:over-80"
-    },
-    {
-      "file": "src/content/guides/en/travel-insurance-over-80.md",
-      "error": "Missing source number: 98"
+      "error": "Missing existing link: key:annual-over-65"
     },
     {
       "file": "src/content/guides/fr/assurance-croisiere-seniors-plus-75-ans.md",
@@ -43,7 +23,7 @@
     },
     {
       "file": "src/content/guides/fr/assurance-visa-schengen-plus-de-75-ans.md",
-      "error": "Missing existing link: key:schengen"
+      "error": "Unexpected new number: 810"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-afrique-du-sud.md",
@@ -58,20 +38,16 @@
       "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/actualites/A16640"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-american-express-gold.md",
-      "error": "Unexpected new link: https://www.americanexpress.com/fr/assurance/assurances-incluses/carte-american-express/gold.html"
-    },
-    {
       "file": "src/content/guides/fr/assurance-voyage-annuelle.md",
       "error": "Missing existing link: product:long-stay"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-annuelle-senior.md",
-      "error": "Missing source number: 65"
+      "error": "Unexpected new number: 12"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-apres-80-ans.md",
-      "error": "Missing existing link: product:senior"
+      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/actualites/A16640"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-australie.md",
@@ -79,19 +55,15 @@
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-backpacker.md",
-      "error": "Missing existing link: key:cambodia"
+      "error": "Unexpected new number: 30"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-bali.md",
-      "error": "Missing existing link: key:indonesia"
+      "error": "Unexpected new link: https://lovebali.baliprov.go.id/"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-cambodge.md",
-      "error": "Missing existing link: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-canada.md",
-      "error": "Missing existing link: key:usa"
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-chine.md",
@@ -103,13 +75,33 @@
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-covid.md",
-      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/actualites/A16640"
+      "error": "Missing existing link: key:fear-of-travelling"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-croisiere.md",
-      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/actualites/A16640"
+      "file": "src/content/guides/fr/assurance-voyage-deja-parti.md",
+      "error": "Body length or rewrite check failed"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-gold-mastercard.md",
+      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/vosdroits/F34441"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-grece.md",
+      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/vosdroits/F34441"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-grossesse.md",
+      "error": "Unexpected new link: key:medical-cover"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-inde.md",
+      "error": "Unexpected new link: compare:IN"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-italie.md",
+      "error": "Missing existing link: product:senior"
     }
   ],
-  "remaining": 208,
+  "remaining": 193,
   "editorialReviewRequired": true
 }

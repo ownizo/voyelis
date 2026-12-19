@@ -2,10 +2,10 @@
 lang: fr
 translationKey: card-american-express-gold
 title: "Assurance voyage American Express Gold : garanties et limites"
-description: "Vérifiez les garanties voyage de votre carte American Express Gold émise en France : paiement, bénéficiaires, limites et assurance complémentaire."
+description: "Découvrez les garanties voyage de votre carte American Express Gold émise en France : conditions de paiement, bénéficiaires et limites de couverture."
 category: essentials
 pubDate: 2026-12-17
-readingTime: 3
+readingTime: 2
 order: 48
 related: ["credit-card", "two-policies", "medical-cover"]
 sources:
@@ -16,6 +16,8 @@ faqs:
     a: "Non. Consultez la notice en vigueur de votre émetteur et la version de votre carte."
   - q: "Dois-je payer le voyage avec ma carte ?"
     a: "Cela dépend de la garantie. Vérifiez séparément assurance et assistance, ainsi que les paiements partiels ou en points."
+seoTitle: "Assurance voyage American Express Gold : guide des garanties"
+updatedDate: 2026-12-19
 ---
 
 La question n’est pas seulement de savoir si la American Express Gold inclut une assurance voyage, mais de vérifier les garanties réellement attachées à votre carte et à vos réservations. Les contrats peuvent évoluer, y compris au sein d’une même gamme.
@@ -26,7 +28,7 @@ En France, American Express présente des garanties voyage, annulation et assist
 
 ## Exemple concret
 
-Un billet acheté avec des points et un hôtel payé avec une autre carte exigent une vérification des conditions de paiement de chaque prestation.
+Un billet acheté avec des points et un hôtel payé avec une autre carte exigent une vérification des conditions de paiement de chaque prestation. Il est essentiel de vérifier si le paiement partiel ou via des programmes de fidélité active la protection pour chaque segment de votre voyage.
 
 ## Votre grille de vérification
 
@@ -38,7 +40,7 @@ Un billet acheté avec des points et un hôtel payé avec une autre carte exigen
 | Bénéficiaires | Conjoint, enfants et cartes supplémentaires |
 | Exclusions | Affections préexistantes, activités et faits déjà connus |
 
-Téléchargez les notices Gold de la version française ; une carte professionnelle, une carte étrangère ou une carte partenaire peut avoir d’autres conditions.
+Téléchargez les notices Gold de la version française ; une carte professionnelle, une carte étrangère ou une carte partenaire peut avoir d’autres conditions. Pour les voyageurs seniors, soyez particulièrement attentifs aux clauses liées aux antécédents médicaux, qui peuvent varier selon l'âge.
 
 ## Faut-il une assurance complémentaire ?
 
