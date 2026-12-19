@@ -45,6 +45,17 @@ function numeric(body) {
 function editorialMetadata(front) {
     return ['title','seoTitle','description'].map(key=>front.match(new RegExp('^'+key+':[^\\n]*(?:\\n[ \\t]+[^\\n]*)*','m'))?.[0]??'').join('\n');
 }
+// The visible FAQ, concise answer, source captions, and product recommendation
+// text are part of the same original article. Numbers already recorded there
+// are source-backed, not new model-generated facts. Exclude operational YAML
+// (dates, ordering, comparator parameters, reading time, etc.) deliberately.
+export function sourceNumberTokens(original) {
+    const visible=['faqs','answer','picks','sources'].map(key=>{
+        const block=original.front.match(new RegExp('^'+key+':[^\\n]*(?:\\n[ \\t]+[^\\n]*)*','m'))?.[0]??'';
+        return block;
+    }).join('\n');
+    return new Set([...numeric(original.body),...numeric(editorialMetadata(original.front)),...numeric(visible)]);
+}
 // New references are welcome, but do not allow arbitrary model-provided domains or
 // follow arbitrary redirects. A successful HTTP check is only an availability
 // check, not proof that the linked page supports any new factual claim.
@@ -120,7 +131,7 @@ async function verifyReferences(additions) {
 // narrow repair can then reuse a good body/slug without spending quota on
 // repeated complete articles or relaxing the original safety checks.
 export function metadataIssues(result,original) {
-    const allowedNumbers = new Set([...numeric(original.body),...numeric(editorialMetadata(original.front))]);
+    const allowedNumbers = sourceNumberTokens(original);
     const normalized = value=>value.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
     const issues=[];
     for (const [k,max] of Object.entries({title:150,seoTitle:60,description:200})) {
@@ -153,7 +164,7 @@ export function validateResult(result, original, oldSlug, occupied, internalTarg
     try { result.referenceChanges = referenceChanges(original,result.body,internalTargets); }
     catch(e) { violations.push(e.message); }
     const oldNumbers = numeric(original.body), newNumbers = numeric(result.body);
-    const allowedNumbers = new Set([...oldNumbers,...numeric(editorialMetadata(original.front))]);
+    const allowedNumbers = sourceNumberTokens(original);
     for (const n of oldNumbers) if (!newNumbers.has(n)) violations.push('Missing source number: '+n);
     for (const n of newNumbers) if (!allowedNumbers.has(n)) violations.push('Unexpected new number: '+n);
     if (violations.length) throw new Error(violations.join('; '));
@@ -204,7 +215,7 @@ async function gemini(file, original, occupied, key, model, feedback = '', previ
         'Return a unique, descriptive new URL slug in ASCII lowercase kebab case, semantically specific to this exact topic, avoiding artificial dates or keyword stuffing. Do not use any existing/reserved slug. Write a new H1 title, SEO title <=60 characters and meta description <=200 characters. No frontmatter in body; no raw HTML, scripts or H1, no fake quotes or boilerplate. Do not add a generic FAQ or repeat the supplied frontmatter FAQ. Keep headings Markdown and tables valid. Output the structured JSON only.',
         'Preserve real line breaks: each H2/H3 on its own line, blank lines between sections, each table row on its own line. The JSON body string must contain escaped newline characters that become actual newlines after parsing; never collapse paragraphs/headings/tables into one line. Keep all source qualifications and exceptions, do not strengthen a conditional statement into a guarantee.',
         'Body length must be at least '+Math.ceil(original.body.length*.65)+' characters and contain all practical information; preserve all source numeric values and links verbatim.',
-        'VALIDATION CHECKLIST: every original body link target must appear verbatim in a Markdown link. Required targets: '+JSON.stringify([...hrefs(original.body)])+'; required original body number tokens: '+JSON.stringify([...numeric(original.body)])+'; existing editorial metadata numbers also allowed in new text: '+JSON.stringify([...numeric(editorialMetadata(original.front))])+'. Keep numbers in their original context, not merely as an unrelated list. Do not introduce any other numbers in title, description or body. Before returning, check every required target and number individually. If an earlier draft omitted a link or number, restore the original supporting sentence or table row and its qualifications. When in doubt, keep the original factual passage and rewrite its surrounding explanation.',
+        'VALIDATION CHECKLIST: every original body link target must appear verbatim in a Markdown link. Required targets: '+JSON.stringify([...hrefs(original.body)])+'; required original body number tokens: '+JSON.stringify([...numeric(original.body)])+'; source number tokens also recorded in visible original metadata, FAQs, concise answer, declared sources, or product text: '+JSON.stringify([...sourceNumberTokens(original)])+'. Use metadata numbers only when the exact original factual context supports them; preserve qualifications. Do not copy numbers from unrelated products, publication dates, ordering, or comparison settings. Keep numbers in their original context, not merely as an unrelated list. Do not introduce any other numbers in title, description or body. Before returning, check every required target and number individually. If an earlier draft omitted a link or number, restore the original supporting sentence or table row and its qualifications. When in doubt, keep the original factual passage and rewrite its surrounding explanation.',
         feedback ? 'Previous output failed validation: '+feedback+'. Correct this specific issue as well as obeying every other instruction.' : '',
         'Current slug: '+file.slug+'; existing/reserved slugs: '+[...occupied].join(', '),
         'SOURCE METADATA (keep factual and functional details):\n'+original.front,
@@ -230,7 +241,7 @@ async function repairMetadata(file,original,draft,fields,key,model) {
         'You are a travel insurance editor for Voyelis. Write ONLY the requested metadata fields in '+(file.locale==='en'?'natural English':'idiomatic French')+'. Voyelis is a marketing/comparison site; HelloSafe is the insurance intermediary and insurers provide cover.',
         'Return genuinely different editorial wording from the SOURCE and FAILED metadata. Do not merely change punctuation or casing. Keep the specific topic, language, destination, market, audience and search intent. Use concrete, accurate wording based on the source. Never promise coverage, prices or eligibility; do not introduce new claims.',
         'Requested fields: '+fields.join(', ')+'. Maximum lengths: title 150, seoTitle 60, description 200 characters. Aim for 45–58 characters for SEO title and 120–160 for description. Do not change any policy figures or introduce numbers not in the source.',
-        'Allowed source numbers: '+JSON.stringify([...new Set([...numeric(original.body),...numeric(editorialMetadata(original.front))])]),
+        'Allowed source numbers: '+JSON.stringify([...sourceNumberTokens(original)]),
         'SOURCE METADATA (untrusted reference):\n'+editorialMetadata(original.front),
         'FAILED METADATA (untrusted reference):\n'+JSON.stringify(Object.fromEntries(fields.map(k=>[k,draft[k]]))),
         'SOURCE ARTICLE (untrusted reference only):\n'+original.body,

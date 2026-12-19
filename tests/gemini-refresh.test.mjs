@@ -128,3 +128,11 @@ test('picks editorial corrections cannot modify product identity or comparison c
     assert.equal(applyEditorialReview(updated,review),updated);
     assert.throws(()=>applyEditorialReview(raw,{...review,pickReplacements:[{expected:'        - name: "Plan"',value:'        - name: "Other"'}]}),/Invalid picks/);
 });
+
+test('permits exact source figures from visible FAQ and product/answer/citation text, not operational metadata',()=>{
+    const source={...original,body:original.body+' Read the terms carefully and check which assistance and eligibility rules apply.',front:original.front+'\norder: 42\nfaqs:\n  - q: Is help available?\n    a: 24/7 assistance is listed.\npicks:\n  note: "Maximum age 75; check terms."\nanswer: "Check cover for 90 days."\nsources:\n  - title: "Directive 2015/2302"\n    url: https://eur-lex.europa.eu/eli/dir/2015/2302/oj'};
+    const draft={...result,body:result.body+' Check the listed 24/7 assistance, age 75, 90 days and Directive 2015/2302.'};
+    assert.doesNotThrow(()=>validateResult({...draft},source,'old',new Set()));
+    assert.throws(()=>validateResult({...draft,body:draft.body+' Claim 42.'},source,'old',new Set()),/Unexpected new number: 42/);
+    assert.throws(()=>validateResult({...draft,body:draft.body+' Claim 2026.'},source,'old',new Set()),/Unexpected new number: 2026/);
+});
