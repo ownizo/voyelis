@@ -1,0 +1,70 @@
+name: Gemini editorial and SEO drafts
+on:
+  workflow_dispatch:
+    inputs:
+      locale:
+        description: Language to refresh
+        type: choice
+        options: [both, en, fr]
+        default: both
+      limit:
+        description: Maximum pages to attempt in this batch (free quota applies)
+        type: number
+        default: 12
+permissions:
+  contents: write
+concurrency:
+  group: voyelis-gemini-seo
+  cancel-in-progress: false
+jobs:
+  draft:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      DRAFT_BRANCH: automation/gemini-en-fr-content
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Start or resume review branch
+        run: |
+          git config user.name "voyelis-editorial[bot]"
+          git config user.email "voyelis-editorial[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$DRAFT_BRANCH" >/dev/null 2>&1; then
+            git fetch origin "$DRAFT_BRANCH"
+            git checkout -B "$DRAFT_BRANCH" FETCH_HEAD
+            git merge --no-edit origin/main
+          else
+            git checkout -b "$DRAFT_BRANCH"
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: node --test tests/gemini-refresh.test.mjs
+      - name: Generate Gemini drafts (no production publication)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.1-flash-lite
+          LOCALE: ${{ inputs.locale }}
+          LIMIT: ${{ inputs.limit }}
+        run: node scripts/gemini-refresh.mjs --locale "$LOCALE" --limit "$LIMIT"
+      - name: Validate repository and built URLs
+        run: |
+          npm test
+          npm run build
+          node scripts/verify-seo-migration.mjs
+      - name: Save review branch
+        run: |
+          git add -- src public docs/seo
+          if git diff --cached --quiet; then
+            echo "No new drafts."
+            exit 0
+          fi
+          git commit -m "draft: refresh Voyelis EN/FR content with Gemini"
+          git push origin "HEAD:refs/heads/$DRAFT_BRANCH"
+          echo "Review: https://github.com/${GITHUB_REPOSITORY}/compare/main...${DRAFT_BRANCH}?expand=1" >> "$GITHUB_STEP_SUMMARY"
+          echo "Review all claims and language before merging. Only submit sitemap after production is verified." >> "$GITHUB_STEP_SUMMARY"
