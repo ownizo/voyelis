@@ -1847,5 +1847,173 @@
     "model": "gemini-3.1-flash-lite",
     "sourceSha256": "318c49d0d7c28d4e078e3059a3b6fa1b6daf2f826027ecb0016655ec921d7007",
     "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "relative-illness",
+    "oldSlug": "assurance-annulation-maladie-proche",
+    "newSlug": "assurance-annulation-maladie-proche-guide-pratique",
+    "from": "/fr/guides/assurance-annulation-maladie-proche",
+    "to": "/fr/guides/assurance-annulation-maladie-proche-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2612e92c00cb89ba878eab070d86f1eec1f77d2e54c6f282ba457ddc065e2de7",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "card-over-90-days",
+    "oldSlug": "assurance-carte-bancaire-sejour-plus-90-jours",
+    "newSlug": "assurance-carte-bancaire-limites-long-sejour",
+    "from": "/fr/guides/assurance-carte-bancaire-sejour-plus-90-jours",
+    "to": "/fr/guides/assurance-carte-bancaire-limites-long-sejour",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "dfd4db73f49a7670fd12790f0447733098df270af0dbc60a2e78e3fb44513e96",
+    "referenceChanges": [
+      {
+        "link": "https://www.visa.fr/services-en-ligne/faq/en-voyage.html",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.visa.fr/services-en-ligne/faq/carte-visa-premier.html",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "cancellation",
+    "oldSlug": "trip-cancellation-insurance",
+    "newSlug": "trip-cancellation-insurance-guide",
+    "from": "/guides/trip-cancellation-insurance",
+    "to": "/guides/trip-cancellation-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d498102b54ceeb4cf2b44f88cff60b730250501747e104cfa38e7c948fa3ec25",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "two-policies",
+    "oldSlug": "two-travel-insurance-policies",
+    "newSlug": "holding-multiple-travel-insurance-policies",
+    "from": "/guides/two-travel-insurance-policies",
+    "to": "/guides/holding-multiple-travel-insurance-policies",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d91b511cf78739a5d3209a96ad48ae885b150ceabbc776c1f7957c8cb4ced695",
+    "referenceChanges": [
+      {
+        "link": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "retired-winter-portugal",
+    "oldSlug": "assurance-retraites-hiver-portugal",
+    "newSlug": "assurance-voyage-retraites-hiver-portugal",
+    "from": "/fr/guides/assurance-retraites-hiver-portugal",
+    "to": "/fr/guides/assurance-voyage-retraites-hiver-portugal",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5b626d4a63c9038c067246eeb2d7f828f54bda120a5aca51f272ca33b12dd779",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "when-to-buy",
+    "oldSlug": "when-to-buy-travel-insurance",
+    "newSlug": "optimal-timing-for-buying-travel-insurance",
+    "from": "/guides/when-to-buy-travel-insurance",
+    "to": "/guides/optimal-timing-for-buying-travel-insurance",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a8d75407ec99736828dc5e2cf6d7a033bd7dae98d2728c5f78e15cbcd96af1d0",
+    "referenceChanges": [
+      {
+        "link": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "ski",
+    "oldSlug": "assurance-ski-sports-hiver",
+    "newSlug": "assurance-ski-sports-hiver-2027-guide-pratique",
+    "from": "/fr/guides/assurance-ski-sports-hiver",
+    "to": "/fr/guides/assurance-ski-sports-hiver-2027-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "850a547558bbb66c04a33930c48c7a0696566654a6bb5cbab9c4b1e28a61ea58",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "albania",
+    "oldSlug": "assurance-voyage-albanie",
+    "newSlug": "assurance-voyage-albanie-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-albanie",
+    "to": "/fr/guides/assurance-voyage-albanie-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1a17d262210e32098cc8caeb69c839de746267f49a219b906ea6ac72df4c4f85",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "china",
+    "oldSlug": "assurance-voyage-chine",
+    "newSlug": "assurance-voyage-chine-conseils-pratiques",
+    "from": "/fr/guides/assurance-voyage-chine",
+    "to": "/fr/guides/assurance-voyage-chine-conseils-pratiques",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f57ac097a5af5e83d9a4d069c15e6c4d2ed5185616f3591026a4d7d0d2a95489",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]

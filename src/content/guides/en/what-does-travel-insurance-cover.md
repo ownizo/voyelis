@@ -52,7 +52,7 @@ Two styles exist:
 - **Listed reasons**: only the reasons named in the conditions are covered.
 - **Any justified reason**: broader cover for any unforeseeable event you can prove.
 
-Read our [guide to trip cancellation insurance](/guides/trip-cancellation-insurance) for the details.
+Read our [guide to trip cancellation insurance](/guides/trip-cancellation-insurance-guide) for the details.
 
 ## Early return and trip interruption
 
