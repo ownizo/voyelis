@@ -1,37 +1,85 @@
 {
-  "generated": 27,
+  "generated": 15,
   "failed": [
     {
-      "file": "src/content/guides/fr/bagages-perdus-voles-assurance-voyage.md",
-      "error": "Unexpected new link: https://voyelis.fr/guide-comparaison-assurance-voyage-efficace"
+      "file": "src/content/guides/en/southeast-asia-travel-insurance.md",
+      "error": "Unexpected new number: 2"
+    },
+    {
+      "file": "src/content/guides/fr/ees-etias-vol-rate-assurance-voyage.md",
+      "error": "Unexpected new number: 5"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-cambodia.md",
+      "error": "Markdown headings missing or flattened"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-canadian-residents-2027.md",
+      "error": "Markdown headings missing or flattened"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-irish-residents-2027.md",
+      "error": "Unsafe, duplicate or unchanged slug"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-philippines.md",
+      "error": "Unexpected new number: 24"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-south-africa.md",
+      "error": "Unexpected new number: 24; Unexpected new number: 7"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-annuelle-senior.md",
+      "error": "Unexpected new number: 12"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-thailand.md",
+      "error": "Missing source number: 60; Unexpected new number: 2"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-turkey.md",
+      "error": "Unexpected new number: 24; Unexpected new number: 7"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-maladies-preexistantes.md",
+      "error": "Unexpected new number: 2; Unexpected new number: 5"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-uk-residents-2027.md",
+      "error": "Markdown headings missing or flattened"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-us-residents-2027.md",
+      "error": "Markdown headings missing or flattened"
     },
     {
       "file": "src/content/guides/en/annual-travel-insurance-over-65.md",
       "error": "Unexpected new number: 2; Unexpected new number: 3; Unexpected new number: 12; Unexpected new number: 1"
     },
     {
+      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-chinois.md",
+      "error": "Unexpected new number: 3; Unexpected new number: 2; Unexpected new number: 5"
+    },
+    {
       "file": "src/content/guides/en/annual-multi-trip-travel-insurance.md",
       "error": "Missing existing link: key:credit-card; Missing existing link: key:how-to-compare; Unexpected new number: 3; Unexpected new number: 8; Unexpected new number: 9; Unexpected new number: 2"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-chinois.md",
-      "error": "Unsafe, duplicate or unchanged slug"
-    },
-    {
-      "file": "src/content/guides/en/ees-etias-missed-flight-travel-insurance.md",
-      "error": "Unexpected new number: 2; Unexpected new number: 5"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-annuelle.md",
       "error": "Unexpected new number: 12; Unexpected new number: 3; Unexpected new number: 1; Unexpected new number: 2"
     },
     {
-      "file": "src/content/guides/en/how-much-does-travel-insurance-cost.md",
-      "error": "Unexpected new number: 12"
+      "file": "src/content/guides/en/ees-etias-missed-flight-travel-insurance.md",
+      "error": "Unexpected new number: 2; Unexpected new number: 5"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-circuit-organise.md",
       "error": "Missing existing link: key:cancellation"
+    },
+    {
+      "file": "src/content/guides/en/how-much-does-travel-insurance-cost.md",
+      "error": "Unexpected new number: 12"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-deja-parti.md",
@@ -54,7 +102,7 @@
       "error": "Markdown headings missing or flattened"
     }
   ],
-  "remaining": 40,
+  "remaining": 25,
   "accessBlocked": null,
   "editorialReviewRequired": true
 }

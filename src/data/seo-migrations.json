@@ -3087,5 +3087,270 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen",
+    "oldSlug": "assurance-voyage-visa-schengen",
+    "newSlug": "assurance-voyage-visa-schengen-guide-attestation",
+    "from": "/fr/guides/assurance-voyage-visa-schengen",
+    "to": "/fr/guides/assurance-voyage-visa-schengen-guide-attestation",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "bdf1151dd1ba7bdee26c38cb5ea67373798f1ba956ac2accb9c7c0fa23e4095d",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "passport",
+    "oldSlug": "stolen-passport-abroad",
+    "newSlug": "stolen-passport-abroad-recovery-guide",
+    "from": "/guides/stolen-passport-abroad",
+    "to": "/guides/stolen-passport-abroad-recovery-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ccc90ef5e0e911005d2edc744e02d745a04e0f29ef292a1cebb2dda5a42b7983",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_en.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/emergency-travel-document",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "eu-flight-rules-2027",
+    "oldSlug": "nouvelles-regles-ue-retard-vol-2027",
+    "newSlug": "nouvelles-regles-ue-retard-vol-2027-guide",
+    "from": "/fr/guides/nouvelles-regles-ue-retard-vol-2027",
+    "to": "/fr/guides/nouvelles-regles-ue-retard-vol-2027-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7ff86d5175ed6539b7bd8c78f4f8551db25fd1c7d8731792477db79c22a2545c",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32026R2202",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A62020CJ0028",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-january-sun",
+    "oldSlug": "ou-partir-soleil-janvier",
+    "newSlug": "planifier-voyage-soleil-janvier",
+    "from": "/fr/guides/ou-partir-soleil-janvier",
+    "to": "/fr/guides/planifier-voyage-soleil-janvier",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "3d797d102a8509abd2c1b9fadb8142d71c9850107e859251e7bfeff55711acd7",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "egypt",
+    "oldSlug": "travel-insurance-egypt",
+    "newSlug": "travel-insurance-egypt-2027",
+    "from": "/guides/travel-insurance-egypt",
+    "to": "/guides/travel-insurance-egypt-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "3772785e2d4072c2ffdc383ca466b4a13226d96174eef4485fd69fd110d34d57",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/egypt",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "passport",
+    "oldSlug": "passeport-vole-etranger",
+    "newSlug": "passeport-vole-etranger-demarches-assurance",
+    "from": "/fr/guides/passeport-vole-etranger",
+    "to": "/fr/guides/passeport-vole-etranger-demarches-assurance",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c61b60958482df79de0e1da739e75ea6ad5fcd5e63c3097a4e077176674888d1",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_fr.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "india",
+    "oldSlug": "travel-insurance-india",
+    "newSlug": "travel-insurance-india-guide",
+    "from": "/guides/travel-insurance-india",
+    "to": "/guides/travel-insurance-india-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "3822d4bca08c6cd652e9222f6dc99bbaf80efe6d697349d8de13c0701adb380c",
+    "referenceChanges": [
+      {
+        "link": "https://indianvisaonline.gov.in/evisa/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/india",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "cost",
+    "oldSlug": "prix-assurance-voyage",
+    "newSlug": "prix-assurance-voyage-facteurs-tarifs-reels",
+    "from": "/fr/guides/prix-assurance-voyage",
+    "to": "/fr/guides/prix-assurance-voyage-facteurs-tarifs-reels",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e8d5d36ee34b909de514b55009bacfb0bfa120c413ced8b2be11c8e98774ff98",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-refused",
+    "oldSlug": "refus-visa-schengen-assurance-voyage",
+    "newSlug": "refus-visa-schengen-remboursement-assurance",
+    "from": "/fr/guides/refus-visa-schengen-assurance-voyage",
+    "to": "/fr/guides/refus-visa-schengen-remboursement-assurance",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e1bf3ab5500e88894c1f61fa2617adacb8ec2af76a3ceec1c8806733933b53bb",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "early-booking-summer",
+    "oldSlug": "reservation-anticipee-ete-2027-assurance-voyage",
+    "newSlug": "assurance-voyage-reservation-anticipee-ete-2027",
+    "from": "/fr/guides/reservation-anticipee-ete-2027-assurance-voyage",
+    "to": "/fr/guides/assurance-voyage-reservation-anticipee-ete-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f668b8ce83ac988d6508234fe27fea32559918219ecac3b94717c82233498cab",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/dir/2015/2302/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "portugal",
+    "oldSlug": "travel-insurance-portugal",
+    "newSlug": "travel-insurance-portugal-guide",
+    "from": "/guides/travel-insurance-portugal",
+    "to": "/guides/travel-insurance-portugal-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0a0caf322e842b70bc3c4b8d0732b67eb0c9361bf5ca92751267af26f53bddf7",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-over-75",
+    "oldSlug": "assurance-visa-schengen-plus-de-75-ans",
+    "newSlug": "assurance-visa-schengen-plus-75-ans-guide",
+    "from": "/fr/guides/assurance-visa-schengen-plus-de-75-ans",
+    "to": "/fr/guides/assurance-visa-schengen-plus-75-ans-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5d480628bff5d4a3ab8a8d788f421349f68d4cf2fe966b8e7a534d9fb56f6aa7",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "over-80",
+    "oldSlug": "assurance-voyage-apres-80-ans",
+    "newSlug": "assurance-voyage-apres-80-ans-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-apres-80-ans",
+    "to": "/fr/guides/assurance-voyage-apres-80-ans-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0fabda372e8ef9666bfc45d5095e180fd044bb7f129affa0d6a9ac2490fbb4ad",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-senior-best-cruises",
+    "oldSlug": "meilleures-croisieres-seniors",
+    "newSlug": "choisir-croisiere-senior-mer-fleuve",
+    "from": "/fr/guides/meilleures-croisieres-seniors",
+    "to": "/fr/guides/choisir-croisiere-senior-mer-fleuve",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "af5044a339165905f1b46b1e6cc74860f84132515be086701fb003130aa5b8ea",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "luggage",
+    "oldSlug": "bagages-perdus-voles-assurance-voyage",
+    "newSlug": "assurance-bagages-perdus-voles-guide-pratique",
+    "from": "/fr/guides/bagages-perdus-voles-assurance-voyage",
+    "to": "/fr/guides/assurance-bagages-perdus-voles-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f539190b85048eb7dded69091b2da3bc83e7f960e064b7578e86fd56ed04899c",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_fr.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]
