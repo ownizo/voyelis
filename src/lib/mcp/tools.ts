@@ -8,6 +8,7 @@ import { SITE, PARTNER, OPERATOR } from '../../site';
 import { LOCALES, PAGE_PATHS, guidePath, productPath, pagePath, type Locale, type PageKey } from '../../i18n/routes';
 import { env } from '../insurance/env';
 import { guidesFor, guideSlug, productsFor, productSlug } from '../content';
+import seoMigrations from '../../data/seo-migrations.json';
 import { makeClickRef, withUtm } from './clients';
 import { quoteHttpReason } from './usage-aggregate';
 import { buyUrl, coveredOnly, coverValue, keyCover, newGoKey, saveAlias, saveLink, LINK_TTL_MS } from './buy';
@@ -590,11 +591,15 @@ const guideTool: Tool = {
     async run(a) {
         const locale = siteLocale(a.language);
         const slug = String(a.slug ?? '').trim();
-        const g = (await guidesFor(locale)).find((x) => guideSlug(x) === slug);
-        const p = g ? undefined : (await productsFor(locale)).find((x) => productSlug(x) === slug);
+        // Legacy slugs remain readable by AI clients after an editorial URL migration.
+        const aliases = seoMigrations as { locale: string; kind: string; oldSlug: string; newSlug: string }[];
+        const guideAlias = aliases.find(x => x.locale === locale && x.kind === 'guides' && x.oldSlug === slug)?.newSlug ?? slug;
+        const productAlias = aliases.find(x => x.locale === locale && x.kind === 'products' && x.oldSlug === slug)?.newSlug ?? slug;
+        const g = (await guidesFor(locale)).find((x) => guideSlug(x) === guideAlias);
+        const p = g ? undefined : (await productsFor(locale)).find((x) => productSlug(x) === productAlias);
         const entry = g ?? p;
         if (!entry) throw new ToolInputError(`No guide "${slug}" in language "${locale}". Use search_travel_insurance_guides to find slugs.`, 'not_found');
-        const url = SITE.url + (g ? guidePath(locale, slug) : productPath(locale, slug));
+        const url = SITE.url + (g ? guidePath(locale, guideSlug(g)) : productPath(locale, productSlug(p!)));
         const faqs = entry.data.faqs ?? [];
         const sources = entry.data.sources ?? [];
         const body = [`# ${entry.data.title}`, '', `Source: ${url}`, '', entry.data.description, '', await absoluteLinks(entry.body ?? '', locale), ...(faqs.length ? ['', '## FAQ', '', ...faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : []), ...(sources.length ? ['', '## Sources', ...sources.map(s => `- ${s.title}: ${s.url}`)] : [])].join('\n');
