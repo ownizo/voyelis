@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {splitMd,setField,validateResult,migratedMarkdown,rewritePaths,updateRedirects} from '../scripts/gemini-refresh.mjs';
+import {splitMd,setField,validateResult,migratedMarkdown,rewritePaths,updateRedirects,trustedExternalReference,checkPublicReference} from '../scripts/gemini-refresh.mjs';
 
 const original=splitMd('---\nlang: en\ntranslationKey: senior\ntitle: Old title\ndescription: >\n  A longer description\n  with wrapping\npubDate: 2026-12-01\ncompare:\n  purpose: leisure\n---\n\n## Check your cover\nAt 65, check [your policy](product:senior).\n');
 const result={title:'Travel cover after retirement',seoTitle:'Travel cover after retirement',description:'What to check in your travel policy.',slug:'retirement-travel-cover',body:'## Before booking\nAt 65, review [your policy](product:senior) before making a booking.'};
@@ -39,4 +39,25 @@ test('rejects flattened Markdown from Gemini and preserves tables',()=>{
     const source={...original,body:'## Before booking\n\nSome practical information.\n\n## Compare\n\n| Cover | Check |\n| --- | --- |\n| Medical | Read the terms |\n\nMore details.'};
     const draft={...result,body:'## Before booking Some practical information. ## Compare | Cover | Check | | --- | --- | | Medical | Read the terms | More details.'};
     assert.throws(()=>validateResult(draft,source,'old',new Set()),/Markdown/);
+});
+
+test('allows existing source metadata, official references and valid new internal links',()=>{
+    const source={...original,body:original.body+' Read the policy document before departure and review the terms carefully. Contact the provider about restrictions before purchasing.',front:original.front+'\nsources:\n  - title: Supplied source\n    url: https://reference.example/document'};
+    const draft={...result,body:result.body+' Read the terms and contact the provider about restrictions. See [supplied source](https://reference.example/document), [official advice](https://www.gov.uk/guidance/foreign-travel-insurance) and [medical guide](key:medical-cover).'};
+    const checked=validateResult(draft,source,'old',new Set(),new Set(['key:medical-cover']));
+    assert.deepEqual(checked.referenceChanges.map(x=>x.source),['existing-frontmatter','official-external','existing-internal-target']);
+    assert.throws(()=>validateResult({...draft,body:draft.body+' [fake](https://www.gov.uk.fake.example/page)'},source,'old',new Set(),new Set(['key:medical-cover'])),/Unexpected new link/);
+    assert.throws(()=>validateResult({...draft,body:draft.body.replace('65','70')},source,'old',new Set(),new Set(['key:medical-cover'])),/source number/);
+    assert.equal(trustedExternalReference('https://www.service-public.gouv.fr/particuliers/actualites/A16640'),true);
+    assert.equal(trustedExternalReference('https://www.gov.uk@fake.example/foo'),false);
+    assert.equal(trustedExternalReference('https://fakegov.uk/foo'),false);
+});
+
+test('checks new official links and never follows a redirect to an unapproved host',async()=>{
+    const start='https://www.service-public.gouv.fr/example';
+    const end='https://www.service-public.fr/example';
+    const ok=await checkPublicReference(start,async url=>url===start?new Response(null,{status:301,headers:{location:end}}):new Response(null,{status:200}));
+    assert.equal(ok,end);
+    await assert.rejects(checkPublicReference(start,async()=>new Response(null,{status:302,headers:{location:'https://fake.example/'}})),/Unapproved reference redirect/);
+    await assert.rejects(checkPublicReference(start,async()=>new Response(null,{status:404})),/Reference unavailable/);
 });
