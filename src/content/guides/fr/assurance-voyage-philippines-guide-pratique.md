@@ -6,8 +6,8 @@ seoTitle: "Assurance voyage Philippines : garanties et prix réels"
 description: "Assurance voyage pour les Philippines : enregistrement eTravel, évacuation depuis les îles, plongée, typhons et dengue, avec des devis réels du 10 décembre 2026."
 category: destinations
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
-readingTime: 5
+updatedDate: 2026-12-19
+readingTime: 4
 order: 25
 ctaLabel: "Comparer les assurances voyage pour les Philippines"
 compare:
@@ -36,6 +36,7 @@ faqs:
 answer: "L’assurance voyage n’est pas exigée à l’entrée aux Philippines, mais avec les sauts d’île en île elle devient indispensable : les bons hôpitaux sont surtout à Manille et Cebu, et une évacuation depuis une petite île coûte cher. Enregistrez-vous sur eTravel dans les 72 heures avant l’arrivée. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France). Ajoutez la plongée si vous plongez."
 quoteWidget: true
 ---
+
 ## Formalités d’entrée pour les Philippines (au 10 décembre 2026)
 
 | Formalité | Détail (au 10 décembre 2026) |
@@ -45,34 +46,34 @@ quoteWidget: true
 | Billet retour | Une preuve de sortie du territoire est généralement demandée |
 | Passeport | Valable au moins 6 mois |
 
-eTravel est gratuit : les sites payants ne sont pas officiels. Le séjour de 30 jours peut être prolongé sur place auprès du Bureau of Immigration.
+L'enregistrement eTravel est une procédure gratuite. Méfiez-vous des sites tiers payants qui ne sont pas officiels. Si vous prévoyez de rester plus de 30 jours, sachez que le séjour peut être prolongé sur place auprès du Bureau of Immigration.
 
 ## Combien coûte une assurance voyage pour les Philippines
 
-Devis en direct de notre comparateur (contrats distribués par HelloSafe), relevés le **10 décembre 2026** : un voyageur de 35 ans, **du 1er au 14 mars 2027**, sans garantie annulation.
+Les tarifs d'assurance voyage varient en fonction de votre profil et de la durée de votre séjour. Voici des devis en direct relevés le **10 décembre 2026** pour un voyageur de 35 ans, effectuant un séjour **du 1er au 14 mars 2027**, sans garantie annulation :
 
 | Résidence | Offres | Moins chère | Moins chère avec ≥ 300 000 € de frais médicaux | Médiane |
 | --- | --- | --- | --- | --- |
 | France | 15 | 33,34 € (MGEN WorldSecure Basic) | 33,34 € (MGEN WorldSecure Basic) | 62,49 € |
 
-Dans ces devis, les prix étaient identiques pour la Thaïlande, le Vietnam, le Cambodge, les Philippines, le Sri Lanka, le Laos, la Malaisie et l’Indonésie : les assureurs tarifent la région comme une seule zone, un circuit ne coûte donc pas plus cher pour les mêmes dates. Les prix changent chaque jour selon l’âge et les garanties ; utilisez le formulaire de cette page. Fichier : [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json).
+Il est important de noter que pour cette zone géographique, les assureurs appliquent souvent des tarifs mutualisés. Ainsi, un circuit incluant la Thaïlande, le Vietnam, le Cambodge, les Philippines, le Sri Lanka, le Laos, la Malaisie ou l’Indonésie ne coûte pas plus cher à garanties égales. Les prix sont dynamiques ; utilisez notre formulaire pour obtenir un devis personnalisé. Référence : [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json).
 
 ## Hôpitaux, évacuation et assistance
 
-Manille, Cebu et Davao ont de bons hôpitaux privés ; sur les petites îles (Siargao, Coron, Siquijor), l’offre de soins est limitée et les cas graves sont transférés par bateau ou avion. Les hôpitaux privés exigent un acompte ou une prise en charge avant l’admission : appelez tôt l’assistance de votre assureur. Indispensable : **évacuation et rapatriement aux frais réels**. Urgences : **911**.
+Si les grandes agglomérations comme Manille, Cebu et Davao disposent d'infrastructures hospitalières privées de qualité, la situation est différente sur les îles plus isolées (Siargao, Coron, Siquijor). Dans ces zones, l'offre de soins est limitée et les cas critiques nécessitent un transfert médicalisé par bateau ou par avion. Les établissements privés exigent systématiquement un acompte ou une preuve de prise en charge avant toute admission. En cas d'urgence, composez le **911**. Il est impératif de souscrire une assurance incluant l'**évacuation et le rapatriement aux frais réels**.
 
 ## Scooters et motos
 
-Scooters et tricycles sont partout. Pour conduire, il faut un permis valable aux Philippines (les permis étrangers ne sont reconnus que pendant une durée limitée après l’arrivée, vérifiez les règles de la Land Transportation Office) et un casque. La plupart des contrats excluent les accidents de deux-roues sans permis adapté ou sans casque. À lire : [accidents de voiture ou de scooter de location](key:rental-car).
+La location de deux-roues est très courante. Toutefois, la prudence est de mise. Pour être couvert en cas d'accident, vous devez impérativement posséder un permis de conduire reconnu aux Philippines (vérifiez les règles de la Land Transportation Office) et porter un casque. La majorité des assureurs excluent les accidents de deux-roues en l'absence de permis adéquat ou de port du casque. Pour plus de détails, consultez notre guide sur les [accidents de voiture ou de scooter de location](key:rental-car).
 
 ## Plongée, trek et autres activités
 
-Les Philippines comptent parmi les meilleurs spots de plongée au monde (Tubbataha, Anilao, Malapascua, épaves de Coron). La plongée loisir dans la limite de votre niveau est souvent incluse ou en option ; la plongée profonde, sur épave ou technique peut exiger une [option sports à risque](product:adventure). Vérifiez que le **caisson hyperbare** et l’évacuation après un accident de plongée sont couverts.
+Avec des sites mondialement reconnus comme Tubbataha, Anilao, Malapascua ou les épaves de Coron, les Philippines sont une destination de choix pour les plongeurs. La plongée de loisir, pratiquée dans la limite de votre niveau, est souvent incluse dans les contrats standards. Cependant, la plongée profonde, sur épave ou technique peut nécessiter une [option sports à risque](product:adventure). Vérifiez toujours que votre contrat couvre le **caisson hyperbare** et l'évacuation spécifique aux accidents de plongée.
 
 ## Dengue, météo et zones déconseillées
 
-Environ **20 typhons par an** touchent le pays, surtout de juin à novembre, et le risque de **dengue** augmente à la saison des pluies (juin à octobre). La dengue est couverte comme toute maladie soudaine. Les perturbations liées à un typhon ne sont couvertes que si la tempête n’était pas connue à la souscription : voir [catastrophes naturelles](key:natural-disasters). L’ouest et le centre de Mindanao et l’archipel de Sulu font l’objet d’avis formels contre les voyages ; voyager malgré un tel avis fait souvent perdre la couverture. Consultez Conseils aux voyageurs (diplomatie.gouv.fr).
+Le climat philippin est marqué par environ **20 typhons par an**, principalement entre juin et novembre. Durant la saison des pluies (juin à octobre), le risque de **dengue** est plus élevé. La dengue est traitée comme toute maladie soudaine et est donc couverte. Concernant les typhons, les frais médicaux sont couverts, mais l'annulation ou le retard ne le sont que si l'événement n'était pas prévisible à la souscription (voir [catastrophes naturelles](key:natural-disasters)). Enfin, évitez formellement l'ouest et le centre de Mindanao ainsi que l'archipel de Sulu, où les avis de sécurité déconseillent tout voyage ; s'y rendre annule généralement votre couverture. Consultez régulièrement le site Conseils aux voyageurs (diplomatie.gouv.fr).
 
 ## Un voyage plus long ?
 
-Plusieurs pays ? Lisez [assurance voyage Asie du Sud-Est](key:southeast-asia) et notre guide [backpacker](key:backpackers). Destinations voisines : [Indonésie](key:indonesia), [Vietnam](key:vietnam), [Thaïlande](key:thailand).
+Si vous prévoyez un itinéraire multi-destinations, consultez notre dossier sur l'[assurance voyage Asie du Sud-Est](key:southeast-asia) et notre guide dédié au [backpacker](key:backpackers). Pour vos prochaines étapes, découvrez nos conseils pour l'[Indonésie](key:indonesia), le [Vietnam](key:vietnam) ou la [Thaïlande](key:thailand).

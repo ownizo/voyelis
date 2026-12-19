@@ -1,25 +1,17 @@
 {
-  "generated": 15,
+  "generated": 12,
   "failed": [
     {
       "file": "src/content/products/en/seniors.md",
       "error": "Missing existing link: key:over-80"
     },
     {
-      "file": "src/content/products/en/family.md",
-      "error": "Unexpected new link: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en"
-    },
-    {
       "file": "src/content/guides/en/annual-travel-insurance-over-65.md",
-      "error": "Unexpected new link: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition"
+      "error": "Unexpected new number: 84"
     },
     {
       "file": "src/content/guides/fr/assurance-carte-bancaire-apres-70-ans.md",
-      "error": "Missing existing link: key:annual-over-65"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-croisiere-seniors-plus-75-ans.md",
-      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+      "error": "SEO metadata out of bounds"
     },
     {
       "file": "src/content/guides/fr/assurance-visa-schengen-plus-de-75-ans.md",
@@ -27,7 +19,7 @@
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-afrique-du-sud.md",
-      "error": "Missing existing link: key:rental-car"
+      "error": "Missing existing link: key:pre-existing"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-albanie.md",
@@ -39,35 +31,27 @@
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-annuelle.md",
-      "error": "Missing existing link: product:long-stay"
+      "error": "Missing existing link: /fr/guides/limites-assurance-voyage-carte-bancaire"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-annuelle-senior.md",
-      "error": "Unexpected new number: 12"
+      "error": "Missing source number: 65"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-apres-80-ans.md",
       "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/actualites/A16640"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-australie.md",
-      "error": "Missing existing link: product:long-stay"
-    },
-    {
       "file": "src/content/guides/fr/assurance-voyage-backpacker.md",
-      "error": "Unexpected new number: 30"
+      "error": "Missing existing link: key:cambodia"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-bali.md",
       "error": "Unexpected new link: https://lovebali.baliprov.go.id/"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-cambodge.md",
-      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/"
-    },
-    {
       "file": "src/content/guides/fr/assurance-voyage-chine.md",
-      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+      "error": "Unexpected new number: 24"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-circuit-organise.md",
@@ -75,7 +59,7 @@
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-covid.md",
-      "error": "Missing existing link: key:fear-of-travelling"
+      "error": "Body length or rewrite check failed"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-deja-parti.md",
@@ -83,25 +67,53 @@
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-gold-mastercard.md",
-      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/vosdroits/F34441"
+      "error": "Missing existing link: key:credit-card"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-grece.md",
-      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/vosdroits/F34441"
+      "error": "Missing existing link: key:evacuation-repatriation"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-grossesse.md",
-      "error": "Unexpected new link: key:medical-cover"
+      "error": "Missing existing link: key:pre-existing"
     },
     {
       "file": "src/content/guides/fr/assurance-voyage-inde.md",
-      "error": "Unexpected new link: compare:IN"
+      "error": "Missing existing link: key:rental-car"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-italie.md",
-      "error": "Missing existing link: product:senior"
+      "file": "src/content/guides/fr/assurance-voyage-laponie.md",
+      "error": "Unexpected new number: 2027"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-madagascar.md",
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-maladies-preexistantes.md",
+      "error": "Missing existing link: key:usa"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-maroc.md",
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-mastercard-world-elite.md",
+      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/vosdroits/F34441"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-montenegro.md",
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-norvege.md",
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-portugal.md",
+      "error": "Missing existing link: key:natural-disasters"
     }
   ],
-  "remaining": 193,
+  "remaining": 181,
   "editorialReviewRequired": true
 }
