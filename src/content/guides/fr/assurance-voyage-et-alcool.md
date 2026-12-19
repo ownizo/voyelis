@@ -1,8 +1,8 @@
 ---
 lang: fr
 translationKey: alcohol
-title: "L’assurance voyage couvre-t-elle les accidents liés à l’alcool ?"
-seoTitle: "Assurance voyage et alcool : que couvre-t-elle ?"
+title: "Accident à l’étranger après avoir consommé de l’alcool : que vérifier dans son contrat ?"
+seoTitle: "Assurance voyage et alcool : exclusions et indemnisation"
 description: "La plupart des contrats excluent ou réduisent l’indemnisation quand l’alcool a contribué à l’accident. Découvrez comment l’exclusion s’applique et ce qui reste couvert."
 category: buying
 pubDate: 2026-11-29

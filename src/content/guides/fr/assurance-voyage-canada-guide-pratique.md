@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: canada
-title: "Assurance voyage Canada : frais médicaux, AVE et super visa"
-seoTitle: "Assurance voyage Canada : frais médicaux et AVE"
-description: "Les régimes provinciaux ne couvrent pas les visiteurs et les hôpitaux facturent cher. Quel plafond choisir, sports d’hiver, et la règle des 100 000 $ CA du super visa."
+title: "Voyager au Canada : choisir son assurance pour les soins, l’AVE et le super visa"
+seoTitle: "Assurance voyage Canada : soins, AVE et super visa"
+description: "Préparez votre séjour au Canada en vérifiant les frais médicaux, les sports d’hiver et les exigences d’assurance du super visa."
 category: destinations
 pubDate: 2026-11-29
 readingTime: 3

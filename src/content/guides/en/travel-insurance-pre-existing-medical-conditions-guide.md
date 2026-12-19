@@ -2,7 +2,7 @@
 lang: en
 translationKey: pre-existing
 title: "Travel Insurance with Pre-Existing Medical Conditions"
-seoTitle: "Travel Insurance With Pre-Existing Medical Conditions"
+seoTitle: "Pre-Existing Conditions and Travel Insurance: What to Check"
 description: "Learn how to secure travel insurance for pre-existing medical conditions. Understand declarations, coverage types, and real pricing examples from 10 December 2026."
 category: medical
 pubDate: 2026-11-29

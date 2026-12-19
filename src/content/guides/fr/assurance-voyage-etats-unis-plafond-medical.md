@@ -1,7 +1,7 @@
 ---
 lang: fr
 translationKey: usa
-title: "Assurance voyage États-Unis : quel plafond de frais médicaux ?"
+title: "Frais médicaux aux États-Unis : adapter votre assurance voyage au coût des soins"
 seoTitle: "Assurance voyage États-Unis : quel plafond médical choisir ?"
 description: "Les soins aux États-Unis sont parmi les plus chers au monde. Découvrez quel plafond de frais médicaux privilégier et les points de vigilance pour votre séjour américain."
 category: destinations

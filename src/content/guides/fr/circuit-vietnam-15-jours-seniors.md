@@ -1,7 +1,7 @@
 ---
 lang: fr
 translationKey: plan-vietnam-senior-tour
-title: "Circuit au Vietnam pour seniors : 15 jours à un rythme tranquille"
+title: "Vietnam en 15 jours : préparer un circuit confortable pour les seniors"
 description: "Organisez votre circuit au Vietnam en 15 jours avec nos conseils pour un voyage serein, adapté aux seniors, incluant transport, budget et assurance."
 category: trip-types
 pubDate: 2026-12-17

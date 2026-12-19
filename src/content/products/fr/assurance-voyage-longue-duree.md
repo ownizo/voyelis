@@ -3,7 +3,7 @@ lang: fr
 translationKey: long-stay
 label: Long séjour
 title: "Assurance voyage longue durée : guide pour 3 mois et plus"
-seoTitle: "Assurance voyage longue durée : 3 mois, 1 an et plus"
+seoTitle: "Assurance voyage longue durée : séjours de 3 mois et plus"
 description: "Préparez votre départ pour 3 mois, une année sabbatique ou un tour du monde. Découvrez comment choisir votre assurance longue durée, gérer les retours et prolonger votre couverture."
 pubDate: 2026-11-29
 order: 5

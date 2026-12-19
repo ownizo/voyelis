@@ -1,13 +1,13 @@
 ---
 lang: en
 translationKey: schengen-30k-50k
-title: "Schengen visa insurance: €30,000 vs €50,000 cover — which should you choose?"
-seoTitle: "Schengen insurance: €30,000 vs €50,000"
-description: "€30,000 is the legal minimum for a Schengen visa and is enough for the application. When a higher limit such as €50,000 or more is worth it, and what it does not change."
+title: "Schengen Visa Insurance: Choosing Between €30,000 and Higher Limits"
+seoTitle: "Schengen Insurance: €30,000 vs €50,000 Cover Guide"
+description: "Understand if you need more than the mandatory €30,000 Schengen visa insurance limit. Learn when higher coverage provides genuine protection for your trip."
 category: visas
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
-readingTime: 4
+updatedDate: 2026-12-19
+readingTime: 2
 order: 86
 ctaLabel: Compare Schengen visa insurance limits
 compare:
@@ -57,29 +57,35 @@ faqs:
     a: The Visa Code requires the policy to cover repatriation for medical reasons and in case of death; it may be within the overall limit or separate. Check the certificate.
 ---
 
-**Short answer:** **€30,000** is the legal minimum under the EU Visa Code and is enough for the visa — consulates do not prefer €50,000. Choose a higher limit for **protection**: a serious illness or accident in Western Europe can exceed €30,000, especially for older travellers or longer stays.
+When applying for a [Schengen](key:schengen) visa, you must provide proof of travel insurance. The EU Visa Code mandates a minimum coverage of 30,000 for emergency medical expenses and repatriation. While 30,000 is the legal threshold for a successful application, you may encounter policies offering 50,000 or higher. It is important to distinguish between meeting bureaucratic requirements and ensuring your own financial safety.
 
-## What the minimum must include
+## Understanding the Mandatory Minimum
+
+To be accepted by a consulate, your policy must meet specific criteria regardless of the total sum insured. The 30,000 limit is a baseline that must include:
 
 - Emergency medical treatment and hospitalisation.
-- Repatriation for medical reasons and in case of death.
-- Validity in all Schengen states for the whole stay.
+- Repatriation for medical reasons and in the event of death.
+- Validity across all Schengen member states for the entire duration of your stay.
 
-## €30,000 vs higher limits
+Consulates do not award preference to applicants with higher limits. If your policy meets the 30,000 requirement and all other conditions, it is fully compliant.
 
-| | €30,000 | €50,000 or more |
-| --- | --- | --- |
-| Accepted for the visa | Yes, if all criteria are met | Yes |
-| Protection for a long hospital stay | May be insufficient | Better |
-| Older travellers | Often too low | Recommended |
+## Comparing Coverage Limits
+
+| Feature | 30,000 Limit | 50,000 or More |
+| :--- | :--- | :--- |
+| Accepted for Visa | Yes, if criteria met | Yes |
+| Hospital Stay Protection | May be insufficient | Better |
+| Older Travellers | Often too low | Recommended |
 | Price | Lowest | Often slightly higher |
 
-## Other lines to check
+## When to Consider Higher Limits
 
-The limit is not everything: look at **repatriation** (actual cost is best), **excess** (some consulates dislike excesses), and **pre-existing conditions** for visiting parents — see [family applications](key:schengen-family) and [how much medical cover](key:medical-cover).
+While the 30,000 limit satisfies the authorities, it may not cover the full cost of a major medical emergency in Western Europe. Healthcare costs can escalate rapidly, particularly for older travellers or those with pre-existing conditions. If you are planning a longer stay or visiting countries with higher costs of living, opting for a 50,000 limit or higher provides a greater safety net.
 
-## Bottom line
+When reviewing potential policies, do not focus solely on the headline number. Prioritise the following factors:
 
-Use €30,000 to satisfy the consulate; choose more if you want the policy to protect you properly. Both are compliant if the other criteria are met.
+- **Repatriation:** Ensure the policy covers repatriation at actual cost rather than a capped amount.
+- **Excess:** Be aware that some consulates may view high policy excesses negatively.
+- **Medical Specifics:** If you are travelling with family, review our guide on [family applications](key:schengen-family) to ensure your chosen policy covers everyone appropriately. For a deeper dive into assessing your needs, consult our guide on [how much medical cover](key:medical-cover) is right for your circumstances.
 
-Related: our main guide to [Schengen visa travel insurance](key:schengen).
+Ultimately, use the 30,000 limit to satisfy the consulate's administrative requirements, but choose a higher limit if you want the policy to offer robust financial protection during your travels.

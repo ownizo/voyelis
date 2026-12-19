@@ -2,7 +2,7 @@
 lang: fr
 translationKey: student
 label: Étudiants
-title: "Assurance étudiant à l’étranger : semestre, Erasmus et stage"
+title: "Étudier à l’étranger : quelle assurance pour un semestre, Erasmus ou un stage ?"
 seoTitle: "Assurance étudiant à l'étranger : guide semestre et Erasmus"
 description: "Préparez votre semestre ou stage à l'étranger : assurance santé, responsabilité civile, couverture ordinateur et exigences de visa. Comparez les meilleures options pour étudiants."
 pubDate: 2026-11-29

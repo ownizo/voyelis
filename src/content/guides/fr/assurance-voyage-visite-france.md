@@ -2,7 +2,7 @@
 lang: fr
 translationKey: france
 title: "Assurance voyage pour visiter la France : guide pratique"
-seoTitle: "Assurance voyage France : le guide des visiteurs"
+seoTitle: "Assurance voyage pour visiter la France : soins et ski"
 description: "Pour les visiteurs en France, la CEAM ne couvre qu'une partie des frais. Découvrez comment compléter votre protection pour les soins, le ski et les imprévus."
 category: destinations
 pubDate: 2026-12-05

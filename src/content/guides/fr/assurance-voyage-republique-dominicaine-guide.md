@@ -1,7 +1,7 @@
 ---
 lang: fr
 translationKey: dominican-republic
-title: "Assurance voyage République dominicaine : garanties et points à vérifier"
+title: "République dominicaine : assurance voyage pour un séjour en resort et des excursions"
 description: "Préparez votre séjour en République dominicaine : soins, assistance, risques, exclusions et comparateur Voyelis pour une protection adaptée à votre itinéraire."
 category: destinations
 pubDate: 2026-12-17
@@ -26,7 +26,7 @@ seoTitle: "Assurance voyage République dominicaine : guide et conseils"
 updatedDate: 2026-12-19
 ---
 
-Vous préparez un séjour au départ de la France, avec comme étapes Punta Cana, Bayahibe et Saint-Domingue ? Les besoins d’assurance dépendent de votre programme, de votre âge et des prestations réglées avant le départ. Ce guide vous aide à comparer les documents contractuels sans supposer qu’une garantie est automatique.
+Un séjour tout compris à Punta Cana n’a pas tout à fait les mêmes contraintes qu’un circuit entre Bayahibe et Saint-Domingue. Avant de réserver, distinguez les prestations payées à l’avance, les excursions nautiques et les trajets hors du resort. Ils vous aident à choisir les garanties à vérifier en fonction de votre âge et du programme.
 
 ## Santé et formalités
 
@@ -42,9 +42,9 @@ Avant de confirmer un circuit, notez les dates exactes de chaque étape. Un voya
 
 ## Choisir une protection adaptée
 
-Comparez le plafond de soins, la franchise, la prise en charge hospitalière, les modalités d’assistance et le [rapatriement](key:evacuation-repatriation). L’assistance peut exiger un appel préalable avant tout soin non urgent ; conservez précieusement les coordonnées et le numéro du contrat. Vérifiez le délai d’achat de la [garantie annulation](key:cancellation), les motifs admissibles et le capital non remboursable. Un simple changement d’avis ou un événement déjà connu au moment de la souscription n’est pas automatiquement couvert.
+Si vous consultez le médecin du resort, vérifiez comment fonctionne l’orientation vers un établissement privé, l’avance des frais, le plafond médical et la franchise. Gardez les coordonnées de l’assistance, notamment pour l’accord préalable concernant les soins non urgents et les conditions du [rapatriement](key:evacuation-repatriation). Si des intempéries perturbent votre programme, examinez les motifs précisément prévus par la [garantie annulation](key:cancellation), son délai d’achat et le capital non remboursable. Un simple changement d’avis ou un événement déjà connu lors de la souscription n’est pas automatiquement couvert.
 
-Pour préparer vos déplacements, [recherchez les visites et transferts](page:experiences?q=R%C3%A9publique%20dominicaine) ; Viator gère la réservation et le paiement de ces prestations. Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties spécifiques.
+Pour préparer vos déplacements, [recherchez les visites et transferts](page:experiences?q=R%C3%A9publique%20dominicaine) ; Viator gère la réservation et le paiement de ces prestations. Si vous voyagez à la retraite, comparez les [offres adaptées aux seniors](product:senior) selon les conditions d’admission et la durée du séjour.
 
 ## Comparer pour vos dates
 

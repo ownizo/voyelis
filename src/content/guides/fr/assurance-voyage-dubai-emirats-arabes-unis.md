@@ -2,7 +2,7 @@
 lang: fr
 translationKey: uae
 title: "Assurance voyage Dubaï et Émirats : visas, hôpitaux et conseils"
-seoTitle: "Assurance voyage Dubaï et Émirats arabes unis"
+seoTitle: "Assurance voyage Dubaï : soins privés et garanties"
 description: "L'assurance voyage est-elle nécessaire pour Dubaï ? Découvrez les exigences de visa, les coûts des soins privés et les risques à couvrir pour votre séjour aux Émirats."
 category: destinations
 pubDate: 2026-11-29

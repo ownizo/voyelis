@@ -1,7 +1,7 @@
 ---
 lang: fr
 translationKey: plan-senior-allinclusive
-title: "Vacances seniors tout compris : ce qui est vraiment inclus"
+title: "Séjours tout compris pour seniors : distinguer le forfait des garanties d’assurance"
 description: "Un forfait tout compris simplifie l'organisation, mais attention aux exclusions. Découvrez comment bien préparer vos vacances seniors pour éviter les mauvaises surprises."
 category: trip-types
 pubDate: 2026-12-17

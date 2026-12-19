@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: rental-car
-title: "Accident avec une voiture de location à l’étranger : ce que couvre l’assurance voyage"
+title: "Accident en voiture de location à l’étranger : quelle assurance intervient ?"
 seoTitle: "Accident de voiture de location à l’étranger : guide"
-description: "L’assurance voyage couvre vos blessures, pas la voiture de location. Rachat de franchise, responsabilité civile, scooters : qui paie quoi après un accident à l’étranger."
+description: "Distinguez assurance voyage, responsabilité civile du véhicule et rachat de franchise après un accident à l’étranger. Vérifiez les conditions de chaque contrat."
 category: claims
 pubDate: 2026-11-29
 readingTime: 3

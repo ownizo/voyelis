@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: medical-cover
-title: "How much medical cover do you need abroad? €100,000 vs €500,000 vs unlimited"
-seoTitle: "How much travel medical cover do you need?"
-description: "€30,000 is a visa minimum, not a recommendation. How to choose between €100,000, €500,000, several million or unlimited medical cover, by destination and profile."
+title: "Choosing a travel insurance medical limit for your destination"
+seoTitle: "Travel Insurance Medical Cover: Choosing the Right Limit"
+description: "Compare €100,000, €500,000 and higher medical limits according to your destination and circumstances. Understand the Schengen visa minimum."
 category: medical
 pubDate: 2026-11-29
 readingTime: 3

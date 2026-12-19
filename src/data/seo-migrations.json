@@ -982,5 +982,266 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "mandatory",
+    "oldSlug": "is-travel-insurance-mandatory",
+    "newSlug": "is-travel-insurance-mandatory-international-trips",
+    "from": "/guides/is-travel-insurance-mandatory",
+    "to": "/guides/is-travel-insurance-mandatory-international-trips",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "79fd70b9cb5fd75f9c62e9c352ec585168eadb7d1a7340c65c9f4d39e7517eae",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "covid",
+    "oldSlug": "assurance-voyage-covid",
+    "newSlug": "assurance-voyage-covid-19-guide",
+    "from": "/fr/guides/assurance-voyage-covid",
+    "to": "/fr/guides/assurance-voyage-covid-19-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b9c37cb30e560ed51fbb62745535d10f43a6d5e1bb26634dc0a8738502afae5a",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "worth-it",
+    "oldSlug": "is-travel-insurance-worth-it",
+    "newSlug": "evaluating-travel-insurance-necessity",
+    "from": "/guides/is-travel-insurance-worth-it",
+    "to": "/guides/evaluating-travel-insurance-necessity",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ff93eaefccc85bd582053576533378129942f8435681a0d5f0fc847e9cf5ba8f",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/guidance/foreign-travel-insurance",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "kenya-tanzania",
+    "oldSlug": "kenya-tanzania-safari-travel-insurance",
+    "newSlug": "kenya-tanzania-safari-insurance-guide",
+    "from": "/guides/kenya-tanzania-safari-travel-insurance",
+    "to": "/guides/kenya-tanzania-safari-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5d8f051556e300c433028cb68d8564766ec9f09eb265d804d8825c00c6b8f463",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://insurance.ecitizen.go.ke/dashboard/travel/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.nicinsurance.co.tz/news/d5c08eea-0f75-4a32-a809-56e24bd3cd0a",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "lapland",
+    "oldSlug": "assurance-voyage-laponie",
+    "newSlug": "assurance-voyage-laponie-2027-guide",
+    "from": "/fr/guides/assurance-voyage-laponie",
+    "to": "/fr/guides/assurance-voyage-laponie-2027-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e3a13bb20177b553e84a987ad3b9a9d85439fde9e2465d1827d6f281a326b277",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "natural-disasters",
+    "oldSlug": "natural-disasters-travel-insurance",
+    "newSlug": "travel-insurance-natural-disasters-guide",
+    "from": "/guides/natural-disasters-travel-insurance",
+    "to": "/guides/travel-insurance-natural-disasters-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7b453e1eb1cf2f8b6d4e3282e67f22d8ec1d9e003dfc06a119483f63d4811ee9",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "portugal",
+    "oldSlug": "assurance-voyage-portugal",
+    "newSlug": "assurance-voyage-portugal-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-portugal",
+    "to": "/fr/guides/assurance-voyage-portugal-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a53984818879464234eac8d927ab30cfc949b0c1aae01c0da89c9b1e370969ec",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "rental-car",
+    "oldSlug": "rental-car-accident-travel-insurance",
+    "newSlug": "rental-car-accident-insurance-guide",
+    "from": "/guides/rental-car-accident-travel-insurance",
+    "to": "/guides/rental-car-accident-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f19a89faad903329b23019951d83e7055aa528076281cccc5964976d2e3a73da",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_en.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen-30k-50k",
+    "oldSlug": "schengen-insurance-30000-vs-50000",
+    "newSlug": "schengen-visa-insurance-limits-explained",
+    "from": "/guides/schengen-insurance-30000-vs-50000",
+    "to": "/guides/schengen-visa-insurance-limits-explained",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7f9d9bd0b9232cfd89eb3dcfe624bd21d14580f5b1edb88585cdfa0cb4408536",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "tunisia",
+    "oldSlug": "assurance-voyage-tunisie",
+    "newSlug": "assurance-voyage-tunisie-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-tunisie",
+    "to": "/fr/guides/assurance-voyage-tunisie-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "402381ea96a15fab38888560dfb782dfefc673635842f1844dc6127794d073b5",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "turkey",
+    "oldSlug": "assurance-voyage-turquie",
+    "newSlug": "assurance-voyage-turquie-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-turquie",
+    "to": "/fr/guides/assurance-voyage-turquie-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ee884b2c9d7a9b9cb45da305562b79121bf776f8b01fb1cf4a2f391e3df74a89",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/turquie/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "worth-it",
+    "oldSlug": "assurance-voyage-utile",
+    "newSlug": "assurance-voyage-utilite-guide",
+    "from": "/fr/guides/assurance-voyage-utile",
+    "to": "/fr/guides/assurance-voyage-utilite-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "09a01469395041c485c11a87990ebc6618f31f4eed8da6ff306c9c4f936c292b",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen-india",
+    "oldSlug": "schengen-visa-insurance-indian-citizens",
+    "newSlug": "schengen-visa-insurance-indian-citizens-guide",
+    "from": "/guides/schengen-visa-insurance-indian-citizens",
+    "to": "/guides/schengen-visa-insurance-indian-citizens-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5b06611a6ed689215ca30945c4ecc37837daa9503a765a80533755f758d0a5e7",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "solo",
+    "oldSlug": "assurance-voyage-voyageur-solo",
+    "newSlug": "assurance-voyage-voyageur-solo-guide",
+    "from": "/fr/guides/assurance-voyage-voyageur-solo",
+    "to": "/fr/guides/assurance-voyage-voyageur-solo-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "792acc6810d108082316f093434b610e628a9366cf6ff23a047d7cc9d94ddbb1",
+    "referenceChanges": [
+      {
+        "link": "https://pastel.diplomatie.gouv.fr/fildariane/dyn/public/login.html",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen",
+    "oldSlug": "schengen-visa-travel-insurance",
+    "newSlug": "schengen-visa-travel-insurance-guide",
+    "from": "/guides/schengen-visa-travel-insurance",
+    "to": "/guides/schengen-visa-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b4aa9d8df1e714f6ec05c0c56968503ef554d6491aa55127a953f750ded29024",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "visa-certificate",
+    "oldSlug": "attestation-assurance-voyage-visa-premier",
+    "newSlug": "attestation-assurance-visa-premier-guide",
+    "from": "/fr/guides/attestation-assurance-voyage-visa-premier",
+    "to": "/fr/guides/attestation-assurance-visa-premier-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b98f109dc08b13541ca1c980dc05498f8735aaad52d1351b7300195081467a13",
+    "referenceChanges": []
   }
 ]

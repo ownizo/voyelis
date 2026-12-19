@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: maldives
-title: "Assurance voyage Maldives : hydravion, plongée et évacuation vers Malé"
-seoTitle: "Assurance voyage Maldives : ce qui compte"
-description: "Aux Maldives, l’hôpital est le plus souvent à un trajet en bateau ou en hydravion. Pourquoi évacuation, plongée et annulation comptent pour un séjour coûteux."
+title: "Maldives : choisir une assurance pour les atolls, la plongée et les transferts médicaux"
+seoTitle: "Assurance voyage Maldives : plongée et évacuation"
+description: "Avant de réserver un séjour aux Maldives, vérifiez l’évacuation depuis les atolls, les conditions de plongée et la garantie annulation."
 category: destinations
 pubDate: 2026-11-29
 readingTime: 3

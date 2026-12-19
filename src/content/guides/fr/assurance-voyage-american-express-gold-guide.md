@@ -1,7 +1,7 @@
 ---
 lang: fr
 translationKey: card-american-express-gold
-title: "Assurance voyage American Express Gold : garanties et limites"
+title: "Carte American Express Gold en France : les garanties voyage à vérifier"
 description: "Découvrez les garanties voyage de votre carte American Express Gold émise en France : conditions de paiement, bénéficiaires et limites de couverture."
 category: essentials
 pubDate: 2026-12-17

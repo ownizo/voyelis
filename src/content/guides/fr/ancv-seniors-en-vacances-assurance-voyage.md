@@ -7,7 +7,7 @@ category: trip-types
 pubDate: 2026-12-17
 readingTime: 2
 order: 49
-seoTitle: "ANCV Seniors en Vacances : quelles assurances vérifier ?"
+seoTitle: "Seniors en Vacances ANCV : quelles garanties vérifier ?"
 compare:
   ages: [65]
 related: ["cancellation", "over-80", "annual-over-65"]

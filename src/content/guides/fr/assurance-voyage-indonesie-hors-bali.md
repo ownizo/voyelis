@@ -2,7 +2,7 @@
 lang: fr
 translationKey: indonesia
 title: "Assurance voyage Indonésie : au-delà de Bali et ses risques"
-seoTitle: "Assurance voyage Indonésie : au-delà de Bali"
+seoTitle: "Assurance voyage Indonésie : îles, soins et évacuation"
 description: "De Komodo à Raja Ampat, les soins sont rares. Pourquoi l'évacuation sanitaire et les options sportives sont cruciales pour votre voyage en Indonésie."
 category: destinations
 pubDate: 2026-11-29

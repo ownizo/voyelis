@@ -2,7 +2,7 @@
 lang: fr
 translationKey: spain
 title: "Assurance voyage Espagne : soins, îles et risques estivaux"
-seoTitle: "Assurance voyage Espagne : ce qu’il faut vérifier"
+seoTitle: "Assurance voyage Espagne : CEAM, soins privés et îles"
 description: "La CEAM couvre le public espagnol, mais les cliniques privées sont fréquentes. Îles, canicule, location de voiture : voici comment bien se protéger."
 category: destinations
 pubDate: 2026-12-05

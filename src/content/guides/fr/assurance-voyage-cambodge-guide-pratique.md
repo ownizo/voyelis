@@ -2,7 +2,7 @@
 lang: fr
 translationKey: cambodia
 title: "Assurance voyage Cambodge : e-visa, e-Arrival et soins"
-seoTitle: "Assurance voyage Cambodge : visa, garanties et prix"
+seoTitle: "Assurance voyage Cambodge : formalités, soins et scooter"
 description: "Assurance voyage pour le Cambodge : e-visa et carte e-Arrival, évacuation vers Bangkok, scooter, dengue et devis réels du 10 décembre 2026."
 category: destinations
 pubDate: 2026-12-10

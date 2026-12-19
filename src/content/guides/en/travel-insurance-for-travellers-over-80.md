@@ -2,7 +2,7 @@
 lang: en
 translationKey: over-80
 title: "Travel Insurance for Travellers Over 80: Finding Coverage"
-seoTitle: "Travel Insurance Over 80: Policies That Accept You"
+seoTitle: "Travel Insurance Over 80: Age Limits & Medical Cover"
 description: "Discover travel insurance options for those over 80 and 85, how medical questions change with age, and how to compare policies based on your exact age."
 category: trip-types
 pubDate: 2026-12-07

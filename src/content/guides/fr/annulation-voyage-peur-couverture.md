@@ -1,8 +1,8 @@
 ---
 lang: fr
 translationKey: fear-of-travelling
-title: "Peut-on annuler un voyage par peur de partir ?"
-seoTitle: "Annuler un voyage par peur : est-ce couvert ?"
+title: "Peur de voyager après avoir réservé : quand l’assurance annulation intervient-elle ?"
+seoTitle: "Peur de voyager : conditions de l’assurance annulation"
 description: "La peur de voyager n’est pas un motif garanti par l’assurance annulation classique. Découvrez quand les avis officiels ou l'annulation sans motif peuvent changer la donne."
 category: cancellation
 pubDate: 2026-11-29

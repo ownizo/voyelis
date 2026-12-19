@@ -7,7 +7,7 @@ category: destinations
 pubDate: 2026-12-17
 readingTime: 3
 order: 40
-seoTitle: "Assurance voyage Suisse : garanties et points à vérifier"
+seoTitle: "Assurance voyage Suisse : Alpes, soins et secours"
 compare:
   destinations: ["CH"]
 related: ["market-france", "medical-cover", "pre-existing", "evacuation-repatriation"]

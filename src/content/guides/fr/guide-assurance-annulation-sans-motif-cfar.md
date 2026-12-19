@@ -2,7 +2,7 @@
 lang: fr
 translationKey: cfar
 title: "Assurance annulation sans motif (CFAR) : le guide complet"
-seoTitle: "Assurance annulation sans motif (CFAR) : le guide"
+seoTitle: "Annulation sans motif (CFAR) : conditions et limites"
 description: "Découvrez comment fonctionne l'assurance annulation sans motif (CFAR), ses conditions de souscription, les taux de remboursement et quand cette option est réellement pertinente pour vos voyages."
 category: cancellation
 pubDate: 2026-11-27

@@ -2,8 +2,8 @@
 lang: fr
 translationKey: cruise
 title: "Assurance croisière : soins à bord, escales et évacuation"
-seoTitle: "Assurance croisière : ce qu’il faut vérifier"
-description: "Les soins au centre médical du navire sont facturés au prix privé et les évacuations en mer coûtent cher. Confinement en cabine, départ manqué et changements d’itinéraire."
+seoTitle: "Assurance croisière : soins à bord et évacuation"
+description: "Vérifiez les soins au centre médical du navire, l’évacuation sanitaire, les escales, le départ manqué et les modifications d’itinéraire avant votre croisière."
 category: trip-types
 pubDate: 2026-11-29
 readingTime: 3

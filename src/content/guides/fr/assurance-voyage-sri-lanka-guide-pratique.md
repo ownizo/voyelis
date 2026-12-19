@@ -2,7 +2,7 @@
 lang: fr
 translationKey: sri-lanka
 title: "Assurance voyage Sri Lanka : ETA, hôpitaux et conseils"
-seoTitle: "Assurance voyage Sri Lanka : ETA, garanties et prix"
+seoTitle: "Assurance voyage Sri Lanka : ETA, soins et déplacements"
 description: "Préparez votre voyage au Sri Lanka : ETA gratuite, accès aux soins privés, risques liés à la conduite et devis d'assurance voyage au 10 décembre 2026."
 category: destinations
 pubDate: 2026-12-10

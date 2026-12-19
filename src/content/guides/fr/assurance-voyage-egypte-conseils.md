@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: egypt
-title: "Assurance voyage Égypte : garanties et points à vérifier"
+title: "Égypte : quelle assurance pour une croisière sur le Nil, la plongée et le désert ?"
 description: "Préparez votre séjour en Égypte : soins, assistance, risques spécifiques, exclusions et comparateur Voyelis pour une protection adaptée."
 category: destinations
 pubDate: 2026-12-17
 readingTime: 3
 order: 40
-seoTitle: "Assurance voyage Égypte : garanties et points à vérifier"
+seoTitle: "Assurance voyage Égypte : Nil, plongée et assistance"
 compare:
   destinations: ["EG"]
 related: ["market-france", "medical-cover", "pre-existing", "evacuation-repatriation"]
@@ -26,7 +26,7 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-Vous préparez un séjour au départ de la France, avec comme étapes Le Caire, Louxor, Assouan et Hurghada ? Les besoins en assurance dépendent étroitement de votre itinéraire, de votre âge et des prestations déjà réglées. Ce guide vous aide à comparer les documents contractuels sans supposer qu’une garantie est automatique.
+Le Caire, Louxor, Assouan et Hurghada peuvent se succéder dans le même séjour, mais les activités ne posent pas toutes les mêmes questions d’assurance. Pour un circuit entre sites antiques, croisière sur le Nil et mer Rouge, commencez par recenser les déplacements et activités réservés, puis comparez les garanties selon votre âge et les sommes déjà réglées.
 
 ## Santé et formalités en Égypte
 
@@ -42,9 +42,9 @@ Avant de confirmer un circuit, notez les dates exactes de chaque étape. Un voya
 
 ## Choisir une protection adaptée
 
-Comparez le plafond de soins, la franchise, la prise en charge hospitalière, les modalités d’assistance et le [rapatriement](key:evacuation-repatriation). L’assistance peut exiger un appel préalable avant tout soin non urgent ; conservez toujours les coordonnées et le numéro de votre contrat à portée de main. Vérifiez le délai d’achat de la [garantie annulation](key:cancellation), les motifs admissibles et le capital non remboursable. Un simple changement d’avis ou un événement déjà connu au moment de la souscription n’est pas automatiquement couvert.
+Pour un itinéraire qui combine bateau et excursions terrestres, demandez qui organise le transfert vers l’établissement adapté en cas d’accident et dans quelles limites le [rapatriement](key:evacuation-repatriation) est pris en charge. Notez le plafond médical, la franchise et le numéro de l’assistance ; un accord préalable peut être nécessaire pour des soins non urgents. Si vous avez payé votre croisière ou votre circuit à l’avance, comparez le montant non remboursable aux motifs, délais et plafonds de la [garantie annulation](key:cancellation). Ni un simple changement d’avis ni un événement déjà connu ne constituent automatiquement un motif couvert.
 
-Pour préparer vos déplacements, [recherchez les visites et transferts](page:experiences?q=%C3%89gypte) ; Viator gère la réservation et le paiement. Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties plus pertinentes.
+Pour préparer vos déplacements, [recherchez les visites et transferts](page:experiences?q=%C3%89gypte) ; Viator gère la réservation et le paiement. Pour un voyageur senior, consultez les [offres adaptées aux seniors](product:senior) et vérifiez les critères d’âge et d’admission.
 
 ## Comparer pour vos dates
 

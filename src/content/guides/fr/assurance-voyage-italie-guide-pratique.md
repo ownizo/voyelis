@@ -2,7 +2,7 @@
 lang: fr
 translationKey: italy
 title: "Assurance voyage Italie : SSN, responsabilité civile au ski et grèves"
-seoTitle: "Assurance voyage Italie : ce qu’il faut vérifier"
+seoTitle: "Assurance voyage Italie : CEAM, ski et imprévus"
 description: "En Italie, la responsabilité civile est obligatoire sur les pistes. CEAM, SSN, grèves et santé : voici les points clés pour bien choisir votre assurance voyage avant le départ."
 category: destinations
 pubDate: 2026-12-05

@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: mexico
-title: "Assurance voyage Mexique : cliniques privées, cenotes et saison des ouragans"
-seoTitle: "Assurance voyage Mexique : garanties à vérifier"
-description: "Pas d’assurance exigée pour le Mexique, mais les touristes sont soignés dans le privé, facturé au prix fort. Plongée en cenote, ouragans, location de voiture."
+title: "Voyage au Mexique : quelle assurance pour les cliniques privées, cenotes et ouragans ?"
+seoTitle: "Assurance voyage Mexique : soins privés et activités"
+description: "Comparez les garanties pour les soins privés, les activités en cenote, la saison des ouragans et les déplacements en voiture de location au Mexique."
 category: destinations
 pubDate: 2026-11-29
 readingTime: 3

@@ -2,9 +2,9 @@
 lang: en
 translationKey: long-stay
 label: Long stays
-title: "Long-stay travel insurance: 3 months, 6 months, a year away"
-seoTitle: "Long-stay travel insurance: trips of 3 months or more"
-description: "Travel insurance for long trips: how to choose cover for a 3-month trip, sabbaticals, gap years and winters abroad. Maximum duration, trips home and extensions."
+title: "Travel insurance for extended trips: 3 months and beyond"
+seoTitle: "Long-Stay Travel Insurance: Duration, Returns & Extensions"
+description: "Compare cover for long holidays, sabbaticals or winters abroad. Check maximum trip duration, return-home rules and whether cover can be extended."
 pubDate: 2026-11-29
 order: 5
 ctaLabel: Compare long-stay travel insurance

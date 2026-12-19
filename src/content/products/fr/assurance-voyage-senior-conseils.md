@@ -3,8 +3,8 @@ lang: fr
 translationKey: senior
 label: Seniors
 title: "Assurance voyage senior : guide après 65 et 70 ans"
-seoTitle: "Assurance voyage senior 65, 70, 75 ans et plus : comparer"
-description: "Assurance voyage senior 65, 70, 75 ans et plus : offres jusqu’à 99 ans, maladies préexistantes, annulation, rapatriement. Voyez les contrats qui acceptent votre âge."
+seoTitle: "Assurance voyage senior : comparer selon votre âge"
+description: "Comparez les offres d’assurance voyage après 65 ou 70 ans. Vérifiez l’âge maximal, les antécédents médicaux, l’annulation et le rapatriement."
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
 order: 2

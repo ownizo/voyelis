@@ -7,7 +7,7 @@ category: destinations
 pubDate: 2026-12-17
 readingTime: 2
 order: 40
-seoTitle: "Assurance voyage Cuba : garanties et points à vérifier"
+seoTitle: "Assurance voyage Cuba : soins, assistance et formalités"
 compare:
   destinations: ["CU"]
 related: ["market-france", "medical-cover", "pre-existing", "evacuation-repatriation"]

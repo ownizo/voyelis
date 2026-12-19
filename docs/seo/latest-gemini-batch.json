@@ -1,143 +1,104 @@
 {
-  "generated": 6,
+  "generated": 16,
   "failed": [
     {
       "file": "src/content/products/en/seniors.md",
-      "error": "Unexpected new number: 24"
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/en/annual-travel-insurance-over-65.md",
-      "error": "Unexpected new number: 2"
+      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-russes.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-visa-schengen-plus-de-75-ans.md",
-      "error": "Unexpected new number: 810"
+      "file": "src/content/guides/en/how-much-does-travel-insurance-cost.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-annuelle-senior.md",
-      "error": "Unexpected new number: 12"
+      "file": "src/content/guides/fr/assurance-voyage-annuelle.md",
+      "error": "Unexpected new number: 12; Unexpected new number: 3; Unexpected new number: 1; Unexpected new number: 2"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-apres-80-ans.md",
-      "error": "Unexpected new number: 12 000"
+      "file": "src/content/guides/en/how-to-compare-travel-insurance.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-maladies-preexistantes.md",
-      "error": "Missing existing link: key:usa"
+      "file": "src/content/guides/fr/assurance-voyage-backpacker.md",
+      "error": "Unexpected new number: 90"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-senior-apres-infarctus.md",
-      "error": "Missing existing link: key:pre-existing"
+      "file": "src/content/guides/fr/assurance-voyage-deja-parti.md",
+      "error": "Body length or rewrite check failed"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-senior-diabete.md",
-      "error": "Unexpected new number: 24"
+      "file": "src/content/guides/fr/assurance-voyage-gold-mastercard.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-senior-sans-questionnaire-medical.md",
-      "error": "Missing existing link: key:pre-existing"
+      "file": "src/content/guides/en/missed-flight-connection-travel-insurance.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/croisiere-nil-apres-60-ans.md",
-      "error": "Unexpected new number: 60"
+      "file": "src/content/guides/fr/assurance-voyage-inde.md",
+      "error": "Unexpected new number: 3 000; Unexpected new number: 6 000"
     },
     {
-      "file": "src/content/guides/fr/meilleures-croisieres-seniors.md",
-      "error": "Unexpected new number: 65"
-    },
-    {
-      "file": "src/content/guides/fr/visiter-japon-apres-65-ans.md",
-      "error": "Unexpected new number: 65"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-grossesse.md",
-      "error": "Unexpected new link: https://voyelis.com/comparateur-assurance-voyage"
-    },
-    {
-      "file": "src/content/guides/en/annual-multi-trip-travel-insurance.md",
-      "error": "Missing existing link: product:senior"
-    },
-    {
-      "file": "src/content/guides/fr/annulation-motifs-garantis-ou-toutes-causes-justifiees.md",
-      "error": "Unexpected new number: 2017"
-    },
-    {
-      "file": "src/content/guides/en/backpacker-travel-insurance.md",
-      "error": "Unexpected new number: 30"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-annulation-maladie-proche.md",
-      "error": "Missing existing link: key:cancellation-reasons"
-    },
-    {
-      "file": "src/content/guides/en/cancel-for-any-reason-travel-insurance.md",
-      "error": "Missing existing link: key:cancellation-reasons"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-carte-bancaire-sejour-plus-90-jours.md",
+      "file": "src/content/guides/en/named-reasons-vs-any-justified-reason-cancellation.md",
       "error": "SEO metadata out of bounds"
     },
     {
-      "file": "src/content/guides/fr/assurance-retraites-hiver-maroc.md",
-      "error": "Missing existing link: key:morocco"
+      "file": "src/content/guides/en/new-eu-flight-delay-rules-2027.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-retraites-hiver-portugal.md",
-      "error": "Missing existing link: key:portugal"
+      "file": "src/content/guides/fr/assurance-voyage-residents-france-2027.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-schengen-30000-ou-50000.md",
-      "error": "Unexpected new number: 75"
+      "file": "src/content/guides/fr/assurance-voyage-thailande.md",
+      "error": "Missing source number: 12; Unexpected new number: 2"
     },
     {
-      "file": "src/content/guides/fr/assurance-schengen-citoyens-americains.md",
-      "error": "Missing existing link: key:schengen-30k-50k"
-    },
-    {
-      "file": "src/content/guides/en/early-booking-summer-2027-travel-insurance.md",
-      "error": "Unexpected new number: 2015"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-ski-sports-hiver.md",
-      "error": "Missing existing link: product:adventure"
-    },
-    {
-      "file": "src/content/guides/en/ees-etias-missed-flight-travel-insurance.md",
-      "error": "Missing source number: 4"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-famille.md",
-      "error": "Unexpected new number: 15"
-    },
-    {
-      "file": "src/content/guides/en/esta-usa-travel-insurance.md",
-      "error": "Unexpected new number: 10"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-chinois.md",
+      "file": "src/content/guides/en/schengen-travel-insurance-us-citizens.md",
       "error": "Unexpected new number: 3"
     },
     {
-      "file": "src/content/guides/en/flight-delay-cancellation-travel-insurance.md",
-      "error": "Unexpected new link: key:how-to-compare-travel-insurance"
+      "file": "src/content/guides/en/schengen-visa-insurance-chinese-citizens.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-indiens.md",
-      "error": "Missing existing link: key:schengen-family"
-    },
-    {
-      "file": "src/content/guides/en/ghic-ehic-vs-travel-insurance.md",
-      "error": "Unexpected new number: 24"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-pakistanais.md",
+      "file": "src/content/guides/en/schengen-visa-insurance-family.md",
       "error": "Unexpected new number: 15"
     },
     {
-      "file": "src/content/guides/en/grandparents-travelling-with-grandchildren.md",
-      "error": "Missing source number: 20"
+      "file": "src/content/guides/fr/assurance-voyage-vietnam.md",
+      "error": "Markdown headings missing or flattened"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-visa-infinite.md",
+      "error": "Unchanged editorial metadata: title"
+    },
+    {
+      "file": "src/content/guides/en/schengen-visa-insurance-pakistani-citizens.md",
+      "error": "Unchanged editorial metadata: title"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-visa-premier.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/en/schengen-visa-insurance-russian-citizens.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-visa-schengen.md",
+      "error": "Unexpected new number: 810; Unexpected new number: 2009"
+    },
+    {
+      "file": "src/content/guides/en/schengen-visa-refused-travel-insurance.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     }
   ],
-  "remaining": 157,
+  "remaining": 141,
+  "accessBlocked": null,
   "editorialReviewRequired": true
 }

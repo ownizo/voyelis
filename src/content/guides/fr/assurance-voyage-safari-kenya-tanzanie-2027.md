@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: kenya-tanzania
-title: "Safari au Kenya et en Tanzanie 2027 : l'assurance locale obligatoire et la couverture qu'il vous faut encore"
-seoTitle: "Kenya et Tanzanie 2027 : assurance safari obligatoire"
-description: "Depuis octobre 2026, le Kenya et la Tanzanie exigent une assurance voyage locale (44 USD). Découvrez ce qu'elle couvre et pourquoi votre propre assurance reste indispensable pour votre safari."
+title: "Safari au Kenya et en Tanzanie : assurance obligatoire et garanties complémentaires"
+seoTitle: "Safari Kenya et Tanzanie : assurance locale et garanties"
+description: "Vérifiez les assurances d’entrée obligatoires au Kenya et en Tanzanie, leur validité, les exclusions et les besoins complémentaires pour votre safari."
 category: destinations
 pubDate: 2026-12-08
 readingTime: 4
@@ -40,9 +40,9 @@ Depuis fin 2026, les conditions d'entrée au Kenya et en Tanzanie ont évolué a
 
 ## Kenya : les nouvelles exigences d'entrée
 
-Depuis le 5 octobre 2026, la plupart des voyageurs internationaux se rendant au Kenya doivent souscrire une assurance santé publique spécifique. Cette mesure concerne les visiteurs en court séjour, incluant les enfants. Les citoyens de la Communauté d'Afrique de l'Est (EAC), les résidents kényans et les passagers en transit sans sortie de zone internationale sont exemptés.
+Depuis le 5 octobre 2026, la plupart des voyageurs internationaux se rendant au Kenya doivent souscrire une assurance santé de voyage relevant du dispositif officiel. Cette mesure concerne les visiteurs en court séjour, incluant les enfants. Les citoyens de la Communauté d’Afrique de l’Est (EAC), les résidents kényans et les passagers en transit sans franchir l’immigration figurent parmi les catégories exemptées ; consultez la liste complète de l’[avis officiel du ministère kényan](https://mfa.go.ke/news/public-notice-mandatory-travel-health-insurance-for-visitors-to-kenya).
 
-La souscription s'effectue en ligne, soit lors de votre demande d'eTA sur le portail officiel etakenya.go.ke, soit via le portail eCitizen si votre autorisation est déjà validée. Le coût est de 44 USD par personne pour une validité de 90 jours avec entrées multiples. Cette police offre un plafond de prise en charge des frais médicaux d'urgence allant jusqu'à 50 000 USD. Attention : les autorités kényanes vérifient systématiquement cette attestation à l'enregistrement et au contrôle aux frontières ; une absence de preuve peut entraîner un refus d'entrée sur le territoire.
+La souscription s'effectue en ligne, soit lors de votre demande d'eTA sur le portail officiel etakenya.go.ke, soit via le portail eCitizen si votre autorisation est déjà validée. Le tarif peut atteindre 44 USD par personne. La police est valable 90 jours et autorise plusieurs entrées pendant sa période de validité. Cette police offre un plafond de prise en charge des frais médicaux d'urgence allant jusqu'à 50 000 USD. Attention : les autorités kényanes vérifient systématiquement cette attestation à l'enregistrement et au contrôle aux frontières ; une absence de preuve peut entraîner un refus d'entrée sur le territoire.
 
 ## Tanzanie et Zanzibar : le cadre réglementaire
 
@@ -66,6 +66,6 @@ Bien que ces assurances locales soient obligatoires, elles présentent des lacun
 
 Un safari implique des déplacements dans des zones reculées, comme le Serengeti ou le Masai Mara, où l'évacuation médicale nécessite souvent l'intervention de petits avions privés. Vérifiez impérativement que votre contrat [rapatriement et évacuation sanitaire](key:evacuation-repatriation) couvre ces frais réels sans plafond restrictif.
 
-Si vous prévoyez l'ascension du Kilimandjaro, soyez extrêmement vigilant : avec 5 895 m d'altitude, cette activité dépasse les limites standards de la plupart des contrats. Vous devez impérativement souscrire une option « sports à risque » ou « haute altitude ». Pour les activités comme la montgolfière, vérifiez que votre assureur reconnaît l'opérateur comme agréé. Enfin, contrairement à la police NIC qui n'applique pas de franchise, votre assurance privée peut en prévoir une sur les frais médicaux ou les bagages ; lisez bien les conditions générales avant de finaliser votre choix.
+Si vous prévoyez l'ascension du Kilimandjaro, soyez extrêmement vigilant : avec 5 895 m d'altitude, cette activité dépasse les limites standards de la plupart des contrats. Vérifiez si votre contrat couvre cette altitude et, dans le cas contraire, recherchez une option adaptée aux sports à risque ou à la haute altitude. Pour les activités comme la montgolfière, vérifiez que votre assureur reconnaît l'opérateur comme agréé. Enfin, contrairement à la police NIC qui n'applique pas de franchise, votre assurance privée peut en prévoir une sur les frais médicaux ou les bagages ; lisez bien les conditions générales avant de finaliser votre choix.
 
 Pour comparer les meilleures offres, indiquez le Kenya et la Tanzanie comme destinations sur notre comparateur. Analysez les plafonds de frais médicaux et la liste des activités sportives couvertes. Rappelez-vous que Voyelis ne vend pas d'assurance : les contrats sont proposés par HelloSafe, et la souscription aux assurances locales obligatoires doit impérativement se faire sur les portails officiels des gouvernements concernés. Pour plus d'informations sur les obligations internationales, consultez notre guide sur [l'assurance voyage est-elle obligatoire ?](key:mandatory).

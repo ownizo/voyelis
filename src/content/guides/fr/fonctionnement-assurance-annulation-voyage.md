@@ -2,7 +2,7 @@
 lang: fr
 translationKey: cancellation
 title: "Assurance annulation voyage : fonctionnement et remboursement"
-seoTitle: "Assurance annulation voyage : comment ça marche"
+seoTitle: "Assurance annulation voyage : motifs, frais et délais"
 description: "Comprenez le fonctionnement de l'assurance annulation, les motifs couverts, les délais de souscription et comment bien assurer le montant de votre séjour."
 category: cancellation
 pubDate: 2026-11-27

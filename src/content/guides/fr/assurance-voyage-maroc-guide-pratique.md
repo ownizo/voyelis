@@ -7,7 +7,7 @@ category: destinations
 pubDate: 2026-12-17
 readingTime: 3
 order: 40
-seoTitle: "Assurance voyage Maroc : garanties et points à vérifier"
+seoTitle: "Assurance voyage Maroc : Atlas, soins et assistance"
 compare:
   destinations: ["MA"]
 related: ["market-france", "medical-cover", "pre-existing", "evacuation-repatriation"]

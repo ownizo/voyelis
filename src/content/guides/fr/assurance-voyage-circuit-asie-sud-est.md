@@ -1,8 +1,8 @@
 ---
 lang: fr
 translationKey: southeast-asia
-title: "Assurance voyage Asie du Sud-Est : un seul contrat pour un circuit"
-seoTitle: "Assurance voyage Asie du Sud-Est : circuit et sac à dos"
+title: "Circuit en Asie du Sud-Est : choisir une assurance pour plusieurs pays"
+seoTitle: "Assurance voyage Asie du Sud-Est : itinéraires et garanties"
 description: "Assurance voyage pour un circuit en Asie du Sud-Est : formalités par pays, garanties indispensables et prix réels sur 90 jours."
 category: destinations
 pubDate: 2026-12-10

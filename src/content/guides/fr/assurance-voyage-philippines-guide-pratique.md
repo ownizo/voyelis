@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: philippines
-title: "Assurance voyage Philippines : eTravel, îles, plongée et prix"
-seoTitle: "Assurance voyage Philippines : garanties et prix réels"
-description: "Assurance voyage pour les Philippines : enregistrement eTravel, évacuation depuis les îles, plongée, typhons et dengue, avec des devis réels du 10 décembre 2026."
+title: "Préparer les Philippines : formalités eTravel et assurance pour les îles"
+seoTitle: "Assurance voyage Philippines : eTravel, plongée et soins"
+description: "Vérifiez les formalités eTravel, les conditions d’évacuation depuis les îles, la plongée et les risques liés aux typhons avant de comparer votre assurance."
 category: destinations
 pubDate: 2026-12-10
 updatedDate: 2026-12-19
