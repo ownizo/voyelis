@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: card-gold-mastercard
-title: "Assurance voyage Gold Mastercard : guide des garanties"
-description: "Analysez les garanties de votre carte Gold Mastercard : paiement, bénéficiaires, limites de couverture et nécessité d'une assurance complémentaire."
+title: "Gold Mastercard en voyage : comparer les garanties de sa banque"
+description: "Avec une Gold Mastercard émise en France, vérifiez l’assistance médicale, les paiements qui activent l’assurance, les plafonds et les exclusions."
 category: essentials
 pubDate: 2026-12-17
 readingTime: 2
 order: 48
-seoTitle: "Assurance voyage Gold Mastercard : que faut-il vérifier ?"
+seoTitle: "Gold Mastercard : assurance et assistance en voyage"
 related: ["credit-card", "two-policies", "medical-cover"]
 sources:
   - title: "Service Public — Carte européenne d’assurance maladie"
@@ -16,11 +16,11 @@ faqs:
   - q: "Les garanties Gold Mastercard sont-elles identiques partout ?"
     a: "Non. Consultez la notice en vigueur de votre émetteur et la version de votre carte."
   - q: "Dois-je payer le voyage avec ma carte ?"
-    a: "Cela dépend de la garantie. Vérifiez séparément assurance et assistance, ainsi que les paiements partiels ou en points."
+    a: "Vérifiez séparément les conditions d’assistance et d’assurance de votre banque, notamment en cas de règlement partiel ou en points."
 updatedDate: 2026-12-19
 ---
 
-La question n’est pas seulement de savoir si la Gold Mastercard inclut une assurance voyage, mais de vérifier les garanties réellement attachées à votre carte et à vos réservations. Les contrats peuvent évoluer, y compris au sein d’une même gamme bancaire. Il est donc indispensable de vérifier les conditions spécifiques à votre émetteur.
+Avant de payer un vol avec une Gold Mastercard émise en France, distinguez les prestations d’assistance de l’assurance liée au règlement du voyage. Le nom de la carte ne suffit pas pour déterminer qui est assuré, pour quelle durée et à quelles conditions : prenez la notice de votre banque.
 
 ## Les documents à consulter
 
@@ -28,7 +28,7 @@ La carte porte une marque de gamme, mais le contrat d’assurance est lié à vo
 
 ## Exemple concret : les frais médicaux
 
-Pour un voyage aux États-Unis, relevez le plafond de soins à l’étranger et demandez s’il s’applique par assuré, par événement ou par année. Le coût d’une location de voiture se traite séparément dans les conditions générales. Pour vos déplacements en Europe, n'oubliez pas de vous munir de votre [Carte européenne d’assurance maladie](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) en complément de vos garanties bancaires.
+Pour un voyage aux États-Unis, relevez le plafond de soins à l’étranger et demandez s’il s’applique par assuré, par événement ou par année. Pour une voiture de location, consultez la garantie dommages et vol du véhicule séparément de la responsabilité civile et de la protection médicale. Si vous êtes éligible lors d’un séjour en Europe, pensez à demander votre [Carte européenne d’assurance maladie](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) en complément de vos garanties bancaires.
 
 ## Votre grille de vérification
 
@@ -44,4 +44,4 @@ Ne transposez pas les montants trouvés pour une Gold d'une autre banque. Demand
 
 ## Faut-il une assurance complémentaire ?
 
-Comparez les garanties manquantes avec les contrats disponibles via HelloSafe. Deux contrats ne permettent pas d’être indemnisé deux fois pour la même dépense. Prenez en compte les règles de coordination et les franchises, plutôt que de cumuler automatiquement. Lisez aussi [notre guide des cartes bancaires](key:credit-card) et [les contrats pour seniors](product:senior). Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.
+Comparez les garanties manquantes avec les contrats disponibles via HelloSafe. Pour les garanties indemnitaires, vous ne pouvez pas recevoir davantage que le préjudice indemnisable ; les conditions des prestations forfaitaires peuvent différer. Prenez en compte les règles de coordination et les franchises, plutôt que de cumuler automatiquement. Lisez aussi [notre guide des cartes bancaires](key:credit-card) et [les contrats pour seniors](product:senior). Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats proposés, et les garanties de la carte relèvent de l’émetteur et de son assureur.

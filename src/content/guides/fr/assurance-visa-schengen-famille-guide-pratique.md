@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: schengen-family
-title: "Assurance visa Schengen : guide pratique pour les demandes en famille"
-seoTitle: "Assurance visa Schengen famille : enfants et parents"
-description: "Préparez votre demande de visa Schengen en famille : règles d'assurance pour enfants et parents, attestations collectives et spécificités pour les proches de citoyens de l'UE."
+title: "Visa Schengen en famille : attestations pour enfants et parents"
+seoTitle: "Visa Schengen famille : assurance et attestation des proches"
+description: "Vérifiez l’assurance des membres de la famille, l’attestation nominative, les dates, les parents âgés et l’exception de libre circulation des proches de citoyens UE."
 category: visas
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -14,9 +14,9 @@ compare:
   purpose: schengen
 picks:
   title: "Les assurances visa Schengen de notre comparateur"
-  intro: "Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour."
+  intro: "Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles."
   button: "Comparer les assurances visa Schengen"
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: all
       items:
@@ -25,25 +25,25 @@ picks:
           badge: "Attestation Schengen"
           points:
             - "30 000 € de frais médicaux, le minimum exigé"
-            - "Rapatriement aux frais réels, assistance 24 h/24"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "Rapatriement et assistance 24 h/24 indiqués, selon les conditions"
+            - "Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions"
+            - "Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Au-delà du minimum"
           points:
-            - "80 000 € de frais médicaux"
-            - "Attestation Schengen, valable dans tous les États Schengen"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités"
+            - "Attestation Schengen indiquée ; vérifier territoire et exigences du consulat"
+            - "Remboursement de prime sur refus indiqué ; vérifier les conditions"
+            - "Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Schengen Start"
           insurer: "AIG"
-          badge: "Maladies préexistantes"
+          badge: "Antécédents à vérifier"
           points:
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions"
             - "30 000 € de frais médicaux et attestation Schengen"
-            - "Voyageurs jusqu’à 69 ans"
-      note: "Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation."
+            - "Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
+      note: "Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage."
 related: [schengen, schengen-india, schengen-30k-50k]
 sources:
   - title: "Code des visas de l’UE, article 15"
@@ -52,12 +52,12 @@ faqs:
   - q: Chaque enfant doit-il avoir sa propre attestation ?
     a: Chaque enfant doit être couvert et nommé. Une attestation familiale listant tout le monde est en général acceptée ; des attestations séparées aussi. Vérifiez la liste du consulat.
   - q: Puis-je, en tant qu’hôte en France, souscrire l’assurance pour mes invités ?
-    a: Oui, le souscripteur peut être l’hôte et les assurés les visiteurs, si le contrat remplit les critères du visa. Le prix et la disponibilité dépendent du pays de résidence des visiteurs.
+    a: "Un tiers peut en principe souscrire pour les visiteurs si le contrat le permet. Vérifiez leur identité, résidence et éligibilité ainsi que les critères du visa."
   - q: Les membres de la famille d’un citoyen de l’UE doivent-ils être assurés ?
     a: Les membres de la famille d’un citoyen de l’UE bénéficiant des règles de libre circulation ne peuvent en principe pas être tenus de présenter une assurance médicale de voyage. Elle reste conseillée.
 ---
 
-Lors d'une demande de visa Schengen pour un voyage en famille, la conformité de l'assurance médicale est une étape cruciale pour l'obtention du sésame. Chaque membre du groupe, quel que soit son âge, doit être couvert par une assurance voyage conforme aux exigences du [Code des visas de l'UE, article 15](https://eur-lex.europa.eu/eli/reg/2009/810/oj).
+Lors d'une demande de visa Schengen pour un voyage en famille, la conformité de l'assurance médicale est une étape cruciale pour l'obtention du sésame. Chaque demandeur concerné, quel que soit son âge, doit disposer d’une assurance conforme, sous réserve des exemptions applicables. Consultez le [Code des visas de l'UE, article 15](https://eur-lex.europa.eu/eli/reg/2009/810/oj).
 
 ## Les exigences pour l'attestation familiale
 
@@ -71,11 +71,11 @@ L'organisation d'un voyage pour des parents seniors nécessite une attention par
 
 ## Souscription : qui peut payer le contrat ?
 
-Il est tout à fait possible pour un hôte résidant en France de souscrire et de régler le contrat d'assurance pour ses invités. Dans ce cas, l'hôte est le souscripteur et les visiteurs sont les assurés. Toutefois, gardez à l'esprit que les options disponibles et le montant de la prime dépendent principalement du pays de résidence des visiteurs et non de celui du souscripteur.
+Un hôte en France peut en principe souscrire pour ses invités si l’assureur accepte ce montage et si l’assurance satisfait aux critères de l’article 15. Dans ce cas, l'hôte est le souscripteur et les visiteurs sont les assurés. Toutefois, gardez à l'esprit que les options disponibles et le montant de la prime dépendent principalement du pays de résidence des visiteurs et non de celui du souscripteur.
 
 ## Cas particulier des familles de citoyens de l'UE
 
-Les conjoints, enfants et autres membres de la famille d'un citoyen de l'UE bénéficiant des règles de libre circulation profitent d'une procédure de visa facilitée. En principe, ces demandeurs ne peuvent se voir exiger une assurance médicale de voyage. Néanmoins, le risque financier lié à une hospitalisation à l'étranger reste réel ; souscrire une assurance demeure donc vivement conseillé pour éviter tout imprévu coûteux.
+Les conjoints, enfants et autres membres de la famille d'un citoyen de l'UE bénéficiant des règles de libre circulation profitent d'une procédure de visa facilitée. Si le proche bénéficie effectivement de la directive sur la libre circulation et accompagne ou rejoint le citoyen de l’UE dans l’État membre d’accueil, la procédure facilitée ne peut exiger cette assurance. Néanmoins, le risque financier lié à une hospitalisation à l'étranger reste réel ; souscrire une assurance demeure donc vivement conseillé pour éviter tout imprévu coûteux.
 
 ## Conseils avant le dépôt du dossier
 

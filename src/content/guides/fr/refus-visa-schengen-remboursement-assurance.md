@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: schengen-refused
-title: "Visa Schengen refusé : que deviennent votre assurance et vos frais ?"
-seoTitle: "Visa Schengen refusé : récupérer votre prime d'assurance"
-description: "Votre visa Schengen a été refusé ? Découvrez comment demander le remboursement de votre assurance voyage et les conditions contractuelles à vérifier pour vos frais de séjour déjà engagés."
+title: "Visa Schengen refusé : demander un remboursement de prime"
+seoTitle: "Visa Schengen refusé : remboursement de prime et recours"
+description: "Séparez le remboursement de prime, les frais de visa et l’annulation du voyage. Vérifiez la lettre de refus, la durée de couverture et les délais du contrat."
 category: visas
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -14,9 +14,9 @@ compare:
   purpose: schengen
 picks:
   title: "Les assurances visa Schengen de notre comparateur"
-  intro: "Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour."
+  intro: "Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles."
   button: "Comparer les assurances visa Schengen"
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: all
       items:
@@ -25,32 +25,32 @@ picks:
           badge: "Attestation Schengen"
           points:
             - "30 000 € de frais médicaux, le minimum exigé"
-            - "Rapatriement aux frais réels, assistance 24 h/24"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "Rapatriement et assistance 24 h/24 indiqués, selon les conditions"
+            - "Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions"
+            - "Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Au-delà du minimum"
           points:
-            - "80 000 € de frais médicaux"
-            - "Attestation Schengen, valable dans tous les États Schengen"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités"
+            - "Attestation Schengen indiquée ; vérifier territoire et exigences du consulat"
+            - "Remboursement de prime sur refus indiqué ; vérifier les conditions"
+            - "Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Schengen Start"
           insurer: "AIG"
-          badge: "Maladies préexistantes"
+          badge: "Antécédents à vérifier"
           points:
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions"
             - "30 000 € de frais médicaux et attestation Schengen"
-            - "Voyageurs jusqu’à 69 ans"
-      note: "Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation."
+            - "Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
+      note: "Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage."
 related: [schengen, schengen-30k-50k, schengen-family, cancellation]
 sources:
   - title: "UE — Code des visas, règlement (CE) n° 810/2009 (art. 32 : refus de visa et droit de recours)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
 faqs:
   - q: La prime d’assurance est-elle remboursée si le visa Schengen est refusé ?
-    a: "Souvent, mais pas automatiquement. Beaucoup de contrats destinés aux demandes de visa remboursent la prime si vous envoyez la lettre de refus avant la date d’effet, parfois moins des frais de dossier. Vérifiez la clause de remboursement avant de souscrire."
+    a: "Certains contrats prévoient un remboursement de prime si les conditions sont remplies. Vérifiez le délai, la durée minimale de couverture, la lettre officielle et les frais éventuels."
   - q: Les frais de visa sont-ils remboursés en cas de refus ?
     a: Non. Les frais de visa couvrent le traitement de la demande et ne sont pas remboursés en cas de refus. L’assurance ne les rembourse pas non plus, sauf mention expresse du contrat.
   - q: L’assurance annulation joue-t-elle en cas de refus de visa ?
@@ -67,20 +67,20 @@ Conformément au Code des visas de l'UE (règlement (CE) n° 810/2009, art. 32),
 
 ## Remboursement de la prime d'assurance
 
-La possibilité de récupérer votre prime dépend de la politique commerciale de l'assureur. Voici les scénarios courants :
+La possibilité de récupérer votre prime dépend de la clause de remboursement et des conditions applicables. Voici les scénarios courants :
 
 | Situation | Ce qui se passe généralement |
 | --- | --- |
-| Visa refusé, contrat pas encore commencé | Prime souvent remboursée sur justificatif, parfois moins des frais |
+| Visa refusé, contrat pas encore commencé | Remboursement possible selon les conditions, justificatifs et frais |
 | Visa refusé après la date d’effet | Remboursement plus rare ; lisez les conditions |
 | Vous renoncez sans refus | Règles d’annulation habituelles du contrat |
 | Visa accordé pour des dates plus courtes | Demandez une modification plutôt qu’une résiliation |
 
-Avant toute souscription, vérifiez systématiquement la présence d'une clause de remboursement en cas de refus de visa dans l'IPID. Les délais de traitement et les pièces justificatives varient d'un contrat à l'autre. Nous ne garantissons ni l'acceptation d'une attestation par un consulat, ni le remboursement d'une prime.
+Avant toute souscription, vérifiez la clause dans l’IPID et les conditions complètes, notamment la durée minimale, la date d’effet et les éventuels frais de dossier. Les délais de traitement et les pièces justificatives varient d'un contrat à l'autre. Nous ne garantissons ni l'acceptation d'une attestation par un consulat, ni le remboursement d'une prime.
 
 ## Gestion des frais de voyage engagés
 
-Si vous avez déjà réglé vos vols ou vos hébergements, sachez que ces pertes ne sont prises en charge que si votre contrat inclut une garantie annulation spécifique au motif de refus de visa. Consultez notre guide sur [l’assurance annulation](key:cancellation) pour identifier les motifs garantis. Soyez vigilant : certains assureurs excluent les demandes si un refus antérieur a déjà eu lieu pour le même voyage. La stratégie la plus prudente consiste à privilégier des réservations remboursables jusqu'à l'obtention effective de votre visa.
+Si vous avez déjà réglé vos vols ou vos hébergements, sachez que les pertes non remboursées par les prestataires peuvent être indemnisées si une garantie annulation couvre le motif de refus de visa et que ses conditions sont remplies. Consultez notre guide sur [l’assurance annulation](key:cancellation) pour identifier les motifs garantis. Soyez vigilant : certains assureurs excluent les demandes si un refus antérieur a déjà eu lieu pour le même voyage. La stratégie la plus prudente consiste à privilégier des réservations remboursables jusqu'à l'obtention effective de votre visa.
 
 ## Conformité de l'assurance et exigences Schengen
 

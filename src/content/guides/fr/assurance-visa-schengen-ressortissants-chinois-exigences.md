@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: schengen-china
-title: "Assurance visa Schengen pour les ressortissants chinois : exigences consulaires"
-seoTitle: "Visa Schengen : assurance des demandeurs chinois"
-description: "Les demandeurs chinois doivent présenter une assurance d’au moins 30 000 € pour l'espace Schengen. Découvrez les règles pour les visas à entrées multiples et les attestations."
+title: "Visa Schengen depuis la Chine : assurance et attestation médicale"
+seoTitle: "Visa Schengen Chine : assurance et entrées multiples"
+description: "Vérifiez le plafond de 30 000 €, les noms des voyageurs, la validité dans l’espace Schengen et les règles des visas à entrées multiples."
 category: visas
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -14,9 +14,9 @@ compare:
   purpose: schengen
 picks:
   title: "Les assurances visa Schengen de notre comparateur"
-  intro: "Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour."
+  intro: "Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles."
   button: "Comparer les assurances visa Schengen"
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: all
       items:
@@ -25,25 +25,25 @@ picks:
           badge: "Attestation Schengen"
           points:
             - "30 000 € de frais médicaux, le minimum exigé"
-            - "Rapatriement aux frais réels, assistance 24 h/24"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "Rapatriement et assistance 24 h/24 indiqués, selon les conditions"
+            - "Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions"
+            - "Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Au-delà du minimum"
           points:
-            - "80 000 € de frais médicaux"
-            - "Attestation Schengen, valable dans tous les États Schengen"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités"
+            - "Attestation Schengen indiquée ; vérifier territoire et exigences du consulat"
+            - "Remboursement de prime sur refus indiqué ; vérifier les conditions"
+            - "Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Schengen Start"
           insurer: "AIG"
-          badge: "Maladies préexistantes"
+          badge: "Antécédents à vérifier"
           points:
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions"
             - "30 000 € de frais médicaux et attestation Schengen"
-            - "Voyageurs jusqu’à 69 ans"
-      note: "Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation."
+            - "Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
+      note: "Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage."
 related: [schengen, schengen-family, schengen-30k-50k]
 sources:
   - title: "Code des visas de l’UE, articles 15 et 24"
@@ -59,7 +59,7 @@ faqs:
     a: "Les titulaires de passeports des régions administratives spéciales de Hong Kong et Macao sont exemptés de visa pour un court séjour : l’obligation d’assurance liée au visa ne s’applique pas, même si l’assurance reste conseillée."
 ---
 
-Pour les titulaires d'un passeport chinois, l'obtention d'un visa Schengen est conditionnée par la présentation d'une attestation d'assurance médicale de voyage conforme aux exigences européennes. Cette couverture doit atteindre un montant minimum de 30 000 € pour couvrir les frais médicaux d'urgence, l'hospitalisation et le rapatriement sanitaire. Elle doit être valide sur l'ensemble du territoire des États membres de l'espace Schengen pour toute la durée du séjour. Cette obligation s'applique également si vous invitez des proches ou des partenaires venant de Chine.
+Pour les titulaires d'un passeport chinois, l'obtention d'un visa Schengen est conditionnée par la présentation d'une attestation d'assurance médicale de voyage conforme aux exigences européennes. Le contrat doit prévoir une couverture minimale de 30 000 € pour les soins médicaux urgents, l’hospitalisation d’urgence et le rapatriement pour raison médicale ou en cas de décès. Elle doit être valide sur l'ensemble du territoire des États membres de l'espace Schengen pour toute la durée du séjour. Si vous invitez des proches ou des partenaires soumis à cette obligation de visa, vérifiez leur situation. Certains demandeurs, notamment les membres de famille éligibles d’un citoyen de l’UE exerçant son droit de libre circulation, peuvent en être dispensés.
 
 ## Liste de contrôle pour votre attestation
 
@@ -87,4 +87,4 @@ Pour les voyages en groupe, une attestation collective est souvent acceptée, à
 
 Les règles de base sont harmonisées au niveau européen, mais les pièces justificatives demandées peuvent varier d'un consulat à l'autre. Vérifiez toujours la liste officielle du consulat où vous déposez votre dossier. Si vous envisagez de souscrire une assurance auprès d'un assureur chinois, assurez-vous qu'elle respecte les critères du code des visas et qu'elle est vérifiable par les autorités consulaires. Pour une vue d'ensemble, consultez notre guide principal sur l'[assurance voyage visa Schengen](key:schengen).
 
-Note : Les contrats présentés via notre comparateur sont distribués par HelloSafe. Les limites d’âge, la disponibilité, les garanties et l’assistance varient selon le contrat et le profil. Vérifiez la notice et faites une comparaison pour chaque demandeur.
+Voyelis est un outil de comparaison ; les contrats présentés sont distribués par HelloSafe. Les limites d’âge, la disponibilité, les garanties et l’assistance varient selon le contrat et le profil. Vérifiez la notice et faites une comparaison pour chaque demandeur.

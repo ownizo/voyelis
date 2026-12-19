@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: missed-flight
-title: "When Travel Insurance Covers Missed Flights and Connections"
-seoTitle: "Missed Flight Insurance: When Are You Covered?"
-description: "Travel insurance covers missed flights only for specific, unforeseen events. Learn how to protect your journey when using separate tickets or complex itineraries."
+title: "Missed a flight or connection? What insurers require to pay"
+seoTitle: "Missed flight and connection insurance: covered causes"
+description: "Missed departure cover requires a listed cause, reasonable connection time and proof. Check the difference between single bookings and separate tickets."
 category: claims
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -17,7 +17,7 @@ faqs:
   - q: Is a missed flight covered if I overslept or arrived late at the airport?
     a: No. Missed departure cover requires a covered cause outside your control, such as the failure of public transport, an accident or breakdown on the way, or a delayed connecting flight.
   - q: What if my first flight is late and I miss the connection?
-    a: If both flights were on a single booking, the airline must re-route you and may owe compensation under EU rules. With separate tickets, the second airline owes you nothing and insurance with missed connection cover becomes important.
+    a: "On a single reservation, applicable passenger-rights rules may require rerouting and compensation. With separate tickets the missed onward flight may be a no-show; check whether your policy covers the itinerary and cause."
   - q: Does missed departure cover pay for a new flight?
     a: It usually pays reasonable extra travel and accommodation costs to reach your destination or rejoin your trip, up to a limit.
   - q: "Does travel insurance cover missed flights?"
@@ -30,8 +30,8 @@ Travel insurance is intended to protect you against unforeseen circumstances, bu
 
 Understanding how your flights are ticketed is essential for managing travel disruptions:
 
-- Single booking: If your first flight is delayed and you miss your connection, the airline is responsible for re-routing you to your final destination. If you arrive at your destination 3+ hours late, you may be entitled to compensation under specific regulations; see [flight delays and cancellations](key:flight-delay-cancellation) for more details.
-- Separate tickets: If you book flights independently, the second airline considers you a no-show if you miss the departure. In this scenario, your travel insurance policy with missed connection cover is vital to help pay for a new ticket.
+- Single booking: If your first flight is delayed and you miss your connection, the carrier may owe rerouting under applicable passenger-rights rules. If you arrive 3+ hours late, compensation may also be due under the current EU rules, subject to eligibility and extraordinary circumstances; see [flight delays and cancellations](key:flight-delay-cancellation) for more details.
+- Separate tickets: If you book flights independently, the second booking may be treated as a no-show. Any reimbursement for a replacement ticket depends on the separate-ticket conditions, eligible cause, connection time and limits in your insurance.
 
 ## What missed departure cover usually requires
 
@@ -46,8 +46,8 @@ To successfully claim for a missed departure, you must meet specific criteria se
 
 ## Cruises and tours
 
-Missing a cruise departure or the start of a pre-booked tour often carries higher financial risks than a standard flight. Certain specialist policies provide cover to help you join your ship at the next port of call; see our dedicated [cruise insurance](key:cruise) guide for more information. A practical tip for travellers is to arrive at your departure city the day before your scheduled embarkation to mitigate risks.
+Missing a cruise departure or the start of a pre-booked tour often carries higher financial risks than a standard flight. Some policies may pay eligible costs to join your ship at a later port, subject to the cause and terms; see our dedicated [cruise insurance](key:cruise) guide for more information. A practical tip for travellers is to arrive at your departure city the day before your scheduled embarkation to mitigate risks.
 
 ## Bottom line
 
-Whenever possible, book your connections on a single ticket to ensure airline liability. Always leave realistic travel margins, especially when transiting through major hubs like [Singapore](key:singapore). If your itinerary necessitates separate tickets or long transfers, ensure your policy includes adequate missed connection cover. You can [compare policies and check the missed connection line](page:compare) before you buy to ensure your specific travel needs are met. For further information on passenger rights, refer to the [Your Europe — Air passenger rights: missed connections](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm) resource.
+Whenever possible, book connecting flights on a single reservation where practical, and check which rules apply to the carrier and route. Always leave realistic travel margins, especially when transiting through major hubs like [Singapore](key:singapore). If your itinerary necessitates separate tickets or long transfers, ensure your policy includes adequate missed connection cover. You can [compare policies and check the missed connection line](page:compare) before you buy to ensure your specific travel needs are met. For further information on passenger rights, refer to the [Your Europe — Air passenger rights: missed connections](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm) resource.

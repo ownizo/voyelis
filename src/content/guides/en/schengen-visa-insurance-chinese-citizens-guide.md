@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: schengen-china
-title: "Schengen Visa Insurance Requirements for Chinese Citizens"
-seoTitle: "Schengen Visa Insurance Guide for Chinese Citizens"
-description: "Essential guide for Chinese travellers applying for a Schengen visa, covering the €30,000 medical insurance requirement, certificate standards, and multiple-entry visa rules."
+title: "Schengen visa medical insurance for Chinese passport holders"
+seoTitle: "Schengen visa China: certificate and multiple-entry rules"
+description: "Check the €30,000 minimum, certificate details and multiple-entry insurance rules for ordinary Chinese passport holders applying for a Schengen visa."
 category: visas
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -14,9 +14,9 @@ compare:
   purpose: schengen
 picks:
   title: "Schengen visa policies in our comparison"
-  intro: "These policies issue a Schengen certificate and are the ones the comparison currently shows to visa applicants. Prices depend on your residence, your age and the length of your stay."
+  intro: "Illustrative offers returned on 19 December 2026 for a 40-year-old resident of India travelling to France. Check availability for your own country of residence, age, dates and consulate; these are not offers for every nationality or age."
   button: "Compare Schengen visa insurance"
-  disclaimer: "Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe."
+  disclaimer: "Examples from this comparison only. Certificate acceptance, availability and benefits depend on your profile and the policy terms. Check the IPID, excesses and full terms. Voyelis is a marketing and comparison site; HelloSafe distributes policies and insurers provide cover."
   groups:
     - market: all
       items:
@@ -25,25 +25,25 @@ picks:
           badge: "Schengen certificate"
           points:
             - "€30,000 medical cover, the visa minimum"
-            - "Repatriation at actual cost and 24/7 assistance"
-            - "Premium refunded if the visa is refused (see IPID)"
-            - "Travellers up to age 75"
+            - "Repatriation and 24/7 assistance listed, subject to policy conditions"
+            - "Visa refusal premium refund subject to terms: before cover begins, at least 30 days of cover, €20 fee deducted"
+            - "Age limit field 74 in the checked offer; confirm eligibility"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Above the minimum"
           points:
-            - "€80,000 medical cover"
-            - "Schengen certificate, valid in every Schengen state"
-            - "Premium refunded if the visa is refused (see IPID)"
-            - "Travellers up to age 75"
+            - "€80,000 emergency hospital-expense limit; €80 excess per act, non-hospital care restricted"
+            - "Schengen certificate listed; confirm territory and suitability with consulate"
+            - "Visa refusal refund listed; check conditions before purchase"
+            - "Age limit field 75 in the checked offer; confirm eligibility"
         - name: "Schengen Start"
           insurer: "AIG"
-          badge: "Pre-existing conditions"
+          badge: "Check medical history"
           points:
-            - "Pre-existing conditions listed as covered (conditions apply)"
+            - "Comparison lists pre-existing-condition cover; verify scope, limits and exclusions in the policy"
             - "€30,000 medical cover and Schengen certificate"
-            - "Travellers up to age 69"
-      note: "Over 75? The comparison currently shows no Schengen visa policy beyond that age. None of these policies includes trip cancellation."
+            - "Age limit field 69 in the checked offer; confirm eligibility"
+      note: "These examples were obtained without trip cancellation cover. Availability depends on residence, age and dates; a visa refusal premium refund is distinct from trip cancellation."
 related: [schengen, schengen-family, schengen-30k-50k]
 sources:
   - title: "EU Visa Code, Articles 15 and 24 — insurance and multiple-entry visas"
@@ -59,7 +59,7 @@ faqs:
     a: Holders of Hong Kong SAR and Macao SAR passports are visa-exempt for short stays in the Schengen Area, so the visa insurance requirement does not apply to them, though insurance is still advisable.
 ---
 
-Chinese passport holders applying for a short-stay Schengen visa must provide proof of travel medical insurance that strictly adheres to the EU Visa Code. Your policy must provide a minimum of €30,000 in medical coverage, be valid across all Schengen states, and remain active for the full duration of your trip. This coverage is mandatory to cover emergency medical treatment, hospitalisation, and repatriation, including medical repatriation as required by the Visa Code. Check additional assistance benefits in the contract.
+Chinese passport holders applying for a short-stay Schengen visa must provide proof of travel medical insurance that strictly adheres to the EU Visa Code. Your policy must provide a minimum of €30,000 in medical coverage, be valid across all Schengen states, and remain active for the full duration of your trip. The Visa Code requires coverage for urgent medical attention, emergency hospital treatment and repatriation for medical reasons or in the event of death. Check additional assistance benefits in the contract.
 
 ## The Insurance Certificate Checklist
 
@@ -77,7 +77,7 @@ Always confirm whether your specific consulate requires the certificate in Engli
 
 ## Multiple-Entry Visas and Coverage
 
-Under the standard cascade rules defined in Article 24 of the Visa Code, applicants who have lawfully used three visas within the previous two years may be eligible for a one-year multiple-entry visa, followed by two-year and five-year options, subject to the consulate's assessment. You only need to provide proof of insurance for your first trip when applying; however, you must sign a formal declaration confirming that you will maintain valid coverage for all subsequent visits. Insurance remains a mandatory requirement for every individual entry into the Schengen Area.
+Under the standard cascade rules defined in Article 24 of the Visa Code, applicants who have lawfully used three visas within the previous two years may be eligible for a one-year multiple-entry visa, followed by two-year and five-year options, subject to the consulate's assessment. You only need to provide proof of insurance for your first trip when applying; however, you must sign a formal declaration confirming that you will maintain valid coverage for all subsequent visits. For travellers subject to this visa requirement, insurance must cover every stay. Some applicants, including qualifying family members of EU citizens exercising free-movement rights, may be exempt; check your consulate’s guidance.
 
 ## Family and Group Travel
 
@@ -87,4 +87,4 @@ If you are travelling as part of a tour group, ensure the group certificate expl
 
 While the legal minimum is €30,000, many travellers choose higher limits for increased financial security. A higher limit satisfies the monetary threshold, provided the policy complies with the other requirements. For a detailed breakdown of the differences in coverage levels, see our comparison of [€30,000 vs €50,000 limits](key:schengen-30k-50k). In certain medical scenarios, cover up to €50,000 may provide greater protection.
 
-For further guidance on navigating the application process, consult our comprehensive guide to [Schengen visa travel insurance](key:schengen). Please note that while HelloSafe acts as the intermediary for these policies, the final decision regarding visa issuance rests solely with the consulate.
+For further guidance on navigating the application process, consult our comprehensive guide to [Schengen visa travel insurance](key:schengen). Voyelis provides a comparison tool, with insurance distributed by HelloSafe. Check your eligibility and the wording of the contract; the consulate decides whether to issue your visa.

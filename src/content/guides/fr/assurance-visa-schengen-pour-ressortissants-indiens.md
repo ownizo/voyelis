@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: schengen-india
-title: "Assurance visa Schengen pour les ressortissants indiens : guide pratique"
-seoTitle: "Assurance visa Schengen : guide pour les citoyens indiens"
-description: "Obtenez votre visa Schengen en respectant les critères d'assurance médicale de 30 000 €. Découvrez les règles de la cascade 2024 et les conditions d'attestation pour vos séjours en Europe."
+title: "Visa Schengen pour les ressortissants indiens : assurance et cascade"
+seoTitle: "Visa Schengen Inde : assurance et visas à entrées multiples"
+description: "Attestation de 30 000 €, territoire, dates et cascade applicable aux demandeurs indiens résidant en Inde : vérifiez les critères avant de comparer."
 category: visas
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -14,9 +14,9 @@ compare:
   purpose: schengen
 picks:
   title: "Les assurances visa Schengen de notre comparateur"
-  intro: "Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour."
+  intro: "Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles."
   button: "Comparer les assurances visa Schengen"
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: all
       items:
@@ -25,25 +25,25 @@ picks:
           badge: "Attestation Schengen"
           points:
             - "30 000 € de frais médicaux, le minimum exigé"
-            - "Rapatriement aux frais réels, assistance 24 h/24"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "Rapatriement et assistance 24 h/24 indiqués, selon les conditions"
+            - "Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions"
+            - "Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Au-delà du minimum"
           points:
-            - "80 000 € de frais médicaux"
-            - "Attestation Schengen, valable dans tous les États Schengen"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités"
+            - "Attestation Schengen indiquée ; vérifier territoire et exigences du consulat"
+            - "Remboursement de prime sur refus indiqué ; vérifier les conditions"
+            - "Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Schengen Start"
           insurer: "AIG"
-          badge: "Maladies préexistantes"
+          badge: "Antécédents à vérifier"
           points:
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions"
             - "30 000 € de frais médicaux et attestation Schengen"
-            - "Voyageurs jusqu’à 69 ans"
-      note: "Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation."
+            - "Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
+      note: "Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage."
 related: [schengen, schengen-30k-50k, schengen-refused]
 sources:
   - title: "Délégation de l’UE en Inde — règles plus favorables (cascade, en anglais)"
@@ -59,7 +59,7 @@ faqs:
     a: Non. Un visa de deux ou cinq ans n’exonère pas de l’obligation d’être assuré pour chaque séjour.
 ---
 
-Pour les ressortissants indiens, la souscription à une assurance médicale de voyage est une étape obligatoire pour toute demande de visa Schengen. Cette exigence, définie par l’article 15 du Code des visas de l’UE, garantit que vous disposez d’une protection financière suffisante en cas d’urgence médicale sur le territoire européen.
+Pour les ressortissants indiens, la souscription à une assurance médicale de voyage est une étape obligatoire pour toute demande de visa Schengen. Cette exigence, définie par l’article 15 du Code des visas de l’UE, fixe un seuil minimal de garanties en cas d’urgence médicale sur le territoire européen.
 
 ## Critères de conformité de votre attestation
 
@@ -74,7 +74,7 @@ Un plafond supérieur, tel que 50 000 €, est toujours accepté par les autorit
 
 ## La règle de la « cascade » depuis 2024
 
-Depuis avril 2024, les ressortissants indiens résidant en Inde bénéficient de règles plus souples. Si vous avez utilisé légalement deux visas Schengen au cours des trois dernières années, vous pouvez obtenir un visa à entrées multiples de deux ans, voire cinq ans selon la validité de votre passeport.
+Depuis avril 2024, les ressortissants indiens résidant en Inde bénéficient de règles plus souples. Si vous avez obtenu et utilisé légalement deux visas Schengen au cours des trois dernières années, un visa à entrées multiples de deux ans peut être délivré selon les conditions applicables ; il est normalement suivi d’un visa de cinq ans si la validité du passeport le permet.
 
 Attention : ce visa « cascade » ne vous dispense pas d’être assuré pour chaque séjour. Lors de votre demande, vous devez couvrir le premier voyage et signer une déclaration d’engagement à souscrire une assurance pour vos futurs déplacements. Chaque séjour ultérieur doit également faire l’objet d’une couverture valide.
 
@@ -93,6 +93,6 @@ Pour sécuriser votre demande, évitez ces écueils fréquents :
 
 ## Recours en cas de refus
 
-Certains assureurs proposent le remboursement de la prime si votre visa est refusé, sur présentation de la lettre officielle. Vérifiez cette clause dans l’IPID avant de souscrire. Pour plus de conseils, consultez notre page sur le [visa Schengen refusé](key:schengen-refused).
+Certains assureurs proposent le remboursement de la prime si votre visa est refusé, sur présentation de la lettre officielle. Vérifiez dans les conditions complètes la date d’effet, la durée minimale, les justificatifs et les déductions éventuelles avant de souscrire. Pour plus de conseils, consultez notre page sur le [visa Schengen refusé](key:schengen-refused).
 
 Pour comparer les options, sélectionnez « visa Schengen » dans notre comparateur. Vérifiez systématiquement votre attestation avant de soumettre votre dossier. Pour une vue d’ensemble, consultez notre guide principal sur l’[assurance voyage visa Schengen](key:schengen).

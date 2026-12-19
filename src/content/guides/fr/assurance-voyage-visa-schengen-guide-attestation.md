@@ -1,8 +1,8 @@
 ---
 lang: fr
 translationKey: schengen
-title: "Assurance voyage visa Schengen : guide et attestation"
-description: "Obtenez votre attestation d'assurance visa Schengen : 30 000 € de frais médicaux, rapatriement et validité dans les 29 pays. Conseils pour éviter le refus de visa."
+title: "Assurance médicale visa Schengen : vérifier l’attestation du court séjour"
+description: "Vérifiez le minimum de 30 000 €, les garanties exigées, les dates, le territoire et les règles des visas à entrées multiples avant de déposer un dossier."
 category: trip-types
 pubDate: 2026-11-27
 readingTime: 3
@@ -14,9 +14,9 @@ compare:
   purpose: schengen
 picks:
   title: "Les assurances visa Schengen de notre comparateur"
-  intro: "Ces contrats délivrent une attestation Schengen et sont ceux que le comparateur affiche actuellement aux demandeurs de visa. Le prix dépend de votre résidence, de votre âge et de la durée du séjour."
+  intro: "Exemples obtenus le 19 décembre 2026 pour un résident d’Inde âgé de 40 ans voyageant en France. Vérifiez les offres pour votre propre résidence, âge, dates et consulat : elles ne sont pas universelles."
   button: "Comparer les assurances visa Schengen"
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples issus de cette comparaison, sans garantie de disponibilité ni d’acceptation consulaire. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: all
       items:
@@ -25,25 +25,25 @@ picks:
           badge: "Attestation Schengen"
           points:
             - "30 000 € de frais médicaux, le minimum exigé"
-            - "Rapatriement aux frais réels, assistance 24 h/24"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "Rapatriement et assistance 24 h/24 indiqués, selon les conditions"
+            - "Remboursement de prime sur refus : avant prise d’effet, durée minimale 30 jours, frais de 20 € déduits, selon conditions"
+            - "Limite d’âge 74 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Au-delà du minimum"
           points:
-            - "80 000 € de frais médicaux"
-            - "Attestation Schengen, valable dans tous les États Schengen"
-            - "Prime remboursée en cas de refus de visa (voir IPID)"
-            - "Voyageurs jusqu’à 75 ans"
+            - "80 000 € de frais hospitaliers d’urgence ; franchise de 80 € par acte, soins hors hospitalisation limités"
+            - "Attestation Schengen indiquée ; vérifier territoire et exigences du consulat"
+            - "Remboursement de prime sur refus indiqué ; vérifier les conditions"
+            - "Limite d’âge 75 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
         - name: "Schengen Start"
           insurer: "AIG"
-          badge: "Maladies préexistantes"
+          badge: "Antécédents à vérifier"
           points:
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
+            - "Couverture des affections préexistantes indiquée ; vérifier la portée, les limites et exclusions"
             - "30 000 € de frais médicaux et attestation Schengen"
-            - "Voyageurs jusqu’à 69 ans"
-      note: "Plus de 75 ans ? Le comparateur n’affiche actuellement aucune assurance visa Schengen au-delà de cet âge. Aucun de ces contrats n’inclut l’annulation."
+            - "Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
+      note: "Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage."
 related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
 sources:
   - title: "UE — Code des visas, règlement (CE) n° 810/2009 (art. 15 : assurance maladie en voyage)"
@@ -52,21 +52,21 @@ sources:
     url: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en
 faqs:
   - q: Faut-il une assurance si je n’ai pas besoin de visa ?
-    a: Les voyageurs exemptés de visa ne doivent pas présenter d’assurance à la frontière selon les règles communes, mais les soins en Europe coûtent cher aux non-résidents. L’assurance reste fortement recommandée.
+    a: "Les visiteurs ordinaires exemptés de visa ne relèvent généralement pas de l’obligation d’assurance de l’article 15. Vérifiez les règles du séjour ; une protection médicale reste utile."
   - q: Suis-je remboursé si mon visa est refusé ?
-    a: Certains assureurs remboursent la prime sur présentation de la lettre de refus. Vérifiez les conditions de l’offre avant de souscrire.
+    a: "Certains contrats prévoient un remboursement de prime sous conditions : date d’effet, durée minimale, justificatifs et frais éventuels. Ce remboursement est distinct de l’annulation."
   - q: L’assurance Schengen couvre-t-elle Chypre ou l’Irlande ?
     a: Chypre et l’Irlande sont membres de l’UE mais ne font pas partie de l’espace Schengen. Si votre voyage les inclut, ajoutez-les aux destinations.
-seoTitle: "Assurance visa Schengen : guide et attestation obligatoire"
+seoTitle: "Visa Schengen : attestation d’assurance et couverture"
 ---
 
-Pour obtenir un visa de court séjour en Europe, le consulat exige une assurance voyage conforme aux normes européennes. Les règles sont harmonisées pour les 29 pays de l'espace Schengen, et une attestation non conforme est une cause fréquente de retard ou de refus de visa.
+Pour obtenir un visa de court séjour en Europe, le consulat exige une assurance voyage conforme aux normes européennes. Les règles sont harmonisées pour les 29 pays de l'espace Schengen, et une attestation non conforme peut entraîner un retard ou un refus. Le respect des critères d’assurance ne garantit pas la délivrance du visa.
 
 Ce guide est essentiel si vous préparez votre dossier ou si vous invitez des proches résidant hors de l'espace Schengen pour un séjour en France, en Belgique ou en Suisse.
 
 ## Qui doit souscrire une assurance visa Schengen ?
 
-Les ressortissants des pays soumis au visa Schengen de court séjour (type C) doivent impérativement joindre une attestation d'assurance à leur dossier. Bien que les voyageurs exemptés de visa — comme les citoyens du Royaume-Uni, des États-Unis ou du Canada — ne soient pas tenus de présenter ce document à la frontière, il est vivement recommandé de souscrire une couverture, les frais de santé en Europe étant particulièrement élevés pour les non-résidents.
+Les ressortissants des pays soumis au visa Schengen de court séjour (type C) doivent en principe joindre une attestation d’assurance à leur dossier, sous réserve des exemptions applicables. Bien que les voyageurs exemptés de visa — comme les citoyens du Royaume-Uni, des États-Unis ou du Canada — ne soient pas tenus de présenter ce document à la frontière, il est vivement recommandé de souscrire une couverture, les frais de santé en Europe étant particulièrement élevés pour les non-résidents.
 
 L'espace Schengen comprend aujourd'hui 29 pays, incluant la majorité des États membres de l'UE ainsi que l'Islande, le Liechtenstein, la Norvège et la Suisse. Notez que l'Irlande et Chypre ne font pas partie de l'espace Schengen ; si votre itinéraire les inclut, assurez-vous que votre contrat couvre ces destinations spécifiques.
 
@@ -76,23 +76,23 @@ Conformément au règlement (CE) n° 810/2009, votre contrat doit remplir les cr
 
 - Un plafond de garantie d'au moins 30 000 € pour les frais médicaux.
 - Une validité territoriale couvrant l'intégralité de l'espace Schengen, et non uniquement le pays d'entrée.
-- Une couverture couvrant la totalité de la durée de votre séjour, du jour de l'entrée jusqu'à celui de la sortie.
+- Une couverture de la totalité du séjour prévu ; pour un visa à entrées multiples, preuve d’assurance pour le premier séjour et déclaration pour les suivants.
 - La prise en charge des soins d'urgence, de l'hospitalisation et du rapatriement sanitaire, incluant le rapatriement en cas de décès.
 
-Le consulat vérifiera systématiquement que l'attestation est nominative, mentionne le numéro de contrat et correspond aux dates exactes de votre voyage.
+Vérifiez que l’attestation identifie les assurés, le contrat, le territoire, les dates et les garanties demandées par le consulat.
 
 ## Procédure pour obtenir votre attestation
 
 1. Accédez à notre outil pour [comparer les assurances visa Schengen](/fr/comparer?purpose=schengen).
 2. Précisez le pays de résidence du voyageur, les pays Schengen visités et les dates précises de votre séjour.
 3. Analysez les offres : chaque contrat affiche clairement le plafond médical et les conditions de rapatriement.
-4. Souscrivez via HelloSafe et téléchargez immédiatement votre attestation officielle à joindre à votre demande de visa.
+4. Souscrivez via l’intermédiaire HelloSafe ou le partenaire autorisé applicable, puis obtenez l’attestation auprès du distributeur ou de l’assureur. Voyelis est un site de marketing et de comparaison.
 
 ## Les erreurs à éviter lors de votre demande
 
 - Limiter la couverture au seul pays du consulat : l'attestation doit couvrir l'ensemble des 29 pays de la zone.
 - Présenter des dates incohérentes : les dates de l'assurance doivent correspondre strictement à celles de votre réservation de vol.
-- Se reposer sur une carte bancaire : les assurances de cartes bancaires fournissent rarement une attestation nominative répondant aux exigences spécifiques de 30 000 €.
+- Se reposer sur une carte bancaire : vérifiez que l’attestation nominative de la carte remplit toutes les exigences, dont le seuil de 30 000 €.
 - Oublier d'inclure tous les membres de la famille sur le document officiel.
 
 ## Au-delà du minimum légal

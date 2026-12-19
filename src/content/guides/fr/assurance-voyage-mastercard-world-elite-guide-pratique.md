@@ -1,11 +1,11 @@
 ---
 lang: fr
 translationKey: card-mastercard-world-elite
-title: "Assurance voyage Mastercard World Elite : décryptage des garanties"
-description: "Comprenez les limites et garanties réelles de votre carte Mastercard World Elite pour vos voyages : plafonds, bénéficiaires et nécessité d'une assurance complémentaire."
+title: "Mastercard World Elite : assurance voyage, croisières et proches"
+description: "Avant une croisière ou un long séjour, examinez les notices de votre World Elite émise en France : assistance, bénéficiaires, exclusions et plafonds."
 category: essentials
 pubDate: 2026-12-17
-readingTime: 2
+readingTime: 3
 order: 48
 related: ["credit-card", "two-policies", "medical-cover"]
 sources:
@@ -16,11 +16,11 @@ faqs:
     a: "Non. Consultez la notice en vigueur de votre émetteur et la version de votre carte."
   - q: "Dois-je payer le voyage avec ma carte ?"
     a: "Cela dépend de la garantie. Vérifiez séparément assurance et assistance, ainsi que les paiements partiels ou en points."
-seoTitle: "Mastercard World Elite : décrypter vos garanties voyage"
+seoTitle: "World Elite Mastercard : vérifiez votre assurance voyage"
 updatedDate: 2026-12-19
 ---
 
-La question n’est pas seulement de savoir si la Mastercard World Elite inclut une assurance voyage, mais de vérifier les garanties réellement attachées à votre carte et à vos réservations. Les contrats peuvent évoluer, y compris au sein d’une même gamme bancaire.
+Vous partez en croisière avec une Mastercard World Elite émise en France ? Vérifiez d’abord comment votre banque définit le voyage et les bénéficiaires, puis quelle assistance médicale s’applique à bord et à terre. Le statut premium ne garantit pas la couverture de chaque situation.
 
 ## Les documents à consulter
 
@@ -44,6 +44,6 @@ Un plafond d'annulation élevé n’implique pas que la famille élargie ou tout
 
 ## Faut-il souscrire une assurance complémentaire ?
 
-Comparez les garanties manquantes avec les contrats disponibles via HelloSafe. Gardez à l'esprit que deux contrats ne permettent pas d’être indemnisé deux fois pour la même dépense. Prenez en compte les règles de coordination et les franchises, plutôt que de cumuler automatiquement les polices. Pour les voyageurs seniors, vérifiez systématiquement si les affections préexistantes sont prises en charge, ce qui est rarement le cas avec les cartes bancaires standards. Lisez aussi [notre guide des cartes bancaires](key:credit-card) et [les contrats pour seniors](product:senior). Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.
+Comparez les garanties manquantes avec les contrats disponibles via HelloSafe. Gardez à l'esprit que pour les garanties indemnitaires, le cumul des remboursements ne doit pas dépasser le préjudice indemnisable. Prenez en compte les règles de coordination et les franchises, plutôt que de cumuler automatiquement les polices. Si vous voyagez avec des antécédents médicaux, vérifiez les définitions, exclusions et conditions de stabilité auprès de l’assureur de votre carte ; son niveau de gamme ne suffit pas. Lisez aussi [notre guide des cartes bancaires](key:credit-card) et [les contrats pour seniors](product:senior). Voyelis est un site de marketing et de comparaison. HelloSafe distribue les contrats proposés ; l’assureur de votre banque reste compétent pour les garanties de la carte.
 
-Pour vos déplacements en Europe, n'oubliez pas de vous munir de votre [Carte européenne d’assurance maladie](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441), qui complète utilement vos garanties de carte bancaire.
+Si vous êtes éligible lors d’un séjour en Europe, pensez à demander votre [Carte européenne d’assurance maladie](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441), qui complète utilement vos garanties de carte bancaire.

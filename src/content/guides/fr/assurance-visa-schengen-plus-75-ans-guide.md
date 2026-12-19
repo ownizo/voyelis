@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: schengen-over-75
-title: "Assurance visa Schengen après 75 ans : obtenir votre attestation"
-seoTitle: "Assurance visa Schengen après 75 ans : solutions"
-description: "Vous avez plus de 75 ans et préparez un voyage en Europe ? Découvrez comment obtenir une attestation d'assurance conforme aux exigences consulaires (30 000 €)."
+title: "Visa Schengen après 75 ans : vérifier l’éligibilité et l’attestation"
+seoTitle: "Visa Schengen après 75 ans : assurance et limites d’âge"
+description: "Après 75 ans, comparez selon votre résidence et votre âge exact. Vérifiez la disponibilité, les antécédents et l’attestation de 30 000 € requise."
 category: visas
 pubDate: 2026-12-07
 readingTime: 3
@@ -17,11 +17,11 @@ sources:
     url: https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32009R0810
 faqs:
   - q: "Y a-t-il une limite d’âge pour l’assurance visa Schengen ?"
-    a: "Le Code des visas n’en fixe pas : l’assurance est exigée quel que soit l’âge. Ce sont les assureurs qui fixent des limites. Dans notre comparateur, les assurances visa Schengen acceptent les voyageurs jusqu’à 75 ans."
+    a: "Le Code des visas ne fixe pas de limite d’âge à l’obligation d’assurance. Les limites des contrats varient. Une recherche pour un résident d’Inde de 78 ans allant en France n’a retourné aucune offre tarifée le 19 décembre 2026 ; comparez selon votre propre profil."
   - q: "Une assurance voyage classique suffit-elle pour le visa ?"
     a: "Seulement si elle remplit les conditions du consulat : au moins 30 000 € de frais médicaux et de rapatriement, validité dans tout l’espace Schengen et sur toute la durée du séjour, avec une attestation nominative. Vérifiez auprès de l’assureur qu’il délivre cette attestation."
   - q: "Les maladies préexistantes sont-elles couvertes après 75 ans ?"
-    a: "Rarement dans les assurances visa. Dans notre comparateur, la seule assurance visa Schengen qui indique couvrir les maladies préexistantes, Schengen Start d’AIG, accepte les voyageurs jusqu’à 69 ans."
+    a: "La couverture dépend de la police : lors d’une recherche pour un résident d’Inde de 40 ans, Schengen Start affichait une mention de couverture des maladies préexistantes et une limite d’âge de 69 ans ; vérifiez la portée exacte et votre éligibilité."
 updatedDate: 2026-12-19
 ---
 
@@ -42,25 +42,25 @@ Ces conditions sont détaillées dans notre guide sur l'[assurance voyage visa S
 
 ## Disponibilité des contrats selon l'âge
 
-La sélection d'assurances dans notre comparateur varie selon votre âge au moment du départ :
+Les offres varient selon la résidence, l’âge exact et les dates. À titre d’exemple, une recherche le 19 décembre 2026 pour un résident d’Inde âgé de 78 ans voyageant en France du 1er au 14 mars 2027 n’a retourné aucune offre tarifée. Le tableau suivant est un repère de limites observées, pas une liste de contrats garantie :
 
 | Âge au départ | Assurances visa Schengen (avec attestation) |
 | --- | --- |
-| Jusqu’à 69 ans | Go Schengen et Go Schengen + (Mutuaide), Silver et Gold Plan (Vyv), Schengen Start (AIG) |
-| 70 à 75 ans | Go Schengen et Go Schengen + (Mutuaide), Silver et Gold Plan (Vyv) |
-| Plus de 75 ans | Aucune actuellement |
+| Jusqu’à 69 ans | Exemples historiques : Go Schengen (Mutuaide), Silver/Gold (Vyv), Schengen Start (AIG) ; vérifier les offres du jour |
+| 70 à 75 ans | Certaines offres ont une limite de 74 ou 75 ans selon le contrat et le profil |
+| Plus de 75 ans | Aucune offre tarifée dans l’exemple ci-dessus ; interroger d’autres assureurs si nécessaire |
 
-Pour les voyageurs de plus de 75 ans résidant hors de l'UE, des contrats de voyage classiques (comme World Travel de Mutuaide, accessible jusqu'à 84 ans) peuvent être proposés. Toutefois, ces contrats ne garantissent pas toujours la délivrance d'une attestation spécifique aux normes Schengen.
+Pour les voyageurs de plus de 75 ans résidant hors de l'UE, certains contrats de voyage classiques peuvent être proposés, sous réserve de leurs limites d’âge et conditions. Toutefois, ces contrats ne garantissent pas toujours la délivrance d'une attestation spécifique aux normes Schengen.
 
 ## Stratégies pour les voyageurs de plus de 75 ans
 
 Si vous dépassez la limite d'âge des contrats spécialisés, suivez ces étapes :
 
-1. Consultez le site officiel du consulat ou du centre de visas : certains pays publient une liste d'assureurs agréés dont les attestations sont systématiquement acceptées.
+1. Consultez le site officiel du consulat ou du centre de visas : certains pays publient une liste d'assureurs agréés dont il convient de vérifier l’attestation et les critères exacts.
 2. Interrogez l'assureur d'un contrat voyage classique : demandez s'ils peuvent fournir une attestation nominative mentionnant le plafond de 30 000 €, la validité sur tout l'espace Schengen et vos dates de séjour.
-3. Vérifiez les exclusions médicales : après 75 ans, les maladies préexistantes sont souvent exclues. Consultez notre guide sur les [maladies préexistantes](key:pre-existing).
+3. Vérifiez les exclusions médicales : la couverture des maladies préexistantes dépend du contrat ; vérifiez les définitions et conditions de stabilité. Consultez notre guide sur les [maladies préexistantes](key:pre-existing).
 4. En cas de refus, conservez la lettre officielle : elle est indispensable pour vos démarches, comme détaillé dans notre guide [visa Schengen refusé](key:schengen-refused).
 
 ## Comment comparer sur Voyelis
 
-Indiquez l'âge exact de chaque voyageur dans notre comparateur pour filtrer les offres disponibles. Voyelis est un comparateur indépendant ; les contrats sont commercialisés par HelloSafe. Pour choisir le bon niveau de garantie, consultez notre article [30 000 € ou 50 000 € ?](key:schengen-30k-50k).
+Indiquez l'âge exact de chaque voyageur dans notre comparateur pour filtrer les offres disponibles. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties. Pour choisir le bon niveau de garantie, consultez notre article [30 000 € ou 50 000 € ?](key:schengen-30k-50k).
