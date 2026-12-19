@@ -1,5 +1,8 @@
 name: Gemini editorial and SEO drafts
 on:
+  push:
+    branches: [main]
+    paths: ['docs/seo/gemini-run.json']
   workflow_dispatch:
     inputs:
       locale:
@@ -51,7 +54,12 @@ jobs:
           GEMINI_MODEL: gemini-3.1-flash-lite
           LOCALE: ${{ inputs.locale }}
           LIMIT: ${{ inputs.limit }}
-        run: node scripts/gemini-refresh.mjs --locale "$LOCALE" --limit "$LIMIT"
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            LOCALE=$(node -p "require('./docs/seo/gemini-run.json').locale")
+            LIMIT=$(node -p "require('./docs/seo/gemini-run.json').limit")
+          fi
+          node scripts/gemini-refresh.mjs --locale "$LOCALE" --limit "$LIMIT"
       - name: Validate repository and built URLs
         run: |
           npm test
