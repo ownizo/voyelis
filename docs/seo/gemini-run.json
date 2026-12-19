@@ -1,5 +1,6 @@
 {
   "locale": "both",
-  "limit": 12,
-  "request": "Initial Gemini pilot after owner configured API key"
+  "limit": 40,
+  "batches": 6,
+  "request": "Reformulate remaining EN/FR guides and products in checkpointed batches after pilot review"
 }
