@@ -542,5 +542,557 @@
       }
     ],
     "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-annulation-seule-ou-multirisque",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance annulation seule ou multirisque : comment choisir ?",
+        "value": "Annulation seule ou assurance multirisque : quelle protection manque à votre voyage ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance annulation seule ou multirisque : le comparatif",
+        "value": "Annulation seule ou multirisque : comparer les garanties"
+      },
+      {
+        "field": "description",
+        "expected": "Vous hésitez entre une assurance annulation seule ou une multirisque ? Découvrez les différences essentielles pour protéger votre budget et votre santé en voyage.",
+        "value": "Comparez une annulation seule et une multirisque : frais non remboursables, soins, assistance, rapatriement et conditions à vérifier avant de souscrire."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Si l'assurance annulation protège les sommes déjà versées en cas d'empêchement avant le départ, la multirisque étend cette protection à l'ensemble de votre séjour.",
+        "value": "L’assurance annulation peut rembourser des frais non récupérables lorsque le motif est prévu au contrat. Une formule multirisque peut ajouter des garanties pendant le séjour, selon ses propres conditions."
+      },
+      {
+        "expected": "| Remboursement avant départ | Oui | Souvent |",
+        "value": "| Remboursement avant départ | Selon les motifs couverts | Si l’annulation est incluse |"
+      },
+      {
+        "expected": "| Frais médicaux à l’étranger | Non | Oui |",
+        "value": "| Frais médicaux à l’étranger | Non | Vérifier le plafond et les exclusions |"
+      },
+      {
+        "expected": "| Rapatriement et assistance | Non | Oui |",
+        "value": "| Rapatriement et assistance | Non | Vérifier les garanties et leur mise en œuvre |"
+      },
+      {
+        "expected": "La multirisque devient nécessaire dès lors que :",
+        "value": "Examinez tout particulièrement une formule incluant des garanties pendant le séjour si :"
+      },
+      {
+        "expected": "Vous êtes [senior](product:senior) ou souffrez d'une pathologie préexistante, nécessitant une assistance médicale dédiée et un rapatriement sanitaire rapide.",
+        "value": "Vous êtes [senior](product:senior) ou avez une pathologie préexistante : vérifiez les limites d’âge, les déclarations, les exclusions et les conditions d’assistance et de rapatriement."
+      },
+      {
+        "expected": "En résumé, l'annulation protège votre budget avant le départ, tandis que l'assurance voyage multirisque assure votre sécurité sur place. Pour la plupart des destinations internationales, combiner ces deux niveaux de protection est la stratégie la plus prudente.",
+        "value": "En résumé, l’annulation et les garanties pendant le voyage répondent à des risques différents. Pour un séjour à l’étranger, vérifiez que vos contrats couvrent les besoins identifiés, sans supposer que toutes les situations seront indemnisées."
+      }
+    ]
+  },
+  {
+    "from": "/guides/cancel-trip-fear-of-travelling",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Can You Cancel a Trip Due to Fear of Travelling?",
+        "value": "Cancelling a trip when you feel unsafe: what insurance and package rights may cover"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cancelling a Trip Due to Fear: Is It Covered?",
+        "value": "Fear of Travel: Cancellation Cover and Package Rights"
+      },
+      {
+        "field": "description",
+        "expected": "Standard travel insurance rarely covers fear of travel. Learn when official advice, medical certification, or specific policy types might offer protection for your trip.",
+        "value": "Check when fear alone is excluded, how official travel advice or medical evidence may affect a claim, and the separate rights for eligible package holidays."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Standard cancellation cover is designed to protect you against specific, unforeseen, and verifiable occurrences, such as sudden illness, an accident, the death of a close relative, or significant damage to your home.",
+        "value": "Standard cancellation cover may respond to specified unforeseen events, such as illness, accidents, bereavement or damage to your home, depending on the listed reasons and exclusions."
+      },
+      {
+        "expected": "| Package holiday and extraordinary circumstances | Right to cancel without fee under EU package rules |",
+        "value": "| Eligible package holiday and unavoidable, extraordinary circumstances | Fee-free cancellation may apply if the qualifying impact on the package or transport is met under EU rules |"
+      },
+      {
+        "expected": "Always ensure you have declared all relevant health history when purchasing your policy.",
+        "value": "Answer the insurer’s medical questions accurately and check whether the condition is covered or excluded before buying."
+      }
+    ]
+  },
+  {
+    "from": "/guides/cancellation-only-vs-full-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Cancellation-only vs Full Travel Insurance: Which Do You Need?",
+        "value": "Cancellation-only or comprehensive travel insurance: matching cover to the risks of your trip"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cancellation-only vs Full Travel Insurance Guide",
+        "value": "Cancellation-Only vs Full Travel Insurance: Cover Compared"
+      },
+      {
+        "field": "description",
+        "expected": "Understand the differences between cancellation-only and full travel insurance. Learn when to choose each to ensure your trip is protected before and during your travels.",
+        "value": "Compare cancellation, medical expenses, repatriation and assistance. Find out when existing cover may leave gaps and what to check before you buy."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While cancellation-only policies focus on your pre-departure investment, full travel insurance provides a comprehensive safety net for the duration of your trip.",
+        "value": "Cancellation-only policies may protect eligible non-refundable costs. Comprehensive travel insurance can add cover during the trip, but the benefits, limits and exclusions vary."
+      },
+      {
+        "expected": "| Refund if you cannot leave | Yes | Often (if cancellation is included) |",
+        "value": "| Refund if you cannot leave | For eligible cancellation reasons | If cancellation is included, subject to terms |"
+      },
+      {
+        "expected": "| Medical expenses abroad | No | Yes |",
+        "value": "| Medical expenses abroad | No | Check emergency medical limits and exclusions |"
+      },
+      {
+        "expected": "| Repatriation and assistance | No | Yes |",
+        "value": "| Repatriation and assistance | No | Check eligible transport and assistance terms |"
+      },
+      {
+        "expected": "It covers medical emergencies, repatriation, and assistance services that cancellation-only policies explicitly omit.",
+        "value": "A suitable comprehensive policy may include medical emergencies, repatriation and assistance that cancellation-only policies omit."
+      },
+      {
+        "expected": "You are travelling within Europe but do not hold a valid GHIC or EHIC.",
+        "value": "You are travelling within Europe, even with a GHIC or EHIC. Those cards are not a substitute for travel insurance: see the [UK government’s travel insurance guidance](https://www.gov.uk/guidance/foreign-travel-insurance)."
+      }
+    ]
+  },
+  {
+    "from": "/guides/cheapest-vs-best-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Cheapest vs Best Travel Insurance: Where Savings Come From",
+        "value": "Cheap travel insurance or better value? Compare what your premium actually buys"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cheapest vs Best Travel Insurance: Value Guide",
+        "value": "Cheap Travel Insurance: Compare Limits, Excess and Value"
+      },
+      {
+        "field": "description",
+        "expected": "Understand how cheap travel insurance differs from comprehensive cover and learn how to identify the best value for your specific trip needs.",
+        "value": "Compare medical limits, excesses, cancellation, exclusions and assistance before choosing a cheaper policy. Match cover to your destination and situation."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Choosing a lower-cost policy might be appropriate if you are taking a short city break within Europe, provided you hold a valid GHIC or EHIC card, have no significant prepaid costs, and are not planning high-risk activities.",
+        "value": "A lower-cost policy may suit a short European city break with limited prepaid costs and no planned high-risk activities, if it meets your medical and repatriation needs. A GHIC or EHIC can help with eligible public healthcare but does not replace suitable insurance."
+      },
+      {
+        "expected": "Adjust your excess or remove unnecessary add-ons, such as specific sports cover, rather than reducing your medical limit.",
+        "value": "Choose an excess you could afford to pay and remove only optional benefits for risks you do not face; for example, do not remove sports cover if you plan to take part in an activity that requires it."
+      },
+      {
+        "expected": "The most effective travel insurance is the least expensive policy that provides sufficient coverage for your actual needs.",
+        "value": "Value means paying a reasonable premium for a policy whose limits, exclusions and assistance arrangements match the risks you need to cover."
+      }
+    ]
+  },
+  {
+    "from": "/guides/credit-card-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Is Credit Card Travel Insurance Enough for Your Trip?",
+        "value": "Relying on credit card travel insurance? Check the benefits, activation and limits"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Credit Card Travel Insurance: Is It Enough? | Voyelis",
+        "value": "Credit Card Travel Insurance: Activation, Cover and Gaps"
+      },
+      {
+        "field": "description",
+        "expected": "Discover if your credit card travel insurance provides sufficient cover or if you need a dedicated policy for your next journey.",
+        "value": "Check your card’s medical limits, trip duration, payment rules, cancellation and visa certificates. Compare the gaps with a dedicated travel policy."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Most policies only activate if you have paid for your travel arrangements—such as flights or the entire holiday package—using the card.",
+        "value": "Many card benefits require some or all of the relevant travel costs to have been paid with the card. Other benefits may activate differently; read the notice for the specific guarantee."
+      },
+      {
+        "expected": "| Medical limit | Set by card level; check the notice | Chosen by you; limits from €30,000 to €1,000,000 |",
+        "value": "| Medical limit | Set by card level; check the notice | Examples previously listed by Voyelis ranged from €30,000 to €1,000,000; check the current available limits and terms |"
+      },
+      {
+        "expected": "| Payment condition | Trip usually paid with the card | None |",
+        "value": "| Payment condition | Check which part of the trip must be paid by card | Check policy start date, payment and activation terms |"
+      },
+      {
+        "expected": "| Cancellation | Per-trip or per-year limit | Up to the trip cost (up to €12,000 on some policies) |",
+        "value": "| Cancellation | Per-trip or per-year limit | Eligible non-refundable trip costs, subject to policy limit and covered reasons (up to €12,000 in some previously listed examples) |"
+      },
+      {
+        "expected": "| Pre-existing conditions, older travellers | Often excluded | Some policies accept travellers up to 98–99 |",
+        "value": "| Pre-existing conditions, older travellers | Check exclusions and eligibility | Previous comparison examples listed ages up to 98–99; acceptance and medical conditions remain subject to the actual policy |"
+      },
+      {
+        "expected": "| Visa certificate | Rarely issued | Schengen policies issue a named certificate |",
+        "value": "| Visa certificate | Ask the card insurer for the required document | Confirm the policy supplies a named certificate meeting the visa requirements |"
+      }
+    ]
+  },
+  {
+    "from": "/guides/cruise-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Cruise Travel Insurance: Medical Care, Evacuations and Itinerary Changes",
+        "value": "Cruise travel insurance: check onboard medical bills, evacuation and missed departures"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cruise Travel Insurance: Essential Cover Guide",
+        "value": "Cruise Travel Insurance: Medical Care and Missed Departure"
+      },
+      {
+        "field": "description",
+        "expected": "Learn why standard policies often fall short for cruises. Discover the importance of onboard medical cover, evacuation, and protection for missed ports and departures.",
+        "value": "Check whether your policy covers cruises, onboard care, evacuation, missed embarkation and itinerary changes. Compare the limits and exclusions before sailing."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Choosing a policy specifically designed for cruise travel is essential to ensure you are protected against the specific financial liabilities of life on board.",
+        "value": "Check whether the operator requires particular cover and whether the policy expressly covers your cruise, including emergency medical treatment and evacuation."
+      },
+      {
+        "expected": "All consultations, treatments, and medications are billed directly to your cabin account at private rates.",
+        "value": "Consultations, treatments and medicines may be billed at private rates; check the ship’s billing procedure and your insurance terms."
+      },
+      {
+        "expected": "a comprehensive cruise-specific policy can provide cover for these specific inconveniences.",
+        "value": "a comprehensive cruise-specific policy may include particular benefits for these disruptions, if expressly listed."
+      },
+      {
+        "expected": "This ensures that the quotes you receive account for the specific requirements of life at sea, including high medical limits and the necessary evacuation cover.",
+        "value": "The cruise trip type helps identify relevant offers; verify each policy’s medical limits, sea evacuation, cruise eligibility and exclusions before buying."
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-american-express-platinum",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage American Express Platinum : guide complet",
+        "value": "Carte American Express Platinum : les garanties voyage à vérifier avant de partir"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Amex Platinum : garanties et limites",
+        "value": "Assurance voyage Amex Platinum : conditions et garanties"
+      },
+      {
+        "field": "description",
+        "expected": "Découvrez les garanties voyage de votre carte American Express Platinum : couverture, bénéficiaires, limites et utilité d'une assurance complémentaire.",
+        "value": "Vérifiez les garanties de la carte Platinum émise en France, la durée de séjour, les bénéficiaires, les conditions de paiement et les exclusions."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La page officielle Platinum réunit des garanties d'annulation, d'interruption, d'incidents et d'assistance.",
+        "value": "La [page officielle des assurances voyage Platinum en France](https://www.americanexpress.com/fr/benefices/the-platinum-card/platinum-insurance.html) présente des garanties d’annulation, d’interruption et d’incidents. Consultez séparément les conditions d’assistance applicables à votre carte."
+      },
+      {
+        "expected": "assurez-vous de connaître la procédure d'appel obligatoire avant d'engager des soins médicaux importants.",
+        "value": "vérifiez les démarches d’accord préalable pour les soins non urgents. En urgence vitale, appelez d’abord les secours locaux."
+      }
+    ]
+  },
+  {
+    "from": "/guides/medical-evacuation-repatriation",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Medical Evacuation and Repatriation Explained",
+        "value": "Medical Evacuation vs Repatriation: Travel Cover Explained"
+      },
+      {
+        "field": "description",
+        "expected": "Learn how medical evacuation and repatriation work, the difference between them, and why the distinction between 'medically necessary' and 'medically reasonable' matters for your coverage.",
+        "value": "Compare medical evacuation and repatriation, the policy triggers, who approves transport, and the limits and exclusions to check before travelling."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Understanding how these services function can be the difference between a smooth recovery and an overwhelming financial burden.",
+        "value": "Understanding the circumstances in which these services are covered helps you compare the costs, authorisation requirements and exclusions."
+      },
+      {
+        "expected": "Choosing a policy that covers repatriation when it is 'medically reasonable' is generally recommended by consumer organisations.",
+        "value": "Germany’s [consumer advice organisation Verbraucherzentrale](https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-darum-ist-sie-wichtig-13885) recommends checking for the broader 'medically reasonable' wording where available."
+      },
+      {
+        "expected": "Comprehensive travel insurance policies usually include several support services alongside the primary transport:",
+        "value": "Depending on the terms of a comprehensive policy, additional assistance benefits may include:"
+      },
+      {
+        "expected": "Always contact the assistance company first. They must organise and approve the transport; self-arranged flights are rarely reimbursed.",
+        "value": "In a medical emergency, call local emergency services first. Contact the assistance company as soon as possible; eligible evacuation or repatriation generally requires its medical assessment and approval. Self-arranged flights may not be reimbursed."
+      },
+      {
+        "expected": "Always prioritise policies that offer coverage at 'actual cost' for both evacuation and repatriation. Where possible, select a policy that includes the 'medically reasonable' wording to ensure you have the best possible support should an emergency occur while you are abroad.",
+        "value": "Check whether the policy covers eligible evacuation and repatriation at actual cost or has monetary limits. Where available, compare the definition of 'medically reasonable' with 'medically necessary' and the exclusions and approval requirements."
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-obligatoire",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "L'assurance voyage est-elle obligatoire ? Ce qu'il faut savoir",
+        "value": "Assurance voyage obligatoire : visas, pays concernés et exceptions à vérifier"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage obligatoire : les cas où elle est exigée",
+        "value": "Assurance voyage obligatoire : pays, visas et exceptions"
+      },
+      {
+        "field": "description",
+        "expected": "La plupart des pays n'exigent pas d'assurance, mais certains visas et destinations l'imposent. Découvrez où elle est obligatoire et ce que doit contenir votre attestation.",
+        "value": "Identifiez les situations où une assurance est exigée, les justificatifs et les dispositifs locaux. Vérifiez les règles officielles selon votre visa et votre nationalité."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "## Où un justificatif est systématiquement demandé",
+        "value": "## Situations où une attestation peut être exigée"
+      },
+      {
+        "expected": "## Pays exigeant une assurance pour tous les visiteurs",
+        "value": "## Pays imposant une assurance aux voyageurs concernés"
+      },
+      {
+        "expected": "Certaines destinations imposent une assurance à tous les voyageurs, indépendamment de leur nationalité ou du type de visa. Pour le Kenya et la Tanzanie, il est important de noter que les autorités exigent la souscription à un contrat public local spécifique, ce qui signifie que votre assurance voyage personnelle ne peut pas s'y substituer.",
+        "value": "Certaines destinations imposent une assurance pour entrer sur leur territoire. Les catégories exemptées varient selon le statut de chaque voyageur. Au Kenya et en Tanzanie, les visiteurs concernés doivent obtenir la couverture du dispositif officiel local ; une assurance voyage étrangère ne remplace pas l’exigence d’entrée. Vérifiez les [exemptions kényanes](https://mfa.go.ke/news/public-notice-mandatory-travel-health-insurance-for-visitors-to-kenya) et l’[avis officiel tanzanien](https://www.it.tzembassy.go.tz/resources/view/implementation-of-inbound-travel-insurance-for-foreign-visitors-entering-mainland-tanzania)."
+      },
+      {
+        "expected": "| Kenya | 5 octobre 2026 | Assurance santé publique kényane, souscrite avec l'eTA ou sur le portail eCitizen (jusqu'à 44 USD, 90 jours) — voir [Kenya et Tanzanie](key:kenya-tanzania) |",
+        "value": "| Kenya | 5 octobre 2026 | Assurance santé du dispositif officiel, via eTA ou eCitizen (jusqu’à 44 USD, 90 jours), sauf exemptions — voir [Kenya et Tanzanie](key:kenya-tanzania) |"
+      },
+      {
+        "expected": "| Bélarus | En vigueur | Assurance médicale d'au moins 10 000 € valable au Bélarus, présentée à la frontière ou souscrite au poste-frontière |",
+        "value": "| Bélarus | En vigueur | Assurance médicale d’au moins 10 000 € valable au Bélarus ; vérifiez les modalités d’entrée et les conseils officiels aux voyageurs avant de réserver |"
+      },
+      {
+        "expected": "Pour des pays comme les États-Unis, le Japon, l'Australie, la Thaïlande (pour les touristes) ou la majorité des pays d'Asie du Sud-Est et d'Amérique latine, aucune preuve d'assurance n'est requise pour entrer sur le territoire en novembre 2026.",
+        "value": "Pour de nombreux courts séjours touristiques aux États-Unis, au Japon, en Australie, en Thaïlande ou dans d’autres pays d’Asie du Sud-Est et d’Amérique latine, une assurance n’était pas systématiquement demandée à l’entrée en novembre 2026. Vérifiez néanmoins le type de visa et les règles officielles concernant votre itinéraire."
+      },
+      {
+        "expected": "Quant à ETIAS, l'autorisation de voyage pour les visiteurs exemptés de visa, sa mise en service est prévue au deuxième trimestre 2027, selon la Commission européenne au 1er décembre 2026. Ce dispositif ne constitue pas une assurance voyage.",
+        "value": "Pour ETIAS, la Commission européenne prévoyait au 1er décembre 2026 une mise en service au deuxième trimestre 2027. Il s’agit d’un calendrier prévisionnel, sans date de démarrage confirmée ; les demandes ne sont pas encore ouvertes. Consultez le [portail officiel ETIAS](https://travel-europe.europa.eu/etias/faq). Cette autorisation de voyage ne constitue pas une assurance."
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-carte-bancaire-apres-70-ans",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage carte bancaire après 70 ans : guide",
+        "value": "Carte bancaire après 70 ans : vérifier l’assurance voyage"
+      },
+      {
+        "field": "description",
+        "expected": "Voyager après 70 ans nécessite de vérifier les limites d'âge de votre carte bancaire. Découvrez comment valider vos garanties pour partir sereinement.",
+        "value": "Après 70 ans, vérifiez l’âge admissible pour chaque bénéficiaire, les conditions d’activation, les antécédents et les exclusions avant de partir."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Exigez systématiquement une confirmation écrite accompagnée de la notice d'information détaillée.",
+        "value": "Demandez une confirmation écrite des conditions et la notice d’information en vigueur ; cette confirmation ne remplace pas les exclusions du contrat."
+      },
+      {
+        "expected": "Pour garantir la bonne gestion d'un éventuel sinistre, assurez-vous de détenir les documents suivants :",
+        "value": "Pour faciliter les démarches en cas de sinistre, conservez les documents suivants :"
+      },
+      {
+        "expected": "- La confirmation écrite de prise en charge.",
+        "value": "- La confirmation écrite des conditions d’admission ou d’activation, si disponible."
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-residents-canada-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour les Canadiens : destinations et calendrier 2027",
+        "value": "Voyages des résidents du Canada : calendrier 2027 et assurance à vérifier"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Canada 2027 : destinations et conseils",
+        "value": "Assurance voyage Canada : calendrier des départs 2027"
+      },
+      {
+        "field": "description",
+        "expected": "Découvrez les destinations préférées des Canadiens en 2027 et comment bien choisir votre assurance voyage pour la relâche, les longs week-ends et les séjours d'hiver.",
+        "value": "Préparez vos départs en 2027 selon les vacances scolaires et les longs week-ends. Comparez les garanties selon votre destination et votre régime provincial."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le Mexique demeure la destination favorite à chaque trimestre, suivi par la France, le Royaume-Uni, la République dominicaine et l'Italie. L'Espagne, le Portugal, Cuba, le Japon et la Chine complètent cette liste des lieux les plus visités.",
+        "value": "Selon [Statistique Canada](https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026029-eng.htm), les destinations outre-mer les plus visitées en 2025 étaient, dans l’ordre, le Mexique, la République dominicaine, la France, le Royaume-Uni et l’Italie. L’Espagne, le Portugal, Cuba, le Japon et la Chine sont d’autres destinations à envisager ; ces données historiques ne constituent pas une prévision pour 2027."
+      },
+      {
+        "expected": "Europe (France, Italie, Espagne, Portugal) : Une couverture médicale robuste est indispensable pour répondre aux exigences locales.",
+        "value": "Europe (France, Italie, Espagne, Portugal) : Vérifiez les frais médicaux et le rapatriement, ainsi que l’assurance exigée le cas échéant par votre visa."
+      },
+      {
+        "expected": "En Ontario, la plupart des conseils scolaires ont fixé cette période du 15 au 19 mars 2027.",
+        "value": "En Ontario, le [calendrier scolaire provincial](https://www.ontario.ca/page/school-year-calendars) prévoit cette période du 15 au 19 mars 2027. Confirmez auprès de votre établissement."
+      },
+      {
+        "expected": "Votre régime provincial ne couvre qu'une fraction des coûts et exclut systématiquement le rapatriement. Assurez-vous que vos plafonds sont suffisants ;",
+        "value": "Votre régime provincial ou territorial peut ne rembourser qu’une faible partie des frais de soins ou d’évacuation, voire rien, selon les règles applicables. Consultez les [conseils officiels du Canada sur les assurances voyage](https://travel.gc.ca/travelling/documents/travel-insurance) et vérifiez vos plafonds ;"
+      },
+      {
+        "expected": "Pour la relâche ou tout autre voyage, assurez le montant total dès la réservation ;",
+        "value": "Pour la relâche ou tout autre voyage, vérifiez le montant non remboursable, les motifs couverts et les délais de souscription dès la réservation ;"
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/destinations-voyager-apres-70-ans",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Voyager après 70 ans : conseils et choix de destinations",
+        "value": "Voyager après 70 ans : destination, rythme et assurance"
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La sécurité est primordiale. Consultez [le guide d’assurance correspondant](key:over-80) et [les contrats pour seniors](product:senior) pour comparer les offres. Exigez des garanties parfaitement adaptées à vos dates de séjour, à votre pays de résidence et à votre âge.",
+        "value": "Avant de réserver, consultez [le guide d’assurance correspondant](key:over-80) et [les contrats pour seniors](product:senior). Comparez l’admissibilité selon vos dates, votre pays de résidence et votre âge, puis vérifiez les exclusions et les limites."
+      }
+    ]
+  },
+  {
+    "from": "/guides/accident-hospitalised-abroad",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Emergency Hospital Care Abroad: A Step-by-Step Guide",
+        "value": "Hospitalised abroad? Emergency help, insurer assistance and claims"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Accident or Hospitalised Abroad: What to Do",
+        "value": "Accident or Hospital Admission Abroad: Steps and Claims"
+      },
+      {
+        "field": "description",
+        "expected": "Learn the essential steps to take if you are hospitalised abroad, including contacting your insurer, managing medical payments, and organising your return home.",
+        "value": "Find out what to do after a medical emergency abroad, how to contact assistance, request payment authorisation and keep documents for your claim."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "For Europe and many other regions, 112 is the universal emergency number.",
+        "value": "The [EU emergency number](https://digital-strategy.ec.europa.eu/en/policies/112) is 112 throughout the EU. Elsewhere, verify the local emergency number before travelling rather than assuming it is the same."
+      },
+      {
+        "expected": "Secure a payment guarantee: The assistance team will coordinate with the medical facility to issue a guarantee of payment. This is crucial for avoiding large upfront costs for hospital admissions.",
+        "value": "Request a payment guarantee: ask the assistance team whether direct settlement can be arranged with the hospital. It depends on the policy, claim assessment and facility; you may still need to pay expenses yourself."
+      },
+      {
+        "expected": "| Hospital and surgery | Up to the medical limit |",
+        "value": "| Hospital and surgery | Eligible treatment subject to medical limits and exclusions |"
+      },
+      {
+        "expected": "| Doctors, medicines, tests | Reimbursed, sometimes with an excess |",
+        "value": "| Doctors, medicines, tests | Eligible expenses, subject to terms and any excess |"
+      },
+      {
+        "expected": "| Extra nights for you or a companion | If you cannot travel as planned |",
+        "value": "| Extra nights for you or a companion | If included and the missed return is a covered event |"
+      },
+      {
+        "expected": "| Relative to bedside | Travel and hotel for one person, after a minimum stay |",
+        "value": "| Relative to bedside | If included, eligible travel and accommodation subject to any minimum stay and limit |"
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/accident-hospitalisation-etranger",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Accident ou hospitalisation à l’étranger : guide de survie",
+        "value": "Accident ou hospitalisation à l’étranger : secours, assistance et remboursement"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Accident ou hospitalisation à l’étranger : que faire ?",
+        "value": "Hospitalisation à l’étranger : démarches et assistance"
+      },
+      {
+        "field": "description",
+        "expected": "Que faire en cas d'accident ou d'hospitalisation à l'étranger ? Découvrez les étapes clés pour activer votre assistance, gérer les frais et organiser votre retour en toute sécurité.",
+        "value": "En cas d’urgence à l’étranger, contactez les secours, puis votre assistance. Vérifiez le paiement des soins, les justificatifs et les conditions du rapatriement."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En tant qu'intermédiaire, HelloSafe vous rappelle que votre contrat d'assurance voyage est votre premier allié.",
+        "value": "En urgence, la priorité reste votre sécurité et les secours locaux. Votre contrat définit ensuite les conditions dans lesquelles l’assureur peut intervenir."
+      },
+      {
+        "expected": "En Europe, le 112 est le numéro d'urgence universel.",
+        "value": "Le [112 est le numéro d’urgence dans toute l’Union européenne](https://digital-strategy.ec.europa.eu/en/policies/112). Hors de l’Union, vérifiez le numéro des secours du pays visité."
+      },
+      {
+        "expected": "L'assistance pourra alors valider votre prise en charge.",
+        "value": "L’assistance peut étudier votre dossier et confirmer une prise en charge selon le contrat."
+      },
+      {
+        "expected": "Pour une hospitalisation, l'assistance peut émettre une garantie de paiement directe à l'établissement, vous évitant ainsi d'avancer des sommes importantes.",
+        "value": "Demandez si l’assistance peut adresser une garantie de paiement à l’hôpital. Ce règlement direct dépend du dossier, du contrat et de l’établissement ; une avance peut rester nécessaire."
+      },
+      {
+        "expected": "| Hospitalisation et chirurgie | Couvert jusqu'au plafond de frais médicaux du contrat |",
+        "value": "| Hospitalisation et chirurgie | Soins admissibles dans les limites du contrat |"
+      },
+      {
+        "expected": "| Médecins, médicaments, examens | Remboursés sur présentation de factures, parfois avec franchise |",
+        "value": "| Médecins, médicaments, examens | Dépenses admissibles, sur justificatifs et selon la franchise |"
+      },
+      {
+        "expected": "| Nuits supplémentaires | Prises en charge si votre état de santé empêche le retour prévu |",
+        "value": "| Nuits supplémentaires | Si cette garantie figure au contrat et que les conditions sont remplies |"
+      },
+      {
+        "expected": "| Présence d'un proche | Transport et hébergement d'un proche après une durée minimale d'hospitalisation |",
+        "value": "| Présence d'un proche | Selon la garantie, la durée d’hospitalisation et les plafonds applicables |"
+      }
+    ]
   }
 ]
