@@ -40,7 +40,10 @@ export function hrefs(body) {
 }
 function numeric(body) {
     const plain = body.replace(/^\s*\d+[.)]\s/gm,'').replace(/https?:\/\/[^\s<>()\]"']+/g, '').replace(/\]\([^)]*\)/g, ']');
-    return new Set(plain.match(/\d+(?:[.,\u202f\u00a0 ]\d{3})*(?:[.,]\d+)?/g) ?? []);
+    return new Set((plain.match(/\d+(?:[.,\u202f\u00a0 ]\d{3})*(?:[.,]\d+)?/g) ?? []).map(n=>n.replace(/[\u202f\u00a0]/g,' ')));
+}
+function editorialMetadata(front) {
+    return ['title','seoTitle','description'].map(key=>front.match(new RegExp('^'+key+':[^\\n]*(?:\\n[ \\t]+[^\\n]*)*','m'))?.[0]??'').join('\n');
 }
 // New references are welcome, but do not allow arbitrary model-provided domains or
 // follow arbitrary redirects. A successful HTTP check is only an availability
@@ -61,7 +64,8 @@ export function referenceChanges(original, body, internalTargets = new Set()) {
     const before = hrefs(original.body), after = hrefs(body);
     const declared = hrefs(original.front);
     const additions = [];
-    for (const link of before) if (!after.has(link)) throw new Error('Missing existing link: '+link);
+    const violations=[];
+    for (const link of before) if (!after.has(link)) violations.push('Missing existing link: '+link);
     for (const link of after) {
         if (before.has(link)) continue;
         if (declared.has(link) && /^https:\/\//.test(link)) {
@@ -71,10 +75,11 @@ export function referenceChanges(original, body, internalTargets = new Set()) {
         } else if (trustedExternalReference(link)) {
             additions.push({link,source:'official-external'});
         } else {
-            throw new Error('Unexpected new link: '+link);
+            violations.push('Unexpected new link: '+link);
         }
     }
-    if (additions.filter(x=>x.source==='official-external').length>5) throw new Error('Too many new external references');
+    if (additions.filter(x=>x.source==='official-external').length>5) violations.push('Too many new external references');
+    if (violations.length) throw new Error(violations.join('; '));
     return additions;
 }
 const checkedReferenceUrls = new Map();
@@ -115,6 +120,11 @@ export function validateResult(result, original, oldSlug, occupied, internalTarg
     if (!result || keys.some(k => typeof result[k] !== 'string' || !result[k].trim())) throw new Error('Incomplete structured response');
     for (const k of keys) result[k] = result[k].trim();
     if (result.title.length > 150 || result.seoTitle.length > 60 || result.description.length > 200) throw new Error('SEO metadata out of bounds');
+    const normalized = value=>value.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+    for (const k of ['title','seoTitle','description']) {
+        const prior=field(original.front,k);
+        if(prior&&prior!=='>'&&prior!=='|'&&normalized(prior)===normalized(result[k]))throw new Error('Unchanged editorial metadata: '+k);
+    }
     if (result.slug.length > 95 || !slugRE.test(result.slug) || result.slug === oldSlug || occupied.has(result.slug)) throw new Error('Unsafe, duplicate or unchanged slug');
     if (result.body.length < original.body.length * .65 || result.body.length > original.body.length * 2.4 || result.body === original.body) throw new Error('Body length or rewrite check failed');
     if (/^---\s*$/m.test(result.body) && /^---/.test(result.body) || /<\/?(?:script|iframe|object|embed|form|style|svg|html|meta|link)\b/i.test(result.body) || /\]\(\s*(?:javascript|data|vbscript):/i.test(result.body)) throw new Error('Unexpected raw/active markup');
@@ -126,10 +136,14 @@ export function validateResult(result, original, oldSlug, occupied, internalTarg
     const hasTable = body => /^\s*\|[\s:|-]+\|\s*$/m.test(body);
     if (hasTable(original.body) && !hasTable(result.body)) throw new Error('Markdown table structure missing');
     if (original.body.split(/\n\s*\n/).length >= 4 && result.body.split(/\n\s*\n/).length < 3) throw new Error('Markdown paragraphs flattened');
-    result.referenceChanges = referenceChanges(original,result.body,internalTargets);
+    const violations=[];
+    try { result.referenceChanges = referenceChanges(original,result.body,internalTargets); }
+    catch(e) { violations.push(e.message); }
     const oldNumbers = numeric(original.body), newNumbers = numeric(result.body);
-    for (const n of oldNumbers) if (!newNumbers.has(n)) throw new Error('Missing source number: '+n);
-    for (const n of newNumbers) if (!oldNumbers.has(n)) throw new Error('Unexpected new number: '+n);
+    const allowedNumbers = new Set([...oldNumbers,...numeric(editorialMetadata(original.front))]);
+    for (const n of oldNumbers) if (!newNumbers.has(n)) violations.push('Missing source number: '+n);
+    for (const n of new Set([...newNumbers,...numeric([result.title,result.seoTitle,result.description].join('\n'))])) if (!allowedNumbers.has(n)) violations.push('Unexpected new number: '+n);
+    if (violations.length) throw new Error(violations.join('; '));
     return result;
 }
 export function migratedMarkdown(original, result, kind, date) {
@@ -166,10 +180,12 @@ async function gemini(file, original, occupied, key, model, feedback = '', previ
     const prompt = [
         'You are a senior editorial writer working on Voyelis, a travel insurance comparison and marketing website for travellers. HelloSafe, not Voyelis, is the insurance intermediary; insurers provide coverage. Viator experiences are a separate service.',
         'Rewrite the entire Markdown ARTICLE BODY in '+(file.locale==='en'?'natural English (British English when appropriate, preserve country-specific terminology)':'idiomatic French for the relevant francophone market')+'. Keep the existing topic, jurisdiction, market, audience, and factual substance. Write genuinely useful, specific guidance with a clear reader decision path, practical examples grounded only in supplied facts, varied sentence lengths, and concise meaningful headings. Do not gratuitously insert senior wording into non-senior topics; offer practical guidance for older travellers when relevant.',
+        'For destination guides, reorganize around the actual destination-specific itinerary decisions in the source. Avoid generic destination introductions, interchangeable paragraphs and repeated boilerplate headings. Preserve factual source passages and exact link targets, but do not merely paraphrase the source template. Rewrite every editorial title and description substantively, not just punctuation or casing.',
         'Keep EVERY existing number exactly as written, excluding list numbering; add NO new numerical figures or claims. Preserve dates, policy names, age restrictions, currencies, examples, conditions, contraindications, exceptions, quotes and all existing link targets exactly; do not remove or alter them. You may add a directly relevant reference already recorded in the source metadata, a valid related Voyelis guide, or a trustworthy official government, EU, NHS, MoneyHelper or WHO reference known to exist. Do not guess or fabricate URLs. Each newly introduced official URL will be checked for availability and editorial relevance. Do not invent coverage, eligibility, regulations, prices, research, sources, experiences, author credentials, or guarantees. Do not state that time-sensitive claims were externally verified.',
         'Return a unique, descriptive new URL slug in ASCII lowercase kebab case, semantically specific to this exact topic, avoiding artificial dates or keyword stuffing. Do not use any existing/reserved slug. Write a new H1 title, SEO title <=60 characters and meta description <=200 characters. No frontmatter in body; no raw HTML, scripts or H1, no fake quotes or boilerplate. Do not add a generic FAQ or repeat the supplied frontmatter FAQ. Keep headings Markdown and tables valid. Output the structured JSON only.',
         'Preserve real line breaks: each H2/H3 on its own line, blank lines between sections, each table row on its own line. The JSON body string must contain escaped newline characters that become actual newlines after parsing; never collapse paragraphs/headings/tables into one line. Keep all source qualifications and exceptions, do not strengthen a conditional statement into a guarantee.',
         'Body length must be at least '+Math.ceil(original.body.length*.65)+' characters and contain all practical information; preserve all source numeric values and links verbatim.',
+        'VALIDATION CHECKLIST: every original body link target must appear verbatim in a Markdown link. Required targets: '+JSON.stringify([...hrefs(original.body)])+'; required original body number tokens: '+JSON.stringify([...numeric(original.body)])+'; existing editorial metadata numbers also allowed in new text: '+JSON.stringify([...numeric(editorialMetadata(original.front))])+'. Keep numbers in their original context, not merely as an unrelated list. Do not introduce any other numbers in title, description or body. Before returning, check every required target and number individually. If an earlier draft omitted a link or number, restore the original supporting sentence or table row and its qualifications. When in doubt, keep the original factual passage and rewrite its surrounding explanation.',
         feedback ? 'Previous output failed validation: '+feedback+'. Correct this specific issue as well as obeying every other instruction.' : '',
         'Current slug: '+file.slug+'; existing/reserved slugs: '+[...occupied].join(', '),
         'SOURCE METADATA (keep factual and functional details):\n'+original.front,
@@ -207,6 +223,14 @@ async function main() {
     if (!/^gemini-[a-z0-9.-]+$/.test(model)) throw new Error('Invalid Gemini model');
     const migrations=JSON.parse(await fs.readFile(manifest,'utf8'));
     const files=[], occupiedByDir=new Map(), internalByLocale=new Map(locales.map(l=>[l,new Set()]));
+    // Read the site's real static routes, not model-invented localized paths.
+    const routeSource=await fs.readFile('src/i18n/routes.ts','utf8');
+    for (const m of routeSource.matchAll(/^\s*([a-z]+): \{ en: '[^']*', de: '[^']*', fr: '[^']*', es: '[^']*', nl: '[^']*', pl: '[^']*', sv: '[^']*', da: '[^']*' \},?\s*$/gm)) {
+        for (const locale of locales) {
+            const route=m[0].match(new RegExp('\\b'+locale+": '([^']*)'"))?.[1];
+            if (route!==undefined) for (const target of ['page:'+m[1],'/'+route,'https://voyelis.com/'+route]) internalByLocale.get(locale).add(target);
+        }
+    }
     let retryReferences = new Set();
     const rejectedPath = 'docs/seo/rejected-gemini-drafts.json';
     let rejected = {};
@@ -237,26 +261,28 @@ async function main() {
     }
     // Commercial/senior pages first, then alternate markets while preserving topic relevance.
     // Match whole age-related words; the French word "voyage" is not "age".
-    const rank=f=> (f.kind==='products'?0:100)+(/(?:^|-)(?:seniors?|ans|age)(?:-|$)|over-\d+|pre-existing|preexist|m[eé]dical/i.test(f.slug)?0:20)+(retryReferences.has(f.filename)?-5:0);
+    const rank=f=> (f.kind==='products'?0:10000)+(rejected[f.filename]?.failedAttempts??(rejected[f.filename]?1:0))*100+(/(?:^|-)(?:seniors?|ans|age)(?:-|$)|over-\d+|pre-existing|preexist|m[eé]dical/i.test(f.slug)?0:20)+(retryReferences.has(f.filename)?-5:0);
     files.sort((a,b)=>rank(a)-rank(b)||a.slug.localeCompare(b.slug));
-    // Interleave both languages at each priority rank so a quota limit cannot starve one language.
+    // Alternate languages across all priority ranks, not only within a rank.
+    // Attempt every pending guide before repeatedly retrying a stubborn rejection.
     if (opts.locale === 'both') {
         const interleaved=[];
-        for (const priority of [...new Set(files.map(rank))].sort((a,b)=>a-b)) {
-            const queues=locales.map(lang=>files.filter(f=>f.locale===lang&&rank(f)===priority));
-            while(queues.some(q=>q.length)) for(const queue of queues) if(queue.length)interleaved.push(queue.shift());
-        }
+        const queues=locales.map(lang=>files.filter(f=>f.locale===lang));
+        while(queues.some(q=>q.length)) for(const queue of queues) if(queue.length)interleaved.push(queue.shift());
         files.splice(0,files.length,...interleaved);
     }
     console.log(JSON.stringify({alreadyMigrated:migrations.length,pending:files.length,selected:files.slice(0,opts.limit).map(f=>f.filename)},null,2));
-    if(opts.list||!files.length)return;
+    if(opts.list)return;
     const additions=[], errors=[], drafts=[];
+    let accessBlocked=null;
     for(const file of files.slice(0,opts.limit)){
         try {
             const occupied=occupiedByDir.get(file.dir);
             let result;
             const previous = rejected[file.filename];
-            let previousDraft = previous?.sourceSha256===sha(file.raw) ? previous.draft : null;
+            // The source may have had a legitimate internal-URL rewrite in a previous batch.
+            // The current source still governs every validation; the prior draft is only editorial material.
+            let previousDraft = previous?.draft??null;
             let feedback = previousDraft ? previous.error : '';
             for (let attempt = 0; attempt < 2; attempt++) {
                 const candidate = await gemini(file,file.original,occupied,key,model,feedback,previousDraft);
@@ -271,7 +297,7 @@ async function main() {
                     // Keep the candidate off the website so the next attempt can repair it.
                     if (candidate && keys.every(k=>typeof candidate[k]==='string')) {
                         previousDraft = Object.fromEntries(keys.map(k=>[k,candidate[k]]));
-                        rejected[file.filename] = {sourceSha256:sha(file.raw),error:feedback,draft:previousDraft};
+                        rejected[file.filename] = {sourceSha256:sha(file.raw),error:feedback,draft:previousDraft,failedAttempts:(previous?.failedAttempts??(previous?1:0))+1};
                     }
                     if (attempt === 1) throw e;
                     console.warn('Retrying '+file.filename+': '+feedback);
@@ -289,13 +315,13 @@ async function main() {
         }catch(e){
             errors.push({file:file.filename,error:String(e.message)});
             console.warn('Skipped '+file.filename+': '+e.message);
-            if([401,403,404,429].includes(e.status))break;
+            if([401,403,404,429].includes(e.status)){accessBlocked=e.status;break;}
         }
         await sleep(6500);
     }
     await fs.mkdir('docs/seo',{recursive:true});
     await fs.writeFile(rejectedPath,JSON.stringify(rejected,null,2)+'\n');
-    await fs.writeFile('docs/seo/latest-gemini-batch.json',JSON.stringify({generated:additions.length,failed:errors,remaining:files.length-additions.length,editorialReviewRequired:true},null,2)+'\n');
+    await fs.writeFile('docs/seo/latest-gemini-batch.json',JSON.stringify({generated:additions.length,failed:errors,remaining:files.length-additions.length,accessBlocked,editorialReviewRequired:true},null,2)+'\n');
     if(!additions.length){console.warn('No valid drafts generated; preserved rejection checkpoint for review.');return;}
     const merged=[...migrations,...additions];
     const redirectContent=updateRedirects(await fs.readFile(redirects,'utf8'),merged);

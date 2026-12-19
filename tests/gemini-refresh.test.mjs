@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {splitMd,setField,validateResult,migratedMarkdown,rewritePaths,updateRedirects,trustedExternalReference,checkPublicReference} from '../scripts/gemini-refresh.mjs';
+import {applyEditorialReview} from '../scripts/apply-gemini-editorial-review.mjs';
 
 const original=splitMd('---\nlang: en\ntranslationKey: senior\ntitle: Old title\ndescription: >\n  A longer description\n  with wrapping\npubDate: 2026-12-01\ncompare:\n  purpose: leisure\n---\n\n## Check your cover\nAt 65, check [your policy](product:senior).\n');
 const result={title:'Travel cover after retirement',seoTitle:'Travel cover after retirement',description:'What to check in your travel policy.',slug:'retirement-travel-cover',body:'## Before booking\nAt 65, review [your policy](product:senior) before making a booking.'};
@@ -60,4 +61,23 @@ test('checks new official links and never follows a redirect to an unapproved ho
     assert.equal(ok,end);
     await assert.rejects(checkPublicReference(start,async()=>new Response(null,{status:302,headers:{location:'https://fake.example/'}})),/Unapproved reference redirect/);
     await assert.rejects(checkPublicReference(start,async()=>new Response(null,{status:404})),/Reference unavailable/);
+});
+
+test('allows an age already in source editorial metadata, not fabricated metadata numbers, and reports all body omissions',()=>{
+    const source={...original,front:original.front.replace('Old title','Travel insurance over 70'),body:original.body+' Read [the guide](key:medical-cover) and check 90 days.'};
+    const draft={...result,title:'Travel cover for travellers over 70',body:result.body+' Review [the guide](key:medical-cover) and confirm 90 days.'};
+    assert.doesNotThrow(()=>validateResult({...draft},source,'old',new Set()));
+    assert.throws(()=>validateResult({...draft,description:'Insurance up to 1000 euros'},source,'old',new Set()),/Unexpected new number: 1000/);
+    assert.throws(()=>validateResult({...draft,body:draft.body.replace('key:medical-cover','product:senior').replace('90','80')},source,'old',new Set()),/Missing existing link: key:medical-cover; Missing source number: 90; Unexpected new number: 80/);
+});
+
+test('editorial patches preserve original fields, are idempotent and fail on drift',()=>{
+    const raw=migratedMarkdown(original,result,'guides','2026-12-19');
+    const review={from:'/guides/old',edits:[{field:'seoTitle',expected:result.seoTitle,value:'New reviewed title'}],replacements:[{expected:'review [your policy]',value:'read [your policy]'}]};
+    const changed=applyEditorialReview(raw,review);
+    assert.match(changed,/seoTitle: "New reviewed title"/);
+    assert.match(changed,/translationKey: senior/);
+    assert.match(changed,/read \[your policy\]/);
+    assert.equal(applyEditorialReview(changed,review),changed);
+    assert.throws(()=>applyEditorialReview(raw,{...review,edits:[{field:'seoTitle',expected:'Not current',value:'New title'}]}),/drift/);
 });

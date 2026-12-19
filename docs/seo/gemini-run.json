@@ -1,6 +1,6 @@
 {
   "locale": "both",
   "limit": 40,
-  "batches": 6,
-  "request": "Reformulate remaining EN/FR guides and products in checkpointed batches after pilot review"
+  "batches": 10,
+  "request": "Continue 157 pending English/French pages; merge staged homepage and editorial review, preserve accepted drafts and retry rejected pages using corrected validation"
 }
