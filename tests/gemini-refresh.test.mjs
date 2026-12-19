@@ -81,3 +81,31 @@ test('editorial patches preserve original fields, are idempotent and fail on dri
     assert.equal(applyEditorialReview(changed,review),changed);
     assert.throws(()=>applyEditorialReview(raw,{...review,edits:[{field:'seoTitle',expected:'Not current',value:'New title'}]}),/drift/);
 });
+
+test('identifies metadata-only repair fields without masking body failures',()=>{
+    const source={...original,front:original.front+'\nseoTitle: Same SEO title'};
+    const candidate={...result,title:'Old title',seoTitle:'Same SEO title',description:'A longer description with wrapping'};
+    assert.throws(()=>validateResult({...candidate},source,'old',new Set()),err=>{
+        assert.deepEqual(err.metadataFields,['title','seoTitle','description']);
+        return true;
+    });
+    assert.throws(()=>validateResult({...candidate,body:result.body.replace('65','70')},source,'old',new Set()),err=>{
+        assert.match(err.message,/Missing source number: 65/);
+        assert.equal(err.metadataFields,undefined);
+        return true;
+    });
+    assert.throws(()=>validateResult({...result,seoTitle:'x'.repeat(61)},source,'old',new Set()),err=>{
+        assert.deepEqual(err.metadataFields,['seoTitle']);
+        return true;
+    });
+});
+
+test('editorial FAQ corrections are restricted to exact question or answer lines',()=>{
+    const raw=migratedMarkdown({...original,front:original.front+'\nfaqs:\n  - q: Is this guaranteed?\n    a: Yes'},result,'guides','2026-12-19');
+    const review={from:'/guides/old',edits:[],faqReplacements:[{expected:'    a: Yes',value:'    a: Check the terms.'}]};
+    const updated=applyEditorialReview(raw,review);
+    assert.match(updated,/a: Check the terms\./);
+    assert.equal(applyEditorialReview(updated,review),updated);
+    assert.throws(()=>applyEditorialReview(raw,{...review,faqReplacements:[{expected:'translationKey: senior',value:'translationKey: different'}]}),/Invalid FAQ patch/);
+    assert.throws(()=>applyEditorialReview(raw,{...review,faqReplacements:[{expected:'    a: Yes',value:'    a: No\nlang: pt'}]}),/Invalid FAQ patch/);
+});

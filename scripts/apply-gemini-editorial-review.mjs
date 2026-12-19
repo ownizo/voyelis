@@ -15,6 +15,19 @@ export function applyEditorialReview(raw,review) {
         if(current!==expected)throw Error('Editorial checkpoint drift in '+review.from+' '+field);
         front=setField(front,field,value);changed=true;
     }
+    // FAQ text is rendered and may also be used in structured data. Only exact
+    // individual question/answer lines inside the FAQ block may be edited here.
+    for (const {expected,value} of review.faqReplacements??[]) {
+        const match=front.match(/^faqs:[^\n]*(?:\n[ \t]+[^\n]*)*/m);
+        const prefix=/^(?:[ \t]+- q: |[ \t]+a: )/;
+        if(!match||typeof expected!=='string'||typeof value!=='string'||/[\r\n]/.test(expected+value)||
+            !prefix.test(expected)||expected.match(prefix)[0]!==value.match(prefix)?.[0])throw Error('Invalid FAQ patch in '+review.from);
+        const lines=match[0].split('\n');
+        if(lines.includes(value))continue;
+        if(lines.filter(line=>line===expected).length!==1)throw Error('FAQ checkpoint drift in '+review.from);
+        front=front.replace(match[0],()=>lines.map(line=>line===expected?value:line).join('\n'));
+        changed=true;
+    }
     for (const {expected,value} of review.replacements??[]) {
         if (body.includes(value)) continue;
         if(body.split(expected).length!==2)throw Error('Editorial passage changed in '+review.from);
