@@ -2,8 +2,8 @@
 lang: en
 translationKey: evacuation-repatriation
 title: "Medical Evacuation and Repatriation: Understanding Your Travel Insurance Cover"
-seoTitle: "Medical Evacuation and Repatriation Explained"
-description: "Learn how medical evacuation and repatriation work, the difference between them, and why the distinction between 'medically necessary' and 'medically reasonable' matters for your coverage."
+seoTitle: "Medical Evacuation vs Repatriation: Travel Cover Explained"
+description: "Compare medical evacuation and repatriation, the policy triggers, who approves transport, and the limits and exclusions to check before travelling."
 category: medical
 pubDate: 2026-11-29
 readingTime: 3
@@ -22,7 +22,7 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-Medical evacuation and repatriation are among the most critical components of travel insurance, yet they are often misunderstood. Understanding how these services function can be the difference between a smooth recovery and an overwhelming financial burden. An air ambulance flight across continents can cost as much as a car, making this coverage essential for any traveller.
+Medical evacuation and repatriation are among the most critical components of travel insurance, yet they are often misunderstood. Understanding the circumstances in which these services are covered helps you compare the costs, authorisation requirements and exclusions. An air ambulance flight across continents can cost as much as a car, making this coverage essential for any traveller.
 
 ## Evacuation vs Repatriation: Key Differences
 
@@ -41,11 +41,11 @@ Medical evacuation is designed to move you from your current location to the nea
 
 When reviewing your policy, pay close attention to the specific language regarding when repatriation is triggered. Some policies only provide cover when repatriation is deemed 'medically necessary'. Others use the more favourable term 'medically reasonable' (often referred to as 'sinnvoll' in some European contexts). 
 
-Choosing a policy that covers repatriation when it is 'medically reasonable' is generally recommended by consumer organisations. This wording is more generous, as it may allow you to return home for treatment even if local care is technically adequate, provided it is sensible to do so for your recovery.
+Germany’s [consumer advice organisation Verbraucherzentrale](https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-darum-ist-sie-wichtig-13885) recommends checking for the broader 'medically reasonable' wording where available. This wording is more generous, as it may allow you to return home for treatment even if local care is technically adequate, provided it is sensible to do so for your recovery.
 
 ## What is Typically Included
 
-Comprehensive travel insurance policies usually include several support services alongside the primary transport:
+Depending on the terms of a comprehensive policy, additional assistance benefits may include:
 
 - Medical staff accompanying you during transit.
 - Transport costs for a travelling companion.
@@ -56,10 +56,10 @@ Comprehensive travel insurance policies usually include several support services
 
 To ensure your coverage remains valid, you must strictly follow the insurer's procedures:
 
-- Always contact the assistance company first. They must organise and approve the transport; self-arranged flights are rarely reimbursed.
+- In a medical emergency, call local emergency services first. Contact the assistance company as soon as possible; eligible evacuation or repatriation generally requires its medical assessment and approval. Self-arranged flights may not be reimbursed.
 - Pre-existing conditions and excluded activities apply to these services just as they do to other medical claims. You can find more details in our guide on [pre-existing conditions](key:pre-existing).
 - Travellers visiting remote destinations, such as the [Maldives](key:maldives), [Indonesia](key:indonesia), or mountainous regions, face a higher risk of needing evacuation, which often carries a higher price tag.
 
 ## Final Advice for Travellers
 
-If you are comparing policies, treat any low monetary cap on repatriation as a significant red flag. Always prioritise policies that offer coverage at 'actual cost' for both evacuation and repatriation. Where possible, select a policy that includes the 'medically reasonable' wording to ensure you have the best possible support should an emergency occur while you are abroad.
+If you are comparing policies, treat any low monetary cap on repatriation as a significant red flag. Check whether the policy covers eligible evacuation and repatriation at actual cost or has monetary limits. Where available, compare the definition of 'medically reasonable' with 'medically necessary' and the exclusions and approval requirements.

@@ -20,7 +20,7 @@ faqs:
     a: "Il s’agit d’idées d’itinéraire. Confirmez transports, horaires, visites et tarifs auprès des prestataires."
   - q: "Que vérifier pour voyager après 65 ans ?"
     a: "Demandez les conditions d’accès des activités et vérifiez l’âge, la durée, les exclusions et les plafonds de l’assurance."
-seoTitle: "Voyager après 70 ans : conseils et choix de destinations"
+seoTitle: "Voyager après 70 ans : destination, rythme et assurance"
 updatedDate: 2026-12-19
 ---
 
@@ -46,4 +46,4 @@ Vous pouvez [explorer les excursions, billets et transferts à Rome](page:experi
 
 ## Préparer l’assistance et le retour
 
-La sécurité est primordiale. Consultez [le guide d’assurance correspondant](key:over-80) et [les contrats pour seniors](product:senior) pour comparer les offres. Exigez des garanties parfaitement adaptées à vos dates de séjour, à votre pays de résidence et à votre âge. L’assistance, l’évacuation sanitaire et l’annulation sont toujours soumises aux conditions spécifiques du contrat souscrit auprès de l'assureur. HelloSafe agit ici comme intermédiaire pour vous aider à comparer les options disponibles, tandis que les assureurs fournissent la couverture effective. Pour toute destination étrangère, vérifiez les conseils officiels avant de finaliser votre réservation.
+Avant de réserver, consultez [le guide d’assurance correspondant](key:over-80) et [les contrats pour seniors](product:senior). Comparez l’admissibilité selon vos dates, votre pays de résidence et votre âge, puis vérifiez les exclusions et les limites. L’assistance, l’évacuation sanitaire et l’annulation sont toujours soumises aux conditions spécifiques du contrat souscrit auprès de l'assureur. HelloSafe agit ici comme intermédiaire pour vous aider à comparer les options disponibles, tandis que les assureurs fournissent la couverture effective. Pour toute destination étrangère, vérifiez les conseils officiels avant de finaliser votre réservation.

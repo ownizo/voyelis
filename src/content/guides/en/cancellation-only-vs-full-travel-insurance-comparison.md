@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: cancellation-only-vs-full
-title: "Cancellation-only vs Full Travel Insurance: Which Do You Need?"
-seoTitle: "Cancellation-only vs Full Travel Insurance Guide"
-description: "Understand the differences between cancellation-only and full travel insurance. Learn when to choose each to ensure your trip is protected before and during your travels."
+title: "Cancellation-only or comprehensive travel insurance: matching cover to the risks of your trip"
+seoTitle: "Cancellation-Only vs Full Travel Insurance: Cover Compared"
+description: "Compare cancellation, medical expenses, repatriation and assistance. Find out when existing cover may leave gaps and what to check before you buy."
 category: cancellation
 pubDate: 2026-11-29
 readingTime: 3
@@ -25,16 +25,16 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-Choosing the right level of travel insurance is essential for protecting your finances. While cancellation-only policies focus on your pre-departure investment, full travel insurance provides a comprehensive safety net for the duration of your trip.
+Choosing the right level of travel insurance is essential for protecting your finances. Cancellation-only policies may protect eligible non-refundable costs. Comprehensive travel insurance can add cover during the trip, but the benefits, limits and exclusions vary.
 
 ### Understanding the core differences
 
 | Feature | Cancellation-only | Full travel insurance |
 | --- | --- | --- |
-| Refund if you cannot leave | Yes | Often (if cancellation is included) |
+| Refund if you cannot leave | For eligible cancellation reasons | If cancellation is included, subject to terms |
 | Curtailment (coming home early) | Sometimes | Often |
-| Medical expenses abroad | No | Yes |
-| Repatriation and assistance | No | Yes |
+| Medical expenses abroad | No | Check emergency medical limits and exclusions |
+| Repatriation and assistance | No | Check eligible transport and assistance terms |
 | Baggage, delay, liability | No | Usually |
 
 ### When cancellation-only insurance is appropriate
@@ -47,10 +47,10 @@ Cancellation-only cover is designed to reimburse non-refundable costs if you are
 
 ### Why full travel insurance is usually essential
 
-For most travellers, especially those heading abroad, full travel insurance is the safer choice. It covers medical emergencies, repatriation, and assistance services that cancellation-only policies explicitly omit. You should prioritise full coverage if:
+For most travellers, especially those heading abroad, full travel insurance is the safer choice. A suitable comprehensive policy may include medical emergencies, repatriation and assistance that cancellation-only policies omit. You should prioritise full coverage if:
 
 - You are travelling outside of Europe.
-- You are travelling within Europe but do not hold a valid GHIC or EHIC.
+- You are travelling within Europe, even with a GHIC or EHIC. Those cards are not a substitute for travel insurance: see the [UK government’s travel insurance guidance](https://www.gov.uk/guidance/foreign-travel-insurance).
 - You are an older traveller or have pre-existing medical conditions that require specific protection.
 - Your itinerary includes long-duration trips, remote destinations, or adventure activities.
 

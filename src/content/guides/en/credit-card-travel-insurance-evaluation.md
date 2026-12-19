@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: credit-card
-title: "Is Credit Card Travel Insurance Enough for Your Trip?"
-seoTitle: "Credit Card Travel Insurance: Is It Enough? | Voyelis"
-description: "Discover if your credit card travel insurance provides sufficient cover or if you need a dedicated policy for your next journey."
+title: "Relying on credit card travel insurance? Check the benefits, activation and limits"
+seoTitle: "Credit Card Travel Insurance: Activation, Cover and Gaps"
+description: "Check your card’s medical limits, trip duration, payment rules, cancellation and visa certificates. Compare the gaps with a dedicated travel policy."
 category: essentials
 pubDate: 2026-11-27
 readingTime: 4
@@ -52,7 +52,7 @@ Depending on your card's tier, you might benefit from:
 
 Your credit card cover is rarely automatic. You must satisfy specific criteria to remain eligible:
 
-- **Payment requirement:** Most policies only activate if you have paid for your travel arrangements—such as flights or the entire holiday package—using the card.
+- **Payment requirement:** Many card benefits require some or all of the relevant travel costs to have been paid with the card. Other benefits may activate differently; read the notice for the specific guarantee.
 - **Trip duration:** Coverage is frequently capped, often at the first 90 days of a trip. If your travels extend beyond this, your cover may cease entirely. If you find yourself abroad without cover, you may need to look into [buying travel insurance when already abroad](key:buy-abroad).
 - **Beneficiaries:** Check whether your spouse or children are included. Definitions of 'family' vary significantly between providers, and some policies only apply when the family is travelling with the primary cardholder.
 - **Claims process:** Be prepared to pay for costs upfront and seek reimbursement later, which can be challenging during a medical emergency.
@@ -69,12 +69,12 @@ Your credit card cover is rarely automatic. You must satisfy specific criteria t
 
 | Point | Credit card cover | Dedicated travel policy |
 | --- | --- | --- |
-| Medical limit | Set by card level; check the notice | Chosen by you; limits from €30,000 to €1,000,000 |
+| Medical limit | Set by card level; check the notice | Examples previously listed by Voyelis ranged from €30,000 to €1,000,000; check the current available limits and terms |
 | Trip length | Often capped (commonly around 90 days) | Matches your dates; annual policies cap each trip |
-| Payment condition | Trip usually paid with the card | None |
-| Cancellation | Per-trip or per-year limit | Up to the trip cost (up to €12,000 on some policies) |
-| Pre-existing conditions, older travellers | Often excluded | Some policies accept travellers up to 98–99 |
-| Visa certificate | Rarely issued | Schengen policies issue a named certificate |
+| Payment condition | Check which part of the trip must be paid by card | Check policy start date, payment and activation terms |
+| Cancellation | Per-trip or per-year limit | Eligible non-refundable trip costs, subject to policy limit and covered reasons (up to €12,000 in some previously listed examples) |
+| Pre-existing conditions, older travellers | Check exclusions and eligibility | Previous comparison examples listed ages up to 98–99; acceptance and medical conditions remain subject to the actual policy |
+| Visa certificate | Ask the card insurer for the required document | Confirm the policy supplies a named certificate meeting the visa requirements |
 
 ## How to evaluate your card
 

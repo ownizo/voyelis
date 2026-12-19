@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: accident-hospital
-title: "Accident ou hospitalisation à l’étranger : guide de survie"
-seoTitle: "Accident ou hospitalisation à l’étranger : que faire ?"
-description: "Que faire en cas d'accident ou d'hospitalisation à l'étranger ? Découvrez les étapes clés pour activer votre assistance, gérer les frais et organiser votre retour en toute sécurité."
+title: "Accident ou hospitalisation à l’étranger : secours, assistance et remboursement"
+seoTitle: "Hospitalisation à l’étranger : démarches et assistance"
+description: "En cas d’urgence à l’étranger, contactez les secours, puis votre assistance. Vérifiez le paiement des soins, les justificatifs et les conditions du rapatriement."
 category: claims
 pubDate: 2026-11-29
 readingTime: 3
@@ -22,23 +22,23 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-En cas d'accident ou d'hospitalisation lors d'un séjour à l'étranger, la réactivité est primordiale. En tant qu'intermédiaire, HelloSafe vous rappelle que votre contrat d'assurance voyage est votre premier allié. Voici la marche à suivre pour naviguer dans cette situation stressante.
+En cas d'accident ou d'hospitalisation lors d'un séjour à l'étranger, la réactivité est primordiale. En urgence, la priorité reste votre sécurité et les secours locaux. Votre contrat définit ensuite les conditions dans lesquelles l’assureur peut intervenir. Voici la marche à suivre pour naviguer dans cette situation stressante.
 
 ## Les premières heures : priorité à la sécurité
 
-1. **Urgence vitale :** Composez immédiatement le numéro des secours locaux. En Europe, le 112 est le numéro d'urgence universel. Ne perdez pas de temps à contacter votre assureur si votre pronostic vital est engagé.
-2. **Contactez l'assistance :** Dès que votre état est stabilisé, appelez le numéro de l'assistance 24 h/24 figurant sur votre contrat. Munissez-vous de votre numéro de police, du nom de l'hôpital et des coordonnées d'un proche. L'assistance pourra alors valider votre prise en charge.
-3. **Gestion des frais :** Pour une hospitalisation, l'assistance peut émettre une garantie de paiement directe à l'établissement, vous évitant ainsi d'avancer des sommes importantes. 
+1. **Urgence vitale :** Composez immédiatement le numéro des secours locaux. Le [112 est le numéro d’urgence dans toute l’Union européenne](https://digital-strategy.ec.europa.eu/en/policies/112). Hors de l’Union, vérifiez le numéro des secours du pays visité. Ne perdez pas de temps à contacter votre assureur si votre pronostic vital est engagé.
+2. **Contactez l'assistance :** Dès que votre état est stabilisé, appelez le numéro de l'assistance 24 h/24 figurant sur votre contrat. Munissez-vous de votre numéro de police, du nom de l'hôpital et des coordonnées d'un proche. L’assistance peut étudier votre dossier et confirmer une prise en charge selon le contrat.
+3. **Gestion des frais :** Demandez si l’assistance peut adresser une garantie de paiement à l’hôpital. Ce règlement direct dépend du dossier, du contrat et de l’établissement ; une avance peut rester nécessaire. 
 4. **Prudence administrative :** Ne signez aucun document d'engagement de paiement illimité sans l'aval préalable de votre plateforme d'assistance.
 
 ## Ce que couvre généralement votre assurance
 
 | Poste de dépense | Modalités de prise en charge |
 | --- | --- |
-| Hospitalisation et chirurgie | Couvert jusqu'au plafond de frais médicaux du contrat |
-| Médecins, médicaments, examens | Remboursés sur présentation de factures, parfois avec franchise |
-| Nuits supplémentaires | Prises en charge si votre état de santé empêche le retour prévu |
-| Présence d'un proche | Transport et hébergement d'un proche après une durée minimale d'hospitalisation |
+| Hospitalisation et chirurgie | Soins admissibles dans les limites du contrat |
+| Médecins, médicaments, examens | Dépenses admissibles, sur justificatifs et selon la franchise |
+| Nuits supplémentaires | Si cette garantie figure au contrat et que les conditions sont remplies |
+| Présence d'un proche | Selon la garantie, la durée d’hospitalisation et les plafonds applicables |
 | Rapatriement sanitaire | Organisé si médicalement justifié — voir notre guide sur le [rapatriement et évacuation](key:evacuation-repatriation) |
 
 ## Cas particuliers : accidents et responsabilité

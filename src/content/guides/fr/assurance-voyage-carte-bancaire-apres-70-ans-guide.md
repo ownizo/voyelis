@@ -2,12 +2,12 @@
 lang: fr
 translationKey: card-over-70
 title: "Assurance voyage et carte bancaire après 70 ans : ce qu'il faut savoir"
-description: "Voyager après 70 ans nécessite de vérifier les limites d'âge de votre carte bancaire. Découvrez comment valider vos garanties pour partir sereinement."
+description: "Après 70 ans, vérifiez l’âge admissible pour chaque bénéficiaire, les conditions d’activation, les antécédents et les exclusions avant de partir."
 category: buying
 pubDate: 2026-12-17
 readingTime: 2
 order: 49
-seoTitle: "Assurance voyage carte bancaire après 70 ans : guide"
+seoTitle: "Carte bancaire après 70 ans : vérifier l’assurance voyage"
 related: ["credit-card", "two-policies", "over-80"]
 sources:
   - title: "Visa France — assurances et assistance en voyage"
@@ -24,7 +24,7 @@ Lorsque vous planifiez un voyage après 70 ans, il est crucial de ne pas présum
 
 ## Vérifiez vos garanties avant le départ
 
-Ne vous fiez pas uniquement au nom de votre carte bancaire. Contactez votre établissement bancaire pour confirmer si les frais médicaux, le rapatriement, l'annulation et la prise en charge des antécédents médicaux sont effectifs pour chaque voyageur, en fonction de son âge exact à la date de départ. Exigez systématiquement une confirmation écrite accompagnée de la notice d'information détaillée.
+Ne vous fiez pas uniquement au nom de votre carte bancaire. Contactez votre établissement bancaire pour confirmer si les frais médicaux, le rapatriement, l'annulation et la prise en charge des antécédents médicaux sont effectifs pour chaque voyageur, en fonction de son âge exact à la date de départ. Demandez une confirmation écrite des conditions et la notice d’information en vigueur ; cette confirmation ne remplace pas les exclusions du contrat.
 
 ## Méthodologie pour une protection adaptée
 
@@ -32,11 +32,11 @@ Pour évaluer votre situation, utilisez un comparateur en saisissant votre âge 
 
 ## Les documents indispensables à conserver
 
-Pour garantir la bonne gestion d'un éventuel sinistre, assurez-vous de détenir les documents suivants :
+Pour faciliter les démarches en cas de sinistre, conservez les documents suivants :
 
 - La notice complète d'assurance et d'assistance.
 - Les dates d'effet de vos garanties.
 - Les coordonnées précises pour effectuer une déclaration de sinistre.
-- La confirmation écrite de prise en charge.
+- La confirmation écrite des conditions d’admission ou d’activation, si disponible.
 
 Prenez le temps de relire attentivement les sections concernant les exclusions, le montant de la franchise, la durée maximale de séjour autorisée et les conditions obligatoires de paiement avec la carte. Si vous estimez que votre couverture actuelle est insuffisante, comparez les offres disponibles sur le marché en vous appuyant sur les documents contractuels. En cas de sinistre, n'oubliez jamais de signaler l'existence de tout autre contrat d'assurance susceptible d'intervenir en complément.

@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: fear-of-travelling
-title: "Can You Cancel a Trip Due to Fear of Travelling?"
-seoTitle: "Cancelling a Trip Due to Fear: Is It Covered?"
-description: "Standard travel insurance rarely covers fear of travel. Learn when official advice, medical certification, or specific policy types might offer protection for your trip."
+title: "Cancelling a trip when you feel unsafe: what insurance and package rights may cover"
+seoTitle: "Fear of Travel: Cancellation Cover and Package Rights"
+description: "Check when fear alone is excluded, how official travel advice or medical evidence may affect a claim, and the separate rights for eligible package holidays."
 category: cancellation
 pubDate: 2026-11-29
 readingTime: 3
@@ -25,7 +25,7 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-In short, standard travel insurance policies do not provide cover if you decide to cancel a trip simply because you are afraid to travel. Whether your concerns stem from a fear of an attack, a disease outbreak, or general political instability, these feelings are considered personal decisions rather than insured events. Standard cancellation cover is designed to protect you against specific, unforeseen, and verifiable occurrences, such as sudden illness, an accident, the death of a close relative, or significant damage to your home.
+In short, standard travel insurance policies do not provide cover if you decide to cancel a trip simply because you are afraid to travel. Whether your concerns stem from a fear of an attack, a disease outbreak, or general political instability, these feelings are considered personal decisions rather than insured events. Standard cancellation cover may respond to specified unforeseen events, such as illness, accidents, bereavement or damage to your home, depending on the listed reasons and exclusions.
 
 ## Why Fear Is Not a Covered Reason
 
@@ -38,7 +38,7 @@ While fear itself is not a valid reason for a claim, certain external factors or
 | Situation | Possible Outcome |
 | --- | --- |
 | Government advises against travel after you bought | Some policies cover cancellation |
-| Package holiday and extraordinary circumstances | Right to cancel without fee under EU package rules |
+| Eligible package holiday and unavoidable, extraordinary circumstances | Fee-free cancellation may apply if the qualifying impact on the package or transport is met under EU rules |
 | Cancel for any reason (CFAR) cover | Refund of a percentage, if conditions are met — see [CFAR](key:cfar) |
 | Doctor certifies a condition making you unfit to travel | Covered by some policies, subject to rules |
 
@@ -46,7 +46,7 @@ While fear itself is not a valid reason for a claim, certain external factors or
 
 If you have booked a package holiday, you may have additional protections. Under EU rules, if 'unavoidable and extraordinary circumstances' occur at your destination that significantly affect the performance of the package or your transport, you may be entitled to cancel your contract without paying a termination fee. You can find more information on these rights via the [Your Europe — Package travel: cancellation rights](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm) guide.
 
-Furthermore, if you have a diagnosed mental health condition, such as anxiety, that a medical professional certifies makes you unfit to travel, you might be able to claim. This is subject to your insurer's specific rules regarding pre-existing medical conditions. Always ensure you have declared all relevant health history when purchasing your policy.
+Furthermore, if you have a diagnosed mental health condition, such as anxiety, that a medical professional certifies makes you unfit to travel, you might be able to claim. This is subject to your insurer's specific rules regarding pre-existing medical conditions. Answer the insurer’s medical questions accurately and check whether the condition is covered or excluded before buying.
 
 ## Practical Steps Before You Cancel
 

@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: market-canada
-title: "Assurance voyage pour les Canadiens : destinations et calendrier 2027"
-seoTitle: "Assurance voyage Canada 2027 : destinations et conseils"
-description: "Découvrez les destinations préférées des Canadiens en 2027 et comment bien choisir votre assurance voyage pour la relâche, les longs week-ends et les séjours d'hiver."
+title: "Voyages des résidents du Canada : calendrier 2027 et assurance à vérifier"
+seoTitle: "Assurance voyage Canada : calendrier des départs 2027"
+description: "Préparez vos départs en 2027 selon les vacances scolaires et les longs week-ends. Comparez les garanties selon votre destination et votre régime provincial."
 category: markets
 pubDate: 2026-12-05
 readingTime: 4
@@ -31,19 +31,19 @@ En 2025, les Canadiens ont effectué 14,3 millions de voyages outre-mer, marquan
 
 ## Les destinations privilégiées des Canadiens
 
-Statistique Canada a recensé 14,3 millions de visites outre-mer en 2025. Le Mexique demeure la destination favorite à chaque trimestre, suivi par la France, le Royaume-Uni, la République dominicaine et l'Italie. L'Espagne, le Portugal, Cuba, le Japon et la Chine complètent cette liste des lieux les plus visités.
+Statistique Canada a recensé 14,3 millions de visites outre-mer en 2025. Selon [Statistique Canada](https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026029-eng.htm), les destinations outre-mer les plus visitées en 2025 étaient, dans l’ordre, le Mexique, la République dominicaine, la France, le Royaume-Uni et l’Italie. L’Espagne, le Portugal, Cuba, le Japon et la Chine sont d’autres destinations à envisager ; ces données historiques ne constituent pas une prévision pour 2027.
 
 Chaque destination impose des besoins spécifiques en matière d'assurance :
 
 - Mexique et Caraïbes : Les cliniques privées exigent souvent un paiement immédiat ou une garantie financière. Consultez [l'assurance voyage pour le Mexique](key:mexico) pour éviter les mauvaises surprises.
-- Europe (France, Italie, Espagne, Portugal) : Une couverture médicale robuste est indispensable pour répondre aux exigences locales. Voir [l'assurance voyage Schengen](key:schengen).
+- Europe (France, Italie, Espagne, Portugal) : Vérifiez les frais médicaux et le rapatriement, ainsi que l’assurance exigée le cas échéant par votre visa. Voir [l'assurance voyage Schengen](key:schengen).
 - États-Unis : Bien que le volume de voyages ait diminué, les coûts médicaux y restent les plus élevés au monde. Une couverture spécifique est cruciale ; voir [l'assurance voyage pour les États-Unis](key:usa).
 
 ## Calendrier des voyages 2027 : anticiper pour mieux protéger
 
 ### La semaine de relâche : de début mars à début avril
 
-C'est la période phare pour les familles. Au Québec, la relâche se déroule généralement début mars, selon le centre de services scolaire. En Ontario, la plupart des conseils scolaires ont fixé cette période du 15 au 19 mars 2027. La Colombie-Britannique privilégie souvent deux semaines à partir de la mi-mars, tandis que l'Alberta et le Manitoba ciblent la fin mars ou le début avril. Les destinations comme le Mexique, la République dominicaine et Cuba sont très prisées durant ces dates.
+C'est la période phare pour les familles. Au Québec, la relâche se déroule généralement début mars, selon le centre de services scolaire. En Ontario, le [calendrier scolaire provincial](https://www.ontario.ca/page/school-year-calendars) prévoit cette période du 15 au 19 mars 2027. Confirmez auprès de votre établissement. La Colombie-Britannique privilégie souvent deux semaines à partir de la mi-mars, tandis que l'Alberta et le Manitoba ciblent la fin mars ou le début avril. Les destinations comme le Mexique, la République dominicaine et Cuba sont très prisées durant ces dates.
 
 ### Pâques : le week-end du 26 au 29 mars 2027
 
@@ -59,9 +59,9 @@ L'Action de grâce (11 octobre 2027) offre une opportunité de voyage automnal d
 
 ## Points de vigilance pour votre couverture
 
-- Plafond des frais médicaux : Votre régime provincial ne couvre qu'une fraction des coûts et exclut systématiquement le rapatriement. Assurez-vous que vos plafonds sont suffisants ; voir [évacuation et rapatriement](key:evacuation-repatriation).
+- Plafond des frais médicaux : Votre régime provincial ou territorial peut ne rembourser qu’une faible partie des frais de soins ou d’évacuation, voire rien, selon les règles applicables. Consultez les [conseils officiels du Canada sur les assurances voyage](https://travel.gc.ca/travelling/documents/travel-insurance) et vérifiez vos plafonds ; voir [évacuation et rapatriement](key:evacuation-repatriation).
 - Durée du contrat : Si vous optez pour des [assurances annuelles](key:annual), vérifiez la durée maximale autorisée par voyage.
-- Protection annulation : Pour la relâche ou tout autre voyage, assurez le montant total dès la réservation ; voir [l'assurance annulation](key:cancellation).
+- Protection annulation : Pour la relâche ou tout autre voyage, vérifiez le montant non remboursable, les motifs couverts et les délais de souscription dès la réservation ; voir [l'assurance annulation](key:cancellation).
 - État de santé : Les conditions préexistantes doivent être déclarées pour éviter tout refus de prise en charge ; voir [les maladies préexistantes](key:pre-existing).
 
 En résumé, la clé d'un voyage réussi réside dans l'anticipation. Que vous partiez pour une semaine de relâche ou un long séjour hivernal, comparez les offres pour obtenir des garanties adaptées à votre profil et à votre destination.

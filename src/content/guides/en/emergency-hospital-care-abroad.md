@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: accident-hospital
-title: "Emergency Hospital Care Abroad: A Step-by-Step Guide"
-seoTitle: "Accident or Hospitalised Abroad: What to Do"
-description: "Learn the essential steps to take if you are hospitalised abroad, including contacting your insurer, managing medical payments, and organising your return home."
+title: "Hospitalised abroad? Emergency help, insurer assistance and claims"
+seoTitle: "Accident or Hospital Admission Abroad: Steps and Claims"
+description: "Find out what to do after a medical emergency abroad, how to contact assistance, request payment authorisation and keep documents for your claim."
 category: claims
 pubDate: 2026-11-29
 readingTime: 3
@@ -22,14 +22,14 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-Experiencing an accident or requiring hospitalisation while travelling is a stressful event. Knowing exactly how to navigate the process can ensure you receive the necessary care while protecting your finances. In any life-threatening situation, your priority must always be to contact local emergency services immediately. For Europe and many other regions, 112 is the universal emergency number.
+Experiencing an accident or requiring hospitalisation while travelling is a stressful event. Knowing exactly how to navigate the process can ensure you receive the necessary care while protecting your finances. In any life-threatening situation, your priority must always be to contact local emergency services immediately. The [EU emergency number](https://digital-strategy.ec.europa.eu/en/policies/112) is 112 throughout the EU. Elsewhere, verify the local emergency number before travelling rather than assuming it is the same.
 
 ## The first hours after an incident
 
 Once you are stable or have received initial emergency care, your next step is to contact your insurer's 24/7 assistance line. This number is typically found on your policy documents. It is advisable to save this contact information offline before you depart and share it with a trusted contact at home.
 
 1. Contact the assistance line: Provide your policy number, the name of the hospital, and a direct contact number. If you are unable to call, ask a companion or hospital staff to assist you.
-2. Secure a payment guarantee: The assistance team will coordinate with the medical facility to issue a guarantee of payment. This is crucial for avoiding large upfront costs for hospital admissions.
+2. Request a payment guarantee: ask the assistance team whether direct settlement can be arranged with the hospital. It depends on the policy, claim assessment and facility; you may still need to pay expenses yourself.
 3. Exercise caution with paperwork: Do not sign any open-ended financial commitments or liability waivers without first consulting your insurance provider's assistance team.
 
 ## What insurance typically covers
@@ -38,10 +38,10 @@ Travel insurance policies vary, but most include provisions for medical emergenc
 
 | Item | Usual cover |
 | --- | --- |
-| Hospital and surgery | Up to the medical limit |
-| Doctors, medicines, tests | Reimbursed, sometimes with an excess |
-| Extra nights for you or a companion | If you cannot travel as planned |
-| Relative to bedside | Travel and hotel for one person, after a minimum stay |
+| Hospital and surgery | Eligible treatment subject to medical limits and exclusions |
+| Doctors, medicines, tests | Eligible expenses, subject to terms and any excess |
+| Extra nights for you or a companion | If included and the missed return is a covered event |
+| Relative to bedside | If included, eligible travel and accommodation subject to any minimum stay and limit |
 | Transfer or repatriation | When medically justified — see [evacuation and repatriation](key:evacuation-repatriation) |
 
 ## Managing accidents and liability

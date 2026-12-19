@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: cheapest-vs-best
-title: "Cheapest vs Best Travel Insurance: Where Savings Come From"
-seoTitle: "Cheapest vs Best Travel Insurance: Value Guide"
-description: "Understand how cheap travel insurance differs from comprehensive cover and learn how to identify the best value for your specific trip needs."
+title: "Cheap travel insurance or better value? Compare what your premium actually buys"
+seoTitle: "Cheap Travel Insurance: Compare Limits, Excess and Value"
+description: "Compare medical limits, excesses, cancellation, exclusions and assistance before choosing a cheaper policy. Match cover to your destination and situation."
 category: essentials
 pubDate: 2026-11-29
 readingTime: 3
@@ -37,7 +37,7 @@ The price gap between a basic policy and a more comprehensive one is often negli
 
 ## When a basic policy may suffice
 
-Choosing a lower-cost policy might be appropriate if you are taking a short city break within Europe, provided you hold a valid GHIC or EHIC card, have no significant prepaid costs, and are not planning high-risk activities. See our guide on [EHIC vs travel insurance](key:ehic) for more details. You might also consider a basic policy if you already possess robust coverage through other means, such as premium credit card benefits. Always verify the specific terms of your credit card insurance before relying on it exclusively, as detailed in our guide on [credit card insurance](key:credit-card).
+A lower-cost policy may suit a short European city break with limited prepaid costs and no planned high-risk activities, if it meets your medical and repatriation needs. A GHIC or EHIC can help with eligible public healthcare but does not replace suitable insurance. See our guide on [EHIC vs travel insurance](key:ehic) for more details. You might also consider a basic policy if you already possess robust coverage through other means, such as premium credit card benefits. Always verify the specific terms of your credit card insurance before relying on it exclusively, as detailed in our guide on [credit card insurance](key:credit-card).
 
 ## When low-cost cover is a false economy
 
@@ -53,8 +53,8 @@ Other situations where comprehensive cover is vital include:
 To secure the best value, follow a structured approach rather than simply selecting the lowest premium:
 
 1. Identify the specific cover your trip requires before comparing prices.
-2. Adjust your excess or remove unnecessary add-ons, such as specific sports cover, rather than reducing your medical limit.
+2. Choose an excess you could afford to pay and remove only optional benefits for risks you do not face; for example, do not remove sports cover if you plan to take part in an activity that requires it.
 3. If you travel frequently, consider an [annual policy](key:annual), which often proves more cost-effective than purchasing individual policies for each journey.
 4. Always review the Insurance Product Information Document (IPID) for the top two or three cheapest quotes that meet your minimum requirements to understand exactly what is excluded.
 
-The most effective travel insurance is the least expensive policy that provides sufficient coverage for your actual needs. On Voyelis, you can sort offers by cover level to clearly visualise the trade-off between price and protection.
+Value means paying a reasonable premium for a policy whose limits, exclusions and assistance arrangements match the risks you need to cover. On Voyelis, you can sort offers by cover level to clearly visualise the trade-off between price and protection.

@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: cancellation-only-vs-full
-title: "Assurance annulation seule ou multirisque : comment choisir ?"
-seoTitle: "Assurance annulation seule ou multirisque : le comparatif"
-description: "Vous hésitez entre une assurance annulation seule ou une multirisque ? Découvrez les différences essentielles pour protéger votre budget et votre santé en voyage."
+title: "Annulation seule ou assurance multirisque : quelle protection manque à votre voyage ?"
+seoTitle: "Annulation seule ou multirisque : comparer les garanties"
+description: "Comparez une annulation seule et une multirisque : frais non remboursables, soins, assistance, rapatriement et conditions à vérifier avant de souscrire."
 category: cancellation
 pubDate: 2026-11-29
 readingTime: 3
@@ -25,16 +25,16 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-Choisir entre une assurance annulation seule et une formule multirisque est une étape cruciale pour sécuriser votre budget et votre santé. Si l'assurance annulation protège les sommes déjà versées en cas d'empêchement avant le départ, la multirisque étend cette protection à l'ensemble de votre séjour. Voici comment orienter votre décision selon votre profil et votre destination.
+Choisir entre une assurance annulation seule et une formule multirisque est une étape cruciale pour sécuriser votre budget et votre santé. L’assurance annulation peut rembourser des frais non récupérables lorsque le motif est prévu au contrat. Une formule multirisque peut ajouter des garanties pendant le séjour, selon ses propres conditions. Voici comment orienter votre décision selon votre profil et votre destination.
 
 ## Comparatif des garanties
 
 | Garantie | Annulation seule | Multirisque |
 | --- | --- | --- |
-| Remboursement avant départ | Oui | Souvent |
+| Remboursement avant départ | Selon les motifs couverts | Si l’annulation est incluse |
 | Interruption de séjour | Parfois | Souvent |
-| Frais médicaux à l’étranger | Non | Oui |
-| Rapatriement et assistance | Non | Oui |
+| Frais médicaux à l’étranger | Non | Vérifier le plafond et les exclusions |
+| Rapatriement et assistance | Non | Vérifier les garanties et leur mise en œuvre |
 | Bagages, retard, RC | Non | En général |
 
 ## Quand privilégier l'annulation seule
@@ -46,10 +46,10 @@ L'assurance annulation seule est pertinente si vous disposez déjà d'une couver
 
 ## Pourquoi la multirisque est souvent indispensable
 
-Pour la majorité des séjours à l'étranger, l'annulation seule est insuffisante car elle ne couvre aucun incident survenu une fois arrivé à destination. La multirisque devient nécessaire dès lors que :
+Pour la majorité des séjours à l'étranger, l'annulation seule est insuffisante car elle ne couvre aucun incident survenu une fois arrivé à destination. Examinez tout particulièrement une formule incluant des garanties pendant le séjour si :
 
 - Vous voyagez hors d'Europe, où les frais médicaux peuvent atteindre des montants très élevés sans prise en charge publique.
-- Vous êtes [senior](product:senior) ou souffrez d'une pathologie préexistante, nécessitant une assistance médicale dédiée et un rapatriement sanitaire rapide.
+- Vous êtes [senior](product:senior) ou avez une pathologie préexistante : vérifiez les limites d’âge, les déclarations, les exclusions et les conditions d’assistance et de rapatriement.
 - Votre séjour implique des activités à risque, des déplacements dans des zones isolées ou une durée prolongée.
 
 ## L'importance des motifs de garantie
@@ -58,4 +58,4 @@ Le nom du contrat ne fait pas tout. La qualité de votre protection dépend avan
 
 ## Conseils pour votre décision
 
-Avant de souscrire, vérifiez toujours les conditions générales de votre carte bancaire ou de vos contrats existants. Pour les voyages à forfait, consultez les informations officielles sur les [droits en cas de voyage à forfait](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm) fournies par l'Union européenne. En résumé, l'annulation protège votre budget avant le départ, tandis que l'assurance voyage multirisque assure votre sécurité sur place. Pour la plupart des destinations internationales, combiner ces deux niveaux de protection est la stratégie la plus prudente.
+Avant de souscrire, vérifiez toujours les conditions générales de votre carte bancaire ou de vos contrats existants. Pour les voyages à forfait, consultez les informations officielles sur les [droits en cas de voyage à forfait](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm) fournies par l'Union européenne. En résumé, l’annulation et les garanties pendant le voyage répondent à des risques différents. Pour un séjour à l’étranger, vérifiez que vos contrats couvrent les besoins identifiés, sans supposer que toutes les situations seront indemnisées.
