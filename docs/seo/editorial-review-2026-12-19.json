@@ -2392,5 +2392,712 @@
         "value": "      note: \"Availability depends on age, residence and dates. These examples were returned for a search without cancellation cover. Visa refusal premium refunds are separate from trip cancellation insurance.\""
       }
     ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-gold-mastercard",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Gold Mastercard : guide des garanties",
+        "value": "Gold Mastercard en voyage : comparer les garanties de sa banque"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Gold Mastercard : que faut-il vérifier ?",
+        "value": "Gold Mastercard : assurance et assistance en voyage"
+      },
+      {
+        "field": "description",
+        "expected": "Analysez les garanties de votre carte Gold Mastercard : paiement, bénéficiaires, limites de couverture et nécessité d'une assurance complémentaire.",
+        "value": "Avec une Gold Mastercard émise en France, vérifiez l’assistance médicale, les paiements qui activent l’assurance, les plafonds et les exclusions."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La question n’est pas seulement de savoir si la Gold Mastercard inclut une assurance voyage, mais de vérifier les garanties réellement attachées à votre carte et à vos réservations. Les contrats peuvent évoluer, y compris au sein d’une même gamme bancaire. Il est donc indispensable de vérifier les conditions spécifiques à votre émetteur.",
+        "value": "Avant de payer un vol avec une Gold Mastercard émise en France, distinguez les prestations d’assistance de l’assurance liée au règlement du voyage. Le nom de la carte ne suffit pas pour déterminer qui est assuré, pour quelle durée et à quelles conditions : prenez la notice de votre banque."
+      },
+      {
+        "expected": "Le coût d’une location de voiture se traite séparément dans les conditions générales.",
+        "value": "Pour une voiture de location, consultez la garantie dommages et vol du véhicule séparément de la responsabilité civile et de la protection médicale."
+      },
+      {
+        "expected": "Pour vos déplacements en Europe, n'oubliez pas de vous munir de votre",
+        "value": "Si vous êtes éligible lors d’un séjour en Europe, pensez à demander votre"
+      },
+      {
+        "expected": "Deux contrats ne permettent pas d’être indemnisé deux fois pour la même dépense.",
+        "value": "Pour les garanties indemnitaires, vous ne pouvez pas recevoir davantage que le préjudice indemnisable ; les conditions des prestations forfaitaires peuvent différer."
+      },
+      {
+        "expected": "Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.",
+        "value": "Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats proposés, et les garanties de la carte relèvent de l’émetteur et de son assureur."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Cela dépend de la garantie. Vérifiez séparément assurance et assistance, ainsi que les paiements partiels ou en points.\"",
+        "value": "    a: \"Vérifiez séparément les conditions d’assistance et d’assurance de votre banque, notamment en cas de règlement partiel ou en points.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-mastercard-world-elite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Mastercard World Elite : décryptage des garanties",
+        "value": "Mastercard World Elite : assurance voyage, croisières et proches"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Mastercard World Elite : décrypter vos garanties voyage",
+        "value": "World Elite Mastercard : vérifiez votre assurance voyage"
+      },
+      {
+        "field": "description",
+        "expected": "Comprenez les limites et garanties réelles de votre carte Mastercard World Elite pour vos voyages : plafonds, bénéficiaires et nécessité d'une assurance complémentaire.",
+        "value": "Avant une croisière ou un long séjour, examinez les notices de votre World Elite émise en France : assistance, bénéficiaires, exclusions et plafonds."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La question n’est pas seulement de savoir si la Mastercard World Elite inclut une assurance voyage, mais de vérifier les garanties réellement attachées à votre carte et à vos réservations. Les contrats peuvent évoluer, y compris au sein d’une même gamme bancaire.",
+        "value": "Vous partez en croisière avec une Mastercard World Elite émise en France ? Vérifiez d’abord comment votre banque définit le voyage et les bénéficiaires, puis quelle assistance médicale s’applique à bord et à terre. Le statut premium ne garantit pas la couverture de chaque situation."
+      },
+      {
+        "expected": "Pour les voyageurs seniors, vérifiez systématiquement si les affections préexistantes sont prises en charge, ce qui est rarement le cas avec les cartes bancaires standards.",
+        "value": "Si vous voyagez avec des antécédents médicaux, vérifiez les définitions, exclusions et conditions de stabilité auprès de l’assureur de votre carte ; son niveau de gamme ne suffit pas."
+      },
+      {
+        "expected": "deux contrats ne permettent pas d’être indemnisé deux fois pour la même dépense.",
+        "value": "pour les garanties indemnitaires, le cumul des remboursements ne doit pas dépasser le préjudice indemnisable."
+      },
+      {
+        "expected": "Pour vos déplacements en Europe, n'oubliez pas de vous munir de votre",
+        "value": "Si vous êtes éligible lors d’un séjour en Europe, pensez à demander votre"
+      },
+      {
+        "expected": "Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.",
+        "value": "Voyelis est un site de marketing et de comparaison. HelloSafe distribue les contrats proposés ; l’assureur de votre banque reste compétent pour les garanties de la carte."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-visa-premier",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Visa Premier : décryptage des garanties",
+        "value": "Visa Premier : assurance voyage, paiements et assistance médicale"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Visa Premier : comprendre vos garanties voyage",
+        "value": "Visa Premier : paiement du voyage et garanties d’assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Analysez les garanties de votre carte Visa Premier : conditions de paiement, bénéficiaires et nécessité d'une assurance voyage complémentaire pour vos séjours.",
+        "value": "Visa Premier émise en France : distinguez assistance médicale et assurance, vérifiez le paiement des réservations, la durée de couverture et les exclusions."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La question primordiale pour tout voyageur n'est pas seulement de savoir si votre carte Visa Premier inclut une assurance voyage, mais de vérifier précisément les garanties attachées à votre carte et à vos réservations. Les contrats bancaires évoluent régulièrement, et les conditions peuvent varier significativement au sein d'une même gamme de cartes.",
+        "value": "Le vol a été réglé par Visa Premier, mais l’hôtel par virement : la garantie annulation s’applique-t-elle aux deux ? Pour répondre, prenez la notice de votre carte émise en France et distinguez les conditions de paiement des conditions d’assistance médicale."
+      },
+      {
+        "expected": "Les services incluent généralement la modification ou l'annulation du voyage, les retards de transport, la location de véhicule et les secours en montagne. La notice d'information délivrée par votre banque demeure le seul document juridique déterminant.",
+        "value": "Visa cite notamment l’annulation ou la modification, les retards, la location de véhicule et la montagne. Vérifiez séparément les bénéficiaires, la durée et les exclusions : la FAQ générale ne remplace pas les notices d’assurance et d’assistance fournies par votre banque."
+      },
+      {
+        "expected": "deux contrats ne permettent pas d'être indemnisé deux fois pour la même dépense.",
+        "value": "pour les garanties indemnitaires, vous ne pouvez pas être remboursé au-delà du préjudice indemnisable."
+      },
+      {
+        "expected": "Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.",
+        "value": "Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats proposés, sans se substituer à l’assureur de votre carte."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Cela dépend de la garantie. Vérifiez séparément assurance et assistance, ainsi que les paiements partiels ou en points.\"",
+        "value": "    a: \"La FAQ Visa distingue en général l’assistance médicale liée à la carte valide et les assurances liées au paiement avant le sinistre. Les notices de votre banque précisent les conditions.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-grossesse",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage et grossesse : garanties, limites et conseils",
+        "value": "Voyager enceinte : quelles garanties d’assurance contrôler ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage et grossesse : guide des garanties",
+        "value": "Assurance voyage grossesse : urgences et limite de terme"
+      },
+      {
+        "field": "description",
+        "expected": "Voyager enceinte demande de la vigilance. Découvrez ce qui est réellement pris en charge par votre assurance voyage en cas de complications et les points de vigilance avant votre départ.",
+        "value": "Vérifiez les complications imprévues, la limite de terme, l’annulation, les frais du nouveau-né et les règles de la compagnie avant de voyager enceinte."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Voyager enceinte nécessite une préparation rigoureuse pour sécuriser votre protection médicale et financière. Il est essentiel de comprendre que, pour la majorité des assureurs, la grossesse n'est pas considérée comme une maladie. Par conséquent, le suivi prénatal, les échographies de routine et l'accouchement normal ne sont jamais pris en charge par une assurance voyage classique.",
+        "value": "La grossesse n’est pas en elle-même une maladie. Les contrats voyage usuels excluent souvent les soins prénataux de routine et un accouchement normal ou programmé. Pour connaître la couverture d’une complication imprévue, vérifiez la clause grossesse et la limite de terme avant de réserver."
+      },
+      {
+        "expected": "La plupart des polices d'assurance voyage, souscrites via des intermédiaires comme HelloSafe, prévoient une couverture pour les complications imprévues. Cela inclut :",
+        "value": "Certains contrats distribués par des intermédiaires comme HelloSafe couvrent des complications imprévues, dans les conditions de la police. Vérifiez notamment :"
+      },
+      {
+        "expected": "Le rapatriement sanitaire, si le médecin de l'assureur juge que votre état de santé rend le retour nécessaire et que le voyage est devenu dangereux.",
+        "value": "Le rapatriement sanitaire si l’état de santé le justifie, si le transfert est médicalement réalisable et si les conditions de la garantie d’assistance sont remplies."
+      },
+      {
+        "expected": "L'annulation du séjour, uniquement si une complication médicale est attestée par un certificat médical, sous réserve des conditions spécifiques de votre contrat.",
+        "value": "L’annulation du séjour si un motif prévu au contrat survient, par exemple une complication imprévue attestée médicalement. Le certificat ne suffit pas à lui seul."
+      },
+      {
+        "expected": "Au-delà de ce seuil, aucune garantie ne pourra être actionnée en cas de problème.",
+        "value": "Au-delà de ce seuil, les complications liées à la grossesse peuvent être exclues ; vérifiez si les autres garanties restent applicables."
+      },
+      {
+        "expected": "Il est crucial de ne pas confondre \"urgence\" et \"suivi\". Les éléments suivants sont quasi systématiquement exclus des garanties :",
+        "value": "Distinguez les urgences couvertes des soins planifiables. Vérifiez particulièrement les exclusions concernant :"
+      },
+      {
+        "expected": "Un enfant né pendant votre séjour n'est pas couvert par le contrat des parents.",
+        "value": "Un enfant né pendant le séjour n’est pas nécessairement assuré par le contrat des parents ; une garantie expresse peut être nécessaire."
+      },
+      {
+        "expected": "Les compagnies aériennes imposent leurs propres restrictions, souvent plus strictes que celles des assureurs, et exigent fréquemment un certificat médical à partir d'une certaine semaine de grossesse.",
+        "value": "Les compagnies aériennes fixent leurs propres limites et peuvent exiger un certificat médical à partir d’un certain terme. Vérifiez séparément ces conditions et celles de l’assurance."
+      },
+      {
+        "expected": "Pour plus d'informations sur les soins à l'étranger, consultez le site officiel",
+        "value": "Pour les soins lors d’un séjour en Europe et la CEAM, consultez le site officiel"
+      },
+      {
+        "expected": "Le deuxième trimestre est souvent considéré comme la période la plus confortable pour voyager. Toutefois, la prudence reste de mise. Ne voyagez jamais au-delà de la semaine autorisée par votre contrat d'assurance et par la compagnie aérienne. En cas de doute, privilégiez la proximité ou reportez votre séjour.",
+        "value": "Le deuxième trimestre est souvent plus confortable, mais il n’est pas adapté à toutes les situations. Discutez de votre projet, des risques infectieux et des longs trajets avec votre médecin ou sage-femme. Vérifiez le terme à l’aller et au retour, et demandez à l’assureur une confirmation écrite des garanties pertinentes."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"La grossesse n’est pas une maladie : le suivi et un accouchement normal ne sont pas couverts. Beaucoup de contrats couvrent en revanche les complications imprévues jusqu’à une semaine de grossesse définie, variable selon l’assureur.\"",
+        "value": "    a: \"Les soins de routine et l’accouchement normal sont souvent exclus. Certaines polices couvrent les complications imprévues jusqu’à un terme défini, sous réserve de leurs conditions.\""
+      },
+      {
+        "expected": "    a: La grossesse en elle-même n’est généralement pas un motif garanti. Une complication attestée par un médecin, ou une contre-indication à une vaccination obligatoire, peut l’être selon le contrat.",
+        "value": "    a: \"Une grossesse sans complication n’est généralement pas un motif garanti. Vérifiez les motifs d’annulation prévus au contrat, notamment une complication imprévue attestée ou une contre-indication médicale applicable.\""
+      },
+      {
+        "expected": "    a: En général non. Un enfant né pendant le voyage n’est pas assuré par le contrat des parents, d’où l’importance d’éviter de voyager en fin de grossesse.",
+        "value": "    a: \"Ne présumez pas que le nouveau-né est assuré : vérifiez la présence d’une garantie expresse et les frais néonataux, ainsi que les conditions d’assistance et les conseils médicaux.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/how-to-compare-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "How to Compare Travel Insurance: A Practical Guide",
+        "value": "Compare travel insurance in five steps: cover before price"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "How to Evaluate Travel Insurance Policies Effectively",
+        "value": "Compare travel insurance: cover, exclusions and price"
+      },
+      {
+        "field": "description",
+        "expected": "Learn how to compare travel insurance by prioritising medical limits, policy excesses, and exclusions to find the best cover for your specific trip requirements.",
+        "value": "Compare medical and evacuation limits, excesses, exclusions and cancellation benefits for your trip before choosing on price."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "These 1 factors are the primary inputs used to generate valid quotes on Voyelis.",
+        "value": "Enter the requested trip, residence and traveller details accurately. Read the policy eligibility rules and disclose medical conditions when the insurer asks; do not assume a quote confirms acceptance."
+      },
+      {
+        "expected": "Use this 2-step mental check to evaluate the core medical components of any policy:",
+        "value": "Compare the core benefits against the potential loss at your destination:"
+      },
+      {
+        "expected": "| Repatriation / evacuation | At actual cost |",
+        "value": "| Repatriation / evacuation | Check eligible transfers, medical necessity, authorisation and the financial limit |"
+      },
+      {
+        "expected": "| Direct payment | Insurer pays the hospital |",
+        "value": "| Direct payment | Ask whether the assistance service can arrange payment for eligible care |"
+      },
+      {
+        "expected": "| Personal liability | A meaningful limit, especially if you drive or ski |",
+        "value": "| Personal liability | Check the relevant activities; motor vehicle liability typically requires separate insurance |"
+      },
+      {
+        "expected": "There are 3 critical areas to review:",
+        "value": "Review the following:"
+      },
+      {
+        "expected": "Customise your policy based on 4 specific needs.",
+        "value": "Choose benefits according to your particular itinerary."
+      },
+      {
+        "expected": "If two policies offer identical coverage, the cheaper one is the logical choice.",
+        "value": "When benefits, eligibility, exclusions, limits, excesses and service arrangements are comparable, price can help you choose."
+      },
+      {
+        "expected": "The price difference is often negligible when compared to the potential cost of 5 nights in a hospital.",
+        "value": "A small saving on the premium may be poor value if essential medical costs are not covered."
+      },
+      {
+        "expected": "Every offer includes direct links to the Insurance Product Information Document (IPID) and full policy conditions.",
+        "value": "Open the available IPID and full policy conditions for each offer; if any document is missing, request it from the intermediary before buying."
+      },
+      {
+        "expected": "Voyelis receives a commission from HelloSafe for purchases, which does not influence the presentation or ranking of these offers.",
+        "value": "Voyelis is a marketing and comparison site and receives a commission from HelloSafe for purchases through its links. HelloSafe distributes the offers; insurers provide coverage."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: In the IPID (insurance product information document) and the general conditions, linked with each offer. The IPID summarises what is and is not covered on two pages.",
+        "value": "    a: \"Read the IPID summary and the full policy terms, available with the offer or on request from the intermediary. The full terms set out the applicable conditions and exclusions.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/flight-delay-cancellation-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Flight Delays and Cancellations: Airline Obligations vs Travel Insurance",
+        "value": "Flight delayed or cancelled? Airline rights and insurance claims explained"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Flight Delay & Cancellation: Insurance vs Airline Rights",
+        "value": "Flight disruptions: airline rights and insurance claims"
+      },
+      {
+        "field": "description",
+        "expected": "Understand your rights when flights are delayed or cancelled. Learn how airline compensation works and how travel insurance covers your additional losses.",
+        "value": "Check the airline's duties, current EU and UK rules, October 2027 EU changes, and when insurance may cover extra expenses."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Your first point of contact is always the airline. Under EU and UK regulations, airlines are legally obligated to provide care, re-routing, or refunds, and in specific circumstances, financial compensation. Travel insurance acts as a secondary safety net, covering costs that the airline is not required to pay, such as non-refundable accommodation or missed experiences.",
+        "value": "Start with the operating airline where the passenger-rights rules apply. Care, rerouting, refunds and compensation depend on the disruption and the applicable rules. Travel insurance may cover eligible losses left unpaid, such as a non-refundable hotel or missed excursion, but only where the policy includes the relevant event."
+      },
+      {
+        "expected": "Care: The airline must provide meals, refreshments, and hotel accommodation if a significant delay occurs.",
+        "value": "Care: eligible passengers are entitled to reasonable refreshments or meals once the relevant delay thresholds are reached and overnight accommodation where necessary."
+      },
+      {
+        "expected": "While compensation thresholds and amounts (€250, €400, €600) remain consistent, the new regulation introduces:",
+        "value": "The basic compensation amounts (€250, €400, €600) remain, but the amended text specifies a delay at arrival exceeding three hours and includes conditions and reductions. Changes include:"
+      },
+      {
+        "expected": "Faster Refunds: Airlines must process refunds within 7 days of your request.",
+        "value": "Refunds: applicable refunds are due within 7 days under the relevant provisions; the starting point depends on the situation."
+      },
+      {
+        "expected": "Self-Rebooking Rights: If an airline fails to offer a comparable flight within 3 hours, you may book your own and claim reimbursement up to 400% of the original ticket price.",
+        "value": "Self-rerouting: where you choose to continue and the airline fails to offer comparable transport within 3 hours, reasonable and necessary rerouting expenses may qualify, capped at 400% of the ticket price including applicable intermediation fees."
+      },
+      {
+        "expected": "Accommodation Caps: A potential 3-night limit on hotel stays when the disruption is caused by extraordinary circumstances.",
+        "value": "Accommodation: a possible 3-night cap for unavoidable extraordinary circumstances, subject to exceptions for specified passengers with particular needs."
+      },
+      {
+        "expected": "Conversely, strikes involving airport security, ground staff, or air traffic control are typically classified as extraordinary.",
+        "value": "External airport or air traffic control strikes may be extraordinary circumstances. Compensation still depends on the cause, its connection to the disruption and the reasonable measures taken."
+      },
+      {
+        "expected": "Insurers will not cover disruptions that were public knowledge before you purchased your policy, such as a named storm or a pre-announced strike.",
+        "value": "Policies often exclude events already known at purchase, such as a pre-announced strike or a named storm. Check the definition and the actual timing."
+      },
+      {
+        "expected": "Submit your claim to the airline first. If your expenses exceed the airline's liability, or if the airline is not required to cover specific losses, submit a claim to your travel insurance provider.",
+        "value": "Ask the airline for what it owes and notify the insurer promptly under its reporting requirements. For other eligible losses, submit the evidence required by your policy; avoid claiming twice for the same expense."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Generally yes. Insurers deduct what the airline must pay you under passenger rights rules; some ask you to show that you claimed from the airline before paying.",
+        "value": "    a: \"Often the carrier is responsible for statutory entitlements. Notify the insurer within its reporting deadline, follow the claims procedure and disclose any airline reimbursement; the same expense cannot be reimbursed twice.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/missed-flight-connection-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "When Travel Insurance Covers Missed Flights and Connections",
+        "value": "Missed a flight or connection? What insurers require to pay"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Missed Flight Insurance: When Are You Covered?",
+        "value": "Missed flight and connection insurance: covered causes"
+      },
+      {
+        "field": "description",
+        "expected": "Travel insurance covers missed flights only for specific, unforeseen events. Learn how to protect your journey when using separate tickets or complex itineraries.",
+        "value": "Missed departure cover requires a listed cause, reasonable connection time and proof. Check the difference between single bookings and separate tickets."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "the airline is responsible for re-routing you to your final destination. If you arrive at your destination 3+ hours late, you may be entitled to compensation under specific regulations;",
+        "value": "the carrier may owe rerouting under applicable passenger-rights rules. If you arrive 3+ hours late, compensation may also be due under the current EU rules, subject to eligibility and extraordinary circumstances;"
+      },
+      {
+        "expected": "the second airline considers you a no-show if you miss the departure. In this scenario, your travel insurance policy with missed connection cover is vital to help pay for a new ticket.",
+        "value": "the second booking may be treated as a no-show. Any reimbursement for a replacement ticket depends on the separate-ticket conditions, eligible cause, connection time and limits in your insurance."
+      },
+      {
+        "expected": "book your connections on a single ticket to ensure airline liability.",
+        "value": "book connecting flights on a single reservation where practical, and check which rules apply to the carrier and route."
+      },
+      {
+        "expected": "Certain specialist policies provide cover to help you join your ship at the next port of call;",
+        "value": "Some policies may pay eligible costs to join your ship at a later port, subject to the cause and terms;"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: If both flights were on a single booking, the airline must re-route you and may owe compensation under EU rules. With separate tickets, the second airline owes you nothing and insurance with missed connection cover becomes important.",
+        "value": "    a: \"On a single reservation, applicable passenger-rights rules may require rerouting and compensation. With separate tickets the missed onward flight may be a no-show; check whether your policy covers the itinerary and cause.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/schengen-travel-insurance-us-citizens",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Schengen Travel Insurance for US Citizens: What You Need to Know",
+        "value": "US passport holders visiting Schengen: travel insurance and visa requirements"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Schengen Travel Insurance for US Citizens: Essential Guide",
+        "value": "Schengen insurance for US citizens: visa and cover rules"
+      },
+      {
+        "field": "description",
+        "expected": "US citizens visiting the Schengen Area are not required to show insurance at the border. Learn why coverage remains vital and when it becomes a mandatory requirement for long-stay visas.",
+        "value": "Ordinary US passport short stays are generally visa-exempt. Check insurance requirements for visa applicants, long stays, ETIAS and medical cover."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While you are not required to present proof of insurance at the border for short-term visits, relying on domestic health plans or Medicare is a significant financial risk.",
+        "value": "Ordinary visa-exempt short-stay visitors are not generally subject to the Visa Code insurance requirement. Check how your US health plan and Medicare would respond abroad; costs outside their cover can be substantial."
+      },
+      {
+        "expected": "Most US-based health insurance plans and Medicare do not provide coverage for medical care received abroad, leaving you personally liable for potentially significant hospital bills.",
+        "value": "Coverage under US private health plans varies; Medicare generally does not pay for care abroad except in limited circumstances. Confirm your own benefits and arrange appropriate travel protection."
+      },
+      {
+        "expected": "Yes — at least 30,000,",
+        "value": "Yes — at least €30,000,"
+      },
+      {
+        "expected": "you will almost certainly be required to provide proof of health insurance",
+        "value": "you may need to provide evidence of health insurance"
+      },
+      {
+        "expected": "which will cost 20 and remain valid for 8 years.",
+        "value": "which is expected to cost €20 (subject to fee exemptions) and be valid for up to three years or until the associated passport expires, whichever is earlier."
+      },
+      {
+        "expected": "some countries mandate insurance for all visitors, regardless of nationality.",
+        "value": "some destinations have specific visitor-insurance requirements; territorial, visa and nationality exceptions can apply."
+      },
+      {
+        "expected": "Requires coverage of at least 10,000.",
+        "value": "Check the medical insurance requirement, commonly a minimum of €10,000, and exemptions for your itinerary."
+      },
+      {
+        "expected": "Countries such as Cuba, [Kenya and Tanzania](key:kenya-tanzania) also have specific local government policies regarding visitor insurance.",
+        "value": "Cuba has its own visitor-insurance rules; requirements in [Kenya and Tanzania](key:kenya-tanzania) differ by destination and implementation date, particularly Zanzibar. Check the latest official advice before travel."
+      },
+      {
+        "expected": "The cost of medical evacuation back to the US is significant and must be covered by your policy.",
+        "value": "Check emergency evacuation, medically appropriate repatriation, the authorised destination and any financial limits in your policy."
+      },
+      {
+        "expected": "ensure your policy covers trip cancellation.",
+        "value": "check whether trip cancellation is included, including covered reasons, purchase timing and non-refundable costs."
+      },
+      {
+        "expected": "your premium is determined by your country of residence, not your nationality.",
+        "value": "your country of residence is a key input; eligibility may also depend on other factors, and nationality determines many visa rules."
+      },
+      {
+        "expected": "[30,000 or 50,000 of cover]",
+        "value": "[€30,000 or €50,000 of cover]"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Not to enter. US citizens can visit the Schengen Area visa-free for up to 90 days in any 180-day period and are not required to show insurance at the border. Insurance is strongly recommended because US health plans and Medicare generally do not cover care in Europe.",
+        "value": "    a: \"Ordinary US passport holders visiting visa-free for up to 90 days in any 180-day period are not generally subject to the Visa Code insurance requirement. Verify your health plan abroad; Medicare generally excludes foreign care except limited exceptions.\""
+      },
+      {
+        "expected": "    a: When applying for a national long-stay visa or residence permit (for study, retirement or remote work, for example), most Schengen countries require health insurance for the stay. The conditions are set by each country.",
+        "value": "    a: \"National long-stay visas and residence permits may impose health-insurance requirements that vary by country and visa category. Consult the competent consulate.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-grece",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage en Grèce : bien choisir ses garanties et points de vigilance pour les plus de 65 ans",
+        "value": "Assurance voyage en Grèce : îles, ferries et soins médicaux"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Grèce : guide des garanties et conseils",
+        "value": "Assurance voyage Grèce : ferries, îles et soins"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour en Grèce : soins, rapatriement, risques spécifiques et conseils pour choisir votre assurance voyage avec le comparateur Voyelis.",
+        "value": "D’Athènes aux Cyclades et à la Crète, vérifiez la CEAM, les transferts médicaux, les ferries, les deux-roues et les garanties après 65 ans."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Vous préparez un voyage depuis la France vers la Grèce, avec un itinéraire incluant Athènes, les Cyclades ou la Crète ? Vos besoins en assurance dépendent étroitement de votre programme, de votre âge et des prestations déjà réglées. Ce guide vous aide à comparer les contrats sans présumer de l'automaticité des garanties.",
+        "value": "Un ferry retardé dans les Cyclades, une consultation sur une île ou un accident de scooter ne relèvent pas des mêmes garanties. Pour un départ de France vers Athènes, la Crète ou les îles, comparez selon les étapes, les transports et les dépenses non remboursables."
+      },
+      {
+        "expected": "Toutefois, elle ne couvre ni les prestations privées, ni les frais de rapatriement.",
+        "value": "La carte donne accès aux soins médicalement nécessaires selon les règles locales, y compris auprès de certains prestataires conventionnés. Elle ne garantit pas la gratuité, ne couvre pas les soins privés hors dispositif ni le rapatriement."
+      },
+      {
+        "expected": "La plupart des assureurs exigent un appel préalable à leur plateforme d'assistance avant tout soin non urgent",
+        "value": "Certains contrats exigent un accord préalable de l’assistance pour les soins non urgents ou une prise en charge directe"
+      },
+      {
+        "expected": "pour bénéficier de garanties spécifiques.",
+        "value": "en vérifiant les limites d’âge et le traitement des antécédents, sans présumer de garanties supplémentaires."
+      },
+      {
+        "expected": "Voyelis compare les offres proposées par HelloSafe, qui agit en tant qu'intermédiaire.",
+        "value": "Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "  - q: \"Quel contrat prendre pour voyager : Grèce ?\"",
+        "value": "  - q: \"Quelle assurance choisir pour un séjour en Grèce ?\""
+      },
+      {
+        "expected": "    a: \"Privilégiez la protection liée à votre itinéraire (Athènes, les Cyclades et la Crète). Comparez soins, assistance, franchises et exclusions dans les conditions.\"",
+        "value": "    a: \"Vérifiez les soins nécessaires accessibles par la CEAM, les transferts depuis les îles, les correspondances maritimes et les exclusions liées aux activités. Comparez les conditions du contrat.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-norvege",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Norvège : bien choisir ses garanties et protections",
+        "value": "Assurance voyage en Norvège : fjords, randonnées et croisières"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Norvège : guide des garanties essentielles",
+        "value": "Assurance voyage Norvège : fjords, secours et assistance"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour en Norvège. Soins, assistance, risques spécifiques, exclusions et conseils pour choisir votre assurance voyage avec Voyelis.",
+        "value": "Pour Oslo, Bergen, les fjords ou Tromsø, vérifiez la CEAM, les secours lors des randonnées, les croisières et les conditions d’annulation."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Vous préparez un séjour au départ de la France, avec comme étapes Oslo, Bergen, les fjords et Tromsø ? Les besoins d’assurance dépendent étroitement de votre programme, de votre âge et des prestations payées avant le départ. Ce guide vous aide à comparer les documents contractuels sans supposer qu’une garantie est automatique. HelloSafe, en tant qu'intermédiaire, propose des contrats dont les conditions varient selon les assureurs.",
+        "value": "Un circuit dans les fjords, une croisière côtière et un séjour à Tromsø posent des questions différentes d’un week-end à Oslo ou Bergen. Repérez les frais médicaux, les secours en randonnée et les dépenses non remboursables avant de comparer les contrats distribués par HelloSafe."
+      },
+      {
+        "expected": "mais elle ne garantit ni le retour sanitaire ni les dépenses engagées dans le secteur privé.",
+        "value": "pour les soins médicalement nécessaires selon les règles norvégiennes. Elle ne garantit pas la gratuité et ne couvre ni le rapatriement ni les soins privés hors dispositif."
+      },
+      {
+        "expected": "Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties spécifiques.",
+        "value": "Après 65 ans, examinez les [offres adaptées aux seniors](product:senior), l’âge limite et les conditions médicales propres à chaque contrat."
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats ; le prix le plus bas n’est pas nécessairement la protection la plus adaptée à votre profil.",
+        "value": "Voyelis est un site de marketing et de comparaison. HelloSafe agit comme intermédiaire et les assureurs fournissent les garanties. Comparez les conditions avant le prix."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "  - q: \"Quel contrat prendre pour voyager : Norvège ?\"",
+        "value": "  - q: \"Quelle assurance choisir pour la Norvège ?\""
+      },
+      {
+        "expected": "    a: \"Privilégiez la protection liée à votre itinéraire (Oslo, Bergen, les fjords et Tromsø). Comparez soins, assistance, franchises et exclusions dans les conditions.\"",
+        "value": "    a: \"Adaptez les garanties à vos étapes : soins nécessaires, assistance pour les fjords et activités en montagne, soins à bord et évacuation si vous prenez une croisière. Lisez les limites et exclusions.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/ski-winter-sports-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Ski and Winter Sports Travel Insurance 2027: Essential Guide to Mountain Rescue and Off-Piste Cover",
+        "value": "Ski travel insurance 2027: mountain rescue, off-piste rules and liability"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Ski Insurance 2027: Rescue, Liability and Gear Cover",
+        "value": "Ski travel insurance 2027: rescue and off-piste cover"
+      },
+      {
+        "field": "description",
+        "expected": "Essential guide to ski travel insurance for 2027: coverage for mountain rescue, off-piste skiing, liability, and equipment protection.",
+        "value": "Check medical costs, mountain rescue, personal liability, equipment and off-piste exclusions before buying winter sports insurance for 2027."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "The most significant financial risk is rarely the medical treatment itself, but rather the cost of emergency mountain rescue and repatriation.",
+        "value": "Medical treatment, mountain rescue and repatriation can each result in substantial costs. They may have separate benefits, limits and exclusions."
+      },
+      {
+        "expected": "| Medical costs | A fracture in a private resort clinic is billed in full |",
+        "value": "| Medical costs | Private resort treatment can generate substantial bills; check eligible care and excess |"
+      },
+      {
+        "expected": "| Repatriation | Lying-down transport home after a serious fracture",
+        "value": "| Repatriation | Medically necessary transfer or return home, subject to the assistance terms"
+      },
+      {
+        "expected": "While a European Health Insurance Card (EHIC) assists with public hospital care, it does not cover mountain rescue, private clinics, or repatriation.",
+        "value": "An EHIC or GHIC can help eligible travellers access medically necessary state-provided care under local rules; do not rely on it for private care, mountain rescue or repatriation."
+      },
+      {
+        "expected": "Ignoring resort closures or local avalanche warnings will almost certainly void your cover.",
+        "value": "Ignoring resort closures or local avalanche warnings may trigger an exclusion. Follow official safety advice regardless of insurance."
+      },
+      {
+        "expected": "This applies strictly to the slopes; if an incident occurs and alcohol is found to be a contributing factor, your claim may be denied.",
+        "value": "Read the definition of the alcohol exclusion and how it applies to the activity and circumstances; claims may be declined where the relevant exclusion applies."
+      },
+      {
+        "expected": "robust [cancellation](key:cancellation) protection is vital.",
+        "value": "compare [cancellation](key:cancellation) cover for the non-refundable cost and relevant insured reasons."
+      },
+      {
+        "expected": "to filter for policies that include winter activities.",
+        "value": "to look for offers listing adventure sports. Confirm that your exact activity, including off-piste plans, is covered; the filter alone cannot establish that."
+      },
+      {
+        "expected": "Voyelis does not sell insurance; policies are provided by HelloSafe.",
+        "value": "Voyelis is a marketing and comparison site; HelloSafe distributes the policies and insurers provide the cover."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Often only on marked pistes, and sometimes only with a winter sports option. Off-piste skiing, ski touring, freeriding and competitions are frequently excluded or covered only with a guide. Check the activity list in the policy terms before you go.\"",
+        "value": "    a: \"Some policies cover marked-piste skiing, others require a winter sports extension. Check off-piste, ski touring, competitions, guiding requirements and rescue limits in the policy.\""
+      },
+      {
+        "expected": "    a: \"Yes. Under Italian Legislative Decree 40/2021, skiers on alpine pistes must have third-party liability insurance, and resorts must offer one when you buy your ski pass. A travel policy with personal liability may meet this, but check that it covers skiing.\"",
+        "value": "    a: \"Italian rules require third-party liability cover for alpine skiing; ski-pass operators must offer it. Verify that a travel policy includes skiing liability, with the required terms and proof.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Tick the adventure sports option in the comparison. These policies list risky sports as covered.\"",
+        "value": "  intro: \"Examples returned on 19 December 2026 for a 45-year-old resident of France travelling to Italy from 13 to 20 February 2027, with adventure sports and cancellation selected. Confirm the specific activity in the terms.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026, for residents of the EU/EEA and Switzerland. Age limits and cover can change: the offers in the comparison and each policy's IPID prevail. Excesses (the part of a claim you pay yourself) vary by policy and by guarantee: check them in each offer before you buy. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Illustrative comparison data for this profile, not a guarantee of eligibility or sports cover. Check the IPID and full policy terms, activities, limits, excesses and exclusions for your own journey. Voyelis is a marketing and comparison site; HelloSafe distributes the policies and insurers provide cover.\""
+      },
+      {
+        "expected": "          badge: \"Ski included\"",
+        "value": "          badge: \"Check sports extension\""
+      },
+      {
+        "expected": "            - \"Medical costs up to €300,000, search and rescue up to €10,000\"",
+        "value": "            - \"Medical costs up to €300,000 for this European zone (€30 excess); rescue €10,000, extended to €25,000 per event under the sports extension, per comparison details\""
+      },
+      {
+        "expected": "            - \"Cancellation for any justified reason, up to €12,000\"",
+        "value": "            - \"Cancellation up to €12,000 per person, subject to conditions; any-justified-reason excess 10% (min. €100)\""
+      },
+      {
+        "expected": "            - \"For travellers up to 99\"",
+        "value": "            - \"Age limit field 99 in checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to 98\"",
+        "value": "            - \"Age limit field 98 in checked offer; confirm eligibility\""
+      },
+      {
+        "expected": "            - \"Medical costs up to €500,000, repatriation at actual cost\"",
+        "value": "            - \"Medical costs up to €500,000 and repatriation at actual cost, subject to terms; rescue limit €4,000\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (with conditions)\"",
+        "value": "            - \"Pre-existing-condition cover not confirmed in checked offer; verify exclusions and eligibility\""
+      },
+      {
+        "expected": "            - \"Cancellation up to €12,000 and trip interruption\"",
+        "value": "            - \"Cancellation up to €12,000; trip interruption €6,000 (terms and excesses apply)\""
+      },
+      {
+        "expected": "            - \"Cancellation up to the trip price, max. €9,000\"",
+        "value": "            - \"Cancellation up to insured trip price (max. €9,000; €30 excess in checked offer)\""
+      },
+      {
+        "expected": "            - \"Medical costs up to €300,000\"",
+        "value": "            - \"Medical costs up to €300,000; rescue limit €5,000 in checked offer\""
+      },
+      {
+        "expected": "            - \"For travellers up to 65\"",
+        "value": "            - \"Age limit field 65 in checked offer; confirm eligibility\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "a ski week carries a higher accident risk than a beach holiday, and the expensive part is often the rescue, not the treatment. Choose a policy that names skiing as covered, with high medical limits, a separate **search and rescue** limit, repatriation and personal liability. Check the off-piste rules and the **excess** on each guarantee.",
+      "value": "When choosing ski and winter sports travel insurance, check the exact activities insured, separate search and rescue limits, repatriation, personal liability and excesses. Off-piste cover and cancellation depend on the policy terms."
+    }
   }
 ]
