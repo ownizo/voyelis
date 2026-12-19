@@ -562,5 +562,77 @@
     "generatedAt": "2026-12-19",
     "model": "gemini-3.1-flash-lite",
     "sourceSha256": "138a38aa4da2f0446b514a968560e011cd65998a825f1c7f275570b61ab39cd1"
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "card-over-70",
+    "oldSlug": "assurance-carte-bancaire-apres-70-ans",
+    "newSlug": "assurance-voyage-carte-bancaire-apres-70-ans-guide",
+    "from": "/fr/guides/assurance-carte-bancaire-apres-70-ans",
+    "to": "/fr/guides/assurance-voyage-carte-bancaire-apres-70-ans-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d9a288db6d4e34ab82418866053df7687c8e5e9e0c56e0d727783572b96b75e2"
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "south-africa",
+    "oldSlug": "assurance-voyage-afrique-du-sud",
+    "newSlug": "assurance-voyage-afrique-du-sud-conseils",
+    "from": "/fr/guides/assurance-voyage-afrique-du-sud",
+    "to": "/fr/guides/assurance-voyage-afrique-du-sud-conseils",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "4369d30c164bc3ada788eb7065f1141340127f66300cbd5cc56ca0c1a2b10d77"
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "morocco",
+    "oldSlug": "assurance-voyage-maroc",
+    "newSlug": "assurance-voyage-maroc-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-maroc",
+    "to": "/fr/guides/assurance-voyage-maroc-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c67806e3171b3022493d583d0c75099c3e034bdba0d7776268068e02f1538ce9"
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "dominican-republic",
+    "oldSlug": "assurance-voyage-republique-dominicaine",
+    "newSlug": "assurance-voyage-republique-dominicaine-guide",
+    "from": "/fr/guides/assurance-voyage-republique-dominicaine",
+    "to": "/fr/guides/assurance-voyage-republique-dominicaine-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "4239487d8b5ec505c48b4f32eb6f9ac871ccbe50efaae6b2b4d8d348feddcba7"
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "market-canada",
+    "oldSlug": "assurance-voyage-residents-canada-2027",
+    "newSlug": "assurance-voyage-canadiens-calendrier-2027",
+    "from": "/fr/guides/assurance-voyage-residents-canada-2027",
+    "to": "/fr/guides/assurance-voyage-canadiens-calendrier-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "45747490f983a4aaf3643ed2040545ff9ec52c19aeeda66b9c5bb58af9726aaf"
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "sri-lanka",
+    "oldSlug": "assurance-voyage-sri-lanka",
+    "newSlug": "assurance-voyage-sri-lanka-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-sri-lanka",
+    "to": "/fr/guides/assurance-voyage-sri-lanka-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "46a4e8030aee60371e2e327df3628357c1589d7b8a1e84d2406fc009f0bbf2ba"
   }
 ]
