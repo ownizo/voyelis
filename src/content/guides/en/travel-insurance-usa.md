@@ -56,7 +56,7 @@ On Voyelis, add the **United States** as a destination and sort the offers by co
 
 ## Credit card cover is rarely enough
 
-Premium cards often include travel insurance, but medical limits and conditions vary widely and are not always designed for US prices. Read our [credit card travel insurance guide](/guides/credit-card-travel-insurance) before relying on it.
+Premium cards often include travel insurance, but medical limits and conditions vary widely and are not always designed for US prices. Read our [credit card travel insurance guide](/guides/credit-card-travel-insurance-evaluation) before relying on it.
 
 ## If something happens
 

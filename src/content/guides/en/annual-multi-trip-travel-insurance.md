@@ -107,7 +107,7 @@ With these prices, the annual policy costs about the same as **eight two-week tr
 
 ## Annual policy or credit card?
 
-Premium credit cards often include a form of annual cover, but only when the trip is paid with the card and usually with lower limits. An annual policy covers you whatever the means of payment. See our [credit card guide](/guides/credit-card-travel-insurance).
+Premium credit cards often include a form of annual cover, but only when the trip is paid with the card and usually with lower limits. An annual policy covers you whatever the means of payment. See our [credit card guide](/guides/credit-card-travel-insurance-evaluation).
 
 [Compare annual travel insurance](/compare?purpose=annual).
 

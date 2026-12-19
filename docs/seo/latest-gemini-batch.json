@@ -1,25 +1,13 @@
 {
-  "generated": 12,
+  "generated": 6,
   "failed": [
     {
       "file": "src/content/products/en/seniors.md",
-      "error": "Missing source number: 67"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-senior-apres-infarctus.md",
-      "error": "Missing existing link: key:pre-existing"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-senior-diabete.md",
       "error": "Unexpected new number: 24"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-senior-sans-questionnaire-medical.md",
-      "error": "Missing existing link: key:pre-existing"
-    },
-    {
       "file": "src/content/guides/en/annual-travel-insurance-over-65.md",
-      "error": "Unexpected new number: 12"
+      "error": "Unexpected new number: 2"
     },
     {
       "file": "src/content/guides/fr/assurance-visa-schengen-plus-de-75-ans.md",
@@ -38,6 +26,18 @@
       "error": "Missing existing link: key:usa"
     },
     {
+      "file": "src/content/guides/fr/assurance-voyage-senior-apres-infarctus.md",
+      "error": "Missing existing link: key:pre-existing"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-senior-diabete.md",
+      "error": "Unexpected new number: 24"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-senior-sans-questionnaire-medical.md",
+      "error": "Missing existing link: key:pre-existing"
+    },
+    {
       "file": "src/content/guides/fr/croisiere-nil-apres-60-ans.md",
       "error": "Unexpected new number: 60"
     },
@@ -50,70 +50,94 @@
       "error": "Unexpected new number: 65"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-albanie.md",
-      "error": "Missing existing link: key:evacuation-repatriation"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-bali.md",
-      "error": "Unexpected new number: 2026"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-chine.md",
-      "error": "Missing existing link: key:evacuation-repatriation"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-circuit-organise.md",
-      "error": "Missing existing link: key:cancellation"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-grece.md",
-      "error": "Missing existing link: key:evacuation-repatriation"
-    },
-    {
       "file": "src/content/guides/fr/assurance-voyage-grossesse.md",
       "error": "Unexpected new link: https://voyelis.com/comparateur-assurance-voyage"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-madagascar.md",
-      "error": "Missing existing link: key:evacuation-repatriation"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-mastercard-world-elite.md",
-      "error": "SEO metadata out of bounds"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-montenegro.md",
-      "error": "Missing existing link: key:evacuation-repatriation"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-norvege.md",
-      "error": "Missing existing link: key:evacuation-repatriation"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-retraites-etranger.md",
-      "error": "Unexpected new number: 90"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-senegal.md",
-      "error": "Missing existing link: key:evacuation-repatriation"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-voyage-singapour.md",
-      "error": "Unexpected new number: 3"
-    },
-    {
       "file": "src/content/guides/en/annual-multi-trip-travel-insurance.md",
-      "error": "Missing existing link: /compare?purpose=annual"
+      "error": "Missing existing link: product:senior"
+    },
+    {
+      "file": "src/content/guides/fr/annulation-motifs-garantis-ou-toutes-causes-justifiees.md",
+      "error": "Unexpected new number: 2017"
     },
     {
       "file": "src/content/guides/en/backpacker-travel-insurance.md",
       "error": "Unexpected new number: 30"
     },
     {
-      "file": "src/content/guides/fr/annulation-motifs-garantis-ou-toutes-causes-justifiees.md",
-      "error": "Unexpected new number: 2017"
+      "file": "src/content/guides/fr/assurance-annulation-maladie-proche.md",
+      "error": "Missing existing link: key:cancellation-reasons"
+    },
+    {
+      "file": "src/content/guides/en/cancel-for-any-reason-travel-insurance.md",
+      "error": "Missing existing link: key:cancellation-reasons"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-carte-bancaire-sejour-plus-90-jours.md",
+      "error": "SEO metadata out of bounds"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-retraites-hiver-maroc.md",
+      "error": "Missing existing link: key:morocco"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-retraites-hiver-portugal.md",
+      "error": "Missing existing link: key:portugal"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-schengen-30000-ou-50000.md",
+      "error": "Unexpected new number: 75"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-schengen-citoyens-americains.md",
+      "error": "Missing existing link: key:schengen-30k-50k"
+    },
+    {
+      "file": "src/content/guides/en/early-booking-summer-2027-travel-insurance.md",
+      "error": "Unexpected new number: 2015"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-ski-sports-hiver.md",
+      "error": "Missing existing link: product:adventure"
+    },
+    {
+      "file": "src/content/guides/en/ees-etias-missed-flight-travel-insurance.md",
+      "error": "Missing source number: 4"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-visa-schengen-famille.md",
+      "error": "Unexpected new number: 15"
+    },
+    {
+      "file": "src/content/guides/en/esta-usa-travel-insurance.md",
+      "error": "Unexpected new number: 10"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-chinois.md",
+      "error": "Unexpected new number: 3"
+    },
+    {
+      "file": "src/content/guides/en/flight-delay-cancellation-travel-insurance.md",
+      "error": "Unexpected new link: key:how-to-compare-travel-insurance"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-indiens.md",
+      "error": "Missing existing link: key:schengen-family"
+    },
+    {
+      "file": "src/content/guides/en/ghic-ehic-vs-travel-insurance.md",
+      "error": "Unexpected new number: 24"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-pakistanais.md",
+      "error": "Unexpected new number: 15"
+    },
+    {
+      "file": "src/content/guides/en/grandparents-travelling-with-grandchildren.md",
+      "error": "Missing source number: 20"
     }
   ],
-  "remaining": 163,
+  "remaining": 157,
   "editorialReviewRequired": true
 }

@@ -870,5 +870,117 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "cancellation-only-vs-full",
+    "oldSlug": "assurance-annulation-seule-ou-multirisque",
+    "newSlug": "choisir-entre-assurance-annulation-seule-ou-multirisque",
+    "from": "/fr/guides/assurance-annulation-seule-ou-multirisque",
+    "to": "/fr/guides/choisir-entre-assurance-annulation-seule-ou-multirisque",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c76803d86aa5fb46ed8095af4b06b1ee061d2bb3775814bb58fa26f5bac77326",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "fear-of-travelling",
+    "oldSlug": "cancel-trip-fear-of-travelling",
+    "newSlug": "cancellation-due-to-fear-of-travel",
+    "from": "/guides/cancel-trip-fear-of-travelling",
+    "to": "/guides/cancellation-due-to-fear-of-travel",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "aa056d451348d3ffc78fa9c482539f33d5d417cb61fbb43421f836c19f34d7f8",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "cancellation-only-vs-full",
+    "oldSlug": "cancellation-only-vs-full-travel-insurance",
+    "newSlug": "cancellation-only-vs-full-travel-insurance-comparison",
+    "from": "/guides/cancellation-only-vs-full-travel-insurance",
+    "to": "/guides/cancellation-only-vs-full-travel-insurance-comparison",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "be743c2a2cdf9894cd31abbc5481106c051cda7ee99f733a45240376adb4a4d4",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "cheapest-vs-best",
+    "oldSlug": "cheapest-vs-best-travel-insurance",
+    "newSlug": "cheapest-vs-best-travel-insurance-guide",
+    "from": "/guides/cheapest-vs-best-travel-insurance",
+    "to": "/guides/cheapest-vs-best-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "14b5d0bb51dc1bc82f12e97aa26fcebc14b36be0abf35a32ed3c222fdb100691",
+    "referenceChanges": [
+      {
+        "link": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "credit-card",
+    "oldSlug": "credit-card-travel-insurance",
+    "newSlug": "credit-card-travel-insurance-evaluation",
+    "from": "/guides/credit-card-travel-insurance",
+    "to": "/guides/credit-card-travel-insurance-evaluation",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "64a14c31d47e6aa185e2bf02859f6c03133c9d26e9f53fbdfe10a51ea11fef59",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/guidance/foreign-travel-insurance",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "cruise",
+    "oldSlug": "cruise-travel-insurance",
+    "newSlug": "essential-cruise-travel-insurance-guide",
+    "from": "/guides/cruise-travel-insurance",
+    "to": "/guides/essential-cruise-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a9a275b8f30fd45ed09f15eea26533a0ef3d3c90f797f05f0dec6dea4bd8fcf3",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]

@@ -72,7 +72,7 @@ Enter the **total cost of the trip for the whole group**, including what is stil
 - **Cancellation only**: if you already have medical cover for the trip (for example through an annual policy).
 - **Full travel insurance with cancellation**: the simplest choice for most trips — one policy, one assistance line, from booking to return.
 
-Before buying, check whether your **credit card** already includes cancellation cover and under what conditions. Our [credit card travel insurance guide](/guides/credit-card-travel-insurance) explains the usual limits.
+Before buying, check whether your **credit card** already includes cancellation cover and under what conditions. Our [credit card travel insurance guide](/guides/credit-card-travel-insurance-evaluation) explains the usual limits.
 
 ## How to claim
 
