@@ -2387,5 +2387,207 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "ehic",
+    "oldSlug": "carte-europeenne-assurance-maladie-voyage",
+    "newSlug": "ceam-vs-assurance-voyage-guide",
+    "from": "/fr/guides/carte-europeenne-assurance-maladie-voyage",
+    "to": "/fr/guides/ceam-vs-assurance-voyage-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "3c40aea30244fd75a78d6b84aae4babfdef4476cdc19dee04ae2d92c5c61874b",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "covid",
+    "oldSlug": "travel-insurance-covid-19",
+    "newSlug": "travel-insurance-covid-19-coverage-guide",
+    "from": "/guides/travel-insurance-covid-19",
+    "to": "/guides/travel-insurance-covid-19-coverage-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "4597bfdcd21dc70c99dcdb6dda1ff1cb9f0903272e75b7e4e5fd5495e97a6fd6",
+    "referenceChanges": [
+      {
+        "link": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-13885",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "esta",
+    "oldSlug": "esta-assurance-voyage-etats-unis",
+    "newSlug": "esta-assurance-voyage-etats-unis-2027",
+    "from": "/fr/guides/esta-assurance-voyage-etats-unis",
+    "to": "/fr/guides/esta-assurance-voyage-etats-unis-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "9faa2937b2b8ce7dedca090cdf46c3650630fd61e61fb4f3baca715f985d04c7",
+    "referenceChanges": [
+      {
+        "link": "https://esta.cbp.dhs.gov/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "unrest-war",
+    "oldSlug": "greve-troubles-guerre-terrorisme-assurance-voyage",
+    "newSlug": "couverture-assurance-voyage-greves-troubles-terrorisme",
+    "from": "/fr/guides/greve-troubles-guerre-terrorisme-assurance-voyage",
+    "to": "/fr/guides/couverture-assurance-voyage-greves-troubles-terrorisme",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "920506ad9a1a417c6d62f72cdd8d23f598fdb43080b6a0fd153eddd601978ad2",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A62020CJ0028",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32026R2202",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "extend-abroad",
+    "oldSlug": "travel-insurance-expires-abroad",
+    "newSlug": "travel-insurance-expiration-abroad-guide",
+    "from": "/guides/travel-insurance-expires-abroad",
+    "to": "/guides/travel-insurance-expiration-abroad-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b7f6ed209f9553106d2a79d94204e5344a1058f474ee58cf39484efbbd7fcf13",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "georgia",
+    "oldSlug": "travel-insurance-georgia",
+    "newSlug": "georgia-travel-insurance-requirements-2027",
+    "from": "/guides/travel-insurance-georgia",
+    "to": "/guides/georgia-travel-insurance-requirements-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0df539a9dc27b81f318d2ece17b20552467b26cfb88cd46f6c758c444418e63c",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "japan",
+    "oldSlug": "travel-insurance-japan",
+    "newSlug": "travel-insurance-japan-guide",
+    "from": "/guides/travel-insurance-japan",
+    "to": "/guides/travel-insurance-japan-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "3187baf449563763914c1668e3c45f294423ead612238676b2e05a4ef3c222c9",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "what-it-covers",
+    "oldSlug": "que-couvre-assurance-voyage",
+    "newSlug": "comprendre-garanties-assurance-voyage",
+    "from": "/fr/guides/que-couvre-assurance-voyage",
+    "to": "/fr/guides/comprendre-garanties-assurance-voyage",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b87f09e8ec4743b45c51a1b218d0764d7d349373d7e3e1cc54aaa63612cf48ba",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "lapland",
+    "oldSlug": "travel-insurance-lapland",
+    "newSlug": "travel-insurance-lapland-2027-guide",
+    "from": "/guides/travel-insurance-lapland",
+    "to": "/guides/travel-insurance-lapland-2027-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7d75477bfb55f562833166597757fc18f4f481cbff51ad36465767d29e07e1f0",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "sri-lanka",
+    "oldSlug": "travel-insurance-sri-lanka",
+    "newSlug": "travel-insurance-sri-lanka-guide",
+    "from": "/guides/travel-insurance-sri-lanka",
+    "to": "/guides/travel-insurance-sri-lanka-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5dcb48445a815ef8a0bcf229f0101fdd128072c7fb67df5237e55e3006713e99",
+    "referenceChanges": [
+      {
+        "link": "https://www.eta.gov.lk/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/sri-lanka/entry-requirements",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-nile-cruise-seniors",
+    "oldSlug": "croisiere-nil-apres-60-ans",
+    "newSlug": "croisiere-nil-apres-60-ans-preparation",
+    "from": "/fr/guides/croisiere-nil-apres-60-ans",
+    "to": "/fr/guides/croisiere-nil-apres-60-ans-preparation",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c8a444cd98c079240bd68570ef219feee44e19bc293d63fe4fd0df1b36baffd6",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-japan-after-65",
+    "oldSlug": "visiter-japon-apres-65-ans",
+    "newSlug": "visiter-japon-apres-65-ans-conseils-itineraire",
+    "from": "/fr/guides/visiter-japon-apres-65-ans",
+    "to": "/fr/guides/visiter-japon-apres-65-ans-conseils-itineraire",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "daebe1355cdb6eece36813c7246dea5330fa6f3eb4a51ae9280874ae4c3a1bd8",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]

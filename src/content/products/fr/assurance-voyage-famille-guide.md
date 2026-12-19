@@ -2,9 +2,9 @@
 lang: fr
 translationKey: family
 label: Familles
-title: "Assurance voyage famille : protéger toute la tribu"
-seoTitle: "Assurance voyage famille : guide et comparatif"
-description: "Voyagez en famille l'esprit tranquille. Découvrez comment choisir votre assurance, les garanties essentielles pour vos enfants et les points clés pour comparer efficacement."
+title: "Voyager avec ses enfants : choisir une assurance voyage famille"
+seoTitle: "Assurance voyage famille : enfants et parents"
+description: "Comparez les assurances pour parents et enfants : frais médicaux, annulation, présence à l’hôpital, bagages et conditions d’âge des voyageurs."
 pubDate: 2026-11-29
 order: 1
 ctaLabel: Comparer les assurances voyage famille
@@ -20,7 +20,7 @@ faqs:
   - q: Les enfants sont-ils assurés gratuitement dans un contrat famille ?
     a: "Certains assureurs incluent les enfants sans supplément jusqu’à un certain âge, d’autres facturent chaque voyageur. La définition de l’enfant (âge maximum, voyage avec un parent) varie : vérifiez les conditions."
   - q: L’annulation joue-t-elle si mon enfant tombe malade avant le départ ?
-    a: "En général oui, si la maladie d’un assuré ou d’un proche est un motif garanti et qu’un médecin la certifie. Les maladies antérieures et la franchise s’appliquent toujours."
+    a: "Cela dépend du contrat et de la souscription de la garantie annulation. Vérifiez le motif médical assuré, les proches concernés, les justificatifs, les antécédents exclus et la franchise éventuelle."
   - q: Les grands-parents peuvent-ils être sur le même contrat famille ?
     a: "Parfois, mais beaucoup de contrats famille se limitent à deux adultes et leurs enfants. Les voyageurs plus âgés doivent souvent être assurés à part, surtout avec des problèmes de santé."
 updatedDate: 2026-12-19
@@ -28,17 +28,17 @@ updatedDate: 2026-12-19
 
 ## Pourquoi opter pour une assurance voyage famille ?
 
-Souscrire un contrat unique pour l'ensemble du foyer est souvent plus économique et pratique que de multiplier les polices individuelles. En tant qu'intermédiaire, HelloSafe vous permet de comparer les offres pour trouver celle qui correspond à vos besoins. L'essentiel reste identique à tout voyageur : des plafonds de frais médicaux élevés, une assistance rapatriement et une disponibilité 24 h/24. La spécificité réside dans la garantie annulation, qui protège votre budget si un enfant tombe malade avant le départ.
+Un contrat famille peut regrouper des parents et leurs enfants, selon la définition du produit. Comparez son prix avec les contrats individuels. Sur Voyelis, les offres remontent via HelloSafe, l’intermédiaire en assurance. Examinez les plafonds médicaux, l’assistance et le rapatriement ; la garantie annulation est facultative ou soumise à des motifs et conditions précis.
 
 ## Les garanties indispensables pour vos proches
 
 | Garantie | Utilité pour les familles |
 | --- | --- |
-| Frais médicaux et rapatriement | Les maladies infantiles et petits accidents sont les motifs les plus courants |
-| Annulation et retour anticipé | Une maladie d'enfant peut entraîner l'annulation du séjour pour toute la famille |
-| Présence d'un parent à l'hôpital | Couvre les frais d'hébergement et de transport du parent accompagnant |
-| Bagages et retard | Protection pour le matériel spécifique comme les poussettes ou sièges auto |
-| Assistance 24 h/24 | Accès à un pédiatre et aide linguistique pour communiquer avec les hôpitaux |
+| Frais médicaux et rapatriement | Soins urgents admissibles et transport médical selon le contrat |
+| Annulation et retour anticipé | Vérifier si la maladie de l’enfant constitue un motif garanti pour les membres concernés |
+| Présence d'un parent à l'hôpital | Vérifier la garantie d’hébergement ou déplacement d’un accompagnant et ses limites |
+| Bagages et retard | Vérifier les plafonds, exclusions et catégories de matériel, y compris les équipements d’enfant |
+| Assistance 24 h/24 | Vérifier les modalités de contact, d’orientation médicale et d’aide linguistique |
 
 Pour approfondir, consultez [ce que couvre une assurance voyage](key:what-it-covers) et déterminez le montant nécessaire avec [quel plafond de frais médicaux](key:medical-cover).
 
@@ -47,12 +47,12 @@ Pour approfondir, consultez [ce que couvre une assurance voyage](key:what-it-cov
 Avant de valider votre choix, vérifiez ces éléments cruciaux :
 
 * **Définition de la famille :** Vérifiez le nombre d'adultes autorisés, l'âge limite des enfants et si le contrat impose que les enfants voyagent avec leurs parents.
-* **Motifs d'annulation :** Assurez-vous que la maladie d'un enfant ou un changement professionnel d'un parent est bien couvert. Plus de détails sur [l'assurance annulation](key:cancellation).
+* **Motifs d'annulation :** Vérifiez les motifs d’annulation effectivement assurés, par exemple la maladie d’un enfant ou le licenciement d’un parent, ainsi que les justificatifs et exclusions. Plus de détails sur [l'assurance annulation](key:cancellation).
 * **Grossesse :** Si vous attendez un heureux événement, vérifiez les conditions spécifiques via [assurance voyage et grossesse](key:pregnancy).
-* **Fréquence des séjours :** Si vous voyagez régulièrement, un [contrat annuel](key:annual) famille peut couvrir l'ensemble de vos vacances scolaires et week-ends.
+* **Fréquence des séjours :** Si vous voyagez régulièrement, un [contrat annuel](key:annual) famille peut convenir si la durée de chaque voyage et tous les participants remplissent les critères du contrat.
 * **Voyages en zone Schengen :** Pour les proches nécessitant un visa, consultez les règles pour [les demandes en famille](key:schengen-family).
 
-Notez que si la carte européenne d’assurance maladie est utile en Europe pour chaque membre de la famille, elle ne couvre ni le rapatriement ni les soins dans le secteur privé.
+Chaque membre éligible doit disposer de sa propre CEAM pour un séjour temporaire dans les pays couverts. Elle facilite l’accès aux soins nécessaires du système public local, mais ne couvre pas le rapatriement ni les soins privés hors de ce système.
 
 ## Comment comparer efficacement
 

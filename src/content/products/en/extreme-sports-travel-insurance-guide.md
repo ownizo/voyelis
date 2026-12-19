@@ -2,9 +2,9 @@
 lang: en
 translationKey: adventure
 label: Adventure sports
-title: "Extreme Sports Travel Insurance: A Practical Guide"
-seoTitle: "Extreme Sports Travel Insurance: Coverage & Costs"
-description: "Understand how extreme sports travel insurance works, what activities are covered, and how to check rescue limits before your next adventure."
+title: "Adventure and extreme sports travel insurance: activities, rescue and prices"
+seoTitle: "Extreme sports travel insurance: activity and rescue cover"
+description: "Compare adventure travel insurance: activity lists, rescue limits, ski and motorbike conditions, and verified historical UK sports-option quotes."
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
 order: 6
@@ -29,7 +29,7 @@ sources:
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028534365
 faqs:
   - q: Does standard travel insurance cover extreme sports?
-    a: "Usually only gentle activities. Off-piste skiing, scuba diving beyond a certain depth, high-altitude trekking, motorbiking or parachuting are often excluded unless you add a sports option. Each policy lists what is included."
+    a: "Higher-risk activities may require a sports option or remain excluded even with an extension. Confirm the exact activity, required experience, safety equipment and rescue limits in the policy."
   - q: Is mountain rescue covered?
     a: "Search and rescue is covered by some policies up to a limit, and often only when the activity itself is covered. Check both the activity list and the search and rescue limit."
   - q: Am I covered if I ride a scooter abroad?
@@ -37,16 +37,16 @@ faqs:
   - q: "What counts as an extreme sport for travel insurance?"
     a: "Each insurer has its own list. Activities with a high risk of serious injury or costly rescue usually need an option or are excluded: skydiving, paragliding, bungee jumping, mountaineering, off-piste skiing, deep diving, white-water rafting above a set grade, motocross and motorbike riding. Gentle activities such as snorkelling, hiking on marked trails or cycling are often included."
   - q: "How much does extreme sports travel insurance cost?"
-    a: "In our live quotes of 10 December 2026 (1–14 March 2027, age 35), a UK resident with the extreme sports option for Spain was offered one policy, MGEN WorldSecure Platinum, at £50.47, against £48.17 for the same policy without the option. A German resident going to Austria had four offers, from €46.62 to €282.50 for AIG Safe Extreme."
+    a: "In the recorded 10 December 2026 comparison (1–14 March 2027, age 35), a UK resident travelling to Spain received one offer with the extreme sports option, MGEN WorldSecure Platinum at £50.47, compared with £48.17 without it. Historical prices do not establish current cover or availability."
   - q: "Is paragliding or bungee jumping covered by travel insurance?"
-    a: "Usually not by a standard policy. They typically need an extreme or adventure sports option, sometimes with conditions such as a licensed operator or a tandem flight with an instructor. Check the activity list before you book the activity."
+    a: "These activities may be excluded or require an adventure extension. Check the exact activity list and conditions for a licensed operator, instructor or tandem flight before booking."
   - q: "Does extreme sports insurance cover search and rescue?"
     a: "Often up to a set limit, and only when the activity itself is covered. Helicopter rescue in the mountains can cost €60 to €90 per flight minute according to Stiftung Warentest, so check the search and rescue limit as well as the medical limit."
 
-answer: "most travel policies cover gentle activities, but extreme sports travel insurance is needed for the sports that cause the most serious injuries: off-piste skiing, diving beyond a set depth, high-altitude trekking, motorbikes, paragliding or skydiving. Add the extreme sports option, check the activity list, the depth, altitude, guide and licence rules, and the search and rescue limit."
+answer: "Adventure and extreme sports such as off-piste skiing, high-altitude trekking, certain diving activities, motorbiking or skydiving may require a specific extension or remain excluded. Check the activity list, qualifications, equipment, depth or altitude limits, and search-and-rescue cover before booking. The insurer’s policy terms determine coverage."
 ---
 
-Most standard travel insurance policies are designed for leisure travellers, typically covering gentle activities like hiking on marked trails or casual cycling. However, if your trip involves higher-risk pursuits, you will likely need an extreme sports travel insurance policy. Without the correct extension, you risk having your medical claims rejected if an accident occurs during an activity deemed 'extreme' by your insurer.
+Most standard travel insurance policies are designed for leisure travellers, typically covering gentle activities like hiking on marked trails or casual cycling. Higher-risk activities may require specific cover or remain excluded even with an adventure extension. Check the insurer’s exact activity list, safety conditions and search-and-rescue benefit before arranging the activity.
 
 ## Extreme sports list: what travel insurance usually requires
 
@@ -70,22 +70,21 @@ These patterns are not universal rules. Always review the specific activity list
 
 ## Extreme sports insurance prices (December 2026)
 
-Adding adventure cover can narrow your choice of insurers, though it does not always result in a significant price increase. The following live quotes were collected via HelloSafe on 10 December 2026 for a 35-year-old traveller departing 1 to 14 March 2027:
+An adventure option may change the range of available policies. This historical UK example was recorded via HelloSafe on 10 December 2026 for one 35-year-old travelling to Spain from 1 to 14 March 2027, without cancellation cover:
 
 | Scenario | Offers with the extreme sports option | Price range |
 | --- | --- | --- |
-| UK resident, Spain | 1 (MGEN WorldSecure Platinum) | £50.47, against £48.17 for the same policy without the option |
-| German resident, Austria | 4 (MGEN WorldSecure Platinum, Mutuaide Go Protect, AIG SafeTrip Tourism, AIG Safe Extreme) | €46.62 to €282.50 |
+| UK resident, Spain | 1 (MGEN WorldSecure Platinum) | £50.47 with the option; £48.17 without it |
 
-Note that AIG Safe Extreme is specifically designed for high-risk sports. A cheaper policy is of no value if it excludes the specific activity you intend to perform. You can review the UK data here: [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
+Do not infer that the named policy covers every sport. The observed historical option quote and the base quote are examples, not current premiums or a guarantee of available cover. See [the recorded UK sports-option quote](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json) and [the historical base quote](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-2026-12-10.json).
 
 ## Extreme sports insurance: rescue, evacuation and hospital
 
-When participating in adventure sports, the most significant financial risk is often the cost of evacuation rather than routine treatment. Whether it involves helicopter extraction from a mountain, transfer to a hyperbaric chamber for diving-related issues, or an air ambulance back to your home country, these costs can be substantial. Before purchasing, verify your [evacuation and repatriation](key:evacuation-repatriation) limits, review [what happens if you are hospitalised abroad](key:accident-hospital), and ensure your [medical cover](key:medical-cover) is sufficient for your destination.
+When participating in adventure sports, the most significant financial risk is often the cost of evacuation rather than routine treatment. Whether it involves helicopter extraction from a mountain, transfer to a hyperbaric chamber for diving-related issues, or an air ambulance back to your home country, these costs can be substantial. Before purchasing, check search-and-rescue cover, the excess and [evacuation and repatriation](key:evacuation-repatriation) limits separately. Review [what happens if you are hospitalised abroad](key:accident-hospital), and compare your [medical cover](key:medical-cover).
 
 ## Winter sports: skiing and snowboarding
 
-Skiing is the most common adventure activity for travellers, yet it requires specific attention. Many standard policies only cover on-piste skiing if a winter sports option is added. Off-piste skiing often requires a professional guide or may be excluded entirely. Be aware that mountain rescue costs are high; Stiftung Warentest reports that helicopter rescue can cost €60 to €90 per flight minute. Furthermore, be mindful of local regulations: in Italy, third-party liability insurance is compulsory on alpine pistes and helmets are mandatory for all skiers and snowboarders. In France, mountain communes may bill for rescue costs. For more details, consult our [ski and winter sports travel insurance](key:ski) guide.
+Skiing has activity-specific conditions that deserve a separate check. Many standard policies only cover on-piste skiing if a winter sports option is added. Off-piste skiing often requires a professional guide or may be excluded entirely. Be aware that mountain rescue costs are high; [Stiftung Warentest](https://www.test.de/Bergrettung-Welche-Versicherung-springt-im-Ernstfall-ein-5003677-0/) cites helicopter costs of €60 to €90 per flight minute in its mountain-rescue article, not a universal tariff. In Italy, [regional official guidance](https://www.turismofvg.it/en/mountain365/winter-fare/skiers-code-of-conduct?LangSetCMS=en) confirms liability insurance for alpine pistes and the approved helmet requirement for skiers and snowboarders of every age. In France, [Article L2331-4 CGCT](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006390555) allows communes to recover certain rescue expenses. For more details, consult our [ski and winter sports travel insurance](key:ski) guide.
 
 ## Exclusions that catch people out
 
@@ -99,4 +98,4 @@ If you are planning a trip involving multiple activities, please read our [backp
 
 ## How to compare
 
-When using our comparison tool, ensure the adventure sports option is selected. Once you have your results, carefully read the activity list and coverage limits within the policy conditions. Please note that Voyelis does not sell insurance; all policies are provided by HelloSafe.
+When using our comparison tool, ensure the adventure sports option is selected. Once you have your results, carefully read the activity list and coverage limits within the policy conditions. Voyelis is a comparison and marketing service; HelloSafe is the insurance intermediary. The insurer provides the coverage set out in the individual policy.

@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: vietnam
-title: "Vietnam Travel Insurance: Essential Guide for 2027"
-seoTitle: "Vietnam Travel Insurance: Cover, Rules & Prices Guide"
-description: "Essential guide to Vietnam travel insurance: 45-day visa rules, motorbike licence requirements, medical evacuation, and real price data from 10 December 2026."
+title: "Vietnam travel insurance: visa checks, motorbike cover and quote examples"
+seoTitle: "Vietnam travel insurance: motorbikes, visas and prices"
+description: "Check Vietnam visa exemptions, motorbike licence and insurance rules, emergency evacuation and historical HelloSafe quotes from 10 December 2026."
 category: destinations
 pubDate: 2026-12-10
 updatedDate: 2026-12-19
@@ -22,32 +22,32 @@ sources:
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json
 faqs:
   - q: "Is travel insurance mandatory for Vietnam?"
-    a: "No, not for tourists as of 10 December 2026. It is strongly advised because foreigners mostly use private clinics that ask for payment upfront, and evacuation to Bangkok or Singapore can be needed for serious cases."
+    a: "Insurance is not generally listed as an entry requirement for ordinary tourists as of 10 December 2026. Appropriate medical and evacuation cover is advisable, since clinics may require payment or an insurer guarantee."
   - q: "Am I covered riding a motorbike in Vietnam?"
-    a: "Only if you meet the licence rules and the policy covers motorbikes. GOV.UK says UK visitors need the 1968 international driving permit plus their UK licence; most insurers also require a helmet and no alcohol. Without them, claims are often refused."
+    a: "Verify the policy’s motorbike cover and local licence, helmet and vehicle insurance requirements. GOV.UK states that British drivers need the 1968 international driving permit and their UK licence. Claims depend on the policy terms."
   - q: "Do I need a visa for Vietnam?"
-    a: "UK, German, French, Spanish and other listed European passport holders can stay 45 days without a visa. US citizens and others need an e-visa from evisa.gov.vn, valid up to 90 days."
+    a: "Eligible British citizen, German, French, Spanish and certain other passport holders may qualify for a 45-day exemption. Travellers requiring a visa can check the official evisa.gov.vn portal for options up to 90 days. Special exemptions may apply."
   - q: "How much is travel insurance for Vietnam?"
     a: "In our live quotes of 10 December 2026 for 14 days (1–14 March 2027, age 35), the cheapest policy cost £28.93 (United Kingdom), $48.17 (United States), €33.34 (Germany (EU)). Prices depend on age, dates and cover."
-answer: "Travel insurance is not an entry requirement for Vietnam, but you should not go without it: foreigners are usually treated in private international clinics that ask for payment or a guarantee, and serious cases are often evacuated to Bangkok or Singapore. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US. Check motorbike cover: you need a valid licence and the 1968 international permit."
+answer: "Ordinary tourists are generally not required to hold travel insurance for Vietnam. Check suitable medical, evacuation and motorbike cover. On 10 December 2026, historical quotes for a 35-year-old travelling 14 days started at £28.93 from the UK and $48.17 from the US. British drivers need their UK driving licence and the 1968 international driving permit; check the applicable policy conditions and local requirements."
 quoteWidget: true
 ---
 
 ## Entry requirements for Vietnam
 
-As of 10 December 2026, entry rules depend on your nationality and the length of your stay. Always ensure your passport remains valid for at least 6 months beyond your arrival date.
+As of 10 December 2026, entry rules depend on your nationality and the length of your stay. Check that your passport meets Vietnam’s entry rules, including at least 6 months’ validity on arrival. The rules depend on nationality and passport type; consult the embassy before travel.
 
 | Your passport | Entry requirements |
 | --- | --- |
-| UK, Germany, France, Spain, Italy, Nordic countries | No visa for up to 45 days (Resolution 44/NQ-CP, valid until 14 March 2028) |
-| Netherlands, Belgium, Switzerland, Poland and other listed EU countries | No visa for up to 45 days for tourism (Resolution 229/NQ-CP, until 14 August 2028) |
-| United States, Canada, Australia | E-visa from the official portal [evisa.gov.vn](https://evisa.gov.vn/), up to 90 days, single or multiple entry |
+| Eligible British citizen, German, French, Spanish, Italian, Danish, Swedish, Norwegian and Finnish passports | Visa exemption for up to 45 days, subject to entry conditions (Resolution 44/NQ-CP, through 14 March 2028) |
+| Netherlands, Belgium, Switzerland, Poland and other designated European countries | Visa exemption for up to 45 days for tourism, subject to entry conditions (Resolution 229/NQ-CP, through 14 August 2028) |
+| United States, Canada, Australia | For ordinary tourism, check whether you need an e-visa from [evisa.gov.vn](https://evisa.gov.vn/) (up to 90 days, single or multiple entry); special entry exemptions may apply |
 
-If you plan to stay longer than 45 days, or if you intend to exit the country to visit [Cambodia](key:cambodia) or Laos and return, you must apply for an e-visa. This allows for stays of up to 90 days with multiple entries. While a digital arrival card is encouraged at Tan Son Nhat airport in Ho Chi Minh City, [GOV.UK](https://www.gov.uk/foreign-travel-advice/vietnam/entry-requirements) notes this is not mandatory. Since 15 April 2026, this system has been in place to assist with arrivals.
+For stays beyond the 45-day exemption, or itineraries involving [Cambodia](key:cambodia) or Laos and a return to Vietnam, check your permitted stay and re-entry eligibility. An appropriate e-visa can allow up to 90 days, with single or multiple entry as issued. Other visa types or exemptions may apply. Consult the [Vietnam National Authority of Tourism’s visa guidance](https://vietnam.travel/plan-your-trip/visa-requirements/) and the official portal. Since 15 April 2026, the digital arrival card has been encouraged at Tan Son Nhat airport in Ho Chi Minh City. [GOV.UK](https://www.gov.uk/foreign-travel-advice/vietnam/entry-requirements) reports that it is not currently mandatory there, but requirements can change; also check whether a health declaration is required.
 
 ## Travel insurance costs for Vietnam
 
-The following data reflects live quotes collected on 10 December 2026 for a 35-year-old traveller on a 14-day trip (1–14 March 2027) without cancellation cover. Prices are consistent across the region, including [Thailand](key:thailand), [the Philippines](key:philippines), and surrounding nations.
+The following data reflects live quotes collected on 10 December 2026 for a 35-year-old traveller on a 14-day trip (1–14 March 2027) without cancellation cover. The recorded comparison returned matching prices for the same traveller and dates at a number of separate destinations, including [Thailand](key:thailand) and [the Philippines](key:philippines). This observation is not a guarantee of matching future quotes or cover for a multi-country itinerary. Voyelis displays comparisons via HelloSafe, the insurance intermediary.
 
 | Residence | Offers | Cheapest | Cheapest with ≥ €300,000 medical | Median |
 | --- | --- | --- | --- | --- |
@@ -59,16 +59,16 @@ For full details on these figures, see the [price-reference-asia-2026-12-10.json
 
 ## Medical care and evacuation
 
-While travel insurance is not a legal entry requirement, it is essential. Public hospitals in Vietnam are often basic and overcrowded. Most international visitors rely on private clinics in Hanoi, Ho Chi Minh City, or Da Nang, which typically demand upfront payment or a guarantee from your insurer before providing care. Your policy should include coverage for local treatment, emergency medical evacuation and repatriation, and any pre-existing conditions. In a medical emergency, dial 115 for an ambulance.
+Travel insurance is not generally listed as an entry requirement for ordinary tourists, but appropriate protection is advisable. Access to suitable care varies by location. International clinics in Hanoi, Ho Chi Minh City or Da Nang may require payment or an insurer guarantee. Review the cover for eligible local treatment, medically necessary evacuation, an air ambulance and repatriation. Check separately whether any existing health condition is insured. In a medical emergency, [GOV.UK’s health guidance](https://www.gov.uk/foreign-travel-advice/vietnam/health) lists 115 for an ambulance.
 
 ## Motorbike and scooter safety
 
-Motorbike accidents are a leading cause of rejected insurance claims. To remain covered, you must strictly follow local laws and policy conditions. [GOV.UK](https://www.gov.uk/foreign-travel-advice/vietnam/entry-requirements) specifies that you must hold both your home driving licence and the 1968 international driving permit. Insurers typically require you to wear a helmet, hold a licence appropriate for the engine size, and remain completely sober. Any alcohol consumption during an accident often voids your coverage; see our guide on [alcohol](key:alcohol) for more details. Riding the Ha Giang loop or other routes without the correct documentation means you are likely uninsured. For further guidance, review our [rental car](key:rental-car) and [adventure sports](product:adventure) pages.
+Motorbike claims can be declined if the activity, licence or other policy conditions are not satisfied. [GOV.UK’s entry advice](https://www.gov.uk/foreign-travel-advice/vietnam/entry-requirements) should be read alongside its [road safety guidance](https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security): British drivers need their UK driving licence and the 1968 international driving permit, and driving without third-party insurance is illegal. Travellers with other licences should verify their own permit and licence rules. Check the policy conditions relating to helmet use, the correct motorcycle licence category, engine size and alcohol. Vietnam prohibits drink-driving; an accident may also trigger a contractual alcohol exclusion. See our guide on [alcohol](key:alcohol). If riding the Ha Giang loop, confirm cover in advance, whether driving yourself or travelling as a passenger with a licensed operator. For further guidance, review our [rental car](key:rental-car) and [adventure sports](product:adventure) pages.
 
 ## Activities and natural risks
 
-Popular activities like trekking in Sapa, caving in Phong Nha, or diving in Nha Trang require specific policy add-ons. Always check your policy’s altitude and depth limits. Be aware of the typhoon season, which typically runs from June to November in the north and centre of the country. Travel insurance only covers [natural disasters](key:natural-disasters) if they were unforeseen at the time you purchased your policy. Health risks such as dengue fever are covered as standard medical emergencies, provided you seek necessary treatment.
+Check whether trekking in Sapa, caving in Phong Nha, kitesurfing in Mui Ne or diving in Nha Trang or Phu Quoc are covered. Some policies require an activity extension; verify altitude, depth and other applicable restrictions. Be aware of the typhoon season, which typically runs from June to November in the north and centre of the country. Cancellation or delay due to [natural disasters](key:natural-disasters) may be insured only under a qualifying benefit and when the event was not already known when you bought cover. Dengue, Zika, malaria in some areas and Japanese encephalitis are identified health risks. Unexpected illness may be covered under the medical benefit, subject to the policy’s conditions and exclusions.
 
 ## Planning a multi-country trip
 
-If you are travelling across [southeast-asia](key:southeast-asia), our [backpackers](key:backpackers) guide provides specific advice for long-term travel. Since insurers often group the region into a single zone, you can usually include multiple countries under one policy without additional cost.
+If you are travelling across [southeast-asia](key:southeast-asia), our [backpackers](key:backpackers) guide provides specific advice for long-term travel. Enter every destination when comparing travel insurance. Regional pricing does not establish that your itinerary is covered at the same price; verify territories, trip duration and activities on the quotation.
