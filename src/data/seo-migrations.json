@@ -3352,5 +3352,382 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "southeast-asia",
+    "oldSlug": "southeast-asia-travel-insurance",
+    "newSlug": "southeast-asia-travel-insurance-multi-country-guide",
+    "from": "/guides/southeast-asia-travel-insurance",
+    "to": "/guides/southeast-asia-travel-insurance-multi-country-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d816f2c924bc7fc3a7b2f60410def64cc8b3db40ac763089a4fea6061bfa7f21",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "ees-etias",
+    "oldSlug": "ees-etias-vol-rate-assurance-voyage",
+    "newSlug": "ees-etias-vol-rate-assurance-voyage-2027",
+    "from": "/fr/guides/ees-etias-vol-rate-assurance-voyage",
+    "to": "/fr/guides/ees-etias-vol-rate-assurance-voyage-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "88097155e264f721566a089406050fdb226c739b539e320001af6c8d6781e438",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "cambodia",
+    "oldSlug": "travel-insurance-cambodia",
+    "newSlug": "travel-insurance-cambodia-essential-guide",
+    "from": "/guides/travel-insurance-cambodia",
+    "to": "/guides/travel-insurance-cambodia-essential-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "011e5095f068a5fbe119b5b06c8b46cd0859ae9edd87bb4e23c10e8730f709a3",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "annual-over-65",
+    "oldSlug": "assurance-voyage-annuelle-senior",
+    "newSlug": "assurance-voyage-annuelle-senior-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-annuelle-senior",
+    "to": "/fr/guides/assurance-voyage-annuelle-senior-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "45d37aba475f04826983000c08043ce9801a18be9f6d2e5646c8b308435632b8",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "market-canada",
+    "oldSlug": "travel-insurance-canadian-residents-2027",
+    "newSlug": "travel-insurance-for-canadians-2027",
+    "from": "/guides/travel-insurance-canadian-residents-2027",
+    "to": "/guides/travel-insurance-for-canadians-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "559bb6fd3d798a5b3185c8f70d63ce64fabb1c2978d378cae42cc74fb4b9e4ae",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "pre-existing",
+    "oldSlug": "assurance-voyage-maladies-preexistantes",
+    "newSlug": "assurance-voyage-maladies-preexistantes-guide-complet",
+    "from": "/fr/guides/assurance-voyage-maladies-preexistantes",
+    "to": "/fr/guides/assurance-voyage-maladies-preexistantes-guide-complet",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "aa04b45b3e23ec2fd5299627f5e6794ae66e6ddbeac38f0b8a14db16e1c2c86e",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "market-ireland",
+    "oldSlug": "travel-insurance-irish-residents-2027",
+    "newSlug": "travel-insurance-for-irish-travellers-2027",
+    "from": "/guides/travel-insurance-irish-residents-2027",
+    "to": "/guides/travel-insurance-for-irish-travellers-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "428e5111030dc2f1d57c7e39a6d399cf4ed1acc2f7e4afac6004a9934d0f1e43",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-china",
+    "oldSlug": "assurance-visa-schengen-ressortissants-chinois",
+    "newSlug": "assurance-visa-schengen-ressortissants-chinois-exigences",
+    "from": "/fr/guides/assurance-visa-schengen-ressortissants-chinois",
+    "to": "/fr/guides/assurance-visa-schengen-ressortissants-chinois-exigences",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "95af5de89ec0c22c6095ff186d5637b0195285edab5f26545c88c7cd79a100c0",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "philippines",
+    "oldSlug": "travel-insurance-philippines",
+    "newSlug": "philippines-travel-insurance-guide",
+    "from": "/guides/travel-insurance-philippines",
+    "to": "/guides/philippines-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7d0a4c8910adefbae254363aaedf7355e284dc9d1fd3ffc29a83216341c5c33e",
+    "referenceChanges": [
+      {
+        "link": "https://etravel.gov.ph/frequently-asked-questions",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/philippines/entry-requirements",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "annual",
+    "oldSlug": "assurance-voyage-annuelle",
+    "newSlug": "assurance-voyage-annuelle-rentabilite-guide",
+    "from": "/fr/guides/assurance-voyage-annuelle",
+    "to": "/fr/guides/assurance-voyage-annuelle-rentabilite-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "626ddcbd9b2f58d7871f051651c12521d99542605d734c10bb52454165cde4bc",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "south-africa",
+    "oldSlug": "travel-insurance-south-africa",
+    "newSlug": "travel-insurance-south-africa-guide",
+    "from": "/guides/travel-insurance-south-africa",
+    "to": "/guides/travel-insurance-south-africa-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ca2ea901c1167434370abbfbb8d7a09359aaf2b2c4c10e2e7516f9c87c6796f1",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/south-africa",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "organized-tour",
+    "oldSlug": "assurance-voyage-circuit-organise",
+    "newSlug": "assurance-voyage-circuit-organise-guide",
+    "from": "/fr/guides/assurance-voyage-circuit-organise",
+    "to": "/fr/guides/assurance-voyage-circuit-organise-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "00efb0a3af4ed001c2e87a5c17893ad98dc7dea5030b71ce81a1c4441111542a",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "thailand",
+    "oldSlug": "travel-insurance-thailand",
+    "newSlug": "travel-insurance-thailand-guide",
+    "from": "/guides/travel-insurance-thailand",
+    "to": "/guides/travel-insurance-thailand-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "4952dafccf8147886bb542403847b35c5e191b10ccc7ffff2fba205cdd80891c",
+    "referenceChanges": [
+      {
+        "link": "https://tdac.immigration.go.th/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "buy-abroad",
+    "oldSlug": "assurance-voyage-deja-parti",
+    "newSlug": "souscrire-assurance-voyage-deja-parti-guide",
+    "from": "/fr/guides/assurance-voyage-deja-parti",
+    "to": "/fr/guides/souscrire-assurance-voyage-deja-parti-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a11da4e0555c917a89df2e57d4d3712ac701aba401ed5f4e5697b40a81ffb4f0",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "turkey",
+    "oldSlug": "travel-insurance-turkey",
+    "newSlug": "travel-insurance-turkey-essential-guide",
+    "from": "/guides/travel-insurance-turkey",
+    "to": "/guides/travel-insurance-turkey-essential-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c73a0041c1c2a6de6ce7f244d59ca3277c3f8b52de93d0b2967ba68d3830280e",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/turkey",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "market-france",
+    "oldSlug": "assurance-voyage-residents-france-2027",
+    "newSlug": "assurance-voyage-france-calendrier-2027",
+    "from": "/fr/guides/assurance-voyage-residents-france-2027",
+    "to": "/fr/guides/assurance-voyage-france-calendrier-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6c0f285ce16dced9d47e4248bc6d3a09b246688c1b0317711516f7c40c56b147",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "market-uk",
+    "oldSlug": "travel-insurance-uk-residents-2027",
+    "newSlug": "uk-travel-insurance-planning-guide-2027",
+    "from": "/guides/travel-insurance-uk-residents-2027",
+    "to": "/guides/uk-travel-insurance-planning-guide-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d38ec5ba02911311c954dc4f2d04f23a5385b62d93e2b7489d6c1100641d2b82",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "thailand",
+    "oldSlug": "assurance-voyage-thailande",
+    "newSlug": "assurance-voyage-thailande-conseils-pratiques",
+    "from": "/fr/guides/assurance-voyage-thailande",
+    "to": "/fr/guides/assurance-voyage-thailande-conseils-pratiques",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ca5327b22784afe3d12c692b7a2889f6ee546c0e9c59cab76311f9e1f2121890",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "market-usa",
+    "oldSlug": "travel-insurance-us-residents-2027",
+    "newSlug": "us-travel-insurance-planning-2027",
+    "from": "/guides/travel-insurance-us-residents-2027",
+    "to": "/guides/us-travel-insurance-planning-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "99cf5602e72507baaf785bd653380798fb37e90f748d7f1125d08d64b72d1543",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "vietnam",
+    "oldSlug": "assurance-voyage-vietnam",
+    "newSlug": "assurance-voyage-vietnam-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-vietnam",
+    "to": "/fr/guides/assurance-voyage-vietnam-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5c08387e3c0b6ae90cded324712f08935d8a086234d46c8855f61ee72509730a",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "annual-over-65",
+    "oldSlug": "annual-travel-insurance-over-65",
+    "newSlug": "annual-travel-insurance-over-65-guide",
+    "from": "/guides/annual-travel-insurance-over-65",
+    "to": "/guides/annual-travel-insurance-over-65-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0d1c9a27454a03de495d75cf2a9f34cea121ec7d6bd01f6414d5b9df537542ca",
+    "referenceChanges": [
+      {
+        "link": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "annual",
+    "oldSlug": "annual-multi-trip-travel-insurance",
+    "newSlug": "annual-multi-trip-travel-insurance-guide",
+    "from": "/guides/annual-multi-trip-travel-insurance",
+    "to": "/guides/annual-multi-trip-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f5a214a3f9231de35832e1f7f6728d324cbd25805aed8525002537fa65287066",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/guidance/foreign-travel-insurance",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "ees-etias",
+    "oldSlug": "ees-etias-missed-flight-travel-insurance",
+    "newSlug": "ees-etias-missed-flight-travel-insurance-guide",
+    "from": "/guides/ees-etias-missed-flight-travel-insurance",
+    "to": "/guides/ees-etias-missed-flight-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f428e52cbee1ca9694f8d4c6d7c4bb4ea1cdf12330906ad4c1b81ffe9867ec16",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "cost",
+    "oldSlug": "how-much-does-travel-insurance-cost",
+    "newSlug": "how-much-does-travel-insurance-cost-factors",
+    "from": "/guides/how-much-does-travel-insurance-cost",
+    "to": "/guides/how-much-does-travel-insurance-cost-factors",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5e5d0fc3f734d3f753aa5bb2b9b5dc35c44e0892b0ff99cfdd99d09e5dfd6855",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen-china",
+    "oldSlug": "schengen-visa-insurance-chinese-citizens",
+    "newSlug": "schengen-visa-insurance-chinese-citizens-guide",
+    "from": "/guides/schengen-visa-insurance-chinese-citizens",
+    "to": "/guides/schengen-visa-insurance-chinese-citizens-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0696378100e192612da3ede5864e53b01383e0322dc40e607b20ae35f2da5520",
+    "referenceChanges": []
   }
 ]

@@ -39,7 +39,7 @@ Le coût d'une assurance voyage ne repose pas sur un tarif fixe. Pour un voyageu
 Les assureurs classent les pays par zones de risque. L'Europe est généralement la destination la plus abordable. À l'inverse, les États-Unis et le Canada font l'objet d'une tarification spécifique et plus élevée en raison des coûts médicaux exorbitants sur place.
 
 ### La durée et la fréquence
-La prime est proportionnelle à la durée de votre séjour. Si vous voyagez régulièrement, il est souvent plus économique de souscrire un [contrat annuel](/fr/guides/assurance-voyage-annuelle) plutôt que de multiplier les contrats ponctuels pour chaque départ.
+La prime est proportionnelle à la durée de votre séjour. Si vous voyagez régulièrement, il est souvent plus économique de souscrire un [contrat annuel](/fr/guides/assurance-voyage-annuelle-rentabilite-guide) plutôt que de multiplier les contrats ponctuels pour chaque départ.
 
 ### L'âge des assurés
 Le risque statistique influence le prix. Si les enfants sont parfois inclus gratuitement dans le contrat familial, les primes augmentent avec l'âge, avec des paliers tarifaires souvent marqués pour les seniors.

@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: pre-existing
-title: "Assurance voyage et maladies préexistantes : ce qui est couvert et exclu"
-seoTitle: "Assurance voyage et maladies préexistantes"
-description: "Comment les assureurs définissent une maladie préexistante, ce qui est exclu, pourquoi la déclaration compte et comment comparer avec une maladie chronique."
+title: "Assurance voyage et maladies préexistantes : guide de couverture"
+seoTitle: "Assurance voyage et maladies préexistantes : bien choisir"
+description: "Découvrez comment les assureurs traitent les maladies préexistantes, l'importance de la déclaration et nos conseils pour voyager sereinement avec une pathologie."
 category: medical
 pubDate: 2026-11-29
-updatedDate: 2026-12-10
-readingTime: 7
+updatedDate: 2026-12-19
+readingTime: 3
 order: 40
 ctaLabel: Comparer les contrats couvrant les maladies préexistantes
 picks:
@@ -64,45 +64,47 @@ quoteWidget: true
 priceTable: true
 ---
 
-## Ce que les assureurs appellent « préexistant »
+## La définition des maladies préexistantes
 
-Il s’agit en général de tout ce que vous connaissiez, pour quoi vous étiez soigné ou dont vous aviez les symptômes avant la souscription. Les clauses remontent souvent à deux à cinq ans et visent :
+Les assureurs considèrent généralement comme « préexistant » tout état de santé, blessure ou symptôme dont vous aviez connaissance avant la souscription. Les clauses contractuelles scrutent souvent les deux à cinq années précédant la date d'achat. Sont principalement visés :
 
-- les maladies chroniques (diabète, cardiopathie, asthme, épilepsie…) ;
-- les examens en cours ou une opération prévue ;
-- les traitements réguliers ;
-- les hospitalisations récentes.
+- Les pathologies chroniques (diabète, cardiopathie, asthme, épilepsie…) ;
+- Les examens médicaux en cours ou les interventions chirurgicales programmées ;
+- Les traitements médicamenteux réguliers ;
+- Les hospitalisations récentes.
 
-Certains contrats exigent une **stabilité** : aucune modification de traitement ni hospitalisation pendant une période avant le départ (souvent 3 à 12 mois).
+La notion de **stabilité** est déterminante : de nombreux assureurs exigent qu'aucun changement de traitement ni aucune nouvelle hospitalisation n'ait eu lieu durant une période de référence, souvent comprise entre 3 et 12 mois avant le départ.
 
-## Trois approches possibles
+## Les trois approches de couverture
 
 | Approche | Conséquence |
 | --- | --- |
-| Exclusion | Tout ce qui est lié à la maladie n’est pas pris en charge |
-| Couverture si stabilisée | Prise en charge si la condition de stabilité était remplie |
-| Couverture après déclaration | Questionnaire ; acceptation, surprime ou exclusion ciblée |
+| Exclusion | Tout soin lié à la pathologie est exclu |
+| Couverture si stabilisée | Prise en charge si la condition de stabilité est respectée |
+| Couverture après déclaration | Questionnaire requis ; acceptation, surprime ou exclusion ciblée |
 
-Sur Voyelis, les offres affichent une ligne **« maladies préexistantes »** quand l’assureur la fournit. « Non inclus » signifie exactement cela.
+Sur Voyelis, les résultats affichent, lorsque l’assureur la communique, la ligne « maladies préexistantes ». Si la mention « Non inclus » apparaît, cela signifie que la garantie correspondante n’est pas incluse ; vérifiez la portée exacte des exclusions dans la notice.
 
-## Pourquoi déclarer
+## L'importance capitale de la déclaration
 
-En cas de sinistre, l’assureur demande votre dossier médical. Une maladie non déclarée peut entraîner un refus — aux [États-Unis](key:usa), la facture peut être énorme. Déclarez même ce qui vous paraît mineur si le questionnaire le demande.
+En cas de sinistre, l'assureur examinera votre dossier médical. Une pathologie non déclarée peut entraîner un refus total de prise en charge. Dans des pays comme les [États-Unis](key:usa), où les coûts hospitaliers sont extrêmement élevés, une telle omission peut avoir des conséquences financières dramatiques. Déclarez toute condition, même mineure, si le questionnaire le demande explicitement. Pour plus d'informations sur les soins à l'étranger, consultez le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
 
-## Ce qui n’est jamais couvert
+## Exclusions habituelles à vérifier
 
-- Voyager contre avis médical ou pour se faire soigner.
-- Les soins de routine planifiables (contrôles, renouvellements).
-- Une maladie connue avec examens ou opération en attente, non déclarée.
+Les contrats d'assurance voyage ne sont pas des outils de prise en charge de soins courants. Sont notamment souvent exclus :
 
-## Conseils pratiques
+- Les voyages effectués contre avis médical ou dans le but explicite de recevoir des soins ;
+- Les soins de routine planifiables (contrôles, renouvellements d'ordonnances) ;
+- Toute maladie connue avec examens ou opération en attente, si celle-ci n'a pas été déclarée.
 
-1. Emportez vos médicaments pour tout le séjour plus une marge, dans leur emballage, avec l’ordonnance.
-2. Vérifiez les règles du pays : le [Japon](key:japan) et [Singapour](key:singapore) restreignent des produits courants.
-3. Ayez un résumé médical en anglais.
-4. Après 65 ans, voyez notre page [assurance voyage senior](product:senior).
-5. La grossesse a ses propres règles : [assurance voyage et grossesse](key:pregnancy).
+## Conseils pratiques pour les voyageurs
+
+1. Emportez vos médicaments pour toute la durée du séjour, avec une marge de sécurité, dans leurs emballages d'origine accompagnés de l'ordonnance.
+2. Vérifiez les restrictions locales : des pays comme le [Japon](key:japan) et [Singapour](key:singapore) imposent des règles strictes sur l'importation de certains médicaments.
+3. Munissez-vous d'un résumé médical traduit en anglais.
+4. Si vous avez plus de 65 ans, consultez notre guide dédié à l'[assurance voyage senior](product:senior).
+5. La grossesse fait l'objet de règles spécifiques ; référez-vous à notre guide sur l'[assurance voyage et grossesse](key:pregnancy).
 
 ## À retenir
 
-Un contrat bon marché qui exclut votre maladie vous protège de tout, sauf du problème le plus probable. Comparez d’abord la ligne maladies préexistantes, déclarez honnêtement et gardez la confirmation de l’assureur.
+Un contrat d'assurance bon marché qui exclut votre pathologie risque de vous laisser sans protection face au risque le plus probable. Avant de souscrire, comparez systématiquement la ligne « maladies préexistantes », soyez parfaitement honnête lors de la déclaration et conservez précieusement la confirmation écrite de votre assureur.

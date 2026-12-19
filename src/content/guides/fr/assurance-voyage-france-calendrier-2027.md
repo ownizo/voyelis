@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: market-france
-title: "Assurance voyage au départ de la France : destinations préférées et calendrier des vacances 2027"
-seoTitle: "Assurance voyage 2027 : vacances scolaires et destinations"
-description: "Espagne, Italie, Portugal et Maroc en tête des voyages des Français. Les vacances scolaires 2027 par zone, les ponts et les événements qui font partir, et quoi assurer."
+title: "Assurance voyage 2027 : destinations, calendrier et conseils"
+seoTitle: "Assurance voyage 2027 : destinations et calendrier scolaire"
+description: "Préparez vos voyages 2027 en Espagne, Italie, Portugal ou Maroc. Calendrier scolaire, ponts et conseils pour choisir votre assurance voyage selon votre destination."
 category: markets
-updatedDate: 2026-12-17
+updatedDate: 2026-12-19
 pubDate: 2026-12-05
-readingTime: 7
+readingTime: 3
 order: 6
 ctaLabel: "Comparer les assurances voyage pour 2027"
 related: [spain, portugal, italy, ehic, early-booking-summer, usa, australia, annual, cancellation]
@@ -31,19 +31,13 @@ faqs:
     a: Les assurances des cartes bancaires ont souvent des plafonds limités et des conditions précises (voyage payé avec la carte, durée maximale). Comparez avant de partir.
 ---
 
-**En bref :** à l’étranger, l’**Espagne** reste la destination préférée des Français, devant l’**Italie**, le **Portugal**, le **Maroc** et le **Royaume-Uni** ; les **États-Unis** sont la première destination long-courrier. Les départs se concentrent sur les vacances scolaires par zone, les ponts de mai et quelques grands événements. Réservez tôt, assurez le voyage le jour de la réservation et ne comptez pas sur la seule CEAM.
+Pour les résidents en France, l'organisation des séjours en 2027 nécessite d'anticiper le calendrier scolaire et les risques financiers. Que vous choisissiez l'Espagne, l'Italie, le Portugal, le Maroc, le Royaume-Uni ou une destination long-courrier comme les États-Unis, une protection adaptée est indispensable. La [Carte européenne d'assurance maladie (CEAM)](key:ehic) est un outil utile dans l'UE, mais elle ne couvre ni le rapatriement, ni les soins en secteur privé, ni l'annulation de votre séjour.
 
-## Où partent les Français
+## Destinations préférées et réalités de couverture
 
-Selon les classements de L’Écho touristique, l’**Espagne** est la destination étrangère n° 1 des Français. Suivent l’**Italie**, le **Maroc**, le **Portugal** et le **Royaume-Uni**, premier pays « du nord ». Les **États-Unis** sont en tête des destinations long-courriers. Pendant la Toussaint, ce sont surtout les moyen-courriers vers le sud de l’Europe et la Méditerranée qui l’emportent.
+Selon le classement cité de L’Écho touristique, l’Espagne occupe la place n° 1 parmi les destinations étrangères. Les destinations méditerranéennes restent très recherchées. Pour l'Espagne, l'Italie, le Portugal et la [Grèce](key:greece), la CEAM facilite l'accès aux soins publics, mais ne remplace pas une assurance voyage complète. Hors UE, pour le [Maroc](key:morocco), la [Tunisie](key:tunisia), l'[Égypte](key:egypt) ou la [Turquie](key:turkey), aucune convention ne se substitue à une assurance dédiée. Pour les [États-Unis](key:usa), les frais médicaux très élevés rendent une couverture spécifique impérative.
 
-Ce que cela change pour l’assurance :
-
-- **Espagne, Italie, Portugal, Grèce :** la [CEAM](key:ehic) aide dans le public, mais ne remplace pas une assurance voyage.
-- **Maroc, Turquie, Tunisie :** hors UE, la CEAM ne s’applique pas — voir [l’assurance voyage pour la Turquie](key:turkey).
-- **États-Unis :** les frais médicaux y sont très élevés — voir [l’assurance voyage pour les États-Unis](key:usa).
-
-## Le calendrier 2027 : quand partent les Français
+## Les dates à anticiper en 2027
 
 ### Vacances d’hiver 2027 (par zone)
 
@@ -83,18 +77,8 @@ La Toussaint (lundi 1er novembre 2027) et le 11 novembre (un jeudi) ouvrent de c
 
 **À noter :** les dates de vacances de l’année scolaire 2027-2028 (Toussaint 2027, Noël 2027) relèvent d’un autre arrêté ; vérifiez-les avant de réserver.
 
-## Ce qu’il faut vérifier
+## Stratégie de protection pour 2027
 
-- **Annulation pour le prix total du voyage.** Les tarifs des vacances scolaires sont élevés — voir [l’assurance annulation](key:cancellation).
-- **Plafond des frais médicaux selon la destination.** Europe et États-Unis sont deux risques très différents — voir [quel plafond de frais médicaux](key:medical-cover).
-- **Carte bancaire ou contrat dédié.** Voir [assurance de la carte bancaire](key:credit-card).
-- **Annuel ou au voyage.** Plusieurs départs par an plaident pour une [assurance annuelle](key:annual).
-- **En famille :** voir [l’assurance voyage famille](product:family).
+La réservation anticipée, notamment pour l'[été 2027](key:early-booking-summer), est l’occasion de vérifier les conditions et le délai de souscription d’une [assurance annulation](key:cancellation). Si vous multipliez les séjours, une [assurance annuelle](key:annual) est souvent plus rentable. Évaluez toujours les limites de votre [assurance de carte bancaire](key:credit-card) par rapport à un contrat d'assurance voyage spécifique, surtout si vous voyagez en [famille](product:family). Pour les voyageurs de plus de 50 ans, vérifiez les conditions de prise en charge des antécédents médicaux dans votre [assurance médicale](key:medical-cover).
 
-## En résumé
-
-Partez selon votre zone, assurez chaque voyage le jour de la réservation et adaptez le plafond médical à la destination. Comparez ci-dessous : prix, garanties et documents arrivent en temps réel des assureurs.
-
-## Aller plus loin selon votre destination
-
-Comparez les guides [Maroc](key:morocco), [Tunisie](key:tunisia), [Royaume-Uni](key:united-kingdom), [Égypte](key:egypt) et [Grèce](key:greece). Préparez aussi votre séjour avec les [itinéraires après 50 ans](/fr/voyages) et le [calendrier des vacances 2027](/fr/outils-voyage/calendrier-vacances-ponts-2027).
+Consultez nos guides dédiés pour le [Royaume-Uni](key:united-kingdom) et explorez nos [itinéraires de voyage](/fr/voyages) ou notre [calendrier des vacances 2027](/fr/outils-voyage/calendrier-vacances-ponts-2027) pour affiner vos projets. Vérifiez dès la réservation si une garantie annulation adaptée est disponible et quels événements sont couverts.

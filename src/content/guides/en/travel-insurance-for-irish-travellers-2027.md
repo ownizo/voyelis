@@ -1,12 +1,12 @@
 ---
 lang: en
 translationKey: market-ireland
-title: "Travel insurance for Irish residents: top destinations and the 2027 dates to plan around"
-seoTitle: "Ireland travel insurance 2027: mid-terms & destinations"
-description: "Spain and the Canary Islands lead Irish trips abroad. The 2027 mid-term breaks, bank holidays and events that send Irish travellers away, and what your policy needs."
+title: "Travel Insurance for Irish Residents: 2027 Planning Guide"
+seoTitle: "Ireland Travel Insurance 2027: Destinations & Planning"
+description: "Planning a 2027 trip? From Spain to the Rugby World Cup in Australia, ensure your travel insurance covers your specific itinerary and school holiday dates."
 category: markets
 pubDate: 2026-12-05
-readingTime: 7
+readingTime: 3
 order: 9
 ctaLabel: "Compare travel insurance for your 2027 trip"
 related: [spain, portugal, france, italy, ehic, early-booking-summer, usa, australia, thailand, annual]
@@ -26,21 +26,20 @@ faqs:
     a: It is still worth it. Cancellation, delays and lost luggage are not covered by the EHIC or by the Common Travel Area arrangements.
   - q: Is an annual policy worth it?
     a: If you take three or more trips a year, including weekends, an annual multi-trip policy is usually simpler. Check the cancellation limit and maximum length per trip.
+updatedDate: 2026-12-19
 ---
 
-**Short answer:** Irish residents took 15.1 million trips abroad in 2025, up 11% on 2024. Spain, and the Canary Islands in particular, lead, with Portugal, the UK and the USA close behind. Most trips cluster around the mid-term breaks, the bank holiday weekends and the summer. Buy cover on the day you book, and don't rely on the EHIC alone.
+Irish residents undertook 15.1 million overnight trips abroad in 2025, marking an 11% increase on the 2024 figures. Travel patterns for Irish residents are heavily influenced by school calendars and public holidays. Whether you are heading to the Canary Islands or further afield, your insurance should be as active as your travel plans.
 
-## Where Irish residents travel
+## Popular Destinations and Insurance Needs
 
-The CSO's Household Travel Survey counted **15.1 million overnight trips abroad by Irish residents in 2025**, an 11% increase on the year before. **Spain** — mainland, Balearics and above all the **Canary Islands** — is the leading destination, and the Canaries remained first again in early 2026. **Portugal, the UK and the USA** follow, while the **Caribbean, the US west coast and Thailand** are among the most popular long-haul choices.
+Spain, including the Balearics and the Canary Islands, remains the primary choice for Irish travellers; the Canaries also led in early 2026 in the original cited figures. Portugal, the UK, and the USA follow closely in popularity, while long-haul destinations like the Caribbean and Thailand attract significant interest.
 
-What that means for insurance:
+- Spain, Portugal, and the Canaries: While the [EHIC](key:ehic) provides access to public healthcare, it does not cover private medical costs, repatriation, or trip cancellations. Always supplement this with comprehensive travel insurance.
+- USA: Medical costs in the United States are exceptionally high. Ensure your policy includes high medical limits specifically tailored for [travel insurance for the USA](key:usa).
+- Thailand and Asia: For long-haul trips, verify that your policy covers medical evacuation and specific regional risks. See our guide on [travel insurance for Thailand](key:thailand).
 
-- **Spain, the Canaries, Portugal:** the [EHIC](key:ehic) helps in public hospitals but does not replace travel insurance.
-- **USA:** high medical limits are essential — see [travel insurance for the USA](key:usa).
-- **Thailand and long-haul Asia:** see [travel insurance for Thailand](key:thailand).
-
-## The 2027 calendar: when Irish residents travel
+## Key travel dates in 2027
 
 ### St Brigid's Day bank holiday — Monday 1 February 2027
 
@@ -74,13 +73,13 @@ Ireland open their campaign against Portugal in Sydney on 4 October. Fans travel
 
 The October bank holiday falls on Monday 25 October 2027 and the school mid-term usually falls around the same time — check your school's calendar. A popular week for autumn sun.
 
-## What to check on your policy
+## Essential Policy Considerations
 
-- **Cancellation cover for the full trip cost.** Mid-term and summer prices are high — see [trip cancellation insurance](key:cancellation).
-- **Medical limit by destination.** Europe and North America are very different risks — see [how much medical cover you need](key:medical-cover).
-- **Annual or single trip.** Several breaks a year usually favour an [annual policy](key:annual).
-- **Families:** check that children are on the same policy — see [family travel insurance](product:family).
+When comparing policies, focus on these critical areas:
 
-## Bottom line
+- Cancellation Cover: Ensure your [cancellation](key:cancellation) limit covers the full cost of your trip, especially during expensive peak holiday periods.
+- Medical Limits: Your required [medical-cover](key:medical-cover) varies significantly by destination; ensure your limit is appropriate for your specific region.
+- Policy Type: If you expect several trips, compare an [annual multi-trip policy](key:annual) with individual policies and check the maximum trip length.
+- Family Protection: If travelling with children, ensure they are included under a [family](product:family) travel insurance plan to keep all members protected under one policy.
 
-Plan around the mid-terms and bank holidays, insure each trip on the day you book, and treat the EHIC as a complement to travel insurance, not a replacement. Compare offers below — prices, limits and documents come in real time.
+Always purchase your insurance on the day you book your trip to ensure you are covered for unforeseen cancellations. Treat the EHIC as a useful supplement rather than a replacement for a robust travel insurance policy.
