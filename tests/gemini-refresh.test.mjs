@@ -34,3 +34,9 @@ test('renders repeatable permanent redirects and rejects collision/chains',()=>{
     assert.equal(updateRedirects(out,[migration]),out);
     assert.throws(()=>updateRedirects(old,[migration,{from:'/guides/new',to:'/guides/next'}]));
 });
+
+test('rejects flattened Markdown from Gemini and preserves tables',()=>{
+    const source={...original,body:'## Before booking\n\nSome practical information.\n\n## Compare\n\n| Cover | Check |\n| --- | --- |\n| Medical | Read the terms |\n\nMore details.'};
+    const draft={...result,body:'## Before booking Some practical information. ## Compare | Cover | Check | | --- | --- | | Medical | Read the terms | More details.'};
+    assert.throws(()=>validateResult(draft,source,'old',new Set()),/Markdown/);
+});
