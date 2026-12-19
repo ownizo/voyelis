@@ -1,3 +1,16 @@
+# BEGIN GEMINI EDITORIAL URL MIGRATIONS
+/travel-insurance/adventure-sports /travel-insurance/extreme-sports-travel-insurance 301!
+/travel-insurance/digital-nomads /travel-insurance/digital-nomad-insurance-guide 301!
+/travel-insurance/family /travel-insurance/family-travel-insurance-guide 301!
+/travel-insurance/long-stay /travel-insurance/long-stay-travel-insurance-guide 301!
+/travel-insurance/students /travel-insurance/student-travel-insurance-guide 301!
+/fr/assurance-voyage/etudiant /fr/assurance-voyage/assurance-etudiant-etranger 301!
+/fr/assurance-voyage/famille /fr/assurance-voyage/assurance-voyage-famille-guide 301!
+/fr/assurance-voyage/long-sejour /fr/assurance-voyage/assurance-voyage-longue-duree 301!
+/fr/assurance-voyage/nomade-digital /fr/assurance-voyage/assurance-nomade-digital-teleravail 301!
+/fr/assurance-voyage/sports-extremes /fr/assurance-voyage/assurance-voyage-sports-extremes-guide 301!
+# END GEMINI EDITORIAL URL MIGRATIONS
+
 # Sitemap discovery and existing links: the canonical index remains unchanged.
 /sitemap.xml          /sitemap-index.xml 301
 /sitemap-0.xml        /sitemap-index.xml 301

@@ -1,0 +1,15 @@
+{
+  "generated": 10,
+  "failed": [
+    {
+      "file": "src/content/products/en/seniors.md",
+      "error": "Body length or rewrite check failed"
+    },
+    {
+      "file": "src/content/products/fr/senior.md",
+      "error": "Missing existing link: key:over-80"
+    }
+  ],
+  "remaining": 218,
+  "editorialReviewRequired": true
+}

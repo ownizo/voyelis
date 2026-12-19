@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "kind": "products",
+    "locale": "en",
+    "translationKey": "adventure",
+    "oldSlug": "adventure-sports",
+    "newSlug": "extreme-sports-travel-insurance",
+    "from": "/travel-insurance/adventure-sports",
+    "to": "/travel-insurance/extreme-sports-travel-insurance",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "911bdde242f350412983445713a51945aab56f163ea0d10736760b875c25d731"
+  },
+  {
+    "kind": "products",
+    "locale": "en",
+    "translationKey": "digital-nomad",
+    "oldSlug": "digital-nomads",
+    "newSlug": "digital-nomad-insurance-guide",
+    "from": "/travel-insurance/digital-nomads",
+    "to": "/travel-insurance/digital-nomad-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c8d8ec50f35acfed6891d1e896ec34a993cddb2e405dd777b593bb494b8b4d4e"
+  },
+  {
+    "kind": "products",
+    "locale": "en",
+    "translationKey": "family",
+    "oldSlug": "family",
+    "newSlug": "family-travel-insurance-guide",
+    "from": "/travel-insurance/family",
+    "to": "/travel-insurance/family-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ffef4ac0a02bfd4b2542a4d89e3182961c5ac2f3ebd251d1b1ee48def48c33a2"
+  },
+  {
+    "kind": "products",
+    "locale": "en",
+    "translationKey": "long-stay",
+    "oldSlug": "long-stay",
+    "newSlug": "long-stay-travel-insurance-guide",
+    "from": "/travel-insurance/long-stay",
+    "to": "/travel-insurance/long-stay-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b23cbf2ae2b1d6228f6e6f6b87741d17a7951166cca9541937b623cca279968b"
+  },
+  {
+    "kind": "products",
+    "locale": "en",
+    "translationKey": "student",
+    "oldSlug": "students",
+    "newSlug": "student-travel-insurance-guide",
+    "from": "/travel-insurance/students",
+    "to": "/travel-insurance/student-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "320b12b95aaf8a6106ac1c3b3b4afb534ddf7f0178354774d94b42a60a830c38"
+  },
+  {
+    "kind": "products",
+    "locale": "fr",
+    "translationKey": "student",
+    "oldSlug": "etudiant",
+    "newSlug": "assurance-etudiant-etranger",
+    "from": "/fr/assurance-voyage/etudiant",
+    "to": "/fr/assurance-voyage/assurance-etudiant-etranger",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "60cc84296ea7233812e6ec6446574678bfc4cae0e8965a23c02623024a290f32"
+  },
+  {
+    "kind": "products",
+    "locale": "fr",
+    "translationKey": "family",
+    "oldSlug": "famille",
+    "newSlug": "assurance-voyage-famille-guide",
+    "from": "/fr/assurance-voyage/famille",
+    "to": "/fr/assurance-voyage/assurance-voyage-famille-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c664c2427f4a353da4181a713b7ae5f5ecefaccee47b46a2c6d3ace996d635d0"
+  },
+  {
+    "kind": "products",
+    "locale": "fr",
+    "translationKey": "long-stay",
+    "oldSlug": "long-sejour",
+    "newSlug": "assurance-voyage-longue-duree",
+    "from": "/fr/assurance-voyage/long-sejour",
+    "to": "/fr/assurance-voyage/assurance-voyage-longue-duree",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "819fc092206c7012be76aa06414709b39d5ba32b9d22eed70330c28bbc884a7c"
+  },
+  {
+    "kind": "products",
+    "locale": "fr",
+    "translationKey": "digital-nomad",
+    "oldSlug": "nomade-digital",
+    "newSlug": "assurance-nomade-digital-teleravail",
+    "from": "/fr/assurance-voyage/nomade-digital",
+    "to": "/fr/assurance-voyage/assurance-nomade-digital-teleravail",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "50bdf94adf449a8fc2624b9f5fa5f1a31913cbe794e39bb272881dceb711b664"
+  },
+  {
+    "kind": "products",
+    "locale": "fr",
+    "translationKey": "adventure",
+    "oldSlug": "sports-extremes",
+    "newSlug": "assurance-voyage-sports-extremes-guide",
+    "from": "/fr/assurance-voyage/sports-extremes",
+    "to": "/fr/assurance-voyage/assurance-voyage-sports-extremes-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "03f168814984a0fd0b4df6a45e653d88613d4757529a6dbb8a05a2f4e5871db3"
+  }
+]
