@@ -542,5 +542,253 @@
       }
     ],
     "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-annulation-seule-ou-multirisque",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance annulation seule ou multirisque : comment choisir ?",
+        "value": "Annulation seule ou assurance multirisque : quelle protection manque à votre voyage ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance annulation seule ou multirisque : le comparatif",
+        "value": "Annulation seule ou multirisque : comparer les garanties"
+      },
+      {
+        "field": "description",
+        "expected": "Vous hésitez entre une assurance annulation seule ou une multirisque ? Découvrez les différences essentielles pour protéger votre budget et votre santé en voyage.",
+        "value": "Comparez une annulation seule et une multirisque : frais non remboursables, soins, assistance, rapatriement et conditions à vérifier avant de souscrire."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Si l'assurance annulation protège les sommes déjà versées en cas d'empêchement avant le départ, la multirisque étend cette protection à l'ensemble de votre séjour.",
+        "value": "L’assurance annulation peut rembourser des frais non récupérables lorsque le motif est prévu au contrat. Une formule multirisque peut ajouter des garanties pendant le séjour, selon ses propres conditions."
+      },
+      {
+        "expected": "| Remboursement avant départ | Oui | Souvent |",
+        "value": "| Remboursement avant départ | Selon les motifs couverts | Si l’annulation est incluse |"
+      },
+      {
+        "expected": "| Frais médicaux à l’étranger | Non | Oui |",
+        "value": "| Frais médicaux à l’étranger | Non | Vérifier le plafond et les exclusions |"
+      },
+      {
+        "expected": "| Rapatriement et assistance | Non | Oui |",
+        "value": "| Rapatriement et assistance | Non | Vérifier les garanties et leur mise en œuvre |"
+      },
+      {
+        "expected": "La multirisque devient nécessaire dès lors que :",
+        "value": "Examinez tout particulièrement une formule incluant des garanties pendant le séjour si :"
+      },
+      {
+        "expected": "Vous êtes [senior](product:senior) ou souffrez d'une pathologie préexistante, nécessitant une assistance médicale dédiée et un rapatriement sanitaire rapide.",
+        "value": "Vous êtes [senior](product:senior) ou avez une pathologie préexistante : vérifiez les limites d’âge, les déclarations, les exclusions et les conditions d’assistance et de rapatriement."
+      },
+      {
+        "expected": "En résumé, l'annulation protège votre budget avant le départ, tandis que l'assurance voyage multirisque assure votre sécurité sur place. Pour la plupart des destinations internationales, combiner ces deux niveaux de protection est la stratégie la plus prudente.",
+        "value": "En résumé, l’annulation et les garanties pendant le voyage répondent à des risques différents. Pour un séjour à l’étranger, vérifiez que vos contrats couvrent les besoins identifiés, sans supposer que toutes les situations seront indemnisées."
+      }
+    ]
+  },
+  {
+    "from": "/guides/cancel-trip-fear-of-travelling",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Can You Cancel a Trip Due to Fear of Travelling?",
+        "value": "Cancelling a trip when you feel unsafe: what insurance and package rights may cover"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cancelling a Trip Due to Fear: Is It Covered?",
+        "value": "Fear of Travel: Cancellation Cover and Package Rights"
+      },
+      {
+        "field": "description",
+        "expected": "Standard travel insurance rarely covers fear of travel. Learn when official advice, medical certification, or specific policy types might offer protection for your trip.",
+        "value": "Check when fear alone is excluded, how official travel advice or medical evidence may affect a claim, and the separate rights for eligible package holidays."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Standard cancellation cover is designed to protect you against specific, unforeseen, and verifiable occurrences, such as sudden illness, an accident, the death of a close relative, or significant damage to your home.",
+        "value": "Standard cancellation cover may respond to specified unforeseen events, such as illness, accidents, bereavement or damage to your home, depending on the listed reasons and exclusions."
+      },
+      {
+        "expected": "| Package holiday and extraordinary circumstances | Right to cancel without fee under EU package rules |",
+        "value": "| Eligible package holiday and unavoidable, extraordinary circumstances | Fee-free cancellation may apply if the qualifying impact on the package or transport is met under EU rules |"
+      },
+      {
+        "expected": "Always ensure you have declared all relevant health history when purchasing your policy.",
+        "value": "Answer the insurer’s medical questions accurately and check whether the condition is covered or excluded before buying."
+      }
+    ]
+  },
+  {
+    "from": "/guides/cancellation-only-vs-full-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Cancellation-only vs Full Travel Insurance: Which Do You Need?",
+        "value": "Cancellation-only or comprehensive travel insurance: matching cover to the risks of your trip"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cancellation-only vs Full Travel Insurance Guide",
+        "value": "Cancellation-Only vs Full Travel Insurance: Cover Compared"
+      },
+      {
+        "field": "description",
+        "expected": "Understand the differences between cancellation-only and full travel insurance. Learn when to choose each to ensure your trip is protected before and during your travels.",
+        "value": "Compare cancellation, medical expenses, repatriation and assistance. Find out when existing cover may leave gaps and what to check before you buy."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While cancellation-only policies focus on your pre-departure investment, full travel insurance provides a comprehensive safety net for the duration of your trip.",
+        "value": "Cancellation-only policies may protect eligible non-refundable costs. Comprehensive travel insurance can add cover during the trip, but the benefits, limits and exclusions vary."
+      },
+      {
+        "expected": "| Refund if you cannot leave | Yes | Often (if cancellation is included) |",
+        "value": "| Refund if you cannot leave | For eligible cancellation reasons | If cancellation is included, subject to terms |"
+      },
+      {
+        "expected": "| Medical expenses abroad | No | Yes |",
+        "value": "| Medical expenses abroad | No | Check emergency medical limits and exclusions |"
+      },
+      {
+        "expected": "| Repatriation and assistance | No | Yes |",
+        "value": "| Repatriation and assistance | No | Check eligible transport and assistance terms |"
+      },
+      {
+        "expected": "It covers medical emergencies, repatriation, and assistance services that cancellation-only policies explicitly omit.",
+        "value": "A suitable comprehensive policy may include medical emergencies, repatriation and assistance that cancellation-only policies omit."
+      },
+      {
+        "expected": "You are travelling within Europe but do not hold a valid GHIC or EHIC.",
+        "value": "You are travelling within Europe, even with a GHIC or EHIC. Those cards are not a substitute for travel insurance: see the [UK government’s travel insurance guidance](https://www.gov.uk/guidance/foreign-travel-insurance)."
+      }
+    ]
+  },
+  {
+    "from": "/guides/cheapest-vs-best-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Cheapest vs Best Travel Insurance: Where Savings Come From",
+        "value": "Cheap travel insurance or better value? Compare what your premium actually buys"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cheapest vs Best Travel Insurance: Value Guide",
+        "value": "Cheap Travel Insurance: Compare Limits, Excess and Value"
+      },
+      {
+        "field": "description",
+        "expected": "Understand how cheap travel insurance differs from comprehensive cover and learn how to identify the best value for your specific trip needs.",
+        "value": "Compare medical limits, excesses, cancellation, exclusions and assistance before choosing a cheaper policy. Match cover to your destination and situation."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Choosing a lower-cost policy might be appropriate if you are taking a short city break within Europe, provided you hold a valid GHIC or EHIC card, have no significant prepaid costs, and are not planning high-risk activities.",
+        "value": "A lower-cost policy may suit a short European city break with limited prepaid costs and no planned high-risk activities, if it meets your medical and repatriation needs. A GHIC or EHIC can help with eligible public healthcare but does not replace suitable insurance."
+      },
+      {
+        "expected": "Adjust your excess or remove unnecessary add-ons, such as specific sports cover, rather than reducing your medical limit.",
+        "value": "Choose an excess you could afford to pay and remove only optional benefits for risks you do not face; for example, do not remove sports cover if you plan to take part in an activity that requires it."
+      },
+      {
+        "expected": "The most effective travel insurance is the least expensive policy that provides sufficient coverage for your actual needs.",
+        "value": "Value means paying a reasonable premium for a policy whose limits, exclusions and assistance arrangements match the risks you need to cover."
+      }
+    ]
+  },
+  {
+    "from": "/guides/credit-card-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Is Credit Card Travel Insurance Enough for Your Trip?",
+        "value": "Relying on credit card travel insurance? Check the benefits, activation and limits"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Credit Card Travel Insurance: Is It Enough? | Voyelis",
+        "value": "Credit Card Travel Insurance: Activation, Cover and Gaps"
+      },
+      {
+        "field": "description",
+        "expected": "Discover if your credit card travel insurance provides sufficient cover or if you need a dedicated policy for your next journey.",
+        "value": "Check your card’s medical limits, trip duration, payment rules, cancellation and visa certificates. Compare the gaps with a dedicated travel policy."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Most policies only activate if you have paid for your travel arrangements—such as flights or the entire holiday package—using the card.",
+        "value": "Many card benefits require some or all of the relevant travel costs to have been paid with the card. Other benefits may activate differently; read the notice for the specific guarantee."
+      },
+      {
+        "expected": "| Medical limit | Set by card level; check the notice | Chosen by you; limits from €30,000 to €1,000,000 |",
+        "value": "| Medical limit | Set by card level; check the notice | Examples previously listed by Voyelis ranged from €30,000 to €1,000,000; check the current available limits and terms |"
+      },
+      {
+        "expected": "| Payment condition | Trip usually paid with the card | None |",
+        "value": "| Payment condition | Check which part of the trip must be paid by card | Check policy start date, payment and activation terms |"
+      },
+      {
+        "expected": "| Cancellation | Per-trip or per-year limit | Up to the trip cost (up to €12,000 on some policies) |",
+        "value": "| Cancellation | Per-trip or per-year limit | Eligible non-refundable trip costs, subject to policy limit and covered reasons (up to €12,000 in some previously listed examples) |"
+      },
+      {
+        "expected": "| Pre-existing conditions, older travellers | Often excluded | Some policies accept travellers up to 98–99 |",
+        "value": "| Pre-existing conditions, older travellers | Check exclusions and eligibility | Previous comparison examples listed ages up to 98–99; acceptance and medical conditions remain subject to the actual policy |"
+      },
+      {
+        "expected": "| Visa certificate | Rarely issued | Schengen policies issue a named certificate |",
+        "value": "| Visa certificate | Ask the card insurer for the required document | Confirm the policy supplies a named certificate meeting the visa requirements |"
+      }
+    ]
+  },
+  {
+    "from": "/guides/cruise-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Cruise Travel Insurance: Medical Care, Evacuations and Itinerary Changes",
+        "value": "Cruise travel insurance: check onboard medical bills, evacuation and missed departures"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cruise Travel Insurance: Essential Cover Guide",
+        "value": "Cruise Travel Insurance: Medical Care and Missed Departure"
+      },
+      {
+        "field": "description",
+        "expected": "Learn why standard policies often fall short for cruises. Discover the importance of onboard medical cover, evacuation, and protection for missed ports and departures.",
+        "value": "Check whether your policy covers cruises, onboard care, evacuation, missed embarkation and itinerary changes. Compare the limits and exclusions before sailing."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Choosing a policy specifically designed for cruise travel is essential to ensure you are protected against the specific financial liabilities of life on board.",
+        "value": "Check whether the operator requires particular cover and whether the policy expressly covers your cruise, including emergency medical treatment and evacuation."
+      },
+      {
+        "expected": "All consultations, treatments, and medications are billed directly to your cabin account at private rates.",
+        "value": "Consultations, treatments and medicines may be billed at private rates; check the ship’s billing procedure and your insurance terms."
+      },
+      {
+        "expected": "a comprehensive cruise-specific policy can provide cover for these specific inconveniences.",
+        "value": "a comprehensive cruise-specific policy may include particular benefits for these disruptions, if expressly listed."
+      },
+      {
+        "expected": "This ensures that the quotes you receive account for the specific requirements of life at sea, including high medical limits and the necessary evacuation cover.",
+        "value": "The cruise trip type helps identify relevant offers; verify each policy’s medical limits, sea evacuation, cruise eligibility and exclusions before buying."
+      }
+    ]
   }
 ]
