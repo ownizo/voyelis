@@ -634,5 +634,241 @@
     "generatedAt": "2026-12-19",
     "model": "gemini-3.1-flash-lite",
     "sourceSha256": "46a4e8030aee60371e2e327df3628357c1589d7b8a1e84d2406fc009f0bbf2ba"
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-vietnam-senior-tour",
+    "oldSlug": "circuit-vietnam-seniors-15-jours",
+    "newSlug": "circuit-vietnam-15-jours-seniors",
+    "from": "/fr/guides/circuit-vietnam-seniors-15-jours",
+    "to": "/fr/guides/circuit-vietnam-15-jours-seniors",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "93cd9eb2234631cff200fb9aac9b32c462431666234774225af70e16700b2b82",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-accessible-europe",
+    "oldSlug": "destinations-europe-seniors-mobilite-reduite",
+    "newSlug": "voyage-europe-seniors-mobilite-reduite",
+    "from": "/fr/guides/destinations-europe-seniors-mobilite-reduite",
+    "to": "/fr/guides/voyage-europe-seniors-mobilite-reduite",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "512e1a26bf0629c44deab32e988dd0dbab6af0d0bbeafe9963ea41b14e189835",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-over-70-destinations",
+    "oldSlug": "destinations-voyager-apres-70-ans",
+    "newSlug": "conseils-voyage-apres-70-ans",
+    "from": "/fr/guides/destinations-voyager-apres-70-ans",
+    "to": "/fr/guides/conseils-voyage-apres-70-ans",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "fe5d6e184c83abc9cc3184415c8e6b7c4496922f03f1db87f87d6cd4ebd04070",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-senior-allinclusive",
+    "oldSlug": "vacances-seniors-tout-compris",
+    "newSlug": "guide-vacances-seniors-tout-compris",
+    "from": "/fr/guides/vacances-seniors-tout-compris",
+    "to": "/fr/guides/guide-vacances-seniors-tout-compris",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "66139d2e29da285aa6591dba2bd3f0bf3580aae5f95759cc1759cb4dff1002f4",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "plan-senior-solo-organized",
+    "oldSlug": "voyage-organise-seniors-seuls",
+    "newSlug": "conseils-voyage-organise-seniors-seuls",
+    "from": "/fr/guides/voyage-organise-seniors-seuls",
+    "to": "/fr/guides/conseils-voyage-organise-seniors-seuls",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "242b12b44cac25e8648532aba52494339fee7e02bcd3a4d43ba594d32958577d",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "alcohol",
+    "oldSlug": "assurance-voyage-alcool",
+    "newSlug": "assurance-voyage-et-alcool",
+    "from": "/fr/guides/assurance-voyage-alcool",
+    "to": "/fr/guides/assurance-voyage-et-alcool",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d57894fbdfe5414d8399cba55b0a3410ff652f74138e3cf22138f60e178974bd",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "key:accident-hospital",
+        "source": "existing-internal-target"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "united-kingdom",
+    "oldSlug": "assurance-voyage-royaume-uni",
+    "newSlug": "assurance-voyage-royaume-uni-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-royaume-uni",
+    "to": "/fr/guides/assurance-voyage-royaume-uni-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e95b76211b1bd812243164ab339bd0e249fb1ac2e114e8a3b22895ccdca7117f",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "switzerland",
+    "oldSlug": "assurance-voyage-suisse",
+    "newSlug": "assurance-voyage-suisse-conseils-pratiques",
+    "from": "/fr/guides/assurance-voyage-suisse",
+    "to": "/fr/guides/assurance-voyage-suisse-conseils-pratiques",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6521d3c6e8e783f7e4608c0592923bdfa4682d5f8cc27c664f76e7794a9cd353",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "accident-hospital",
+    "oldSlug": "accident-hospitalised-abroad",
+    "newSlug": "emergency-hospital-care-abroad",
+    "from": "/guides/accident-hospitalised-abroad",
+    "to": "/guides/emergency-hospital-care-abroad",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8b5a0c5c5f8103022bba75ac67f4f852e065b460f8a50abdc6ad1c149031500d",
+    "referenceChanges": [
+      {
+        "link": "key:medical-cover",
+        "source": "existing-internal-target"
+      },
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "key:solo",
+        "source": "existing-internal-target"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "accident-hospital",
+    "oldSlug": "accident-hospitalisation-etranger",
+    "newSlug": "accident-hospitalisation-etranger-guide-pratique",
+    "from": "/fr/guides/accident-hospitalisation-etranger",
+    "to": "/fr/guides/accident-hospitalisation-etranger-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1fdc2e2b38db5736123832fdf0c62a310050930c1ba99c349d6eeb693f38e060",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "rental-car",
+    "oldSlug": "accident-voiture-location-etranger",
+    "newSlug": "accident-voiture-location-etranger-guide",
+    "from": "/fr/guides/accident-voiture-location-etranger",
+    "to": "/fr/guides/accident-voiture-location-etranger-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "677e6f76ea2397ac5d94cef2ce05751b8632248bc936d9017fde81c4edb2b548",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_fr.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "buy-abroad",
+    "oldSlug": "buy-travel-insurance-after-leaving-home",
+    "newSlug": "buying-travel-insurance-after-departure",
+    "from": "/guides/buy-travel-insurance-after-leaving-home",
+    "to": "/guides/buying-travel-insurance-after-departure",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f6080d559dcad362212882f930c1783d03c885ef2ed3e1d9ba6817f69615c372",
+    "referenceChanges": [
+      {
+        "link": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]

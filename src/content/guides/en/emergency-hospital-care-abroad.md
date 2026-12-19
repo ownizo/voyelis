@@ -1,0 +1,65 @@
+---
+lang: en
+translationKey: accident-hospital
+title: "Emergency Hospital Care Abroad: A Step-by-Step Guide"
+seoTitle: "Accident or Hospitalised Abroad: What to Do"
+description: "Learn the essential steps to take if you are hospitalised abroad, including contacting your insurer, managing medical payments, and organising your return home."
+category: claims
+pubDate: 2026-11-29
+readingTime: 3
+order: 61
+related: [evacuation-repatriation, medical-cover, solo]
+sources:
+  - title: "GOV.UK — Foreign travel advice (all countries)"
+    url: https://www.gov.uk/foreign-travel-advice
+faqs:
+  - q: Should I call my insurer before going to hospital?
+    a: "In a life-threatening emergency, call local emergency services first. Otherwise call the assistance number as early as possible: many policies require prior approval for admissions and non-emergency treatment."
+  - q: Will the insurer pay the hospital directly?
+    a: Often, for hospital admissions, if the assistance company issues a guarantee of payment. Small bills for doctors or pharmacies are usually paid by you and reimbursed later.
+  - q: Is a relative's trip to join me covered?
+    a: Many policies pay the travel and accommodation of one person if you are hospitalised for more than a set number of days, or if you are a minor travelling alone.
+updatedDate: 2026-12-19
+---
+
+Experiencing an accident or requiring hospitalisation while travelling is a stressful event. Knowing exactly how to navigate the process can ensure you receive the necessary care while protecting your finances. In any life-threatening situation, your priority must always be to contact local emergency services immediately. For Europe and many other regions, 112 is the universal emergency number.
+
+## The first hours after an incident
+
+Once you are stable or have received initial emergency care, your next step is to contact your insurer's 24/7 assistance line. This number is typically found on your policy documents. It is advisable to save this contact information offline before you depart and share it with a trusted contact at home.
+
+1. Contact the assistance line: Provide your policy number, the name of the hospital, and a direct contact number. If you are unable to call, ask a companion or hospital staff to assist you.
+2. Secure a payment guarantee: The assistance team will coordinate with the medical facility to issue a guarantee of payment. This is crucial for avoiding large upfront costs for hospital admissions.
+3. Exercise caution with paperwork: Do not sign any open-ended financial commitments or liability waivers without first consulting your insurance provider's assistance team.
+
+## What insurance typically covers
+
+Travel insurance policies vary, but most include provisions for medical emergencies. Refer to our guide on [medical cover](key:medical-cover) for more details on policy limits.
+
+| Item | Usual cover |
+| --- | --- |
+| Hospital and surgery | Up to the medical limit |
+| Doctors, medicines, tests | Reimbursed, sometimes with an excess |
+| Extra nights for you or a companion | If you cannot travel as planned |
+| Relative to bedside | Travel and hotel for one person, after a minimum stay |
+| Transfer or repatriation | When medically justified — see [evacuation and repatriation](key:evacuation-repatriation) |
+
+## Managing accidents and liability
+
+If your hospitalisation is the result of an accident involving others or a vehicle, specific steps are required to protect your claim:
+
+- Road accidents: Report the incident to the local police immediately. Capture photos of the scene and exchange contact details with other parties. Note that damage to a rental vehicle is generally governed by your rental contract rather than travel insurance; see our guide on [rental car accidents](key:rental-car) for further information.
+- Liability: If you are involved in an incident where you might be held responsible for injury to others, do not admit liability in writing or verbally before speaking with your insurer. Personal liability cover may be available under your policy.
+
+## Essential documentation
+
+To facilitate a smooth claims process, you must retain all relevant documentation. This includes:
+
+- Medical reports (ideally provided in English).
+- Itemised invoices for all treatment and consultations.
+- Prescriptions and receipts for medications.
+- Official police reports if an accident occurred.
+- Receipts for any additional transport or accommodation costs.
+- The assistance file number provided by your insurer.
+
+For general guidance on travel safety and local requirements, consult the [GOV.UK Foreign travel advice](https://www.gov.uk/foreign-travel-advice) portal. If you are travelling alone, you may also find our guide on [solo travel insurance](key:solo) useful for understanding how assistance services can support you when you have no companion to help.
