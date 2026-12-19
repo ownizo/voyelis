@@ -1570,5 +1570,421 @@
         "value": "    a: \"Pas nécessairement. Une police annuelle peut plafonner la durée de chaque voyage. Vérifiez les dates, la résidence requise, les exclusions et les modalités de prolongation avant le départ.\""
       }
     ]
+  },
+  {
+    "from": "/travel-insurance/digital-nomads",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Digital nomad travel insurance: essential guide for remote workers",
+        "value": "Working remotely abroad: choosing travel insurance for digital nomads"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Digital Nomad Insurance: Guide for Remote Workers Abroad",
+        "value": "Digital nomad insurance for remote work abroad"
+      },
+      {
+        "field": "description",
+        "expected": "Planning to work remotely abroad? Learn how to choose the right travel insurance for long stays, equipment cover, and digital nomad visa requirements.",
+        "value": "Compare long-stay travel insurance for remote work abroad. Check territory, maximum trip length, equipment, renewal, residence and visa requirements."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "You require coverage that spans months rather than weeks, accommodates travel across multiple borders, and accounts for short trips back home.",
+        "value": "Check the maximum permitted trip length, all planned countries, and whether a visit home ends or suspends cover. Remote work is not automatically an insured activity."
+      },
+      {
+        "expected": "When selecting a policy, focus on these specific criteria to ensure your remote work lifestyle is fully protected:",
+        "value": "Use these checks to establish what an insurer actually includes for your working itinerary:"
+      },
+      {
+        "expected": "Many countries now offer specific remote-work permits that mandate health insurance for the duration of your stay. Requirements vary; some consulates demand a specific minimum coverage amount, while others insist on policies that explicitly include hospitalisation and repatriation.",
+        "value": "Some remote-work visas impose health insurance requirements throughout the authorised stay. A travel policy may not satisfy these requirements, especially where routine healthcare or a locally authorised health insurer is required. Check the specific permit and residence conditions."
+      },
+      {
+        "expected": "Please note that Voyelis is a comparison service; all policies are provided and sold by HelloSafe.",
+        "value": "Voyelis is a comparison and marketing service. HelloSafe is the insurance intermediary; insurers provide coverage according to the policy terms. Confirm that the proposed contract accepts remote work and all your destinations."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Many policies accept office-type work such as working on a laptop, but some exclude business travel or manual work. Check the definition of covered activities and whether working abroad changes your eligibility.\"",
+        "value": "    a: \"Some policies accept remote office work; others restrict business travel, professional activities or manual work. Check whether your role, residence and intended countries satisfy the actual policy wording.\""
+      },
+      {
+        "expected": "    a: \"Many do. Countries offering remote-work or digital nomad permits often ask for health insurance valid for the whole stay, sometimes with a minimum amount. Check the consulate's exact wording before buying.\"",
+        "value": "    a: \"Requirements vary by permit and country. Check the consulate’s criteria and whether a travel policy is acceptable; some permits require broader health insurance or local registration.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/assurance-voyage/famille",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage famille : protéger toute la tribu",
+        "value": "Voyager avec ses enfants : choisir une assurance voyage famille"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage famille : guide et comparatif",
+        "value": "Assurance voyage famille : enfants et parents"
+      },
+      {
+        "field": "description",
+        "expected": "Voyagez en famille l'esprit tranquille. Découvrez comment choisir votre assurance, les garanties essentielles pour vos enfants et les points clés pour comparer efficacement.",
+        "value": "Comparez les assurances pour parents et enfants : frais médicaux, annulation, présence à l’hôpital, bagages et conditions d’âge des voyageurs."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Souscrire un contrat unique pour l'ensemble du foyer est souvent plus économique et pratique que de multiplier les polices individuelles. En tant qu'intermédiaire, HelloSafe vous permet de comparer les offres pour trouver celle qui correspond à vos besoins. L'essentiel reste identique à tout voyageur : des plafonds de frais médicaux élevés, une assistance rapatriement et une disponibilité 24 h/24. La spécificité réside dans la garantie annulation, qui protège votre budget si un enfant tombe malade avant le départ.",
+        "value": "Un contrat famille peut regrouper des parents et leurs enfants, selon la définition du produit. Comparez son prix avec les contrats individuels. Sur Voyelis, les offres remontent via HelloSafe, l’intermédiaire en assurance. Examinez les plafonds médicaux, l’assistance et le rapatriement ; la garantie annulation est facultative ou soumise à des motifs et conditions précis."
+      },
+      {
+        "expected": "| Frais médicaux et rapatriement | Les maladies infantiles et petits accidents sont les motifs les plus courants |",
+        "value": "| Frais médicaux et rapatriement | Soins urgents admissibles et transport médical selon le contrat |"
+      },
+      {
+        "expected": "| Annulation et retour anticipé | Une maladie d'enfant peut entraîner l'annulation du séjour pour toute la famille |",
+        "value": "| Annulation et retour anticipé | Vérifier si la maladie de l’enfant constitue un motif garanti pour les membres concernés |"
+      },
+      {
+        "expected": "| Présence d'un parent à l'hôpital | Couvre les frais d'hébergement et de transport du parent accompagnant |",
+        "value": "| Présence d'un parent à l'hôpital | Vérifier la garantie d’hébergement ou déplacement d’un accompagnant et ses limites |"
+      },
+      {
+        "expected": "| Bagages et retard | Protection pour le matériel spécifique comme les poussettes ou sièges auto |",
+        "value": "| Bagages et retard | Vérifier les plafonds, exclusions et catégories de matériel, y compris les équipements d’enfant |"
+      },
+      {
+        "expected": "| Assistance 24 h/24 | Accès à un pédiatre et aide linguistique pour communiquer avec les hôpitaux |",
+        "value": "| Assistance 24 h/24 | Vérifier les modalités de contact, d’orientation médicale et d’aide linguistique |"
+      },
+      {
+        "expected": "Assurez-vous que la maladie d'un enfant ou un changement professionnel d'un parent est bien couvert.",
+        "value": "Vérifiez les motifs d’annulation effectivement assurés, par exemple la maladie d’un enfant ou le licenciement d’un parent, ainsi que les justificatifs et exclusions."
+      },
+      {
+        "expected": "un [contrat annuel](key:annual) famille peut couvrir l'ensemble de vos vacances scolaires et week-ends.",
+        "value": "un [contrat annuel](key:annual) famille peut convenir si la durée de chaque voyage et tous les participants remplissent les critères du contrat."
+      },
+      {
+        "expected": "Notez que si la carte européenne d’assurance maladie est utile en Europe pour chaque membre de la famille, elle ne couvre ni le rapatriement ni les soins dans le secteur privé.",
+        "value": "Chaque membre éligible doit disposer de sa propre CEAM pour un séjour temporaire dans les pays couverts. Elle facilite l’accès aux soins nécessaires du système public local, mais ne couvre pas le rapatriement ni les soins privés hors de ce système."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"En général oui, si la maladie d’un assuré ou d’un proche est un motif garanti et qu’un médecin la certifie. Les maladies antérieures et la franchise s’appliquent toujours.\"",
+        "value": "    a: \"Cela dépend du contrat et de la souscription de la garantie annulation. Vérifiez le motif médical assuré, les proches concernés, les justificatifs, les antécédents exclus et la franchise éventuelle.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/assurance-voyage/nomade-digital",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance nomade digital : protéger son activité à l'étranger",
+        "value": "Télétravailler à l’étranger : quelle assurance pour un nomade digital ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance nomade digital : guide pour télétravailler",
+        "value": "Assurance nomade digital : séjour et télétravail"
+      },
+      {
+        "field": "description",
+        "expected": "Assurance pour nomades digitaux : télétravail, matériel, visas et long séjour. Conseils pour choisir votre couverture et comparer les offres en toute sérénité.",
+        "value": "Comparez les contrats de long séjour pour télétravailleurs : pays couverts, durée, renouvellement, matériel professionnel et exigences de visa."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Il est crucial de sélectionner un contrat « long séjour » qui autorise explicitement le télétravail.",
+        "value": "Vérifiez que le contrat accepte à la fois votre durée de séjour, votre activité de télétravail et votre résidence habituelle."
+      },
+      {
+        "expected": "| Durée et renouvellement | Durée maximale autorisée et possibilité de renouveler le contrat sans rentrer dans votre pays d'origine |",
+        "value": "| Durée et renouvellement | Durée maximale et conditions de renouvellement depuis l’étranger sans retour au pays de résidence |"
+      },
+      {
+        "expected": "| Résidence fiscale | Votre pays de résidence influence votre éligibilité et le coût de la prime |",
+        "value": "| Résidence habituelle | Vérifier la définition de résidence dans le contrat, qui peut différer de la résidence fiscale |"
+      },
+      {
+        "expected": "déclarer honnêtement vos antécédents médicaux",
+        "value": "répondre précisément aux questions médicales exigées"
+      },
+      {
+        "expected": "Ces titres de séjour imposent souvent la souscription à une assurance santé couvrant l'intégralité du séjour, avec des exigences précises sur les montants de prise en charge, l'hospitalisation ou le rapatriement.",
+        "value": "Certains titres exigent une assurance santé pour toute la période autorisée. Une assurance voyage peut ne pas répondre aux critères d’un visa qui exige des soins courants ou un assureur agréé localement."
+      },
+      {
+        "expected": "Rappel : Voyelis est un comparateur ; les contrats sont distribués par HelloSafe.",
+        "value": "Voyelis propose un outil de comparaison et de marketing ; HelloSafe distribue les contrats en qualité d’intermédiaire. Les garanties restent celles de l’assureur et du contrat choisi."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Beaucoup de contrats acceptent un travail de bureau sur ordinateur, certains excluent les voyages d’affaires ou le travail manuel. Vérifiez la définition des activités couvertes et l’effet du travail à l’étranger sur l’éligibilité.\"",
+        "value": "    a: \"Certains contrats acceptent le télétravail de bureau, d’autres excluent les activités professionnelles. Vérifiez la définition du travail couvert, la résidence requise et la zone autorisée.\""
+      },
+      {
+        "expected": "    a: \"Souvent. Les pays qui délivrent des visas de télétravail demandent fréquemment une assurance santé pour tout le séjour, parfois avec un montant minimum. Vérifiez la formulation exacte auprès du consulat.\"",
+        "value": "    a: \"Les exigences varient selon le pays et le permis. Consultez le consulat pour vérifier si une assurance voyage est recevable ou si une assurance santé plus complète est requise.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/assurance-voyage/sports-extremes",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour sports extrêmes : guide pratique",
+        "value": "Ski, plongée, trek et moto : choisir une assurance voyage sports extrêmes"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage sports extrêmes : guide et comparatif",
+        "value": "Assurance sports extrêmes : activités et secours"
+      },
+      {
+        "field": "description",
+        "expected": "Pratiquez-vous le ski, la plongée ou le trek ? Découvrez comment bien choisir votre assurance voyage pour les sports extrêmes et éviter les exclusions courantes.",
+        "value": "Vérifiez les activités sportives assurées, les conditions de pratique, les exclusions, les secours et le rapatriement avant de comparer les offres."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Cependant, les sports à l'origine des blessures les plus graves — comme le hors-piste, la plongée sous-marine, le trek en haute altitude, la moto ou le parachutisme — sont fréquemment exclus ou soumis à des conditions strictes. Si vous prévoyez de telles activités, il est indispensable d'ajouter une option spécifique et de vérifier les plafonds de garantie, les exigences de sécurité (guide, équipement) et les limites techniques (profondeur, altitude).",
+        "value": "Les activités comme le hors-piste, la plongée sous-marine, le trek en haute altitude, la moto ou le parachutisme peuvent être exclues ou soumises à des conditions. Une extension sport ne garantit pas toutes ces pratiques : vérifiez la liste exacte, les plafonds, le guide, l’équipement, la profondeur et l’altitude."
+      },
+      {
+        "expected": "Le coût d'un accident sportif est souvent lié à l'évacuation plutôt qu'aux soins médicaux eux-mêmes : héliportage en montagne, transfert en caisson hyperbare pour la plongée ou rapatriement sanitaire.",
+        "value": "Un accident sportif peut nécessiter un secours, un transport vers un centre hyperbare ou un rapatriement sanitaire. Vérifiez ces garanties séparément des soins et de l’hospitalisation."
+      },
+      {
+        "expected": "Stiftung Warentest estime le coût d'un secours en hélicoptère entre 60 et 90 € par minute de vol. En Italie, la responsabilité civile est obligatoire sur les pistes et le port du casque est imposé. En France, notez que certaines communes peuvent facturer les frais de secours.",
+        "value": "[Stiftung Warentest](https://www.test.de/Bergrettung-Welche-Versicherung-springt-im-Ernstfall-ein-5003677-0/) cite, dans son article sur les secours en montagne, un coût de 60 à 90 € par minute de vol d’hélicoptère ; ce n’est pas un tarif universel. En Italie, les [règles officielles de la région Frioul-Vénétie Julienne](https://www.turismofvg.it/en/mountain365/winter-fare/skiers-code-of-conduct?LangSetCMS=en) rappellent que la RC est obligatoire sur les pistes alpines et le casque homologué l’est pour tous les skieurs et snowboardeurs. En France, [l’article L2331-4 du CGCT](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006390555) permet aux communes de réclamer certains frais de secours. Vérifiez aussi les franchises et les plafonds."
+      },
+      {
+        "expected": "Les accidents survenus sous l'emprise de l'alcool sont quasi systématiquement exclus.",
+        "value": "L’alcool peut déclencher une exclusion selon la rédaction et les circonstances du sinistre."
+      },
+      {
+        "expected": "Louer un scooter sans détenir le permis requis (local ou international) annule votre couverture.",
+        "value": "Conduire un scooter sans le permis ou l’autorisation requise peut entraîner un refus de prise en charge. Vérifiez les règles locales et contractuelles."
+      },
+      {
+        "expected": "Voyelis est un comparateur indépendant ; les contrats sont proposés par HelloSafe.",
+        "value": "Voyelis est un outil de comparaison et de marketing ; HelloSafe est l’intermédiaire en assurance. Les assureurs définissent les garanties et exclusions de chaque contrat."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"En général seulement les activités douces. Le hors-piste, la plongée au-delà d’une certaine profondeur, le trek en haute altitude, la moto ou le parachutisme sont souvent exclus sans option sport. Chaque contrat liste les activités incluses.\"",
+        "value": "    a: \"Le hors-piste, la plongée profonde, le trek en altitude, la moto ou le parachutisme peuvent nécessiter une extension ou rester exclus. Même avec une option sport, vérifiez l’activité exacte et ses conditions.\""
+      },
+      {
+        "expected": "    a: \"Souvent seulement avec le bon permis, un casque et dans une limite de cylindrée. Conduire sans le permis exigé chez vous et sur place est une cause fréquente de refus.\"",
+        "value": "    a: \"Vérifiez que le contrat accepte la conduite ou le transport en tant que passager, les permis exigés, le casque et la cylindrée éventuelle. Un accident ne sera pas automatiquement couvert par une option sport.\""
+      }
+    ]
+  },
+  {
+    "from": "/travel-insurance/adventure-sports",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Extreme Sports Travel Insurance: A Practical Guide",
+        "value": "Adventure and extreme sports travel insurance: activities, rescue and prices"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Extreme Sports Travel Insurance: Coverage & Costs",
+        "value": "Extreme sports travel insurance: activity and rescue cover"
+      },
+      {
+        "field": "description",
+        "expected": "Understand how extreme sports travel insurance works, what activities are covered, and how to check rescue limits before your next adventure.",
+        "value": "Compare adventure travel insurance: activity lists, rescue limits, ski and motorbike conditions, and verified historical UK sports-option quotes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "However, if your trip involves higher-risk pursuits, you will likely need an extreme sports travel insurance policy. Without the correct extension, you risk having your medical claims rejected if an accident occurs during an activity deemed 'extreme' by your insurer.",
+        "value": "Higher-risk activities may require specific cover or remain excluded even with an adventure extension. Check the insurer’s exact activity list, safety conditions and search-and-rescue benefit before arranging the activity."
+      },
+      {
+        "expected": "Adding adventure cover can narrow your choice of insurers, though it does not always result in a significant price increase. The following live quotes were collected via HelloSafe on 10 December 2026 for a 35-year-old traveller departing 1 to 14 March 2027:",
+        "value": "An adventure option may change the range of available policies. This historical UK example was recorded via HelloSafe on 10 December 2026 for one 35-year-old travelling to Spain from 1 to 14 March 2027, without cancellation cover:"
+      },
+      {
+        "expected": "| UK resident, Spain | 1 (MGEN WorldSecure Platinum) | £50.47, against £48.17 for the same policy without the option |\n| German resident, Austria | 4 (MGEN WorldSecure Platinum, Mutuaide Go Protect, AIG SafeTrip Tourism, AIG Safe Extreme) | €46.62 to €282.50 |",
+        "value": "| UK resident, Spain | 1 (MGEN WorldSecure Platinum) | £50.47 with the option; £48.17 without it |"
+      },
+      {
+        "expected": "Note that AIG Safe Extreme is specifically designed for high-risk sports. A cheaper policy is of no value if it excludes the specific activity you intend to perform. You can review the UK data here: [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).",
+        "value": "Do not infer that the named policy covers every sport. The observed historical option quote and the base quote are examples, not current premiums or a guarantee of available cover. See [the recorded UK sports-option quote](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json) and [the historical base quote](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-2026-12-10.json)."
+      },
+      {
+        "expected": "these costs can be substantial. Before purchasing, verify your [evacuation and repatriation](key:evacuation-repatriation) limits, review [what happens if you are hospitalised abroad](key:accident-hospital), and ensure your [medical cover](key:medical-cover) is sufficient for your destination.",
+        "value": "these costs can be substantial. Before purchasing, check search-and-rescue cover, the excess and [evacuation and repatriation](key:evacuation-repatriation) limits separately. Review [what happens if you are hospitalised abroad](key:accident-hospital), and compare your [medical cover](key:medical-cover)."
+      },
+      {
+        "expected": "Skiing is the most common adventure activity for travellers, yet it requires specific attention.",
+        "value": "Skiing has activity-specific conditions that deserve a separate check."
+      },
+      {
+        "expected": "Stiftung Warentest reports that helicopter rescue can cost €60 to €90 per flight minute. Furthermore, be mindful of local regulations: in Italy, third-party liability insurance is compulsory on alpine pistes and helmets are mandatory for all skiers and snowboarders. In France, mountain communes may bill for rescue costs.",
+        "value": "[Stiftung Warentest](https://www.test.de/Bergrettung-Welche-Versicherung-springt-im-Ernstfall-ein-5003677-0/) cites helicopter costs of €60 to €90 per flight minute in its mountain-rescue article, not a universal tariff. In Italy, [regional official guidance](https://www.turismofvg.it/en/mountain365/winter-fare/skiers-code-of-conduct?LangSetCMS=en) confirms liability insurance for alpine pistes and the approved helmet requirement for skiers and snowboarders of every age. In France, [Article L2331-4 CGCT](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006390555) allows communes to recover certain rescue expenses."
+      },
+      {
+        "expected": "Please note that Voyelis does not sell insurance; all policies are provided by HelloSafe.",
+        "value": "Voyelis is a comparison and marketing service; HelloSafe is the insurance intermediary. The insurer provides the coverage set out in the individual policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Usually only gentle activities. Off-piste skiing, scuba diving beyond a certain depth, high-altitude trekking, motorbiking or parachuting are often excluded unless you add a sports option. Each policy lists what is included.\"",
+        "value": "    a: \"Higher-risk activities may require a sports option or remain excluded even with an extension. Confirm the exact activity, required experience, safety equipment and rescue limits in the policy.\""
+      },
+      {
+        "expected": "    a: \"In our live quotes of 10 December 2026 (1–14 March 2027, age 35), a UK resident with the extreme sports option for Spain was offered one policy, MGEN WorldSecure Platinum, at £50.47, against £48.17 for the same policy without the option. A German resident going to Austria had four offers, from €46.62 to €282.50 for AIG Safe Extreme.\"",
+        "value": "    a: \"In the recorded 10 December 2026 comparison (1–14 March 2027, age 35), a UK resident travelling to Spain received one offer with the extreme sports option, MGEN WorldSecure Platinum at £50.47, compared with £48.17 without it. Historical prices do not establish current cover or availability.\""
+      },
+      {
+        "expected": "    a: \"Usually not by a standard policy. They typically need an extreme or adventure sports option, sometimes with conditions such as a licensed operator or a tandem flight with an instructor. Check the activity list before you book the activity.\"",
+        "value": "    a: \"These activities may be excluded or require an adventure extension. Check the exact activity list and conditions for a licensed operator, instructor or tandem flight before booking.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "most travel policies cover gentle activities, but extreme sports travel insurance is needed for the sports that cause the most serious injuries: off-piste skiing, diving beyond a set depth, high-altitude trekking, motorbikes, paragliding or skydiving. Add the extreme sports option, check the activity list, the depth, altitude, guide and licence rules, and the search and rescue limit.",
+      "value": "Adventure and extreme sports such as off-piste skiing, high-altitude trekking, certain diving activities, motorbiking or skydiving may require a specific extension or remain excluded. Check the activity list, qualifications, equipment, depth or altitude limits, and search-and-rescue cover before booking. The insurer’s policy terms determine coverage."
+    }
+  },
+  {
+    "from": "/travel-insurance/students",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Student Travel Insurance: A Guide for Studying Abroad",
+        "value": "Studying abroad: choosing insurance for Erasmus, internships and longer stays"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Student Travel Insurance: Study Abroad & Erasmus Guide",
+        "value": "Student travel insurance for Erasmus and study abroad"
+      },
+      {
+        "field": "description",
+        "expected": "Planning to study abroad? Learn how to choose the right insurance for your Erasmus, internship, or semester abroad, covering medical, liability, and gear.",
+        "value": "Check student travel insurance for study, internships and semesters abroad: visa requirements, EHIC eligibility, medical care, liability and belongings."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "You need a dedicated long-stay insurance plan that accounts for the specific challenges of living in a foreign country.",
+        "value": "Check whether the planned study period requires a long-stay travel policy, a host-country student health plan or another type of insurance. Ordinary holiday cover may not meet the requirements."
+      },
+      {
+        "expected": "| Medical expenses for the whole stay | Doctor's visits, emergencies and hospital in the host country |",
+        "value": "| Medical expenses for the whole stay | Check eligible emergency care and whether routine healthcare requires separate cover |"
+      },
+      {
+        "expected": "| Repatriation | Never paid by the EHIC or by most host-country systems |",
+        "value": "| Repatriation | Not covered by the EHIC; check any separate assistance and transport benefits |"
+      },
+      {
+        "expected": "| Personal liability | Damage to a flat share, an injured third party |",
+        "value": "| Personal liability | Check liability for injury or accidental damage, including any exclusions for rented accommodation |"
+      },
+      {
+        "expected": "If you are studying within the EU, EEA, or Switzerland, the [EHIC](key:ehic) provides access to public healthcare under the same conditions as local residents. While this is a valuable foundation, it is rarely sufficient.",
+        "value": "If you retain eligibility in your home health system and study temporarily in an EU/EEA country or Switzerland, a valid [EHIC](key:ehic) gives access to medically necessary public-system treatment on local terms. Check the [EU’s guidance for students](https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/faq/index_en.htm); a change in residence or employment can alter your health entitlement. British students should verify the applicable GHIC or student EHIC arrangements."
+      },
+      {
+        "expected": "For instance, Australia requires Overseas Student Health Cover for its student visa, and many US exchange visitor programmes stipulate minimum coverage levels.",
+        "value": "For example, Australia’s [Student visa rules](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500?bk=HowTo) generally require approved Overseas Student Health Cover unless an exception applies. US [J-1 exchange visitor programmes](https://j1visa.state.gov/participants/how-to-apply/eligibility-and-fees/) impose minimum insurance requirements for participants and accompanying dependants."
+      },
+      {
+        "expected": "Please note that Voyelis is a comparison site; all insurance policies are sold and managed by HelloSafe.",
+        "value": "Voyelis is a comparison and marketing service. HelloSafe distributes insurance as an intermediary; the insurer determines acceptance and claims under the selected policy. Do not rely on a quotation alone to establish that your university or visa authority will accept it."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"It gives access to state healthcare in the host country on the same terms as residents, which is a good base. It does not pay private care, repatriation, liability or belongings, which is why many students add a policy for the length of their stay.\"",
+        "value": "    a: \"Eligible students temporarily abroad may use the EHIC for medically necessary care within the host public system, on local terms. It does not cover private treatment outside that system, repatriation, liability or belongings. Check any university and residence requirements.\""
+      }
+    ]
+  },
+  {
+    "from": "/travel-insurance/family",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Family Travel Insurance: Protecting Your Whole Trip",
+        "value": "Travelling with children: compare family travel insurance"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Family Travel Insurance: Compare Cover for Parents & Kids",
+        "value": "Family travel insurance for parents and children"
+      },
+      {
+        "field": "description",
+        "expected": "Learn how family travel insurance works, from covering children's medical needs to cancellation protection if a child falls ill before your holiday.",
+        "value": "Compare travel cover for parents and children, including medical limits, cancellation conditions, hospital accompaniment and family eligibility."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "A family travel insurance policy is designed to cover parents and children under a single plan, which is often more cost-effective than purchasing individual policies for every traveller. The core protection remains consistent with standard travel insurance—focusing on high medical limits, emergency repatriation, and 24/7 assistance—with the added benefit of cancellation cover should a child or parent fall ill before departure.",
+        "value": "Family travel insurance can group eligible parents and children under a single policy. Compare the price and conditions with individual policies. Examine medical expenses, repatriation and 24/7 assistance, and check whether cancellation is included or optional and which illnesses and family members qualify."
+      },
+      {
+        "expected": "| Medical expenses and repatriation | Children's illnesses and accidents are the most frequent claims abroad |",
+        "value": "| Medical expenses and repatriation | Eligible unexpected medical care and transport under the policy terms |"
+      },
+      {
+        "expected": "| A parent accompanying a child in hospital | Extra accommodation and transport for the parent who stays |",
+        "value": "| A parent accompanying a child in hospital | Check whether accommodation or transport for an accompanying parent is insured |"
+      },
+      {
+        "expected": "| Baggage and delay | Prams, car seats and medicines on the way out |",
+        "value": "| Baggage and delay | Check limits and exclusions for prams, car seats, medicines and delayed baggage |"
+      },
+      {
+        "expected": "| 24/7 assistance | Finding a paediatrician and talking to the hospital in your language |",
+        "value": "| 24/7 assistance | Check availability of medical coordination, language assistance and local referrals |"
+      },
+      {
+        "expected": "Before finalising your policy, verify these critical details to ensure your family is fully protected:",
+        "value": "Before buying, check the following for each family member:"
+      },
+      {
+        "expected": "consider an [annual multi-trip policy](key:annual) to cover the entire year.",
+        "value": "consider an [annual multi-trip policy](key:annual), checking the maximum length of each trip and who can travel independently."
+      },
+      {
+        "expected": "While the European Health Insurance Card is a valuable resource for every family member when travelling within Europe, please note that it does not cover the costs of private medical care or emergency repatriation.",
+        "value": "Eligible family members need their own EHIC, or applicable GHIC, on temporary trips to covered countries. It helps access necessary care in the public healthcare system on local terms, but does not pay for private care outside that system or repatriation."
+      },
+      {
+        "expected": "Please note that Voyelis does not sell insurance directly; all policies are provided and sold by HelloSafe.",
+        "value": "Voyelis is a comparison and marketing service. HelloSafe is the insurance intermediary, and insurers provide the cover according to their policy conditions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Usually yes, when the illness of an insured person or a close family member is a covered reason and a doctor certifies it. Pre-existing conditions and the excess still apply.\"",
+        "value": "    a: \"Only if cancellation cover is included and your circumstances meet an insured reason. Check which family members qualify, any required medical evidence, exclusions and the applicable excess.\""
+      }
+    ]
   }
 ]
