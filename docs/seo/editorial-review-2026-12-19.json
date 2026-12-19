@@ -1,0 +1,546 @@
+[
+  {
+    "from": "/fr/assurance-voyage/etudiant",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance étudiant à l’étranger : semestre, Erasmus et stage",
+        "value": "Étudier à l’étranger : quelle assurance pour un semestre, Erasmus ou un stage ?"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/travel-insurance/long-stay",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Long-stay travel insurance: 3 months, 6 months, a year away",
+        "value": "Travel insurance for extended trips: 3 months and beyond"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Long-stay travel insurance: trips of 3 months or more",
+        "value": "Long-Stay Travel Insurance: Duration, Returns & Extensions"
+      },
+      {
+        "field": "description",
+        "expected": "Travel insurance for long trips: how to choose cover for a 3-month trip, sabbaticals, gap years and winters abroad. Maximum duration, trips home and extensions.",
+        "value": "Compare cover for long holidays, sabbaticals or winters abroad. Check maximum trip duration, return-home rules and whether cover can be extended."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/ancv-seniors-en-vacances-assurance",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "ANCV Seniors en Vacances : quelles assurances vérifier ?",
+        "value": "Seniors en Vacances ANCV : quelles garanties vérifier ?"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/guides/how-much-medical-cover-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "How much medical cover do you need abroad? €100,000 vs €500,000 vs unlimited",
+        "value": "Choosing a travel insurance medical limit for your destination"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "How much travel medical cover do you need?",
+        "value": "Travel Insurance Medical Cover: Choosing the Right Limit"
+      },
+      {
+        "field": "description",
+        "expected": "€30,000 is a visa minimum, not a recommendation. How to choose between €100,000, €500,000, several million or unlimited medical cover, by destination and profile.",
+        "value": "Compare €100,000, €500,000 and higher medical limits according to your destination and circumstances. Understand the Schengen visa minimum."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-asie-du-sud-est",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Asie du Sud-Est : un seul contrat pour un circuit",
+        "value": "Circuit en Asie du Sud-Est : choisir une assurance pour plusieurs pays"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Asie du Sud-Est : circuit et sac à dos",
+        "value": "Assurance voyage Asie du Sud-Est : itinéraires et garanties"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-pre-existing-medical-conditions",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance With Pre-Existing Medical Conditions",
+        "value": "Pre-Existing Conditions and Travel Insurance: What to Check"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-annulation-toutes-causes-sans-motif",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance annulation sans motif (CFAR) : le guide",
+        "value": "Annulation sans motif (CFAR) : conditions et limites"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-annulation-voyage",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance annulation voyage : comment ça marche",
+        "value": "Assurance annulation voyage : motifs, frais et délais"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-cuba",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Cuba : garanties et points à vérifier",
+        "value": "Assurance voyage Cuba : soins, assistance et formalités"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/assurance-voyage/senior",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage senior 65, 70, 75 ans et plus : comparer",
+        "value": "Assurance voyage senior : comparer selon votre âge"
+      },
+      {
+        "field": "description",
+        "expected": "Assurance voyage senior 65, 70, 75 ans et plus : offres jusqu’à 99 ans, maladies préexistantes, annulation, rapatriement. Voyez les contrats qui acceptent votre âge.",
+        "value": "Comparez les offres d’assurance voyage après 65 ou 70 ans. Vérifiez l’âge maximal, les antécédents médicaux, l’annulation et le rapatriement."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/annuler-voyage-par-peur",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Peut-on annuler un voyage par peur de partir ?",
+        "value": "Peur de voyager après avoir réservé : quand l’assurance annulation intervient-elle ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Annuler un voyage par peur : est-ce couvert ?",
+        "value": "Peur de voyager : conditions de l’assurance annulation"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-dubai-emirats",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Dubaï et Émirats arabes unis",
+        "value": "Assurance voyage Dubaï : soins privés et garanties"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-canada",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Canada : frais médicaux, AVE et super visa",
+        "value": "Voyager au Canada : choisir son assurance pour les soins, l’AVE et le super visa"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Canada : frais médicaux et AVE",
+        "value": "Assurance voyage Canada : soins, AVE et super visa"
+      },
+      {
+        "field": "description",
+        "expected": "Les régimes provinciaux ne couvrent pas les visiteurs et les hôpitaux facturent cher. Quel plafond choisir, sports d’hiver, et la règle des 100 000 $ CA du super visa.",
+        "value": "Préparez votre séjour au Canada en vérifiant les frais médicaux, les sports d’hiver et les exigences d’assurance du super visa."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-egypte",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Égypte : garanties et points à vérifier",
+        "value": "Égypte : quelle assurance pour une croisière sur le Nil, la plongée et le désert ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Égypte : garanties et points à vérifier",
+        "value": "Assurance voyage Égypte : Nil, plongée et assistance"
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Vous préparez un séjour au départ de la France, avec comme étapes Le Caire, Louxor, Assouan et Hurghada ? Les besoins en assurance dépendent étroitement de votre itinéraire, de votre âge et des prestations déjà réglées. Ce guide vous aide à comparer les documents contractuels sans supposer qu’une garantie est automatique.",
+        "value": "Le Caire, Louxor, Assouan et Hurghada peuvent se succéder dans le même séjour, mais les activités ne posent pas toutes les mêmes questions d’assurance. Pour un circuit entre sites antiques, croisière sur le Nil et mer Rouge, commencez par recenser les déplacements et activités réservés, puis comparez les garanties selon votre âge et les sommes déjà réglées."
+      },
+      {
+        "expected": "Comparez le plafond de soins, la franchise, la prise en charge hospitalière, les modalités d’assistance et le [rapatriement](key:evacuation-repatriation). L’assistance peut exiger un appel préalable avant tout soin non urgent ; conservez toujours les coordonnées et le numéro de votre contrat à portée de main. Vérifiez le délai d’achat de la [garantie annulation](key:cancellation), les motifs admissibles et le capital non remboursable. Un simple changement d’avis ou un événement déjà connu au moment de la souscription n’est pas automatiquement couvert.",
+        "value": "Pour un itinéraire qui combine bateau et excursions terrestres, demandez qui organise le transfert vers l’établissement adapté en cas d’accident et dans quelles limites le [rapatriement](key:evacuation-repatriation) est pris en charge. Notez le plafond médical, la franchise et le numéro de l’assistance ; un accord préalable peut être nécessaire pour des soins non urgents. Si vous avez payé votre croisière ou votre circuit à l’avance, comparez le montant non remboursable aux motifs, délais et plafonds de la [garantie annulation](key:cancellation). Ni un simple changement d’avis ni un événement déjà connu ne constituent automatiquement un motif couvert."
+      },
+      {
+        "expected": "Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties plus pertinentes.",
+        "value": "Pour un voyageur senior, consultez les [offres adaptées aux seniors](product:senior) et vérifiez les critères d’âge et d’admission."
+      }
+    ]
+  },
+  {
+    "from": "/guides/travel-insurance-over-80",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance Over 80: Policies That Accept You",
+        "value": "Travel Insurance Over 80: Age Limits & Medical Cover"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-american-express-gold",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage American Express Gold : garanties et limites",
+        "value": "Carte American Express Gold en France : les garanties voyage à vérifier"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-croisiere",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance croisière : ce qu’il faut vérifier",
+        "value": "Assurance croisière : soins à bord et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Les soins au centre médical du navire sont facturés au prix privé et les évacuations en mer coûtent cher. Confinement en cabine, départ manqué et changements d’itinéraire.",
+        "value": "Vérifiez les soins au centre médical du navire, l’évacuation sanitaire, les escales, le départ manqué et les modifications d’itinéraire avant votre croisière."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-etats-unis",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage États-Unis : quel plafond de frais médicaux ?",
+        "value": "Frais médicaux aux États-Unis : adapter votre assurance voyage au coût des soins"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-france",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage France : le guide des visiteurs",
+        "value": "Assurance voyage pour visiter la France : soins et ski"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-indonesie",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Indonésie : au-delà de Bali",
+        "value": "Assurance voyage Indonésie : îles, soins et évacuation"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-espagne",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Espagne : ce qu’il faut vérifier",
+        "value": "Assurance voyage Espagne : CEAM, soins privés et îles"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-italie",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Italie : ce qu’il faut vérifier",
+        "value": "Assurance voyage Italie : CEAM, ski et imprévus"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-cambodge",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Cambodge : visa, garanties et prix",
+        "value": "Assurance voyage Cambodge : formalités, soins et scooter"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-kenya-tanzanie-safari",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Safari au Kenya et en Tanzanie 2027 : l'assurance locale obligatoire et la couverture qu'il vous faut encore",
+        "value": "Safari au Kenya et en Tanzanie : assurance obligatoire et garanties complémentaires"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Kenya et Tanzanie 2027 : assurance safari obligatoire",
+        "value": "Safari Kenya et Tanzanie : assurance locale et garanties"
+      },
+      {
+        "field": "description",
+        "expected": "Depuis octobre 2026, le Kenya et la Tanzanie exigent une assurance voyage locale (44 USD). Découvrez ce qu'elle couvre et pourquoi votre propre assurance reste indispensable pour votre safari.",
+        "value": "Vérifiez les assurances d’entrée obligatoires au Kenya et en Tanzanie, leur validité, les exclusions et les besoins complémentaires pour votre safari."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le coût est de 44 USD par personne pour une validité de 90 jours avec entrées multiples.",
+        "value": "Le tarif peut atteindre 44 USD par personne. La police est valable 90 jours et autorise plusieurs entrées pendant sa période de validité."
+      },
+      {
+        "expected": "Vous devez impérativement souscrire une option « sports à risque » ou « haute altitude ».",
+        "value": "Vérifiez si votre contrat couvre cette altitude et, dans le cas contraire, recherchez une option adaptée aux sports à risque ou à la haute altitude."
+      },
+      {
+        "expected": "une assurance santé publique spécifique",
+        "value": "une assurance santé de voyage relevant du dispositif officiel"
+      },
+      {
+        "expected": "Les citoyens de la Communauté d'Afrique de l'Est (EAC), les résidents kényans et les passagers en transit sans sortie de zone internationale sont exemptés.",
+        "value": "Les citoyens de la Communauté d’Afrique de l’Est (EAC), les résidents kényans et les passagers en transit sans franchir l’immigration figurent parmi les catégories exemptées ; consultez la liste complète de l’[avis officiel du ministère kényan](https://mfa.go.ke/news/public-notice-mandatory-travel-health-insurance-for-visitors-to-kenya)."
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-mexique",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Mexique : cliniques privées, cenotes et saison des ouragans",
+        "value": "Voyage au Mexique : quelle assurance pour les cliniques privées, cenotes et ouragans ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Mexique : garanties à vérifier",
+        "value": "Assurance voyage Mexique : soins privés et activités"
+      },
+      {
+        "field": "description",
+        "expected": "Pas d’assurance exigée pour le Mexique, mais les touristes sont soignés dans le privé, facturé au prix fort. Plongée en cenote, ouragans, location de voiture.",
+        "value": "Comparez les garanties pour les soins privés, les activités en cenote, la saison des ouragans et les déplacements en voiture de location au Mexique."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-maldives",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Maldives : hydravion, plongée et évacuation vers Malé",
+        "value": "Maldives : choisir une assurance pour les atolls, la plongée et les transferts médicaux"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Maldives : ce qui compte",
+        "value": "Assurance voyage Maldives : plongée et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Aux Maldives, l’hôpital est le plus souvent à un trajet en bateau ou en hydravion. Pourquoi évacuation, plongée et annulation comptent pour un séjour coûteux.",
+        "value": "Avant de réserver un séjour aux Maldives, vérifiez l’évacuation depuis les atolls, les conditions de plongée et la garantie annulation."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-philippines",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Philippines : eTravel, îles, plongée et prix",
+        "value": "Préparer les Philippines : formalités eTravel et assurance pour les îles"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Philippines : garanties et prix réels",
+        "value": "Assurance voyage Philippines : eTravel, plongée et soins"
+      },
+      {
+        "field": "description",
+        "expected": "Assurance voyage pour les Philippines : enregistrement eTravel, évacuation depuis les îles, plongée, typhons et dengue, avec des devis réels du 10 décembre 2026.",
+        "value": "Vérifiez les formalités eTravel, les conditions d’évacuation depuis les îles, la plongée et les risques liés aux typhons avant de comparer votre assurance."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-maroc",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Maroc : garanties et points à vérifier",
+        "value": "Assurance voyage Maroc : Atlas, soins et assistance"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/circuit-vietnam-seniors-15-jours",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Circuit au Vietnam pour seniors : 15 jours à un rythme tranquille",
+        "value": "Vietnam en 15 jours : préparer un circuit confortable pour les seniors"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-republique-dominicaine",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage République dominicaine : garanties et points à vérifier",
+        "value": "République dominicaine : assurance voyage pour un séjour en resort et des excursions"
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Vous préparez un séjour au départ de la France, avec comme étapes Punta Cana, Bayahibe et Saint-Domingue ? Les besoins d’assurance dépendent de votre programme, de votre âge et des prestations réglées avant le départ. Ce guide vous aide à comparer les documents contractuels sans supposer qu’une garantie est automatique.",
+        "value": "Un séjour tout compris à Punta Cana n’a pas tout à fait les mêmes contraintes qu’un circuit entre Bayahibe et Saint-Domingue. Avant de réserver, distinguez les prestations payées à l’avance, les excursions nautiques et les trajets hors du resort. Ils vous aident à choisir les garanties à vérifier en fonction de votre âge et du programme."
+      },
+      {
+        "expected": "Comparez le plafond de soins, la franchise, la prise en charge hospitalière, les modalités d’assistance et le [rapatriement](key:evacuation-repatriation). L’assistance peut exiger un appel préalable avant tout soin non urgent ; conservez précieusement les coordonnées et le numéro du contrat. Vérifiez le délai d’achat de la [garantie annulation](key:cancellation), les motifs admissibles et le capital non remboursable. Un simple changement d’avis ou un événement déjà connu au moment de la souscription n’est pas automatiquement couvert.",
+        "value": "Si vous consultez le médecin du resort, vérifiez comment fonctionne l’orientation vers un établissement privé, l’avance des frais, le plafond médical et la franchise. Gardez les coordonnées de l’assistance, notamment pour l’accord préalable concernant les soins non urgents et les conditions du [rapatriement](key:evacuation-repatriation). Si des intempéries perturbent votre programme, examinez les motifs précisément prévus par la [garantie annulation](key:cancellation), son délai d’achat et le capital non remboursable. Un simple changement d’avis ou un événement déjà connu lors de la souscription n’est pas automatiquement couvert."
+      },
+      {
+        "expected": "Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties spécifiques.",
+        "value": "Si vous voyagez à la retraite, comparez les [offres adaptées aux seniors](product:senior) selon les conditions d’admission et la durée du séjour."
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-sri-lanka",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Sri Lanka : ETA, garanties et prix",
+        "value": "Assurance voyage Sri Lanka : ETA, soins et déplacements"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/vacances-seniors-tout-compris",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Vacances seniors tout compris : ce qui est vraiment inclus",
+        "value": "Séjours tout compris pour seniors : distinguer le forfait des garanties d’assurance"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-alcool",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "L’assurance voyage couvre-t-elle les accidents liés à l’alcool ?",
+        "value": "Accident à l’étranger après avoir consommé de l’alcool : que vérifier dans son contrat ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage et alcool : que couvre-t-elle ?",
+        "value": "Assurance voyage et alcool : exclusions et indemnisation"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/accident-voiture-location-etranger",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Accident avec une voiture de location à l’étranger : ce que couvre l’assurance voyage",
+        "value": "Accident en voiture de location à l’étranger : quelle assurance intervient ?"
+      },
+      {
+        "field": "description",
+        "expected": "L’assurance voyage couvre vos blessures, pas la voiture de location. Rachat de franchise, responsabilité civile, scooters : qui paie quoi après un accident à l’étranger.",
+        "value": "Distinguez assurance voyage, responsabilité civile du véhicule et rachat de franchise après un accident à l’étranger. Vérifiez les conditions de chaque contrat."
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-suisse",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Suisse : garanties et points à vérifier",
+        "value": "Assurance voyage Suisse : Alpes, soins et secours"
+      }
+    ],
+    "replacements": []
+  },
+  {
+    "from": "/fr/assurance-voyage/long-sejour",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage longue durée : 3 mois, 1 an et plus",
+        "value": "Assurance voyage longue durée : séjours de 3 mois et plus"
+      }
+    ],
+    "replacements": []
+  }
+]
