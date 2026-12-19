@@ -2015,5 +2015,107 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "madagascar",
+    "oldSlug": "assurance-voyage-madagascar",
+    "newSlug": "assurance-voyage-madagascar-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-madagascar",
+    "to": "/fr/guides/assurance-voyage-madagascar-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5a13c7ffe673e0876a1cfad2b07e3cfc8932acacca9f6032a069dc02624c9102",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "montenegro",
+    "oldSlug": "assurance-voyage-montenegro",
+    "newSlug": "assurance-voyage-montenegro-conseils-pratiques",
+    "from": "/fr/guides/assurance-voyage-montenegro",
+    "to": "/fr/guides/assurance-voyage-montenegro-conseils-pratiques",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b45016f178b9e8683de1ff99e914fb5c68086156899eb59235d3c9827254015e",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "retired-abroad",
+    "oldSlug": "assurance-voyage-retraites-etranger",
+    "newSlug": "assurance-voyage-retraites-conseils",
+    "from": "/fr/guides/assurance-voyage-retraites-etranger",
+    "to": "/fr/guides/assurance-voyage-retraites-conseils",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "88da624647ddc3b70c951e6a0e20fe9d64fecd24039b14f3a2f0601c32103c3b",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "senegal",
+    "oldSlug": "assurance-voyage-senegal",
+    "newSlug": "assurance-voyage-senegal-conseils-pratiques",
+    "from": "/fr/guides/assurance-voyage-senegal",
+    "to": "/fr/guides/assurance-voyage-senegal-conseils-pratiques",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7d1433b43bb3d75b3233b923b701c4f2d28161313d0052f23169f5ec66e8de4e",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "unrest-war",
+    "oldSlug": "strikes-civil-unrest-war-terrorism-travel-insurance",
+    "newSlug": "travel-insurance-strikes-unrest-war-terrorism-guide",
+    "from": "/guides/strikes-civil-unrest-war-terrorism-travel-insurance",
+    "to": "/guides/travel-insurance-strikes-unrest-war-terrorism-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "354d96c20f7b8a06501173f9dbab868ec5a1e3853f96ae5694eb966a6b18f430",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]

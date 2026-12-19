@@ -1,132 +1,148 @@
 {
-  "generated": 9,
+  "generated": 5,
   "failed": [
     {
       "file": "src/content/products/en/seniors.md",
       "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/en/travel-insurance-vietnam.md",
-      "error": "Missing source number: 15"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-retraites-hiver-maroc.md",
-      "error": "Unexpected new number: 10"
-    },
-    {
-      "file": "src/content/guides/en/what-does-travel-insurance-cover.md",
-      "error": "Unexpected new number: 2017; Unexpected new number: 1469"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-schengen-30000-ou-50000.md",
+      "file": "src/content/guides/fr/assurance-voyage-grece.md",
       "error": "Unchanged editorial metadata: title"
     },
     {
-      "file": "src/content/guides/fr/assurance-schengen-citoyens-americains.md",
-      "error": "Unexpected new number: 15"
-    },
-    {
-      "file": "src/content/guides/en/winter-sun-travel-insurance-retirees.md",
-      "error": "Unchanged editorial metadata: seoTitle"
-    },
-    {
-      "file": "src/content/guides/en/annual-travel-insurance-over-65.md",
-      "error": "Unchanged editorial metadata: seoTitle"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-famille.md",
-      "error": "Unexpected new number: 15"
-    },
-    {
-      "file": "src/content/guides/en/annual-multi-trip-travel-insurance.md",
-      "error": "Missing existing link: key:credit-card; Missing existing link: key:how-to-compare; Unexpected new number: 3; Unexpected new number: 8; Unexpected new number: 9; Unexpected new number: 2017; Unexpected new number: 1469; Unexpected new number: 2"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-chinois.md",
-      "error": "Unchanged editorial metadata: seoTitle"
-    },
-    {
-      "file": "src/content/guides/en/backpacker-travel-insurance.md",
-      "error": "Unexpected new number: 30; Unexpected new number: 90"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-indiens.md",
-      "error": "Unchanged editorial metadata: seoTitle"
-    },
-    {
-      "file": "src/content/guides/en/cancel-for-any-reason-travel-insurance.md",
-      "error": "Unchanged editorial metadata: seoTitle"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-pakistanais.md",
-      "error": "Unchanged editorial metadata: seoTitle"
-    },
-    {
-      "file": "src/content/guides/en/early-booking-summer-2027-travel-insurance.md",
-      "error": "Unchanged editorial metadata: seoTitle"
-    },
-    {
-      "file": "src/content/guides/fr/assurance-visa-schengen-ressortissants-russes.md",
+      "file": "src/content/guides/en/named-reasons-vs-any-justified-reason-cancellation.md",
       "error": "SEO metadata out of bounds"
     },
     {
-      "file": "src/content/guides/en/ees-etias-missed-flight-travel-insurance.md",
-      "error": "Unexpected new number: 2; Unexpected new number: 5"
+      "file": "src/content/guides/fr/assurance-voyage-grossesse.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/en/esta-usa-travel-insurance.md",
+      "file": "src/content/guides/en/new-eu-flight-delay-rules-2027.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-inde.md",
+      "error": "Unexpected new number: 3 000; Unexpected new number: 6 000"
+    },
+    {
+      "file": "src/content/guides/en/schengen-travel-insurance-us-citizens.md",
+      "error": "Unexpected new number: 3"
+    },
+    {
+      "file": "src/content/guides/en/schengen-visa-insurance-chinese-citizens.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-mastercard-world-elite.md",
+      "error": "SEO metadata out of bounds"
+    },
+    {
+      "file": "src/content/guides/en/schengen-visa-insurance-family.md",
+      "error": "Unexpected new number: 15"
+    },
+    {
+      "file": "src/content/guides/en/schengen-visa-insurance-pakistani-citizens.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-norvege.md",
       "error": "Unchanged editorial metadata: title"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-annuelle.md",
-      "error": "Unexpected new number: 12; Unexpected new number: 3; Unexpected new number: 1; Unexpected new number: 2"
+      "file": "src/content/guides/en/schengen-visa-insurance-russian-citizens.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/en/flight-delay-cancellation-travel-insurance.md",
-      "error": "Unexpected new link: key:how-to-compare-travel-insurance"
+      "file": "src/content/guides/fr/assurance-voyage-residents-france-2027.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-backpacker.md",
-      "error": "Unexpected new number: 90"
+      "file": "src/content/guides/en/schengen-visa-refused-travel-insurance.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/en/ghic-ehic-vs-travel-insurance.md",
-      "error": "Unexpected new number: 24; Unexpected new number: 7"
+      "file": "src/content/guides/en/ski-winter-sports-travel-insurance.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-bali.md",
-      "error": "Unexpected new number: 2026"
+      "file": "src/content/guides/en/southeast-asia-travel-insurance.md",
+      "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/en/grandparents-travelling-with-grandchildren.md",
+      "file": "src/content/guides/fr/assurance-voyage-singapour.md",
+      "error": "Unexpected new number: 3"
+    },
+    {
+      "file": "src/content/guides/en/stolen-passport-abroad.md",
+      "error": "Unexpected new number: 24"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-thailande.md",
+      "error": "Unexpected new number: 2"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-vietnam.md",
+      "error": "Markdown headings missing or flattened"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-cambodia.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-visa-infinite.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-canadian-residents-2027.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-visa-premier.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-covid-19.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-visa-schengen.md",
       "error": "Unchanged editorial metadata: title"
     },
     {
-      "file": "src/content/guides/en/how-much-does-travel-insurance-cost.md",
+      "file": "src/content/guides/en/travel-insurance-egypt.md",
       "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-circuit-organise.md",
-      "error": "Missing existing link: key:cancellation"
-    },
-    {
-      "file": "src/content/guides/en/how-to-compare-travel-insurance.md",
+      "file": "src/content/guides/fr/carte-europeenne-assurance-maladie-voyage.md",
       "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-deja-parti.md",
-      "error": "Body length or rewrite check failed"
-    },
-    {
-      "file": "src/content/guides/en/missed-flight-connection-travel-insurance.md",
+      "file": "src/content/guides/en/travel-insurance-expires-abroad.md",
       "error": "Unchanged editorial metadata: seoTitle"
     },
     {
-      "file": "src/content/guides/fr/assurance-voyage-gold-mastercard.md",
+      "file": "src/content/guides/fr/ees-etias-vol-rate-assurance-voyage.md",
+      "error": "Unsafe, duplicate or unchanged slug"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-georgia.md",
       "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/fr/esta-assurance-voyage-etats-unis.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-india.md",
+      "error": "Unexpected new number: 3,000; Unexpected new number: 2026"
+    },
+    {
+      "file": "src/content/guides/fr/greve-troubles-guerre-terrorisme-assurance-voyage.md",
+      "error": "Unsafe, duplicate or unchanged slug"
     }
   ],
-  "remaining": 98,
+  "remaining": 93,
   "accessBlocked": null,
   "editorialReviewRequired": true
 }

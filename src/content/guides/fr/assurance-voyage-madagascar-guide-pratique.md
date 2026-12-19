@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: madagascar
-title: "Assurance voyage Madagascar : garanties et points à vérifier"
-description: "Préparez votre séjour : Madagascar. Soins, assistance, risques propres à l’itinéraire, exclusions, annulation et comparateur Voyelis."
+title: "Assurance voyage Madagascar : garanties et points de vigilance"
+description: "Préparez votre séjour à Madagascar : soins, rapatriement, risques liés aux déplacements et conseils pour choisir votre assurance voyage avec Voyelis."
 category: destinations
 pubDate: 2026-12-17
-readingTime: 3
+readingTime: 2
 order: 40
-seoTitle: "Assurance voyage Madagascar : garanties et points à vérifier"
+seoTitle: "Assurance voyage Madagascar : guide et conseils pratiques"
 compare:
   destinations: ["MG"]
 related: ["market-france", "medical-cover", "pre-existing", "evacuation-repatriation"]
@@ -23,19 +23,20 @@ faqs:
     a: "Non. Il dépend des conditions médicales et contractuelles ; l’assistance organise le transfert lorsqu’il est justifié et couvert."
   - q: "Comment vérifier les formalités avant le départ ?"
     a: "Consultez France Diplomatie et le consulat compétent pour votre nationalité et vos dates."
+updatedDate: 2026-12-19
 ---
 
 Vous préparez un séjour au départ de la France, avec comme étapes Antananarivo, Nosy Be et les parcs naturels ? Les besoins d’assurance dépendent du programme, de votre âge et des prestations payées avant le départ. Ce guide aide à comparer les documents contractuels sans supposer qu’une garantie est automatique.
 
-## Santé et formalités
+## Santé et formalités locales
 
-Pas de CEAM ; évaluer surtout l’évacuation depuis une zone isolée et la garantie de paiement auprès d’un hôpital adapté. Consultez les conseils officiels pour votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou suivez un traitement, demandez si les complications d’une affection préexistante sont couvertes, avec quelles conditions et quels plafonds. Une couverture d’urgence ne remplace pas un suivi programmé.
+Il n'existe pas de [CEAM](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) pour Madagascar ; évaluez surtout le coût d’une évacuation depuis une zone isolée et la garantie de paiement auprès d’un hôpital adapté. Consultez les conseils officiels sur [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou suivez un traitement, demandez si les complications d’une affection préexistante sont couvertes, avec quelles conditions et quels plafonds. Une couverture d’urgence ne remplace pas un suivi programmé.
 
-## Les trois situations à examiner
+## Les trois situations à examiner pour votre itinéraire
 
-- Vols intérieurs et routes longues : distinguer retard de transport et interruption de séjour.
-- Parcs éloignés : faire confirmer secours, évacuation et activités de randonnée.
-- Excursions en bateau : vérifier les conditions des transferts et les exclusions météorologiques.
+- Vols intérieurs et routes longues : distinguez bien le retard de transport de l’interruption de séjour.
+- Parcs éloignés : faites confirmer les conditions de secours, d’évacuation et de prise en charge pour les activités de randonnée.
+- Excursions en bateau : vérifiez les conditions des transferts et les exclusions liées aux conditions météorologiques.
 
 Avant de confirmer un circuit, notez les dates exactes de chaque étape. Un voyage qui change de pays doit rester couvert pendant le transit et les excursions. L’assurance personnelle ne remplace pas les garanties propres au transporteur ou à l’organisateur.
 
