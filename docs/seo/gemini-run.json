@@ -1,6 +1,6 @@
 {
   "locale": "both",
   "limit": 40,
-  "batches": 10,
-  "request": "Continue 157 pending English/French pages; merge staged homepage and editorial review, preserve accepted drafts and retry rejected pages using corrected validation"
+  "batches": 3,
+  "request": "Revalidate 25 repaired retained EN/FR Gemini drafts at checkpoint 203/228, retry only still-pending candidates; preserve approvals and mandatory editorial review; free quota only"
 }
