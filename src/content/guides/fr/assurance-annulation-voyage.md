@@ -54,7 +54,7 @@ Les taxes que la compagnie doit de toute façon rembourser (certaines taxes aér
 
 **Tout motif justifié.** Les contrats plus larges couvrent tout événement imprévisible et indépendant de votre volonté que vous pouvez prouver, parfois avec une franchise plus élevée.
 
-Vous voulez pouvoir annuler sans motif ? Voir notre guide de l’[annulation sans motif (cancel for any reason)](/fr/guides/assurance-annulation-toutes-causes-sans-motif) et le comparatif [motifs garantis, toutes causes justifiées ou sans motif](/fr/guides/annulation-motifs-garantis-ou-toutes-causes-justifiees).
+Vous voulez pouvoir annuler sans motif ? Voir notre guide de l’[annulation sans motif (cancel for any reason)](/fr/guides/guide-assurance-annulation-sans-motif-cfar) et le comparatif [motifs garantis, toutes causes justifiées ou sans motif](/fr/guides/annulation-motifs-garantis-ou-toutes-causes-justifiees).
 
 Jamais couverts : un motif existant ou prévisible au moment de la souscription, et le simple changement d’avis.
 
@@ -71,7 +71,7 @@ Indiquez le **prix total du voyage pour tout le groupe**, y compris ce qui reste
 - **Annulation seule** : si vous avez déjà une couverture médicale pour le voyage (par exemple via un contrat annuel).
 - **Assurance voyage complète avec annulation** : le plus simple pour la plupart des voyages — un seul contrat, une seule assistance, de la réservation au retour.
 
-Avant d’acheter, vérifiez si votre **carte bancaire** inclut déjà une garantie annulation et à quelles conditions. Notre [guide de l’assurance carte bancaire](/fr/guides/assurance-voyage-carte-bancaire) détaille les limites habituelles.
+Avant d’acheter, vérifiez si votre **carte bancaire** inclut déjà une garantie annulation et à quelles conditions. Notre [guide de l’assurance carte bancaire](/fr/guides/limites-assurance-voyage-carte-bancaire) détaille les limites habituelles.
 
 ## Déclarer un sinistre
 

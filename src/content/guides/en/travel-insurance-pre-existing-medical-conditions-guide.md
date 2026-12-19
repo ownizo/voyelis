@@ -1,13 +1,13 @@
 ---
 lang: en
 translationKey: pre-existing
-title: "Travel insurance with pre-existing medical conditions: cover, list and prices"
+title: "Travel Insurance with Pre-Existing Medical Conditions"
 seoTitle: "Travel Insurance With Pre-Existing Medical Conditions"
-description: "Travel insurance with pre-existing medical conditions: which policies cover them, what insurers ask, the typical conditions list and real prices from 10 Dec 2026."
+description: "Learn how to secure travel insurance for pre-existing medical conditions. Understand declarations, coverage types, and real pricing examples from 10 December 2026."
 category: medical
 pubDate: 2026-11-29
-updatedDate: 2026-12-10
-readingTime: 9
+updatedDate: 2026-12-19
+readingTime: 6
 order: 40
 ctaLabel: Compare policies that list pre-existing condition cover
 picks:
@@ -86,24 +86,22 @@ quoteWidget: true
 priceTable: true
 ---
 
-## How insurers define pre-existing medical conditions
+## Understanding pre-existing medical conditions in travel insurance
 
-A pre-existing condition is generally anything you knew about, were treated for or had symptoms of before buying the policy. Typical wording looks back two to five years and includes:
+In the context of travel insurance, a pre-existing condition is generally defined as any illness, injury, or symptom you were aware of, received treatment for, or experienced before purchasing your policy. Insurers typically look back over a period of two to five years. This definition usually encompasses:
 
-- chronic illnesses (diabetes, heart disease, asthma, epilepsy…);
-- conditions under investigation or awaiting surgery;
-- medicines taken regularly;
-- recent hospital stays.
+- Chronic illnesses such as diabetes, heart disease, asthma, or epilepsy.
+- Any conditions currently under investigation or those for which you are awaiting surgery.
+- Medications taken on a regular basis.
+- Recent hospital admissions or stays.
 
-There is no single official list of pre-existing conditions: each insurer defines them in its own conditions and questionnaire, so the questionnaire is the real list for that policy.
+There is no universal "official" list of pre-existing conditions. Instead, each insurer establishes its own definitions and medical questionnaire. Consequently, the questions posed during the application process serve as the definitive list for that specific policy. Furthermore, some policies include a **stability clause**, requiring that your condition must have remained stable—meaning no changes in treatment or hospital admissions—for a specified period, often between 3 to 12 months, before your departure date.
 
-Some policies also apply a **stability clause**: the condition must have been stable — no change in treatment, no hospital admission — for a period before departure (often 3 to 12 months).
+## Common areas of medical questioning
 
-## Pre-existing medical conditions list: what insurers usually ask about
+While there is no single list, medical questionnaires typically focus on specific groups of conditions. The following table illustrates common focus areas, though you must always refer to your specific policy's questionnaire:
 
-There is no official list, but medical questionnaires cover the same families of conditions. This is what to expect. It is a typical pattern, not a rule for any one policy:
-
-| Condition group | Examples | What the questions usually focus on |
+| Condition group | Examples | Typical focus areas |
 | --- | --- | --- |
 | Heart and circulation | High blood pressure, angina, heart attack, atrial fibrillation, stroke | Date of last event, medication changes, planned procedures |
 | Diabetes | Type 1, type 2 | Insulin or tablets, complications, recent hospital stays |
@@ -115,21 +113,23 @@ There is no official list, but medical questionnaires cover the same families of
 | Pregnancy | Pregnancy, IVF | Weeks at return, complications: see [travel insurance during pregnancy](key:pregnancy) |
 | Under investigation | Symptoms without a diagnosis, awaiting test results | Almost always excluded until diagnosed |
 
-The questions also look back over a set period, often two to five years, and can include conditions affecting a close relative if you want cancellation cover for their illness.
+Questionnaires often look back over a set period, frequently two to five years, and may include conditions affecting a close relative if you require cancellation cover related to their health.
 
-## The three ways policies handle it
+## How policies manage medical conditions
+
+Insurers generally handle pre-existing conditions in one of three ways:
 
 | Approach | What it means for you |
 | --- | --- |
-| Excluded | Anything linked to the condition is not paid; the rest of the cover applies |
-| Covered if stable | Paid if you met the stability rule before departure |
-| Covered after declaration | You answer medical questions; the insurer accepts, adds a premium or excludes specific conditions |
+| Excluded | Any claim linked to the condition is rejected; standard cover applies elsewhere |
+| Covered if stable | Claims are covered provided you met the insurer's stability rule before departure |
+| Covered after declaration | You complete a medical questionnaire; the insurer accepts, applies a surcharge, or excludes specific conditions |
 
-On Voyelis, offers show a **"pre-existing conditions"** line when the insurer provides it. "Not included" means exactly that: plan accordingly.
+On Voyelis, offers display a "pre-existing conditions" line when the insurer provides it. If a policy states "not included," you should assume your condition is excluded and plan accordingly.
 
-## Which policies in our comparison list pre-existing cover
+## Availability of cover by residence
 
-It depends on where you live. In December 2026, the comparison showed:
+Your eligibility depends on your country of residence. As of December 2026, the comparison showed the following availability:
 
 | Your residence | Single trip | Annual multi-trip |
 | --- | --- | --- |
@@ -137,11 +137,11 @@ It depends on where you live. In December 2026, the comparison showed:
 | United Kingdom | Mutuaide Safe Start (to age 69) | Mutuaide Safe World (to 79, trips up to 90 days) |
 | United States, Australia | None listed | No annual policy shown |
 
-If you live in the UK, Safe Start covers single trips up to age 69; from 70, the annual policy is the one in our comparison that lists pre-existing cover. Over 65? See [travel insurance for over 65s](product:senior) and [annual travel insurance over 65](key:annual-over-65).
+For UK residents, the Safe Start policy covers single trips up to age 69. From age 70, the annual Safe World policy is the primary option in our comparison that lists pre-existing cover. If you are over 65, consult our [travel insurance for over 65s](product:senior) and [annual travel insurance over 65](key:annual-over-65) resources.
 
-## Travel insurance prices with pre-existing conditions (UK, December 2026)
+## Pricing examples (UK, December 2026)
 
-Cover for a pre-existing condition does not have to be expensive. Live quotes from our comparison (sold by HelloSafe), **10 December 2026**, UK resident, one traveller, **1 to 14 March 2027**, no cancellation cover:
+Securing cover for a pre-existing condition does not necessarily mean high costs. The following live quotes were collected on 10 December 2026 for a UK resident (one traveller) for a trip between 1 to 14 March 2027, excluding cancellation cover:
 
 | Policy (pre-existing listed as covered) | Age | Spain | Thailand | USA |
 | --- | --- | --- | --- | --- |
@@ -150,26 +150,28 @@ Cover for a pre-existing condition does not have to be expensive. Live quotes fr
 | Mutuaide Safe World (annual, quoted for Spain) | 35 | £240.21 a year | | |
 | Mutuaide Safe World (annual, quoted for Spain) | 65 | £338.26 a year | | |
 
-For comparison, the cheapest policy that does not list pre-existing cover cost £28.92 for Spain at 35. Safe Start was not offered at 70 or over, so from 70 the UK options listing that cover are annual. "Listed as covered" means under the policy's conditions, so the medical declaration still decides what is accepted. Data file: [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
+For context, the cheapest policy that did not list pre-existing cover cost £28.92 for Spain at age 35. Please note that "listed as covered" is subject to the insurer's conditions and the outcome of any required medical declaration. Data source: [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
 
-## Holiday insurance with pre-existing conditions: why declaring matters
+## The importance of honest declaration
 
-If you have a claim abroad, the insurer will ask for your medical records. An undeclared condition can lead to the claim being refused — and in a country like the [USA](key:usa) that can mean a very large bill. Declare even conditions you consider minor if the questionnaire asks about them.
+If you need to make a claim abroad, the insurer will request your medical records. Failing to declare a condition can lead to the rejection of your claim. In countries with high healthcare costs, such as the [USA](key:usa), this could result in significant personal financial liability. Always declare conditions, even those you deem minor, if the questionnaire requests them.
 
-## What is never covered
+## Exclusions and practical guidance
 
-- Travelling against medical advice or to obtain treatment abroad.
-- Routine care you could have planned (check-ups, refills).
-- A known condition when you were waiting for test results or surgery and did not declare it.
+Most policies will never cover:
 
-## Practical tips
+- Travel undertaken against medical advice or for the purpose of seeking treatment abroad.
+- Routine care that could have been planned, such as check-ups or prescription refills.
+- Known conditions that were not declared while you were awaiting test results or surgery.
 
-1. Take enough medication for the whole trip plus a margin, in original packaging, with a prescription.
-2. Check the destination's rules on medicines — some countries, such as [Japan](key:japan) and [Singapore](key:singapore), restrict common products.
-3. Carry a short medical summary in English.
-4. If you are over 65, see our [senior travel insurance](product:senior) page.
-5. Pregnancy has its own rules: read [travel insurance during pregnancy](key:pregnancy).
+To manage your health while travelling:
 
-## Bottom line
+1. Carry sufficient medication for the entire trip plus a buffer, kept in original packaging with a copy of your prescription.
+2. Verify destination-specific rules regarding medicines, as countries like [Japan](key:japan) and [Singapore](key:singapore) have strict regulations on common products.
+3. Keep a short medical summary in English with you at all times.
+4. If you are over 65, refer to our [senior travel insurance](product:senior) guidance.
+5. Pregnancy is subject to specific rules; please review [travel insurance during pregnancy](key:pregnancy).
 
-A cheap policy that excludes your condition protects you against everything except the most likely problem. Compare the pre-existing conditions line first, declare honestly, and keep the confirmation of what the insurer accepted. You can [compare policies for your trip](page:compare) and read that line on each offer.
+## Final steps
+
+A policy that excludes your condition may be cheaper, but it will not protect you against the most likely risks associated with your health. Prioritise the "pre-existing conditions" line when reviewing offers, declare all information honestly, and retain confirmation of what the insurer has accepted. You can [compare policies for your trip](page:compare) to review these details for each offer.

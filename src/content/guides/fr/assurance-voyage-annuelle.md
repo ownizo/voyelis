@@ -94,7 +94,7 @@ Le plus simple est de comparer : sur Voyelis, sélectionnez **Multivoyages annue
 
 ## Contrat annuel ou carte bancaire ?
 
-Les cartes haut de gamme offrent souvent une forme de couverture à l’année, mais seulement si le voyage est payé avec la carte et généralement avec des plafonds plus bas. Un contrat annuel vous couvre quel que soit le moyen de paiement. Voir notre [guide carte bancaire](/fr/guides/assurance-voyage-carte-bancaire).
+Les cartes haut de gamme offrent souvent une forme de couverture à l’année, mais seulement si le voyage est payé avec la carte et généralement avec des plafonds plus bas. Un contrat annuel vous couvre quel que soit le moyen de paiement. Voir notre [guide carte bancaire](/fr/guides/limites-assurance-voyage-carte-bancaire).
 
 [Comparer les assurances annuelles](/fr/comparer?purpose=annual).
 

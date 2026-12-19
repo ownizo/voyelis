@@ -1,27 +1,115 @@
 {
-  "generated": 7,
+  "generated": 13,
   "failed": [
     {
       "file": "src/content/products/en/seniors.md",
-      "error": "Body length or rewrite check failed"
+      "error": "Unexpected new number: 24"
     },
     {
       "file": "src/content/products/fr/senior.md",
-      "error": "Missing existing link: key:over-80"
-    },
-    {
-      "file": "src/content/products/en/adventure-sports.md",
-      "error": "Editorial review found flattened Markdown; restored source for regeneration"
+      "error": "Missing existing link: key:annual-over-65"
     },
     {
       "file": "src/content/products/en/family.md",
-      "error": "Editorial review found flattened Markdown; restored source for regeneration"
+      "error": "Unexpected new link: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en"
     },
     {
-      "file": "src/content/products/en/students.md",
-      "error": "Editorial review found flattened Markdown; restored source for regeneration"
+      "file": "src/content/guides/en/annual-travel-insurance-over-65.md",
+      "error": "Missing existing link: product:senior"
+    },
+    {
+      "file": "src/content/guides/fr/annuler-voyage-par-peur.md",
+      "error": "Missing existing link: key:cancellation-reasons"
+    },
+    {
+      "file": "src/content/guides/en/medical-evacuation-repatriation.md",
+      "error": "Unexpected new link: key:medical-cover"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-annulation-voyage.md",
+      "error": "Missing existing link: key:cancellation-reasons"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-carte-bancaire-apres-70-ans.md",
+      "error": "Missing existing link: key:over-80"
+    },
+    {
+      "file": "src/content/guides/en/travel-insurance-over-80.md",
+      "error": "Missing source number: 98"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-croisiere-seniors-plus-75-ans.md",
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-visa-schengen-plus-de-75-ans.md",
+      "error": "Missing existing link: key:schengen"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-afrique-du-sud.md",
+      "error": "Missing existing link: key:rental-car"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-albanie.md",
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-alcool.md",
+      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/actualites/A16640"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-american-express-gold.md",
+      "error": "Unexpected new link: https://www.americanexpress.com/fr/assurance/assurances-incluses/carte-american-express/gold.html"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-annuelle.md",
+      "error": "Missing existing link: product:long-stay"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-annuelle-senior.md",
+      "error": "Missing source number: 65"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-apres-80-ans.md",
+      "error": "Missing existing link: product:senior"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-australie.md",
+      "error": "Missing existing link: product:long-stay"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-backpacker.md",
+      "error": "Missing existing link: key:cambodia"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-bali.md",
+      "error": "Missing existing link: key:indonesia"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-cambodge.md",
+      "error": "Missing existing link: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-canada.md",
+      "error": "Missing existing link: key:usa"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-chine.md",
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-circuit-organise.md",
+      "error": "Unexpected new link: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-covid.md",
+      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/actualites/A16640"
+    },
+    {
+      "file": "src/content/guides/fr/assurance-voyage-croisiere.md",
+      "error": "Unexpected new link: https://www.service-public.gouv.fr/particuliers/actualites/A16640"
     }
   ],
-  "remaining": 221,
+  "remaining": 208,
   "editorialReviewRequired": true
 }

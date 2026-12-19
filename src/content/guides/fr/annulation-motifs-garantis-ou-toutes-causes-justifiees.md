@@ -55,7 +55,7 @@ Cela couvre beaucoup de cas qu’une liste oublie. Mais le mot clé est **justif
 
 ## 3. Annulation sans motif (« cancel for any reason »)
 
-Ni motif ni justificatif, mais un remboursement **partiel** — en général 50 % à 75 % — et des délais stricts. Voir notre [guide de l’annulation sans motif](/fr/guides/assurance-annulation-toutes-causes-sans-motif).
+Ni motif ni justificatif, mais un remboursement **partiel** — en général 50 % à 75 % — et des délais stricts. Voir notre [guide de l’annulation sans motif](/fr/guides/guide-assurance-annulation-sans-motif-cfar).
 
 ## Comparatif
 

@@ -56,7 +56,7 @@ Sur Voyelis, ajoutez les **États-Unis** comme destination : triez les offres pa
 
 ## La carte bancaire suffit rarement
 
-Les cartes haut de gamme incluent souvent une assurance voyage, mais leurs plafonds et conditions ne sont pas toujours pensés pour les prix américains. Lisez notre [guide de l’assurance carte bancaire](/fr/guides/assurance-voyage-carte-bancaire) avant de vous y fier.
+Les cartes haut de gamme incluent souvent une assurance voyage, mais leurs plafonds et conditions ne sont pas toujours pensés pour les prix américains. Lisez notre [guide de l’assurance carte bancaire](/fr/guides/limites-assurance-voyage-carte-bancaire) avant de vous y fier.
 
 ## En cas de problème
 
