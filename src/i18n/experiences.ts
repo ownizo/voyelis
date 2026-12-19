@@ -169,7 +169,7 @@ const en: ExperiencesStrings = {
         places: 'Popular destinations:',
         cta: 'Find things to do',
         introAddon: 'Then plan the trip itself: tours, tickets and airport transfers in 2,500+ destinations.',
-        description: 'Compare travel insurance from several insurers in real time, then book tours, tickets, day trips and airport transfers worldwide. Free, no personal details.',
+        description: 'Compare travel insurance cover and prices for your age, destination and dates. Explore tours, tickets and transfers separately through Viator.',
         faq: [
             'Can I also book tours and activities?',
             'Yes. Voyelis shows more than 300,000 tours, tickets, day trips and airport transfers from Viator, a Tripadvisor company. You book and pay on Viator, which handles tickets, changes and refunds. Voyelis may earn a commission; your price does not change. Check that your travel insurance covers the activities you book.'
@@ -405,7 +405,7 @@ const fr: ExperiencesStrings = {
         places: 'Destinations populaires :',
         cta: 'Trouver des activités',
         introAddon: 'Puis organisez le voyage lui-même : visites, billets et transferts aéroport dans plus de 2 500 destinations.',
-        description: 'Comparez en temps réel les assurances voyage de plusieurs assureurs, puis réservez visites, billets, excursions et transferts aéroport dans le monde entier. Gratuit, sans données personnelles.',
+        description: 'Comparez gratuitement les garanties et tarifs d’assurance voyage selon votre âge et votre destination. Découvrez aussi les activités et transferts avec Viator.',
         faq: [
             'Puis-je aussi réserver des visites et activités ?',
             'Oui. Voyelis présente plus de 300 000 visites, billets, excursions et transferts aéroport de Viator, une société de Tripadvisor. Vous réservez et payez sur Viator, qui gère les billets, modifications et remboursements. Voyelis peut percevoir une commission ; votre prix ne change pas. Vérifiez que votre assurance voyage couvre les activités réservées.'
