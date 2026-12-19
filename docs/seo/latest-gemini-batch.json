@@ -1,5 +1,5 @@
 {
-  "generated": 10,
+  "generated": 7,
   "failed": [
     {
       "file": "src/content/products/en/seniors.md",
@@ -22,6 +22,6 @@
       "error": "Editorial review found flattened Markdown; restored source for regeneration"
     }
   ],
-  "remaining": 218,
+  "remaining": 221,
   "editorialReviewRequired": true
 }

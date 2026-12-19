@@ -2,18 +2,6 @@
   {
     "kind": "products",
     "locale": "en",
-    "translationKey": "adventure",
-    "oldSlug": "adventure-sports",
-    "newSlug": "extreme-sports-travel-insurance",
-    "from": "/travel-insurance/adventure-sports",
-    "to": "/travel-insurance/extreme-sports-travel-insurance",
-    "generatedAt": "2026-12-19",
-    "model": "gemini-3.1-flash-lite",
-    "sourceSha256": "911bdde242f350412983445713a51945aab56f163ea0d10736760b875c25d731"
-  },
-  {
-    "kind": "products",
-    "locale": "en",
     "translationKey": "digital-nomad",
     "oldSlug": "digital-nomads",
     "newSlug": "digital-nomad-insurance-guide",
@@ -26,18 +14,6 @@
   {
     "kind": "products",
     "locale": "en",
-    "translationKey": "family",
-    "oldSlug": "family",
-    "newSlug": "family-travel-insurance-guide",
-    "from": "/travel-insurance/family",
-    "to": "/travel-insurance/family-travel-insurance-guide",
-    "generatedAt": "2026-12-19",
-    "model": "gemini-3.1-flash-lite",
-    "sourceSha256": "ffef4ac0a02bfd4b2542a4d89e3182961c5ac2f3ebd251d1b1ee48def48c33a2"
-  },
-  {
-    "kind": "products",
-    "locale": "en",
     "translationKey": "long-stay",
     "oldSlug": "long-stay",
     "newSlug": "long-stay-travel-insurance-guide",
@@ -46,18 +22,6 @@
     "generatedAt": "2026-12-19",
     "model": "gemini-3.1-flash-lite",
     "sourceSha256": "b23cbf2ae2b1d6228f6e6f6b87741d17a7951166cca9541937b623cca279968b"
-  },
-  {
-    "kind": "products",
-    "locale": "en",
-    "translationKey": "student",
-    "oldSlug": "students",
-    "newSlug": "student-travel-insurance-guide",
-    "from": "/travel-insurance/students",
-    "to": "/travel-insurance/student-travel-insurance-guide",
-    "generatedAt": "2026-12-19",
-    "model": "gemini-3.1-flash-lite",
-    "sourceSha256": "320b12b95aaf8a6106ac1c3b3b4afb534ddf7f0178354774d94b42a60a830c38"
   },
   {
     "kind": "products",
