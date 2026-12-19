@@ -2183,5 +2183,209 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "flight-delay-cancellation",
+    "oldSlug": "flight-delay-cancellation-travel-insurance",
+    "newSlug": "flight-delay-cancellation-insurance-guide",
+    "from": "/guides/flight-delay-cancellation-travel-insurance",
+    "to": "/guides/flight-delay-cancellation-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e5586e81f6ee1579b1e804114ed2d5b939753362e11989514cf91002b0329687",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/faq/index_en.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "how-to-compare",
+    "oldSlug": "how-to-compare-travel-insurance",
+    "newSlug": "how-to-compare-travel-insurance-policies",
+    "from": "/guides/how-to-compare-travel-insurance",
+    "to": "/guides/how-to-compare-travel-insurance-policies",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a082f96fca228e521f7d744f392f4948275cca58821ded3ef68e901916545231",
+    "referenceChanges": [
+      {
+        "link": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "card-gold-mastercard",
+    "oldSlug": "assurance-voyage-gold-mastercard",
+    "newSlug": "assurance-voyage-gold-mastercard-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-gold-mastercard",
+    "to": "/fr/guides/assurance-voyage-gold-mastercard-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "34b51b911722bfa73448fae7180315896ec123c48c4430decaf010d142c7dbdd",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "missed-flight",
+    "oldSlug": "missed-flight-connection-travel-insurance",
+    "newSlug": "missed-flight-connection-insurance-guide",
+    "from": "/guides/missed-flight-connection-travel-insurance",
+    "to": "/guides/missed-flight-connection-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "02bbaf311b56159978a7444c5fcabab3b5dd5c418f7b84ab4bf2d770786f5f1b",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "greece",
+    "oldSlug": "assurance-voyage-grece",
+    "newSlug": "assurance-voyage-grece-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-grece",
+    "to": "/fr/guides/assurance-voyage-grece-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e28bd0314df71face1ffa0310191c1fbd0a0fe817e050ce40d21741e6bde5b40",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "pregnancy",
+    "oldSlug": "assurance-voyage-grossesse",
+    "newSlug": "assurance-voyage-grossesse-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-grossesse",
+    "to": "/fr/guides/assurance-voyage-grossesse-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "59e91e18f852d724ab0a8be47ce8bc3d07d3071b471bf579f2f135697f9b795d",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen-us",
+    "oldSlug": "schengen-travel-insurance-us-citizens",
+    "newSlug": "schengen-travel-insurance-us-citizens-guide",
+    "from": "/guides/schengen-travel-insurance-us-citizens",
+    "to": "/guides/schengen-travel-insurance-us-citizens-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "818405be190084c742314fd603c5b2df41bf57105cb6d1657edb599597b4bfda",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "card-mastercard-world-elite",
+    "oldSlug": "assurance-voyage-mastercard-world-elite",
+    "newSlug": "assurance-voyage-mastercard-world-elite-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-mastercard-world-elite",
+    "to": "/fr/guides/assurance-voyage-mastercard-world-elite-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "84bd8f1da9d0519974b2f6c8e5f6a04d3c9f57f0db818cc2844745141c200430",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "norway",
+    "oldSlug": "assurance-voyage-norvege",
+    "newSlug": "assurance-voyage-norvege-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-norvege",
+    "to": "/fr/guides/assurance-voyage-norvege-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8d7ae004fae06e5da602e8ff2a5d5408303b28c88851a0fc9797ded65be8dfe9",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "ski",
+    "oldSlug": "ski-winter-sports-travel-insurance",
+    "newSlug": "ski-winter-sports-travel-insurance-2027",
+    "from": "/guides/ski-winter-sports-travel-insurance",
+    "to": "/guides/ski-winter-sports-travel-insurance-2027",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "389e9bb4cb8789aef1b4966650609ccc81f350452ecfb542fc210e3d8e69d1b2",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "card-visa-premier",
+    "oldSlug": "assurance-voyage-visa-premier",
+    "newSlug": "assurance-voyage-visa-premier-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-visa-premier",
+    "to": "/fr/guides/assurance-voyage-visa-premier-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "47dda48d91cf5e5f53335c31f0a91e47e8e9f5dbee7d4359bc054795f5d70db6",
+    "referenceChanges": [
+      {
+        "link": "https://www.visa.fr/services-en-ligne/faq/carte-visa-premier.html",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.visa.fr/services-en-ligne/faq/en-voyage.html",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]

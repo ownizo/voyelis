@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: senior-no-questionnaire
-title: "Assurance voyage senior : l'absence de questionnaire médical"
-description: "L'absence de questionnaire médical ne garantit pas la couverture de vos antécédents. Découvrez comment bien choisir votre assurance voyage senior avec nos conseils."
+title: "Assurance voyage senior sans questionnaire médical : les exclusions à lire"
+description: "Une souscription sans questionnaire ne garantit pas les maladies préexistantes. Vérifiez les définitions, les exclusions et les conditions de l’assistance."
 category: medical
 pubDate: 2026-12-17
 readingTime: 2
 order: 49
-seoTitle: "Assurance voyage senior sans questionnaire : guide pratique"
+seoTitle: "Assurance senior sans questionnaire : quelles exclusions ?"
 compare:
   ages: [75]
 related: ["pre-existing", "over-80", "annual-over-65"]
@@ -17,22 +17,22 @@ sources:
   - title: "Service Public — Carte européenne d’assurance maladie"
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441"
 faqs:
-  - q: "Ce contrat est-il garanti à mon âge ?"
-    a: "La disponibilité dépend de la résidence, des dates et du produit ; saisissez votre âge réel et vérifiez les critères."
-  - q: "Puis-je me fier au seul tarif affiché ?"
-    a: "Non. Vérifiez les exclusions, franchises et documents applicables, et demandez une confirmation lorsque votre situation l’exige."
+  - q: "Sans questionnaire médical, mes antécédents sont-ils assurés ?"
+    a: "Pas automatiquement. Examinez les définitions et exclusions médicales du contrat, puis demandez une confirmation écrite pour votre situation."
+  - q: "Puis-je comparer deux contrats uniquement par leur prix ?"
+    a: "Comparez d’abord les antécédents couverts, les limites, la franchise, la résidence requise et la durée du séjour. Le tarif ne suffit pas à comparer les protections."
 updatedDate: 2026-12-19
 ---
 
-L'absence de questionnaire médical lors de la souscription d'une assurance voyage ne signifie pas que toutes les maladies préexistantes sont automatiquement couvertes. Une clause générale d'exclusion peut limiter les sinistres, rendant la protection moins étendue qu'il n'y paraît.
+L'absence de questionnaire médical lors de la souscription d'une assurance voyage ne signifie pas que toutes les maladies préexistantes sont automatiquement couvertes. Un contrat peut exclure certaines complications liées à des antécédents même si aucune question de santé n’a été posée. L’absence de questionnaire n’est pas une extension de garantie.
 
 ## Les vérifications avant de réserver
 
-Avant toute souscription, lisez attentivement la définition de "maladie préexistante" et d'"événement connu" dans les conditions générales. Vérifiez les périodes de référence et demandez si un antécédent médical spécifique déclenche une exclusion automatique. Il est crucial de comprendre ce qui est réellement couvert avant de valider votre contrat.
+Avant toute souscription, lisez attentivement la définition de "maladie préexistante" et d'"événement connu" dans les conditions générales. Vérifiez les périodes de référence et demandez à l’assureur si la situation médicale envisagée est exclue, couverte dans certaines limites ou soumise à une condition particulière. Il est crucial de comprendre ce qui est réellement couvert avant de valider votre contrat.
 
 ## Exemple à examiner
 
-Si une offre ne pose aucune question sur votre santé mais exclut contractuellement les complications d'une affection, qu'elle soit déclarée ou non, la prime affichée n'est pas comparable à celle d'un contrat couvrant certains antécédents sous conditions. Un tarif attractif peut masquer des limites importantes pour les voyageurs, notamment après 80 ans.
+Si une offre ne pose aucune question sur votre santé mais exclut contractuellement les complications d'une affection, qu'elle soit déclarée ou non, la prime affichée n'est pas comparable à celle d'un contrat couvrant certains antécédents sous conditions. Un tarif inférieur peut donc correspondre à un périmètre de garanties différent ; comparez les exclusions avant de comparer les prix.
 
 ## Lire le contrat ligne par ligne
 
@@ -42,7 +42,7 @@ Pour éviter les mauvaises surprises, examinez systématiquement les éléments 
 - Plafonds, franchise, exclusions médicales et justificatifs.
 - Montant non récupérable, motifs et délai pour souscrire l'annulation.
 
-Ne comparez pas uniquement une prime. Consultez aussi [notre guide lié à votre situation](key:pre-existing), [les contrats après 80 ans](key:over-80) et [les contrats pour seniors](product:senior). Le comparateur donne les offres disponibles via HelloSafe pour les informations saisies.
+Ne comparez pas uniquement une prime. Consultez aussi [notre guide lié à votre situation](key:pre-existing), [les contrats après 80 ans](key:over-80) et [les contrats pour seniors](product:senior). Le comparateur Voyelis affiche les offres disponibles via HelloSafe, l’intermédiaire en assurance, selon les informations saisies. Vérifiez le contrat de l’assureur avant de choisir.
 
 ## Demander une confirmation
 
