@@ -2117,5 +2117,71 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "singapore",
+    "oldSlug": "travel-insurance-singapore",
+    "newSlug": "travel-insurance-singapore-guide",
+    "from": "/guides/travel-insurance-singapore",
+    "to": "/guides/travel-insurance-singapore-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1cc94b8ef51c8f85d2078571e7678b5e4a4ea39d4429d96b3359bc22df251b6c",
+    "referenceChanges": [
+      {
+        "link": "https://www.hsa.gov.sg/personal-medication",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/singapore",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "vietnam",
+    "oldSlug": "travel-insurance-vietnam",
+    "newSlug": "vietnam-travel-insurance-guide",
+    "from": "/guides/travel-insurance-vietnam",
+    "to": "/guides/vietnam-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d010e0f3014f755e008d15acbc2e3daa54a3bfa20c4f0f58cb366c530bb29951",
+    "referenceChanges": [
+      {
+        "link": "https://evisa.gov.vn/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice/vietnam/entry-requirements",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "retired-winter-morocco",
+    "oldSlug": "assurance-retraites-hiver-maroc",
+    "newSlug": "assurance-voyage-retraites-hiver-maroc",
+    "from": "/fr/guides/assurance-retraites-hiver-maroc",
+    "to": "/fr/guides/assurance-voyage-retraites-hiver-maroc",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7813bb77f8b44c4c811a37d3243c6523504a59e606d2e68879b02066536040b7",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]
