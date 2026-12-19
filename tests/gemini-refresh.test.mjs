@@ -61,3 +61,11 @@ test('checks new official links and never follows a redirect to an unapproved ho
     await assert.rejects(checkPublicReference(start,async()=>new Response(null,{status:302,headers:{location:'https://fake.example/'}})),/Unapproved reference redirect/);
     await assert.rejects(checkPublicReference(start,async()=>new Response(null,{status:404})),/Reference unavailable/);
 });
+
+test('allows an age already in source editorial metadata, not fabricated metadata numbers, and reports all body omissions',()=>{
+    const source={...original,front:original.front.replace('Old title','Travel insurance over 70'),body:original.body+' Read [the guide](key:medical-cover) and check 90 days.'};
+    const draft={...result,title:'Travel insurance over 70',body:result.body+' Review [the guide](key:medical-cover) and confirm 90 days.'};
+    assert.doesNotThrow(()=>validateResult({...draft},source,'old',new Set()));
+    assert.throws(()=>validateResult({...draft,description:'Insurance up to 1000 euros'},source,'old',new Set()),/Unexpected new number: 1000/);
+    assert.throws(()=>validateResult({...draft,body:draft.body.replace('key:medical-cover','product:senior').replace('90','80')},source,'old',new Set()),/Missing existing link: key:medical-cover; Missing source number: 90; Unexpected new number: 80/);
+});
