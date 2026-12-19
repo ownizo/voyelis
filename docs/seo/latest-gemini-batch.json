@@ -8,6 +8,18 @@
     {
       "file": "src/content/products/fr/senior.md",
       "error": "Missing existing link: key:over-80"
+    },
+    {
+      "file": "src/content/products/en/adventure-sports.md",
+      "error": "Editorial review found flattened Markdown; restored source for regeneration"
+    },
+    {
+      "file": "src/content/products/en/family.md",
+      "error": "Editorial review found flattened Markdown; restored source for regeneration"
+    },
+    {
+      "file": "src/content/products/en/students.md",
+      "error": "Editorial review found flattened Markdown; restored source for regeneration"
     }
   ],
   "remaining": 218,
