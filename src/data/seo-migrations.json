@@ -2589,5 +2589,503 @@
         "source": "existing-frontmatter"
       }
     ]
+  },
+  {
+    "kind": "products",
+    "locale": "en",
+    "translationKey": "senior",
+    "oldSlug": "seniors",
+    "newSlug": "senior-travel-insurance-guide",
+    "from": "/travel-insurance/seniors",
+    "to": "/travel-insurance/senior-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7cd5e3ca1ab8b60137b4bea6d09cb019470f11036644f658e39740170e303b87",
+    "referenceChanges": [
+      {
+        "link": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/guidance/foreign-travel-insurance",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "what-it-covers",
+    "oldSlug": "what-does-travel-insurance-cover",
+    "newSlug": "understanding-travel-insurance-coverage",
+    "from": "/guides/what-does-travel-insurance-cover",
+    "to": "/guides/understanding-travel-insurance-coverage",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8f7dc4f4479f87409c34f75c7fc7d3c546a2f2b33ff5463a453bfccad0866b14",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/guidance/foreign-travel-insurance",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "cancellation-reasons",
+    "oldSlug": "annulation-motifs-garantis-ou-toutes-causes-justifiees",
+    "newSlug": "comparatif-garanties-annulation-voyage-guide",
+    "from": "/fr/guides/annulation-motifs-garantis-ou-toutes-causes-justifiees",
+    "to": "/fr/guides/comparatif-garanties-annulation-voyage-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a1e5d9f6ad1e1e77b013288cfde7a57371bc1a364a165a1cbb25435f94e6db5e",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "winter-sun-seniors",
+    "oldSlug": "winter-sun-travel-insurance-retirees",
+    "newSlug": "winter-sun-travel-insurance-for-retirees",
+    "from": "/guides/winter-sun-travel-insurance-retirees",
+    "to": "/guides/winter-sun-travel-insurance-for-retirees",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6c8fda0b727a7ae2be62d06f5f362718a4d386ea6800c0c48eeb8b26c3979c2c",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-30k-50k",
+    "oldSlug": "assurance-schengen-30000-ou-50000",
+    "newSlug": "assurance-visa-schengen-plafond-30000-50000",
+    "from": "/fr/guides/assurance-schengen-30000-ou-50000",
+    "to": "/fr/guides/assurance-visa-schengen-plafond-30000-50000",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "720cc806a8dacfcb0b9910bb79201ca99c373d6d974e98639093201aa36a3e72",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-us",
+    "oldSlug": "assurance-schengen-citoyens-americains",
+    "newSlug": "assurance-voyage-citoyens-americains-europe",
+    "from": "/fr/guides/assurance-schengen-citoyens-americains",
+    "to": "/fr/guides/assurance-voyage-citoyens-americains-europe",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2be24a798698fd245e7d497e97d17a4826e33c71f47bc14aa4a13c43c51d069b",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-family",
+    "oldSlug": "assurance-visa-schengen-famille",
+    "newSlug": "assurance-visa-schengen-famille-guide-pratique",
+    "from": "/fr/guides/assurance-visa-schengen-famille",
+    "to": "/fr/guides/assurance-visa-schengen-famille-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "aa446781cc2206456c2b96af0cc4bcbb2cc7d3c01b2c75a4f45d629c529c0af2",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "backpackers",
+    "oldSlug": "backpacker-travel-insurance",
+    "newSlug": "backpacker-travel-insurance-essentials",
+    "from": "/guides/backpacker-travel-insurance",
+    "to": "/guides/backpacker-travel-insurance-essentials",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "4ca127ed0446ad627186701f4d4b6f25b6e5f16fdbce12e1da4f0c07bfb354da",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/foreign-travel-advice",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "cfar",
+    "oldSlug": "cancel-for-any-reason-travel-insurance",
+    "newSlug": "cancel-for-any-reason-travel-insurance-guide",
+    "from": "/guides/cancel-for-any-reason-travel-insurance",
+    "to": "/guides/cancel-for-any-reason-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "fdcb76273b6bba572608b0e38933ba694cca035876a3edb058a1d4fd7a167f34",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://content.naic.org/insurance-topics/travel-insurance",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-india",
+    "oldSlug": "assurance-visa-schengen-ressortissants-indiens",
+    "newSlug": "assurance-visa-schengen-pour-ressortissants-indiens",
+    "from": "/fr/guides/assurance-visa-schengen-ressortissants-indiens",
+    "to": "/fr/guides/assurance-visa-schengen-pour-ressortissants-indiens",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b8f634bb0468500f10153f5413ddf1a5f2906ac3d69e1c217b773de557d32141",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "early-booking-summer",
+    "oldSlug": "early-booking-summer-2027-travel-insurance",
+    "newSlug": "early-booking-summer-2027-travel-insurance-guide",
+    "from": "/guides/early-booking-summer-2027-travel-insurance",
+    "to": "/guides/early-booking-summer-2027-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b614349203ecd86eef2d4f7759e20da9fb7da4e34ecf0c978c3b5189588753f2",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/dir/2015/2302/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-pakistan",
+    "oldSlug": "assurance-visa-schengen-ressortissants-pakistanais",
+    "newSlug": "assurance-visa-schengen-pakistan-guide-exigences",
+    "from": "/fr/guides/assurance-visa-schengen-ressortissants-pakistanais",
+    "to": "/fr/guides/assurance-visa-schengen-pakistan-guide-exigences",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7e9e59381c706eef9ae74cf4116c82fb5eb4dc36b9452ba24db06b427026deea",
+    "referenceChanges": [
+      {
+        "link": "https://mzv.gov.cz/dublin/en/visas_and_consular_information/schengen_visa/travel_medical_insurance.html",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "schengen-russia",
+    "oldSlug": "assurance-visa-schengen-ressortissants-russes",
+    "newSlug": "assurance-visa-schengen-ressortissants-russes-2025",
+    "from": "/fr/guides/assurance-visa-schengen-ressortissants-russes",
+    "to": "/fr/guides/assurance-visa-schengen-ressortissants-russes-2025",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "4717b6917fbee42794335d233164c339401a8e6548cd565892f596e51bcd1fc6",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "esta",
+    "oldSlug": "esta-usa-travel-insurance",
+    "newSlug": "esta-usa-travel-insurance-guide",
+    "from": "/guides/esta-usa-travel-insurance",
+    "to": "/guides/esta-usa-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "3ab9180bf027e95e40abc5ba4ebcf13336f231af699815a46ea5faf1cc01865a",
+    "referenceChanges": [
+      {
+        "link": "https://www.help.cbp.gov/s/article/Article-1290?language=en_US",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://esta.cbp.dhs.gov/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "ehic",
+    "oldSlug": "ghic-ehic-vs-travel-insurance",
+    "newSlug": "ghic-ehic-vs-travel-insurance-guide",
+    "from": "/guides/ghic-ehic-vs-travel-insurance",
+    "to": "/guides/ghic-ehic-vs-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "047342498e9ef885cffb3c225fd5408bdb9c9ec75af08e8738f4b81441342ee0",
+    "referenceChanges": [
+      {
+        "link": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.gov.uk/guidance/foreign-travel-insurance",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "backpackers",
+    "oldSlug": "assurance-voyage-backpacker",
+    "newSlug": "assurance-voyage-backpacker-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-backpacker",
+    "to": "/fr/guides/assurance-voyage-backpacker-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5ec693a53222324296adbae363e23b93e3eb5c8e09ffda52e3505ae8e8ba163a",
+    "referenceChanges": [
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/actualites/A16640",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "grandparents-grandchildren",
+    "oldSlug": "grandparents-travelling-with-grandchildren",
+    "newSlug": "grandparents-travelling-with-grandchildren-guide",
+    "from": "/guides/grandparents-travelling-with-grandchildren",
+    "to": "/guides/grandparents-travelling-with-grandchildren-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "da576bad51de2f0f1023a3369a20feb53ce3fb3403c93cd071166a20f2914bab",
+    "referenceChanges": [
+      {
+        "link": "https://www.gov.uk/permission-take-child-abroad",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/apply-for-a-free-uk-global-health-insurance-card-ghic/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "bali",
+    "oldSlug": "assurance-voyage-bali",
+    "newSlug": "assurance-voyage-bali-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-bali",
+    "to": "/fr/guides/assurance-voyage-bali-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2af2819bef289a01fe35778d26420171dec666e8ea34929647efbf96f7ddb55b",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/indonesie/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://lovebali.baliprov.go.id/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "cancellation-reasons",
+    "oldSlug": "named-reasons-vs-any-justified-reason-cancellation",
+    "newSlug": "cancellation-insurance-types-explained",
+    "from": "/guides/named-reasons-vs-any-justified-reason-cancellation",
+    "to": "/guides/cancellation-insurance-types-explained",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8bb73ed0334ac4bbcf16cf3fc68ac6c012299bb29c381d67453ce675fb99b3ca",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "eu-flight-rules-2027",
+    "oldSlug": "new-eu-flight-delay-rules-2027",
+    "newSlug": "new-eu-flight-delay-rules-2027-guide",
+    "from": "/guides/new-eu-flight-delay-rules-2027",
+    "to": "/guides/new-eu-flight-delay-rules-2027-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ffbc4ec76dc0bfc8493d051c4db52a69f40967afd70059dcd7100306dc843b18",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "india",
+    "oldSlug": "assurance-voyage-inde",
+    "newSlug": "assurance-voyage-inde-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-inde",
+    "to": "/fr/guides/assurance-voyage-inde-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "bf857b7b961bd2e166bb7d74b0d72c3cd9574c7e429affc2df73bf628c5abf22",
+    "referenceChanges": [
+      {
+        "link": "https://indianvisaonline.gov.in/evisa/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/inde/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen-family",
+    "oldSlug": "schengen-visa-insurance-family",
+    "newSlug": "schengen-visa-insurance-family-guide",
+    "from": "/guides/schengen-visa-insurance-family",
+    "to": "/guides/schengen-visa-insurance-family-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "10cf7d51a193385a487ead674e104abc488425c30c83c6dbb633671707ec546a",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "singapore",
+    "oldSlug": "assurance-voyage-singapour",
+    "newSlug": "assurance-voyage-singapour-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-singapour",
+    "to": "/fr/guides/assurance-voyage-singapour-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "dec0d4dd1a5b34c69ebd0d8e23e46fc19df9015149255291db290ffd56007e6c",
+    "referenceChanges": [
+      {
+        "link": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/singapour/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.hsa.gov.sg/personal-medication",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen-pakistan",
+    "oldSlug": "schengen-visa-insurance-pakistani-citizens",
+    "newSlug": "schengen-visa-insurance-pakistan-guide",
+    "from": "/guides/schengen-visa-insurance-pakistani-citizens",
+    "to": "/guides/schengen-visa-insurance-pakistan-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1b5e2821993442b6e18cda7a0e2ab37b18619fd2e73fc28f10ecc0449010d3cd",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen-russia",
+    "oldSlug": "schengen-visa-insurance-russian-citizens",
+    "newSlug": "schengen-visa-insurance-russian-citizens-guide",
+    "from": "/guides/schengen-visa-insurance-russian-citizens",
+    "to": "/guides/schengen-visa-insurance-russian-citizens-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a0ed95229894830e06ace1d97a5eddd364b7e435bc25be16c9ca388d454157b5",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "en",
+    "translationKey": "schengen-refused",
+    "oldSlug": "schengen-visa-refused-travel-insurance",
+    "newSlug": "schengen-visa-refused-travel-insurance-guide",
+    "from": "/guides/schengen-visa-refused-travel-insurance",
+    "to": "/guides/schengen-visa-refused-travel-insurance-guide",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "854bd36179f6b14554da39dff6feb98522f73a4ade279629c727a69190b3f5a8",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "fr",
+    "translationKey": "card-visa-infinite",
+    "oldSlug": "assurance-voyage-visa-infinite",
+    "newSlug": "assurance-voyage-visa-infinite-guide-pratique",
+    "from": "/fr/guides/assurance-voyage-visa-infinite",
+    "to": "/fr/guides/assurance-voyage-visa-infinite-guide-pratique",
+    "generatedAt": "2026-12-19",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7ac02063eba788ac964c1af38e6d91a1a0f7c103ad276349a58b3c6499852576",
+    "referenceChanges": [
+      {
+        "link": "https://www.visa.fr/services-en-ligne/faq/en-voyage.html",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.visa.fr/payer-avec-visa/ma-carte-visa/visa-premium.html",
+        "source": "existing-frontmatter"
+      }
+    ]
   }
 ]

@@ -55,7 +55,7 @@ Les contrats se divisent généralement en deux catégories de couverture :
 
 **Les motifs justifiés :** Certains contrats plus complets couvrent tout événement imprévisible et indépendant de votre volonté, à condition de pouvoir en fournir la preuve. Ces formules peuvent toutefois appliquer une franchise plus élevée.
 
-Pour une flexibilité totale, consultez notre guide sur l'[annulation sans motif (cancel for any reason)](/fr/guides/guide-assurance-annulation-sans-motif-cfar) ainsi que notre comparatif sur les [motifs garantis ou toutes causes justifiées](/fr/guides/annulation-motifs-garantis-ou-toutes-causes-justifiees).
+Pour une flexibilité totale, consultez notre guide sur l'[annulation sans motif (cancel for any reason)](/fr/guides/guide-assurance-annulation-sans-motif-cfar) ainsi que notre comparatif sur les [motifs garantis ou toutes causes justifiées](/fr/guides/comparatif-garanties-annulation-voyage-guide).
 
 Attention : un motif déjà connu ou prévisible au moment de la souscription n'est jamais couvert. De même, un simple changement d'avis n'est pas un motif valable d'indemnisation.
 

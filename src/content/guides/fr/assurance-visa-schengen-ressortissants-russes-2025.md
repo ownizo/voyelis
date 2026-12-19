@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: schengen-russia
-title: "Assurance visa Schengen pour les ressortissants russes : règles après les changements de 2025"
-seoTitle: "Assurance visa Schengen pour ressortissants russes"
-description: "Les demandeurs russes doivent toujours présenter 30 000 € d’assurance par visa Schengen. Depuis fin 2025, la plupart reçoivent des visas à entrée unique : un visa et un contrat par voyage."
+title: "Assurance visa Schengen pour ressortissants russes : les nouvelles règles de 2025"
+seoTitle: "Visa Schengen 2025 : Assurance pour citoyens russes"
+description: "Les ressortissants russes doivent présenter une assurance de 30 000 € pour chaque visa Schengen. Depuis fin 2025, le passage aux visas à entrée unique impose une attestation par voyage."
 category: visas
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
-readingTime: 5
+updatedDate: 2026-12-19
+readingTime: 3
 order: 84
 ctaLabel: Comparer les assurances visa Schengen
 compare:
@@ -61,17 +61,15 @@ faqs:
     a: Cela dépend de ce qu’acceptent les assureurs de HelloSafe selon le pays de résidence. S’il n’y a pas d’offre pour votre situation, le comparateur l’indique ; nous n’affichons pas d’offres impossibles à souscrire.
 ---
 
-**En bref :** la règle d’assurance n’a pas changé : les demandeurs russes doivent présenter une **assurance médicale de voyage d’au moins 30 000 €**, valable dans **tous les États Schengen** pour **tout le séjour**. C’est le visa qui a changé : depuis **novembre 2025**, l’UE délivre en principe aux ressortissants russes des visas à **entrée unique** — chaque voyage implique une nouvelle demande et une nouvelle attestation.
+Les obligations en matière d'assurance médicale pour les ressortissants russes restent strictes : toute demande de visa Schengen exige la présentation d'une attestation d'assurance couvrant au minimum 30 000 € de frais médicaux et de rapatriement. Cette couverture doit être valable dans l'ensemble des États Schengen pour la durée totale du séjour. Le cadre de délivrance des visas a toutefois évolué : depuis novembre 2025, l'Union européenne privilégie l'octroi de visas à entrée unique pour les ressortissants russes. Chaque projet de voyage nécessite donc une nouvelle demande de visa et, systématiquement, une nouvelle attestation d'assurance dédiée.
 
-## Le contexte des visas
+## Contexte des visas et restrictions
 
-- L’accord UE-Russie visant à faciliter la délivrance des visas est entièrement suspendu depuis septembre 2022 (fin du tarif réduit et des procédures simplifiées).
-- Depuis novembre 2025, une décision de la Commission limite les ressortissants russes aux visas à entrée unique, sauf exceptions limitées, avec un contrôle renforcé.
-- Certains États membres appliquent des restrictions nationales supplémentaires : vérifiez les règles du pays d’entrée.
+L'accord de facilitation des visas entre l'UE et la Russie est suspendu depuis septembre 2022, ce qui a mis fin aux procédures simplifiées et aux tarifs réduits. Depuis novembre 2025, une décision de la Commission européenne impose la délivrance de visas à entrée unique, sauf exceptions limitées, avec des contrôles renforcés. Il est crucial de noter que certains États membres appliquent des restrictions nationales supplémentaires. Vérifiez toujours les exigences spécifiques du pays d'entrée avant d'entamer vos démarches.
 
-Cette page décrit les règles, elle ne les commente pas.
+## Exigences minimales de couverture
 
-## Exigences d’assurance
+Pour que votre dossier soit jugé recevable par les autorités consulaires, votre contrat doit respecter les critères suivants :
 
 | Exigence | Détail |
 | --- | --- |
@@ -80,12 +78,14 @@ Cette page décrit les règles, elle ne les commente pas.
 | Durée | Tout le séjour du voyage concerné |
 | Preuve | Attestation nominative acceptée par le consulat |
 
-## La résidence compte
+Le montant de 30 000 € constitue le seuil minimal requis par le code des visas de l'UE (article 15). Bien que certains voyageurs optent pour des plafonds de 50 000 € pour une protection renforcée, le minimum légal est suffisant pour valider la demande.
 
-Un ressortissant russe vivant dans un autre pays (Serbie, Turquie, Émirats…) dépose en général sa demande là où il réside légalement. Disponibilité et tarifs dépendent du **pays de résidence**.
+## Impact de la résidence sur l'assurance
 
-## À retenir
+Votre pays de résidence légale est déterminant. Si vous résidez hors de Russie (par exemple en Serbie, en Turquie ou aux Émirats), vous déposez votre demande là où vous résidez. La disponibilité des contrats via notre comparateur dépend de ce lieu de résidence, les assureurs adaptant leurs offres en fonction des risques et des réglementations locales. Si aucune offre n'est affichée pour votre profil, cela signifie qu'aucun contrat n'est actuellement disponible à la souscription pour votre situation.
 
-Prévoyez un visa et une attestation par voyage, vérifiez les restrictions nationales et gardez l’attestation sur vous à la frontière.
+## Conseils pour votre dossier
 
-À lire aussi : notre guide principal [assurance voyage visa Schengen](key:schengen) et [30 000 € ou 50 000 € ?](key:schengen-30k-50k).
+Prévoyez une attestation par voyage : Le système de visa à entrée unique impose une nouvelle preuve d'assurance pour chaque séjour. Vérifiez la validité géographique : assurez-vous que votre document mentionne explicitement la couverture dans tous les États Schengen. Conservez votre attestation d'assurance originale lors de votre passage à la frontière, car elle peut être exigée par les autorités de contrôle.
+
+Pour plus d'informations, consultez notre guide principal sur l'[assurance voyage visa Schengen](key:schengen) et notre analyse sur les plafonds de garantie [30 000 € ou 50 000 € ?](key:schengen-30k-50k).

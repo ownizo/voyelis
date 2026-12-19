@@ -55,7 +55,7 @@ Insurance providers generally categorise coverage into two distinct frameworks:
 
 **Any Justified Reason:** These policies offer broader protection, covering any unforeseeable event beyond your control that can be substantiated with documentation. These often come with a higher excess.
 
-If you require flexibility without providing a specific reason, you may consider [cancel for any reason (CFAR)](/guides/cancel-for-any-reason-travel-insurance) products. For a detailed breakdown of how these differ, consult our guide on [named reasons vs any justified reason](/guides/named-reasons-vs-any-justified-reason-cancellation).
+If you require flexibility without providing a specific reason, you may consider [cancel for any reason (CFAR)](/guides/cancel-for-any-reason-travel-insurance-guide) products. For a detailed breakdown of how these differ, consult our guide on [named reasons vs any justified reason](/guides/cancellation-insurance-types-explained).
 
 Important: Insurance never covers events that were foreseeable or already known at the time of purchase, nor does it cover a simple change of mind.
 

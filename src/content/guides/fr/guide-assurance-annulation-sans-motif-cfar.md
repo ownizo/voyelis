@@ -44,7 +44,7 @@ Il existe trois grandes catégories de garanties annulation sur le marché :
 | Toutes causes justifiées | Tout événement imprévisible, indépendant de votre volonté et prouvé | Jusqu’à 100 %, souvent avec une franchise plus élevée |
 | Sans motif (CFAR) | Aucun motif demandé | En général 50 % à 75 % du montant assuré |
 
-Les deux premières catégories sont détaillées dans notre guide [motifs garantis ou toutes causes justifiées](/fr/guides/annulation-motifs-garantis-ou-toutes-causes-justifiees).
+Les deux premières catégories sont détaillées dans notre guide [motifs garantis ou toutes causes justifiées](/fr/guides/comparatif-garanties-annulation-voyage-guide).
 
 ## Les règles d'or pour bénéficier du CFAR
 

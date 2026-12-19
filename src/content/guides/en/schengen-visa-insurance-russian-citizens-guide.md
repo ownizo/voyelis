@@ -1,13 +1,13 @@
 ---
 lang: en
 translationKey: schengen-russia
-title: "Schengen visa insurance for Russian citizens: rules after the 2025 visa changes"
-seoTitle: "Schengen visa insurance for Russian citizens"
-description: "Russian applicants still need €30,000 travel medical insurance for each Schengen visa. Since late 2025 most receive single-entry visas, so each trip means a new visa and policy."
+title: "Schengen Visa Insurance for Russian Citizens: 2025 Rules"
+seoTitle: "Schengen Insurance Guide for Russian Citizens 2025"
+description: "Russian applicants require €30,000 medical insurance for Schengen visas. Since late 2025, single-entry visas are standard, necessitating a new policy for every trip."
 category: visas
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
-readingTime: 5
+updatedDate: 2026-12-19
+readingTime: 2
 order: 84
 ctaLabel: Compare Schengen visa insurance
 compare:
@@ -61,31 +61,27 @@ faqs:
     a: Availability depends on what HelloSafe's insurers accept for each country of residence. If no offer appears for your situation, the comparison will say so; we do not show offers that cannot be bought.
 ---
 
-**Short answer:** the insurance rule has not changed: Russian applicants need **travel medical insurance of at least €30,000**, valid in **all Schengen states**, for the **whole stay**. What changed is the visa: since **November 2025**, the EU generally issues Russian nationals **single-entry** visas only, so each trip means a new application — and a new certificate.
+The fundamental insurance requirement for Russian citizens remains unchanged: you must hold travel medical insurance providing at least €30,000 in coverage. This policy must be valid across all Schengen states for the entire duration of your stay. However, the visa landscape shifted significantly in November 2025, when the EU introduced stricter regulations that generally limit Russian nationals to single-entry visas. Consequently, every journey now necessitates a fresh visa application and a corresponding, valid insurance certificate.
 
-## The visa context
+## The current visa environment
 
-- The EU–Russia visa facilitation agreement has been fully suspended since September 2022, which removed the reduced fee and simplified procedures.
-- Since November 2025, a Commission decision limits Russian nationals to single-entry visas, with limited exceptions, and applications face enhanced verification.
-- Some member states apply national entry restrictions in addition; check the rules of the country you plan to enter.
+The EU–Russia visa facilitation agreement has been suspended since September 2022, removing simplified procedures and reduced fees. Following a European Commission decision in November 2025, Russian applicants typically receive single-entry visas, subject to enhanced verification processes. Additionally, individual member states may enforce specific national entry restrictions. You should always verify the requirements of the consulate where you intend to lodge your application.
 
-This page describes the rules; it does not assess them.
+## Mandatory insurance criteria
 
-## Insurance requirements
+To satisfy Schengen visa regulations, your insurance must meet these specific standards:
 
 | Requirement | Detail |
 | --- | --- |
-| Minimum | €30,000 medical, including repatriation |
-| Territory | All Schengen states, even if you visit one |
-| Duration | The full stay of that single trip |
-| Proof | Named certificate accepted by the consulate |
+| Minimum Cover | €30,000 for medical expenses and repatriation |
+| Territorial Scope | Valid in all Schengen states, regardless of your main destination |
+| Duration | Must cover the full length of your single trip |
+| Documentation | A named certificate explicitly accepted by the consulate |
 
-## Residence matters
+## Residence and application logistics
 
-If you are a Russian national living in another country (Serbia, Turkey, the UAE…), you usually apply where you legally reside, under that consulate's checklist. Insurance availability and prices depend on your **country of residence**.
+Your country of legal residence dictates where you apply for your visa. If you are a Russian national residing in a third country, such as Serbia, Turkey, or the UAE, you must follow the specific document checklist provided by the consulate in your country of residence. Insurance availability and premium calculations are strictly tied to your residency status. If you are aged over 75, please be aware that our current comparison tool may not display available Schengen-compliant policies for your demographic.
 
-## Bottom line
+## Practical steps for travellers
 
-Plan one visa and one certificate per trip, check national entry restrictions, and keep the certificate with you at the border.
-
-Related: our main guide to [Schengen visa travel insurance](key:schengen) and [€30,000 or €50,000 of cover](key:schengen-30k-50k).
+Because the current policy environment favours single-entry visas, you should plan to secure a new insurance certificate for every trip. Ensure your policy is active for the entire duration of your visit and keep a printed copy of your certificate accessible for border control officers. For further details on coverage limits, consult our guide on [Schengen visa travel insurance](key:schengen) and our analysis of [€30,000 or €50,000 of cover](key:schengen-30k-50k).

@@ -2,11 +2,11 @@
 lang: en
 translationKey: senior
 label: Seniors
-title: "Travel insurance for over 65s and over 70s: prices, age limits and cover"
-seoTitle: "Travel Insurance Over 65 & 70: Prices and Age Limits"
-description: "Travel insurance for over 65s and over 70s: real quotes by age (10 Dec 2026), age limits up to 99, pre-existing conditions and repatriation. Compare senior policies."
+title: "Travel Insurance for Seniors: A Guide to Over 65s and 70s"
+seoTitle: "Travel Insurance for Over 65s & 70s: Costs & Age Limits"
+description: "Compare senior travel insurance options. See real quotes for travellers aged 65 to 99, including guidance on pre-existing conditions, repatriation, and age-related policy limits."
 pubDate: 2026-11-29
-updatedDate: 2026-12-10
+updatedDate: 2026-12-19
 order: 2
 ctaLabel: Check which policies accept your age
 compare:
@@ -99,6 +99,8 @@ quoteWidget: true
 
 ## Senior travel insurance: what changes over 65 and over 70
 
+Planning travel as an older adult involves specific insurance considerations. While the fundamental purpose of a policy remains consistent, the criteria for coverage—such as age limits, medical declarations, and trip duration—often shift. We have grouped guidance for over 65s and over 70s together because the necessary checks are identical, even if the available market options and premiums vary.
+
 | Point | What to check |
 | --- | --- |
 | Age limit | Maximum age at departure, sometimes lower for annual or long-trip policies |
@@ -108,11 +110,9 @@ quoteWidget: true
 | Repatriation | At actual cost, including a medical escort if needed |
 | Cancellation | Illness of a spouse, child or grandchild among the covered reasons |
 
-We deliberately combine the "over 65" and "over 70" questions here: the same checks apply, only the price and the number of available offers change.
-
 ## Travel insurance over 65: real prices by age
 
-Prices rise with age, but less than many people expect. The bigger change is how many policies accept you. These are live quotes from our comparison (sold by HelloSafe), collected on **10 December 2026** for a **UK resident**, one traveller, **14 days from 1 to 14 March 2027**, without cancellation cover:
+Premiums do rise with age, but the most significant change is often the narrowing of available policy choices as age limits are reached. The following data reflects live quotes from our comparison (sold by HelloSafe), collected on 10 December 2026 for a UK resident, one traveller, 14 days from 1 to 14 March 2027, without cancellation cover:
 
 | Age at departure | Spain: policies offered | Spain: cheapest | USA: policies offered | USA: cheapest |
 | --- | --- | --- | --- | --- |
@@ -122,17 +122,17 @@ Prices rise with age, but less than many people expect. The bigger change is how
 | 75 | 3 | £52.94 | 1 | £105.89 |
 | 80 | 3 | £52.94 | 1 | £105.89 |
 
-What the table shows:
+Key takeaways from these figures:
 
-- **At 65**, the cheapest basic policy offered at 35 drops out. The cheapest option becomes Mutuaide **Safe Start** (£39.22 for Spain), which also lists pre-existing conditions as covered. We got the same price at 66, 67, 68 and 69.
-- **From 70**, Safe Start is no longer offered. For Spain, the choice is Mutuaide World Travel (£52.94), MGEN Go Explore (£71.57) and Go Explore + (£87.26). For the USA, only World Travel (£105.89) is left.
-- **From 70 to 80, the price did not change** in these quotes. If you are 75 or 80, it is worth comparing: you are not necessarily paying more than a 70-year-old.
+* At 65, the cheapest basic policy available to a 35-year-old is no longer offered. The Mutuaide Safe Start policy becomes the entry-level option at £39.22 for Spain, which lists pre-existing conditions as covered. This price point remained consistent for ages 66, 67, 68 and 69.
+* From 70 onwards, the Safe Start policy is no longer available. For Spain, travellers can choose between Mutuaide World Travel (£52.94), MGEN Go Explore (£71.57) and Go Explore + (£87.26). For the USA, the choice is limited to Mutuaide World Travel at £105.89.
+* Between the ages of 70 and 80, the price for these specific quotes remained static. This demonstrates that once you pass the 70-year threshold, you are not necessarily paying more than a 70-year-old.
 
-Quotes change daily and depend on your answers. Enter your own ages and dates in the form below to see today's prices. Data file: [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
+Quotes fluctuate daily based on your specific profile. Always enter your exact dates and ages into our comparison tool to receive current, accurate pricing. You can review the underlying data at [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
 
 ## Over 70s, over 75s and over 80s travel insurance: which policies accept you
 
-The age limit is the first filter. This is what our comparison showed in December 2026, by country of residence:
+Age limits are the primary filter for eligibility. The table below summarises the availability observed in our comparison as of December 2026, segmented by your country of residence:
 
 | Age at departure | Residents of the EU, EEA or Switzerland | Residents of the UK, US, Australia and elsewhere |
 | --- | --- | --- |
@@ -141,28 +141,30 @@ The age limit is the first filter. This is what our comparison showed in Decembe
 | 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (to 84) |
 | 85 and over | Go Protect (to 99), AIG SafeTrip Tourism (to 98) | No policy currently shown |
 
-Over 80, the choice narrows quickly: read our guide to [travel insurance over 80](key:over-80). If you travel several times a year, see [annual travel insurance over 65](key:annual-over-65).
+If you are over 80, the market options contract significantly. We recommend reviewing our dedicated guide to [travel insurance over 80](key:over-80). For those who travel frequently, our [annual travel insurance over 65](key:annual-over-65) guide provides further context.
 
 ## Over 65s travel insurance with pre-existing conditions
 
-A condition you already have is the most common reason for a refused claim. Read our guide to [travel insurance with pre-existing medical conditions](key:pre-existing): it explains what "declared", "stable" and "excluded" mean and how a condition can be covered. In our comparison, the policies that list pre-existing condition cover (Mutuaide Go Protect and AIG SafeTrip Tourism) are currently offered to residents of the EU, the EEA and Switzerland; UK residents up to age 69 can choose the single-trip policy Mutuaide Safe Start (from £39.22 for 14 days in Spain at 65 on 10 Dec 2026), and up to 79 the annual policy Safe World (Mutuaide). Both list pre-existing cover. For residents of the US and Australia, none of the policies currently shown lists that cover. Carry your prescriptions in their original packaging, with a doctor's letter for injectables or controlled medicines.
+Failing to declare a pre-existing medical condition is the most frequent cause of rejected claims. It is vital to understand the distinction between "declared," "stable," and "excluded" conditions. You can find detailed guidance on this in our [travel insurance with pre-existing medical conditions](key:pre-existing) article, or refer to [MoneyHelper](https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition) for independent advice.
+
+In our current comparison, the Mutuaide Go Protect and AIG SafeTrip Tourism policies offer pre-existing condition coverage for residents of the EU, EEA and Switzerland. UK residents up to age 69 can access the Mutuaide Safe Start single-trip policy, while those up to 79 may consider the annual Safe World policy, both of which list pre-existing condition cover. For residents of the US and Australia, none of the policies currently listed in our comparison includes this coverage. Regardless of your policy, always carry your prescriptions in their original packaging and obtain a doctor's letter if you are travelling with injectables or controlled medications.
 
 ## Holiday insurance for over 65s: single trip or annual?
 
-If you travel several times a year, an annual policy can cost less. On 10 December 2026, the annual Safe World policy (Mutuaide, trips up to 90 days each, pre-existing conditions listed as covered) cost a UK resident **£338.26 at age 65**, against £240.21 at 35. A single 14-day trip to Spain cost £39.22 at 65. So the annual policy pays off from about **nine European trips a year**, or fewer if some trips are long-haul. Safe World accepts travellers up to 79. Details: [annual travel insurance over 65](key:annual-over-65).
+Choosing between single-trip and annual cover depends on your travel frequency. As of 10 December 2026, the annual Safe World policy (Mutuaide, covering trips up to 90 days each) was priced at £338.26 for a 65-year-old. Given that a single 14-day trip to Spain costs £39.22, the annual policy becomes more cost-effective if you take approximately nine European trips a year, or fewer if your travels include long-haul destinations. Safe World is available to travellers up to age 79. Note that the cost for a 35-year-old for the same annual policy was £240.21.
 
 ## Expat and long-stay travel insurance over 70
 
-Travel insurance assumes you will come home. If you spend the winter abroad or live there part of the year, check the maximum trip length of each policy. For several months away, see our [long-stay travel insurance](product:long-stay) page. If you have moved abroad for good, you need expat health insurance, which has its own enrolment age limits.
+Standard travel insurance is designed for those who intend to return home. If you are planning a winter abroad or an extended stay, check the maximum trip duration permitted by your policy. For stays spanning several months, please consult our [long-stay travel insurance](product:long-stay) page. If you have permanently relocated, you should seek expat health insurance, which operates under different enrolment criteria. See also official guidance on [foreign travel insurance](https://www.gov.uk/guidance/foreign-travel-insurance).
 
 ## Repatriation and assistance
 
-Being brought home after a fracture or a heart problem may require a seat for your leg, a stretcher or a medical escort. Check that [evacuation and repatriation](key:evacuation-repatriation) is at actual cost and that the assistance line can speak your language. Choose the medical limit with [how much medical cover you need](key:medical-cover).
+Medical emergencies abroad can be complex. Ensure your policy covers [evacuation and repatriation](key:evacuation-repatriation) at actual cost, which should include provisions for a medical escort or specialised transport if required. Always verify that the insurer's 24/7 assistance line operates in your language. For further advice on selecting the right level of protection, see our guide on [how much medical cover you need](key:medical-cover).
 
 ## Cruises and frequent trips
 
-On a cruise, treatment in the ship's medical centre is billed privately and evacuation at sea is costly: see [cruise travel insurance](key:cruise). If you travel several times a year, check the age limit of [annual multi-trip policies](key:annual) before choosing one. For a stay of several months, see our [long-stay travel insurance](product:long-stay) page.
+Cruises present unique risks, as onboard medical centres are private facilities and emergency evacuations at sea are exceptionally expensive. Review our [cruise travel insurance](key:cruise) guide if you are planning a voyage. If you travel multiple times a year, always confirm the age limit of [annual multi-trip policies](key:annual) before purchase.
 
 ## How to compare
 
-Enter the exact age of each traveller in the form below: the offers shown are those available for that age. If no offer appears with cancellation cover selected, try again without it: some policies, such as Mutuaide World Travel, already include cancellation. Read the IPID and conditions of each policy, especially the medical declaration. Voyelis does not sell insurance: policies are sold by HelloSafe. To compare for a specific trip instead, use the [full travel insurance comparison](page:compare).
+To find the most suitable policy, enter the exact age of every traveller into our comparison tool. If you select cancellation cover and no results appear, try searching without it; some policies, such as Mutuaide World Travel, include cancellation as a standard feature. Always read the Insurance Product Information Document (IPID) and the specific policy conditions, particularly the section on medical declarations. Please note that Voyelis does not sell insurance; all policies are provided by HelloSafe. For trip-specific comparisons, use our [full travel insurance comparison](page:compare).
