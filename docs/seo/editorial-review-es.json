@@ -3427,5 +3427,441 @@
     ],
     "faqReplacements": [],
     "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/reserva-anticipada-verano-2027-seguro-de-viaje",
+    "edits": [
+      {
+        "field": "description",
+        "expected": "Al reservar tus vacaciones de verano de 2027 con antelación, protege tu inversión contratando el seguro el mismo día que pagas la señal. Descubre qué coberturas revisar y cómo evitar riesgos.",
+        "value": "Reserva tus vacaciones de verano de 2027: revisa gastos no reembolsables, plazos y motivos de cancelación antes de pagar la señal."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "no estará cubierta. Contratar el seguro inmediatamente tras la reserva maximiza el número de eventos futuros que quedarán bajo la protección de la póliza.",
+        "value": "puede quedar excluida según el contrato. Comprueba por separado las cláusulas de enfermedades preexistentes y los plazos desde la reserva."
+      },
+      {
+        "expected": "Esta solo se elimina si existen circunstancias inevitables y extraordinarias en el destino que afecten significativamente al viaje. Los motivos personales, como una enfermedad, no se consideran causas de fuerza mayor bajo esta directiva, por lo que el [seguro de cancelación](key:cancellation) es el mecanismo para recuperar esas penalizaciones.",
+        "value": "Entre los supuestos de resolución sin penalización están las circunstancias inevitables y extraordinarias en el destino o sus inmediaciones que afecten significativamente al viaje o al transporte hasta allí; también pueden existir derechos ante cambios sustanciales o cancelación del organizador. El [seguro de cancelación](key:cancellation) puede reembolsar penalizaciones por causas personales cubiertas."
+      },
+      {
+        "expected": "Ofrece mayor flexibilidad al permitir el reembolso parcial incluso si el motivo no está en la lista de causas tasadas.",
+        "value": "Si está disponible para tu residencia y se cumplen las condiciones, puede reembolsar parte del gasto por motivos no incluidos en la lista de causas tasadas."
+      },
+      {
+        "expected": "asegurar ese gasto desde el primer día es la única forma de proteger tu inversión",
+        "value": "revisar las condiciones de devolución y contratar a tiempo una cobertura adecuada puede ayudar a proteger tu inversión"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: El coste total no reembolsable del viaje para todos los viajeros, incluido el resto que pagarás más adelante. Asegurar solo la señal deja el resto sin protección una vez pagado.",
+        "value": "    a: \"Consulta cómo debe declararse el coste no reembolsable total para todos los viajeros, incluidos pagos pendientes; actualiza los importes según las condiciones de la póliza.\""
+      },
+      {
+        "expected": "    a: Sí hace falta. Según las normas europeas, solo puedes cancelar sin penalización si hay circunstancias inevitables y extraordinarias en el destino que afecten de forma significativa al viaje. Por un motivo personal, como una enfermedad, el organizador puede cobrar una penalización, que el seguro de cancelación puede reembolsar.",
+        "value": "    a: \"El seguro no es obligatorio por tratarse de un viaje combinado. La normativa prevé, entre otros supuestos, cancelación sin penalización por circunstancias inevitables y extraordinarias que afecten significativamente al viaje; las causas personales pueden generar penalizaciones. El seguro puede reembolsarlas si se cumplen sus condiciones.\""
+      },
+      {
+        "expected": "    a: A menudo no, o solo en parte. Muchas tarifas de reserva anticipada no son reembolsables o exigen una señal que se pierde si cancelas. Esa parte no reembolsable es justo lo que protege el seguro de cancelación.",
+        "value": "    a: \"Depende de la tarifa. Los gastos no reembolsables pueden quedar cubiertos si se cumple un motivo asegurado y las demás condiciones.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-peru",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "la cobertura sanitaria depende exclusivamente de tu seguro privado",
+        "value": "comprueba los costes de asistencia local y los límites de tu seguro"
+      },
+      {
+        "expected": "Asegúrate de que tu seguro cubra estos importes.",
+        "value": "Comprueba si estos gastos no recuperables y los motivos de cancelación están asegurados."
+      },
+      {
+        "expected": "la garantía de pago directo a hospitales",
+        "value": "las condiciones de pago directo o reembolso a hospitales"
+      },
+      {
+        "expected": "a través de Viator. Asimismo",
+        "value": "a través de Viator; Voyelis puede recibir una comisión por las reservas. Asimismo"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-polonia",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Si eres ciudadano europeo, la Tarjeta Sanitaria Europea (TSE)",
+        "value": "Si tienes una TSE válida, la Tarjeta Sanitaria Europea (TSE)"
+      },
+      {
+        "expected": "la TSE no cubre copagos, la atención en clínicas privadas",
+        "value": "la TSE no exime de copagos locales ni cubre atención privada fuera de la red pública"
+      },
+      {
+        "expected": "entidad que gestiona las reservas y pagos de dichas actividades.",
+        "value": "entidad que gestiona las reservas y pagos de dichas actividades. Voyelis puede recibir una comisión."
+      },
+      {
+        "expected": "la garantía de pago directo a centros hospitalarios",
+        "value": "las condiciones de pago directo o reembolso"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-portugal",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "muchos turistas son derivados a hospitales privados que no aceptan la TSE y requieren pago directo",
+        "value": "la atención de proveedores privados fuera de la red pública no está cubierta por la TSE y puede requerir pago directo"
+      },
+      {
+        "expected": "Si no eres ciudadano de la UE o de un país exento de visado, es obligatorio contratar un seguro",
+        "value": "Si solicitas un visado Schengen de corta estancia, normalmente debes acreditar un seguro"
+      },
+      {
+        "expected": "es vital declarar tus [enfermedades preexistentes](key:pre-existing) al contratar",
+        "value": "responde al cuestionario y pide confirmación de las condiciones de tus [enfermedades preexistentes](key:pre-existing)"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No para turistas de la UE, Suiza, Reino Unido, Estados Unidos, Canadá ni de los países latinoamericanos exentos de visado en estancias cortas. Con visado Schengen se exige un seguro de al menos 30.000 €.",
+        "value": "    a: \"No es requisito general para visitantes exentos de visado de corta estancia. Para solicitar un visado Schengen se exige normalmente seguro médico de viaje de al menos 30.000 €; verifica tu situación.\""
+      },
+      {
+        "expected": "    a: Sí, en los centros de salud y hospitales públicos del SNS. Los hospitales privados no la aceptan, y no cubre repatriación ni cancelación.",
+        "value": "    a: \"Con una TSE válida, puedes acceder a la asistencia médicamente necesaria de la red pública bajo las mismas condiciones locales. No cubre la asistencia privada fuera de esa red, repatriación ni cancelación.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-reino-unido",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Si eres ciudadano europeo, la Tarjeta Sanitaria Europea (TSE) te permite acceder a cuidados del NHS en condiciones de igualdad con los residentes",
+        "value": "Si tienes una TSE válida y cumples los requisitos, puedes acceder a la asistencia del NHS médicamente necesaria durante una estancia temporal en las condiciones locales"
+      },
+      {
+        "expected": "para asegurar que toda tu ruta esté protegida",
+        "value": "para comprobar el ámbito y las fechas de la póliza"
+      },
+      {
+        "expected": "la garantía de pago directo a hospitales",
+        "value": "las condiciones de pago directo o reembolso"
+      },
+      {
+        "expected": "a través de Viator. Asimismo",
+        "value": "a través de Viator; Voyelis puede recibir una comisión. Asimismo"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-republica-dominicana",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "la garantía de pago directo a hospitales",
+        "value": "las condiciones de pago directo o reembolso"
+      },
+      {
+        "expected": "quienes gestionan las reservas y pagos de forma independiente.",
+        "value": "que gestiona las reservas y pagos de forma independiente; Voyelis puede recibir una comisión."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-revolut-espana",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Los usuarios de los planes Premium, Metal y Ultra de Revolut en España cuentan con una póliza de seguro de viaje proporcionada por XCover, sujeta a condiciones específicas de elegibilidad.",
+        "value": "Los planes Premium, Metal y Ultra de Revolut en España incluyen seguro de viaje gestionado por XCover, sujeto a requisitos de elegibilidad y a la póliza aplicable."
+      },
+      {
+        "expected": "verificar cómo contabiliza tu plan la duración de la estancia y si esta supera los límites establecidos",
+        "value": "verificar cómo contabiliza tu plan la duración de la estancia: la ayuda oficial señala cobertura limitada a los primeros 30 o 90 días, según plan, sin ampliación; comprueba el contrato vigente"
+      },
+      {
+        "expected": "que comercializa y gestiona la póliza",
+        "value": "que intermedia en la contratación"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-semana-santa-2027",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Es imprescindible contar con un seguro privado que cubra gastos médicos en el extranjero.",
+        "value": "Compara una póliza que contemple gastos médicos en el extranjero y sus exclusiones."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-singapur",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "es obligatorio completar y enviar la **SG Arrival Card** en línea durante los tres días previos a tu llegada",
+        "value": "quienes deban presentarla han de completar la **SG Arrival Card** dentro de los tres días que incluyen el día de llegada; el tránsito sin control de entrada está exento"
+      },
+      {
+        "expected": "no están cubiertos por ninguna póliza de seguro",
+        "value": "pueden quedar excluidos; respeta las normas de importación y consulta el contrato"
+      },
+      {
+        "expected": "es imprescindible que declares tus [enfermedades preexistentes](key:pre-existing) al contratar tu seguro para evitar exclusiones",
+        "value": "responde al cuestionario sobre [enfermedades preexistentes](key:pre-existing) y confirma las exclusiones"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. A noviembre de 2026 no se pide seguro a la llegada, pero hay que enviar la SG Arrival Card en línea antes de llegar.",
+        "value": "    a: \"A noviembre de 2026 no se exige con carácter general a turistas; comprueba los requisitos de tu entrada. La SG Arrival Card se exige a quienes deben presentarla, no a pasajeros en tránsito sin control de entrada.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-sri-lanka",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Obligatoria para todos; gratuita durante 30 días",
+        "value": "En general se requiere autorización previa; gratuita durante 30 días"
+      },
+      {
+        "expected": "Si planea un viaje multidestino, el coste no aumenta necesariamente por añadir países vecinos.",
+        "value": "Si planeas un viaje multidestino, cotiza el itinerario completo; el precio puede variar."
+      },
+      {
+        "expected": "un límite elevado de gastos médicos y repatriación sin límite para cubrir posibles traslados complejos",
+        "value": "límites adecuados de gastos médicos, evacuación y repatriación, y verificar los requisitos de autorización"
+      },
+      {
+        "expected": "Los safaris realizados como pasajero con operadores autorizados suelen estar cubiertos.",
+        "value": "Comprueba si la póliza contempla los safaris como pasajero de operadores autorizados."
+      },
+      {
+        "expected": "es necesario contratar la [opción de deportes de aventura](product:adventure)",
+        "value": "comprueba si es necesaria la [opción de deportes de aventura](product:adventure)"
+      },
+      {
+        "expected": "El tratamiento del dengue está cubierto por el seguro como cualquier enfermedad repentina.",
+        "value": "El tratamiento urgente del dengue puede estar cubierto si cumple las condiciones y exclusiones del seguro."
+      },
+      {
+        "expected": "solo estarán cubiertas si el evento era imprevisible en el momento de la contratación",
+        "value": "pueden quedar cubiertas si el motivo está asegurado, el evento no era conocido y se cumplen las demás condiciones"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-tailandia",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "los ciudadanos españoles y europeos pueden estar 30 días sin visado por turismo (antes 60 días); las entradas sin visado por tierra se limitan a dos por año natural (Tourism Authority of Thailand)",
+        "value": "los ciudadanos españoles elegibles pueden estar hasta 30 días sin visado por turismo (antes 60); comprueba requisitos de nacionalidad y límites de entradas por tierra (Tourism Authority of Thailand)"
+      },
+      {
+        "expected": "obligatoria para todos los extranjeros, en los 3 días previos a la llegada en tdac.immigration.go.th",
+        "value": "para extranjeros que pasan el control de entrada, salvo excepciones; complétala en el plazo de 3 días indicado en tdac.immigration.go.th"
+      },
+      {
+        "expected": "las aseguradoras tarifican la región como una sola zona, por lo que un recorrido por varios países no incrementa el coste para las mismas fechas.",
+        "value": "en ese perfil y consulta las tarifas coinciden; cotiza el itinerario completo porque el precio puede variar."
+      },
+      {
+        "expected": "| Bucear por debajo de tu certificación | Excluido |",
+        "value": "| Superar límites de profundidad o certificación | Puede quedar excluido |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Desde el 15 de septiembre de 2026, hasta 30 días por turismo, frente a 60 antes (Tourism Authority of Thailand). Las entradas sin visado por tierra se limitan a dos por año natural.\"",
+        "value": "    a: \"Desde el 15 de septiembre de 2026, españoles elegibles pueden permanecer hasta 30 días por turismo. Comprueba requisitos de tu nacionalidad y punto de entrada, incluidas las restricciones de la frontera terrestre.\""
+      },
+      {
+        "expected": "    a: Solo si tienes un permiso válido en Tailandia para ese vehículo (normalmente el permiso internacional con la categoría de moto), llevas casco y no superas la tasa de alcohol. Muchos rechazos vienen de ahí.",
+        "value": "    a: \"Depende de que la póliza incluya la actividad y de sus límites, y de cumplir las normas locales: permiso válido para la moto, casco y demás requisitos; comprueba las exclusiones por alcohol.\""
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "El seguro no es requisito de entrada para turistas en Tailandia, pero los extranjeros se atienden sobre todo en hospitales privados que piden un depósito o garantía de pago. Desde el 15 de septiembre de 2026 la estancia sin visado se limita a 30 días y la tarjeta TDAC gratuita es obligatoria. El 10/12/2026, 14 días costaban desde 33,34 € con 300.000 € de gastos médicos (residencia en España). Riesgos principales: moto, deportes acuáticos y evacuaciones.",
+      "value": "En Tailandia no se exige seguro con carácter general a turistas, pero los hospitales privados pueden pedir depósito o garantía de pago. Desde el 15/09/2026, españoles elegibles disponen de hasta 30 días sin visado; comprueba el TDAC y sus excepciones. En la consulta histórica del 10/12/2026, para 35 años, residencia en España, 1–14/03/2027 sin cancelación, la oferta más barata con al menos 300.000 € de gastos médicos era 33,34 €."
+    }
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-turquia",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "los turistas deben acudir a centros privados donde los costes son íntegros",
+        "value": "los viajeros pueden tener que pagar la atención local, en particular en centros privados"
+      },
+      {
+        "expected": "los seguros de viaje estándar excluyen explícitamente cualquier tratamiento médico programado y sus posibles complicaciones",
+        "value": "los seguros de viaje estándar suelen excluir los tratamientos programados y sus complicaciones"
+      },
+      {
+        "expected": "Gastos médicos cubiertos; revisa la interrupción",
+        "value": "Comprueba gastos médicos e interrupción"
+      },
+      {
+        "expected": "Cubierta como enfermedad común en el seguro estándar",
+        "value": "Puede estar cubierta según condiciones y exclusiones"
+      },
+      {
+        "expected": "es imprescindible declarar tu situación para que sea tenida en cuenta",
+        "value": "responde con precisión al cuestionario y confirma las condiciones"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-viajar-solo",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "la póliza actuará como tu única red de seguridad",
+        "value": "la asistencia puede ser un apoyo importante"
+      },
+      {
+        "expected": "Asegúrate de que tu [cobertura de cancelación](key:cancellation) incluya el reembolso de estos costes",
+        "value": "Comprueba si tu [cobertura de cancelación](key:cancellation) puede reembolsar estos costes no recuperables"
+      },
+      {
+        "expected": "Cubre viaje y hotel; verifica los días mínimos de ingreso",
+        "value": "Comprueba viaje, alojamiento, límites y días mínimos de ingreso"
+      },
+      {
+        "expected": "Protege el suplemento individual y circuitos contratados",
+        "value": "Comprueba suplemento individual y circuito no reembolsables"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Las primas suelen calcularse por persona, así que no hay penalización. Lo que cuesta más es el suplemento individual en circuitos o camarotes, que conviene proteger con cobertura de cancelación.",
+        "value": "    a: \"Las primas dependen de la oferta y del perfil. Comprueba si existe suplemento individual no reembolsable y si la cancelación lo contempla.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-vietnam",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "deberás tramitar la e-visa (90 días, entradas múltiples)",
+        "value": "comprueba si necesitas la e-visa (hasta 90 días, entrada única o múltiple) o puedes utilizar la exención en cada entrada"
+      },
+      {
+        "expected": "Por ello, realizar un circuito regional no incrementa el coste de la prima.",
+        "value": "En esta consulta los precios coincidieron; cotiza todos los destinos porque el precio puede variar."
+      },
+      {
+        "expected": "Los accidentes en moto representan la causa principal de denegación de siniestros.",
+        "value": "Los accidentes en moto pueden dar lugar a exclusiones si no se cumplen las condiciones."
+      },
+      {
+        "expected": "Cualquier enfermedad repentina está cubierta bajo las condiciones generales de hospitalización y repatriación.",
+        "value": "Una enfermedad repentina puede estar cubierta si cumple las condiciones y exclusiones de asistencia médica y repatriación."
+      },
+      {
+        "expected": "es una exclusión estándar en todas las pólizas",
+        "value": "puede dar lugar a exclusiones según el contrato"
+      },
+      {
+        "expected": "la cobertura de cancelación solo aplica a eventos imprevisibles en el momento de la contratación",
+        "value": "la cobertura de cancelación depende de los motivos asegurados, de que el hecho no fuera conocido y de las demás condiciones"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/tarjeta-sanitaria-europea-seguro-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Islandia, Liechtenstein, Noruega y Suiza.",
+        "value": "Islandia, Liechtenstein, Noruega, Suiza y el Reino Unido, según los requisitos de elegibilidad."
+      },
+      {
+        "expected": "No tiene validez fuera del Espacio Económico Europeo y Suiza",
+        "value": "No se aplica en general fuera de la UE, el EEE, Suiza y el Reino Unido"
+      },
+      {
+        "expected": "contacta con ellos antes de acudir a un centro para que te indiquen si debes dirigirte a un hospital público (donde usar la TSE) o a una clínica privada (donde se activará tu seguro).",
+        "value": "busca atención urgente sin demora y contacta con la asistencia tan pronto como sea posible. Para atención no urgente, consulta previamente el procedimiento, los centros disponibles y la autorización."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Fuera de los países del sistema, solo un seguro de viaje paga la atención médica.",
+        "value": "    a: \"No en general fuera de los países donde es válida. Comprueba los convenios sanitarios aplicables; un seguro de viaje puede cubrir gastos según contrato.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/viajar-japon-15-dias",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Establecer 1 o 5 bases estratégicas permite reducir la frecuencia de traslados, facilitando un ritmo pausado que permite disfrutar de la cultura local sin prisas. Es recomendable reservar las visitas según tus intereses personales y dejar siempre 6 jornada flexible para imprevistos o descubrimientos espontáneos.",
+        "value": "Elige dos o tres bases para reducir traslados y disfrutar de las visitas sin prisas. Reserva según tus intereses y deja al menos una jornada flexible para imprevistos."
+      },
+      {
+        "expected": "incluyendo 11 excursión corta",
+        "value": "incluyendo una excursión corta"
+      },
+      {
+        "expected": "- Días 13–14: Osaka o Nara, para explorar la región de Kansai.",
+        "value": "- Días 11–14: Osaka y Nara, o excursiones desde una misma base en Kansai."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/viajar-nueva-york-primera-vez",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Asegúrate de que las entradas que adquieras permitan cambios o cancelaciones en caso de imprevistos.",
+        "value": "Comprueba si las entradas permiten cambios o cancelaciones y qué importes no son reembolsables."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
   }
 ]
