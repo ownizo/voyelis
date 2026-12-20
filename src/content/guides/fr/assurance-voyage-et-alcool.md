@@ -16,13 +16,13 @@ faqs:
   - q: Mon sinistre sera-t-il refusé si j’ai bu un verre ?
     a: Pas forcément. L’exclusion joue en général quand l’alcool est la cause de l’accident ou que vous dépassiez un taux légal ou étiez en état d’ivresse. Un verre au dîner n’annule pas la couverture, mais l’assureur peut enquêter.
   - q: La conduite en état d’ivresse est-elle couverte ?
-    a: Non. Conduire au-delà du taux légal est exclu par quasiment tous les contrats, et la responsabilité civile automobile ne relève pas de l’assurance voyage.
+    a: "Vérifiez les exclusions liées à la conduite, l’alcool et les règles locales. La responsabilité civile automobile relève d’une assurance automobile distincte."
   - q: Les maladies liées à l’alcool sont-elles couvertes ?
-    a: Les conséquences d’un abus d’alcool sont souvent exclues. Une intoxication alimentaire ou un accident sans lien avec l’alcool est couvert normalement.
+    a: "Un sinistre sans rapport avec l’alcool peut être couvert s’il répond aux garanties et aux autres conditions du contrat."
 updatedDate: 2026-12-19
 ---
 
-En bref : la majorité des contrats d’assurance voyage prévoient une exclusion ou une réduction significative de l’indemnisation lorsque l’alcool ou les stupéfiants ont causé ou favorisé un accident. Si vous subissez une chute, un accident de scooter ou une blessure lors d’une altercation alors que vous étiez sous l’emprise de l’alcool, votre assureur est en droit de refuser la prise en charge des frais médicaux ou du rapatriement.
+En bref : la majorité des contrats d’assurance voyage prévoient une exclusion ou une réduction significative de l’indemnisation lorsque l’alcool ou les stupéfiants ont causé ou favorisé un accident. Si vous subissez une chute, un accident de scooter ou une blessure lors d’une altercation alors que vous étiez sous l’emprise de l’alcool, la garantie peut être refusée selon le libellé de l’exclusion, les circonstances et le droit applicable.
 
 ## Comment s’applique l’exclusion
 
@@ -31,9 +31,9 @@ Les clauses contractuelles varient d’un assureur à l’autre. Certaines polic
 | Situation | Couverture habituelle |
 | --- | --- |
 | Chute ou accident en état d’ivresse | Souvent exclu |
-| Conduite au-delà du taux légal | Exclu |
+| Conduite au-delà du taux légal | Vérifier les exclusions et la couverture automobile distincte |
 | Blessure lors d’une bagarre alcoolisée | En général exclu |
-| Maladie sans lien avec l’alcool | Couverte normalement |
+| Maladie sans lien avec l’alcool | Selon les garanties et autres exclusions |
 | Coma éthylique | Souvent exclu |
 
 ## Les situations à risque
@@ -42,10 +42,10 @@ Certaines activités augmentent mécaniquement le risque de refus de garantie. L
 
 ## Ce qui reste couvert
 
-Il est important de noter que l’alcool n’annule pas l’intégralité de votre contrat. Les garanties liées au vol de bagages, à l’annulation pour un motif garanti (hors lien avec l’alcool) ou aux maladies sans rapport avec une consommation excessive restent actives. En cas de blessure, contactez immédiatement le plateau d’assistance de votre assureur. Soyez transparent lors de vos échanges : une fausse déclaration peut entraîner la nullité totale de votre contrat et des poursuites pour fraude, ce qui est bien plus grave qu’un refus d’indemnisation pour un sinistre spécifique.
+Il est important de noter que l’alcool n’annule pas l’intégralité de votre contrat. Les garanties liées au vol de bagages, à l’annulation pour un motif garanti (hors lien avec l’alcool) ou aux maladies sans rapport avec une consommation excessive peuvent rester mobilisables selon les conditions du contrat. En cas de blessure, contactez immédiatement le plateau d’assistance de votre assureur. Soyez transparent lors de vos échanges : une fausse déclaration peut entraîner la nullité totale de votre contrat et des poursuites pour fraude, ce qui est bien plus grave qu’un refus d’indemnisation pour un sinistre spécifique.
 
 Pour plus d’informations sur la prise en charge des soins lors de vos déplacements, consultez les recommandations officielles sur les soins à l’étranger via [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
 
 ## À retenir
 
-Un verre consommé lors d’un dîner n’entraîne pas automatiquement l’annulation de votre couverture. Toutefois, dès lors que l’alcool est identifié comme un facteur contributif à un accident, l’assureur appliquera les clauses d’exclusion prévues. La sobriété reste la meilleure garantie pour assurer la pérennité de votre protection durant votre séjour. Si vous avez des questions sur l'organisation de vos soins, consultez notre guide sur l'[accident et hospitalisation à l'étranger](key:accident-hospital).
+Un verre consommé lors d’un dîner n’entraîne pas automatiquement l’annulation de votre couverture. Toutefois, dès lors que l’alcool est identifié comme un facteur contributif à un accident, les clauses d’exclusion peuvent s’appliquer selon le contrat et les circonstances. Pour votre sécurité, évitez de conduire ou de pratiquer des activités à risque après avoir consommé de l’alcool. Si vous avez des questions sur l'organisation de vos soins, consultez notre guide sur l'[accident et hospitalisation à l'étranger](key:accident-hospital).

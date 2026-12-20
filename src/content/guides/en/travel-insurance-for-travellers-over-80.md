@@ -13,9 +13,9 @@ compare:
   purpose: leisure
 picks:
   title: "Policies in our comparison that accept travellers over 80"
-  intro: "Which policies you can buy depends on your country of residence and on your exact age."
+  intro: "December 2026 quote and catalogue examples; residence, age, trip and policy conditions determine eligibility."
   button: "Check which policies accept your age"
-  disclaimer: "Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe."
+  disclaimer: "Examples based on December 2026 quote and catalogue data; availability and cover depend on the traveller and policy. Read the IPID, full terms, excesses and exclusions. Voyelis is a marketing and comparison site; HelloSafe distributes insurance and insurers provide cover."
   groups:
     - market: eea
       items:
@@ -23,44 +23,44 @@ picks:
           insurer: "Mutuaide"
           badge: "Up to age 99"
           points:
-            - "Accepts travellers up to age 99"
-            - "Pre-existing conditions listed as covered (conditions apply)"
-            - "Cancellation for any justified reason, up to €12,000"
-            - "Medical expenses up to €300,000, repatriation at actual cost"
+            - "Catalogue upper age 99, subject to eligibility"
+            - "Unstable or recently hospitalised pre-existing conditions excluded"
+            - "Cancellation subject to purchased option and covered reasons"
+            - "Spain quote: €300,000 medical cover; repatriation subject to terms"
         - name: "SafeTrip Tourism"
           insurer: "AIG"
           badge: "Up to age 98"
           points:
-            - "Accepts travellers up to age 98"
-            - "Pre-existing conditions listed as covered (conditions apply)"
-            - "Medical expenses up to €500,000, repatriation at actual cost"
-            - "Cancellation up to €12,000 and trip interruption cover"
+            - "Catalogue upper age 98, subject to eligibility"
+            - "Non-consolidated pre-existing conditions excluded; check individual cover"
+            - "Spain quote: €500,000 medical cover; repatriation subject to terms"
+            - "Cancellation and interruption subject to selected cover"
     - market: intl
       items:
         - name: "World Travel"
           insurer: "Mutuaide"
           badge: "Up to age 84"
           points:
-            - "Accepts travellers up to age 84"
-            - "Trip cancellation cover included"
-            - "Repatriation at actual cost and 24/7 assistance"
+            - "Catalogue upper age 84, subject to eligibility"
+            - "Check cancellation cover, reasons and exclusions"
+            - "Repatriation and assistance subject to policy conditions"
             - "Pre-existing conditions are not listed as covered"
-      note: "Residents of the UK, the US, Australia and other non-EU countries aged 85 or over: the comparison currently shows no policy."
+      note: "If no offer matches your residence and age, consider specialist providers; no offer in the comparison is not proof of no cover on the market."
 related: [pre-existing, medical-cover, evacuation-repatriation, annual-over-65]
 sources:
   - title: "MoneyHelper — Travel insurance if you have a medical condition"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition
 faqs:
   - q: "Can you get travel insurance at 85 or 90?"
-    a: "Yes, if you live in the EU, the EEA or Switzerland: in our comparison, Mutuaide Go Protect accepts travellers up to 99 and AIG SafeTrip Tourism up to 98. For residents of other countries, the comparison currently shows no policy beyond age 84."
+    a: "The French-resident simulations aged 85 and 90 on 19 December 2026 showed Go Protect and SafeTrip Tourism for Spain. Confirm eligibility and exclusions for your own circumstances."
   - q: "Is travel insurance over 80 more expensive?"
-    a: "Generally yes: the price rises with age because medical claims are more frequent and hospital stays longer. Compare with each traveller's exact age, because prices and the number of offers change at specific ages."
+    a: "Age and the available plans can affect premiums, but prices do not necessarily rise at every birthday. Compare each traveller’s precise details."
   - q: "Do I need a medical check before buying?"
-    a: "Usually not a medical examination, but you must answer the insurer's medical questions honestly. An undeclared condition can lead to a refused claim."
+    a: "Requirements vary. Answer questions accurately, read medical exclusions even without a questionnaire and seek written confirmation of cover."
 updatedDate: 2026-12-19
 ---
 
-Finding appropriate travel insurance once you reach your 80th birthday is entirely possible, though the range of available providers often narrows. Your options are primarily dictated by your country of residence and your exact age at the time of your departure. For residents of the EU, the EEA, or Switzerland, there are specific policies available that cover travellers up to age 98 or 99. Conversely, residents of the UK, the US, Australia, and other non-EU regions may find that options become increasingly limited after age 84.
+Travel insurance may be available after 80, but eligibility varies with residence, age, trip and health. On 19 December 2026 our hypothetical French-resident examples aged 85 and 90, travelling to Spain from 1–14 April 2027 without cancellation, showed Go Protect (€48.93) and SafeTrip Tourism (€90.40). The catalogue gave age limits of 99 and 98 respectively; it does not establish eligibility across countries or cover for any individual condition.
 
 ## Key Considerations After 80
 
@@ -68,21 +68,21 @@ When you are over 80, the insurance landscape shifts. Use this checklist to ensu
 
 | Point | What to check |
 | --- | --- |
-| Age limit | The age on the day of departure, not when you book |
-| Medical questions | More detailed; some conditions must be stable for months |
-| Medical limit | Hospital stays last longer with age: choose a high limit |
-| Repatriation | At actual cost, with a medical escort if needed |
+| Age limit | The policy’s age criteria and date used to assess age, including renewal |
+| Medical questions | Check questions, stability criteria and exclusions even if no questionnaire is required |
+| Medical limit | Assess costs at the destination, limits, excesses and exclusions |
+| Repatriation | Check limits, medical necessity, assistance authorisation and escort provisions |
 | Trip length | Some policies shorten the maximum trip length with age |
 
-Always ensure you are using your age at the time of travel, as this is the figure insurers use to determine eligibility.
+Enter your accurate date of birth or age as requested, and check which date the policy uses to determine eligibility.
 
 ## Managing Pre-existing Medical Conditions
 
-It is common for travellers over 80 to have at least one health condition to declare. Transparency is vital; you must answer all medical questions honestly. Failing to disclose a condition can lead to a rejected claim. For those in the EU, EEA, or Switzerland, certain policies explicitly list pre-existing conditions as covered, subject to the terms in the IPID. Before you begin, review our detailed guide on [travel insurance with pre-existing medical conditions](key:pre-existing) to understand how to approach the questionnaire.
+Answer the insurer’s questions accurately and review exclusions even if no questionnaire is required. In the French examples, Go Protect excluded unstable or recently hospitalised pre-existing conditions; SafeTrip Tourism excluded non-consolidated conditions. Ask for written confirmation of cover for your own circumstances. Before you begin, review our detailed guide on [travel insurance with pre-existing medical conditions](key:pre-existing) to understand how to approach the questionnaire.
 
 ## Medical Cover and Repatriation
 
-Medical emergencies, such as a fracture or cardiac event, can be complex when you are abroad. You need to ensure your policy includes [evacuation and repatriation](key:evacuation-repatriation) at actual cost, which should include the provision of a medical escort or stretcher flight if deemed necessary by medical professionals. When selecting your policy, carefully consider [how much medical cover you need](key:medical-cover) to ensure you are not left with significant out-of-pocket expenses.
+Medical emergencies, such as a fracture or cardiac event, can be complex when you are abroad. You need to ensure your policy includes [evacuation and repatriation](key:evacuation-repatriation) with terms addressing medical necessity, prior assistance authorisation and arrangements for an escort or stretcher if required. When selecting your policy, carefully consider [how much medical cover you need](key:medical-cover) to ensure you are not left with significant out-of-pocket expenses.
 
 ## Planning Multiple Trips
 

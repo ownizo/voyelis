@@ -13,9 +13,9 @@ compare:
   purpose: leisure
 picks:
   title: Les contrats de notre comparateur qui acceptent les seniors
-  intro: "Les offres disponibles dépendent du pays de résidence et de l’âge de chaque voyageur. Voici les contrats que le comparateur affiche actuellement pour les seniors."
+  intro: "Exemples du catalogue et de devis de décembre 2026, sous réserve d’éligibilité et des conditions médicales et contractuelles."
   button: Voir les offres qui acceptent mon âge
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: eea
       items:
@@ -23,53 +23,53 @@ picks:
           insurer: Mutuaide
           badge: Jusqu’à 99 ans
           points:
-            - Accepte les voyageurs jusqu’à 99 ans
-            - Maladies préexistantes indiquées comme couvertes (sous conditions)
-            - Annulation pour tout motif justifié, jusqu’à 12 000 €
-            - Frais médicaux jusqu’à 300 000 €, rapatriement aux frais réels
+            - "Limite catalogue : 99 ans, selon profil"
+            - "Affections non stabilisées ou récemment hospitalisées exclues"
+            - "Annulation selon option, motifs et conditions"
+            - "Devis Espagne : 300 000 € frais médicaux, franchise 30 € ; rapatriement selon contrat"
         - name: SafeTrip Tourism
           insurer: AIG
           badge: Plafond médical plus élevé
           points:
-            - Accepte les voyageurs jusqu’à 98 ans
-            - Maladies préexistantes indiquées comme couvertes (sous conditions)
-            - Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels
-            - Annulation jusqu’à 12 000 € et interruption de séjour
-      note: "Moins de 75 ans ? Le comparateur affiche aussi Secure Gold d’IMA Assurances (frais médicaux jusqu’à 600 000 €, maladies préexistantes indiquées comme couvertes), accepté jusqu’à 74 ans."
+            - "Limite catalogue : 98 ans, selon profil"
+            - "Affections non consolidées exclues ; couverture individuelle à confirmer"
+            - "Devis Espagne : 500 000 € frais médicaux ; rapatriement selon contrat"
+            - "Annulation et interruption selon garanties souscrites"
+      note: "Secure Gold (IMA Assurances) : limite catalogue 74 ans, garanties et exclusions médicales à confirmer selon le profil."
     - market: intl
       items:
         - name: World Travel
           insurer: Mutuaide
           badge: Annulation incluse
           points:
-            - Accepte les voyageurs jusqu’à 84 ans
-            - Garantie annulation incluse
-            - Rapatriement aux frais réels, assistance 24 h/24
+            - "Limite catalogue : 84 ans, selon profil"
+            - "Vérifier l’annulation, ses motifs et ses conditions"
+            - "Rapatriement et assistance selon les modalités du contrat"
             - Maladies préexistantes non indiquées comme couvertes
         - name: Go Explore +
           insurer: MGEN
           badge: Plafond médical le plus élevé
           points:
-            - Accepte les voyageurs jusqu’à 79 ans
-            - Le plafond de frais médicaux le plus élevé de ces contrats
-            - Pas d’annulation ; maladies préexistantes non indiquées comme couvertes
-      note: "Pour une résidence hors UE/EEE et Suisse, le comparateur n’affiche actuellement aucun contrat voyage unique couvrant les maladies préexistantes ; pour une résidence au Royaume-Uni, le contrat annuel Safe World les couvre (jusqu’à 79 ans). Si aucune offre n’apparaît avec l’annulation, essayez sans : World Travel l’inclut déjà."
+            - "Limite catalogue : 79 ans, selon profil"
+            - "Comparer le plafond médical pour la destination"
+            - "Vérifier l’absence éventuelle d’annulation et les exclusions médicales"
+      note: "Vérifiez les exclusions de Safe World et des contrats voyage unique selon votre résidence. Si aucun résultat ne correspond, consultez un spécialiste ; ne présumez pas que l’annulation est incluse après l’avoir retirée des critères."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cost]
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Existe-t-il un âge maximum pour l’assurance voyage ?
-    a: "Cela dépend de l’assureur et du contrat. Certains contrats voyage unique acceptent des voyageurs très âgés, tandis que les contrats annuels et longs séjours ont souvent des limites plus strictes. Le comparateur n’affiche que les offres disponibles pour les âges saisis."
+    a: "Les critères d’âge et de renouvellement diffèrent selon la durée et le contrat. Saisissez l’âge exact et confirmez les critères d’éligibilité auprès de l’assureur."
   - q: Faut-il un contrat spécial après 70 ans ?
-    a: "Pas forcément. Beaucoup de contrats standard vous acceptent encore, mais le prix augmente avec l’âge et certains limitent la durée ou posent plus de questions médicales. Nous traitons 65 et 70 ans sur une seule page car les vérifications sont les mêmes."
+    a: "Pas forcément. Les conditions d’âge, la durée, le tarif et les exclusions médicales diffèrent selon les contrats ; comparez votre profil précis."
   - q: Dois-je déclarer mes problèmes de santé ?
-    a: "Oui, lorsque l’assureur le demande. Une maladie non déclarée peut entraîner un refus de prise en charge, même pour une urgence sans rapport. Répondez sincèrement et gardez une copie."
+    a: "Répondez sincèrement aux questions posées et vérifiez les exclusions même sans questionnaire. Les conséquences d’une omission dépendent du droit applicable et des circonstances."
   - q: "Peut-on s’assurer pour voyager après 75 ans ?"
-    a: "Cela dépend de l’assureur et du contrat : certains contrats voyage unique acceptent des voyageurs très âgés, tandis que les contrats annuels et longs séjours ont souvent des limites plus strictes. Indiquez l’âge exact de chaque voyageur : le comparateur n’affiche que les offres disponibles pour cet âge."
+    a: "Des offres peuvent être disponibles après 75 ans, selon le profil. Comparez les conditions exactes, notamment l’âge maximal et les exclusions."
   - q: "Peut-on s’assurer pour voyager après 80 ans ?"
-    a: "Oui, mais moins de contrats vous acceptent. Dans notre comparateur, les résidents de l’UE, de l’EEE ou de Suisse peuvent encore choisir Go Protect (jusqu’à 99 ans) ou AIG SafeTrip Tourism (jusqu’à 98 ans). Indiquez l’âge exact de chaque voyageur."
-answer: "Une assurance voyage reste possible après 65 ans, 70 ans et plus, mais les limites d’âge, le questionnaire médical et le prix varient selon l’assureur et le contrat ; les contrats annuels et les longs séjours ont souvent des limites plus strictes. Choisissez des plafonds de frais médicaux élevés et un rapatriement aux frais réels, déclarez vos problèmes de santé comme demandé et comparez uniquement les offres disponibles pour l’âge exact de chaque voyageur, comme le fait le comparateur ci-dessous."
+    a: "Les simulations françaises du 19 décembre 2026 à 85 et 90 ans, pour l’Espagne, affichaient Go Protect et SafeTrip Tourism. Cela ne garantit ni l’éligibilité ni les garanties pour un autre profil."
+answer: "Des offres peuvent exister après 65, 70 ou 80 ans. Comparez l’âge maximal, la durée, les frais médicaux, les exclusions et les conditions du rapatriement pour votre profil. Répondez précisément aux questions médicales éventuelles et demandez confirmation des garanties."
 quoteWidget: true
 ---
 
@@ -77,35 +77,35 @@ quoteWidget: true
 
 | Point | Ce qu’il faut vérifier |
 | --- | --- |
-| Limite d’âge | Âge maximum au départ, souvent plus strict en annuel ou long séjour |
+| Limite d’âge | Âge maximal et date de référence définis dans le contrat ; vérifier aussi les règles de renouvellement |
 | Durée | Certains contrats réduisent la durée maximale avec l’âge |
 | Questions médicales | Maladies à déclarer, état « stabilisé », hospitalisations récentes |
-| Frais médicaux | Plafonds élevés requis ; les hospitalisations durent souvent plus longtemps |
-| Rapatriement | Aux frais réels, avec accompagnement médical si nécessaire |
-| Annulation | Maladie du conjoint, des enfants ou petits-enfants parmi les motifs |
+| Frais médicaux | Comparer les coûts locaux, plafonds, franchises et exclusions |
+| Rapatriement | Vérifier les frais pris en charge, les conditions de décision de l’assistance et l’accompagnement médical |
+| Annulation | Vérifier l’option souscrite, les proches visés, les motifs et les exclusions |
 
 Nous regroupons volontairement les tranches d’âge « plus de 65 ans » et « plus de 70 ans » dans cette analyse : les points de vigilance restent identiques, bien que le tarif et le nombre d’offres disponibles puissent varier selon votre profil.
 
 ## Après 70, 75 et 80 ans : quels contrats vous acceptent
 
-La limite d’âge constitue le premier filtre de sélection. Voici les disponibilités observées dans notre comparateur en décembre 2026, selon votre pays de résidence :
+La limite d’âge constitue le premier filtre de sélection. Voici des pistes tirées du catalogue de décembre 2026. Elles ne constituent pas une confirmation de disponibilité pour chaque résidence ou état de santé :
 
 | Âge au départ | Résidents UE, EEE ou Suisse | Résidents Royaume-Uni, États-Unis, Australie et autres |
 | --- | --- | --- |
-| 70–74 ans | La plupart des contrats, dont IMA Secure Gold (jusqu’à 74 ans) | World Travel, Go Explore, Go Explore + |
+| 70–74 ans | Vérifier notamment IMA Secure Gold (limite catalogue 74 ans) | Vérifier World Travel, Go Explore et Go Explore + selon profil |
 | 75–79 ans | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (jusqu’à 79 ans) ; annuel Safe World pour le Royaume-Uni (jusqu’à 79 ans) |
 | 80–84 ans | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (jusqu’à 84 ans) |
-| 85 ans et plus | Go Protect (jusqu’à 99 ans), AIG SafeTrip Tourism (jusqu’à 98 ans) | Aucun contrat actuellement |
+| 85 ans et plus | Go Protect et SafeTrip Tourism (limites catalogue 99 et 98 ans) | Aucun exemple vérifié dans ces données ; consulter les spécialistes |
 
 Après 80 ans, le choix se restreint considérablement : consultez notre guide sur l’[assurance voyage après 80 ans](key:over-80). Pour une demande de visa Schengen, référez-vous à [l’assurance visa Schengen après 75 ans](key:schengen-over-75).
 
 ## La gestion des maladies antérieures
 
-Une pathologie existante est la cause principale de refus de prise en charge. Consultez notre guide dédié aux [maladies préexistantes](key:pre-existing) pour comprendre les notions de « déclarée », « stabilisée » et « exclue ». Veillez à transporter vos médicaments dans leur emballage d’origine, accompagnés d’une ordonnance, particulièrement pour les traitements injectables ou les stupéfiants.
+Une pathologie préexistante peut faire l’objet d’une exclusion, même sans questionnaire médical. Consultez notre guide dédié aux [maladies préexistantes](key:pre-existing) pour comprendre les notions de « déclarée », « stabilisée » et « exclue ». Préparez vos médicaments avec votre médecin ou pharmacien et vérifiez les règles du pays de destination, notamment pour l’ordonnance et les substances contrôlées.
 
 ## Rapatriement et assistance médicale
 
-Un retour en cas de fracture ou d’incident cardiaque peut nécessiter un siège supplémentaire, une civière ou la présence d’un médecin accompagnateur. Assurez-vous que [le rapatriement et l’évacuation](key:evacuation-repatriation) sont garantis aux frais réels et que le service d’assistance est en mesure de communiquer dans votre langue. Pour le choix du plafond, consultez notre page sur [quel plafond de frais médicaux](key:medical-cover) privilégier.
+Un retour en cas de fracture ou d’incident cardiaque peut nécessiter un siège supplémentaire, une civière ou la présence d’un médecin accompagnateur. Assurez-vous que [le rapatriement et l’évacuation](key:evacuation-repatriation) prévoient les circonstances, frais et modalités d’intervention adaptés à votre situation ; vérifiez aussi la langue du service d’assistance. Pour le choix du plafond, consultez notre page sur [quel plafond de frais médicaux](key:medical-cover) privilégier.
 
 ## Croisières et voyages fréquents
 
@@ -117,7 +117,7 @@ Si vous multipliez les escapades chaque année, les limites d’âge spécifique
 
 ## Comment comparer efficacement
 
-Indiquez l’âge exact de chaque voyageur dans le formulaire ci-dessous : les offres présentées sont celles disponibles pour votre âge précis. Prenez le temps de lire l’IPID et les conditions générales, en portant une attention particulière au questionnaire médical. Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe. Pour comparer les offres selon les spécificités de votre voyage plutôt que par âge, utilisez le [comparateur d’assurance voyage](page:compare).
+Indiquez l’âge exact de chaque voyageur dans le formulaire ci-dessous : les offres présentées correspondent à la simulation ; confirmez les conditions d’éligibilité et les exclusions. Prenez le temps de lire l’IPID et les conditions générales, en portant une attention particulière au questionnaire médical. Voyelis est un outil de comparaison et de marketing ; HelloSafe intervient comme intermédiaire et l’assureur fournit la couverture. Pour comparer les offres selon les spécificités de votre voyage plutôt que par âge, utilisez le [comparateur d’assurance voyage](page:compare).
 
 ## Préparer votre prochain voyage après 50 ans
 

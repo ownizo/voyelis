@@ -14,7 +14,7 @@ picks:
   title: "Les contrats de notre comparateur qui couvrent les maladies préexistantes"
   intro: "Exemples du catalogue et des simulations de décembre 2026. Vérifiez la couverture précise de votre pathologie, sans présumer une acceptation."
   button: "Comparer les contrats"
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: eea
       items:

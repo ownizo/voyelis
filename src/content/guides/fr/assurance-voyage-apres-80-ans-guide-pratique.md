@@ -15,7 +15,7 @@ picks:
   title: "Les contrats de notre comparateur qui acceptent les plus de 80 ans"
   intro: "Les contrats accessibles dépendent de votre pays de résidence et de votre âge exact."
   button: "Voir les offres qui acceptent mon âge"
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: eea
       items:

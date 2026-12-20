@@ -15,7 +15,7 @@ picks:
   title: "Les contrats annuels de notre comparateur et leurs limites d’âge"
   intro: "Exemples issus de devis du 19 décembre 2026 et du catalogue. Éligibilité, garanties et options varient selon le profil et le séjour."
   button: "Comparer les contrats annuels"
-  disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: eea
       items:

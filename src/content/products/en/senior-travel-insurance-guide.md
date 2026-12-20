@@ -15,7 +15,7 @@ picks:
   title: Policies in our comparison that accept older travellers
   intro: "Examples from December 2026 quotes and catalogue data; availability, medical cover and options depend on the exact traveller and trip."
   button: Check which policies accept your age
-  disclaimer: "Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe."
+  disclaimer: "Examples based on December 2026 quote and catalogue data; availability and cover depend on the traveller and policy. Read the IPID, full terms, excesses and exclusions. Voyelis is a marketing and comparison site; HelloSafe distributes insurance and insurers provide cover."
   groups:
     - market: intl
       items:

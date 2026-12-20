@@ -17,7 +17,7 @@ picks:
   title: "Contrats qui couvrent le ski dans notre comparateur"
   intro: "Le filtre sports à risque permet de repérer des offres, mais ne confirme ni la couverture du ski ni celle du hors-piste. Vérifiez la discipline, les limites et exclusions dans la notice."
   button: "Comparer les assurances ski"
-  disclaimer: "Résumé établi à partir des données du comparateur en décembre 2026, pour les résidents de l'UE/EEE et de Suisse. Limites d'âge et garanties peuvent changer : les offres du comparateur et le document d'information (IPID) de chaque contrat font foi. Les franchises (la part d'un sinistre qui reste à votre charge) varient selon le contrat et la garantie : vérifiez-les dans chaque offre avant de souscrire. Voyelis ne vend pas d'assurance ; les contrats sont vendus par HelloSafe."
+  disclaimer: "Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties."
   groups:
     - market: eea
       items:
@@ -28,23 +28,23 @@ picks:
             - "Sports à risque indiqués comme couverts"
             - "Frais médicaux jusqu'à 300 000 €, recherche et secours jusqu'à 10 000 €"
             - "Annulation jusqu’à 12 000 € selon option, motifs admis et conditions"
-            - "Pour les voyageurs jusqu'à 99 ans"
+            - "Limite catalogue : 99 ans, selon profil"
         - name: "SafeTrip Tourism"
           insurer: "AIG"
           badge: "Plafond médical plus élevé"
           points:
-            - "Accepte les voyageurs jusqu'à 98 ans"
+            - "Limite catalogue : 98 ans, selon profil"
             - "Frais médicaux jusqu'à 500 000 €, rapatriement aux frais réels"
             - "Affections préexistantes à vérifier ; les affections non consolidées peuvent être exclues"
-            - "Annulation jusqu'à 12 000 € et interruption de séjour"
+            - "Annulation et interruption selon garanties souscrites, motifs et exclusions"
         - name: "WorldSecure Platinum"
           insurer: "MGEN"
           badge: "Couverture étendue"
           points:
             - "Sports à risque indiqués comme couverts"
-            - "Annulation jusqu'au prix du voyage, max. 9 000 €"
+            - "Plafond catalogue annulation 9 000 €, selon option et conditions"
             - "Frais médicaux jusqu'à 300 000 €"
-            - "Pour les voyageurs jusqu'à 65 ans"
+            - "Limite catalogue : 65 ans, selon profil"
 related: [evacuation-repatriation, cancellation, ehic, annual]
 sources:
   - title: "Légifrance — Article L2331-4 du CGCT (remboursement des frais de secours)"
