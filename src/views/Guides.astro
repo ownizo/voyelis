@@ -4,6 +4,7 @@ import { GROWTH, isGrowthLocale, toolPath } from '../i18n/travel-growth';
 import PageHeader from '../components/PageHeader.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
+import ArticleSalesCta from '../components/ArticleSalesCta.astro';
 import { t } from '../i18n/ui';
 import { LOCALES, pagePath, guidePath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug } from '../lib/content';
@@ -31,13 +32,14 @@ const crumbs = breadcrumbLd([
 ]);
 ---
 
-<Layout locale={locale} title={g.title} description={g.description} alternates={alternates} jsonLd={[crumbs, listLd]}>
+<Layout articleQuoteHref={pagePath('compare', locale)} locale={locale} title={g.title} description={g.description} alternates={alternates} jsonLd={[crumbs, listLd]}>
     <PageHeader eyebrow={g.eyebrow} title={g.h1} accent={g.accent} intro={g.intro}>
         <div class="mt-8 flex flex-wrap gap-2" role="group">
             <button type="button" data-filter="" class="filter rounded-full border border-ink bg-ink px-4 py-2 text-sm font-semibold text-paper">{g.all}</button>
             {used.map((c) => <button type="button" data-filter={c} class="filter rounded-full border border-ink/15 px-4 py-2 text-sm font-semibold">{g.categories[c]} <span class="opacity-60">({count(c)})</span></button>)}
         </div>
     </PageHeader>
+    <div class="container-vy mb-10"><ArticleSalesCta locale={locale} position="listing" /></div>
 
     {isGrowthLocale(locale) && <section class="container-vy mt-8 mb-10">
         <div class="rounded-3xl border border-lagoon/20 bg-mist p-6 sm:p-8">
