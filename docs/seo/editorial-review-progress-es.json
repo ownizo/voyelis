@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "31_individually_reviewed_remaining_guides_pending",
+  "status": "43_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -89,7 +89,9 @@
     },
     {
       "path": "src/content/guides/es/equipaje-perdido-robado-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-reclamacion-equipaje-perdido-robado-seguro",
+      "notes": "ICAO Montreal Convention baggage liability 1,519 SDR per passenger, checked 2024 revision, EU passenger rights, deadlines and proof; insurer conditions qualified."
     },
     {
       "path": "src/content/guides/es/escapadas-europa-3-dias.md",
@@ -117,11 +119,15 @@
     },
     {
       "path": "src/content/guides/es/nuevas-normas-ue-retrasos-vuelo-2027.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/nuevas-normas-ue-retrasos-vuelo-2027-guia",
+      "notes": "Read official Regulation EU 2026/2202 PDF, verified effective date, thresholds, refund, compensation, alternatives, accommodation exemptions, baggage, name correction and disclosure, distinguished future rules."
     },
     {
       "path": "src/content/guides/es/pasaporte-robado-extranjero.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/pasaporte-robado-extranjero-guia-pasos",
+      "notes": "Spanish Exteriores passport FAQ and EU provisional travel document; consular eligibility, loss reporting and insurance requirements qualified."
     },
     {
       "path": "src/content/guides/es/que-cubre-un-seguro-de-viaje.md",
@@ -149,11 +155,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-viaje-personas-mayores.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-cancelacion-viaje-mayores-guia",
+      "notes": "Reviewed cancellation terms, age, prior conditions, insurer vs intermediary and FAQ; official TSE scope."
     },
     {
       "path": "src/content/guides/es/seguro-crucero-mayores-de-75.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-crucero-mayores-75",
+      "notes": "Reviewed cruise evacuation, provider cancellation, age and TSE exclusions; no availability guarantee."
     },
     {
       "path": "src/content/guides/es/seguro-de-cancelacion-de-viaje.md",
@@ -173,7 +183,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-anual-mayores-65.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-anual-mayores-65-limites",
+      "notes": "Reviewed annual senior catalogue examples against prior EN/FR evidence; medical, duration, cancellation scope, FAQ and historical, non-guaranteed age limits."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-anual.md",
@@ -323,7 +335,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-jubilados.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-jubilados-guia-cobertura",
+      "notes": "Reviewed residence vs nationality, short and long stays, TSE applicability in Europe and Latin America; official EU TSE."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-laponia.md",
@@ -343,7 +357,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-de-80.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-mayores-de-80-anos",
+      "notes": "Reviewed 80+ age eligibility and product picks against previous verified EN/FR catalogue and exclusion evidence; qualified FAQ, claims and historical age limits."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-diabetes.md",
@@ -359,7 +375,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-estados-unidos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-mayores-estados-unidos-guia",
+      "notes": "Reviewed US healthcare access, CMS EMTALA and Spanish consular guidance, TSE nonapplicability, direct payment and medical exclusions."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-problemas-cardiacos.md",
@@ -425,7 +443,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-sin-limite-de-edad.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-sin-limite-de-edad-guia-practica",
+      "notes": "Reviewed no-age-limit advertising, eligibility, residence, policy and FAQ; no blanket coverage."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-singapur.md",
@@ -563,11 +583,15 @@
     },
     {
       "path": "src/content/guides/es/vuelo-perdido-conexion-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-vuelo-conexion-perdida",
+      "notes": "EU travel passenger rights and itinerary-specific responsibility checked; clarified same-ticket vs separate booking and transport expense conditions."
     },
     {
       "path": "src/content/guides/es/vuelo-retrasado-cancelado-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/vuelo-retrasado-cancelado-derechos-seguro",
+      "notes": "EU 261/2004 and official 2026/2202 PDF checked; corrected future three-hour wording, contingency exception, hotel limit exceptions and concurrent claims."
     },
     {
       "path": "src/content/products/es/deportes-aventura.md",
@@ -606,5 +630,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 102
+  "remaining": 90
 }
