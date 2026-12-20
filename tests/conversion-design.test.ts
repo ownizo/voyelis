@@ -43,6 +43,7 @@ test('all eight languages retain the insurance and experience paths and localize
     assert.match(read('src/views/Experiences.astro'),/id="experience-booking"/);
     assert.match(read('src/components/Header.astro'),/data-vy-experience-header/);
     assert.match(read('src/components/QuoteForm.astro'),/data-offer/);
+    assert.match(read('src/components/QuoteForm.astro'),/vy:quote-event/);
 });
 test('all homepage photographs are existing local assets', () => {
     for (const name of ['summer-mediterranean-cove','usa-new-york','spain-alhambra','france-mont-saint-michel','italy-colosseum','thailand-phi-phi','japan-chureito-fuji']) {
