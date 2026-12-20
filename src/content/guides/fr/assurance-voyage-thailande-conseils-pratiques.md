@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: thailand
-title: "Assurance voyage Thaïlande : hôpitaux, scooters et évacuations"
-seoTitle: "Assurance voyage Thaïlande : garanties, santé et prix 2027"
-description: "L'assurance n'est pas obligatoire en Thaïlande, mais indispensable face aux frais médicaux privés. Conseils sur les risques, le scooter et le coût réel pour votre séjour."
+title: "Assurance voyage Thaïlande : soins, scooter et évacuation"
+seoTitle: "Assurance voyage Thaïlande : garanties et prix"
+description: "Comparez les assurances pour la Thaïlande : frais médicaux, évacuation, scooter, formalités TDAC et exemples de prix pour les résidents français."
 category: destinations
 pubDate: 2026-11-29
 readingTime: 4
@@ -24,14 +24,14 @@ sources:
     url: https://tdac.immigration.go.th/
 faqs:
   - q: "Combien de temps peut-on rester en Thaïlande sans visa ?"
-    a: "Depuis le 15 septembre 2026, jusqu’à 30 jours pour le tourisme, contre 60 auparavant (Tourism Authority of Thailand). Les entrées sans visa par voie terrestre sont limitées à deux par année civile."
+    a: "Depuis le 15 septembre 2026, le passeport français et d’autres nationalités éligibles permettent généralement 30 jours de tourisme sans visa. Les entrées terrestres sont en principe limitées à deux par an, avec exceptions."
   - q: Faut-il une assurance voyage pour entrer en Thaïlande ?
     a: Pas pour un touriste exempté de visa ou muni d’un visa touristique, au 10 décembre 2026. Une taxe d’entrée incluant une assurance de base est en projet, mais elle n’est pas perçue et ne remplacerait pas une assurance voyage complète. Certains visas longue durée exigent en revanche une assurance santé.
   - q: Suis-je couvert en cas d’accident de scooter ?
-    a: Seulement avec un permis valable en Thaïlande pour ce véhicule (en général permis international avec la catégorie moto), un casque et sans alcool au-delà du seuil légal. Beaucoup de refus de prise en charge viennent de là.
+    a: "Le contrat doit couvrir l’usage du scooter ; vérifiez la catégorie de permis reconnue, casque, restrictions de cylindrée et exclusions liées à l’alcool. Respecter la loi ne garantit pas la couverture."
   - q: La plongée est-elle couverte ?
-    a: La plongée loisir dans la limite de votre niveau est souvent incluse ou proposée en option. Vérifiez la profondeur maximale et l’obligation d’encadrement.
-answer: "L’assurance n’est pas une condition d’entrée pour les touristes en Thaïlande, mais les étrangers sont surtout soignés dans des hôpitaux privés qui demandent un acompte ou une prise en charge. Depuis le 15 septembre 2026, le séjour sans visa est limité à 30 jours et la carte TDAC gratuite est obligatoire. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France). Principaux risques : scooter, sports nautiques, évacuations depuis les îles."
+    a: "Vérifiez l’activité précise, le niveau de qualification, la profondeur maximale, l’encadrement requis et l’éventuelle option nécessaire."
+answer: "L’assurance est recommandée pour la Thaïlande. Depuis le 15 septembre 2026, les passeports éligibles, dont le français, permettent généralement 30 jours sans visa ; vérifiez la carte TDAC avant l’entrée. Le 10 décembre 2026, une simulation pour une personne de 35 ans résidant en France, du 1er au 14 mars 2027, affichait des offres à partir de 33,34 €. Vérifiez les conditions de scooter, sports et évacuation."
 quoteWidget: true
 ---
 
@@ -43,8 +43,8 @@ Si les grandes métropoles comme Bangkok, Phuket ou Chiang Mai disposent d’inf
 
 | Formalité | Détail (au 10 décembre 2026) |
 | --- | --- |
-| Exemption de visa | Depuis le 15 septembre 2026, les ressortissants européens bénéficient de 30 jours sans visa pour le tourisme (contre 60 jours auparavant). Les entrées terrestres sont limitées à deux par année civile (Tourism Authority of Thailand). |
-| TDAC | La carte d’arrivée numérique (TDAC) est obligatoire pour tout étranger. Elle doit être enregistrée sur le portail officiel dans les 3 jours précédant votre arrivée. |
+| Exemption de visa | Depuis le 15 septembre 2026, les passeports éligibles, dont le passeport français, permettent généralement 30 jours sans visa pour le tourisme. Les entrées terrestres sous cette exemption sont en principe limitées à deux par année, avec exceptions selon la nationalité (Tourism Authority of Thailand). |
+| TDAC | La carte gratuite TDAC est généralement obligatoire pour les étrangers qui entrent dans le pays, dans les trois jours avant l’arrivée. Le transit sans passage de l’immigration est exempté ([FAQ officielle](https://tdac.immigration.go.th/manual/en/faq.html)). |
 | Assurance | Aucune assurance n’est exigée pour les touristes à ce jour. Un projet de taxe d’entrée incluant une couverture de base existe mais n’est pas en vigueur. |
 
 Pour les séjours longue durée, notamment pour les retraités, les exigences en matière d’assurance santé sont spécifiques et doivent être vérifiées auprès des autorités consulaires. Si vous prévoyez de poursuivre votre voyage vers le Cambodge, consultez notre guide sur l’[assurance voyage Asie du Sud-Est](key:southeast-asia).
@@ -57,14 +57,14 @@ Le coût d’une assurance dépend de votre profil et de la durée du séjour. V
 | --- | --- | --- | --- | --- |
 | France | 15 | 33,34 € (MGEN WorldSecure Basic) | 33,34 € (MGEN WorldSecure Basic) | 70,06 € |
 
-Ces tarifs sont indicatifs et basés sur une tarification régionale incluant le Vietnam, le Cambodge, les Philippines, le Sri Lanka, le Laos, la Malaisie et l’Indonésie. Les prix varient quotidiennement selon l’âge et les garanties choisies. Pour obtenir une simulation précise, utilisez notre comparateur. Retrouvez les détails techniques dans notre [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json).
+Ces tarifs historiques correspondent uniquement à cette simulation pour la Thaïlande. Un itinéraire avec plusieurs pays peut modifier les offres et le prix. Les prix varient quotidiennement selon l’âge et les garanties choisies. Pour obtenir une simulation précise, utilisez notre comparateur. Retrouvez les détails techniques dans notre [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json).
 
 ## Garanties indispensables pour la Thaïlande
 
-- Frais médicaux : privilégiez un plafond élevé avec une garantie de paiement direct à l’hôpital.
-- Rapatriement et évacuation : indispensables pour les zones reculées (Koh Tao, Koh Lipe, mer d’Andaman), ces frais doivent être couverts aux frais réels.
+- Frais médicaux : comparez les plafonds et les conditions de paiement direct ou de remboursement.
+- Rapatriement et évacuation : vérifiez les modalités d’accord préalable et les plafonds, notamment depuis les îles reculées.
 - Responsabilité civile : essentielle pour couvrir les dommages corporels ou matériels causés à des tiers.
-- Activités sportives : souscrivez une option dédiée pour la plongée, le kitesurf, l’escalade à Krabi ou le trek dans le Nord.
+- Activités sportives : vérifiez l’éligibilité de la plongée, du kitesurf, de l’escalade ou du trek et si une option est nécessaire.
 
 ## Les pièges et exclusions classiques
 
@@ -73,7 +73,7 @@ Ces tarifs sont indicatifs et basés sur une tarification régionale incluant le
 | Accident de scooter sans permis moto | Souvent exclu |
 | Absence de port du casque | Souvent exclu ou indemnisation réduite |
 | Blessure sous l’emprise d’alcool ou de drogue | Généralement exclu — voir [alcool et assurance voyage](key:alcohol) |
-| Plongée hors niveau | Exclu |
+| Plongée hors niveau autorisé | Exclusion possible selon le contrat |
 
 Attention : l’assurance voyage ne couvre pas les dommages causés au véhicule lui-même en cas de location. Pour plus d’informations, lisez notre guide sur l’[accident avec une voiture de location](key:rental-car).
 

@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: plan-nile-cruise-seniors
-title: "Croisière sur le Nil après 60 ans : conseils pour organiser votre voyage sereinement"
-description: "Préparez votre croisière sur le Nil après 60 ans : itinéraire, rythme, budget et assurance voyage pour un séjour serein entre Louxor et Assouan."
+title: "Croisière sur le Nil après 60 ans : préparer le séjour"
+description: "Préparez votre croisière entre Louxor et Assouan : rythme des visites, accès au navire, budget, assistance médicale et conditions d’assurance."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 2
 order: 60
-seoTitle: "Croisière sur le Nil après 60 ans : guide de préparation"
+seoTitle: "Croisière sur le Nil après 60 ans : itinéraire et assurance"
 planning: true
 compare:
   destinations: ["EG"]
@@ -55,4 +55,4 @@ Vous pouvez [explorer les excursions, billets et transferts à Louxor](page:expe
 
 ## Santé, sécurité et assurance
 
-Consultez les [conseils par destination](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) avant de réserver. En matière de couverture, consultez [le guide d’assurance correspondant](key:egypt) et [les contrats pour seniors](product:senior). Exigez des garanties adaptées à vos dates, à votre résidence et à votre âge. L'assistance, l'évacuation et l'annulation sont soumises aux conditions du contrat.
+Consultez les [conseils par destination](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) avant de réserver. Vérifiez aussi les zones déconseillées dans les [conseils de sécurité pour l’Égypte](https://www.diplomatie.gouv.fr/fr/information-par-pays/egypte/conseils-aux-voyageurs-securite), ainsi que les moyens de rejoindre un établissement médical depuis le bateau. En matière de couverture, consultez [le guide d’assurance correspondant](key:egypt) et [les contrats pour seniors](product:senior). Vérifiez l’éligibilité à votre âge, votre résidence, la durée et les escales, ainsi que l’inclusion effective de la croisière. L'assistance, l'évacuation et l'annulation sont soumises aux conditions du contrat.

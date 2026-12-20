@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: plan-january-sun
-title: "Où partir au soleil en janvier : guide de planification"
-description: "Organisez votre voyage au soleil en janvier avec nos conseils sur le choix des destinations, la gestion du budget, l'accessibilité et les garanties d'assurance voyage indispensables."
+title: "Où partir au soleil en janvier ? Destinations et budget"
+description: "Comparez Marrakech, les Canaries et les Caraïbes pour partir en janvier : météo, durée du trajet, budget, accessibilité et assurance voyage."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 2
 order: 60
-seoTitle: "Où partir au soleil en janvier ? Guide et conseils"
+seoTitle: "Soleil en janvier : destinations, budget et assurance"
 planning: true
 compare:
   destinations: ["MA"]
@@ -24,7 +24,7 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-En janvier, les séjours de proximité autour de la Méditerranée et les destinations plus lointaines répondent à des budgets et des conditions saisonnières différents. La réussite de votre séjour repose sur une analyse rigoureuse des contraintes logistiques et climatiques.
+En janvier, les séjours de proximité autour de la Méditerranée et les destinations plus lointaines répondent à des budgets et des conditions saisonnières différents. Comparez les conditions saisonnières de la destination et le temps de trajet avant de choisir ; aucun séjour ne garantit le soleil.
 
 ## Comparer les options de séjour
 
@@ -36,7 +36,7 @@ Prévoyez des activités intérieures en cas de météo défavorable et vérifie
 
 ## Préparer le budget
 
-Un séjour bon marché à l’achat peut être plus cher une fois les visites et transferts ajoutés. Calculez vols avec bagages, logement, chauffage ou climatisation, transferts et excursions. Vérifiez l’annulation avant les premiers acomptes. Notez pour chaque réservation le dépôt, le solde, le montant non récupérable et les conditions de remboursement.
+Un séjour bon marché à l’achat peut être plus cher une fois les visites et transferts ajoutés. Calculez vols avec bagages, logement, chauffage ou climatisation, transferts et excursions. Avant de verser les premiers acomptes, vérifiez les motifs assurés, le délai de souscription et les frais non récupérables. Notez pour chaque réservation le dépôt, le solde, le montant non récupérable et les conditions de remboursement.
 
 ## Visites et excursions
 

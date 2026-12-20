@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: plan-japan-after-65
-title: "Voyage au Japon après 65 ans : conseils pour un itinéraire serein"
-description: "Découvrez nos conseils pour organiser un voyage au Japon après 65 ans. Itinéraire, logistique, budget et assurance : préparez votre séjour en toute sérénité."
+title: "Visiter le Japon après 65 ans : itinéraire et préparation"
+description: "Organisez un voyage au Japon après 65 ans : Tokyo, Kyoto, Osaka, transports accessibles, médicaments, budget et assurance adaptée."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 3
 order: 60
-seoTitle: "Visiter le Japon après 65 ans : conseils et itinéraire"
+seoTitle: "Visiter le Japon après 65 ans : itinéraire et conseils"
 planning: true
 compare:
   destinations: ["JP"]
@@ -43,7 +43,7 @@ La fluidité de votre voyage repose sur une préparation minutieuse :
 - Hébergement : Choisissez des hôtels situés à proximité immédiate des gares pour réduire les distances à pied.
 - Accessibilité : Renseignez-vous sur les conditions d'accès sans marche des établissements et sur la possibilité de réserver des places assises dans les trains.
 - Services : Utilisez les services de bagagerie pour faciliter vos transferts entre les villes.
-- Santé : Préparez les formalités nécessaires pour vos traitements habituels et assurez-vous de disposer de vos ordonnances.
+- Santé : Vérifiez les règles japonaises d’importation de médicaments auprès du [ministère de la Santé](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) ; une ordonnance ne dispense pas de certaines autorisations.
 
 ## Gestion du budget et réservations
 
@@ -55,4 +55,4 @@ Vous pouvez [explorer les excursions, billets et transferts à Tokyo](page:exper
 
 ## Assurance et assistance médicale
 
-La souscription à une assurance voyage adaptée est indispensable pour tout séjour au Japon. Consultez [le guide d’assurance correspondant](key:japan) ainsi que [les contrats pour seniors](product:senior) pour comparer les offres. Exigez des garanties spécifiquement adaptées à votre âge, votre lieu de résidence et la durée de votre séjour. Les prestations d'assistance, d'évacuation sanitaire et d'annulation sont strictement soumises aux conditions générales et particulières de votre contrat. Vérifiez toujours les plafonds de frais médicaux avant de finaliser votre souscription.
+Une assurance voyage adaptée est recommandée, notamment pour les frais médicaux et l’assistance au Japon. Consultez [le guide d’assurance correspondant](key:japan) ainsi que [les contrats pour seniors](product:senior) pour comparer les offres. Exigez des garanties spécifiquement adaptées à votre âge, votre lieu de résidence et la durée de votre séjour. Les prestations d'assistance, d'évacuation sanitaire et d'annulation sont strictement soumises aux conditions générales et particulières de votre contrat. Vérifiez toujours les plafonds de frais médicaux avant de finaliser votre souscription.

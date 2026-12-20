@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: thailand
-title: "Thailand travel insurance: plan for medical care, scooters and remote islands"
-seoTitle: "Thailand Travel Insurance: Medical and Activity Cover"
-description: "Thailand does not require travel insurance for tourists, but private hospitals demand payment guarantees. Learn about scooter cover, island evacuations and entry rules."
+title: "Thailand travel insurance: medical care, scooters and islands"
+seoTitle: "Thailand Travel Insurance: Medical Care and Activities"
+description: "Compare Thailand travel insurance for hospital bills, island evacuation, scooter and sports exclusions. Check TDAC, visa rules and dated quotes."
 category: destinations
 pubDate: 2026-11-29
 readingTime: 4
@@ -24,27 +24,27 @@ sources:
     url: https://tdac.immigration.go.th/
 faqs:
   - q: "How long can I stay in Thailand without a visa?"
-    a: "Since 15 September 2026, UK, US and EU passport holders can stay up to 30 days visa-free for tourism, down from 60 days (Tourism Authority of Thailand). Visa-free entries over land are limited to two per calendar year."
+    a: "From 15 September 2026, eligible passports including the UK, US and many EU countries qualify for up to 30 days visa-free for tourism. Land entries under the exemption are normally limited to two per year, with nationality-specific exceptions."
   - q: Do I need travel insurance to enter Thailand?
     a: Not as a tourist on a visa exemption or tourist visa, as of 10 December 2026. A visitor fee that would bundle basic insurance has been proposed but is not being collected, and it would not replace full travel insurance. Some long-stay visas do require health insurance.
   - q: Am I covered if I crash a scooter in Thailand?
-    a: Only if you hold a licence valid for that vehicle in Thailand (usually an international driving permit with the motorcycle category), wear a helmet and are not over the alcohol limit. Many claims are refused on these points.
+    a: "Check that scooter riding is insured, including licence validity, engine capacity, helmet and alcohol conditions. Compliance with local law alone does not guarantee cover."
   - q: Is diving covered?
-    a: Recreational diving within your certification depth is often covered or available as an option. Check the depth limit and whether you must dive with a certified instructor.
-answer: "Travel insurance is not an entry requirement for tourists in Thailand, but foreigners mostly use private hospitals, which ask for a deposit or payment guarantee. Since 15 September 2026, visa-free stays are limited to 30 days, and the free TDAC arrival card is mandatory. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US. The main claim risks are scooters, water sports and island evacuations."
+    a: "Verify whether the policy includes your type of dive, depth, qualification and required supervision; an additional option may be needed."
+answer: "Travel insurance is recommended for Thailand. Eligible nationalities can visit for up to 30 days visa-free from 15 September 2026; check your status and complete TDAC if entering Thailand. On 10 December 2026 a hypothetical 35-year-old visiting 1–14 March 2027 had displayed premiums from £28.93 (UK) and $48.17 (US). Check scooter, sports and evacuation terms."
 quoteWidget: true
 ---
 
-While Thailand does not officially mandate travel insurance for tourists entering on a visa exemption, the reality of local healthcare makes it a vital investment. Private hospitals in hubs like Bangkok, Phuket and Chiang Mai provide high-standard care but operate on a fee-for-service basis. These facilities will typically demand a deposit or a formal payment guarantee from your insurer before admitting you for anything beyond basic first aid. For those on remote islands, serious medical incidents often necessitate expensive transfers by boat or air ambulance to the mainland. An insurer with a 24/7 assistance line and existing agreements with local hospitals makes the admission process significantly faster.
+While Thailand does not officially mandate travel insurance for tourists entering on a visa exemption, the reality of local healthcare makes it a vital investment. Private hospitals in hubs like Bangkok, Phuket and Chiang Mai provide high-standard care but operate on a fee-for-service basis. Private facilities may request payment or a guarantee; contact medical assistance promptly, but do not delay emergency care. For those on remote islands, serious medical incidents often necessitate expensive transfers by boat or air ambulance to the mainland. A 24/7 assistance line may help arrange eligible hospital treatment and payment guarantees.
 
 ## Entry Requirements and Documentation
 
-As of 10 December 2026, travellers must navigate specific entry protocols. The Thailand Digital Arrival Card (TDAC) is mandatory for all foreign arrivals and must be submitted online at https://tdac.immigration.go.th/ within 3 days of your arrival. While insurance is not a legal entry requirement for short-term tourists, immigration officials may request proof of sufficient funds, typically 10,000 baht per person, and evidence of an onward travel ticket.
+As of 10 December 2026, travellers must navigate specific entry protocols. Foreign nationals entering Thailand generally need the free Thailand Digital Arrival Card (TDAC) at https://tdac.immigration.go.th/ within three days before arrival; transit without clearing immigration is exempt. While insurance is not a legal entry requirement for short-term tourists, immigration officials may request proof of sufficient funds, typically 10,000 baht per person, and evidence of an onward travel ticket.
 
 | Requirement | Detail (as of 10 December 2026) |
 | --- | --- |
-| Visa exemption | Since 15 September 2026, UK, US and EU passport holders can stay 30 days visa-free for tourism (previously 60 days); visa-free land-border entries are normally limited to two per calendar year |
-| TDAC | Mandatory digital arrival card, submitted within 3 days of arrival |
+| Visa exemption | From 15 September 2026, UK, US, French and other eligible passport holders can generally stay 30 days visa-free for tourism; land entries under this exemption normally limited to two per calendar year, with nationality-specific exceptions |
+| TDAC | Free digital arrival card within 3 days before entry; transit without immigration clearance exempt |
 | Funds and onward ticket | Immigration may request proof of 10,000 baht per person and onward travel |
 | Insurance | Not mandatory for tourists, though recommended for private hospital access |
 
@@ -52,7 +52,7 @@ Note that long-stay visas, such as the O-A retirement visa, have distinct health
 
 ## Insurance Costs for Thailand
 
-Insurance providers often group Thailand with other regional destinations, meaning your premium remains consistent if you visit neighbouring countries. The following data reflects quotes for a 35-year-old traveller for a trip from 1 to 14 March 2027, collected on 10 December 2026. Prices are subject to daily fluctuations based on age, coverage levels and individual risk profiles. For detailed pricing, refer to the [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json) reference file.
+Insurance providers often group Thailand with other regional destinations, but a multi-country itinerary can change price and eligibility. The following data reflects quotes for a 35-year-old traveller for a trip from 1 to 14 March 2027, collected on 10 December 2026. Prices are subject to daily fluctuations based on age, coverage levels and individual risk profiles. For detailed pricing, refer to the [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json) reference file.
 
 | Residence | Offers | Cheapest | Cheapest with ≥ €300,000 medical | Median |
 | --- | --- | --- | --- | --- |
@@ -65,13 +65,13 @@ Insurance providers often group Thailand with other regional destinations, meani
 When selecting a policy, prioritise medical expense limits and direct-billing capabilities. An insurer with a 24/7 assistance line is essential for coordinating with local hospitals. Ensure your policy includes:
 
 - Medical expenses with a high limit and direct payment to the facility.
-- Evacuation and repatriation at actual cost, which is crucial if you are visiting remote locations like Koh Tao or the Andaman islands.
+- Evacuation and repatriation terms and limits, including assistance approval and transfers from remote locations.
 - Personal liability coverage to protect against property damage or injury claims.
 - Adventure sports extensions if you plan on diving, kitesurfing, rock climbing in Krabi or trekking in the north.
 
 ## Common Exclusions and Risks
 
-Many travellers face claim denials due to avoidable oversights. If you are renting a vehicle, review our guide on [rental car accidents abroad](key:rental-car), as standard travel insurance does not cover the vehicle itself. Furthermore, if you are planning to consume alcohol, be aware of how this impacts your coverage; see [alcohol and travel insurance](key:alcohol) for details. Diving activities are only covered if you remain within your certified depth limits and adhere to safety regulations.
+Many travellers face claim denials due to avoidable oversights. If you are renting a vehicle, review our guide on [rental car accidents abroad](key:rental-car), as standard travel insurance does not cover the vehicle itself. Furthermore, if you are planning to consume alcohol, be aware of how this impacts your coverage; see [alcohol and travel insurance](key:alcohol) for details. For diving, check the exact activity, certification, depth, supervision and policy conditions.
 
 | Situation | Usual position |
 | --- | --- |
@@ -79,7 +79,7 @@ Many travellers face claim denials due to avoidable oversights. If you are renti
 | No helmet | Often excluded or reduced |
 | Injury under the influence of alcohol or drugs | Usually excluded |
 | Full Moon Party incidents | Assessed like any other, but alcohol exclusions apply |
-| Diving deeper than your certification | Excluded |
+| Diving beyond permitted depth or certification | May be excluded; check policy terms |
 
 ## Practical Steps for Travellers
 

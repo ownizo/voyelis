@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: egypt
-title: "Travel Insurance for Egypt 2027: A Practical Guide"
-seoTitle: "Egypt Travel Insurance 2027: Key Coverage Guide"
-description: "Planning a trip to Egypt in 2027? Learn why EHIC/GHIC cards are invalid, how to manage medical costs, and why repatriation cover is vital for your itinerary."
+title: "Travel insurance for Egypt: medical cover, diving and cruises"
+seoTitle: "Egypt Travel Insurance: Medical Cover and Activities"
+description: "Compare Egypt travel insurance for medical expenses, repatriation, Nile cruises and Red Sea diving. Check entry requirements, exclusions and dated offers."
 category: destinations
 pubDate: 2026-12-08
 readingTime: 3
@@ -14,9 +14,9 @@ compare:
   purpose: leisure
 picks:
   title: "Policies for Egypt in our comparison"
-  intro: "Egypt is outside the EU: choose a policy with high medical limits, repatriation and, if you dive, the adventure sports option."
+  intro: "Example offers for a French resident aged 35 with cancellation selected. Check medical and repatriation limits and whether planned activities are insured."
   button: "Compare policies for Egypt"
-  disclaimer: "Summary based on the comparison data in December 2026, for residents of the EU/EEA and Switzerland. Age limits and cover can change: the offers in the comparison and each policy's IPID prevail. Excesses vary by policy and by guarantee: check them in each offer before you buy. Voyelis does not sell insurance; policies are sold by HelloSafe."
+  disclaimer: "Catalogue example on 20 December 2026, not a guarantee of availability or cover. Check your eligibility, policy terms, IPID, excesses and insured events. Voyelis is a marketing and comparison platform; HelloSafe or an authorised partner handles distribution and the insurer issues the policy."
   groups:
     - market: eea
       items:
@@ -24,18 +24,18 @@ picks:
           insurer: "Mutuaide"
           badge: "Up to age 99"
           points:
-            - "Accepts travellers up to 99"
-            - "Pre-existing conditions listed as covered (with conditions)"
-            - "Cancellation for any justified reason, up to €12,000"
-            - "Medical costs up to €300,000, repatriation at actual cost"
+            - "Catalogue age limit 99; verify eligibility"
+            - "Unstable or recently hospitalised conditions excluded"
+            - "Cancellation ceiling €12,000; insured reasons and excesses apply"
+            - "Displayed medical limit €300,000; eligible repatriation subject to terms"
         - name: "SafeTrip Tourism"
           insurer: "AIG"
           badge: "Higher medical limit"
           points:
-            - "Accepts travellers up to 98"
-            - "Medical costs up to €500,000, repatriation at actual cost"
-            - "Pre-existing conditions listed as covered (with conditions)"
-            - "Cancellation up to €12,000 and trip interruption"
+            - "Catalogue age limit 98; verify eligibility"
+            - "Displayed medical limit €500,000; eligible repatriation subject to terms"
+            - "Do not assume existing illnesses are covered"
+            - "Cancellation ceiling €12,000; interruption subject to insured events"
 related: [evacuation-repatriation, turkey, cancellation, ehic]
 sources:
   - title: "German Federal Foreign Office — Egypt: travel and safety advice (German)"
@@ -48,7 +48,7 @@ faqs:
   - q: Is travel insurance mandatory for Egypt?
     a: "As of December 2026, insurance is not listed as an entry requirement for tourists by the German Foreign Office. It strongly recommends health and repatriation insurance for the whole trip."
   - q: Is diving in the Red Sea covered?
-    a: "Often only with an adventure sports option and down to a maximum depth linked to your diving qualification. Also check that hyperbaric chamber treatment and repatriation after a diving accident are included."
+    a: "Check the diving activity, depth, qualification, equipment and supervision conditions of the policy, including whether an adventure option is needed. Verify hyperbaric treatment and repatriation eligibility."
   - q: What if the hospital asks for payment upfront?
     a: "Call your insurer's emergency assistance line straight away: it can send the hospital a guarantee of payment. Some hospitals do not accept these, according to the German Foreign Office, so keep every receipt for your claim."
 updatedDate: 2026-12-19
@@ -58,16 +58,16 @@ Egypt remains a premier destination for winter sun, yet it sits outside the EU, 
 
 ## Medical Care and Repatriation
 
-Given that medical expenses can be extremely high, you must prioritise a policy featuring an emergency assistance service capable of issuing direct payment guarantees to hospitals. In severe circumstances, you may require an air ambulance for medical [evacuation and repatriation](key:evacuation-repatriation). Always ensure your policy covers repatriation at actual cost rather than a capped limit, as the expense of returning home from remote areas can be substantial.
+Given that medical expenses can be extremely high, you must prioritise a policy featuring an emergency assistance service capable of issuing direct payment guarantees to hospitals. In severe circumstances, you may require an air ambulance for medical [evacuation and repatriation](key:evacuation-repatriation). Compare the repatriation limit and the assistance provider’s approval procedure; evacuation is subject to medical necessity and the contract, even when actual costs are listed.
 
 ## Itinerary-Specific Coverage
 
 Your insurance requirements depend heavily on your planned activities in Egypt:
 
-* Red Sea Diving: Standard policies often exclude high-risk activities. If you plan to dive, you must select an adventure sports option. Verify the maximum depth permitted and ensure that hyperbaric chamber treatment is included.
+* Red Sea Diving: Standard policies often exclude high-risk activities. If you plan to dive, check whether it is covered by the standard policy or an adventure sports option. Verify the maximum depth permitted and ensure that hyperbaric chamber treatment is included.
 * Nile Cruises: These journeys often take you far from major medical centres. Your policy must account for the high cost of transfer and potential repatriation from remote locations.
 * Adventure Activities: Whether you are taking quad bike tours, balloon flights, or boat trips, be aware that the German Federal Foreign Office warns of accidents linked to poor technical maintenance. Check your policy's activity list to confirm these are covered.
-* Health Concerns: Stomach upsets and heat-related illnesses are common. These are typically treated as sudden illnesses, but direct payment through your insurer’s assistance line is the most effective way to manage these incidents.
+* Health Concerns: Stomach upsets and heat-related illnesses are common. Sudden illness may be insured subject to exclusions; contact assistance promptly, but do not delay emergency medical care.
 
 ## Managing Cancellation and Safety
 
@@ -81,9 +81,9 @@ When using our comparison tool, ensure you enter Egypt as your destination and i
 
 ### Comparison of Policies for Egypt
 
-| Policy Name | Insurer | Key Benefit | Medical Limit | Cancellation |
+| Policy Name | Insurer | Quoted premium | Displayed medical limit | Displayed cancellation ceiling |
 | --- | --- | --- | --- | --- |
-| Go Protect | Mutuaide | Up to age 99 | €300,000 | €12,000 |
-| SafeTrip Tourism | AIG | Higher medical limit | €500,000 | €12,000 |
+| Go Protect | Mutuaide | €75.62 | €300,000 | €12,000 |
+| SafeTrip Tourism | AIG | €146.90 | €500,000 | €12,000 |
 
-Summary based on data from December 2026. Always review the specific IPID for your chosen policy. Voyelis is a comparison site; insurance policies are provided by HelloSafe. Age limits and cover can change by 2027.
+Example obtained 20 December 2026 for a French resident aged 35 visiting Egypt 1–14 March 2027 with €2,000 prepaid trip cost and cancellation selected (seven offers). The quoted trip cost, insured reasons, excesses and exclusions determine actual cancellation benefits; no cover is guaranteed. Go Protect excludes unstable and recently hospitalised pre-existing conditions; the SafeTrip Tourism entry does not establish pre-existing condition cover. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or authorised partners where required; the insurer issues the policy.
