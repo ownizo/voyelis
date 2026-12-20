@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "homepage_editorial_review_completed_markdown_generation_pending",
+  "status": "six_commercial_pages_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -521,28 +521,40 @@
     },
     {
       "path": "src/content/products/es/deportes-aventura.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-deportes-aventura",
+      "notes": "Read complete body, SEO, FAQs, sources; clarified activity eligibility, rescue costs, permits, separate vehicle cover and Viator commission. Italy ski rule and French municipal rescue legislation checked."
     },
     {
       "path": "src/content/products/es/estudiantes.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-estudiantes-extranjero",
+      "notes": "Reviewed full page and FAQ; verified EU TSE scope and Australian OSHC visa rule with official sources. Avoided guaranteeing coverage or visa acceptance."
     },
     {
       "path": "src/content/products/es/familias.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-familias-guia-coberturas",
+      "notes": "Reviewed body, metadata and FAQs; corrected unverified claims about family pricing, loss frequency, child hospital accompaniment and sorting of quotes; EU TSE checked."
     },
     {
       "path": "src/content/products/es/larga-estancia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-larga-estancia-guia",
+      "notes": "Reviewed body and FAQ; qualified duration, extension, already-abroad eligibility, health declaration under Spanish insurance law. Preserved transaction configuration."
     },
     {
       "path": "src/content/products/es/mayores.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-mayores-guia-coberturas",
+      "notes": "Reviewed body, title, description, FAQ and product picks against the already reviewed EN/FR catalogue examples; distinguished catalogue age caps from individual eligibility and conditions/exclusions, especially pre-existing conditions; no individual acceptance certified. Spanish insurance law checked."
     },
     {
       "path": "src/content/products/es/nomadas-digitales.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-nomadas-digitales-guia",
+      "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 133
+  "remaining": 127
 }
