@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
-  "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "115_individually_reviewed_remaining_guides_pending",
+  "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es All 133 Spanish pages and /es homepage have received individual editorial review of text, metadata and applicable FAQs, answers and picks, with reference checks and qualifications of material claims; not a certification of all individual insurance contracts. Final integration/build required before publication.",
+  "status": "133_individually_reviewed_final_build_pending",
   "homepages": [
     {
       "locale": "es",
@@ -175,7 +175,9 @@
     },
     {
       "path": "src/content/guides/es/reserva-anticipada-verano-2027-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/reserva-anticipada-verano-2027-seguro-viaje-guia",
+      "notes": "Reviewed timing, non-refundable costs, CFAR availability and EU package travel rights (Directive 2015/2302/Your Europe); qualified obligations/cancellation and known events."
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-motivos-tasados-o-justificados.md",
@@ -521,15 +523,21 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-peru.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-peru-guia-cobertura",
+      "notes": "Reviewed Peru itinerary, TSE limits, medical/altitude/evacuation and cancellation, MAEC/Your Europe; clarified insurer vs intermediary/Viator and conditional coverage."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-polonia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-polonia-guia-coberturas",
+      "notes": "Reviewed Poland, TSE eligibility, local copays/private care, mountain rescue, rental vehicle and cancellation; official EU temporary healthcare."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-portugal.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-portugal-guia-cobertura",
+      "notes": "Reviewed Portugal SNS 24/112, TSE eligibility and Schengen visa scope, rescue/surf/rental car; qualified private care and pre-existing conditions."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-puentes-festivos.md",
@@ -539,15 +547,21 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-reino-unido.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-reino-unido-guia-coberturas",
+      "notes": "Reviewed UK ETA and NHS/TSE temporary care, with MAEC/Your Europe; conditional evacuation, payments and providers/Viator."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-republica-dominicana.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-republica-dominicana-guia",
+      "notes": "Reviewed Dominican Republic, TSE, private hospital payments, tropical storms/known events, activity eligibility, cancellation and Viator commission; MAEC."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-revolut-espana.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-revolut-analisis-cobertura",
+      "notes": "Checked Revolut Spain official XCover plan limits (30/90 days), eligibility and payment conditions; contract-specific and provider distinction."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-schengen.md",
@@ -557,7 +571,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-semana-santa-2027.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-semana-santa-2027-guia",
+      "notes": "Reviewed Easter date (BOE labor holidays), terms by residence/distance, cancellation and TSE; removed absolute insurance necessity."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-sin-limite-de-edad.md",
@@ -567,11 +583,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-singapur.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-singapur-guia-cobertura",
+      "notes": "Reviewed Singapore ICA arrival card/transit exception, HSA personal medication, healthcare payments and medical exclusions; qualified coverage."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-sri-lanka.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-sri-lanka-guia-coberturas",
+      "notes": "Reviewed Sri Lanka Immigration ETA 40 countries and historical 10 Dec quote fixture, MAEC; medical payments, motorcycle, sports and dengue contract qualifiers."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-sudafrica.md",
@@ -587,7 +607,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-tailandia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-tailandia-guia-coberturas",
+      "notes": "Reviewed TAT 30-day exemption eligibility, TDAC exemptions and quote fixture (Dec 10 historical); changed regional-pricing and motorcycle/diving absolutes."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-tarjeta-de-credito.md",
@@ -597,15 +619,21 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-turquia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-turquia-guia-coberturas",
+      "notes": "Reviewed Turkey MAEC, TSE exclusion, medical tourism, balloon/earthquake and disease exclusions; avoided guarantees."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-viajar-solo.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-viajeros-solitarios",
+      "notes": "Reviewed solo travel assistance and family accompaniment, travel register MAEC, cancellation supplement, equipment limits; made reimbursement conditional."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-vietnam.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-vietnam-guia-coberturas",
+      "notes": "Reviewed Vietnam visa rules (44/229; official evisa and GOV UK), historical price profile, evacuation, scooter/permit, diseases/weather; narrowed categorical statements."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-visitar-familia-latinoamerica.md",
@@ -681,7 +709,9 @@
     },
     {
       "path": "src/content/guides/es/tarjeta-sanitaria-europea-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/tarjeta-sanitaria-europea-vs-seguro-de-viaje",
+      "notes": "Reviewed European Commission TSE eligibility, UK coverage, necessary public healthcare and local copays; no private/return coverage, emergency care should not be delayed."
     },
     {
       "path": "src/content/guides/es/vacaciones-caribe-mayores.md",
@@ -691,15 +721,21 @@
     },
     {
       "path": "src/content/guides/es/viajar-japon-15-dias.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/planificar-viaje-japon-15-dias",
+      "notes": "Reviewed 15-day Japan itinerary, all days accounted for and malformed numbers corrected; MAEC guidance, medicines, accessibility, Viator disclosure and contractual checks."
     },
     {
       "path": "src/content/guides/es/viajar-nueva-york-primera-vez.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-planificacion-primer-viaje-nueva-york",
+      "notes": "Reviewed five-day suggested NYC route, MAEC/entry checks, medical limits, conditional bookings, Viator commission and senior eligibility."
     },
     {
       "path": "src/content/guides/es/viajar-tailandia-15-dias.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-planificacion-viaje-tailandia-15-dias",
+      "notes": "Reviewed 15-day Thailand suggested itinerary (Bangkok, Chiang Mai, coast, return), MAEC, scooter and remote assistance, budget, Viator disclosure and insurance conditions. No additional content change necessary."
     },
     {
       "path": "src/content/guides/es/viajes-baratos-jubilados.md",
@@ -774,5 +810,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 18
+  "remaining": 0
 }
