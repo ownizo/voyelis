@@ -2298,5 +2298,172 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-medico-viajar-europa",
+    "edits": [
+      {
+        "field": "description",
+        "expected": "Descubre cómo proteger tu salud en Europa. Entiende el papel de la Tarjeta Sanitaria Europea y por qué un seguro privado es clave para una cobertura completa.",
+        "value": "Conoce el alcance y los límites de la Tarjeta Sanitaria Europea, los copagos y cómo comparar asistencia médica y repatriación para tu viaje."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Para un residente en España, la Tarjeta Sanitaria Europea (TSE) es una herramienta fundamental para acceder a la asistencia médicamente necesaria dentro del sistema público de los países de la UE, el EEE y Suiza, siempre bajo las normas locales de cada país. Sin embargo, es importante recordar que la TSE no es un seguro de viaje completo y no cubre todos los escenarios posibles.",
+        "value": "Si tienes derecho a la Tarjeta Sanitaria Europea (TSE), puedes utilizarla para recibir atención médicamente necesaria durante una estancia temporal en la UE, Islandia, Liechtenstein, Noruega, Suiza o el Reino Unido, según las normas y posibles copagos del sistema público local. No incluye asistencia privada ni repatriación."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/viajes-baratos-jubilados",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Estrategias para viajar barato siendo jubilado con total seguridad",
+        "value": "Cómo viajar barato siendo jubilado sin renunciar a una buena planificación"
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Nunca recortes el presupuesto destinado a la asistencia médica o la repatriación para intentar reducir la prima de tu seguro; estos servicios son esenciales para tu tranquilidad.",
+        "value": "Compara los límites y exclusiones de asistencia médica y repatriación antes de reducir la prima; el precio por sí solo no indica qué gastos quedarán cubiertos."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/vacaciones-caribe-mayores",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Es vital considerar la cobertura de repatriación y atención médica privada, especialmente ante eventos meteorológicos conocidos.",
+        "value": "Comprueba las condiciones de asistencia médica y repatriación, las exclusiones por fenómenos meteorológicos conocidos y las prestaciones de cancelación o interrupción, si están contratadas."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/accidente-coche-alquiler-extranjero",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Por otro lado, el seguro de la empresa de alquiler se encarga de los daños materiales del vehículo, descontando la franquicia, mientras que la responsabilidad civil del vehículo es la que cubre los daños causados a terceros.",
+        "value": "El contrato de alquiler puede incorporar una exención o cobertura de daños (CDW), con franquicia y exclusiones; la responsabilidad civil del automóvil responde frente a terceros dentro de los límites aplicables."
+      },
+      {
+        "expected": "| Daños al coche | Seguro de la empresa (CDW), menos franquicia |",
+        "value": "| Daños al coche | CDW si se incluye y el daño no está excluido; posible franquicia |"
+      },
+      {
+        "expected": "Los accidentes en moto en destinos como [Tailandia](key:thailand) y [Bali](key:bali) representan una de las causas más frecuentes de rechazo de siniestros por incumplimiento de estas condiciones.",
+        "value": "En destinos como [Tailandia](key:thailand) y [Bali](key:bali), comprueba expresamente que la conducción de motos o scooters esté admitida por tu póliza y los requisitos locales."
+      },
+      {
+        "expected": "No haber consumido alcohol ni drogas por encima de los límites legales;",
+        "value": "Cumplir tanto la normativa local como las exclusiones de alcohol o drogas del contrato;"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Normalmente no. Los daños al vehículo los cubre el seguro de la empresa de alquiler (CDW), descontando tu franquicia. Algunas pólizas ofrecen como opción el reembolso de la franquicia.",
+        "value": "    a: \"Normalmente no. Revisa si el contrato de alquiler incluye CDW, qué daños excluye y la franquicia aplicable. Algunas pólizas incluyen reembolso de franquicia sujeto a condiciones.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/accidente-hospitalizacion-extranjero",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "En la Unión Europea y muchos otros países, el 112 es el número universal de ayuda.",
+        "value": "En la Unión Europea puedes llamar al 112; fuera de ella, comprueba los números de emergencia locales."
+      },
+      {
+        "expected": "Esto es fundamental para evitar que tengas que desembolsar grandes sumas de dinero por adelantado.",
+        "value": "Si la asistencia y el hospital la aceptan, puede reducir los anticipos; no está garantizada en todos los centros."
+      },
+      {
+        "expected": "Es obligatorio avisar a la policía local,",
+        "value": "Sigue las obligaciones locales de aviso a la policía,"
+      },
+      {
+        "expected": "| Noches extra | Estancia cubierta si no puedes regresar según lo previsto |",
+        "value": "| Noches extra | Posible prestación si está contratada y el regreso se retrasa por una causa cubierta |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Muchas pólizas pagan el viaje y el alojamiento de una persona si la hospitalización supera cierto número de días, o si eres menor y viajas solo.",
+        "value": "    a: \"Algunas pólizas contemplan el desplazamiento o alojamiento de un acompañante, sujeto a duración del ingreso, límites y autorización; comprueba el contrato.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/ampliar-seguro-de-viaje-extranjero",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "la mayoría de los contratos mantienen la cobertura para ese tratamiento específico hasta que tu estado permita el regreso a tu lugar de residencia.",
+        "value": "algunos contratos prevén la continuidad de determinados gastos o una extensión por causa cubierta, con límites y condiciones particulares."
+      },
+      {
+        "expected": "| Hospitalización al vencer la póliza | El tratamiento en curso suele estar cubierto hasta que sea posible el traslado |",
+        "value": "| Hospitalización al vencer la póliza | Solicita confirmación escrita de la continuidad y sus límites |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Muchas pólizas siguen pagando el tratamiento en curso hasta que puedas volver, incluso después del vencimiento, si la enfermedad o el accidente empezaron durante la cobertura. Revisa la redacción.",
+        "value": "    a: \"Puede existir una extensión por un siniestro cubierto anterior al vencimiento, según el contrato. Solicita confirmación de duración, límites y autorización.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/alternativas-viajes-imserso",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "El programa del IMSERSO cuenta con requisitos específicos y un número limitado de plazas cada temporada.",
+        "value": "El programa del IMSERSO cuenta con requisitos específicos y un número limitado de plazas cada temporada; consulta los requisitos vigentes en la web oficial del Imserso antes de solicitar plaza."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/cuanto-cuesta-un-seguro-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "el coste varía significativamente según el perfil del viajero y el destino.",
+        "value": "el coste varía según el perfil del viajero y el destino."
+      },
+      {
+        "expected": "La oferta mediana se situaba entre 55 y 95 €.",
+        "value": "El ejemplo corresponde a un único viajero del 1 al 14 de marzo de 2027, sin cobertura de cancelación; no son tarifas garantizadas."
+      },
+      {
+        "expected": "Asimismo, es obligatorio declarar cualquier actividad de riesgo o antecedente médico previo; ocultar información puede invalidar tu póliza en caso de siniestro.",
+        "value": "Asimismo, responde con exactitud a las preguntas de la aseguradora y comprueba la admisión de actividades y antecedentes médicos; las consecuencias de una declaración incorrecta dependen del contrato y de la legislación aplicable."
+      },
+      {
+        "expected": "En Voyelis, ordenamos las ofertas priorizando la calidad de la cobertura médica.",
+        "value": "Voyelis permite comparar las ofertas facilitadas a través de HelloSafe; revisa límites, franquicias, exclusiones y condiciones, además del precio."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "Para un viajero de 35 años residente en España, un seguro de viaje de dos semanas con al menos 300.000 € de gastos médicos costaba **desde 33,34 € (Italia, Tailandia)** y **desde 44,30 € (Estados Unidos)** en nuestro comparador el 10 de diciembre de 2026; la oferta mediana estaba entre 55 y 95 €. El precio depende sobre todo del destino, la edad, la duración del viaje y la cobertura de cancelación.",
+      "value": "En una consulta histórica del 10 de diciembre de 2026 para una persona de 35 años residente en España, del 1 al 14 de marzo de 2027 y sin cancelación, las ofertas con al menos 300.000 € de gastos médicos partían de **33,34 € (Italia y Tailandia)** y **44,30 € (Estados Unidos)**. Consulta las condiciones y precios actuales para tu perfil."
+    }
   }
 ]
