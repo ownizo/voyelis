@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "43_individually_reviewed_remaining_guides_pending",
+  "status": "52_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -395,7 +395,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-obligatorio.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/es-obligatorio-seguro-de-viaje-extranjero",
+      "notes": "Verified mandatory destination rules against Kenya eCitizen, Tanzania NIC, Canada IRCC and EU Visa Code; qualified exceptions and tariff, point of entry; other country examples retained with official sources and profile caveats."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-organizado.md",
@@ -435,7 +437,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-schengen.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-visado-schengen-requisitos-certificado",
+      "notes": "EU Visa Code Article 15 verified; individual certificate requirements and exceptions, card insurance, actual dates and historical Schengen picks qualified, no universal acceptance."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-semana-santa-2027.md",
@@ -507,11 +511,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-schengen-30000-o-50000.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-schengen-cobertura-30000-50000",
+      "notes": "EU Visa Code minimum and conditions checked; distinguished minimum from acceptance, pre-existing exclusions, FAQ and same verified historical product examples."
     },
     {
       "path": "src/content/guides/es/seguro-schengen-ciudadanos-estadounidenses.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-ciudadanos-estadounidenses-europa",
+      "notes": "Visa Code and EU ETIAS, Medicare official travel coverage checked; US nationality vs residence and applicable visas, scope, validity and exemptions clarified."
     },
     {
       "path": "src/content/guides/es/seguro-solo-cancelacion-o-completo.md",
@@ -525,7 +533,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-chinos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-chinos-guia",
+      "notes": "EU Visa Code Article 24 standard cascade, article 15 requirements and historical picks; corrected visa acceptance, first stay and independent Viator commissions."
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-indios.md",
@@ -535,15 +545,21 @@
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-pakistanies.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-pakistanies-guia",
+      "notes": "Visa Code and consular requirements checked; corrected full stay, legal residence, historical India-France quote example instead of universal availability and picks."
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-rusos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-rusos-normas-2025",
+      "notes": "Commission November 2025 decision scope (Russian citizens residing/applying in Russia), 17 Dec 2026 updated guidance, Visa Code, qualified one-entry applications, certificate validity, historical picks. Evergreen slug still needs coordinated rename before publication."
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-familia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-visado-schengen-familiar-requisitos",
+      "notes": "EU free movement directive guidance 2023 and Visa Code; exemption, individual names, dates, sponsor contracting, historical picks, avoid blanket acceptance."
     },
     {
       "path": "src/content/guides/es/tarjeta-sanitaria-europea-seguro-de-viaje.md",
@@ -579,7 +595,9 @@
     },
     {
       "path": "src/content/guides/es/visado-schengen-denegado-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/visado-schengen-denegado-seguro-de-viaje-guia",
+      "notes": "Visa Code Art 32, refusal/appeal and historical picks refund constraints; clarified premium versus cancellation and fee nonrefundable on refusal."
     },
     {
       "path": "src/content/guides/es/vuelo-perdido-conexion-seguro-de-viaje.md",
@@ -630,5 +648,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 90
+  "remaining": 81
 }
