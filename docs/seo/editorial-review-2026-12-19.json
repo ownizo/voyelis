@@ -10011,5 +10011,678 @@
     ],
     "faqReplacements": [],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/destinations-europe-seniors-mobilite-reduite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyager en Europe avec une mobilité réduite : guide pratique",
+        "value": "Voyager en Europe après 65 ans avec une mobilité réduite"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Voyage seniors mobilité réduite : destinations et conseils",
+        "value": "Voyages seniors en Europe : accessibilité et assistance"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez vos séjours en Europe avec une mobilité réduite. Conseils sur l'accessibilité, le budget et les garanties d'assurance indispensables pour les seniors.",
+        "value": "Comparez les destinations selon l’accès réel aux transports, hôtels et visites. Préparez l’assistance passager, le matériel de mobilité et l’assurance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Paris est réputée pour ses musées dotés de dispositifs d’accueil performants, Barcelone offre des promenades en bord de mer aménagées, tandis que Rome propose des visites adaptées malgré son architecture historique.",
+        "value": "À Paris, vérifiez l’accessibilité de chaque musée et station ; à Barcelone, repérez les parcours du front de mer et les accès aux plages ; à Rome, renseignez-vous sur les pavés, marches et entrées adaptées des monuments."
+      },
+      {
+        "expected": "Faites préciser par écrit les conditions d’accès avant de valider toute réservation d’excursion.",
+        "value": "Faites préciser par écrit les conditions d’accès avant de réserver une excursion. Dans l’UE, les voyageurs concernés ont droit à une assistance gratuite dans les transports couverts par la réglementation ; indiquez vos besoins à la compagnie aérienne de préférence 48 heures avant le départ. Voir les [droits européens des passagers à mobilité réduite](https://europa.eu/youreurope/citizens/travel/transport-disability/reduced-mobility/index_fr.htm)."
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:pre-existing)",
+        "value": "[le guide des affections préexistantes](key:pre-existing)"
+      },
+      {
+        "expected": "Exigez des garanties parfaitement adaptées à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Vérifiez les conditions d’admission, le matériel de mobilité, les besoins de soins et l’assistance selon vos dates, votre résidence et votre âge."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/voyage-organise-seniors-seuls",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyage organisé pour seniors seuls : guide pratique",
+        "value": "Voyage organisé pour seniors seuls : groupe, chambre et assurance"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Voyage organisé pour seniors seuls : conseils et choix",
+        "value": "Voyage organisé senior solo : groupe et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Vous partez seul en voyage organisé ? Découvrez nos conseils pour choisir votre séjour, gérer votre budget et vérifier vos garanties d'assurance avant le départ.",
+        "value": "Choisissez un circuit ou une croisière en solo selon le rythme, le supplément individuel, l’accessibilité et l’assistance en cas d’hospitalisation."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "le confort d'un encadrement sécurisant.",
+        "value": "la présence d’un accompagnateur et d’autres voyageurs, sans présumer d’une assistance médicale."
+      },
+      {
+        "expected": "une option confortable offrant une stabilité logistique appréciable.",
+        "value": "une option limitant les changements d’hôtel ; vérifiez les marches et les conditions d’accès à chaque escale."
+      },
+      {
+        "expected": "[explorer les excursions, billets et transferts à France]",
+        "value": "[explorer les excursions, billets et transferts en France]"
+      },
+      {
+        "expected": "Ne partez jamais sans une couverture adaptée.",
+        "value": "Vérifiez les droits liés au voyage organisé et les prestations effectivement fournies ; une assurance personnelle n’est pas identique à l'assistance du voyagiste."
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:solo)",
+        "value": "[le guide d’assurance pour voyageurs solo](key:solo)"
+      },
+      {
+        "expected": "Exigez des garanties qui correspondent à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Vérifiez notamment la présence d’un proche en cas d’hospitalisation, l’annulation du supplément individuel, l’assistance et leurs conditions dans les offres proposées via HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-voyageur-solo",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage en solo : les garanties indispensables",
+        "value": "Assurance voyage solo : hospitalisation, présence d’un proche et bagages"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage : guide pour voyageur solo",
+        "value": "Assurance voyage solo : assistance et hospitalisation"
+      },
+      {
+        "field": "description",
+        "expected": "Voyager seul demande une protection adaptée : assistance 24 h/24, présence d'un proche en cas d'hospitalisation et couverture contre le vol.",
+        "value": "Voyager seul : vérifiez la présence d’un proche, les contacts d’urgence, le supplément chambre individuelle, l’annulation et les plafonds bagages."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "HelloSafe, en tant qu'intermédiaire, vous permet de comparer les offres pour trouver une couverture qui anticipe votre autonomie.",
+        "value": "Voyelis présente les offres du courtier HelloSafe pour comparer les garanties selon votre profil."
+      },
+      {
+        "expected": "Votre contrat doit impérativement inclure une assistance disponible 24 h/24, joignable par téléphone, application ou messagerie instantanée.",
+        "value": "Vérifiez les horaires d’assistance, notamment 24 h/24, et les canaux réellement proposés par votre contrat ; conservez aussi les contacts d’urgence locaux."
+      },
+      {
+        "expected": "la garantie « présence d'un proche » est cruciale.",
+        "value": "la garantie « présence d’un proche » peut être utile si elle est incluse et que les critères sont remplis."
+      },
+      {
+        "expected": "pour faciliter votre localisation en cas de crise.",
+        "value": "pour recevoir des alertes relatives à votre séjour. Ce service n’est ni une assurance ni un dispositif de géolocalisation ([conditions officielles](https://fildariane.diplomatie.gouv.fr/fildariane-internet/conditionsGenerales))."
+      },
+      {
+        "expected": "| Assistance | 24 h/24, en français, via application ou messagerie |",
+        "value": "| Assistance | Disponibilité 24 h/24, langue et canaux confirmés |"
+      },
+      {
+        "expected": "La qualité de l'assistance est souvent plus déterminante que les plafonds de remboursement pour un voyageur solo.",
+        "value": "La disponibilité de l’assistance et les plafonds médicaux sont deux critères à comparer ensemble."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Les primes sont en général calculées par personne : pas de pénalité en solo. Ce qui coûte plus, c’est le supplément single sur les circuits ou les cabines, à protéger par une garantie annulation.\"",
+        "value": "    a: \"Le prix dépend du profil, du voyage et du contrat. Un supplément individuel peut augmenter les frais non récupérables à déclarer pour l’annulation ; vérifiez son admissibilité.\""
+      },
+      {
+        "expected": "    a: Seulement au titre de la garantie bagages, souvent avec un plafond par objet bas et une franchise. Les appareils coûteux sont parfois mieux protégés par une assurance multimédia.",
+        "value": "    a: Cela dépend des garanties bagages ou électroniques, des exclusions, plafonds par objet et franchises. Une couverture spécifique peut être utile."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/circuit-maroc-10-jours",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Circuit au Maroc en 10 jours : conseils et préparation",
+        "value": "Circuit au Maroc en 10 jours : Marrakech, Essaouira et rythme de voyage"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Circuit au Maroc en 10 jours : guide pratique et conseils",
+        "value": "Maroc en 10 jours : itinéraire, budget et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Organisez votre circuit de 10 jours au Maroc en optimisant vos trajets et en sécurisant votre voyage avec une assurance adaptée.",
+        "value": "Organisez dix jours au Maroc entre médina et côte, ou villes impériales. Vérifiez trajets, riads, accessibilité, réservations et couverture santé."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "jours 6 et 7 pour une étape de transition en campagne ou sur la côte, et enfin jours 8 à 10 pour profiter du temps libre avant votre départ.",
+        "value": "jours 6 et 7 pour une étape de transition sur la côte, puis jours 8 à 10 près de votre aéroport de retour avec du temps libre. Évitez d’ajouter une longue étape le jour du vol."
+      },
+      {
+        "expected": "renseignez-vous sur l'accessibilité des médinas et la possibilité d'organiser des visites guidées plus courtes ou adaptées.",
+        "value": "demandez si les médinas se visitent sans marches excessives, si le riad dispose de chambres au rez-de-chaussée et où le véhicule peut vous déposer."
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:morocco) ainsi que [les contrats pour seniors](product:senior) pour garantir une protection optimale.",
+        "value": "[le guide d’assurance pour le Maroc](key:morocco) ainsi que [les contrats pour seniors](product:senior) pour examiner les conditions."
+      },
+      {
+        "expected": "Il est crucial d'exiger des garanties qui correspondent précisément à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Comparez les plafonds médicaux, conditions d’évacuation depuis les étapes éloignées, durée, âge et résidence dans les offres proposées via HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/hiver-soleil-retraite-destinations",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Passer l'hiver au soleil : guide pour les retraités",
+        "value": "Passer l’hiver au soleil à la retraite : Algarve, Canaries ou Maroc"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Où passer l'hiver au soleil à la retraite ? Guide pratique",
+        "value": "Hiver au soleil à la retraite : choisir et préparer"
+      },
+      {
+        "field": "description",
+        "expected": "Vous envisagez un séjour prolongé au soleil ? Découvrez nos conseils pour organiser votre hiver au chaud, gérer votre budget et choisir une assurance adaptée à vos besoins.",
+        "value": "Comparez un séjour de plusieurs mois en Algarve, aux Canaries ou à Agadir : logement, droits de santé, transport, budget et assurance longue durée."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Un séjour d'hiver de un à trois mois",
+        "value": "Un séjour d’hiver d’un à trois mois"
+      },
+      {
+        "expected": "une couverture santé adaptée à votre durée de séjour. Attention",
+        "value": "une couverture santé adaptée à votre durée de séjour. La CEAM peut faciliter les soins nécessaires en Algarve ou aux Canaries pour les assurés éligibles, mais pas au Maroc ni pour le rapatriement. Attention"
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:retired-winter-morocco)",
+        "value": "[le guide d’assurance pour passer l’hiver au Maroc](key:retired-winter-morocco)"
+      },
+      {
+        "expected": "Exigez des garanties spécifiquement adaptées à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Vérifiez la durée continue admise, les antécédents et l’âge dans les offres proposées via HelloSafe. En cas de transfert de résidence, renseignez-vous sur l’affiliation locale plutôt que de prolonger une assurance tourisme."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/ou-partir-vacances-retraite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Organiser ses vacances à la retraite : conseils et préparation",
+        "value": "Où partir à la retraite ? Séjours hors saison, circuits et croisières"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Vacances à la retraite : guide d'organisation et assurance",
+        "value": "Vacances à la retraite : destinations, rythme et budget"
+      },
+      {
+        "field": "description",
+        "expected": "Profitez de votre liberté pour voyager hors saison. Découvrez nos conseils pour structurer vos séjours, gérer votre budget et choisir une assurance adaptée à votre profil.",
+        "value": "Choisissez vos vacances de retraité selon les trajets, les soins, l’accessibilité, le climat et le budget. Comparez assurance et durée du séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Cette flexibilité permet de profiter de tarifs plus avantageux et d'une fréquentation touristique réduite.",
+        "value": "Cette flexibilité peut faciliter la comparaison des tarifs et des périodes moins fréquentées, sans garantie de prix."
+      },
+      {
+        "expected": "Le Portugal ou l'Italie offrent des infrastructures accessibles et une grande richesse culturelle.",
+        "value": "Le Portugal ou l’Italie permettent d’envisager des séjours de proximité depuis la France ; vérifiez l’accessibilité du quartier, de l’hôtel et des visites."
+      },
+      {
+        "expected": "[explorer les excursions, billets et transferts à Portugal]",
+        "value": "[explorer les excursions, billets et transferts au Portugal]"
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:retired-abroad)",
+        "value": "[le guide d’assurance des retraités à l’étranger](key:retired-abroad)"
+      },
+      {
+        "expected": "Exigez des protections adaptées à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Vérifiez âge d’admission, durée par séjour, affections préexistantes et franchises dans les offres via HelloSafe. La CEAM, si applicable, ne couvre pas le rapatriement."
+      },
+      {
+        "expected": "consultez les [France Diplomatie — Conseils par destination]",
+        "value": "consultez [France Diplomatie — Conseils par destination]"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/partir-hors-saison-europe",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyager en Europe hors saison : guide pratique",
+        "value": "Voyager en Europe hors saison : rythme, budget et couverture santé"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Voyager en Europe hors saison : conseils et assurance",
+        "value": "Europe hors saison : itinéraires et budget seniors"
+      },
+      {
+        "field": "description",
+        "expected": "Optimisez vos séjours hors saison en Europe avec nos conseils sur la planification, le budget, l'accessibilité et les garanties d'assurance nécessaires.",
+        "value": "Comparez printemps, automne et hiver en Europe. Vérifiez les horaires hors saison, les transports, la CEAM et les garanties d’assistance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "C'est la période idéale pour comparer Lisbonne, Rome ou Athènes, où les températures sont clémentes avant les fortes chaleurs estivales.",
+        "value": "Comparez Lisbonne, Rome ou Athènes en tenant compte des températures et de la météo prévues pour vos dates."
+      },
+      {
+        "expected": "qui bénéficient d'une lumière douce et d'une affluence moindre.",
+        "value": "en vérifiant la météo, les événements locaux et la fréquentation attendue."
+      },
+      {
+        "expected": "afin d'obtenir des garanties robustes en matière d'assistance, de rapatriement et d'annulation.",
+        "value": "pour comparer l’assistance, le rapatriement et l’annulation selon les offres disponibles via HelloSafe ; la CEAM ne couvre pas le rapatriement."
+      },
+      {
+        "expected": "Notez que ces réservations sont gérées par Viator ;",
+        "value": "Ces réservations sont gérées par Viator, qui assure le paiement et le service client ; Voyelis peut percevoir une commission. Avant de réserver,"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/prix-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Prix d’une assurance voyage : les facteurs clés et tarifs réels",
+        "value": "Prix de l’assurance voyage : exemples réels et facteurs de tarif"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Prix assurance voyage : tarifs réels et comparatif 2026",
+        "value": "Prix assurance voyage : exemples chiffrés et critères"
+      },
+      {
+        "field": "description",
+        "expected": "Découvrez les facteurs influençant le coût de votre assurance voyage. Tarifs relevés le 10/12/2026 : dès 33,34 € pour l'Espagne et 44,30 € pour les États-Unis. Comparez pour économiser.",
+        "value": "Relevé HelloSafe du 10/12/2026 : dès 33,34 € pour l’Espagne et 44,30 € pour les États-Unis, profil et conditions précisés. Comparez les garanties."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Pour un voyageur de 35 ans résidant en France, une couverture de deux semaines avec au moins 300 000 € de frais médicaux coûtait à partir de 33,34 € pour l'Espagne ou la Thaïlande, et à partir de 44,30 € pour les États-Unis selon nos relevés du 10/12/2026. L'offre médiane se situait entre 56 et 96 €.",
+        "value": "Relevé du 10/12/2026 via HelloSafe : un voyageur de 35 ans résidant en France, en vacances du 1er au 14 mars 2027 sans option annulation, avait accès à 15 offres pour chacune des destinations suivantes. Les premières offres affichaient 300 000 € de frais médicaux : WorldSecure Basic à 33,34 € pour l’Espagne ou la Thaïlande, Go Protect à 44,30 € pour les États-Unis. Les médianes de toutes les offres, y compris celles dont les plafonds différaient, étaient de 56,16 €, 70,06 € et 96,05 € respectivement. Ces tarifs historiques et résumés ne constituent pas une confirmation contractuelle."
+      },
+      {
+        "expected": "La prime est proportionnelle à la durée de votre séjour.",
+        "value": "La durée influe sur la prime, selon les barèmes et seuils propres à chaque contrat."
+      },
+      {
+        "expected": "Cette option est calculée en fonction du coût total de votre voyage.",
+        "value": "Le coût de cette option dépend notamment du montant des frais non récupérables que vous souhaitez assurer."
+      },
+      {
+        "expected": "Si votre couverture médicale est suffisante, vous pourriez ne souscrire qu'une option d'annulation.",
+        "value": "Examinez séparément frais médicaux, assistance et annulation ; une autre police peut combler les manques si disponible."
+      },
+      {
+        "expected": "Pour plus de 2 voyages par an, le [contrat annuel](key:annual) est souvent plus rentable.",
+        "value": "Pour plus de 2 voyages par an, comparez le [contrat annuel](key:annual) avec le total des contrats ponctuels, à garanties et durées comparables."
+      },
+      {
+        "expected": "Acceptez une franchise sur les bagages plutôt que sur les frais médicaux, qui constituent le pilier de votre protection.",
+        "value": "Comparez les franchises et les montants que vous seriez en mesure de payer en cas de sinistre."
+      },
+      {
+        "expected": "Surtout pour les destinations long-courriers où une hospitalisation peut dépasser 300 000 €.",
+        "value": "À adapter aux coûts possibles des soins dans votre destination."
+      },
+      {
+        "expected": "Il doit impérativement être prévu aux frais réels.",
+        "value": "Vérifiez les plafonds, les critères médicaux et l’organisation par l’assistance."
+      },
+      {
+        "expected": "Déclarez toujours vos antécédents médicaux. Une omission peut entraîner l'annulation totale de votre indemnisation.",
+        "value": "Répondez exactement aux questions de l’assureur et vérifiez les exclusions ; les conséquences d’une omission dépendent du contrat et du droit applicable."
+      },
+      {
+        "expected": "Sur Voyelis, nous vous conseillons de trier les résultats par niveau de garantie avant de considérer le prix final.",
+        "value": "Dans le comparateur disponible sur Voyelis via HelloSafe, examinez les garanties et exclusions avant de retenir un prix."
+      }
+    ],
+    "faqReplacements": [],
+    "answerReplacement": {
+      "expected": "Pour un voyageur de 35 ans résidant en France, une assurance voyage de deux semaines avec au moins 300 000 € de frais médicaux coûtait **à partir de 33,34 € (Espagne, Thaïlande)** et **à partir de 44,30 € (États-Unis)** dans notre comparateur le 10 décembre 2026 ; l’offre médiane se situait entre 56 et 96 €. Le prix dépend surtout de la destination, de l’âge, de la durée du séjour et de l’option annulation.",
+      "value": "Relevé HelloSafe du 10 décembre 2026 : résident français de 35 ans, vacances du 1er au 14 mars 2027, sans annulation. Offres depuis 33,34 € (Espagne, Thaïlande) ou 44,30 € (États-Unis), avec 300 000 € de frais médicaux affichés. Médianes des 15 offres par destination : 56,16 €, 70,06 € et 96,05 € ; les garanties différaient. Tarifs historiques, non garantis pour votre voyage."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/how-much-does-travel-insurance-cost",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "How Much Does Travel Insurance Cost? Understanding the Factors",
+        "value": "How much does travel insurance cost? Real UK quotes and price factors"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance Costs: How Premiums Are Calculated",
+        "value": "Travel insurance cost: UK quote examples and factors"
+      },
+      {
+        "field": "description",
+        "expected": "Compare travel insurance by destination, age, trip length and cover. Understand the price factors and how to avoid paying for duplicate cover.",
+        "value": "See historical UK quote examples from December 2026 and compare price factors: destination, age, trip duration, cancellation, limits and excess."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "As a historical example, the original 10 December 2026 comparison showed two weeks in Spain from £28.92 and the USA from £41.17 with at least €300,000 in medical cover. Prices are not a promise for your own trip.",
+        "value": "Historical HelloSafe quotes collected on 10 December 2026 for a UK resident aged 35, holiday from 1 to 14 March 2027, without cancellation cover: six offers per destination. WorldSecure Basic displayed £28.92 for Spain or Thailand, and £41.17 for the USA, with €300,000 medical cover shown. The medians of all six offers (with different limits) were £48.10, £50.55 and £82.34 respectively. Prices and displayed terms are not a guarantee of current or individual cover."
+      },
+      {
+        "expected": "Your premium increases alongside the length of your trip.",
+        "value": "Trip length affects pricing according to the policy’s rate bands and limits."
+      },
+      {
+        "expected": "The cost of cancellation cover is directly linked to the total trip cost you choose to insure.",
+        "value": "The cost of cancellation cover is influenced by the non-refundable trip cost insured and other underwriting and pricing factors."
+      },
+      {
+        "expected": "Opting for higher medical limits, full repatriation at actual cost, or lower excess levels will increase your premium.",
+        "value": "Higher medical limits, different repatriation terms and lower excesses may influence your premium; compare the actual offers."
+      },
+      {
+        "expected": "Prices for identical levels of cover can vary significantly between insurers.",
+        "value": "Prices for apparently similar limits can vary; check wording and exclusions before treating offers as equivalent."
+      },
+      {
+        "expected": "Ensure your policy covers repatriation at actual cost.",
+        "value": "Check the limits, medical criteria and assistance authorisation for repatriation."
+      },
+      {
+        "expected": "Always declare all pre-existing medical conditions and planned activities. Failing to do so can lead to a rejected claim, rendering your insurance effectively useless.",
+        "value": "Answer the insurer’s medical and activity questions accurately and verify whether your circumstances are covered. Consequences of errors depend on the wording and applicable law."
+      }
+    ],
+    "faqReplacements": [],
+    "answerReplacement": {
+      "expected": "For a UK resident aged 35, two weeks of single-trip cover with at least €300,000 of medical expenses started at **£28.92 for Spain or Thailand** and **£41.17 for the USA** in our comparison on 10 December 2026; the median offer was £48 to £82. The price rises mainly with the destination, your age, the length of the trip and cancellation cover.",
+      "value": "Historical HelloSafe quotes from 10 December 2026 for a UK resident aged 35, holiday 1–14 March 2027 without cancellation: £28.92 for Spain or Thailand and £41.17 for the USA, displaying €300,000 medical cover. Median prices across all six offers per destination, with varying benefits, were £48.10, £50.55 and £82.34. Current quotes may differ."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-irish-residents-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Irish Residents: 2027 Planning Guide",
+        "value": "Travel insurance for Irish residents 2027: school breaks and trips abroad"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Ireland Travel Insurance 2027: Destinations & Planning",
+        "value": "Irish travel insurance 2027: school breaks and trips"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a 2027 trip? From Spain to the Rugby World Cup in Australia, ensure your travel insurance covers your specific itinerary and school holiday dates.",
+        "value": "Plan 2027 trips from Ireland around school breaks, public holidays and the Rugby World Cup. Check EHIC, family cover, cancellation and trip length."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Irish residents undertook 15.1 million overnight trips abroad in 2025, marking an 11% increase on the 2024 figures.",
+        "value": "The [CSO’s 2025 travel survey](https://www.cso.ie/en/releasesandpublications/ep/p-hts/householdtravelsurveyquarter4andyear2025/) reports 15.1 million outbound overnight trips by Irish residents, up 11% on 2024."
+      },
+      {
+        "expected": "Spain, including the Balearics and the Canary Islands, remains the primary choice for Irish travellers; the Canaries also led in early 2026 in the original cited figures. Portugal, the UK, and the USA follow closely in popularity, while long-haul destinations like the Caribbean and Thailand attract significant interest.",
+        "value": "Consider destinations such as mainland Spain, the Balearics, Canaries, Portugal, the UK and longer journeys to the USA, Caribbean or Thailand. The right cover depends on the itinerary rather than popularity."
+      },
+      {
+        "expected": "### February mid-term — 15 to 19 February 2027",
+        "value": "### February mid-term — 15 to 19 February 2027 for post-primary schools"
+      },
+      {
+        "expected": "Sun in the Canaries or a ski week. Ski trips need winter sports and mountain rescue cover.",
+        "value": "Primary schools have 18 and 19 February off and can extend the break using discretionary days. Check the [official school calendar](https://assets.gov.ie/static/documents/2602a673/2026.01.30_FINAL_Circular_SSY_2026.29_30_Jan_2026_English.pdf). For a ski week, check winter sports and mountain rescue cover."
+      },
+      {
+        "expected": "Summer bookings open in January",
+        "value": "Some early-booking offers may be available before or during January"
+      },
+      {
+        "expected": "Always purchase your insurance on the day you book your trip to ensure you are covered for unforeseen cancellations.",
+        "value": "Check cancellation options when you book; cover depends on the effective date, covered reasons and exclusions."
+      },
+      {
+        "expected": "ensure they are included under a [family](product:family) travel insurance plan to keep all members protected under one policy.",
+        "value": "check who is eligible under a [family](product:family) travel insurance plan, including age and residence requirements."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: If you take three or more trips a year, including weekends, an annual multi-trip policy is usually simpler. Check the cancellation limit and maximum length per trip.",
+        "value": "    a: Compare annual cover with separate policies if you take several trips, including weekends. Check cancellation limits, residency and the maximum duration of each trip."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-residents-france-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage 2027 : destinations, calendrier et conseils",
+        "value": "Assurance voyage 2027 pour les résidents français : vacances et ponts"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage 2027 : destinations et calendrier scolaire",
+        "value": "Assurance voyage 2027 : calendrier vacances et ponts"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez vos voyages 2027 en Espagne, Italie, Portugal ou Maroc. Calendrier scolaire, ponts et conseils pour choisir votre assurance voyage selon votre destination.",
+        "value": "Anticipez les vacances scolaires françaises 2027, ponts et grands événements. Vérifiez CEAM, assurance annulation, carte bancaire et long-courrier."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "aucune convention ne se substitue à une assurance dédiée.",
+        "value": "vérifiez les éventuels droits conventionnels et les conditions de remboursement auprès de votre caisse ; une assurance dédiée peut couvrir certains risques non pris en charge, dont le rapatriement."
+      },
+      {
+        "expected": "Si un club français s’y qualifie, vols et hôtels vers Madrid seront pris d’assaut : assurez le voyage dès l’achat du billet.",
+        "value": "Les tarifs et disponibilités peuvent évoluer si un club français se qualifie ; vérifiez l’annulation du transport et de l’hébergement dès la réservation, sans présumer que l’indisponibilité ou l’annulation du match est couverte."
+      },
+      {
+        "expected": "Les offres de réservation anticipée ouvrent en janvier",
+        "value": "Les offres de réservation anticipée peuvent être proposées avant ou pendant janvier"
+      },
+      {
+        "expected": "**À noter :** les dates de vacances de l’année scolaire 2027-2028 (Toussaint 2027, Noël 2027) relèvent d’un autre arrêté ; vérifiez-les avant de réserver.",
+        "value": "L’arrêté du 21 juillet 2026 fixe déjà le calendrier 2027-2028 : vacances de la Toussaint du samedi 23 octobre au lundi 8 novembre 2027 pour les zones A, B et C. Consultez le [calendrier officiel](https://www.service-public.gouv.fr/particuliers/actualites/A18008), les dates pouvant différer en Corse et outre-mer."
+      },
+      {
+        "expected": "une [assurance annuelle](key:annual) est souvent plus rentable.",
+        "value": "comparez le prix et les garanties d’une [assurance annuelle](key:annual) à ceux des contrats ponctuels, en vérifiant la durée de chaque séjour."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non, elle n’est valable que dans l’Union européenne, l’Espace économique européen, la Suisse et le Royaume-Uni (dans certaines conditions). Hors de ces pays, seule une assurance voyage prend en charge les frais médicaux importants et le rapatriement.",
+        "value": "    a: Non. La CEAM s’applique dans l’UE, l’EEE, en Suisse et au Royaume-Uni selon l’éligibilité. Hors de ces territoires, renseignez-vous sur les droits conventionnels ou remboursements éventuels et vérifiez une assurance adaptée pour le rapatriement et les frais non pris en charge."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-uk-residents-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "UK Travel Insurance 2027: Planning Your Trips and Coverage",
+        "value": "UK travel insurance 2027: school holidays, bank holidays and travel cover"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "UK Travel Insurance 2027: Planning for Peak Dates",
+        "value": "UK travel insurance 2027: holiday planning and cover"
+      },
+      {
+        "field": "description",
+        "expected": "Essential travel insurance guidance for UK residents planning 2027 trips. Protect your bookings around key school holidays, peak travel seasons and major international events.",
+        "value": "Plan travel from the UK around 2027 term dates, bank holidays, football and rugby. Check GHIC, cancellation cover, medical limits and annual policies."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In 2025, UK residents undertook nearly 100 million trips abroad, with Spain alone accounting for approximately one in five of these visits.",
+        "value": "The [ONS 2025 travel estimates](https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/articles/traveltrends/2025) report 99.9 million visits abroad by UK residents, including 95.5 million by Great Britain residents. Spain accounted for approximately one in five GB visits."
+      },
+      {
+        "expected": "Official ONS data for 2025 identifies the top destinations for British travellers",
+        "value": "ONS estimates (official statistics in development) for 2025 identify the top destinations for Great Britain residents"
+      },
+      {
+        "expected": "### Easter holidays — 26 March to 9 April 2027 (England, most councils)",
+        "value": "### Easter holidays — around 26 March to 9 April 2027 (example England dates)"
+      },
+      {
+        "expected": "Buy travel insurance with your match ticket and accommodation; strikes, delays and cancelled flights around a single date are exactly what the policy is for.",
+        "value": "Check cancellation and disruption terms when you book your accommodation and ticket. A match cancellation or change of date is not automatically an insured event."
+      },
+      {
+        "expected": "Early-booking offers open in January",
+        "value": "Early-booking offers may be available before or during January"
+      },
+      {
+        "expected": "Check your child's school before you book.",
+        "value": "Check your child’s school before booking using the [local term dates service](https://www.gov.uk/school-term-holiday-dates). Public holidays also vary by nation; see [GOV.UK bank holidays](https://www.gov.uk/bank-holidays)."
+      },
+      {
+        "expected": "You must declare all relevant health conditions. Failure to do so is a leading cause of rejected claims.",
+        "value": "Answer medical questions accurately and check whether your circumstances are covered. An omission may affect cover."
+      },
+      {
+        "expected": "an [annual multi-trip policy](key:annual) is often more cost-effective than purchasing separate single-trip policies.",
+        "value": "compare an [annual multi-trip policy](key:annual) with individual policies on like-for-like duration, destinations and benefits."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Most local authorities in England have set February half-term for 15 to 19 February 2027, May half-term for 31 May to 4 June 2027 and October half-term for 25 to 29 October 2027. Dates vary by council and school, and Scotland, Wales and Northern Ireland have their own calendars.",
+        "value": "    a: Example dates in England are 15–19 February, 31 May–4 June and 25–29 October 2027. Confirm your council and school; Scotland, Wales and Northern Ireland have separate calendars."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-us-residents-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for US Residents: 2027 Destinations and Planning",
+        "value": "Travel insurance for US residents 2027: federal holidays and overseas trips"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "US Travel Insurance 2027: Destinations & Holiday Planning",
+        "value": "US travel insurance 2027: holidays and overseas trips"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a 2027 trip? Discover top US destinations like Mexico, the UK, and Japan, and learn how to choose the right travel insurance for your specific travel dates.",
+        "value": "Plan 2027 international travel from the US around federal holidays. Check health-plan gaps, Medicare, evacuation, cancellation and Schengen rules."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In 2024, US residents undertook a record 107.7 million international trips.",
+        "value": "NTTO reported 107.7 million international outbound departures by US citizens in 2024; this is a departure count, not a count of individual resident travellers."
+      },
+      {
+        "expected": "Mexico remains the most popular destination for US travellers, with hotspots including Cancún, Mexico City, Los Cabos, Guadalajara, and Puerto Vallarta.",
+        "value": "Mexico is a major destination for US travellers, including Cancún, Mexico City, Los Cabos, Guadalajara, and Puerto Vallarta."
+      },
+      {
+        "expected": "For those travelling further afield, the United Kingdom, the Dominican Republic, Japan, France, and Italy led the rankings in early 2025.",
+        "value": "For overseas air travel, the NTTO’s Q1 2025 survey includes major markets such as the United Kingdom, Dominican Republic, Japan, France and Italy."
+      },
+      {
+        "expected": "### Winter long weekends — MLK Day (January 18) and Presidents' Day (February 15)",
+        "value": "### Winter long weekends — MLK Day (January 18) and Washington’s Birthday (February 15)"
+      },
+      {
+        "expected": "Early-booking offers open in January",
+        "value": "Early-booking offers may be available before or during January"
+      },
+      {
+        "expected": "The Labor Day weekend is one of the busiest international travel periods, with London, Paris, Rome and Athens among the most popular destinations. September and October bring milder weather and lower prices in southern Europe.",
+        "value": "Labor Day offers a possible long weekend. For London, Paris, Rome or Athens later in September or October, compare actual weather, dates and prices rather than assuming savings."
+      },
+      {
+        "expected": "Crowded airports mean more delays and missed connections",
+        "value": "Busy airports may make delays and missed connections a concern"
+      },
+      {
+        "expected": "Medicare generally does not provide coverage outside the United States.",
+        "value": "Original Medicare generally does not provide coverage outside the United States, subject to limited exceptions ([Medicare guidance](https://www.medicare.gov/coverage/travel-outside-the-u.s.))."
+      },
+      {
+        "expected": "If you are a senior, see [travel insurance for seniors](product:senior) to find appropriate coverage levels.",
+        "value": "If you are a senior, see [travel insurance for seniors](product:senior) and verify age, state of residence, exclusions and medical limits. Confirm federal holiday dates on the [OPM calendar](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/)."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: It is not a legal requirement for US citizens visiting the Schengen area for short stays, but a hospital stay or medical repatriation from Europe can be very expensive. Travel insurance covers that, plus cancellation and delays.",
+        "value": "    a: Visa-exempt US citizens visiting for eligible short stays generally do not have a Schengen visa insurance requirement. Check separate rules for other stays. Travel insurance may cover medical care, repatriation, cancellation and delays subject to the contract."
+      },
+      {
+        "expected": "    a: On the day you book flights or pay a deposit. Cancellation cover only protects you from events that happen after you buy it.",
+        "value": "    a: Check options when booking flights or paying deposits. Cancellation cover is subject to effective dates, insured reasons, known-event exclusions and any time-sensitive purchase requirements."
+      }
+    ],
+    "pickReplacements": []
   }
 ]
