@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: over-80
-title: "Assurance voyage après 80 ans : les solutions disponibles"
-seoTitle: "Assurance voyage après 80, 85 et 90 ans : guide pratique"
-description: "Voyager après 80 ans est possible. Découvrez les contrats qui acceptent les seniors, comment gérer les maladies préexistantes et comparer les offres selon votre âge exact."
+title: "Assurance voyage après 80 ans : comparer à 85 et 90 ans"
+seoTitle: "Assurance Voyage Après 80 Ans : Offres à 85 et 90 Ans"
+description: "Exemples de devis à 85 et 90 ans pour un voyage en Espagne : âge limite, franchises, rapatriement et exclusions liées aux maladies préexistantes."
 category: trip-types
 pubDate: 2026-12-07
 readingTime: 3
@@ -21,68 +21,68 @@ picks:
       items:
         - name: "Go Protect"
           insurer: "Mutuaide"
-          badge: "Jusqu’à 99 ans"
+          badge: "Limite catalogue : 99 ans"
           points:
-            - "Accepte les voyageurs jusqu’à 99 ans"
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
-            - "Annulation pour tout motif justifié, jusqu’à 12 000 €"
-            - "Frais médicaux jusqu’à 300 000 €, rapatriement aux frais réels"
+            - "Limite catalogue : 99 ans, selon profil"
+            - "Affections non stabilisées ou récemment hospitalisées exclues ; vérifier ses antécédents"
+            - "Annulation sur motif garanti, selon option et conditions"
+            - "Dans le devis Espagne : 300 000 € de frais médicaux, franchise 30 €, rapatriement aux frais réels selon conditions"
         - name: "SafeTrip Tourism"
           insurer: "AIG"
-          badge: "Jusqu’à 98 ans"
+          badge: "Limite catalogue : 98 ans"
           points:
-            - "Accepte les voyageurs jusqu’à 98 ans"
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
-            - "Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels"
-            - "Annulation jusqu’à 12 000 € et interruption de séjour"
+            - "Limite catalogue : 98 ans, selon profil"
+            - "Affections préexistantes non consolidées exclues ; couverture précise à confirmer"
+            - "Dans le devis Espagne : frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels selon conditions"
+            - "Annulation et interruption selon garanties souscrites et conditions"
     - market: intl
       items:
         - name: "World Travel"
           insurer: "Mutuaide"
-          badge: "Jusqu’à 84 ans"
+          badge: "Limite catalogue : 84 ans"
           points:
-            - "Accepte les voyageurs jusqu’à 84 ans"
-            - "Garantie annulation incluse"
+            - "Limite catalogue : 84 ans, selon profil"
+            - "Vérifier la garantie annulation et ses motifs"
             - "Rapatriement aux frais réels, assistance 24 h/24"
             - "Maladies préexistantes non indiquées comme couvertes"
-      note: "Résidents hors UE/EEE et Suisse âgés de 85 ans ou plus : le comparateur n’affiche actuellement aucun contrat."
+      note: "Si aucun résultat ne s’affiche pour votre résidence et votre âge, cherchez une solution spécialisée ; ce n’est pas une preuve d’absence d’assurance sur le marché."
 related: [pre-existing, medical-cover, evacuation-repatriation, annual]
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: "Peut-on s’assurer pour voyager à 85 ou 90 ans ?"
-    a: "Oui, si vous résidez dans l’UE, l’EEE ou en Suisse : dans notre comparateur, Go Protect (Mutuaide) accepte les voyageurs jusqu’à 99 ans et SafeTrip Tourism (AIG) jusqu’à 98 ans."
+    a: "Certaines offres restent accessibles. Nos simulations du 19 décembre 2026 pour un résident français à 85 et 90 ans, allant en Espagne, ont affiché Go Protect et SafeTrip Tourism. Vérifiez votre propre profil et les exclusions."
   - q: "L’assurance voyage coûte-t-elle plus cher après 80 ans ?"
-    a: "En général oui : le prix augmente avec l’âge. Comparez avec l’âge exact de chaque voyageur, car les prix et le nombre d’offres changent à certains âges."
+    a: "Le prix et le nombre d’offres peuvent évoluer avec l’âge, mais pas systématiquement à chaque anniversaire. Comparez le profil exact de chaque voyageur."
   - q: "Faut-il un examen médical ?"
-    a: "En général non, mais il faut répondre sincèrement au questionnaire médical. Une maladie non déclarée peut entraîner un refus de prise en charge."
+    a: "Les formalités varient. Répondez sincèrement aux questions éventuelles et vérifiez les exclusions même sans examen ni questionnaire."
 updatedDate: 2026-12-19
 ---
 
-Partir en voyage après 80 ans reste tout à fait réalisable, bien que la sélection d'une protection adaptée demande une attention accrue. Si le marché se restreint avec l'avancée en âge, des solutions demeurent accessibles pour sécuriser vos déplacements. En tant que comparateur, Voyelis vous accompagne pour identifier les offres distribuées par HelloSafe adaptées à votre profil.
+Partir en voyage après 80 ans reste tout à fait réalisable, bien que la sélection d'une protection adaptée demande une attention accrue. Si le marché se restreint avec l'avancée en âge, des solutions demeurent accessibles pour sécuriser vos déplacements. Voyelis est un outil de comparaison ; les offres sont distribuées par HelloSafe. La disponibilité dépend de la résidence, de l’âge et du séjour.
 
 ## La réalité du marché après 80 ans
 
-Il est impératif de retenir que l'âge pris en compte par les assureurs est celui que vous aurez le jour de votre départ, et non celui au moment de la réservation. Pour les résidents de l'UE, de l'EEE ou de Suisse, des contrats spécifiques permettent de voyager sereinement jusqu'à un âge très avancé. Pour les résidents hors de ces zones, les options sont plus limitées.
+Vérifiez la date à laquelle le contrat apprécie votre âge, notamment pour le renouvellement des assurances annuelles. Pour les résidents de l'UE, de l'EEE ou de Suisse, des contrats spécifiques permettent de voyager sereinement jusqu'à un âge très avancé. Pour les résidents hors de ces zones, les options sont plus limitées.
 
 ## Les contrats disponibles pour les seniors
 
-Les offres ci-dessous sont accessibles via notre comparateur pour les résidents de l'UE, de l'EEE et de Suisse. Les limites d'âge et les garanties peuvent évoluer ; veuillez consulter l'IPID de chaque contrat pour plus de précisions.
+Le 19 décembre 2026, deux devis hypothétiques pour un résident français, âgé de 85 puis de 90 ans, en Espagne du 1er au 14 avril 2027, sans option annulation, ont affiché les mêmes deux offres : Go Protect à 48,93 € et SafeTrip Tourism à 90,40 €. Les limites du catalogue ne sont pas une promesse d’acceptation pour chaque pays ou état de santé. Consultez les conditions du contrat.
 
 | Contrat | Assureur | Limite d'âge | Points clés |
 | --- | --- | --- | --- |
-| Go Protect | Mutuaide | Jusqu’à 99 ans | Maladies préexistantes couvertes (sous conditions), annulation jusqu’à 12 000 €, frais médicaux jusqu’à 300 000 € |
-| SafeTrip Tourism | AIG | Jusqu’à 98 ans | Maladies préexistantes couvertes (sous conditions), frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels |
+| Go Protect | Mutuaide | Catalogue : 99 ans | Frais médicaux en Europe jusqu’à 300 000 €, franchise 30 €. Certaines affections préexistantes sont exclues, notamment non stabilisées ou récemment hospitalisées. Annulation selon option et conditions. |
+| SafeTrip Tourism | AIG | Catalogue : 98 ans | Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels selon conditions. Les affections préexistantes non consolidées sont exclues ; la prise en charge d’une pathologie précise n’est pas confirmée. |
 
-Pour les résidents hors UE/EEE et Suisse, le contrat World Travel (Mutuaide) accepte les voyageurs jusqu’à 84 ans. Actuellement, notre comparateur ne propose pas d'offres pour les résidents de ces zones âgés de 85 ans ou plus.
+Pour les résidents d’autres pays, vérifiez la disponibilité selon votre pays. La limite d’âge de World Travel est indiquée à 84 ans dans le catalogue. L’absence d’une offre dans un devis ne signifie pas qu’aucun assureur du marché ne peut couvrir votre voyage.
 
 ## Points de vigilance pour les seniors
 
 Lorsque vous comparez les contrats, gardez en tête ces éléments essentiels :
 
-- Questionnaire médical : Il devient souvent plus détaillé. Soyez parfaitement sincère lors de vos déclarations, car une pathologie non déclarée peut entraîner un refus de prise en charge.
-- Frais médicaux : Les hospitalisations peuvent être plus longues pour les seniors. Visez un plafond élevé pour éviter tout reste à charge important.
+- Questionnaire et exclusions médicales : répondez exactement aux questions éventuelles et vérifiez les exclusions, même lorsqu’aucun questionnaire n’est demandé.
+- Frais médicaux : Comparez les frais de soins dans le pays visité, les plafonds, les franchises et les exclusions ; un plafond élevé n’écarte pas tout reste à charge.
 - Rapatriement : Assurez-vous qu'il est prévu aux frais réels, idéalement avec une assistance médicale dédiée.
 - Durée du séjour : Certains assureurs réduisent la durée maximale de couverture à mesure que l'âge augmente.
 
@@ -92,6 +92,6 @@ Il est fréquent d'avoir une pathologie à déclarer. Avant de souscrire, consul
 
 ## Comment bien choisir votre assurance
 
-Pour obtenir des résultats pertinents, indiquez l'âge exact de chaque voyageur dans notre comparateur. Les offres affichées seront celles réellement disponibles pour votre âge et votre pays de résidence. Pour des besoins spécifiques, vous pouvez également consulter nos guides sur [le rapatriement et l'évacuation](key:evacuation-repatriation), [quel plafond de frais médicaux](key:medical-cover) choisir. Pour plus d'informations générales, consultez le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
+Pour obtenir des résultats pertinents, indiquez l'âge exact de chaque voyageur dans notre comparateur. Les offres affichées correspondent à la simulation ; les conditions d’éligibilité et la couverture de chaque pathologie restent à vérifier. Pour des besoins spécifiques, vous pouvez également consulter nos guides sur [le rapatriement et l'évacuation](key:evacuation-repatriation), [quel plafond de frais médicaux](key:medical-cover) choisir. Pour plus d'informations générales, consultez le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
 
-*Note : Voyelis ne vend pas d'assurance ; les contrats sont vendus par HelloSafe. Synthèse établie à partir des données du comparateur en décembre 2026.*
+*Voyelis ne distribue pas d’assurance ; HelloSafe intervient comme intermédiaire et les assureurs fournissent la couverture. Exemples datés du 19 décembre 2026, tarifs variables et non contractuels.*

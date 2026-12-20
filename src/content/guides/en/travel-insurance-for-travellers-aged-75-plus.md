@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: over-75
-title: "Travel Insurance for Travellers Aged 75 and Over"
-seoTitle: "Travel Insurance Over 75: Costs and Policy Limits"
-description: "Planning a trip at 75? Discover how age impacts your travel insurance options, pricing, and the essential medical coverage details you need to check before you book."
+title: "Travel insurance over 75: prices, eligibility and medical cover"
+seoTitle: "Travel Insurance Over 75: Quotes and Age Limits"
+description: "Compare example prices at age 75 from the UK and France. Check medical exclusions, excesses, trip duration, repatriation and eligibility before choosing a policy."
 category: trip-types
 pubDate: 2026-12-15
 readingTime: 4
@@ -11,7 +11,7 @@ ctaLabel: Check which policies accept your age
 compare:
   ages: [75]
   purpose: leisure
-answer: "**Yes, you can still buy travel insurance at 75**, but fewer policies accept you and the price is higher. In our comparison on 15 December 2026, a UK resident aged 75 going to Spain for 14 days had **3 offers from £53**, against 6 offers from £29 at 35. A French resident aged 75 on the same trip still had **6 offers from €33**."
+answer: "In hypothetical quotes on 19 December 2026 for one traveller to Spain (1–14 April 2027, no cancellation option), a UK resident aged 75 had 3 offers from £53.01; age 35 had 6 from £28.96. A French resident aged 75 had 6 from €33.45. Eligibility, price, medical exclusions and repatriation depend on the policy and details entered."
 related: [over-80, annual-over-65, pre-existing, evacuation-repatriation]
 sources:
   - title: "MoneyHelper — Travel insurance if you have a medical condition"
@@ -20,29 +20,29 @@ sources:
     url: https://www.gov.uk/guidance/foreign-travel-insurance
 faqs:
   - q: "Is there an age limit for travel insurance?"
-    a: "Each policy sets its own maximum age at departure. Some stop at 70 or 75, others accept travellers into their 90s. The comparison only shows the policies that accept the exact age you enter."
+    a: "Age criteria vary by insurer, product, trip duration and residence. Enter your actual age and review the insurer’s eligibility rules; a displayed offer is not confirmation of acceptance."
   - q: "Why does travel insurance cost more at 75?"
-    a: "Medical claims abroad are more frequent and hospital stays longer with age, so insurers price the risk higher. The gap also depends on where you live: in our quotes, the cheapest offer at 75 was the same price as at 35 for a French resident, but almost double for a UK resident."
+    a: "Premiums can reflect age and the products available. In our 19 December 2026 UK-to-Spain example, the cheapest offer at 75 was £53.01 compared with £28.96 at 35. Prices vary across trips and residence countries."
   - q: "Can I still get an annual policy at 75?"
-    a: "Sometimes, but many annual multi-trip policies stop accepting new travellers at 74 or 79. If you are close to the limit, compare single-trip policies too."
+    a: "Some annual policies set different age and duration limits from single-trip plans. Check the policy’s enrolment and renewal rules and compare both options."
   - q: "Do I need a medical before buying travel insurance at 75?"
     a: "Usually not a medical examination, but you must answer the insurer's medical questions honestly when you buy. An undeclared condition can lead to a refused claim."
 updatedDate: 2026-12-19
 ---
 
-Reaching the age of 75 does not mean you have to stop travelling, but it does change how you approach your insurance. While you can still secure comprehensive cover, the market becomes more selective, and premiums often reflect the increased risk insurers associate with older age groups. Understanding these shifts is the first step to finding a policy that provides genuine peace of mind.
+Reaching the age of 75 does not mean you have to stop travelling, but it does change how you approach your insurance. Some insurers continue to offer single-trip cover, while others set age limits or apply different premiums and conditions. Understanding these shifts is the first step to finding a policy that provides genuine peace of mind.
 
 ## How the choice narrows at 75
 
-To illustrate how age and residency influence your options, we analysed a 14-day trip to Spain starting on 1 April 2027 (excluding cancellation cover) based on data from 15 December 2026.
+To illustrate how age and residency influence your options, we analysed a 14-day trip to Spain starting on 1 April 2027 (excluding cancellation cover) using live comparison results from 19 December 2026, for one hypothetical traveller per quote.
 
 | Traveller | Offers | Cheapest offer | Medical cover of the cheapest |
 | --- | --- | --- | --- |
-| UK resident, aged 35 | 6 | £29 (MGEN WorldSecure Basic) | €300,000 |
-| UK resident, aged 75 | 3 | £53 (Mutuaide World Travel) | €300,000, excess €50 |
-| French resident, aged 75 | 6 | €33 (Mutuaide Go Protect) | €300,000, excess €30 |
+| UK resident, aged 35 | 6 | £28.96 (MGEN WorldSecure Basic) | €300,000 |
+| UK resident, aged 75 | 3 | £53.01 (Mutuaide World Travel) | €300,000, excess €50 |
+| French resident, aged 75 | 6 | €33.45 (Mutuaide Go Protect) | €300,000, excess €30 |
 
-These figures highlight two critical factors. First, your country of residence dictates the availability of specific policies. Second, at 75, the cheapest policy may not provide the most extensive protection. For instance, in France, providers like AIG SafeTrip Tourism and MGEN Go Explore+ offer higher medical expense limits of €500,000 for premiums between €90 and €101. It is essential to look beyond the price tag to ensure the coverage matches your health needs.
+These figures highlight two critical factors. First, your country of residence dictates the availability of specific policies. Second, at 75, the cheapest policy may not provide the most extensive protection. In the French quote, AIG SafeTrip Tourism (€90.40) and MGEN Go Explore + (€100.57) listed €500,000 in medical expenses. That higher limit does not establish that a particular existing illness is covered. It is essential to look beyond the price tag to ensure the coverage matches your health needs.
 
 ## What to check before you buy
 
@@ -50,16 +50,16 @@ When you are 75 or older, scrutinising the policy wording is vital. Use this che
 
 | Point | Why it matters at 75 |
 | --- | --- |
-| Maximum age at departure | Your age on the day you travel is what determines eligibility, not your age at the time of booking. |
+| Maximum age at departure | Check whether the policy uses age at departure or another date, particularly for annual renewals. |
 | Medical limit | Aim for a high limit to cover potential hospitalisation costs; see [how much medical cover you need](key:medical-cover). |
-| Repatriation | Ensure this is covered at actual cost and includes a medical escort if required; see [evacuation and repatriation](key:evacuation-repatriation). |
-| Pre-existing conditions | You must declare these accurately. Check if they are accepted or excluded; see [pre-existing medical conditions](key:pre-existing). |
-| Cancellation reasons | Verify that the policy covers the illness of family members, such as a spouse, child, or grandchild. |
-| Excess | Be aware that many policies for this age group include a small excess, typically between €30 and €50, for medical claims. |
+| Repatriation | Check the limits, authorisation process and whether a medical escort is included if medically necessary; see [evacuation and repatriation](key:evacuation-repatriation). |
+| Pre-existing conditions | Answer the insurer's questions accurately. Ask which conditions and complications are covered or excluded; see [pre-existing medical conditions](key:pre-existing). |
+| Cancellation reasons | If cancellation matters, check whether illness of a spouse, child or grandchild qualifies and whether pre-existing conditions are excluded. |
+| Excess | In these quotes, the cheapest options for age 75 had medical excesses of €30 or €50. Other policies can differ. |
 
 ## Single trip or annual policies
 
-If you are a frequent traveller, an annual multi-trip policy might seem more convenient and cost-effective. However, many of these plans have strict age caps, often stopping at 74 or 79. Before committing, consult our guide to [annual travel insurance over 65](key:annual-over-65) to check specific age limits. If you find you are no longer eligible for annual cover, single-trip policies remain a reliable and accessible alternative.
+If you are a frequent traveller, an annual multi-trip policy might seem more convenient and cost-effective. However, many of these plans have strict age caps, often stopping at 74 or 79. Before committing, consult our guide to [annual travel insurance over 65](key:annual-over-65) to check specific age limits. If you find you are no longer eligible for annual cover, compare single-trip policies, which may have different eligibility rules.
 
 ## Planning for the future: After 80
 
@@ -67,4 +67,4 @@ As you move past 80, the number of available insurers may decrease further, part
 
 ## How to compare effectively
 
-To get the most accurate results, always enter your exact age and country of residence into our comparison tool. This ensures you only see policies that accept your age, along with clear details on medical limits, excesses, and the Insurance Product Information Document (IPID). Please note that prices fluctuate and the quotes provided here were accurate as of 15 December 2026. Voyelis does not sell insurance; all policies are provided by HelloSafe.
+To get the most accurate results, always enter your exact age and country of residence into our comparison tool. This ensures you only see policies that accept your age, along with clear details on medical limits, excesses, and the Insurance Product Information Document (IPID). Please note that prices fluctuate and the illustrative quotes were obtained on 19 December 2026 and are not binding. Voyelis provides a comparison tool; insurance is distributed by HelloSafe or authorised partners where required and issued by the insurer. Check the contract before purchasing.

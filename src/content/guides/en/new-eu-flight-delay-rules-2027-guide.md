@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: eu-flight-rules-2027
-title: "New EU Flight Delay Rules from October 2027: What Changes"
-seoTitle: "EU Air Passenger Rights Update: Effective 23 October 2027"
-description: "Regulation (EU) 2026/2202 updates air passenger rights from 23 October 2027. Understand new refund timelines, self-rerouting rights, and how travel insurance fills the remaining gaps."
+title: "EU air passenger rights from 23 October 2027: compensation, refunds and insurance"
+seoTitle: "EU Flight Rights From 23 October 2027: What Changes"
+description: "Review Regulation 2026/2202: application date, compensation, refund and rerouting rules, claim deadlines and possible travel insurance gaps."
 category: claims
 pubDate: 2026-12-08
 readingTime: 4
@@ -22,7 +22,7 @@ faqs:
   - q: When do the new EU air passenger rules apply?
     a: "Regulation (EU) 2026/2202 entered into force on 22 October 2026 and applies from 23 October 2027. Disruptions up to 22 October 2027, including Christmas 2026 and summer 2027, are still handled under the current rules."
   - q: Does the compensation amount change?
-    a: "No. Compensation stays at €250, €400 or €600 depending on distance, and the right to compensation for arriving more than three hours late is written into the Regulation."
+    a: "The €250, €400 and €600 tiers remain, with eligibility and potential reductions. The right for a qualifying arrival delay over three hours is incorporated into the amended Regulation."
   - q: How long will I have to claim compensation?
     a: "Nine months from the date of departure on your ticket. The airline must acknowledge your claim and then pay or explain its refusal within 30 days."
   - q: Is a strike an extraordinary circumstance under the new rules?
@@ -34,13 +34,13 @@ From 23 October 2027, air travel within the European Union will be governed by u
 
 ### Core Protections Remaining Unchanged
 
-Many fundamental rights under the current system will persist after the 2027 update. Passengers remain entitled to compensation for flights arriving more than 3 hours late, provided the delay is not caused by an extraordinary circumstance. The compensation tiers remain tied to flight distance:
+Many fundamental rights under the current system will persist after the 2027 update. Passengers remain entitled to compensation for flights arriving more than 3 hours late, provided the delay is not caused by an extraordinary circumstance. Subject to the Regulation’s eligibility and reduction rules, compensation is based on the journey distance:
 
 - €250 for journeys up to 1,500 km.
 - €400 for intra-EU journeys over 1,500 km and other journeys between 1,500 and 3,500 km.
-- €600 for longer journeys.
+- €600 for longer journeys; for qualifying long-haul rerouting or delays of up to four hours, the amount may be reduced by half.
 
-Airlines are still required to provide care, including meals, refreshments, and hotel accommodation, during long waits. These rules apply to all flights departing from the EU and flights arriving in the EU operated by an EU-based carrier.
+Care can include meals, refreshments and hotel accommodation according to the circumstances. The rules have defined territorial and carrier scope, including EU departures and qualifying arrivals on EU carriers.
 
 ### Key Regulatory Changes from 23 October 2027
 
@@ -48,16 +48,16 @@ The update introduces specific operational improvements to the claims and rebook
 
 | Topic | New Regulatory Requirement |
 | --- | --- |
-| Refund Timeline | Within 7 calendar days via bank transfer |
-| Self-Rerouting | If no comparable flight is offered within 3 hours, you may book your own; costs reimbursed up to 400% of the ticket price |
+| Refund Timeline | Within 7 calendar days of the passenger’s choice; intermediary fees where applicable; bank transfer unless agreed otherwise |
+| Self-Rerouting | In qualifying cases with no comparable option within 3 hours; necessary, reasonable costs capped at 400% of full ticket price and applicable intermediary fees; reimbursement within 14 calendar days of request |
 | Claim Deadline | 9 months from the scheduled departure date |
 | Airline Response | Must acknowledge claims and pay or refuse within 30 days |
-| Notification | Airlines must provide claim instructions within 96 hours of the disruption |
-| Hotel Cap | May be limited to 3 nights during extraordinary circumstances |
+| Notification | Where compensation may be due, claim instructions within 96 hours of journey end |
+| Hotel Cap | May be limited to 3 nights if extraordinary circumstances could not have been avoided despite reasonable measures |
 | Cabin Baggage | One small item (40 × 30 × 15 cm) allowed free of charge |
 | Name Correction | Free of charge if requested at least 48 hours before departure |
 | Child Seating | Children under 14 must be seated next to an accompanying adult at no extra cost |
-| Vouchers | Only if you explicitly accept; valid up to 12 months; unused value refunded automatically |
+| Vouchers | Explicit acceptance; up to 12 months, extendable once by mutual agreement; unused balance refunded according to the Regulation |
 
 ### Clarifying Extraordinary Circumstances and Strikes
 
@@ -65,7 +65,7 @@ The new annex to the regulation explicitly lists events that qualify as extraord
 
 ### Why Travel Insurance Remains Essential
 
-While the updated regulation improves airline accountability, it does not cover every financial loss associated with travel disruption. Travel insurance acts as a vital safety net for scenarios where the airline is not liable or where costs exceed the new caps.
+While the updated regulation improves airline accountability, it does not cover every financial loss associated with travel disruption. Travel insurance may cover some costs beyond the carrier’s liability if the specific benefit, trigger and expense qualify.
 
 | Gap in Airline Liability | Potential Travel Insurance Coverage |
 | --- | --- |
@@ -75,10 +75,10 @@ While the updated regulation improves airline accountability, it does not cover 
 | Missed connections | Protection for separate tickets; see [missed flights and connections](key:missed-flight) |
 | Pre-trip illness | [Cancellation cover](key:cancellation) for medical or family emergencies |
 
-When evaluating policies, remember that insurers typically deduct any compensation received from the airline. Always check the policy excess and specific terms regarding [flight delays and cancellations](key:flight-delay-cancellation). Note that some policies may include a 12 or 22 day window for specific claims depending on the provider.
+When evaluating policies, remember that insurers typically deduct any compensation received from the airline. Always check the policy excess and specific terms regarding [flight delays and cancellations](key:flight-delay-cancellation). Check the notification and claim deadlines of your specific insurer; the statutory airline deadline is not the insurance deadline.
 
 ### Planning Before October 2027
 
 All disruptions occurring up to 22 October 2027 remain subject to the current EU261 rules. This includes travel during the 2026 Christmas season and the 2027 summer holidays. If you are travelling to the EU, ensure you are also prepared for new border requirements; see [EES queues and ETIAS](key:ees-etias) for details. 
 
-Always initiate your claim with the airline first and retain all receipts for expenses incurred. Voyelis provides comparison tools for your convenience, but please note that all insurance policies are provided by HelloSafe, not Voyelis.
+Always initiate your claim with the airline first and retain all receipts for expenses incurred. Voyelis provides comparison tools for your convenience, but insurance is distributed by HelloSafe or authorised partners where required and issued by the insurer; Voyelis is a comparison tool.

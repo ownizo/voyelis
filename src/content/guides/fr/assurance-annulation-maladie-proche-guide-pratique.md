@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: relative-illness
-title: "Assurance annulation : maladie d'un proche"
-description: "Vous craignez d'annuler votre voyage pour la santé d'un proche ? Découvrez comment fonctionne la garantie annulation et les points de vigilance contractuels indispensables."
+title: "Annuler un voyage pour maladie d’un proche : conditions et justificatifs"
+description: "Vérifiez les proches reconnus, les critères médicaux, les exclusions antérieures, les frais non remboursables et les preuves requises."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 2
 order: 49
-seoTitle: "Assurance annulation voyage : maladie d'un proche"
+seoTitle: "Assurance Annulation Voyage : Maladie d’un Proche"
 compare:
   ages: [65]
 related: ["cancellation-reasons", "over-80", "annual-over-65"]
@@ -17,10 +17,10 @@ sources:
   - title: "Service Public — Carte européenne d’assurance maladie"
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441"
 faqs:
-  - q: "Ce contrat est-il garanti à mon âge ?"
-    a: "La disponibilité dépend de la résidence, des dates et du produit ; saisissez votre âge réel et vérifiez les critères."
-  - q: "Puis-je me fier au seul tarif affiché ?"
-    a: "Non. Vérifiez les exclusions, franchises et documents applicables, et demandez une confirmation lorsque votre situation l’exige."
+  - q: "Une maladie de mon petit-enfant permet-elle d’annuler ?"
+    a: "Seulement si le contrat inclut ce lien familial et que la gravité, la date de survenance et les autres conditions sont remplies."
+  - q: "Quels justificatifs faut-il conserver ?"
+    a: "Vérifiez les certificats médicaux requis, les factures, la preuve du lien familial et les frais de résiliation. Transmettez les informations médicales via le canal sécurisé de l’assureur."
 updatedDate: 2026-12-19
 ---
 
@@ -30,13 +30,13 @@ La perspective d'annuler un séjour en raison de la santé d'un membre de votre 
 
 La notion de "proche" varie considérablement d'un assureur à l'autre. Avant toute souscription, identifiez précisément les personnes couvertes : conjoint, parent, enfant, petit-enfant ou autre membre de la famille. Vérifiez systématiquement les conditions suivantes :
 
-- Le degré de parenté exigé par l'assureur.
+- Le lien de parenté ou la définition exacte du proche exigés ; un petit-enfant ou un autre aidant n’est pas automatiquement inclus.
 - La nécessité d'une hospitalisation ou d'un seuil de gravité médicale minimal.
 - La date à laquelle l'événement doit survenir pour être éligible au remboursement.
 
 ## Exemple pratique à examiner
 
-Il est essentiel de noter qu'un diagnostic médical connu avant la souscription de votre contrat ne constitue généralement pas un événement imprévu et peut entraîner un refus de prise en charge. Avant de valider votre assurance, calculez précisément le coût non remboursable de votre séjour et vérifiez le délai d'annulation imposé par votre voyagiste ou compagnie aérienne.
+Un diagnostic antérieur n’est pas automatiquement un motif couvert. Selon les conditions, une aggravation imprévisible peut être traitée différemment d’un événement déjà connu. Demandez une confirmation écrite pour la situation précise. Avant de valider votre assurance, calculez précisément le coût non remboursable de votre séjour et vérifiez le délai d'annulation imposé par votre voyagiste ou compagnie aérienne.
 
 ## Lire le contrat ligne par ligne
 
@@ -47,7 +47,7 @@ Pour éviter toute mauvaise surprise, passez en revue ces points clés dans votr
 - Plafonds de garantie, montant de la franchise, exclusions médicales et justificatifs requis.
 - Montant non récupérable, motifs d'annulation acceptés et délai pour souscrire la garantie.
 
-Ne vous limitez pas à comparer uniquement le montant de la prime. Consultez notre guide sur les [motifs d'annulation](key:cancellation-reasons), les [contrats après 80 ans](key:over-80) et les [contrats pour seniors](product:senior). Le comparateur HelloSafe vous permet d'accéder aux offres disponibles selon les informations saisies.
+Ne vous limitez pas à comparer uniquement le montant de la prime. Consultez notre guide sur les [motifs d'annulation](key:cancellation-reasons), les [contrats après 80 ans](key:over-80) et les [contrats pour seniors](product:senior). Voyelis compare les offres distribuées par HelloSafe selon le profil saisi. Le seul affichage d’un prix ne confirme pas la prise en charge d’une annulation.
 
 ## Demander une confirmation écrite
 

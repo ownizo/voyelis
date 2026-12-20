@@ -1,19 +1,19 @@
 ---
 lang: en
 translationKey: annual-over-65
-title: "Annual Travel Insurance for Over 65s: Age Limits and Coverage"
-seoTitle: "Over 65 Annual Travel Insurance: Check Eligibility"
-description: "Annual multi-trip travel insurance for over 65s: age limits, trip duration caps, and guidance on pre-existing medical conditions."
+title: "Annual travel insurance over 65: quotes, age limits and medical exclusions"
+seoTitle: "Annual Travel Insurance Over 65: Age Limits & Quotes"
+description: "Check annual travel insurance examples at 70 and 79, maximum trip lengths, pre-existing medical conditions and cancellation limits."
 category: trip-types
 pubDate: 2026-12-07
-readingTime: 3
+readingTime: 4
 order: 7
 ctaLabel: Compare annual policies
 compare:
   purpose: annual
 picks:
   title: "Annual policies in our comparison and their age limits"
-  intro: "Annual policies are not offered in every country, and they stop accepting new travellers earlier than single-trip policies."
+  intro: "Examples from 19 December 2026 quotes and the catalogue. Exact eligibility, terms and options depend on each traveller and trip."
   button: "Compare annual policies"
   disclaimer: "Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe."
   groups:
@@ -23,18 +23,18 @@ picks:
           insurer: "Mutuaide"
           badge: "Up to age 79"
           points:
-            - "Accepts travellers up to age 79"
-            - "Pre-existing conditions listed as covered (conditions apply)"
-            - "Trips up to 90 days each"
-            - "Medical expenses up to €500,000"
+            - "Catalogue limit 79; confirm eligibility and renewal"
+            - "Unstable conditions excluded; check your medical history"
+            - "90 consecutive days per trip in the catalogue"
+            - "Medical limit €500,000 worldwide; €300,000 Europe/Mediterranean; €30 excess"
         - name: "Secure Annual"
           insurer: "IMA Assurances"
           badge: "Up to age 74"
           points:
-            - "Accepts travellers up to age 74"
-            - "Medical expenses up to €1,000,000"
-            - "Pre-existing conditions listed as covered (conditions apply)"
-            - "Trips up to 90 days each"
+            - "Catalogue limit 74; confirm eligibility and renewal"
+            - "Medical limit €1,000,000; €30 excess"
+            - "Pre-existing conditions excluded after a relapse within six months before purchase"
+            - "90 days per trip in the catalogue"
       note: "Safe World (Mutuaide) is also shown, up to age 79."
     - market: intl
       items:
@@ -42,22 +42,22 @@ picks:
           insurer: "Mutuaide"
           badge: "UK residents · up to 79"
           points:
-            - "Accepts travellers up to age 79"
-            - "Pre-existing conditions listed as covered (conditions apply)"
-            - "Trips up to 90 days each"
-            - "Cancellation for any justified reason"
-      note: "Residents of the US, Australia and most other non-EU countries: the comparison currently shows no annual policy, so compare each trip separately."
+            - "Catalogue limit 79; confirm eligibility and renewal"
+            - "Pre-existing conditions excluded following hospitalisation within six months before departure (FR catalogue)"
+            - "90 days per trip in the catalogue"
+            - "Cancellation €6,000 per trip and €12,000 per insured per year; check conditions"
+      note: "Availability depends on the residence and profile entered. If no annual offer is returned, compare single trips or specialist policies."
 related: [annual, over-80, pre-existing, medical-cover]
 sources:
   - title: "MoneyHelper — Travel insurance if you have a medical condition"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition
 faqs:
   - q: "What is the age limit for annual travel insurance?"
-    a: "It depends on the policy. In our comparison, annual policies accept travellers up to 74 or 79 at the start of the cover. Single-trip policies go higher: up to 84 for UK residents and up to 98–99 for EU residents."
+    a: "The three examples list catalogue limits of 74 or 79. Single-trip policies may have different limits. Check your residence, the age assessment date and renewal conditions."
   - q: "Can I get annual travel insurance over 70 with pre-existing conditions?"
-    a: "Yes, up to 79 in our comparison: Safe World (UK and EU residents) and Go Annual (EU residents) list pre-existing conditions as covered, under conditions. Declare everything the questionnaire asks about."
+    a: "Some policies may be available. The French Go Annual catalogue excludes unstable conditions; Safe World in France excludes prior conditions following hospitalisation within six months before departure. Check each local contract and obtain confirmation."
   - q: "Is annual cover cheaper than single trips after 65?"
-    a: "From two or three trips a year it often is, but check the maximum days per trip (90 days on the annual policies in our comparison) and the age limit at renewal."
+    a: "It depends on the prices and equivalent benefits for your planned trips. Check the maximum days per trip and age limit at renewal."
 updatedDate: 2026-12-19
 ---
 
@@ -65,21 +65,21 @@ Finding the right annual multi-trip travel insurance after 65 requires careful p
 
 ## Understanding Age Limits and Eligibility
 
-Annual policies generally have lower maximum age thresholds compared to single-trip options. In our current comparison, annual policies accept travellers up to 74 or 79 years of age at the start of the policy period. It is vital to verify whether the age limit applies only to the initial purchase or if it affects your ability to renew the policy once you reach a certain age.
+Annual policies generally have lower maximum age thresholds compared to single-trip options. The catalogue for the examples below lists age limits of 74 or 79. Verify the date the insurer uses to assess age. It is vital to verify whether the age limit applies only to the initial purchase or if it affects your ability to renew the policy once you reach a certain age.
 
 ### Annual Policy Comparison Table
 
 | Policy | Residence | Maximum age | Days per trip | Pre-existing conditions |
 | --- | --- | --- | --- | --- |
-| Safe World (Mutuaide) | UK, EU/EEA, Switzerland | 79 | 90 | Listed as covered (check terms) |
-| Go Annual (Mutuaide) | EU/EEA, Switzerland | 79 | 90 | Listed as covered |
-| Secure Annual (IMA Assurances) | EU/EEA, Switzerland | 74 | 90 | Listed as covered |
+| Safe World (Mutuaide) | FR and UK examples | 79 | 90 | French catalogue excludes prior conditions following hospitalisation within six months before departure |
+| Go Annual (Mutuaide) | FR example | 79 | 90 | Unstable conditions excluded |
+| Secure Annual (IMA Assurances) | FR example | 74 | 90 | Pre-existing conditions excluded after relapse within six months before purchase |
 
-Note: The original comparison did not show annual options for residents of the US or Australia, so it is recommended to compare each trip individually.
+Hypothetical quotes on 19 December 2026 for Spain, starting 1 March 2027, with no cancellation option selected: a UK resident at 70 and at 79 received one offer each, Safe World at £338.67. French residents aged 70 received three offers (Go Annual €318.66, Secure Annual €338.95, Safe World €389.85); at 79, the first and last were returned at the same prices. This does not establish availability across other markets or trips.
 
 ## Is Annual Cover Right for You?
 
-Choosing an annual policy is often more cost-effective if you plan to take two or three trips in a year, including short weekend breaks. However, you must ensure your travel habits align with the policy terms:
+An annual plan may be economical, but the break-even point depends on prices and equivalent benefits. Compare actual quotes for your planned trips. However, you must ensure your travel habits align with the policy terms:
 
 * Trip Duration: The policies listed above cap each individual trip at 90 days. If you plan to travel for longer periods, a single-trip policy may be more appropriate.
 * Cancellation Cover: If cancellation cover is included, check which bookings qualify and the limit per trip.
@@ -90,7 +90,7 @@ Choosing an annual policy is often more cost-effective if you plan to take two o
 When selecting your policy, pay close attention to these areas to ensure you have adequate protection:
 
 1. Renewal Terms: Check the maximum age limit at the time of renewal. Some insurers may not offer renewal once you exceed their age threshold.
-2. Pre-existing Conditions: Always declare any [pre-existing medical conditions](key:pre-existing) accurately. Failure to disclose relevant health information can invalidate your cover. For further reading, consult the [MoneyHelper guide on travel insurance with medical conditions](https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition).
+2. Pre-existing Conditions: Always declare any [pre-existing medical conditions](key:pre-existing) accurately. Answer the insurer's questions accurately and check exclusions even where there is no medical questionnaire. Whether missing information affects cover depends on the terms and applicable law. For further reading, consult the [MoneyHelper guide on travel insurance with medical conditions](https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition).
 3. Medical Limits: Ensure the medical expense limit is sufficient for your destination, especially for long-haul travel where costs can be higher. See our guide on [how much medical cover you need](key:medical-cover).
 4. Cancellation Limits: Verify the maximum cancellation limit per trip to ensure it covers the total cost of your bookings.
 

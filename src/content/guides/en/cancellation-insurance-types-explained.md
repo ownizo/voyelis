@@ -1,12 +1,12 @@
 ---
 lang: en
 translationKey: cancellation-reasons
-title: "Choosing Between Named Reasons, Any Justified Reason and CFAR Cancellation Cover"
-seoTitle: "Trip Cancellation: Named vs Justified vs CFAR Explained"
-description: "Compare the three main types of travel cancellation cover. Learn what triggers a refund, the proof required, and how to select the right policy for your trip."
+title: "Trip cancellation cover: named, justified and any-reason options explained"
+seoTitle: "Trip Cancellation Cover: Named, Justified and CFAR"
+description: "Compare cancellation definitions, claim evidence, deductibles, partial refunds and deadlines without confusing justified reasons with true CFAR."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 3
+readingTime: 4
 featured: false
 order: 10
 updatedDate: 2026-12-19
@@ -23,9 +23,9 @@ faqs:
   - q: "What is a \"named reason\" in cancellation insurance?"
     a: "A reason listed one by one in the policy, such as serious illness, accident, death of a close relative, damage to your home or redundancy. If your reason is not on the list, the claim is refused."
   - q: "What does \"any justified reason\" mean?"
-    a: "Any event that is external, sudden, unforeseeable and outside your control, which you can prove with documents. It is much broader than a list, but it is not a free cancellation."
+    a: "Events meeting the specific contract definition, often unforeseen and outside your control, supported by evidence. Exclusions and limits still apply."
   - q: "Which cover has the highest excess?"
-    a: "Usually the broader the cover, the higher the excess. \"Any justified reason\" often carries a percentage excess, and cancellation without proof even more."
+    a: "It varies by insurer and reason. Compare fixed and percentage excesses, benefit limits and partial repayment conditions."
 ---
 
 When comparing travel insurance, two policies may both state "cancellation included" while offering vastly different levels of protection. The critical distinction lies in which specific circumstances trigger a refund. Understanding these categories is essential for ensuring you are adequately protected before you book.
@@ -39,12 +39,12 @@ These policies operate on a closed-list basis. The insurer provides a specific s
 - Serious damage to your home or business premises;
 - Redundancy, or a summons to court.
 
-Strengths: These policies typically carry the lowest premiums and often feature low or zero excess for medical-related claims.
-Weakness: If your specific situation is not explicitly listed, the claim will be declined. This excludes common issues such as work emergencies, missed airport connections, or minor illnesses that prevent travel. Coverage depth varies significantly between providers; some policies list only 1 or 2 events, while others include several dozen.
+Strengths: A named-reason policy can suit specific concerns. Premiums and excesses depend on the product and reason.
+Weakness: If your specific situation is not explicitly listed, the claim will be declined. This excludes common issues such as work emergencies, missed airport connections, or minor illnesses that prevent travel. Coverage varies significantly between providers. Check the complete list, definitions and exclusions.
 
 ## 2. Any Justified Reason
 
-Rather than relying on a rigid list, these policies provide cover for any event that meets specific criteria. To qualify, the event must be:
+Rather than relying on a rigid list, these policies may cover more events if they meet the defined criteria and exclusions. To qualify, the event must be:
 
 - External and independent of your own actions;
 - Sudden and unforeseeable at the time of purchase;
@@ -55,26 +55,26 @@ This approach covers many scenarios that a standard list would exclude. However,
 
 ## 3. Cancel for Any Reason (CFAR)
 
-This is the most flexible option, requiring no specific reason or proof for cancellation. However, refunds are partial, typically ranging from 50% to 75% of the non-refundable costs. Strict timing conditions apply to when you can purchase this cover. For more details, consult our [CFAR guide](/guides/cancel-for-any-reason-travel-insurance-guide).
+True CFAR may allow cancellation without a named reason, but proof of cancellation and costs is still required. A partial reimbursement percentage applies; for example, [Travel Insured International](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) advertises up to 75% subject to conditions. This is an external example, not confirmed availability through Voyelis. Strict timing conditions apply to when you can purchase this cover. For more details, consult our [CFAR guide](/guides/cancel-for-any-reason-travel-insurance-guide).
 
 ## Comparison of Cancellation Cover
 
 | Feature | Named Reasons | Any Justified Reason | Cancel for Any Reason |
 | --- | --- | --- | --- |
-| Reason needed | Yes, from the list | Yes, any unforeseeable event | No |
-| Proof needed | Yes | Yes | No |
-| Typical refund | Up to 100% minus excess | Up to 100% minus excess | 50%–75% |
-| Excess | Low | Often a percentage | Built into the partial refund |
-| Price | Lowest | Higher | Highest |
+| Reason needed | Yes, from the list | Yes, as defined in the contract | No named reason |
+| Proof needed | Event and expenses | Event and expenses | Cancellation and expenses, according to terms |
+| Refund | Eligible costs subject to limits and excess | Eligible costs subject to limits and excess | Contractual fraction |
+| Excess | Depends on reason | Depends on reason, sometimes a percentage | Check conditions |
+| Price | Compare quotes | Compare quotes | Check added cost |
 
 ## How to Select the Right Policy
 
-1. Identify your primary concerns. If your main worry is illness or family emergencies, named reasons policies are often sufficient and more cost-effective.
+1. Identify your primary concerns. If your main worry is illness or family emergencies, check whether the named reasons include that person, illness and severity, and compare the price.
 2. Assess your lifestyle. If you are self-employed, have frequent work changes, or care for elderly relatives, "any justified reason" cover offers necessary flexibility for the unexpected.
 3. Evaluate non-refundable costs. The more capital you have tied up in non-refundable bookings, the more value you will find in broader cancellation protection.
 4. Scrutinise the excess. Even within the "any justified reason" category, policies can differ significantly in their excess structures and total limits.
 
-On Voyelis, every offer is clearly marked as "Listed reasons" or "Any justified reason." Always review the IPID and full policy conditions before purchasing to confirm the specific terms. You can [Compare cancellation cover](/compare?purpose=cancellation) to view available options.
+Where a cancellation type is provided in the comparison, use it as a starting point. Verify the wording and do not assume broad justified-reason cover is CFAR. Always review the IPID and full policy conditions before purchasing to confirm the specific terms. You can [Compare cancellation cover](/compare?purpose=cancellation) to view available options.
 
 ## Further Guidance
 

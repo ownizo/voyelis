@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: buy-abroad
-title: "Can you buy travel insurance after you have already left home?"
-seoTitle: "Buying Travel Insurance After Departure: Is It Possible?"
-description: "Discover if you can purchase travel insurance while already abroad. Learn about waiting periods, coverage limitations, and how to find policies for your current trip."
+title: "Buying travel insurance after departure: eligibility and waiting periods"
+seoTitle: "Travel Insurance After Departure: What Is Covered?"
+description: "Already abroad? Check which policies allow late purchase, when benefits start, how waiting periods work and what happens to events before purchase."
 category: buying
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -16,24 +16,24 @@ sources:
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition
 faqs:
   - q: Can I buy travel insurance if I have already left?
-    a: Yes, with some insurers. Most apply a waiting period (often a few days) before cover starts, and none cover illnesses, injuries or events that began before you bought the policy.
+    a: Some policies allow purchase after departure, sometimes with a waiting period. Verify the start time, eligibility and pre-existing-event exclusions.
   - q: Why is there a waiting period?
     a: To prevent people from buying insurance only once they know they need it. Accidents may be covered sooner than illness, depending on the policy.
   - q: Does Voyelis show offers for travellers already abroad?
-    a: Enter your real dates. If your departure date is today or in the past, only offers that accept travellers already abroad can be shown, if any are available for your residence and destination.
+    a: Enter your actual departure and return dates. Ask HelloSafe or the insurer to confirm that any displayed policy allows a trip already in progress.
   - q: "Can you buy travel insurance when you are already abroad?"
     a: "Yes, with some insurers. Expect a waiting period before cover starts, no cover for events that began before you bought the policy, and no cancellation cover for the trip you are already on."
   - q: "Is there travel insurance with no waiting period after departure?"
     a: "Some policies sold to travellers already abroad cover accidents from the start and apply the waiting period only to illness; others apply it to everything. Read the start-of-cover clause in the conditions, and keep the confirmation of the exact date and time cover begins."
   - q: "Can I buy travel insurance after departure if I am already ill or injured?"
-    a: "You can buy it, but the illness or injury will not be covered, because it started before the policy. Only new, unrelated events after the waiting period are covered."
+    a: "Seek medical help if needed; a new insurance policy is not a way to fund an event already underway. Eligibility and subsequent cover depend on the terms."
   - q: "Does travel insurance cost more if I buy it abroad?"
-    a: "The price depends mainly on destination, trip length, age and cover. In our 10 December 2026 quotes for a UK resident booked in advance, 14 days started at £28.92 for Spain or Thailand and £41.17 for the USA. Policies that accept travellers already abroad are fewer, so the cheapest one may not be available."
+    a: "Premiums depend on the profile and policy. A price for a future trip cannot be used as evidence of the rate or eligibility for a trip already underway."
   - q: "My travel insurance expires while I am abroad: what can I do?"
     a: "Ask your insurer to extend before the end date, because many only extend an active policy. If that is not possible, buy a new policy that accepts travellers already abroad and expect a waiting period. See our guide on travel insurance that expires abroad."
 compare:
   purpose: leisure
-answer: "yes, sometimes. You can buy travel insurance after departure or while already abroad with a number of insurers, but expect a **waiting period** before cover starts and **no cover** for anything that had already happened or started. Cancellation of the trip you are on is not available."
+answer: "Sometimes, if the policy explicitly allows purchase after departure. Waiting periods and accident exceptions vary; insurance is not retroactive. Cancellation of an already-started trip is generally unavailable. Use real dates and confirm eligibility and benefit start times before paying."
 quoteWidget: true
 priceTable: true
 ---
@@ -46,14 +46,14 @@ When you buy a policy after your trip has already begun, insurers apply strict r
 
 | Point | Usual rule |
 | --- | --- |
-| Start of cover | After a waiting period (often 1–7 days; accidents sometimes sooner) |
+| Start of cover | Check the specific waiting period and any limited accident exception |
 | Prior events | Anything that started before purchase is excluded |
 | Cancellation | Not available for a trip already started |
 | Proof | Some insurers ask for a declaration of good health |
 
 ## How Waiting Periods Affect Your Coverage
 
-Most insurers impose a waiting period—typically between 1 and 7 days—before your cover becomes active. This is designed to prevent travellers from purchasing insurance only after they realise they need medical attention. During this time, you are generally not covered for illnesses, though some policies may offer immediate cover for accidents.
+Policies sold after departure may impose a waiting period. The original 1–7 day range is illustrative, not a market-wide rule. For example, [World Nomads' EU guidance](https://www.worldnomads.com/eu/travel-insurance/whats-covered/buy-away-from-home) describes a possible 72-hour wait; that is an external example, not a guarantee of availability through Voyelis. This is designed to prevent travellers from purchasing insurance only after they realise they need medical attention. During this time, you are generally not covered for illnesses, though some policies may offer immediate cover for accidents.
 
 ### Practical Example of a 72-Hour Waiting Period
 
@@ -62,19 +62,19 @@ If you purchase a policy on day 10 of your trip with a 72-hour waiting period fo
 | When it happens | Accident | Illness |
 | --- | --- | --- |
 | Day 9 (before you bought) | Not covered | Not covered |
-| Day 11 (within the waiting period) | Covered if the policy covers accidents from the start | Not covered |
-| Day 14 (after the waiting period) | Covered | Covered, if it did not start before |
+| Day 11 (within the waiting period) | Only if the policy's accident exception applies | Not covered in this hypothetical example |
+| Day 14 (after the waiting period) | Potentially covered, subject to the terms | Potentially covered if new and otherwise eligible |
 
 Always review the start-of-cover clause in the policy documentation before purchasing to understand exactly when your protection begins.
 
 ## What Is Covered and What Is Excluded
 
-When buying insurance mid-trip, your coverage is limited to new, unforeseen events that occur after the waiting period has elapsed. You cannot claim for anything that was known or had already started before the policy was purchased.
+When buying mid-trip, benefits usually apply only to eligible new events after their respective start times. Some policies have limited accident exceptions or separate exclusions. You cannot claim for anything that was known or had already started before the policy was purchased.
 
 ### Coverage Overview
 
 * **Usually covered (after waiting period):** Emergency medical treatment for new illnesses or injuries, medical repatriation, personal liability, and baggage (if included in your plan).
-* **Usually not covered:** Pre-existing conditions or any event that started before purchase, cancellation of the trip you are already on, events already announced (such as strikes or storms), and any medical treatment you travelled specifically to obtain.
+* **Check exclusions:** A new policy is not retroactive. Pre-existing conditions, announced events and travel for planned treatment may be excluded; cancellation of a trip already underway is generally unavailable.
 
 ## Why Travellers Buy Insurance While Abroad
 
@@ -86,7 +86,7 @@ There are several common reasons why you might find yourself needing to buy cove
 
 ## How to Find a Policy
 
-To find out if a policy is available for your current situation, use our comparison tool. Enter your actual departure date, your country of residence, and your destination. If your departure date is in the past, the system will filter for insurers that accept travellers already abroad. 
+To find out if a policy is available for your current situation, use our comparison tool. Enter your actual departure date, your country of residence, and your destination. Do not change your departure date to obtain a quote. If a result appears, confirm explicitly with HelloSafe or the insurer that it permits purchase after departure for your profile. If none fits, look for a specialist policy. 
 
 1. Input your real dates to see available offers.
 2. Carefully read the waiting period requirements.
@@ -97,6 +97,6 @@ For further guidance on medical coverage, you may refer to [MoneyHelper (UK) —
 
 ## The Advantage of Buying Before You Go
 
-While buying abroad is a viable safety net, it is always better to secure your insurance when you first book your trip. This ensures you have cancellation cover from day one and avoids the inconvenience of waiting periods. For more information, see our guide on [when to buy travel insurance](key:when-to-buy).
+While buying abroad is a viable safety net, it is always better to secure your insurance when you first book your trip. If you choose cancellation cover, an early purchase may protect eligible future events once that benefit takes effect. Check its own purchase deadline, waiting period and exclusions. For more information, see our guide on [when to buy travel insurance](key:when-to-buy).
 
 [Compare policies with your real dates](page:compare)

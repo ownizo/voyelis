@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: pre-existing
-title: "Assurance voyage et maladies préexistantes : guide de couverture"
-seoTitle: "Assurance voyage et maladies préexistantes : bien choisir"
-description: "Découvrez comment les assureurs traitent les maladies préexistantes, l'importance de la déclaration et nos conseils pour voyager sereinement avec une pathologie."
+title: "Maladies préexistantes et assurance voyage : exclusions et conditions"
+seoTitle: "Assurance Voyage et Maladies Préexistantes : Conditions"
+description: "Comparez les conditions des assurances voyage avec antécédents médicaux : stabilité, hospitalisation, exclusions, déclaration et confirmation écrite."
 category: medical
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -12,7 +12,7 @@ order: 40
 ctaLabel: Comparer les contrats couvrant les maladies préexistantes
 picks:
   title: "Les contrats de notre comparateur qui couvrent les maladies préexistantes"
-  intro: "Les contrats accessibles dépendent de votre pays de résidence. Voici ceux que le comparateur affiche actuellement avec les maladies préexistantes indiquées comme couvertes."
+  intro: "Exemples du catalogue et des simulations de décembre 2026. Vérifiez la couverture précise de votre pathologie, sans présumer une acceptation."
   button: "Comparer les contrats"
   disclaimer: "Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe."
   groups:
@@ -22,72 +22,72 @@ picks:
           insurer: "Mutuaide"
           badge: "Voyage unique"
           points:
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
-            - "Voyageurs jusqu’à 99 ans"
-            - "Annulation pour tout motif justifié, jusqu’à 12 000 €"
-            - "Frais médicaux jusqu’à 300 000 €"
+            - "Affections non stabilisées ou récemment hospitalisées exclues"
+            - "Limite catalogue 99 ans, selon profil"
+            - "Annulation selon option, motifs et franchises"
+            - "Frais médicaux en Europe 300 000 €, franchise 30 € dans le devis"
         - name: "SafeTrip Tourism"
           insurer: "AIG"
           badge: "Voyage unique"
           points:
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
-            - "Voyageurs jusqu’à 98 ans"
-            - "Frais médicaux jusqu’à 500 000 €"
-            - "Annulation jusqu’à 12 000 €"
-      note: "Plusieurs voyages par an ? Les contrats annuels Go Annual (Mutuaide) et Safe World couvrent aussi les maladies préexistantes, jusqu’à 79 ans."
+            - "Affections non consolidées exclues ; couverture précise à confirmer"
+            - "Limite catalogue 98 ans, selon profil"
+            - "Frais médicaux 500 000 € dans le devis, franchise selon conditions"
+            - "Annulation selon garanties souscrites et conditions"
+      note: "Go Annual et Safe World sont des exemples annuels avec des exclusions médicales propres ; vérifiez stabilité, hospitalisation et limite d’âge."
     - market: intl
       items:
         - name: "Safe World"
           insurer: "Mutuaide"
           badge: "Annuel multivoyage"
           points:
-            - "Proposé aux résidents du Royaume-Uni"
-            - "Maladies préexistantes indiquées comme couvertes (sous conditions)"
-            - "Voyageurs jusqu’à 79 ans, 90 jours maximum par voyage"
-            - "Annulation pour tout motif justifié"
-      note: "En voyage unique, le comparateur n’affiche actuellement aucun contrat couvrant les maladies préexistantes pour une résidence au Royaume-Uni, aux États-Unis ou en Australie ; aucun contrat annuel n’est proposé aux résidents des États-Unis et d’Australie."
+            - "Exemple annuel pour résidence britannique ; disponibilité selon profil"
+            - "Antécédents soumis aux conditions et exclusions du contrat local"
+            - "Limites catalogue 79 ans et 90 jours par voyage"
+            - "Annulation selon motifs, plafonds et franchises"
+      note: "Une simulation britannique à 65 ans avait affiché Safe Start avec une indication de couverture des antécédents sous conditions. Ne généralisez pas à d’autres pays, âges ou états de santé."
 related: [medical-cover, cost, pregnancy, how-to-compare]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Qu’est-ce qu’une maladie préexistante ?
-    a: Les définitions varient, mais il s’agit généralement de toute maladie, blessure ou symptôme ayant donné lieu à un traitement, des examens ou un avis médical dans une période donnée avant la souscription (souvent deux à cinq ans), ou en cours d’investigation.
+    a: La définition dépend du contrat. Elle peut inclure des symptômes, traitements, examens, hospitalisations ou affections connus avant la souscription, selon une période de référence propre au produit.
   - q: Que se passe-t-il si je ne déclare pas une maladie ?
     a: L’assureur peut refuser les sinistres liés à cette maladie et, en cas de fausse déclaration intentionnelle, invoquer la nullité du contrat. Vous risquez alors de payer seul les frais médicaux.
   - q: Puis-je être couvert si ma maladie n’est pas stabilisée ?
-    a: Certains assureurs acceptent avec surprime ou exclusion, d’autres refusent. Voyager contre avis médical est exclu par presque tous les contrats.
+    a: Certains assureurs peuvent accepter des conditions particulières, exclure l’affection ou refuser le risque. Demandez une confirmation et discutez de votre aptitude au voyage avec votre médecin.
 compare:
   purpose: leisure
-answer: "beaucoup d’assurances voyage excluent les maladies préexistantes par défaut, ne les couvrent que si elles sont stabilisées, ou les acceptent après déclaration, parfois avec surprime. Règle d’or : déclarez tout ce que le questionnaire demande et vérifiez la ligne « maladies préexistantes » avant de souscrire. Beaucoup de contrats français couvrent la **rechute ou l’aggravation imprévisible** d’une maladie connue, mais pas les soins programmés."
+answer: "Les clauses relatives aux antécédents varient : exclusion, garanties sous conditions ou acceptation spécifique. Répondez précisément aux questions éventuelles, vérifiez les critères de stabilité et les exclusions même sans questionnaire, puis faites confirmer la couverture de votre situation. Les soins programmés ne sont généralement pas couverts par une assurance voyage."
 quoteWidget: true
 priceTable: true
 ---
 
 ## La définition des maladies préexistantes
 
-Les assureurs considèrent généralement comme « préexistant » tout état de santé, blessure ou symptôme dont vous aviez connaissance avant la souscription. Les clauses contractuelles scrutent souvent les deux à cinq années précédant la date d'achat. Sont principalement visés :
+Les assureurs considèrent généralement comme « préexistant » tout état de santé, blessure ou symptôme dont vous aviez connaissance avant la souscription. La période de référence dépend du contrat ; elle peut être différente pour chaque pathologie. Ne déduisez pas une règle générale de durée. Sont principalement visés :
 
 - Les pathologies chroniques (diabète, cardiopathie, asthme, épilepsie…) ;
 - Les examens médicaux en cours ou les interventions chirurgicales programmées ;
 - Les traitements médicamenteux réguliers ;
 - Les hospitalisations récentes.
 
-La notion de **stabilité** est déterminante : de nombreux assureurs exigent qu'aucun changement de traitement ni aucune nouvelle hospitalisation n'ait eu lieu durant une période de référence, souvent comprise entre 3 et 12 mois avant le départ.
+La notion de **stabilité** peut être déterminante. Les événements pris en compte (hospitalisation, changement de traitement, rechute ou examens) et leur période de référence varient selon le produit.
 
 ## Les trois approches de couverture
 
 | Approche | Conséquence |
 | --- | --- |
 | Exclusion | Tout soin lié à la pathologie est exclu |
-| Couverture si stabilisée | Prise en charge si la condition de stabilité est respectée |
+| Couverture si stabilisée | Vérifier les critères de stabilité et toutes les autres exclusions |
 | Couverture après déclaration | Questionnaire requis ; acceptation, surprime ou exclusion ciblée |
 
-Sur Voyelis, les résultats affichent, lorsque l’assureur la communique, la ligne « maladies préexistantes ». Si la mention « Non inclus » apparaît, cela signifie que la garantie correspondante n’est pas incluse ; vérifiez la portée exacte des exclusions dans la notice.
+Sur Voyelis, les résultats affichent, lorsque l’assureur la communique, la ligne « maladies préexistantes ». Une mention « inclus » ne garantit pas la couverture d’une pathologie précise ; une mention absente ou « non inclus » ne doit pas être interprétée comme une acceptation. Les conditions générales et particulières sont déterminantes. Dans les devis français du 19 décembre 2026, Go Protect excluait notamment les affections non stabilisées ou récemment hospitalisées. SafeTrip Tourism excluait les affections non consolidées et le catalogue ne confirmait pas une garantie individuelle. Go Annual excluait les affections non stabilisées et Safe World les affections préexistantes après hospitalisation dans les six mois précédant le départ.
 
 ## L'importance capitale de la déclaration
 
-En cas de sinistre, l'assureur examinera votre dossier médical. Une pathologie non déclarée peut entraîner un refus total de prise en charge. Dans des pays comme les [États-Unis](key:usa), où les coûts hospitaliers sont extrêmement élevés, une telle omission peut avoir des conséquences financières dramatiques. Déclarez toute condition, même mineure, si le questionnaire le demande explicitement. Pour plus d'informations sur les soins à l'étranger, consultez le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
+En cas de sinistre, l'assureur examinera votre dossier médical. Une omission peut avoir des conséquences sur le contrat ou l’indemnité selon les questions posées, les circonstances et le droit applicable. Pour les contrats relevant du droit français, [l’article L113-8 du Code des assurances](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006792058/2026-06-09) prévoit la nullité pour certaines réticences ou fausses déclarations intentionnelles. Dans des pays comme les [États-Unis](key:usa), où les coûts hospitaliers sont extrêmement élevés, une telle omission peut avoir des conséquences financières dramatiques. Déclarez toute condition, même mineure, si le questionnaire le demande explicitement. Pour plus d'informations sur les soins à l'étranger, consultez le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
 
 ## Exclusions habituelles à vérifier
 
@@ -99,12 +99,12 @@ Les contrats d'assurance voyage ne sont pas des outils de prise en charge de soi
 
 ## Conseils pratiques pour les voyageurs
 
-1. Emportez vos médicaments pour toute la durée du séjour, avec une marge de sécurité, dans leurs emballages d'origine accompagnés de l'ordonnance.
+1. Demandez à votre médecin ou pharmacien comment préparer les médicaments nécessaires et vérifiez les règles de transport et d’importation, notamment pour l’ordonnance et les emballages.
 2. Vérifiez les restrictions locales : des pays comme le [Japon](key:japan) et [Singapour](key:singapore) imposent des règles strictes sur l'importation de certains médicaments.
-3. Munissez-vous d'un résumé médical traduit en anglais.
+3. Si utile, préparez un résumé médical avec les professionnels qui vous suivent et gardez-le en sécurité.
 4. Si vous avez plus de 65 ans, consultez notre guide dédié à l'[assurance voyage senior](product:senior).
 5. La grossesse fait l'objet de règles spécifiques ; référez-vous à notre guide sur l'[assurance voyage et grossesse](key:pregnancy).
 
 ## À retenir
 
-Un contrat d'assurance bon marché qui exclut votre pathologie risque de vous laisser sans protection face au risque le plus probable. Avant de souscrire, comparez systématiquement la ligne « maladies préexistantes », soyez parfaitement honnête lors de la déclaration et conservez précieusement la confirmation écrite de votre assureur.
+Un contrat qui exclut votre pathologie peut laisser les frais qui y sont liés à votre charge, même si d’autres événements sont assurés. Avant de souscrire, comparez systématiquement la ligne « maladies préexistantes », soyez parfaitement honnête lors de la déclaration et conservez précieusement la confirmation écrite de votre assureur.

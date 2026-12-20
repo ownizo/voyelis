@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: when-to-buy
-title: "Quand souscrire une assurance voyage : le timing idéal"
-seoTitle: "Quand souscrire une assurance voyage ? Guide pratique"
-description: "Pour bénéficier de la garantie annulation, souscrivez dès la réservation. Découvrez pourquoi anticiper est crucial pour votre protection."
+title: "Quand souscrire une assurance voyage : réservation, annulation et départ"
+seoTitle: "Quand Souscrire son Assurance Voyage et Annulation ?"
+description: "Découvrez quand souscrire selon vos frais non remboursables, le délai d’achat, la date d’effet de l’annulation et les garanties médicales."
 category: buying
 pubDate: 2026-11-29
 readingTime: 2
@@ -17,23 +17,23 @@ faqs:
   - q: Puis-je souscrire après avoir réservé mes vols ?
     a: Oui, c’est même le meilleur moment. Certaines garanties annulation doivent être souscrites dans un délai après la réservation ; vérifiez les conditions.
   - q: Est-il trop tard la semaine du départ ?
-    a: Non pour les frais médicaux. Pour l’annulation, seuls les événements inconnus à la souscription sont couverts.
+    a: Cela dépend des délais de souscription du contrat et de sa date d’effet. Pour l’annulation, un événement nouveau doit aussi correspondre à un motif garanti.
   - q: Le prix change-t-il si je souscris tôt ?
-    a: La prime dépend surtout de la destination, de la durée, de l’âge et du prix du voyage, pas de la date de souscription. Souscrire tôt apporte en plus la protection annulation pendant les mois d’attente.
+    a: Le tarif dépend du profil, des dates, des garanties et de la tarification de l’assureur. Souscrire tôt peut offrir une période d’annulation plus longue si elle est incluse et a pris effet.
 updatedDate: 2026-12-19
 ---
 
-La règle d'or pour tout voyageur est simple : souscrivez votre assurance voyage dès le moment où vous réservez votre première prestation non remboursable. Que ce soit un vol, un hôtel ou une expérience Viator, cette anticipation est la seule façon de garantir une protection efficace contre les imprévus qui pourraient survenir entre la réservation et le jour du départ.
+La règle d'or pour tout voyageur est simple : souscrivez votre assurance voyage dès le moment où vous réservez votre première prestation non remboursable. Que ce soit un vol, un hôtel ou une expérience Viator, cette anticipation permet de vérifier rapidement les délais de souscription et de réduire la période sans garantie annulation, si vous choisissez cette option.
 
 ## Pourquoi anticiper est indispensable
 
-Souscrire dès la réservation active immédiatement la garantie annulation. Si une maladie, un accident ou une urgence familiale survient dans les mois précédant votre voyage, vous êtes couvert. Plus important encore, les assureurs excluent les événements dits "connus". Si une grève est annoncée ou si une tempête est nommée avant que vous ne souscriviez, ces événements ne seront pas pris en charge. En souscrivant tôt, vous vous protégez contre ces aléas avant qu'ils ne deviennent des faits avérés.
+L’annulation peut prendre effet dès la souscription, mais certains contrats prévoient une carence ou des délais spécifiques. Une maladie, un accident ou une urgence familiale ne donne droit à remboursement que si le motif et les conditions de garantie sont remplis. Plus important encore, les assureurs excluent les événements dits "connus". Si une grève est annoncée ou si une tempête est nommée avant que vous ne souscriviez, ces événements ne seront pas pris en charge. Une souscription anticipée réduit ce risque sans supprimer les exclusions, franchises ou obligations de preuve.
 
 De plus, certains contrats imposent des délais stricts : la garantie annulation doit parfois être souscrite dans un nombre de jours limité après le premier paiement. Vérifiez toujours les conditions générales de votre contrat pour ne pas perdre ce droit.
 
 ## Quand une souscription tardive est acceptable
 
-Si vous n'avez engagé aucun frais remboursable et que vous cherchez uniquement une couverture pour les frais médicaux, vous pouvez attendre. Si vous possédez déjà un [contrat annuel](key:annual), vous êtes généralement couvert pour vos déplacements tout au long de l'année sans avoir à souscrire à chaque fois.
+Si vous n’avez pas de frais non remboursables et cherchez seulement une garantie médicale, vérifiez la date limite de souscription et le début des garanties. Si vous possédez un [contrat annuel](key:annual), vérifiez chaque destination, la durée maximale par voyage, les exclusions et la validité.
 
 ## Que faire si vous êtes déjà en voyage ?
 
@@ -43,8 +43,8 @@ Pour toute question sur la prise en charge des soins de santé, vous pouvez cons
 
 ## Résumé pour votre décision
 
-- **Dès la réservation :** Indispensable pour la garantie annulation.
-- **Avant le départ :** Suffisant pour la couverture médicale si rien n'est payé.
+- **Dès la réservation :** Comparez l’annulation, son délai de souscription et son point de départ.
+- **Avant le départ :** Vérifiez le délai d’achat et la date d’effet de la couverture médicale.
 - **Après le départ :** Options limitées avec carence, à éviter autant que possible.
 
-Le meilleur jour pour souscrire reste invariablement le jour où vous validez votre réservation.
+La première réservation non remboursable est un bon moment pour examiner vos besoins et les conditions, sans présumer que toute annulation sera remboursée.

@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: senior-cruise-75
-title: "Assurance croisière pour les seniors de 75 ans et plus"
-description: "Vous avez 75 ans ou plus et prévoyez une croisière ? Découvrez comment choisir une assurance voyage adaptée aux spécificités maritimes et aux limites d'âge des assureurs."
+title: "Croisière après 75 ans : vérifier son assurance voyage avant de réserver"
+description: "Préparez votre croisière après 75 ans : soins à bord, évacuation en mer, escales, annulation, âge limite et exclusions médicales à examiner."
 category: trip-types
 pubDate: 2026-12-17
-readingTime: 2
+readingTime: 3
 order: 49
-seoTitle: "Assurance croisière seniors 75 ans et plus : Guide"
+seoTitle: "Assurance croisière après 75 ans : les garanties à vérifier"
 compare:
   ages: [76]
   purpose: cruise
@@ -29,11 +29,11 @@ Partir en croisière après 75 ans demande une préparation rigoureuse. Ce type 
 
 ## Les points de vigilance avant toute réservation
 
-Avant de valider votre réservation, assurez-vous que votre contrat d'assurance voyage couvre explicitement les croisières. Vérifiez que la protection s'étend au navire lui-même, aux excursions terrestres et à chaque escale prévue sur votre itinéraire. Il est crucial de comprendre les modalités d'organisation des soins médicaux à bord, les conditions de débarquement médicalisé et les procédures d'évacuation sanitaire, souvent complexes en mer.
+Avant de réserver, vérifiez que le contrat envisagé accepte le type de croisière et votre âge. Vérifiez que la protection s'étend au navire lui-même, aux excursions terrestres et à chaque escale prévue sur votre itinéraire. Demandez à l’assureur comment sont organisés les soins à bord, le débarquement médicalisé et l’évacuation en mer. Ces prestations peuvent relever de garanties et de plafonds distincts. La CEAM ne couvre pas le sauvetage ni le rapatriement.
 
 ## Analyse d'un scénario type
 
-Si votre voyage inclut un vol d'approche, une nuit d'hôtel avant l'embarquement et votre cabine, votre assurance doit couvrir l'ensemble de ces prestations. En cas de retard de vol entraînant une correspondance manquée, vérifiez que votre contrat prend en charge les nuits d'hôtel perdues et le remboursement des frais non récupérables liés à votre croisière.
+Si vous réservez un vol d’approche, une nuit d’hôtel et une cabine, vérifiez quelles prestations sont assurables et si elles entrent toutes dans la base de calcul de l’annulation ou de l’interruption. Un retard de vol qui vous fait manquer l’embarquement ne déclenche pas automatiquement un remboursement des nuits perdues ou de la croisière. Lisez les motifs garantis, les seuils et les justificatifs et vérifiez aussi les obligations de l’organisateur.
 
 ## Décrypter votre contrat d'assurance
 
@@ -44,7 +44,7 @@ Prenez le temps de lire attentivement les conditions générales, notamment sur 
 - Les plafonds de garantie, le montant de la franchise, les exclusions liées aux antécédents médicaux et les justificatifs requis.
 - Le montant des frais non récupérables, la liste des motifs d'annulation couverts et le délai limite pour souscrire la garantie annulation.
 
-Ne vous limitez pas à comparer le montant de la prime. Consultez également notre [guide dédié aux croisières](key:cruise), les spécificités des [contrats après 80 ans](key:over-80) et les [offres adaptées aux seniors](product:senior). Le comparateur HelloSafe vous présente les solutions disponibles en fonction des informations que vous avez saisies.
+Ne vous limitez pas à comparer le montant de la prime. Consultez également notre [guide dédié aux croisières](key:cruise), les spécificités des [contrats après 80 ans](key:over-80) et les [offres adaptées aux seniors](product:senior). Le comparateur Voyelis présente des offres distribuées par HelloSafe selon le profil saisi. Une offre affichée ne confirme pas à elle seule l'acceptation d'un état de santé ou d'un sinistre.
 
 ## Obtenir une confirmation écrite
 

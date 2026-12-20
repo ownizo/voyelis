@@ -1,8 +1,8 @@
 ---
 lang: en
 translationKey: cancellation
-title: "Trip Cancellation Insurance: A Practical Guide to Protection"
-description: "Understand how trip cancellation insurance works, what costs are covered, and why buying early is essential for your travel protection."
+title: "Trip cancellation insurance: eligible reasons, deadlines and refunds"
+description: "Check how cancellation cover works, eligible non-refundable costs, named and justified reasons, purchase deadlines and the documents to keep."
 category: cancellation
 pubDate: 2026-11-27
 readingTime: 3
@@ -20,15 +20,15 @@ sources:
     url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm
 faqs:
   - q: Can I buy cancellation insurance after booking?
-    a: Yes, but buy it as early as possible. Many insurers require purchase within a set number of days after booking for full cover, and a reason that already existed when you bought the policy is never covered.
+    a: Often possible, subject to the deadline and effective date of cover. Check the treatment of known circumstances, exclusions and the eligible cancellation reasons.
   - q: Does cancellation insurance cover a change of mind?
-    a: No. A change of plans without a covered reason is not refunded. Only "cancel for any reason" products, which are rare and more expensive, offer that, usually with a partial refund.
+    a: Standard cancellation requires a covered reason. CFAR, where available, may allow cancellation without a named reason, subject to separate conditions and a partial benefit.
   - q: What amount should I insure?
     a: The total non-refundable cost of the trip for the whole group — flights, accommodation, tours and deposits — not just the part you have already paid.
-seoTitle: "Trip Cancellation Insurance: How It Works and What It Covers"
+seoTitle: "Trip Cancellation Insurance: Reasons, Costs and Claims"
 ---
 
-Booking a trip months in advance is an exciting commitment, but it also introduces financial risk. Trip cancellation insurance is designed to mitigate this by refunding non-refundable travel costs if you are forced to cancel due to unforeseen, covered circumstances. As an intermediary, HelloSafe facilitates these policies, ensuring that travellers have a safety net when plans change unexpectedly.
+Booking a trip months in advance is an exciting commitment, but it also introduces financial risk. Trip cancellation insurance is designed to mitigate this by refunding non-refundable travel costs if you are forced to cancel due to unforeseen, covered circumstances. Voyelis compares offers distributed by HelloSafe; cover is provided by insurers according to the policy terms.
 
 ## Understanding What Is Refunded
 
@@ -53,19 +53,19 @@ Insurance providers generally categorise coverage into two distinct frameworks:
 - Legal summons or mandatory jury service.
 - Theft of essential identity documents shortly before your departure date.
 
-**Any Justified Reason:** These policies offer broader protection, covering any unforeseeable event beyond your control that can be substantiated with documentation. These often come with a higher excess.
+**Any Justified Reason:** These policies may cover a broader range of unexpected events beyond your control, if the policy definition, documentation and exclusions are satisfied. These often come with a higher excess.
 
 If you require flexibility without providing a specific reason, you may consider [cancel for any reason (CFAR)](/guides/cancel-for-any-reason-travel-insurance-guide) products. For a detailed breakdown of how these differ, consult our guide on [named reasons vs any justified reason](/guides/cancellation-insurance-types-explained).
 
-Important: Insurance never covers events that were foreseeable or already known at the time of purchase, nor does it cover a simple change of mind.
+Standard cancellation does not cover a simple change of mind or known events excluded by the contract. CFAR, where available, has separate eligibility, refund limits and deadlines.
 
 ## The Importance of Timing
 
-Purchase your policy as soon as you book your trip. Coverage typically begins the day the policy is issued, meaning any delay leaves you exposed. Furthermore, many insurers impose a strict deadline—often just a few days after your initial deposit—to qualify for the full range of covered reasons.
+Purchase your policy as soon as you book your trip. Cancellation cover may start at issue or after a specified waiting period. The start of other benefits can be different. Furthermore, many insurers impose a strict deadline—often just a few days after your initial deposit—to qualify for the full range of covered reasons.
 
 ## Calculating Your Insured Amount
 
-When you [compare policies](/compare?purpose=cancellation), you must declare the total non-refundable cost of the trip for the entire group, including any outstanding balances. Under-insuring your trip can result in only a proportional refund, leaving you out of pocket. Before purchasing, verify if your [credit card travel insurance](/guides/credit-card-travel-insurance-evaluation) already provides sufficient cancellation protection.
+When you [compare policies](/compare?purpose=cancellation), check how the policy calculates the insured amount, including non-refundable balances and all insured travellers. An insufficient sum or failure to meet full-cost requirements may restrict payment. Before purchasing, verify if your [credit card travel insurance](/guides/credit-card-travel-insurance-evaluation) already provides sufficient cancellation protection.
 
 ## Choosing Your Policy Type
 
@@ -74,7 +74,7 @@ When you [compare policies](/compare?purpose=cancellation), you must declare the
 
 ## Steps to Filing a Claim
 
-1. **Notify Providers Immediately:** Cancel your bookings with airlines, hotels, or tour operators as soon as the reason for cancellation arises. Insurers typically only cover the fees applicable on the date the event occurred.
+1. **Notify Providers Immediately:** Cancel your bookings with airlines, hotels, or tour operators as soon as the reason for cancellation arises. Check when cancellation must be notified and whether avoidable increases in fees are excluded.
 2. **Gather Documentation:** Secure all necessary evidence, such as medical certificates, death certificates, employer letters, or police reports.
 3. **Submit Your Claim:** Provide the insurer with your invoices, proof of cancellation fees, and supporting documentation within the timeframe specified in your policy conditions.
 

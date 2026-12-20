@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: flight-delay-cancellation
-title: "Vol retardé ou annulé : recours et assurance voyage"
-seoTitle: "Vol retardé ou annulé : vos droits et l'assurance voyage"
-description: "Face à un vol retardé ou annulé, comprenez vos droits selon le règlement 261/2004 et le rôle complémentaire de votre assurance voyage pour vos frais non remboursables."
+title: "Vol retardé ou annulé : droits des passagers et recours à l’assurance"
+seoTitle: "Vol Retardé ou Annulé : Droits et Assurance Voyage"
+description: "Vérifiez les droits actuels des passagers, la réforme applicable en octobre 2027 et les garanties d’assurance pour les pertes non remboursées."
 category: claims
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -21,30 +21,30 @@ faqs:
   - q: L’assurance voyage indemnise-t-elle un vol retardé ?
     a: Beaucoup de contrats versent un forfait au-delà d’un certain nombre d’heures, ou remboursent les frais raisonnables. Le retard doit relever d’un événement garanti et une attestation écrite de la compagnie est généralement exigée.
   - q: Faut-il d’abord réclamer à la compagnie ?
-    a: En général oui. L’assureur déduit ce que la compagnie doit au titre des droits des passagers ; certains demandent la preuve de votre réclamation.
+    a: Réclamez les sommes dues à la compagnie et respectez aussi les délais de notification de votre assureur. Les frais déjà remboursés ne sont généralement pas indemnisés deux fois ; les forfaits peuvent obéir à des règles différentes.
   - q: Un vol annulé par la compagnie permet-il d’annuler le séjour ?
     a: Si la compagnie annule, elle doit proposer remboursement ou réacheminement. Les pertes induites, comme un hôtel non remboursable, ne sont couvertes que si le contrat prévoit cet événement.
 ---
 
-En cas de perturbation aérienne, la hiérarchie des recours est claire : la compagnie aérienne est votre premier interlocuteur, tandis que l'assurance voyage intervient en complément pour couvrir les pertes financières annexes.
+En cas de perturbation aérienne, la hiérarchie des recours est claire : la compagnie aérienne est votre premier interlocuteur, tandis que l’assurance voyage peut intervenir en complément si les frais et la cause sont garantis.
 
 ## Les obligations de la compagnie aérienne
 
-Le règlement (CE) 261/2004 définit les droits fondamentaux des passagers. Pour les vols au départ de l'UE ou vers l'UE avec une compagnie européenne, vous pouvez prétendre à :
+Le règlement (CE) 261/2004 définit les droits fondamentaux des passagers. Pour les vols entrant dans le champ du règlement, notamment les départs de l’UE et certaines arrivées vers l’UE opérées par un transporteur européen, les droits peuvent inclure :
 
-- Une prise en charge immédiate : repas, boissons et hébergement en cas de retard important.
+- Une prise en charge : repas, boissons et hébergement si nécessaire, selon les seuils et conditions applicables.
 - Un choix entre le remboursement du billet ou un réacheminement si le vol est annulé.
-- Une indemnisation forfaitaire si votre vol arrive avec au moins 3 heures de retard ou est annulé, sauf en cas de circonstances extraordinaires (météo, par exemple).
+- Une indemnisation forfaitaire si l’arrivée est retardée d’au moins 3 heures ou en cas d’annulation sans préavis suffisant, sous réserve des exceptions et circonstances extraordinaires. La compagnie doit justifier l’exception invoquée.
 
 ## Évolution des droits au 23 octobre 2027
 
-Le règlement (UE) 2026/2202 entrera en vigueur le 23 octobre 2027. Pour tout voyage avant cette date, notamment durant les fêtes de fin d'année 2026, les règles actuelles prévalent. Les montants d'indemnisation de 250, 400 et 600 € restent inchangés, tout comme le seuil de 3 heures. Les nouveautés incluent un remboursement sous 7 jours, une capacité d'auto-réacheminement remboursable jusqu'à 400 % du prix du billet si la compagnie est défaillante après 3 heures, un délai de 9 mois pour réclamer et une limitation de l'hébergement à 3 nuits en cas de circonstances exceptionnelles. Plus d'informations sur les [nouvelles règles européennes sur les retards de vol](key:eu-flight-rules-2027).
+Le règlement (UE) 2026/2202 est entré en vigueur en octobre 2026 et s’appliquera à partir du 23 octobre 2027. Pour tout voyage avant cette date, notamment durant les fêtes de fin d'année 2026, les règles actuelles prévalent. Les montants d'indemnisation de 250, 400 et 600 € restent inchangés, tout comme le seuil de 3 heures. Les nouveautés incluent un remboursement dans les 7 jours après le choix du passager, le droit de rechercher un réacheminement dans certaines situations faute d’offre comparable sous 3 heures (frais nécessaires et raisonnables plafonnés à 400 % du prix des billets et frais d’intermédiation applicables), un délai de 9 mois pour réclamer l’indemnisation et une limite possible de 3 nuits d’hôtel si les conditions extraordinaires et les mesures raisonnables sont établies. Plus d'informations sur les [nouvelles règles européennes sur les retards de vol](key:eu-flight-rules-2027).
 
-Concernant les mouvements sociaux, la Cour de justice (affaire C-28/20 du 23 mars 2021) distingue les grèves internes à la compagnie, généralement indemnisables, des grèves externes (contrôle aérien, aéroport), considérées comme extraordinaires. Consultez le guide [grève, troubles, guerre et terrorisme](key:unrest-war) pour le calendrier des perturbations.
+Concernant les mouvements sociaux, la Cour de justice (affaire C-28/20 du 23 mars 2021) distingue les grèves internes à la compagnie, généralement indemnisables, des grèves externes qui peuvent constituer des circonstances extraordinaires, notamment celles du contrôle aérien. L’exonération d’indemnisation dépend des faits et des mesures raisonnables prises. Consultez le guide [grève, troubles, guerre et terrorisme](key:unrest-war) pour le calendrier des perturbations.
 
 ## Le rôle complémentaire de l'assurance voyage
 
-L'assurance intervient là où la compagnie s'arrête, notamment pour les frais induits ou les forfaits de retard.
+L’assurance peut compléter les droits de la compagnie pour des frais induits ou forfaits de retard effectivement prévus au contrat.
 
 | Garantie | Conditions habituelles |
 | --- | --- |
