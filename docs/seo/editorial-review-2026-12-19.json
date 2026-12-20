@@ -8785,5 +8785,587 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/attestation-assurance-voyage-visa-premier",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Obtenir une attestation d'assurance pour votre carte Visa Premier",
+        "value": "Attestation Visa Premier : comment la demander et vérifier sa validité"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Attestation Assurance Visa Premier : Guide et Procédure",
+        "value": "Attestation Visa Premier : demande et garanties"
+      },
+      {
+        "field": "description",
+        "expected": "Apprenez comment obtenir une attestation d'assurance pour votre carte Visa Premier et vérifiez si elle répond aux exigences de vos voyages.",
+        "value": "Obtenez votre attestation d’assistance Visa Premier, vérifiez les bénéficiaires, dates et plafonds, notamment pour un dossier de visa Schengen."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Pour obtenir ce document, vous devez contacter directement votre banque ou le service d'assistance associé à votre [Visa Premier](key:card-visa-premier).",
+        "value": "Demandez ce document à votre banque ou au service d’assistance de votre [Visa Premier](key:card-visa-premier). Visa France propose également de télécharger une [attestation d’assistance médicale et de rapatriement](https://www.visa.fr/services-en-ligne/faq/assistance-medicale.html)."
+      },
+      {
+        "expected": "les conditions de paiement obligatoires pour activer les garanties.",
+        "value": "les conditions de paiement propres à chaque garantie : Visa France distingue l’assistance médicale, accessible aux porteurs éligibles même si le voyage n’a pas été payé avec la carte, des garanties d’assurance soumises aux conditions de la notice."
+      },
+      {
+        "expected": "n'oubliez pas de signaler l'existence de tout autre contrat d'assurance lors d'une déclaration de sinistre.",
+        "value": "si plusieurs contrats indemnitaires couvrent le même intérêt contre le même risque, informez immédiatement chaque assureur des autres contrats ([article L121-4 du Code des assurances](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/))."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-carte-bancaire-sejour-plus-90-jours",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance carte bancaire et séjours de plus de 90 jours",
+        "value": "Carte bancaire et voyage de plus de 90 jours : quelles garanties subsistent ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance carte bancaire : limites au-delà de 90 jours",
+        "value": "Carte bancaire et voyage de plus de 90 jours"
+      },
+      {
+        "field": "description",
+        "expected": "Vous partez plus de 90 jours ? Comprenez les limites de l'assurance de votre carte bancaire et comment sécuriser votre couverture pour les longs séjours à l'étranger.",
+        "value": "Vérifiez les durées distinctes de l’assistance et de l’assurance carte bancaire, puis préparez une couverture adaptée avant un séjour prolongé."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La majorité des contrats limitent la couverture aux 90 premiers jours de votre déplacement. Au-delà, vos garanties d'assistance et d'assurance cessent généralement de s'appliquer, même si vous avez réglé vos prestations avec votre carte.",
+        "value": "Visa France indique que son assistance médicale s’applique pendant les 90 premiers jours du déplacement, sous réserve d’éligibilité. Les garanties d’assurance peuvent obéir à d’autres durées : consultez chacune des notices de votre banque, même si le voyage a été payé avec la carte."
+      },
+      {
+        "expected": "Les assureurs considèrent souvent ces retours comme une continuité du voyage initial, ce qui ne remet pas le compteur à zéro.",
+        "value": "Un bref retour ne réinitialise pas nécessairement les garanties : demandez à votre assureur comment le contrat définit un nouveau voyage."
+      },
+      {
+        "expected": "une option pertinente si vous multipliez les déplacements dans l'année.",
+        "value": "une option pour plusieurs voyages distincts dans l’année, sous réserve de la durée maximale de chaque séjour."
+      },
+      {
+        "expected": "En cas de sinistre, vous avez l'obligation de signaler l'existence d'un autre contrat lors de votre déclaration.",
+        "value": "En France, pour plusieurs contrats indemnitaires couvrant le même intérêt contre le même risque, informez immédiatement chaque assureur des autres contrats ([article L121-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/))."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-visa-infinite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Visa Infinite : guide des garanties et limites",
+        "value": "Visa Infinite à l’étranger : assistance, assurance et limites du contrat"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Visa Infinite : décryptage des garanties",
+        "value": "Visa Infinite : assurance voyage et limites"
+      },
+      {
+        "field": "description",
+        "expected": "Analysez les garanties voyage de votre carte Visa Infinite : conditions de paiement, bénéficiaires et nécessité d'une assurance complémentaire pour vos séjours.",
+        "value": "Distinguez assistance et assurance Visa Infinite, vérifiez durée, paiement, bénéficiaires, affections préexistantes et plafonds avant votre départ."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La carte Visa Infinite est souvent perçue comme le sésame ultime pour les voyageurs fréquents.",
+        "value": "La carte Visa Infinite peut inclure plusieurs garanties utiles en voyage."
+      },
+      {
+        "expected": "souvent activés dès la détention de la carte",
+        "value": "accessibles selon la notice aux porteurs éligibles même sans paiement du voyage avec la carte"
+      },
+      {
+        "expected": "La seule source fiable est la notice d'information spécifique à votre carte Visa Infinite",
+        "value": "La référence contractuelle est la notice d'information spécifique à votre carte Visa Infinite"
+      },
+      {
+        "expected": "il est impossible de percevoir deux fois une indemnisation pour le même préjudice. Les assureurs appliquent des règles de coordination des garanties.",
+        "value": "les garanties indemnitaires ne permettent pas de dépasser le préjudice réel. Si plusieurs contrats couvrent le même intérêt contre le même risque en France, informez immédiatement chaque assureur ([article L121-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/)). Les prestations forfaitaires peuvent obéir à d’autres règles."
+      },
+      {
+        "expected": "Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.",
+        "value": "Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties. Les offres d’assurance dédiées sont proposées via le courtier HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-ski-sports-hiver",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance ski et sports d'hiver 2027 : secours, hors-piste et garanties",
+        "value": "Assurance ski 2027 : secours sur piste, hors-piste et responsabilité civile"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance ski 2027 : secours, hors-piste et garanties",
+        "value": "Assurance ski 2027 : secours et responsabilité civile"
+      },
+      {
+        "field": "description",
+        "expected": "Tout savoir sur l'assurance ski en 2027 : frais médicaux, secours en hélicoptère, responsabilité civile et hors-piste. Guide pratique pour bien choisir votre couverture.",
+        "value": "Comparez plafonds de secours, frais médicaux et responsabilité civile au ski. Vérifiez le hors-piste, les franchises et les règles italiennes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le ski et les sports d'hiver présentent des risques d'accidents plus élevés que les séjours balnéaires classiques. Contrairement aux idées reçues, ce sont souvent les frais de secours qui pèsent le plus lourd sur votre budget en cas de pépin.",
+        "value": "Une chute à ski peut entraîner des frais de secours sur piste distincts des frais médicaux. Un plafond médical élevé ne suffit donc pas à établir la couverture d’un secours en montagne."
+      },
+      {
+        "expected": "Selon les données de Stiftung Warentest, un hélicoptère de secours coûte environ 60 à 90 € la minute de vol.",
+        "value": "Stiftung Warentest cite à titre indicatif des coûts de 60 à 90 € par minute de vol pour un hélicoptère de secours. Ce chiffre historique n’est pas un devis pour la saison 2027 ; les tarifs varient selon le lieu et l’intervention."
+      },
+      {
+        "expected": "elle ne couvre ni les frais de secours en montagne, ni les cliniques privées, ni le rapatriement.",
+        "value": "elle ne garantit pas les secours en montagne, les prestataires privés hors du régime public ni le rapatriement."
+      },
+      {
+        "expected": "Par ailleurs, le port du casque est obligatoire pour le ski alpin, le snowboard et la luge, sous peine d'une amende allant de 100 à 150 €.",
+        "value": "Depuis la saison 2025/26, le casque est obligatoire quel que soit l’âge pour les disciplines concernées, notamment ski alpin, snowboard et luge. Consultez les [règles de sécurité des stations italiennes](https://www.dolomitisuperski.com/en/support-and-help/useful-information-and-safety)."
+      },
+      {
+        "expected": "Les accidents survenus sous l'emprise de l'alcool sont quasi systématiquement exclus des garanties, même sur les pistes",
+        "value": "Les exclusions liées à l’alcool, notamment leurs critères de causalité, dépendent du contrat, y compris sur les pistes"
+      },
+      {
+        "expected": "une [assurance annulation](key:cancellation) est recommandée pour protéger votre investissement en cas de maladie.",
+        "value": "une [assurance annulation](key:cancellation) peut couvrir les frais non récupérables en cas de maladie répondant aux critères du contrat."
+      },
+      {
+        "expected": "pour filtrer les offres adaptées à votre pratique.",
+        "value": "pour identifier des offres à examiner ; ce filtre ne valide pas à lui seul une activité ni ses conditions de pratique."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Souvent seulement sur piste balisée, et parfois uniquement avec une option sports d'hiver. Le hors-piste, le ski de randonnée, le freeride et la compétition sont fréquemment exclus ou couverts seulement avec un guide. Vérifiez la liste des activités dans les conditions.\"",
+        "value": "    a: \"Cela dépend de la discipline, du contrat et de l’option souscrite. Vérifiez les conditions de pratique, notamment hors-piste, randonnée, freeride et compétition, ainsi que l’exigence éventuelle d’un guide.\""
+      },
+      {
+        "expected": "    a: \"Selon Stiftung Warentest, un hélicoptère de secours coûte environ 60 à 90 € la minute de vol ; une intervention atteint vite plusieurs milliers d'euros. Vérifiez le plafond recherche et secours, pas seulement celui des frais médicaux.\"",
+        "value": "    a: \"Stiftung Warentest donnait un ordre de grandeur de 60 à 90 € la minute de vol ; les coûts réels varient selon le lieu et l’intervention. Vérifiez le plafond recherche et secours, distinct des frais médicaux.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "au ski, le risque d'accident est plus élevé qu'en vacances balnéaires, et ce qui coûte cher est souvent le secours, pas les soins. Choisissez un contrat qui cite le ski comme couvert, avec des frais médicaux élevés, un plafond **recherche et secours** distinct, le rapatriement et la responsabilité civile. Vérifiez les règles du hors-piste et la **franchise** de chaque garantie.",
+      "value": "Au ski, les secours et les soins peuvent faire l’objet de plafonds distincts. Vérifiez que le contrat couvre votre discipline, la recherche et les secours, le rapatriement et la responsabilité civile. Contrôlez les règles du hors-piste et la franchise de chaque garantie."
+    },
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Cochez l'option sports à risque dans le comparateur. Ces contrats indiquent les sports à risque comme couverts.\"",
+        "value": "  intro: \"Le filtre sports à risque permet de repérer des offres, mais ne confirme ni la couverture du ski ni celle du hors-piste. Vérifiez la discipline, les limites et exclusions dans la notice.\""
+      },
+      {
+        "expected": "          badge: \"Ski inclus\"",
+        "value": "          badge: \"Sports à risque à vérifier\""
+      },
+      {
+        "expected": "            - \"Annulation pour tout motif justifié, jusqu'à 12 000 €\"",
+        "value": "            - \"Annulation jusqu’à 12 000 € selon option, motifs admis et conditions\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Affections préexistantes à vérifier ; les affections non consolidées peuvent être exclues\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-retraites-etranger",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour retraités : guide pratique",
+        "value": "Assurance voyage des retraités à l’étranger : âge, durée et soins"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage pour retraités : conseils et comparatif",
+        "value": "Assurance voyage retraités : âge et durée du séjour"
+      },
+      {
+        "field": "description",
+        "expected": "Retraité résidant en France ? Découvrez comment bien choisir votre assurance voyage pour vos séjours ponctuels ou longs séjours à l'étranger en toute sérénité.",
+        "value": "Choisissez votre assurance voyage selon l’âge, la résidence, les antécédents et les durées. Distinguez séjour temporaire, CEAM et expatriation."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "c'est votre résidence fiscale qui détermine votre éligibilité aux contrats d'assurance voyage proposés par les intermédiaires comme HelloSafe.",
+        "value": "l’éligibilité dépend notamment du pays de résidence habituelle défini par le contrat, de l’âge et du voyage, et pas de la seule résidence fiscale."
+      },
+      {
+        "expected": "tournez-vous vers une assurance santé internationale (expatriation) pour couvrir vos soins courants.",
+        "value": "vérifiez d’abord vos droits dans le pays d’installation. Les retraités relevant du régime français qui s’installent dans l’UE peuvent notamment relever du formulaire S1 ; consultez [l’Assurance maladie](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/retraite-etranger). Une couverture complémentaire ou internationale peut être pertinente selon votre situation."
+      },
+      {
+        "expected": "bien qu'elle ne remplace pas une assurance voyage privée pour le rapatriement ou les frais médicaux élevés.",
+        "value": "si vous y êtes éligible. Elle facilite l’accès aux soins médicalement nécessaires selon le régime public local mais ne finance pas le rapatriement ni tous les frais restant à votre charge."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-retraites-hiver-portugal",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour retraités : passer l’hiver au Portugal",
+        "value": "Retraités au Portugal en hiver : CEAM et assurance long séjour"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage pour retraités au Portugal en hiver",
+        "value": "Assurance voyage retraités au Portugal en hiver"
+      },
+      {
+        "field": "description",
+        "expected": "Vous partez passer l'hiver au Portugal ? Découvrez comment bien choisir votre assurance voyage adaptée aux retraités pour un séjour en toute sérénité.",
+        "value": "Préparez vos mois d’hiver au Portugal : CEAM, résidence, durée exacte du voyage, antécédents médicaux et assistance au retour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La CEAM facilite l’accès aux soins publics, mais elle ne couvre pas les frais de rapatriement sanitaire ou les soins dans le secteur privé.",
+        "value": "Si vous êtes éligible, la CEAM donne accès aux soins médicalement nécessaires selon le régime public portugais et ses tarifs. Elle ne couvre pas le rapatriement ni les soins privés hors du régime public."
+      },
+      {
+        "expected": "Pour ces besoins spécifiques, il est recommandé de souscrire une assurance voyage longue durée via un intermédiaire comme HelloSafe.",
+        "value": "Pour ces besoins, comparez les contrats de long séjour proposés via HelloSafe. Si vous transférez votre résidence, renseignez-vous auprès de votre caisse de retraite et de l’[Assurance maladie sur le formulaire S1](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/retraite-etranger), selon les conditions d’affiliation."
+      },
+      {
+        "expected": "[notre guide lié à votre situation](key:portugal)",
+        "value": "[notre guide de l’assurance voyage au Portugal](key:portugal)"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/passer-hiver-portugal-retraite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Passer l’hiver au Portugal à la retraite : guide pratique",
+        "value": "Passer l’hiver au Portugal à la retraite : choisir son logement et ses soins"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Retraite au Portugal : guide pour passer l'hiver",
+        "value": "Hiver au Portugal à la retraite : préparer son séjour"
+      },
+      {
+        "field": "description",
+        "expected": "Vous envisagez de passer l'hiver au Portugal ? Découvrez nos conseils pour choisir votre destination, gérer votre budget et sécuriser votre séjour en toute sérénité.",
+        "value": "Préparez un hiver en Algarve, à Lisbonne ou à Madère : logement accessible, transports, budget, droits de santé et assurance long séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Pour votre 1 semaine, privilégiez un séjour d’essai à Lagos ou Tavira, où l’accès aux commerces est facilité. La 2 semaine doit être consacrée à une comparaison concrète",
+        "value": "Pour la première semaine, envisagez un séjour d’essai à Lagos ou Tavira, en vérifiant l’accès réel aux commerces. La deuxième semaine peut être consacrée à une comparaison concrète"
+      },
+      {
+        "expected": "Il est crucial de ne pas confondre la CEAM (Carte Européenne d’Assurance Maladie), les droits liés à une résidence permanente et une assurance voyage temporaire.",
+        "value": "Ne confondez pas la CEAM (carte européenne d’assurance maladie), destinée aux séjours temporaires, et l’affiliation en cas de transfert de résidence. Les retraités concernés peuvent notamment demander le formulaire S1 selon les règles de coordination ; consultez [l’Assurance maladie](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/retraite-etranger). La CEAM ne couvre pas le rapatriement."
+      },
+      {
+        "expected": "Vous pouvez [explorer les excursions, billets et transferts à Algarve]",
+        "value": "Vous pouvez [explorer les excursions, billets et transferts en Algarve]"
+      },
+      {
+        "expected": "Exigez des garanties spécifiquement adaptées à vos dates de voyage, à votre lieu de résidence et à votre âge.",
+        "value": "Vérifiez que les dates, la résidence, l’âge et les activités correspondent aux critères du contrat proposé via HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-bresil",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour le Brésil : guide complet",
+        "value": "Assurance voyage Brésil : soins, évacuation et formalités d’entrée"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Brésil : conseils et garanties",
+        "value": "Assurance voyage Brésil : soins et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Le système public brésilien est gratuit, mais les voyageurs privilégient le privé. Découvrez les garanties essentielles pour votre séjour au Brésil.",
+        "value": "Vérifiez les formalités d’entrée, les soins publics et privés, l’évacuation depuis l’Amazonie et les exclusions de votre assurance voyage au Brésil."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "la réalité du terrain pousse la majorité des voyageurs à privilégier les structures privées, souvent onéreuses et exigeant une garantie de paiement.",
+        "value": "les délais et ressources du secteur public peuvent varier ; les structures privées peuvent demander une preuve de financement."
+      },
+      {
+        "expected": "En tant que voyageur, vous vous tournerez probablement vers le secteur privé à São Paulo, Rio de Janeiro ou Salvador. Ces établissements offrent des soins de haute qualité, mais les tarifs sont élevés et peuvent nécessiter une avance de fonds importante. Une assurance voyage robuste permet d'éviter ces débours en assurant une prise en charge directe par l'assureur.",
+        "value": "Dans les grandes villes, des établissements privés existent mais peuvent demander une avance de fonds. Une assurance avec assistance peut organiser une garantie de paiement si la situation et le contrat le permettent. Voir les [conseils sanitaires britanniques](https://www.gov.uk/foreign-travel-advice/brazil/health)."
+      },
+      {
+        "expected": "doivent impérativement obtenir un e-visa pour entrer sur le territoire brésilien.",
+        "value": "doivent obtenir un visa pour les visites touristiques, notamment un [visa électronique](https://www.gov.br/mre/pt-br/consulado-miami/information-about-visas-in-english/electronic-visitor-visa-e-visa), sous réserve des exceptions applicables."
+      },
+      {
+        "expected": "Votre contrat doit impérativement inclure une garantie d'évacuation sanitaire aux frais réels.",
+        "value": "Vérifiez les frais d’évacuation sanitaire depuis les zones éloignées, le plafond et les modalités d’autorisation."
+      },
+      {
+        "expected": "| Évacuation | Indispensable pour l'Amazonie ou le Pantanal, aux frais réels |",
+        "value": "| Évacuation | Vérifiez les zones isolées, destinations de transfert et plafonds |"
+      },
+      {
+        "expected": "pour bénéficier de garanties adaptées à votre profil.",
+        "value": "pour vérifier l’âge d’admission, les exclusions et les garanties réellement proposées via HelloSafe."
+      },
+      {
+        "expected": "En résumé, assurez le privé, l'évacuation et vos effets personnels pour voyager l'esprit tranquille.",
+        "value": "Avant le départ, conservez vos documents et le numéro d’assistance. Pour une urgence médicale, le SAMU est joignable au 192 ([informations officielles](https://www.gov.uk/foreign-travel-advice/brazil/getting-help))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, le SUS assure gratuitement les urgences pour tous, étrangers compris. Mais l’attente et les moyens varient beaucoup, et la plupart des voyageurs assurés vont dans le privé, facturé au prix fort.",
+        "value": "    a: Les étrangers peuvent accéder aux urgences des hôpitaux publics. Dans le privé, une preuve de financement peut être nécessaire. Les conditions et délais varient selon l’établissement."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-brazil",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Brazil: Essential Medical and Safety Advice",
+        "value": "Brazil travel insurance: public healthcare, evacuation and entry rules"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Brazil: Medical and Safety Guide",
+        "value": "Brazil travel insurance: medical and evacuation cover"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Brazil? Learn why private medical cover, remote evacuation, and theft protection are vital for your journey. Compare options today.",
+        "value": "Check Brazil’s public emergency care, private hospital costs, e-Visa rules, remote evacuation and policy exclusions before comparing travel insurance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "most travellers prefer private hospitals for their quality and language accessibility. Private facilities in major cities like São Paulo and Salvador are excellent but expensive, often requiring a guarantee of payment from your insurer to avoid significant upfront costs.",
+        "value": "resources and waiting times vary. Private facilities in cities such as São Paulo and Salvador may require evidence of funds or insurance before treatment."
+      },
+      {
+        "expected": "Private healthcare is the standard for tourists, and costs can escalate quickly. Ensure your policy includes high medical limits and, crucially, direct payment capabilities.",
+        "value": "Private care can be costly. Check medical limits, excesses and whether assistance can arrange payment rather than assuming cashless care. See [FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/brazil/health)."
+      },
+      {
+        "expected": "to ensure you are fully covered.",
+        "value": "to identify exclusions and obtain confirmation where needed."
+      },
+      {
+        "expected": "are required to obtain an e-Visa for entry.",
+        "value": "generally require a visitor visa, including the e-Visa route, for tourist entry."
+      },
+      {
+        "expected": "ensure your policy covers medical evacuation at actual cost.",
+        "value": "check evacuation limits, remote-area exclusions and approval requirements."
+      },
+      {
+        "expected": "insurance covers treatment, but not the cost of preventative vaccinations.",
+        "value": "check emergency treatment terms; preventive vaccinations are not generally a travel insurance benefit."
+      },
+      {
+        "expected": "you must obtain a police report within 24 to 48 hours to support a claim.",
+        "value": "report the theft promptly to the police and check the reporting deadline in your policy; some contracts require reports within 24 to 48 hours."
+      },
+      {
+        "expected": "| Evacuation | Coverage from remote areas at actual cost |",
+        "value": "| Evacuation | Check remote-area cover, limits and transport approval |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, the SUS provides emergency care to anyone, including foreigners. Waiting times and conditions vary widely, so most visitors use private hospitals, which bill in full.",
+        "value": "    a: Foreign nationals can access emergency care in Brazilian public hospitals. Private providers may require evidence of funds or insurance; waiting times and facilities vary."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-ile-maurice",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Île Maurice : guide et comparatif",
+        "value": "Assurance voyage à Maurice : soins privés, activités et rapatriement"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Île Maurice : Conseils et Comparatif",
+        "value": "Assurance voyage île Maurice : soins et rapatriement"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour à l'Île Maurice : soins, rapatriement, activités et annulation. Comparez les meilleures offres avec Voyelis pour voyager sereinement.",
+        "value": "Préparez vos vacances à Maurice : absence de CEAM, soins privés, plongée, randonnée, annulation et comparaison des garanties selon votre âge."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ce guide vous accompagne dans l'analyse des documents contractuels pour faire un choix éclairé, sans présumer de garanties automatiques.",
+        "value": "À Maurice, France Diplomatie recommande une couverture adaptée aux frais médicaux et au rapatriement. Comparez les conditions selon votre itinéraire et votre profil."
+      },
+      {
+        "expected": "Consultez systématiquement les conseils officiels de France Diplomatie",
+        "value": "Consultez les [conseils sanitaires de France Diplomatie](https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice/conseils-aux-voyageurs-sante) et les formalités officielles"
+      },
+      {
+        "expected": "Si vous avez un âge élevé, n'hésitez pas à consulter les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties plus spécifiques.",
+        "value": "Si vous voyagez après 65 ans, consultez les [offres pour seniors](product:senior) et vérifiez l’âge, les conditions médicales et la durée admise."
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui agit en tant qu'intermédiaire commercialisant les contrats.",
+        "value": "Voyelis présente les offres du comparateur HelloSafe, courtier qui commercialise les contrats."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-afrique-du-sud",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Afrique du Sud : guide pratique pour vos soins et safaris",
+        "value": "Assurance voyage Afrique du Sud : soins privés, safari et évacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Afrique du Sud : conseils et garanties",
+        "value": "Assurance voyage Afrique du Sud : safari et soins"
+      },
+      {
+        "field": "description",
+        "expected": "Voyage en Afrique du Sud : pourquoi une assurance avec prise en charge en hôpital privé et évacuation est indispensable pour les safaris et road-trips.",
+        "value": "Comparez les frais médicaux, transferts depuis les parcs, garanties safari, location de voiture et exclusions avant un voyage en Afrique du Sud."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "un secteur public saturé et un secteur privé performant mais onéreux. Pour un voyageur, l’accès aux soins privés est la norme, mais il exige une garantie de paiement immédiate.",
+        "value": "des services publics et privés dont les ressources et coûts varient. Un établissement privé peut demander une preuve de financement."
+      },
+      {
+        "expected": "l’admission est conditionnée par la présentation d’une preuve d’assurance ou le versement d’un dépôt de garantie substantiel. En cas d’urgence, votre assureur doit être en mesure d’émettre une prise en charge directe pour éviter toute avance de frais lourde.",
+        "value": "une preuve d’assurance ou un dépôt peut être demandé. Contactez l’assistance pour vérifier si une garantie de paiement peut être organisée, sans différer les soins urgents."
+      },
+      {
+        "expected": "Il est impératif que votre contrat couvre ces frais aux frais réels.",
+        "value": "Vérifiez les plafonds, restrictions géographiques et critères de décision médicale du contrat."
+      },
+      {
+        "expected": "afin de bénéficier de garanties adaptées à votre profil de santé.",
+        "value": "pour comparer les conditions d’admission et demander confirmation si nécessaire. Pour une urgence médicale, appelez le 112 depuis un mobile ou le 10177 ([conseils sanitaires officiels](https://www.gov.uk/foreign-travel-advice/south-africa/health))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Pas pour une entrée touristique en novembre 2026. Un certificat de vaccination contre la fièvre jaune est exigé si vous arrivez d’un pays à risque ou y avez transité.",
+        "value": "    a: Pas d’obligation générale identifiée pour le tourisme en décembre 2026. Le certificat contre la fièvre jaune peut être exigé selon votre provenance et vos transits ; confirmez les conditions officielles."
+      },
+      {
+        "expected": "    a: Les hôpitaux privés demandent en général un justificatif d’assurance ou un dépôt avant l’admission, sauf urgence vitale. Une prise en charge de votre assureur évite les retards.",
+        "value": "    a: Un justificatif de financement ou un dépôt peut être demandé. Contactez l’assistance pour vérifier les modalités de paiement, sans retarder les soins d’urgence."
+      },
+      {
+        "expected": "    a: Les safaris en véhicule avec des opérateurs agréés relèvent normalement du tourisme classique. Safaris à pied, vols de brousse et lodges isolés rendent l’évacuation indispensable ; vérifiez les exclusions.",
+        "value": "    a: Vérifiez les conditions de chaque activité, y compris les safaris en véhicule, à pied et les vols de brousse. Examinez aussi les modalités d’évacuation depuis votre lodge."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-south-africa",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for South Africa: Private Care and Safaris",
+        "value": "South Africa travel insurance: safari activities, healthcare and evacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for South Africa: Essential Coverage Guide",
+        "value": "South Africa travel insurance: safari and medical cover"
+      },
+      {
+        "field": "description",
+        "expected": "Essential guide for South Africa travel insurance: securing private hospital access, emergency evacuation, safari activity cover and managing common theft claims.",
+        "value": "Check private hospital payment terms, evacuation from remote parks, safari activities, rental-car limits and travel insurance exclusions in South Africa."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "securing a policy that provides a direct payment guarantee to the hospital is essential to avoid substantial out-of-pocket expenses or delays in care. Public hospitals are often under considerable strain, making private care the standard for visitors.",
+        "value": "check whether emergency assistance can arrange a hospital payment guarantee when covered. Facilities and waiting times vary between providers."
+      },
+      {
+        "expected": "Your policy must cover the actual cost of road or air ambulance transport.",
+        "value": "Check the limits, authorisation process and geographic restrictions for road and air ambulance transport."
+      },
+      {
+        "expected": "While standard game drives with licensed operators are generally covered as routine tourism, more adventurous pursuits require careful checking.",
+        "value": "Check your policy’s activity list even for game drives with licensed operators."
+      },
+      {
+        "expected": "You must tick the relevant adventure activity options when purchasing your policy to ensure you are covered.",
+        "value": "A sports option may be needed, but selecting the option does not itself establish that an activity is covered; read the terms."
+      },
+      {
+        "expected": "for immediate access during a road trip or medical emergency.",
+        "value": "for immediate access during a road trip or medical emergency. For medical emergencies, call 112 from a mobile or 10177 for an ambulance ([FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/south-africa/health))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Not for tourist entry as of November 2026. A yellow fever vaccination certificate is required if you arrive from, or transited through, a country with yellow fever risk.",
+        "value": "    a: No general tourist insurance requirement was identified in December 2026. Yellow fever certificate requirements depend on your journey and transit; consult current official entry advice."
+      },
+      {
+        "expected": "    a: Private hospitals generally ask for proof of insurance or a deposit before admission, except in life-threatening emergencies. A payment guarantee from your insurer avoids delays.",
+        "value": "    a: Private hospitals may ask for proof of funding or a deposit. Contact assistance about payment arrangements without delaying urgent care."
+      },
+      {
+        "expected": "    a: Game drives with licensed operators are normally ordinary tourism. Walking safaris, bush flights and remote lodges make evacuation cover essential; check any activity exclusions.",
+        "value": "    a: Check the terms for game drives, walking safaris and bush flights individually, and the evacuation arrangements for remote lodges."
+      }
+    ],
+    "pickReplacements": []
   }
 ]
