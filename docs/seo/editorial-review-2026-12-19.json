@@ -6514,5 +6514,111 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/guides/lost-stolen-luggage-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Lost, delayed or stolen luggage: airline claims and insurance",
+        "expected": "Lost, Stolen or Delayed Luggage: A Guide to Insurance Claims"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Lost luggage and travel insurance: how to claim",
+        "expected": "Lost or Stolen Luggage: Travel Insurance Claims Guide"
+      },
+      {
+        "field": "description",
+        "value": "Report missing luggage, check airline liability and claim deadlines, and find out which costs a travel insurance policy may reimburse.",
+        "expected": "Learn how to manage lost, delayed or stolen luggage. Understand airline liability, insurance coverage, essential documentation, and how to successfully file your claim."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "If your luggage goes missing, is delayed or arrives damaged, your first point of contact must always be the airline. While airlines have a legal responsibility for your bags under the Montreal Convention, travel insurance acts as a vital secondary layer, covering essential purchases during delays, theft outside of airport custody, and providing higher compensation limits. Understanding the distinction between these two protections is essential for a successful claim.",
+        "value": "If checked baggage fails to arrive or arrives damaged, report the incident to your airline. If belongings are stolen elsewhere, report the theft to local police and your insurer. A policy with baggage cover may contribute towards necessary purchases, lost belongings or theft, subject to the contract and any compensation from the carrier."
+      },
+      {
+        "expected": "For international travel, the Montreal Convention dictates that airlines are liable for checked baggage issues. Your immediate priority upon discovering a problem is to visit the airline's baggage desk before exiting the arrivals hall. You must obtain a Property Irregularity Report (PIR), which serves as the official record of the incident. Without this reference number, your subsequent insurance claim will likely be rejected.",
+        "value": "Where the Montreal Convention applies, airline liability for baggage is generally capped at 1,519 Special Drawing Rights per passenger, not per suitcase, unless a higher declaration of interest was accepted. This limit, effective 28 December 2024, is not an automatic payout: keep evidence of your actual loss. See the [ICAO liability limits](https://www.icao.int/news/international-air-travel-liability-limits-set-increase-enhancing-customer-compensation-0). Visit the airline's baggage desk promptly, ideally before leaving arrivals, and request a Property Irregularity Report (PIR). If this is not possible, report the problem through the airline's official channel as soon as possible. The PIR is useful evidence but does not replace a written claim."
+      },
+      {
+        "expected": "Travel insurance is designed to cover the gaps left by airline liability. While airlines may offer limited compensation, your insurance policy can provide more comprehensive support.",
+        "value": "Compare the baggage benefit, excess, single-item limits and exclusions. Travel insurance may supplement airline compensation, but it does not necessarily cover every shortfall or pay twice for the same loss."
+      },
+      {
+        "expected": "Avoid these common pitfalls to ensure your claim is processed smoothly:",
+        "value": "Check the following conditions before relying on your policy:"
+      },
+      {
+        "expected": "Most policies explicitly exclude valuables packed in checked luggage; these should always be carried in your hand luggage.",
+        "value": "Some contracts exclude or limit valuables in checked baggage. Carry them in cabin baggage where permitted by applicable security and airline rules."
+      },
+      {
+        "expected": "If the value of your gear exceeds these limits, you may need to purchase additional specific coverage.",
+        "value": "If your equipment is worth more than those limits, check whether separate specialist cover is available before relying on it."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Report it at the airline's baggage desk before leaving the arrivals hall and get a Property Irregularity Report (PIR) with a reference number. Keep your boarding pass and baggage tag.",
+        "value": "    a: Report it promptly, ideally at the airline baggage desk before leaving arrivals, and request a Property Irregularity Report (PIR). Keep your baggage tag and boarding pass, then submit a separate written claim."
+      },
+      {
+        "expected": "    a: Often under personal belongings, with a single-item limit and an excess, and only if it was not left unattended. A police report within a short deadline is usually required.",
+        "value": "    a: It depends on the contract. Check whether phones are insured, single-item limits, any excess, theft exclusions and the deadline for police and insurer notifications."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/bagages-perdus-voles-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Bagages perdus, volés ou retardés : recours et assurance voyage",
+        "expected": "Bagages perdus, volés ou retardés : guide pratique de l'assurance voyage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Bagages perdus ou volés : recours et assurance",
+        "expected": "Assurance bagage : perte, vol et retard en voyage"
+      },
+      {
+        "field": "description",
+        "value": "Que faire si votre valise n'arrive pas ? Consultez les délais de réclamation, la responsabilité du transporteur et les conditions de l'assurance bagages.",
+        "expected": "La compagnie aérienne est votre premier recours. L'assurance voyage complète cette protection. Découvrez les délais, justificatifs et exclusions pour vos bagages."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En cas de perte, de retard ou de détérioration de vos bagages lors d'un vol, la responsabilité de la compagnie aérienne constitue votre premier recours. L'assurance voyage intervient ensuite en complément pour couvrir les achats de première nécessité, le vol de vos effets personnels durant votre séjour ou pour pallier les plafonds limités imposés par les transporteurs. Une gestion rigoureuse de vos justificatifs est indispensable pour obtenir une indemnisation.",
+        "value": "Si votre bagage enregistré est perdu, retardé ou endommagé, signalez-le à la compagnie aérienne. En cas de vol ailleurs pendant le séjour, contactez les autorités locales et votre assureur. Selon le contrat, une garantie bagages peut compléter l'indemnisation du transporteur ou financer certains achats indispensables, sans constituer un remboursement automatique."
+      },
+      {
+        "expected": "Pour les vols internationaux, la convention de Montréal encadre la responsabilité des transporteurs. Si vos bagages enregistrés sont perdus, retardés ou endommagés, vous devez impérativement signaler l'incident au comptoir de la compagnie avant de quitter la zone d'arrivée. Vous recevrez alors un constat d'irrégularité bagage (PIR), document indispensable pour toute démarche ultérieure.",
+        "value": "Lorsque la convention de Montréal s'applique, le plafond général de responsabilité est de 1 519 droits de tirage spéciaux par passager, et non par valise, sauf déclaration spéciale de valeur acceptée. Depuis le 28 décembre 2024, ce plafond ne constitue pas un forfait : il faut justifier le préjudice. Consultez la [révision des plafonds publiée par l'OACI](https://www.icao.int/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_fr.pdf). Signalez l'incident dès que possible au comptoir bagages, idéalement avant de quitter la zone d'arrivée. Demandez un constat d'irrégularité bagage (PIR) ; si le guichet est fermé, utilisez le canal officiel du transporteur. Ce constat est une preuve utile mais ne remplace pas la réclamation écrite."
+      },
+      {
+        "expected": "L'assurance voyage souscrite via un intermédiaire comme HelloSafe ne remplace pas la responsabilité de la compagnie, mais elle offre des garanties additionnelles essentielles.",
+        "value": "Les contrats comparés via Voyelis et distribués par HelloSafe peuvent comprendre une garantie bagages. Elle ne remplace pas la responsabilité du transporteur ; vérifiez son plafond, sa franchise, les exclusions et la coordination avec l'indemnisation de la compagnie."
+      },
+      {
+        "expected": "De même, l'absence de dépôt de plainte auprès des autorités locales en cas de vol entraîne systématiquement un refus d'indemnisation. Enfin, les objets de valeur ne doivent jamais être placés en soute, et l'indemnité versée prend souvent en compte la vétusté de vos biens.",
+        "value": "En cas de vol, respectez les obligations de déclaration et les justificatifs prévus par le contrat, notamment le dépôt de plainte lorsque celui-ci est exigé. Certains contrats limitent ou excluent les objets de valeur placés en soute ; transportez-les en cabine si les règles de sûreté le permettent. L'indemnité peut aussi tenir compte de la vétusté."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Signalez-le au comptoir bagages de la compagnie avant de quitter la zone d’arrivée et obtenez un constat d’irrégularité bagage (PIR) avec un numéro de dossier. Gardez carte d’embarquement et étiquette bagage.",
+        "value": "    a: Signalez la perte rapidement, idéalement au comptoir bagages avant de quitter la zone d’arrivée. Demandez un constat d’irrégularité (PIR), gardez vos justificatifs et adressez ensuite une réclamation écrite."
+      },
+      {
+        "expected": "    a: Souvent au titre des bagages et effets personnels, avec un plafond par objet et une franchise, à condition qu’il n’ait pas été laissé sans surveillance. Un dépôt de plainte rapide est généralement exigé.",
+        "value": "    a: Cela dépend du contrat. Vérifiez les exclusions visant les téléphones, le plafond par objet, la franchise, les circonstances du vol et les délais de déclaration."
+      }
+    ],
+    "pickReplacements": []
   }
 ]
