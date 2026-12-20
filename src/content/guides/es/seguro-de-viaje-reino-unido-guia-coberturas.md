@@ -32,7 +32,7 @@ Planificar un viaje a Reino Unido, ya sea para recorrer Londres, explorar Edimbu
 
 ## Sanidad y requisitos de entrada
 
-Si eres ciudadano europeo, la Tarjeta Sanitaria Europea (TSE) te permite acceder a cuidados del NHS en condiciones de igualdad con los residentes, pero es vital recordar que no cubre la repatriación privada ni muchos otros gastos médicos complementarios. Consulta siempre la información oficial en [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) sobre asistencia sanitaria. Además, verifica los requisitos de entrada, como la ETA, y las recomendaciones actualizadas en el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx). Si padeces alguna patología previa, solicita por escrito a la aseguradora si las complicaciones derivadas están cubiertas, diferenciando claramente entre urgencia inesperada y atención programada.
+Si tienes una TSE válida y cumples los requisitos, puedes acceder a la asistencia del NHS médicamente necesaria durante una estancia temporal en las condiciones locales, pero es vital recordar que no cubre la repatriación privada ni muchos otros gastos médicos complementarios. Consulta siempre la información oficial en [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) sobre asistencia sanitaria. Además, verifica los requisitos de entrada, como la ETA, y las recomendaciones actualizadas en el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx). Si padeces alguna patología previa, solicita por escrito a la aseguradora si las complicaciones derivadas están cubiertas, diferenciando claramente entre urgencia inesperada y atención programada.
 
 ## Aspectos clave de tu itinerario
 
@@ -42,13 +42,13 @@ Al organizar tu viaje, ten en cuenta estos tres pilares:
 - Rutas por Escocia: Si planeas realizar senderismo, verifica que tu póliza incluya gastos de rescate y que las zonas que visitarás estén dentro del ámbito de cobertura.
 - Alquiler de vehículos: Recuerda que la asistencia personal de tu seguro de viaje no sustituye al seguro obligatorio del coche de alquiler.
 
-Es recomendable incluir todos los traslados y conexiones en tu calendario, incluso si no fueron adquiridos en un mismo paquete, para asegurar que toda tu ruta esté protegida.
+Es recomendable incluir todos los traslados y conexiones en tu calendario, incluso si no fueron adquiridos en un mismo paquete, para comprobar el ámbito y las fechas de la póliza.
 
 ## Comparativa y exclusiones
 
-Al comparar opciones, prioriza los límites en gastos médicos, la existencia de franquicias y la garantía de pago directo a hospitales. La [repatriación](key:evacuation-repatriation) es una cobertura esencial que debe estar claramente definida. Antes de recibir cualquier atención que no sea de emergencia extrema, contacta con el servicio de asistencia para obtener la autorización previa. Si decides contratar un [seguro de cancelación](key:cancellation), evalúa con precisión qué importes perderías realmente y revisa los motivos cubiertos, ya que las causas excluidas varían según la póliza. Ten en cuenta que los servicios cancelados por el propio organizador suelen regirse por sus propias condiciones de reembolso.
+Al comparar opciones, prioriza los límites en gastos médicos, la existencia de franquicias y las condiciones de pago directo o reembolso. La [repatriación](key:evacuation-repatriation) es una cobertura esencial que debe estar claramente definida. Antes de recibir cualquier atención que no sea de emergencia extrema, contacta con el servicio de asistencia para obtener la autorización previa. Si decides contratar un [seguro de cancelación](key:cancellation), evalúa con precisión qué importes perderías realmente y revisa los motivos cubiertos, ya que las causas excluidas varían según la póliza. Ten en cuenta que los servicios cancelados por el propio organizador suelen regirse por sus propias condiciones de reembolso.
 
-Para complementar tu planificación, puedes explorar diversas [visitas y traslados](page:experiences?q=Reino%20Unido%20y%20Londres) a través de Viator. Asimismo, si buscas opciones específicas para viajeros de mayor edad, te recomendamos consultar los [seguros por edad](product:senior) disponibles.
+Para complementar tu planificación, puedes explorar diversas [visitas y traslados](page:experiences?q=Reino%20Unido%20y%20Londres) a través de Viator; Voyelis puede recibir una comisión. Asimismo, si buscas opciones específicas para viajeros de mayor edad, te recomendamos consultar los [seguros por edad](product:senior) disponibles.
 
 ## Obtén ofertas para tu viaje
 

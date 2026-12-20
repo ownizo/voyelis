@@ -38,7 +38,7 @@ Deja siempre tiempo libre en cada etapa. Esta es una propuesta editorial y no un
 
 ## Accesibilidad y transporte
 
-Antes de partir, comprueba los requisitos de entrada al país, la accesibilidad de tu alojamiento y las opciones de transporte desde el aeropuerto. Asegúrate de que las entradas que adquieras permitan cambios o cancelaciones en caso de imprevistos.
+Antes de partir, comprueba los requisitos de entrada al país, la accesibilidad de tu alojamiento y las opciones de transporte desde el aeropuerto. Comprueba si las entradas permiten cambios o cancelaciones y qué importes no son reembolsables.
 
 ## Presupuesto y gestión de gastos
 

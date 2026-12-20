@@ -36,14 +36,14 @@ Planificar un viaje a Laponia en 2027 exige una preparación específica debido 
 
 ## Cobertura sanitaria: Tarjeta Sanitaria Europea vs. Seguro de Viaje
 
-Al viajar a Finlandia, Suecia o Noruega, la Tarjeta Sanitaria Europea (TSE) te permite acceder a la red pública de salud en igualdad de condiciones que los residentes locales. Sin embargo, esto implica asumir los copagos locales y no garantiza la gratuidad total. Es fundamental entender que la TSE no cubre servicios privados, traslados de emergencia desde zonas remotas ni la repatriación sanitaria a tu país de origen.
+Si tienes derecho a la TSE y viajas a Finlandia, Suecia o Noruega, esta te permite acceder a la red pública de salud en igualdad de condiciones que los residentes locales. Sin embargo, esto implica asumir los copagos locales y no garantiza la gratuidad total. Es fundamental entender que la TSE no cubre servicios privados, traslados de emergencia desde zonas remotas ni la repatriación sanitaria a tu país de origen.
 
 | Situación | Tarjeta sanitaria europea | Seguro de viaje |
 | --- | --- | --- |
 | Urgencia en un hospital público finlandés | Sí, con copagos locales | Cubre gastos médicos y copagos según póliza |
-| Atención en clínica privada | No | Sí, dentro de los límites de la póliza |
+| Atención en clínica privada | No | Posible, según contrato y límites |
 | Rescate en moto de nieve o helicóptero | No | Búsqueda y rescate, según [evacuación y repatriación](key:evacuation-repatriation) |
-| Repatriación sanitaria a España | No | Sí, según [evacuación y repatriación](key:evacuation-repatriation) |
+| Repatriación sanitaria a España | No | Si está contratada y autorizada, según [evacuación y repatriación](key:evacuation-repatriation) |
 | Cancelación del viaje antes de salir | No | Sí, mediante [seguro de cancelación](key:cancellation) |
 
 Para obtener más información sobre la compatibilidad de ambos, consulta nuestra guía sobre la [tarjeta sanitaria europea](key:ehic).
@@ -56,7 +56,7 @@ Un punto crítico es la responsabilidad civil ante daños. Si sufres un accident
 
 ## Actividades de invierno y seguridad
 
-Las excursiones con trineos de huskies o renos suelen considerarse actividades turísticas estándar, pero siempre debes verificar si tu póliza requiere una extensión para deportes de aventura. El frío extremo aumenta el riesgo de hipotermia o congelaciones, situaciones que deben estar cubiertas como accidente o enfermedad. Recuerda que los accidentes ocurridos bajo los efectos del alcohol suelen estar excluidos de cualquier indemnización, tal como se detalla en nuestra guía sobre [alcohol y seguro de viaje](key:alcohol).
+Las excursiones con trineos de huskies o renos suelen considerarse actividades turísticas estándar, pero siempre debes verificar si tu póliza requiere una extensión para deportes de aventura. El frío extremo aumenta el riesgo de hipotermia o congelaciones; verifica que el contrato admita la actividad y las circunstancias. Recuerda que los accidentes ocurridos bajo los efectos del alcohol suelen estar excluidos de cualquier indemnización, tal como se detalla en nuestra guía sobre [alcohol y seguro de viaje](key:alcohol).
 
 Si tu itinerario incluye esquí alpino o de fondo en estaciones como Levi, Ylläs, Ruka o Saariselkä, es imprescindible contar con una cobertura específica que incluya rescate en pistas, daños a material deportivo y responsabilidad civil, detallada en nuestra sección de [seguro de esquí](key:ski).
 

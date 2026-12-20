@@ -14,7 +14,7 @@ sources:
     url: https://registroviajeros.exteriores.gob.es/
 faqs:
   - q: ¿Es más caro el seguro de viaje para quien viaja solo?
-    a: Las primas suelen calcularse por persona, así que no hay penalización. Lo que cuesta más es el suplemento individual en circuitos o camarotes, que conviene proteger con cobertura de cancelación.
+    a: "Las primas dependen de la oferta y del perfil. Comprueba si existe suplemento individual no reembolsable y si la cancelación lo contempla."
   - q: ¿La aseguradora desplaza a un familiar si me hospitalizan?
     a: "Muchas pólizas incluyen el «desplazamiento de un acompañante»: viaje y alojamiento de una persona si la hospitalización supera unos días. Revisa los días mínimos y el límite."
   - q: ¿Me cubre el robo del móvil?
@@ -26,11 +26,11 @@ Viajar por cuenta propia implica una mayor autonomía, pero también una mayor v
 
 ## Prioridades para el viajero solitario
 
-Al planificar tu viaje, considera que la póliza actuará como tu única red de seguridad. Los puntos críticos son:
+Al planificar tu viaje, considera que la asistencia puede ser un apoyo importante. Los puntos críticos son:
 
 - **Asistencia 24 horas:** Verifica que la aseguradora ofrezca canales de contacto ágiles, como aplicaciones móviles o mensajería instantánea, además del teléfono de asistencia 24 horas.
 - **Hospitalización y acompañante:** En caso de ingreso hospitalario, es vital que la póliza incluya el desplazamiento y alojamiento de un familiar o acompañante. Revisa siempre cuántos días de hospitalización son necesarios para activar esta cobertura.
-- **Protección del suplemento individual:** Los viajes organizados suelen aplicar un suplemento por habitación o camarote individual. Asegúrate de que tu [cobertura de cancelación](key:cancellation) incluya el reembolso de estos costes si te ves obligado a anular el viaje.
+- **Protección del suplemento individual:** Los viajes organizados suelen aplicar un suplemento por habitación o camarote individual. Comprueba si tu [cobertura de cancelación](key:cancellation) puede reembolsar estos costes no recuperables si te ves obligado a anular el viaje.
 - **Gestión de equipaje:** Al viajar solo, todo tu equipo (móvil, cámara, documentos) depende exclusivamente de ti. Consulta los límites por objeto en la sección de [equipaje perdido o robado](key:luggage) para evitar sorpresas ante un robo.
 
 ## Seguridad y gestión de documentos
@@ -42,8 +42,8 @@ La prevención es fundamental cuando no hay nadie más para supervisar tus perte
 | Punto a revisar | Consideraciones clave |
 | --- | --- |
 | Asistencia médica | Disponibilidad 24 horas, atención en español |
-| Desplazamiento familiar | Cubre viaje y hotel; verifica los días mínimos de ingreso |
-| Cancelación | Protege el suplemento individual y circuitos contratados |
+| Desplazamiento familiar | Comprueba viaje, alojamiento, límites y días mínimos de ingreso |
+| Cancelación | Comprueba suplemento individual y circuito no reembolsables |
 | Equipaje | Límites específicos por objeto y requisitos de denuncia |
 | Actividades | Requisitos de seguridad para rutas o deportes en solitario |
 

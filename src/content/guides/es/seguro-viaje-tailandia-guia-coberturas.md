@@ -24,14 +24,14 @@ sources:
     url: https://tdac.immigration.go.th/
 faqs:
   - q: "¿Cuánto tiempo puedo estar en Tailandia sin visado?"
-    a: "Desde el 15 de septiembre de 2026, hasta 30 días por turismo, frente a 60 antes (Tourism Authority of Thailand). Las entradas sin visado por tierra se limitan a dos por año natural."
+    a: "Desde el 15 de septiembre de 2026, españoles elegibles pueden permanecer hasta 30 días por turismo. Comprueba requisitos de tu nacionalidad y punto de entrada, incluidas las restricciones de la frontera terrestre."
   - q: ¿Necesito seguro de viaje para entrar en Tailandia?
     a: No como turista exento de visado o con visado de turista, a 10 de diciembre de 2026. Se ha propuesto una tasa de entrada con un seguro básico, pero no se cobra y no sustituiría a un seguro de viaje completo. Algunos visados de larga estancia sí exigen seguro médico.
   - q: ¿Estoy cubierto si tengo un accidente en moto?
-    a: Solo si tienes un permiso válido en Tailandia para ese vehículo (normalmente el permiso internacional con la categoría de moto), llevas casco y no superas la tasa de alcohol. Muchos rechazos vienen de ahí.
+    a: "Depende de que la póliza incluya la actividad y de sus límites, y de cumplir las normas locales: permiso válido para la moto, casco y demás requisitos; comprueba las exclusiones por alcohol."
   - q: ¿Cubre el buceo?
     a: El buceo recreativo dentro de tu certificación suele estar incluido u ofrecerse como opción. Revisa la profundidad máxima y si debes bucear con instructor.
-answer: "El seguro no es requisito de entrada para turistas en Tailandia, pero los extranjeros se atienden sobre todo en hospitales privados que piden un depósito o garantía de pago. Desde el 15 de septiembre de 2026 la estancia sin visado se limita a 30 días y la tarjeta TDAC gratuita es obligatoria. El 10/12/2026, 14 días costaban desde 33,34 € con 300.000 € de gastos médicos (residencia en España). Riesgos principales: moto, deportes acuáticos y evacuaciones."
+answer: "En Tailandia no se exige seguro con carácter general a turistas, pero los hospitales privados pueden pedir depósito o garantía de pago. Desde el 15/09/2026, españoles elegibles disponen de hasta 30 días sin visado; comprueba el TDAC y sus excepciones. En la consulta histórica del 10/12/2026, para 35 años, residencia en España, 1–14/03/2027 sin cancelación, la oferta más barata con al menos 300.000 € de gastos médicos era 33,34 €."
 quoteWidget: true
 ---
 
@@ -43,8 +43,8 @@ Bangkok, Phuket y Chiang Mai cuentan con hospitales privados internacionales de 
 
 | Requisito | Detalle (a 10 de diciembre de 2026) |
 | --- | --- |
-| Exención de visado | Desde el 15 de septiembre de 2026, los ciudadanos españoles y europeos pueden estar 30 días sin visado por turismo (antes 60 días); las entradas sin visado por tierra se limitan a dos por año natural (Tourism Authority of Thailand) |
-| TDAC | Tarjeta de llegada digital gratuita, obligatoria para todos los extranjeros, en los 3 días previos a la llegada en tdac.immigration.go.th |
+| Exención de visado | Desde el 15 de septiembre de 2026, los ciudadanos españoles elegibles pueden estar hasta 30 días sin visado por turismo (antes 60); comprueba requisitos de nacionalidad y límites de entradas por tierra (Tourism Authority of Thailand) |
+| TDAC | Tarjeta de llegada digital gratuita, para extranjeros que pasan el control de entrada, salvo excepciones; complétala en el plazo de 3 días indicado en tdac.immigration.go.th |
 | Seguro | No obligatorio para turistas. Se ha propuesto una tasa de entrada con un seguro básico, pero no se cobra |
 
 Los visados de larga estancia, como los de jubilación, tienen sus propias exigencias de seguro: consulta siempre con la embajada. ¿Tu ruta continúa hacia Camboya? Las fronteras terrestres pueden presentar restricciones, revisa el [seguro de viaje para el Sudeste Asiático](key:southeast-asia).
@@ -57,7 +57,7 @@ Presupuestos en directo de nuestro comparador (pólizas distribuidas por HelloSa
 | --- | --- | --- | --- | --- |
 | España | 13 | 21,47 € (Vyv International Assistance Silver Plan) | 33,34 € (MGEN WorldSecure Basic) | 61,02 € |
 
-En estos presupuestos, los precios eran iguales para Tailandia, Vietnam, Camboya, Filipinas, Sri Lanka, Laos, Malasia e Indonesia: las aseguradoras tarifican la región como una sola zona, por lo que un recorrido por varios países no incrementa el coste para las mismas fechas. Atención: la oferta más barata solo cubre 30.000 € de gastos médicos. Los precios fluctúan diariamente según la edad y las coberturas; utiliza el formulario de esta página. Archivo de referencia: [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json).
+En estos presupuestos, los precios eran iguales para Tailandia, Vietnam, Camboya, Filipinas, Sri Lanka, Laos, Malasia e Indonesia: en ese perfil y consulta las tarifas coinciden; cotiza el itinerario completo porque el precio puede variar. Atención: la oferta más barata solo cubre 30.000 € de gastos médicos. Los precios fluctúan diariamente según la edad y las coberturas; utiliza el formulario de esta página. Archivo de referencia: [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json).
 
 ## Las coberturas esenciales
 
@@ -73,7 +73,7 @@ En estos presupuestos, los precios eran iguales para Tailandia, Vietnam, Camboya
 | Accidente en moto sin permiso válido | Suele excluirse |
 | Sin casco | Excluido o reducido |
 | Lesión bajo los efectos del alcohol o drogas | Normalmente excluido: lee [alcohol y seguro de viaje](key:alcohol) |
-| Bucear por debajo de tu certificación | Excluido |
+| Superar límites de profundidad o certificación | Puede quedar excluido |
 
 ¿Vas a alquilar coche o moto? Consulta [accidente con coche de alquiler](key:rental-car): el seguro de viaje no cubre el vehículo en sí.
 

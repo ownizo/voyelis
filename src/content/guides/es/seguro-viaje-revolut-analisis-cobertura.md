@@ -24,7 +24,7 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-Los usuarios de los planes Premium, Metal y Ultra de Revolut en España cuentan con una póliza de seguro de viaje proporcionada por XCover, sujeta a condiciones específicas de elegibilidad. Según la información oficial consultada el 17 de diciembre de 2026, los límites de duración varían según el plan contratado: los planes Premium y Metal ofrecen cobertura para viajes de hasta 30 días, mientras que el plan Ultra extiende esta protección hasta los 90 días.
+Los planes Premium, Metal y Ultra de Revolut en España incluyen seguro de viaje gestionado por XCover, sujeto a requisitos de elegibilidad y a la póliza aplicable. Según la información oficial consultada el 17 de diciembre de 2026, los límites de duración varían según el plan contratado: los planes Premium y Metal ofrecen cobertura para viajes de hasta 30 días, mientras que el plan Ultra extiende esta protección hasta los 90 días.
 
 ## Verificación de requisitos y elegibilidad
 
@@ -32,7 +32,7 @@ Antes de iniciar tu viaje, es fundamental revisar los términos detallados en tu
 
 ## Consideraciones para viajes de larga duración
 
-Si planeas realizar un viaje prolongado, por ejemplo, de tres meses, debes verificar cómo contabiliza tu plan la duración de la estancia y si esta supera los límites establecidos. Es vital examinar las exclusiones médicas, las actividades deportivas o de riesgo cubiertas y las restricciones geográficas de tu destino. Si la protección de tu tarjeta resulta insuficiente para tus necesidades específicas, considera comparar alternativas de mercado para complementar tu cobertura.
+Si planeas realizar un viaje prolongado, por ejemplo, de tres meses, debes verificar cómo contabiliza tu plan la duración de la estancia: la ayuda oficial señala cobertura limitada a los primeros 30 o 90 días, según plan, sin ampliación; comprueba el contrato vigente. Es vital examinar las exclusiones médicas, las actividades deportivas o de riesgo cubiertas y las restricciones geográficas de tu destino. Si la protección de tu tarjeta resulta insuficiente para tus necesidades específicas, considera comparar alternativas de mercado para complementar tu cobertura.
 
 ## Puntos clave para comparar coberturas
 
@@ -46,4 +46,4 @@ Al evaluar si tu seguro es suficiente, presta atención a los siguientes aspecto
 
 Para obtener información detallada sobre el funcionamiento de estas protecciones, consulta nuestra [guía sobre seguros de tarjeta de crédito](key:credit-card) y el artículo sobre [qué cubre un seguro de viaje](key:what-it-covers).
 
-El comparador de Voyelis te permite analizar ofertas de HelloSafe basadas en tus necesidades reales. Recuerda leer siempre el Documento de Información del Producto (IPID) y las condiciones generales antes de formalizar cualquier contratación. HelloSafe actúa como el intermediario que comercializa y gestiona la póliza, mientras que la cobertura es proporcionada por la aseguradora correspondiente.
+El comparador de Voyelis te permite analizar ofertas de HelloSafe basadas en tus necesidades reales. Recuerda leer siempre el Documento de Información del Producto (IPID) y las condiciones generales antes de formalizar cualquier contratación. HelloSafe actúa como el intermediario que intermedia en la contratación, mientras que la cobertura es proporcionada por la aseguradora correspondiente.

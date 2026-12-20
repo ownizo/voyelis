@@ -21,19 +21,19 @@ faqs:
   - q: ¿Cubre el seguro el buceo en cenotes?
     a: El buceo en cavernas y cuevas es una actividad especializada. Muchas pólizas cubren el buceo recreativo en aguas abiertas según tu certificación, pero excluyen el buceo en cuevas o exigen una opción y titulación concretas.
   - q: ¿Cubre el seguro un huracán?
-    a: Los gastos médicos por lesiones, sí. La cancelación o los gastos extra por un huracán dependen de la póliza y de cuándo la contrataste; una tormenta ya nombrada y prevista no suele poder asegurarse.
+    a: "Los gastos médicos por lesiones y la cancelación o gastos extra dependen del contrato, de sus exclusiones por fenómenos conocidos y de cuándo se contrató."
 updatedDate: 2026-12-20
 ---
 
 Aunque México no exige un seguro de viaje para ingresar al país a noviembre de 2026, la realidad sanitaria para los turistas es clara: la atención médica de calidad se concentra en clínicas privadas que operan bajo estándares de mercado estadounidense, donde el pago por adelantado o la garantía con tarjeta de crédito es la norma. Como la Seguridad Social española no tiene cobertura en México, contar con una asistencia 24 horas que gestione el pago directo y posibles traslados es una decisión financiera prudente.
 
 ## Sanidad privada y asistencia en destino
-Los hospitales privados en polos turísticos como la Riviera Maya o Los Cabos ofrecen una atención excelente, pero sus tarifas son elevadas. Una póliza adecuada debe incluir una red de asistencia 24 horas que evite que el viajero deba desembolsar grandes sumas de dinero. En casos de gravedad, la capacidad de la aseguradora para organizar una evacuación médica a centros de mayor complejidad en ciudades como Cancún, Mérida o Ciudad de México es un factor crítico.
+Los hospitales privados en polos turísticos como la Riviera Maya o Los Cabos ofrecen una atención excelente, pero sus tarifas son elevadas. Una póliza adecuada debe incluir un procedimiento de asistencia 24 horas que explique el pago directo cuando sea posible y los anticipos. En casos de gravedad, la capacidad de la aseguradora para organizar una evacuación médica a centros de mayor complejidad en ciudades como Cancún, Mérida o Ciudad de México es un factor crítico.
 
 ## Riesgos específicos y actividades
-- Huracanes: La temporada oficial abarca de junio a noviembre. Es fundamental contratar la póliza con antelación, ya que una vez que una tormenta es nombrada y prevista, deja de ser un riesgo asegurable. Consulta nuestra guía sobre [desastres naturales](key:natural-disasters).
+- Huracanes: La temporada oficial abarca de junio a noviembre. Es fundamental contratar la póliza con antelación, ya que una tormenta conocida al contratar puede quedar excluida, según el contrato. Consulta nuestra guía sobre [desastres naturales](key:natural-disasters).
 - Buceo en cenotes: El buceo recreativo en aguas abiertas suele estar cubierto, pero el buceo en cavernas y cuevas en Yucatán es una actividad de riesgo que requiere una extensión específica o una póliza que contemple deportes de aventura.
-- Altitud: Ciudad de México se encuentra a una altitud de 2.240 m. Si bien el mal de altura se trata como una enfermedad común, realizar expediciones a volcanes puede requerir coberturas adicionales.
+- Altitud: Ciudad de México se encuentra a una altitud de 2.240 m. Comprueba los límites de altitud y exclusiones médicas, dado que realizar expediciones a volcanes puede requerir coberturas adicionales.
 - Conducción: Si planeas alquilar un vehículo, recuerda que el seguro del coche de alquiler tiene sus propias condiciones de responsabilidad civil. El seguro de viaje no sustituye al seguro obligatorio del vehículo; revisa los detalles en [accidente con coche de alquiler](key:rental-car).
 
 ## Tabla de coberturas recomendadas

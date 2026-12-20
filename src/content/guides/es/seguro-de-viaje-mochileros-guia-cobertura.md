@@ -29,7 +29,7 @@ El viaje de mochilero se caracteriza por una mayor exposición a riesgos que las
 
 ## Duración y ámbito geográfico
 
-Las pólizas convencionales suelen limitar los viajes a periodos de 30 a 90 días. Si tu ruta es más larga, necesitas un seguro de larga estancia o de vuelta al mundo. Antes de contratar, verifica:
+Las pólizas convencionales suelen limitar los viajes a periodos de 30 a 90 días. Si tu ruta supera el límite, compara seguros de larga estancia o vuelta al mundo, según la admisión del perfil y la duración. Antes de contratar, verifica:
 
 - La duración máxima de la póliza y la posibilidad de [ampliar el seguro en el extranjero](key:extend-abroad) si decides extender tu estancia.
 - El ámbito territorial: asegúrate de que incluya todos los países de tu ruta. Ten en cuenta que incluir Estados Unidos o Canadá suele implicar una tarifa diferente debido a los altos costes sanitarios en estas regiones.
@@ -37,7 +37,7 @@ Las pólizas convencionales suelen limitar los viajes a periodos de 30 a 90 día
 
 ## Cobertura para actividades de aventura
 
-El senderismo, el buceo, los deportes de motor, el rafting o el voluntariado son habituales en este tipo de viajes, pero a menudo están excluidos de las pólizas básicas. Si planeas realizar estas actividades, es imprescindible seleccionar una opción de [seguro de deportes de aventura](product:adventure). Revisa siempre los límites de altitud, profundidad y los requisitos de licencias o permisos necesarios para que la cobertura sea efectiva.
+El senderismo, el buceo, los deportes de motor, el rafting o el voluntariado son habituales en este tipo de viajes, pero a menudo están excluidos de las pólizas básicas. Si planeas realizar estas actividades, comprueba su admisión en la lista de actividades y, si procede, consulta una opción de [seguro de deportes de aventura](product:adventure). Revisa siempre los límites de altitud, profundidad y los requisitos de licencias o permisos necesarios para que la cobertura sea efectiva.
 
 ## Protección de equipaje y objetos de valor
 
@@ -45,7 +45,7 @@ El estilo de vida mochilero, que implica el uso de hostales, dormitorios compart
 
 ## Contratación en ruta
 
-Si has iniciado tu viaje sin protección o tu póliza actual está a punto de expirar, existen opciones para [contratar un seguro de viaje ya en el extranjero](key:buy-abroad). Ten en cuenta que estas pólizas suelen incluir un periodo de carencia inicial antes de que la cobertura sea plena.
+Si has iniciado tu viaje sin protección o tu póliza actual está a punto de expirar, algunos contratos admiten [contratar un seguro de viaje ya en el extranjero](key:buy-abroad), sujeto a elegibilidad y exclusiones de riesgos ya ocurridos. Ten en cuenta que estas pólizas suelen incluir un periodo de carencia inicial antes de que la cobertura sea plena.
 
 ## Lista de comprobación para mochileros
 

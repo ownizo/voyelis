@@ -30,25 +30,25 @@ Viajar a Perú implica recorrer destinos diversos, desde la costa en Lima hasta 
 
 ## Sanidad y requisitos de entrada
 
-Es importante recordar que la Tarjeta Sanitaria Europea (TSE) no tiene validez en Perú; la cobertura sanitaria depende exclusivamente de tu seguro privado. Antes de partir, consulta siempre las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) para conocer los avisos sanitarios actualizados según tu nacionalidad y fechas de viaje. Si padeces alguna patología previa o sigues un tratamiento médico, solicita por escrito a la aseguradora si las complicaciones derivadas de estas condiciones están cubiertas, ya que la asistencia por urgencia inesperada difiere de la atención programada.
+Es importante recordar que la Tarjeta Sanitaria Europea (TSE) no tiene validez en Perú; comprueba los costes de asistencia local y los límites de tu seguro. Antes de partir, consulta siempre las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) para conocer los avisos sanitarios actualizados según tu nacionalidad y fechas de viaje. Si padeces alguna patología previa o sigues un tratamiento médico, solicita por escrito a la aseguradora si las complicaciones derivadas de estas condiciones están cubiertas, ya que la asistencia por urgencia inesperada difiere de la atención programada.
 
 ## Aspectos clave de tu itinerario en Perú
 
 Al diseñar tu viaje, ten en cuenta tres factores críticos para tu póliza:
 
 - Itinerarios de altura: Verifica que tu seguro contemple el límite de altitud y la cobertura para actividades de trekking, incluyendo los costes de una posible evacuación.
-- Reservas en Machu Picchu: Las entradas y los billetes de tren suelen ser gastos no reembolsables. Asegúrate de que tu seguro cubra estos importes.
+- Reservas en Machu Picchu: Las entradas y los billetes de tren suelen ser gastos no reembolsables. Comprueba si estos gastos no recuperables y los motivos de cancelación están asegurados.
 - Circuitos en la Amazonia: Si visitas zonas remotas, comprueba la capacidad de la aseguradora para gestionar asistencia y transporte desde lugares de difícil acceso.
 
 Recuerda incluir en tu calendario todos los traslados y conexiones, incluso si han sido contratados por separado. Si tu viaje incluye otros países, verifica que el ámbito territorial de la póliza sea el correcto.
 
 ## Cómo comparar coberturas y exclusiones
 
-Al evaluar las opciones, contrasta los límites de gastos médicos, la existencia de franquicias, la garantía de pago directo a hospitales y la cobertura de [repatriación](key:evacuation-repatriation). Es vital tener a mano los teléfonos de asistencia y conocer el procedimiento de autorización antes de acudir a un centro médico para atenciones no urgentes.
+Al evaluar las opciones, contrasta los límites de gastos médicos, la existencia de franquicias, las condiciones de pago directo o reembolso a hospitales y la cobertura de [repatriación](key:evacuation-repatriation). Es vital tener a mano los teléfonos de asistencia y conocer el procedimiento de autorización antes de acudir a un centro médico para atenciones no urgentes.
 
 Si decides contratar un [seguro de cancelación](key:cancellation), calcula con precisión el importe que perderías en caso de imprevistos y revisa detalladamente los motivos cubiertos, el plazo de contratación y las exclusiones. Ten presente que los servicios cancelados directamente por el organizador suelen regirse por sus propias condiciones de reembolso.
 
-Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Per%C3%BA) a través de Viator. Asimismo, si viajas en una etapa avanzada de la vida, te recomendamos consultar las opciones de [seguros por edad](product:senior) para obtener una protección adecuada.
+Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Per%C3%BA) a través de Viator; Voyelis puede recibir una comisión por las reservas. Asimismo, si viajas en una etapa avanzada de la vida, te recomendamos consultar las opciones de [seguros por edad](product:senior) para obtener una protección adecuada.
 
 ## Obtén ofertas personalizadas
 

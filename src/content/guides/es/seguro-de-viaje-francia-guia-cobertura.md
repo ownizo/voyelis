@@ -31,7 +31,7 @@ Viajar a Francia requiere entender que la Tarjeta Sanitaria Europea (TSE) no gar
 
 ## Atención sanitaria y el sistema de reembolso
 
-El sistema sanitario francés opera bajo un modelo de pago directo. Al acudir a una consulta médica, deberás abonar la tarifa y solicitar una hoja de asistencia (feuille de soins) para tramitar el reembolso ante la caja local (CPAM). Con la TSE, el reembolso suele cubrir aproximadamente el 70 % de la tarifa oficial en consultas médicas y el 80 % en casos de hospitalización. Es crucial notar que los médicos del «secteur 2» aplican tarifas superiores, y la diferencia, junto con los recargos, será responsabilidad del paciente. El seguro de viaje es vital aquí, ya que puede cubrir estos gastos excedentes y, en casos graves, gestionar pagos directos al hospital. Para emergencias, recuerda que el 112 es el número único europeo y el 15 corresponde al servicio médico de urgencia (SAMU). Más información sobre la [Tarjeta Sanitaria Europea o seguro de viaje](key:ehic).
+En el sistema sanitario francés, el paciente puede tener que adelantar gastos y solicitar reembolso. Al acudir a una consulta médica, deberás abonar la tarifa y solicitar una hoja de asistencia (feuille de soins) para tramitar el reembolso ante la caja local (CPAM). Con la TSE, el reembolso suele cubrir aproximadamente el 70 % de la tarifa oficial en consultas médicas y el 80 % en casos de hospitalización. Es crucial notar que los médicos del «secteur 2» aplican tarifas superiores, y la diferencia, junto con los recargos, será responsabilidad del paciente. El seguro de viaje es vital aquí, ya que puede cubrir estos gastos excedentes y, en casos graves, gestionar pagos directos al hospital. Para emergencias, recuerda que el 112 es el número único europeo y el 15 corresponde al servicio médico de urgencia (SAMU). Más información sobre la [Tarjeta Sanitaria Europea o seguro de viaje](key:ehic).
 
 ## Esquí y deportes de invierno
 
@@ -48,10 +48,10 @@ Francia es un destino predilecto para el esquí en los Alpes y los Pirineos, per
 
 ## Requisitos para viajeros con visado Schengen
 
-Si no eres ciudadano de la UE y necesitas un visado para entrar en el espacio Schengen, es obligatorio contar con un seguro que garantice una cobertura mínima de 30.000 € para gastos médicos y repatriación. Asegúrate de que tu póliza cumpla con estos estándares antes de iniciar el viaje — ver [seguro para el visado Schengen](key:schengen).
+Si solicitas un visado uniforme Schengen, se exige en general un seguro que garantice una cobertura mínima de 30.000 € para gastos médicos y repatriación. Asegúrate de que tu póliza cumpla con estos estándares antes de iniciar el viaje — ver [seguro para el visado Schengen](key:schengen).
 
 ## Consideraciones para viajeros senior y condiciones preexistentes
 
-Si tienes más de 65 años o viajas con alguna patología crónica, la elección del seguro requiere mayor atención. Es fundamental declarar cualquier condición médica previa para evitar denegaciones de cobertura — ver [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior). Las pólizas diseñadas para este perfil suelen ofrecer límites más altos y una asistencia más robusta, lo cual es recomendable para garantizar la tranquilidad durante tu estancia en Francia.
+Si tienes más de 65 años o viajas con alguna patología crónica, la elección del seguro requiere mayor atención. Es fundamental declarar cualquier condición médica previa para evitar denegaciones de cobertura — ver [enfermedades preexistentes](key:pre-existing) y [seguro de viaje para mayores](product:senior). Compara los límites, la admisión efectiva y las exclusiones según tu edad y antecedentes; una póliza para mayores no garantiza por sí sola prestaciones superiores.
 
 *Nota: HelloSafe actúa como intermediario de seguros y Viator gestiona las experiencias. Compara siempre las condiciones antes de contratar cualquier producto.*

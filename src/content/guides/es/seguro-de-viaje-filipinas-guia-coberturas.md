@@ -30,10 +30,10 @@ faqs:
   - q: "¿Está cubierto el buceo en Filipinas?"
     a: "A menudo, dentro de la profundidad de tu certificación y con un centro certificado. Las inmersiones más profundas, en pecios o técnicas pueden requerir una opción. La cámara hiperbárica y la evacuación deben estar incluidas."
   - q: "¿Cubre el seguro los tifones?"
-    a: "Los gastos médicos por un accidente o enfermedad durante un tifón, sí. La cancelación o el retraso solo si la tormenta no estaba nombrada ni prevista al contratar y la póliza incluye esa cobertura."
+    a: "Depende del contrato: revisa gastos médicos, interrupción y cancelación, exclusiones por fenómenos conocidos y avisos oficiales."
   - q: "¿Cuánto cuesta un seguro de viaje para Filipinas?"
     a: "En nuestros presupuestos en directo del 10 de diciembre de 2026 para 14 días (1–14 de marzo de 2027, 35 años), la póliza más barata con 300.000 € de gastos médicos costaba 33,34 € (España). El precio depende de la edad, las fechas y las coberturas."
-answer: "El seguro de viaje no es obligatorio para entrar en Filipinas, pero saltando de isla en isla es imprescindible: los buenos hospitales están sobre todo en Manila y Cebú, y una evacuación desde una isla pequeña es cara. Regístrate en eTravel en las 72 horas antes de llegar. El 10/12/2026, 14 días costaban desde 33,34 € con cobertura médica de 300.000 € (residencia en España). Añade buceo si vas a bucear."
+answer: "En Filipinas, verifica los requisitos según nacionalidad, incluido el eTravel en las 72 horas previas a llegar. Al visitar islas remotas, compara los límites y condiciones del traslado médico y buceo. El 10/12/2026, una consulta para residente en España de 35 años, del 1 al 14 de marzo de 2027, sin cancelación, mostraba ofertas desde 33,34 € con 300.000 € de gastos médicos."
 quoteWidget: true
 ---
 
@@ -43,7 +43,7 @@ Para viajar a Filipinas a fecha de 10 de diciembre de 2026, los ciudadanos espa�
 
 ## Coste del seguro de viaje: presupuestos reales
 
-El precio de un seguro de viaje varía según la edad, las fechas y los límites de cobertura. Según los datos de nuestro comparador (pólizas gestionadas por HelloSafe) obtenidos el 10 de diciembre de 2026 para un viajero de 35 años que planea un viaje de 14 días (del 1 al 14 de marzo de 2027), los costes son los siguientes:
+El precio de un seguro de viaje varía según la edad, las fechas y los límites de cobertura. Según los datos de nuestro comparador (pólizas gestionadas por HelloSafe) obtenidos el 10 de diciembre de 2026 para un viajero de 35 años que planea un viaje de 14 días (del 1 al 14 de marzo de 2027, sin cancelación), los costes son los siguientes:
 
 | Residencia | Ofertas | Más barata | Más barata con ≥ 300.000 € de gastos médicos | Mediana |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Estos precios se aplican de forma regional, incluyendo destinos como Tailandia, 
 
 ## Asistencia sanitaria y evacuación
 
-Si bien Manila, Cebú y Davao disponen de centros privados de calidad, la atención en islas remotas como Siargao, Coron o Siquijor es limitada. Ante una emergencia, el traslado en barco o avión es necesario. Es vital que tu póliza incluya repatriación y evacuación médica sin límite de gastos. Ante cualquier incidente, llama a la asistencia de tu aseguradora antes de ingresar en un hospital privado, ya que suelen exigir un depósito previo. El número de emergencias local es el 911.
+Si bien Manila, Cebú y Davao disponen de centros privados de calidad, la atención en islas remotas como Siargao, Coron o Siquijor es limitada. Ante una emergencia grave, puede ser necesario un traslado en barco o avión. Es vital que tu póliza incluya repatriación y evacuación médica sin límite de gastos. En caso de urgencia, no demores la atención; contacta con la asistencia tan pronto como sea posible. La ley filipina RA 10932 prohíbe exigir depósitos iniciales en emergencias graves, pero ello no implica asistencia gratuita. El número de emergencias local es el 911.
 
 ## Movilidad: motos y scooters
 
@@ -65,8 +65,8 @@ Filipinas es un referente mundial en buceo. Si planeas realizar inmersiones en T
 
 ## Riesgos climáticos y sanitarios
 
-El país registra cerca de 20 tifones al año, con mayor incidencia entre junio y noviembre. El dengue es un riesgo presente, especialmente en la temporada de lluvias (junio a octubre), y se trata como cualquier enfermedad repentina. Las coberturas por desastres naturales, como los tifones, solo son efectivas si el evento no era conocido al contratar la póliza; revisa nuestra información sobre [catástrofes naturales](key:natural-disasters). Evita viajar a zonas desaconsejadas por el Ministerio de Asuntos Exteriores, como partes del oeste y centro de Mindanao o el archipiélago de Sulu, ya que el incumplimiento de estas recomendaciones suele invalidar la cobertura.
+Según PAGASA, unos 20 ciclones tropicales entran cada año en su área de responsabilidad, de los que normalmente 8–9 atraviesan Filipinas. El dengue es un riesgo presente, especialmente en la temporada de lluvias (junio a octubre), y su tratamiento puede estar cubierto conforme a las condiciones de enfermedad y exclusiones. Las coberturas por desastres naturales, como los tifones, solo son efectivas si el evento no era conocido al contratar la póliza; revisa nuestra información sobre [catástrofes naturales](key:natural-disasters). Evita viajar a zonas desaconsejadas por el Ministerio de Asuntos Exteriores, como partes del oeste y centro de Mindanao o el archipiélago de Sulu, y comprueba las exclusiones vinculadas a los avisos oficiales.
 
 ## Consejos para viajes largos y multidestino
 
-Si tu itinerario incluye varios países del Sudeste Asiático, te recomendamos revisar nuestra guía específica de [seguro de viaje para el Sudeste Asiático](key:southeast-asia) y los consejos para [mochileros](key:backpackers). Si planeas visitar otros países cercanos, consulta nuestras guías para [Indonesia](key:indonesia), [Vietnam](key:vietnam) y [Thailand](key:thailand).
+Si tu itinerario incluye varios países del Sudeste Asiático, te recomendamos revisar nuestra guía específica de [seguro de viaje para el Sudeste Asiático](key:southeast-asia) y los consejos para [mochileros](key:backpackers). Si planeas visitar otros países cercanos, consulta nuestras guías para [Indonesia](key:indonesia), [Vietnam](key:vietnam) y [Tailandia](key:thailand).

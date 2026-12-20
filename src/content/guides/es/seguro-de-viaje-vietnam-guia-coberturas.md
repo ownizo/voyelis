@@ -43,7 +43,7 @@ quoteWidget: true
 | Países Bajos, Bélgica, Suiza, Polonia y otros países europeos de la lista | Sin visado hasta 45 días por turismo (Resolución 229/NQ-CP, hasta el 14 de agosto de 2028) |
 | México, Argentina, Colombia, Estados Unidos y otros | E-visa en el portal oficial evisa.gov.vn, hasta 90 días, entrada única o múltiple |
 
-Si planeas una estancia superior a 45 días o realizar excursiones a países vecinos como Camboya o Laos con intención de regresar a Vietnam, deberás tramitar la e-visa (90 días, entradas múltiples). Recuerda que tu pasaporte debe contar con al menos 6 meses de validez desde la fecha de entrada.
+Si planeas una estancia superior a 45 días o realizar excursiones a países vecinos como Camboya o Laos con intención de regresar a Vietnam, comprueba si necesitas la e-visa (hasta 90 días, entrada única o múltiple) o puedes utilizar la exención en cada entrada. Recuerda que tu pasaporte debe contar con al menos 6 meses de validez desde la fecha de entrada.
 
 ## Presupuestos y costes del seguro de viaje
 
@@ -53,7 +53,7 @@ Basándonos en los datos obtenidos el 10 de diciembre de 2026 a través de nuest
 | --- | --- | --- | --- | --- |
 | España | 13 | 21,47 € (Vyv International Assistance Silver Plan) | 33,34 € (MGEN WorldSecure Basic) | 61,02 € |
 
-Es importante notar que las aseguradoras suelen agrupar a Tailandia, Vietnam, Camboya, Filipinas, Sri Lanka, Laos, Malasia e Indonesia en una misma zona tarifaria. Por ello, realizar un circuito regional no incrementa el coste de la prima. Ten precaución: la opción más económica a menudo limita los gastos médicos a 30.000 €. Consulta el archivo de referencia [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json) para más detalles.
+Es importante notar que las aseguradoras suelen agrupar a Tailandia, Vietnam, Camboya, Filipinas, Sri Lanka, Laos, Malasia e Indonesia en una misma zona tarifaria. En esta consulta los precios coincidieron; cotiza todos los destinos porque el precio puede variar. Ten precaución: la opción más económica a menudo limita los gastos médicos a 30.000 €. Consulta el archivo de referencia [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json) para más detalles.
 
 ## Atención médica y evacuación
 
@@ -61,15 +61,15 @@ En ciudades como Hanói, Ho Chi Minh y Da Nang existen clínicas privadas intern
 
 ## Normativa para el uso de motos
 
-Los accidentes en moto representan la causa principal de denegación de siniestros. Para que tu seguro sea efectivo, debes cumplir con la normativa local: poseer el permiso de conducir nacional junto con el permiso internacional (según la Convención de Viena de 1968, de la cual Vietnam es parte). Además, las aseguradoras exigen el uso de casco, que el permiso sea válido para la cilindrada conducida y una tasa de alcohol de cero. Consulta nuestras guías sobre [accidentes con coche o moto de alquiler](key:rental-car) y [deportes de aventura](product:adventure).
+Los accidentes en moto pueden dar lugar a exclusiones si no se cumplen las condiciones. Para que tu seguro sea efectivo, debes cumplir con la normativa local: poseer el permiso de conducir nacional junto con el permiso internacional (según la Convención de Viena de 1968, de la cual Vietnam es parte). Además, las aseguradoras exigen el uso de casco, que el permiso sea válido para la cilindrada conducida y una tasa de alcohol de cero. Consulta nuestras guías sobre [accidentes con coche o moto de alquiler](key:rental-car) y [deportes de aventura](product:adventure).
 
 ## Actividades y riesgos climáticos
 
-Si planeas actividades como trekking en Sapa, exploración de cuevas en Phong Nha, kitesurf en Mui Ne o buceo en Nha Trang o Phu Quoc, verifica que tu póliza cubra específicamente dichas actividades y respete los límites de profundidad o altitud. Respecto a la temporada de tifones (de junio a noviembre en el centro y norte), ten en cuenta que la cobertura de cancelación solo aplica a eventos imprevisibles en el momento de la contratación. Más información en [catástrofes naturales](key:natural-disasters).
+Si planeas actividades como trekking en Sapa, exploración de cuevas en Phong Nha, kitesurf en Mui Ne o buceo en Nha Trang o Phu Quoc, verifica que tu póliza cubra específicamente dichas actividades y respete los límites de profundidad o altitud. Respecto a la temporada de tifones (de junio a noviembre en el centro y norte), ten en cuenta que la cobertura de cancelación depende de los motivos asegurados, de que el hecho no fuera conocido y de las demás condiciones. Más información en [catástrofes naturales](key:natural-disasters).
 
 ## Salud y seguridad
 
-El riesgo de contraer dengue, zika, malaria (en zonas rurales) o encefalitis japonesa está presente. Cualquier enfermedad repentina está cubierta bajo las condiciones generales de hospitalización y repatriación. Recuerda que conducir bajo los efectos del alcohol es una exclusión estándar en todas las pólizas; revisa nuestra sección sobre [alcohol y seguro de viaje](key:alcohol).
+El riesgo de contraer dengue, zika, malaria (en zonas rurales) o encefalitis japonesa está presente. Una enfermedad repentina puede estar cubierta si cumple las condiciones y exclusiones de asistencia médica y repatriación. Recuerda que conducir bajo los efectos del alcohol puede dar lugar a exclusiones según el contrato; revisa nuestra sección sobre [alcohol y seguro de viaje](key:alcohol).
 
 ## Amplía tu cobertura regional
 

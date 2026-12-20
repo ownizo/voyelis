@@ -30,7 +30,7 @@ Si planeas un viaje desde España para recorrer Budapest, relajarte en el lago B
 
 ## Sanidad y asistencia en Hungría
 
-La Tarjeta Sanitaria Europea (TSE) permite acceder a la asistencia sanitaria necesaria en el sistema público para quienes cumplen los requisitos, pero es importante recordar que no cubre la repatriación ni la totalidad de los servicios médicos privados. Consulta siempre las recomendaciones oficiales del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y la información de [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) sobre estancias temporales. Si padeces enfermedades preexistentes o requieres medicación crónica, solicita por escrito la confirmación de cobertura ante complicaciones; recuerda que la atención médica programada difiere significativamente de la urgencia médica inesperada.
+La Tarjeta Sanitaria Europea (TSE) permite acceder a la asistencia sanitaria necesaria en el sistema público para quienes cumplen los requisitos, pero es importante recordar que no cubre la repatriación ni la asistencia sanitaria privada. Consulta siempre las recomendaciones oficiales del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y la información de [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) sobre estancias temporales. Si padeces enfermedades preexistentes o requieres medicación crónica, solicita por escrito la confirmación de cobertura ante complicaciones; recuerda que la atención médica programada difiere significativamente de la urgencia médica inesperada.
 
 ## Consideraciones clave para tu itinerario
 
@@ -44,7 +44,7 @@ Es recomendable incluir todos los traslados y conexiones en tu calendario de via
 
 Al comparar opciones, contrasta los límites de gastos médicos, la existencia de franquicias, la garantía de pago directo a centros hospitalarios y la cobertura de [repatriación](key:evacuation-repatriation). Ten siempre a mano los números de asistencia y consulta el procedimiento de autorización antes de acudir a centros médicos para atenciones no urgentes. Si decides contratar un [seguro de cancelación](key:cancellation), calcula con precisión los importes no reembolsables y revisa los motivos cubiertos, los plazos de contratación y las causas excluidas. Ten en cuenta que los servicios cancelados directamente por el organizador suelen regirse por sus propias políticas de devolución.
 
-Para enriquecer tu viaje, puedes explorar diversas [visitas y traslados](page:experiences?q=Hungr%C3%ADa) a través de Viator, entidad que gestiona las reservas y pagos. Asimismo, para viajeros de mayor edad, es aconsejable consultar las opciones de [seguros por edad](product:senior) que mejor se adapten a sus necesidades.
+Para enriquecer tu viaje, puedes explorar diversas [visitas y traslados](page:experiences?q=Hungr%C3%ADa) a través de Viator, entidad que gestiona las reservas y pagos; Voyelis puede recibir una comisión. Asimismo, para viajeros de mayor edad, es aconsejable consultar las opciones de [seguros por edad](product:senior) que mejor se adapten a sus necesidades.
 
 ## Obtención de ofertas
 

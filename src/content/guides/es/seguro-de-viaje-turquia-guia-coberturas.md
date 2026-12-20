@@ -25,7 +25,7 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-La Tarjeta Sanitaria Europea no tiene validez en Turquía, ya que el país no forma parte de la Unión Europea ni del Espacio Económico Europeo. Al viajar, los turistas deben acudir a centros privados donde los costes son íntegros. Aunque no es obligatorio para turistas exentos de visado a fecha de noviembre de 2026, contar con un seguro de viaje es fundamental para evitar facturas elevadas.
+La Tarjeta Sanitaria Europea no tiene validez en Turquía, ya que el país no forma parte de la Unión Europea ni del Espacio Económico Europeo. Al viajar, los viajeros pueden tener que pagar la atención local, en particular en centros privados. Aunque no es obligatorio para turistas exentos de visado a fecha de noviembre de 2026, contar con un seguro de viaje es fundamental para evitar facturas elevadas.
 
 ## Asistencia médica y hospitales privados
 
@@ -33,7 +33,7 @@ En ciudades como Estambul, Antalya o en la costa del Egeo, existen hospitales pr
 
 ## El turismo médico y sus exclusiones
 
-Turquía es un centro mundial de injertos capilares, odontología y cirugía estética. Es crucial entender que los seguros de viaje estándar excluyen explícitamente cualquier tratamiento médico programado y sus posibles complicaciones, incluyendo reingresos hospitalarios. Si tu viaje tiene como fin principal recibir un tratamiento, debes contratar un seguro específico de turismo médico y verificar las garantías legales de la clínica elegida.
+Turquía es un centro mundial de injertos capilares, odontología y cirugía estética. Es crucial entender que los seguros de viaje estándar suelen excluir los tratamientos programados y sus complicaciones, incluyendo reingresos hospitalarios. Si tu viaje tiene como fin principal recibir un tratamiento, debes contratar un seguro específico de turismo médico y verificar las garantías legales de la clínica elegida.
 
 ## Riesgos específicos y actividades
 
@@ -44,11 +44,11 @@ Al planificar tu itinerario, revisa que tu póliza cubra las actividades que rea
 | Globo en Capadocia | Asegúrate de ser pasajero de un operador autorizado |
 | Parapente en Ölüdeniz | Suele requerir una extensión de cobertura de aventura |
 | Deportes acuáticos | Verifica exclusiones en motos de agua o parasailing |
-| Terremotos | Gastos médicos cubiertos; revisa la interrupción en [desastres naturales](key:natural-disasters) |
-| Gastroenteritis | Cubierta como enfermedad común en el seguro estándar |
+| Terremotos | Comprueba gastos médicos e interrupción en [desastres naturales](key:natural-disasters) |
+| Gastroenteritis | Puede estar cubierta según condiciones y exclusiones |
 
 ## Viajeros con condiciones especiales
 
-Si viajas con una patología crónica, es imprescindible declarar tu situación para que sea tenida en cuenta, tal como explicamos en nuestra guía sobre [enfermedades preexistentes](key:pre-existing). Asimismo, si tienes más de 65 años, es fundamental buscar una póliza adaptada a tus necesidades, consultando las opciones de [seguro de viaje para mayores](product:senior). Para más información oficial sobre recomendaciones de seguridad, consulta el [Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Turquía](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Turquia).
+Si viajas con una patología crónica, responde con precisión al cuestionario y confirma las condiciones, tal como explicamos en nuestra guía sobre [enfermedades preexistentes](key:pre-existing). Asimismo, si tienes más de 65 años, es fundamental buscar una póliza adaptada a tus necesidades, consultando las opciones de [seguro de viaje para mayores](product:senior). Para más información oficial sobre recomendaciones de seguridad, consulta el [Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Turquía](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Turquia).
 
 *Nota: HelloSafe actúa como intermediario para la contratación de seguros. Las condiciones de cobertura dependen exclusivamente de la póliza contratada con la aseguradora.*

@@ -20,7 +20,7 @@ sources:
     url: https://www.hsa.gov.sg/personal-medication
 faqs:
   - q: ¿Es obligatorio el seguro de viaje para Singapur?
-    a: No. A noviembre de 2026 no se pide seguro a la llegada, pero hay que enviar la SG Arrival Card en línea antes de llegar.
+    a: "A noviembre de 2026 no se exige con carácter general a turistas; comprueba los requisitos de tu entrada. La SG Arrival Card se exige a quienes deben presentarla, no a pasajeros en tránsito sin control de entrada."
   - q: ¿Puedo llevar mis medicamentos con receta?
     a: Algunos, sobre todo los que contienen sustancias controladas (ciertos somníferos o analgésicos fuertes), requieren aprobación previa de la Health Sciences Authority. Compruébalo antes de viajar.
   - q: ¿Estoy cubierto en una escala en Singapur?
@@ -35,11 +35,11 @@ El sistema de salud singapurense es de clase mundial, tanto en sus centros públ
 
 ## Trámites de entrada y requisitos
 
-A fecha de noviembre de 2026, las autoridades no exigen la presentación de un seguro de viaje para permitir la entrada al país. No obstante, es obligatorio completar y enviar la **SG Arrival Card** en línea durante los tres días previos a tu llegada. Aunque el seguro no se verifique en el control de fronteras, su utilidad reside en la protección financiera ante incidentes médicos.
+A fecha de noviembre de 2026, las autoridades no exigen la presentación de un seguro de viaje para permitir la entrada al país. No obstante, quienes deban presentarla han de completar la **SG Arrival Card** dentro de los tres días que incluyen el día de llegada; el tránsito sin control de entrada está exento. Aunque el seguro no se verifique en el control de fronteras, su utilidad reside en la protección financiera ante incidentes médicos.
 
 ## Precauciones con medicamentos y normativa
 
-Singapur aplica leyes muy estrictas sobre la importación de fármacos. Si viajas con medicamentos bajo receta, especialmente aquellos que contienen sustancias controladas como ciertos analgésicos fuertes, somníferos o tratamientos para el TDAH, debes verificar si requieren una autorización previa de la [Health Sciences Authority](https://www.hsa.gov.sg/personal-medication). Es vital recordar que los problemas legales derivados de la tenencia de sustancias no autorizadas no están cubiertos por ninguna póliza de seguro.
+Singapur aplica leyes muy estrictas sobre la importación de fármacos. Si viajas con medicamentos bajo receta, especialmente aquellos que contienen sustancias controladas como ciertos analgésicos fuertes, somníferos o tratamientos para el TDAH, debes verificar si requieren una autorización previa de la [Health Sciences Authority](https://www.hsa.gov.sg/personal-medication). Es vital recordar que los problemas legales derivados de la tenencia de sustancias no autorizadas pueden quedar excluidos; respeta las normas de importación y consulta el contrato.
 
 ## Consideraciones para escalas y conexiones
 
@@ -47,6 +47,6 @@ Al ser un centro neurálgico de conexiones aéreas, muchos viajeros pasan por Si
 
 ## Recomendaciones para viajeros específicos
 
-La seguridad de Singapur no debe hacernos olvidar la importancia de la prevención. Si padeces alguna patología crónica, es imprescindible que declares tus [enfermedades preexistentes](key:pre-existing) al contratar tu seguro para evitar exclusiones. Asimismo, si tienes 65 años o más, te recomendamos revisar las opciones de [seguro de viaje para mayores](product:senior), que ofrecen coberturas adaptadas a tus necesidades específicas.
+La seguridad de Singapur no debe hacernos olvidar la importancia de la prevención. Si padeces alguna patología crónica, responde al cuestionario sobre [enfermedades preexistentes](key:pre-existing) y confirma las exclusiones. Asimismo, si tienes 65 años o más, te recomendamos revisar las opciones de [seguro de viaje para mayores](product:senior), que ofrecen coberturas adaptadas a tus necesidades específicas.
 
 *Aviso: Voyelis es una plataforma de comparación. La compra de tu seguro se realiza a través de HelloSafe, y los servicios de experiencias son gestionados por Viator. Las condiciones de cobertura dependen exclusivamente de la aseguradora elegida.*

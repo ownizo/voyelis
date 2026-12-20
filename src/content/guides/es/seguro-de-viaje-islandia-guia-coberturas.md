@@ -30,19 +30,19 @@ Planificar un viaje a Islandia requiere considerar las particularidades de un de
 
 ## Sanidad y asistencia médica en Islandia
 
-Aunque los ciudadanos de la UE pueden utilizar la Tarjeta Sanitaria Europea (TSE) para acceder al sistema público, esta no cubre todos los gastos, como los copagos o el retorno sanitario. Para una cobertura integral, es recomendable contar con un seguro privado que incluya [repatriación](key:evacuation-repatriation) y evacuación médica. Si tienes una condición preexistente o requieres medicación, consulta por escrito con la aseguradora si las complicaciones derivadas están cubiertas, ya que la atención programada y la urgencia inesperada tienen tratamientos contractuales distintos. Consulta siempre las recomendaciones oficiales en el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y la información sobre [asistencia sanitaria temporal](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) antes de partir.
+Aunque quienes tienen derecho a la Tarjeta Sanitaria Europea (TSE) pueden utilizarla para acceder al sistema público, esta no cubre todos los gastos, como los copagos o el retorno sanitario. Para una cobertura integral, es recomendable contar con un seguro privado que incluya [repatriación](key:evacuation-repatriation) y evacuación médica. Si tienes una condición preexistente o requieres medicación, consulta por escrito con la aseguradora si las complicaciones derivadas están cubiertas, ya que la atención programada y la urgencia inesperada tienen tratamientos contractuales distintos. Consulta siempre las recomendaciones oficiales en el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y la información sobre [asistencia sanitaria temporal](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) antes de partir.
 
 ## Consideraciones clave para tu itinerario
 
 Islandia exige atención a detalles específicos que pueden afectar tu póliza:
 
-* Rutas por carretera: Diferencia claramente entre los daños al vehículo de alquiler y la asistencia al viajero. Asegúrate de que tu seguro cubra la asistencia en carretera en zonas remotas.
+* Rutas por carretera: Diferencia claramente entre los daños al vehículo de alquiler y la asistencia al viajero. Consulta la asistencia mecánica y las rutas permitidas en el contrato de alquiler; no presupongas que el seguro personal las cubre.
 * Actividades en glaciares: Si planeas realizar senderismo o excursiones, confirma que la actividad esté cubierta, que incluya rescate en montaña y verifica si existen exclusiones por altitud o tipo de equipo.
 * Meteorología extrema: Los cambios climáticos pueden alterar tus planes. Verifica si tu póliza cubre gastos derivados de retrasos o interrupciones por causas meteorológicas y guarda siempre los avisos oficiales.
 
 ## Gestión de cancelaciones y reservas
 
-Si decides contratar un [seguro de cancelación](key:cancellation), evalúa con precisión los importes no reembolsables de tus reservas. Comprueba los motivos cubiertos, los plazos de contratación y las exclusiones. Ten en cuenta que si el organizador de un servicio cancela la actividad, las normas de devolución suelen ser propias del proveedor y no del seguro. Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Islandia) a través de Viator, quienes gestionan sus propias reservas. Si viajas con personas mayores, es aconsejable revisar opciones específicas de [seguros por edad](product:senior) que se ajusten a sus necesidades.
+Si decides contratar un [seguro de cancelación](key:cancellation), evalúa con precisión los importes no reembolsables de tus reservas. Comprueba los motivos cubiertos, los plazos de contratación y las exclusiones. Ten en cuenta que si el organizador de un servicio cancela la actividad, las normas de devolución suelen ser propias del proveedor y no del seguro. Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Islandia) a través de Viator, que gestiona las reservas y el pago; Voyelis puede recibir una comisión. Si viajas con personas mayores, es aconsejable revisar opciones específicas de [seguros por edad](product:senior) que se ajusten a sus necesidades.
 
 ## Cómo comparar y contratar
 

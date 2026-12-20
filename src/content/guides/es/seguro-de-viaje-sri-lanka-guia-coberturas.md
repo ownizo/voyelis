@@ -41,7 +41,7 @@ quoteWidget: true
 
 | Requisito | Detalle (a 10 de diciembre de 2026) |
 | --- | --- |
-| ETA (visado) | Obligatoria para todos; gratuita durante 30 días para ciudadanos de 40 países, entre ellos España, Francia, Alemania, Italia y Estados Unidos (Departamento de Inmigración, desde el 25 de mayo de 2026). México y la mayoría de países latinoamericanos no están en la lista |
+| ETA (visado) | En general se requiere autorización previa; gratuita durante 30 días para ciudadanos de 40 países, entre ellos España, Francia, Alemania, Italia y Estados Unidos (Departamento de Inmigración, desde el 25 de mayo de 2026). México y la mayoría de países latinoamericanos no están en la lista |
 | Dónde | En línea en el portal oficial eta.gov.lk antes del viaje |
 | Estancias más largas | Prórroga en línea en el portal de inmigración |
 | Tránsito | Sin visado para tránsitos aéreos con conexión en menos de 24 horas |
@@ -56,11 +56,11 @@ Los presupuestos presentados a continuación reflejan ofertas en tiempo real dis
 | --- | --- | --- | --- | --- |
 | España | 13 | 21,47 € (Vyv International Assistance Silver Plan) | 33,34 € (MGEN WorldSecure Basic) | 61,02 € |
 
-Es importante notar que las aseguradoras suelen agrupar a Sri Lanka con otros destinos de la región, como Tailandia, Vietnam, Camboya, Filipinas, Laos, Malasia e Indonesia, aplicando tarifas similares para toda la zona. Si planea un viaje multidestino, el coste no aumenta necesariamente por añadir países vecinos. Tenga en cuenta que la opción más económica suele limitar los gastos médicos a 30.000 €. Los precios fluctúan diariamente según la edad y las coberturas seleccionadas; consulte el comparador para obtener un presupuesto personalizado. Referencia técnica: [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json).
+Es importante notar que las aseguradoras suelen agrupar a Sri Lanka con otros destinos de la región, como Tailandia, Vietnam, Camboya, Filipinas, Laos, Malasia e Indonesia, aplicando tarifas similares para toda la zona. Si planeas un viaje multidestino, cotiza el itinerario completo; el precio puede variar. Tenga en cuenta que la opción más económica suele limitar los gastos médicos a 30.000 €. Los precios fluctúan diariamente según la edad y las coberturas seleccionadas; consulte el comparador para obtener un presupuesto personalizado. Referencia técnica: [price-reference-asia-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-asia-2026-12-10.json).
 
 ## Hospitales, evacuación y asistencia médica
 
-La infraestructura sanitaria en Colombo cuenta con centros privados de calidad, pero fuera de la capital, la oferta privada es escasa y los hospitales públicos pueden presentar saturación. Los centros privados exigirán una garantía de pago o el abono directo de los servicios. En caso de emergencia, el número de ambulancias es 1990 (Suwa Seriya). Debido a la geografía del país, que incluye zonas remotas en las tierras altas y la costa este, es vital contratar un seguro con un límite elevado de gastos médicos y repatriación sin límite para cubrir posibles traslados complejos.
+La infraestructura sanitaria en Colombo cuenta con centros privados de calidad, pero fuera de la capital, la oferta privada es escasa y los hospitales públicos pueden presentar saturación. Los centros privados exigirán una garantía de pago o el abono directo de los servicios. En caso de emergencia, el número de ambulancias es 1990 (Suwa Seriya). Debido a la geografía del país, que incluye zonas remotas en las tierras altas y la costa este, es vital contratar un seguro con límites adecuados de gastos médicos, evacuación y repatriación, y verificar los requisitos de autorización.
 
 ## Conducción de vehículos: motos y tuk-tuks
 
@@ -68,11 +68,11 @@ El tráfico en Sri Lanka es denso y el estilo de conducción local puede resulta
 
 ## Actividades: surf, safaris y senderismo
 
-Sri Lanka ofrece grandes atractivos como el surf en Arugam Bay y Weligama, safaris en Yala y rutas de trekking en Adam's Peak o Ella Rock. Aunque el surf recreativo suele estar incluido en muchas pólizas, siempre debe verificar las condiciones de su contrato. Los safaris realizados como pasajero con operadores autorizados suelen estar cubiertos. Para actividades de mayor riesgo, como el rafting en Kitulgala, es necesario contratar la [opción de deportes de aventura](product:adventure).
+Sri Lanka ofrece grandes atractivos como el surf en Arugam Bay y Weligama, safaris en Yala y rutas de trekking en Adam's Peak o Ella Rock. Aunque el surf recreativo suele estar incluido en muchas pólizas, siempre debe verificar las condiciones de su contrato. Comprueba si la póliza contempla los safaris como pasajero de operadores autorizados. Para actividades de mayor riesgo, como el rafting en Kitulgala, comprueba si es necesaria la [opción de deportes de aventura](product:adventure).
 
 ## Riesgos sanitarios y climáticos
 
-Es necesario tomar precauciones contra enfermedades transmitidas por mosquitos como el dengue, el chikungunya y el zika. El tratamiento del dengue está cubierto por el seguro como cualquier enfermedad repentina. Asimismo, los monzones pueden provocar inundaciones y deslizamientos de tierra; las alteraciones en el viaje por causas climáticas solo estarán cubiertas si el evento era imprevisible en el momento de la contratación. Infórmese sobre la cobertura ante [catástrofes naturales](key:natural-disasters).
+Es necesario tomar precauciones contra enfermedades transmitidas por mosquitos como el dengue, el chikungunya y el zika. El tratamiento urgente del dengue puede estar cubierto si cumple las condiciones y exclusiones del seguro. Asimismo, los monzones pueden provocar inundaciones y deslizamientos de tierra; las alteraciones en el viaje por causas climáticas pueden quedar cubiertas si el motivo está asegurado, el evento no era conocido y se cumplen las demás condiciones. Infórmese sobre la cobertura ante [catástrofes naturales](key:natural-disasters).
 
 ## Planificación para viajes largos y multidestino
 

@@ -23,14 +23,14 @@ faqs:
   - q: ¿Basta la TSE para viajar por Europa?
     a: No. No cubre clínicas privadas, repatriación, cancelación ni equipaje. Úsala junto con un seguro de viaje.
   - q: ¿Sirve la TSE fuera de Europa?
-    a: No. Fuera de los países del sistema, solo un seguro de viaje paga la atención médica.
+    a: "No en general fuera de los países donde es válida. Comprueba los convenios sanitarios aplicables; un seguro de viaje puede cubrir gastos según contrato."
 ---
 
 Muchos viajeros asumen erróneamente que la Tarjeta Sanitaria Europea (TSE) es suficiente para cubrir cualquier imprevisto médico en el extranjero. Aunque es una herramienta valiosa, no fue diseñada para reemplazar las coberturas integrales de un seguro de viaje privado.
 
 ## Entendiendo la Tarjeta Sanitaria Europea
 
-La [Tarjeta Sanitaria Europea](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es) es un documento gratuito emitido por el sistema público de salud, como la Seguridad Social en España. Su función es garantizar el acceso a la **asistencia sanitaria pública médicamente necesaria** durante estancias temporales en países de la UE, Islandia, Liechtenstein, Noruega y Suiza.
+La [Tarjeta Sanitaria Europea](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es) es un documento gratuito emitido por el sistema público de salud, como la Seguridad Social en España. Su función es garantizar el acceso a la **asistencia sanitaria pública médicamente necesaria** durante estancias temporales en países de la UE, Islandia, Liechtenstein, Noruega, Suiza y el Reino Unido, según los requisitos de elegibilidad.
 
 Es fundamental recordar que, con la TSE, recibes atención bajo las mismas condiciones que los residentes locales. Esto implica que, si en el país de destino los ciudadanos deben abonar copagos por ciertos servicios o medicamentos, tú también deberás asumirlos.
 
@@ -43,7 +43,7 @@ La TSE no es un seguro de viaje completo y presenta vacíos significativos que p
 - **Repatriación:** La TSE no cubre el traslado sanitario ni la repatriación al país de origen, un servicio que puede costar miles de euros.
 - **Rescate:** No incluye gastos de rescate, como el uso de helicópteros en zonas de montaña.
 - **Coberturas adicionales:** No ofrece protección ante cancelación de viaje, pérdida de equipaje, responsabilidad civil o regreso anticipado por causas familiares.
-- **Alcance geográfico:** No tiene validez fuera del Espacio Económico Europeo y Suiza (por ejemplo, no sirve en Estados Unidos, Marruecos, Turquía, Asia o América Latina).
+- **Alcance geográfico:** No se aplica en general fuera de la UE, el EEE, Suiza y el Reino Unido (por ejemplo, no sirve en Estados Unidos, Marruecos, Turquía, Asia o América Latina).
 
 ## La estrategia recomendada: combinar ambas protecciones
 
@@ -53,7 +53,7 @@ La opción más prudente es viajar con la TSE en vigor y un seguro de viaje cont
 
 1. Obtén tu TSE exclusivamente a través de la web oficial de la Seguridad Social para evitar estafas; es un trámite gratuito.
 2. Verifica siempre la fecha de caducidad de tu tarjeta antes de iniciar cualquier desplazamiento.
-3. Ten a mano el número de asistencia de tu aseguradora. En caso de urgencia, contacta con ellos antes de acudir a un centro para que te indiquen si debes dirigirte a un hospital público (donde usar la TSE) o a una clínica privada (donde se activará tu seguro).
+3. Ten a mano el número de asistencia de tu aseguradora. En caso de urgencia, busca atención urgente sin demora y contacta con la asistencia tan pronto como sea posible. Para atención no urgente, consulta previamente el procedimiento, los centros disponibles y la autorización.
 
 Para encontrar la opción que mejor se adapte a tu destino, puedes [comparar seguros de viaje](/es/comparar) y evaluar las distintas alternativas disponibles según tus necesidades específicas.
 

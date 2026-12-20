@@ -21,11 +21,11 @@ faqs:
   - q: ¿Cubre la cámara hiperbárica?
     a: Normalmente solo si el buceo está incluido o añadido como opción y buceaste dentro de tu certificación.
   - q: ¿Conviene asegurar el coste del resort?
-    a: Los viajes a Maldivas suelen pagarse por adelantado y no son reembolsables; una cobertura de cancelación por el importe total merece la pena.
+    a: "Calcula los gastos anticipados que realmente no sean reembolsables y compara las causas cubiertas, límites y plazo de contratación."
 updatedDate: 2026-12-20
 ---
 
-Maldivas es un archipiélago único formado por atolones donde la infraestructura sanitaria es limitada. En la mayoría de los resorts, solo encontrarás dispensarios básicos. Ante cualquier emergencia médica grave, el traslado a Malé es inevitable, ya sea en lancha rápida o hidroavión. La evacuación médica y la cobertura de buceo son aspectos críticos que debes priorizar al elegir tu póliza.
+Maldivas es un archipiélago único formado por atolones donde la infraestructura sanitaria es limitada. En la mayoría de los resorts, solo encontrarás dispensarios básicos. Ante cualquier emergencia médica grave, puede ser necesario un traslado a Malé, ya sea en lancha rápida o hidroavión. La evacuación médica y la cobertura de buceo son aspectos críticos que debes priorizar al elegir tu póliza.
 
 ## La realidad sanitaria: traslados y evacuaciones
 Los centros hospitalarios de referencia se concentran en Malé. Es fundamental que tu seguro incluya la cobertura de evacuación al hospital adecuado más cercano, cubriendo el coste real del transporte fletado. Ten en cuenta que los hidroaviones tienen restricciones operativas y no vuelan durante la noche. En situaciones de extrema gravedad, la evacuación puede requerir un traslado internacional a países como Sri Lanka, India, Emiratos Árabes Unidos o Singapur. Consulta siempre las [recomendaciones de viaje oficiales](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Maldivas) antes de partir.
@@ -44,7 +44,7 @@ Los viajes a Maldivas suelen implicar pagos anticipados elevados por villas sobr
 | --- | --- |
 | Evacuación médica | Lancha, hidroavión y traslado internacional a coste real |
 | Buceo | Cobertura específica, profundidad y cámara hiperbárica |
-| Cancelación | Reembolso hasta el importe total pagado por el viaje |
+| Cancelación | Gastos no recuperables por causas cubiertas, hasta el límite contratado |
 | Viajes en pareja | Inclusión de ambos viajeros y límites para objetos de valor |
 
 Si tienes más de 65 años o viajas con condiciones médicas crónicas, es imprescindible revisar las cláusulas sobre [enfermedades preexistentes](key:pre-existing) y optar por un [seguro de viaje para mayores](product:senior) que se adapte a tus necesidades específicas. HelloSafe actúa como intermediario para la contratación de tu seguro, mientras que los servicios de experiencias pueden gestionarse a través de Viator. Compara siempre las opciones disponibles antes de confirmar tu reserva para asegurar que cuentas con la protección adecuada para un viaje de esta envergadura.

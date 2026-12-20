@@ -42,9 +42,9 @@ Incluye todos los traslados y conexiones en tu calendario de viaje, incluso si n
 
 ## Comparativa y exclusiones
 
-Al contrastar opciones, presta atención a los límites de gastos médicos, la existencia de franquicias, la garantía de pago directo a hospitales y la [repatriación](key:evacuation-repatriation). Ten siempre a mano los números de teléfono de asistencia y consulta el procedimiento de autorización antes de recibir cualquier atención que no sea de carácter urgente. Si decides contratar un [seguro de cancelación](key:cancellation), calcula con precisión los importes que perderías en caso de anulación y revisa los motivos cubiertos, el plazo de contratación y las exclusiones. Ten en cuenta que un servicio cancelado por el propio organizador puede estar sujeto a sus propias políticas de reembolso.
+Al contrastar opciones, presta atención a los límites de gastos médicos, la existencia de franquicias, las condiciones de pago directo o reembolso y la [repatriación](key:evacuation-repatriation). Ten siempre a mano los números de teléfono de asistencia y consulta el procedimiento de autorización antes de recibir cualquier atención que no sea de carácter urgente. Si decides contratar un [seguro de cancelación](key:cancellation), calcula con precisión los importes que perderías en caso de anulación y revisa los motivos cubiertos, el plazo de contratación y las exclusiones. Ten en cuenta que un servicio cancelado por el propio organizador puede estar sujeto a sus propias políticas de reembolso.
 
-Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Rep%C3%BAblica%20Dominicana) a través de Viator, quienes gestionan las reservas y pagos de forma independiente. Asimismo, para los viajeros de mayor edad, recomendamos consultar las opciones de [seguros por edad](product:senior) para encontrar la protección más adecuada.
+Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Rep%C3%BAblica%20Dominicana) a través de Viator, que gestiona las reservas y pagos de forma independiente; Voyelis puede recibir una comisión. Asimismo, para los viajeros de mayor edad, recomendamos consultar las opciones de [seguros por edad](product:senior) para encontrar la protección más adecuada.
 
 ## Obtención de ofertas
 

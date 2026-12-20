@@ -26,15 +26,15 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-Viajar a Malta requiere una planificación cuidadosa, especialmente si tu itinerario incluye visitas a La Valeta, la isla de Gozo o las calas de Comino. Como plataforma de comparación, en Voyelis te ayudamos a entender cómo proteger tu inversión y tu salud. Recuerda que HelloSafe actúa como intermediario en la contratación de tu seguro, mientras que los servicios de actividades como los que ofrece [visitas y traslados](page:experiences?q=Malta) son gestionados directamente por Viator.
+Viajar a Malta requiere una planificación cuidadosa, especialmente si tu itinerario incluye visitas a La Valeta, la isla de Gozo o las calas de Comino. Como plataforma de comparación, en Voyelis te ayudamos a entender cómo proteger tu inversión y tu salud. Recuerda que HelloSafe actúa como intermediario en la contratación de tu seguro, mientras que los servicios de actividades como los que ofrece [visitas y traslados](page:experiences?q=Malta) son gestionados directamente por Viator, que tramita reservas y pagos; Voyelis puede recibir una comisión.
 
 ## Asistencia sanitaria y la Tarjeta Sanitaria Europea
 
-Si viajas desde España, la Tarjeta Sanitaria Europea (TSE) te permite acceder a la sanidad pública maltesa en las mismas condiciones que los residentes. Sin embargo, es fundamental entender sus limitaciones:
+Si tienes derecho a la Tarjeta Sanitaria Europea (TSE), esta te permite acceder a la sanidad pública maltesa en las mismas condiciones que los residentes. Sin embargo, es fundamental entender sus limitaciones:
 
 *   La TSE no cubre la asistencia en centros privados, que son comunes en zonas turísticas.
 *   No incluye gastos de [evacuación y repatriación](key:evacuation-repatriation) en caso de emergencia grave.
-*   La atención programada no está incluida; solo se cubren urgencias necesarias durante tu estancia temporal.
+*   La atención programada no está incluida; puede cubrir atención médicamente necesaria durante una estancia temporal, no exclusivamente urgencias.
 
 Para obtener información actualizada sobre los requisitos de entrada y recomendaciones sanitarias, consulta siempre el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y el portal [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm).
 

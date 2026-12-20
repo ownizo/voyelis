@@ -42,9 +42,9 @@ Es un error común pensar que la cobertura pública española se extiende a Marr
 
 ## Cómo comparar coberturas y exclusiones
 
-Al comparar pólizas, no te centres solo en el precio. Evalúa los límites de gastos médicos, la existencia de franquicias y si la aseguradora ofrece garantía de pago directo a hospitales, lo cual evita que debas desembolsar grandes sumas por adelantado. Si decides contratar un [seguro de cancelación](key:cancellation), calcula con precisión el importe de los servicios no reembolsables y revisa los motivos cubiertos, así como los plazos de contratación. Ten en cuenta que si un servicio es cancelado por el propio organizador, este suele regirse por sus propias condiciones de devolución.
+Al comparar pólizas, no te centres solo en el precio. Evalúa los límites de gastos médicos, la existencia de franquicias y si la aseguradora ofrece garantía de pago directo a hospitales, y comprueba si el hospital la acepta o debes adelantar gastos. Si decides contratar un [seguro de cancelación](key:cancellation), calcula con precisión el importe de los servicios no reembolsables y revisa los motivos cubiertos, así como los plazos de contratación. Ten en cuenta que si un servicio es cancelado por el propio organizador, este suele regirse por sus propias condiciones de devolución.
 
-Para enriquecer tu viaje, puedes explorar [visitas y traslados](page:experiences?q=Marruecos) a través de Viator. Si viajas con personas mayores, te recomendamos consultar específicamente los [seguros por edad](product:senior) para garantizar una protección adecuada.
+Para enriquecer tu viaje, puedes explorar [visitas y traslados](page:experiences?q=Marruecos) a través de Viator, que gestiona reservas y pagos; Voyelis puede recibir una comisión. Si viajas con personas mayores, te recomendamos consultar específicamente los [seguros por edad](product:senior) para garantizar una protección adecuada.
 
 ## Obtén ofertas para tu viaje
 

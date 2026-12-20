@@ -34,7 +34,7 @@ Al organizar tu escapada, el tipo de seguro depende directamente de tu itinerari
 
 * Viajes en avión: Prioriza coberturas por retrasos, pérdida de equipaje y gastos de cancelación, especialmente si has realizado reservas no reembolsables.
 * Viajes nacionales: Verifica si tu póliza exige una distancia mínima desde tu domicilio habitual y la necesidad de pernoctar fuera de casa para activar las coberturas.
-* Viajes internacionales: Ten presente que, en destinos como Egipto o Marruecos, la Tarjeta Sanitaria Europea (TSE) no tiene validez. Es imprescindible contar con un seguro privado que cubra gastos médicos en el extranjero.
+* Viajes internacionales: Ten presente que, en destinos como Egipto o Marruecos, la Tarjeta Sanitaria Europea (TSE) no tiene validez. Compara una póliza que contemple gastos médicos en el extranjero y sus exclusiones.
 
 ## Aspectos clave en la contratación
 

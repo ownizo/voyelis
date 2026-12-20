@@ -30,7 +30,7 @@ Viajar a Grecia requiere una planificación cuidadosa, especialmente si tu itine
 
 ## Sanidad y asistencia en Grecia
 
-Si eres ciudadano de la UE, la Tarjeta Sanitaria Europea (TSE) permite acceder a la asistencia pública necesaria en igualdad de condiciones que los residentes. Sin embargo, es fundamental recordar que la TSE no cubre la repatriación ni los gastos de sanidad privada. Consulta siempre las [recomendaciones de viaje del Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) antes de partir. Si padeces alguna enfermedad crónica o tomas medicación, solicita por escrito a la aseguradora si las complicaciones derivadas de estas condiciones están incluidas, diferenciando claramente entre urgencia inesperada y atención programada.
+Si tienes derecho a la Tarjeta Sanitaria Europea (TSE), esta permite acceder a la asistencia pública necesaria en igualdad de condiciones que los residentes. Sin embargo, es fundamental recordar que la TSE no cubre la repatriación ni los gastos de sanidad privada. Consulta siempre las [recomendaciones de viaje del Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) antes de partir. Si padeces alguna enfermedad crónica o tomas medicación, solicita por escrito a la aseguradora si las complicaciones derivadas de estas condiciones están incluidas, diferenciando claramente entre urgencia inesperada y atención programada.
 
 ## Consideraciones clave para tu itinerario
 
@@ -46,7 +46,7 @@ Aunque no hayas contratado todos tus traslados con un mismo proveedor, inclúyel
 
 Al comparar opciones, prioriza los límites de gastos médicos, la existencia de franquicias y la garantía de pago directo a hospitales. Antes de recibir atención que no sea de extrema urgencia, contacta con la aseguradora para obtener la autorización necesaria. Si decides contratar un [seguro de cancelación](key:cancellation), evalúa los costes no reembolsables de tus reservas y revisa los motivos cubiertos, los plazos de contratación y las exclusiones específicas.
 
-Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Grecia) a través de Viator, quienes gestionan directamente las reservas. Recuerda que, si el organizador cancela un servicio, este suele tener sus propias políticas de devolución.
+Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Grecia) a través de Viator, que gestiona las reservas y el pago; Voyelis puede recibir una comisión. Recuerda que, si el organizador cancela un servicio, este suele tener sus propias políticas de devolución.
 
 ## Cómo obtener tu seguro
 

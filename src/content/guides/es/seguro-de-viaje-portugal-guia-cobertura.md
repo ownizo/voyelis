@@ -19,9 +19,9 @@ sources:
     url: https://www.gov.uk/foreign-travel-advice/portugal
 faqs:
   - q: ¿Es obligatorio el seguro de viaje para Portugal?
-    a: No para turistas de la UE, Suiza, Reino Unido, Estados Unidos, Canadá ni de los países latinoamericanos exentos de visado en estancias cortas. Con visado Schengen se exige un seguro de al menos 30.000 €.
+    a: "No es requisito general para visitantes exentos de visado de corta estancia. Para solicitar un visado Schengen se exige normalmente seguro médico de viaje de al menos 30.000 €; verifica tu situación."
   - q: ¿Sirve la Tarjeta Sanitaria Europea en Portugal?
-    a: Sí, en los centros de salud y hospitales públicos del SNS. Los hospitales privados no la aceptan, y no cubre repatriación ni cancelación.
+    a: "Con una TSE válida, puedes acceder a la asistencia médicamente necesaria de la red pública bajo las mismas condiciones locales. No cubre la asistencia privada fuera de esa red, repatriación ni cancelación."
   - q: ¿Hay una línea de consejo médico?
     a: Sí. SNS 24 (808 24 24 24) aconseja por teléfono y orienta al servicio adecuado. En una emergencia, llama al 112.
 updatedDate: 2026-12-20
@@ -30,7 +30,7 @@ updatedDate: 2026-12-20
 Portugal es un destino recurrente para viajeros internacionales, pero confiar exclusivamente en la sanidad pública puede limitar tus opciones ante imprevistos. Si bien la Tarjeta Sanitaria Europea (TSE) es válida en el sistema público, el acceso a la sanidad privada en zonas turísticas y la protección ante cancelaciones o repatriaciones requieren un seguro de viaje específico.
 
 ## Atención sanitaria y el sistema SNS
-El Serviço Nacional de Saúde (SNS) atiende a los titulares de la TSE en centros de salud y urgencias públicas. Sin embargo, en ciudades como Lisboa o regiones como el Algarve, muchos turistas son derivados a hospitales privados que no aceptan la TSE y requieren pago directo. Ante cualquier duda sobre dónde acudir, puedes contactar con la línea SNS 24 marcando el 808 24 24 24. Para emergencias graves, el número de contacto es el 112. Consulta más detalles en nuestra guía sobre la [Tarjeta Sanitaria Europea o seguro de viaje](key:ehic).
+El Serviço Nacional de Saúde (SNS) atiende a los titulares de la TSE en centros de salud y urgencias públicas. Sin embargo, en ciudades como Lisboa o regiones como el Algarve, la atención de proveedores privados fuera de la red pública no está cubierta por la TSE y puede requerir pago directo. Ante cualquier duda sobre dónde acudir, puedes contactar con la línea SNS 24 marcando el 808 24 24 24. Para emergencias graves, el número de contacto es el 112. Consulta más detalles en nuestra guía sobre la [Tarjeta Sanitaria Europea o seguro de viaje](key:ehic).
 
 ## Logística en Madeira y Azores
 Viajar entre las islas portuguesas o hacia el continente implica traslados aéreos. En caso de sufrir un accidente grave, el traslado de regreso a tu país de origen puede requerir equipos médicos especializados o camillas, costes que no cubre la sanidad pública. Es fundamental contar con una póliza que incluya [evacuación y repatriación](key:evacuation-repatriation) con límites suficientes.
@@ -46,7 +46,7 @@ Viajar entre las islas portuguesas o hacia el continente implica traslados aére
 | Robos en zonas turísticas | Comprueba los límites de indemnización por [equipaje perdido o robado](key:luggage) |
 
 ## Requisitos para el visado Schengen
-Si no eres ciudadano de la UE o de un país exento de visado, es obligatorio contratar un seguro que garantice al menos 30.000 € en gastos médicos y repatriación para todo el espacio Schengen. Asegúrate de cumplir con los requisitos específicos del [seguro para el visado Schengen](key:schengen).
+Si solicitas un visado Schengen de corta estancia, normalmente debes acreditar un seguro que garantice al menos 30.000 € en gastos médicos y repatriación para todo el espacio Schengen. Asegúrate de cumplir con los requisitos específicos del [seguro para el visado Schengen](key:schengen).
 
 ## Recomendaciones para perfiles específicos
-Si tienes más de 65 años o viajas con condiciones médicas crónicas, es vital declarar tus [enfermedades preexistentes](key:pre-existing) al contratar. Para este perfil, es recomendable buscar un [seguro de viaje para mayores](product:senior) que ofrezca una protección integral. Recuerda que los seguros comparados a través de nuestro sitio son gestionados por intermediarios como HelloSafe, y la elección final depende de tus necesidades de cobertura.
+Si tienes más de 65 años o viajas con condiciones médicas crónicas, responde al cuestionario y pide confirmación de las condiciones de tus [enfermedades preexistentes](key:pre-existing). Para este perfil, es recomendable buscar un [seguro de viaje para mayores](product:senior) que ofrezca una protección integral. Recuerda que los seguros comparados a través de nuestro sitio son gestionados por intermediarios como HelloSafe, y la elección final depende de tus necesidades de cobertura.

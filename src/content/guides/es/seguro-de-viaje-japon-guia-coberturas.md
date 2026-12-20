@@ -21,9 +21,9 @@ faqs:
   - q: ¿Es obligatorio el seguro de viaje para Japón?
     a: No. A noviembre de 2026 Japón no pide justificante de seguro para estancias turísticas cortas, pero el Gobierno japonés recomienda encarecidamente un seguro de viaje privado y se ha debatido hacerlo obligatorio. Comprueba las fuentes oficiales antes de viajar.
   - q: ¿Me cubre la Seguridad Social en Japón?
-    a: No. La Tarjeta Sanitaria Europea solo sirve en Europa y no hay un convenio que cubra la asistencia de turistas en Japón. Solo un seguro de viaje paga los gastos médicos y la repatriación.
+    a: "La TSE no se aplica en Japón; verifica cualquier otra cobertura y compara gastos médicos y repatriación."
   - q: ¿Puedo llevar mis medicamentos a Japón?
-    a: Algunos medicamentos habituales están prohibidos en Japón, como los que llevan pseudoefedrina o ciertos analgésicos con codeína. Consulta cada producto con la embajada de Japón; el seguro no cubre las consecuencias de llevar un producto prohibido.
+    a: "La pseudoefedrina y la codeína pueden estar sujetas a prohibición o autorización según sustancia, presentación y cantidad. Comprueba cada medicamento con el Ministerio de Salud japonés y la embajada."
 updatedDate: 2026-12-20
 ---
 
@@ -39,7 +39,7 @@ La calidad de la sanidad en Japón es excelente, pero su coste para un viajero s
 | --- | --- |
 | Gastos médicos | Límite alto: varios cientos de miles de euros o más |
 | Repatriación | Por el coste real |
-| Pago directo | La aseguradora garantiza el pago al hospital |
+| Pago directo | Consulta si la asistencia puede coordinar una garantía con el hospital |
 | Asistencia | 24 horas, en español, con intérprete |
 | Responsabilidad civil | Útil en ciudad y en pistas de esquí |
 
@@ -47,9 +47,9 @@ Una intervención quirúrgica, una estancia en la UCI o un traslado sanitario de
 
 ## Riesgos específicos en Japón
 
-- **Desastres naturales:** Japón es una zona sísmica y la temporada de tifones suele afectar al país en verano y principios de otoño. Si bien las lesiones derivadas de estos eventos están cubiertas, la cobertura por noches de hotel extra o interrupción del viaje depende de las condiciones específicas de tu póliza. Consulta más detalles en nuestra guía sobre [desastres naturales](key:natural-disasters).
+- **Desastres naturales:** Japón es una zona sísmica y la temporada de tifones suele afectar al país en verano y principios de otoño. Las lesiones derivadas de estos eventos pueden estar cubiertas según el contrato, y la cobertura por noches de hotel extra o interrupción del viaje depende de las condiciones específicas de tu póliza. Consulta más detalles en nuestra guía sobre [desastres naturales](key:natural-disasters).
 - **Deportes de invierno y montaña:** Si planeas visitar las estaciones de esquí de Nagano o disfrutar de la nieve en Hokkaido, ten en cuenta que actividades como el fuera de pista o el trekking en altitud suelen requerir una extensión deportiva. Sin ella, podrías quedar desprotegido.
-- **Gestión de medicamentos:** Japón tiene normas muy estrictas sobre la importación de fármacos. Productos comunes que contienen pseudoefedrina o ciertos analgésicos con codeína están prohibidos. Un problema en la aduana no es un siniestro cubierto por el seguro, por lo que debes verificar cada producto con la embajada antes de salir.
+- **Gestión de medicamentos:** Japón tiene normas muy estrictas sobre la importación de fármacos. Los productos con pseudoefedrina o codeína pueden estar restringidos o requerir autorización según su composición y cantidad; revisa las reglas del Ministerio de Salud japonés. Un problema en la aduana no es un siniestro cubierto por el seguro, por lo que debes verificar cada producto con la embajada antes de salir.
 - **Equipaje y pases de transporte:** La pérdida de equipaje se indemniza bajo los límites de la póliza, a menudo aplicando una franquicia. Recuerda que el valor de objetos como el JR Pass no suele estar cubierto por las garantías de equipaje estándar.
 
 ## Pasos previos al viaje

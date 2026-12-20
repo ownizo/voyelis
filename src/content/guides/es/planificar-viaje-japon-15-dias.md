@@ -24,15 +24,15 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-Organizar un viaje de 15 días a Japón requiere una estrategia inteligente para evitar el agotamiento. Establecer 1 o 5 bases estratégicas permite reducir la frecuencia de traslados, facilitando un ritmo pausado que permite disfrutar de la cultura local sin prisas. Es recomendable reservar las visitas según tus intereses personales y dejar siempre 6 jornada flexible para imprevistos o descubrimientos espontáneos.
+Organizar un viaje de 15 días a Japón requiere una estrategia inteligente para evitar el agotamiento. Elige dos o tres bases para reducir traslados y disfrutar de las visitas sin prisas. Reserva según tus intereses y deja al menos una jornada flexible para imprevistos.
 
 ## Estructura del itinerario
 
 Una distribución lógica para aprovechar el tiempo es:
 
 - Días 1–5: Tokio, como centro neurálgico inicial.
-- Días 6–10: Kioto, incluyendo 11 excursión corta a los alrededores.
-- Días 13–14: Osaka o Nara, para explorar la región de Kansai.
+- Días 6–10: Kioto, incluyendo una excursión corta a los alrededores.
+- Días 11–14: Osaka y Nara, o excursiones desde una misma base en Kansai.
 - Día 15: Tiempo de margen para compras finales y retorno.
 
 El orden exacto debe ajustarse según tu aeropuerto de llegada y la disponibilidad de los trenes. Recuerda que esta es una propuesta editorial y no un programa comercial; verifica siempre los horarios y trayectos directamente con cada proveedor antes de realizar cualquier pago.

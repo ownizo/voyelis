@@ -22,7 +22,7 @@ faqs:
   - q: ¿Cubre el seguro un crucero de buceo en Komodo o Raja Ampat?
     a: A menudo solo con una opción de buceo y dentro de tu certificación. La evacuación desde el barco y la cámara hiperbárica deben figurar en la póliza; un seguro de buceo específico es otra opción.
   - q: ¿Están cubiertas las erupciones volcánicas?
-    a: Las lesiones entran en gastos médicos. Los gastos por aeropuertos cerrados o vuelos cancelados dependen de las cláusulas de interrupción y desastres naturales.
+    a: "Las lesiones pueden entrar en gastos médicos si el evento está cubierto. Los gastos por cierres y cancelaciones dependen de las garantías y exclusiones."
 ---
 
 Indonesia es un archipiélago vasto compuesto por unas 17.000 islas, donde la infraestructura sanitaria presenta una disparidad notable. Mientras que en Yakarta o Bali existen centros médicos privados con estándares internacionales, en regiones como Flores, Sumba, las Molucas o Papúa Occidental, la atención local suele limitarse a servicios básicos. Ante una emergencia grave, el traslado a un hospital de mayor capacidad en Bali, Yakarta o incluso al extranjero es a menudo la única solución. Por ello, la cobertura de evacuación médica por el coste real es el pilar fundamental de cualquier póliza para este destino.
@@ -41,7 +41,7 @@ Indonesia es un destino predilecto para deportes que requieren extensiones espec
 
 ## Riesgos naturales y logística
 
-El archipiélago es una zona de alta actividad sísmica y volcánica. Las erupciones pueden generar nubes de ceniza que obligan a cerrar aeropuertos, afectando tus planes de transporte. Aunque las lesiones físicas derivadas de un desastre natural suelen estar cubiertas por los gastos médicos, los costes adicionales por noches de hotel o nuevos vuelos dependen de las cláusulas específicas de interrupción de viaje. Consulta nuestra guía sobre [desastres naturales](key:natural-disasters) para entender mejor estas exclusiones.
+El archipiélago es una zona de alta actividad sísmica y volcánica. Las erupciones pueden generar nubes de ceniza que obligan a cerrar aeropuertos, afectando tus planes de transporte. Las lesiones físicas derivadas de un desastre natural pueden estar cubiertas según el contrato, y los costes adicionales por noches de hotel o nuevos vuelos dependen de las cláusulas específicas de interrupción de viaje. Consulta nuestra guía sobre [desastres naturales](key:natural-disasters) para entender mejor estas exclusiones.
 
 ## Lista de verificación para tu póliza
 
