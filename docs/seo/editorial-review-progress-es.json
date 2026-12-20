@@ -1,0 +1,548 @@
+{
+  "asOf": "2026-12-20",
+  "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
+  "status": "homepage_editorial_review_completed_markdown_generation_pending",
+  "homepages": [
+    {
+      "locale": "es",
+      "url": "/es",
+      "editorialDisposition": "reviewed_pending_build",
+      "notes": "Revised H1, title, description, insurance comparison instructions, senior guidance, FAQs, contractual qualifiers and Viator homepage copy; preserved transaction fields, address, legal pages and homepage URL."
+    }
+  ],
+  "pages": [
+    {
+      "path": "src/content/guides/es/accidente-coche-alquiler-extranjero.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/accidente-hospitalizacion-extranjero.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/alternativas-viajes-imserso.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/ampliar-seguro-de-viaje-extranjero.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/camino-santiago-despues-60-anos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/cancelar-viaje-por-miedo.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/circuito-egipto-8-dias.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/como-comparar-seguros-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/cuando-contratar-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/cuanta-cobertura-medica-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/cuanto-cuesta-un-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/desastres-naturales-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/donde-viajar-otono-sin-aglomeraciones.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/donde-viajar-semana-santa-2027.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/dos-seguros-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/ees-etias-vuelo-perdido-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/equipaje-perdido-robado-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/escapadas-europa-3-dias.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/esta-seguro-de-viaje-estados-unidos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/huelgas-disturbios-guerra-terrorismo-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/mejores-cruceros-jubilados.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/mejores-destinos-jubilados-2027.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/merece-la-pena-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/nuevas-normas-ue-retrasos-vuelo-2027.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/pasaporte-robado-extranjero.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/que-cubre-un-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/repatriacion-evacuacion-medica.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/reserva-anticipada-verano-2027-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-cancelacion-motivos-tasados-o-justificados.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-cancelacion-por-cualquier-motivo.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-cancelacion-viaje-personas-mayores.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-crucero-mayores-de-75.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-cancelacion-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-esqui-deportes-de-invierno.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-alcohol.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-andorra.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-anual-mayores-65.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-anual.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-argentina.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-australia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-bali.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-barato-o-mejor.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-brasil.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-camboya.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-camino-de-santiago.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-canada.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-canarias-desde-peninsula.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-china.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-colombia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-costa-rica.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-covid.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-crucero.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-cuba.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-desde-espana-2027.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-dubai-emiratos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-egipto.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-embarazo.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-enfermedades-preexistentes.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-escapadas-fin-de-semana.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-espana.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-estados-unidos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-filipinas.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-francia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-grecia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-hungria.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-india.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-indonesia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-islandia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-italia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-japon.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-jubilados-solos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-jubilados.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-laponia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-maldivas.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-malta.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-marruecos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-de-80.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-diabetes.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-enfermedades-cronicas.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-estados-unidos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-problemas-cardiacos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mexico.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mochileros.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-obligatorio.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-organizado.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-peru.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-polonia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-portugal.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-puentes-festivos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-reino-unido.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-republica-dominicana.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-revolut-espana.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-schengen.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-semana-santa-2027.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-sin-limite-de-edad.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-singapur.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-sri-lanka.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-sudafrica.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-sudeste-asiatico.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-tailandia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-tarjeta-de-credito.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-turquia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-viajar-solo.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-vietnam.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-visitar-familia-latinoamerica.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-ya-en-el-extranjero.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-medico-viajar-europa.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-schengen-30000-o-50000.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-schengen-ciudadanos-estadounidenses.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-solo-cancelacion-o-completo.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-viajes-imserso-cobertura.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-chinos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-indios.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-pakistanies.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-rusos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-familia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/tarjeta-sanitaria-europea-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/vacaciones-caribe-mayores.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/viajar-japon-15-dias.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/viajar-nueva-york-primera-vez.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/viajar-tailandia-15-dias.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/viajes-baratos-jubilados.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/viajes-mayores-solos.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/viajes-organizados-mayores-60.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/visado-schengen-denegado-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/vuelo-perdido-conexion-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/guides/es/vuelo-retrasado-cancelado-seguro-de-viaje.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/products/es/deportes-aventura.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/products/es/estudiantes.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/products/es/familias.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/products/es/larga-estancia.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/products/es/mayores.md",
+      "status": "generation_pending"
+    },
+    {
+      "path": "src/content/products/es/nomadas-digitales.md",
+      "status": "generation_pending"
+    }
+  ],
+  "remaining": 133
+}
