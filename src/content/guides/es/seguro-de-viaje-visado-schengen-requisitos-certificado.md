@@ -15,9 +15,9 @@ compare:
   purpose: schengen
 picks:
   title: "Seguros para el visado Schengen de nuestro comparador"
-  intro: "Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia."
+  intro: "Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado."
   button: "Comparar seguros para el visado Schengen"
-  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  disclaimer: "Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura."
   groups:
     - market: all
       items:
@@ -26,25 +26,25 @@ picks:
           badge: "Certificado Schengen"
           points:
             - "30.000 € de gastos médicos, el mínimo exigido"
-            - "Repatriación a coste real y asistencia 24 h"
-            - "Prima reembolsada si deniegan el visado (ver IPID)"
-            - "Viajeros hasta 75 años"
+            - "Repatriación y asistencia según condiciones"
+            - "Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €"
+            - "Límite de 74 años en oferta consultada; confirma elegibilidad"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Por encima del mínimo"
           points:
-            - "80.000 € de gastos médicos"
-            - "Certificado Schengen, válido en todos los Estados Schengen"
-            - "Prima reembolsada si deniegan el visado (ver IPID)"
-            - "Viajeros hasta 75 años"
+            - "80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida"
+            - "Certificado listado; confirma ámbito y validez con el consulado"
+            - "Reembolso por denegación sujeto a condiciones"
+            - "Límite de 75 años en oferta consultada; confirma elegibilidad"
         - name: "Schengen Start"
           insurer: "AIG"
           badge: "Enfermedades previas"
           points:
-            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones"
             - "30.000 € de gastos médicos y certificado Schengen"
-            - "Viajeros hasta 69 años"
-      note: "¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación."
+            - "Límite de 69 años en oferta consultada; confirma elegibilidad"
+      note: "La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación."
 related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
 sources:
   - title: "UE — Código de visados, Reglamento (CE) n.º 810/2009 (art. 15: seguro médico de viaje)"
@@ -60,13 +60,13 @@ faqs:
     a: Chipre e Irlanda son miembros de la UE pero no forman parte del espacio Schengen. Si tu viaje los incluye, añádelos como destino.
 ---
 
-Si planeas un viaje de corta estancia a Europa y necesitas solicitar un visado, el consulado correspondiente te exigirá presentar un seguro de viaje que cumpla con normativas específicas. Las reglas son uniformes en todo el espacio Schengen, y presentar una póliza que no cumpla con estos criterios es una causa común de retrasos o denegaciones en la solicitud.
+Si planeas un viaje de corta estancia a Europa y necesitas solicitar un visado, el consulado correspondiente te exigirá presentar un seguro de viaje que cumpla con normativas específicas. El Código de visados establece los requisitos comunes, con determinadas excepciones; el consulado evalúa el certificado y la documentación de cada solicitud.
 
 Esta guía es útil tanto para viajeros individuales como para quienes invitan a familiares o amigos que requieren visado para entrar en España o cualquier otro país del espacio Schengen.
 
 ## Quién debe contratar este seguro
 
-Los ciudadanos de países que requieren un visado Schengen de corta estancia (tipo C) están obligados a presentar un seguro de viaje al realizar su solicitud. Aunque ciudadanos de muchos países de América Latina, como México, Argentina, Colombia o Chile, están exentos de visado para estancias cortas, es muy recomendable contar con un seguro privado, ya que la asistencia sanitaria en Europa puede resultar extremadamente costosa para los no residentes.
+Los ciudadanos de países que requieren un visado Schengen de corta estancia (tipo C) deben acreditar un seguro de viaje salvo las exenciones previstas (por ejemplo, determinados familiares que ejercen derechos de libre circulación o pasaportes diplomáticos). Aunque ciudadanos de muchos países de América Latina, como México, Argentina, Colombia o Chile, están exentos de visado para estancias cortas, es muy recomendable contar con un seguro privado, ya que la asistencia sanitaria en Europa puede resultar extremadamente costosa para los no residentes.
 
 El espacio Schengen abarca actualmente 29 países, incluyendo la mayoría de los miembros de la Unión Europea, además de Islandia, Liechtenstein, Noruega y Suiza. Es importante notar que Irlanda y Chipre, aunque pertenecen a la UE, no forman parte del espacio Schengen.
 
@@ -86,17 +86,17 @@ Los consulados verifican minuciosamente que el certificado de seguro sea nominat
 1. Accede a nuestro comparador y selecciona [Visado Schengen](/es/comparar?purpose=schengen) como motivo de viaje.
 2. Introduce el país de residencia del viajero, los países Schengen que visitará y las fechas exactas de su estancia.
 3. Analiza las ofertas disponibles, que detallan claramente el límite médico y las condiciones de repatriación.
-4. Contrata a través de HelloSafe y descarga el certificado oficial necesario para adjuntar a tu solicitud de visado.
+4. Si una oferta cumple tus requisitos, contrata a través de HelloSafe y confirma que puedes obtener el certificado nominativo exigido por el consulado.
 
 ## Errores comunes que debes evitar
 
 - Limitar la cobertura únicamente al país donde se tramita el visado en lugar de asegurar todo el espacio Schengen.
 - Declarar fechas de cobertura que no coinciden exactamente con la reserva de vuelo o la estancia prevista.
-- Confiar en el seguro de una tarjeta de crédito, ya que rara vez emiten un certificado nominativo que cumpla con los límites mínimos legales.
+- Confiar en el seguro de una tarjeta sin comprobar que su certificado y garantías cumplen todos los requisitos.
 - Olvidar incluir a todos los miembros de la familia en el certificado si viajan en grupo.
 
 ## Consideraciones sobre la cobertura
 
-Los 30.000 € establecidos por la normativa son un requisito legal mínimo, no una recomendación de cobertura ideal. Una hospitalización prolongada o una intervención compleja en Europa occidental puede superar fácilmente esta cifra. Si la diferencia de precio es mínima, es aconsejable optar por límites de cobertura más altos y asegurar que la repatriación se realice a coste real.
+Los 30.000 € establecidos por la normativa son un requisito legal mínimo, no una recomendación de cobertura ideal. Una hospitalización prolongada o una intervención compleja en Europa occidental puede superar fácilmente esta cifra. Si la diferencia de precio es mínima, es aconsejable optar por límites de cobertura más altos y comprobar los límites y condiciones de repatriación.
 
 Recuerda que Voyelis es una plataforma de comparación y marketing; la contratación se realiza a través de HelloSafe y las coberturas son proporcionadas por las aseguradoras. Para más información, consulta nuestras guías sobre [¿30.000 € o 50.000 €?](key:schengen-30k-50k), [solicitudes familiares](key:schengen-family) y [qué hacer si te deniegan el visado](key:schengen-refused).

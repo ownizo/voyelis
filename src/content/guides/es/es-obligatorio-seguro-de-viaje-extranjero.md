@@ -33,7 +33,7 @@ faqs:
   - q: ¿Necesito seguro para entrar en Europa sin visado?
     a: A los visitantes exentos de visado no se les exige seguro en la frontera Schengen según las normas comunes. ETIAS, la futura autorización de viaje, aún no funciona (está prevista para el segundo trimestre de 2027) y no es un requisito de seguro. Si vienes de un país latinoamericano que requiere visado Schengen, el seguro sí es obligatorio.
   - q: ¿En qué casos es obligatorio?
-    a: "Ejemplos habituales: solicitudes de visado Schengen, muchas vías de visado para Emiratos, el súper visado de Canadá, algunos visados de estudiante, larga estancia y Working Holiday, y unos pocos países para todos los visitantes, como Georgia, Kenia, la Tanzania continental, Zanzíbar, Cuba y Bielorrusia. Las normas cambian: consulta la fuente oficial."
+    a: "Ejemplos: visados Schengen cuando corresponde, súper visado de Canadá, determinados visados de Emiratos, estudios o larga estancia y requisitos de entrada en Georgia, Kenia, Tanzania, Zanzíbar, Cuba y Bielorrusia. Consulta las exenciones y reglas oficiales para tu caso."
   - q: ¿Qué debe mostrar el certificado del seguro?
     a: Normalmente los nombres de los asegurados, el número de póliza, las fechas, el ámbito y los límites de gastos médicos y repatriación. Algunas autoridades piden un idioma concreto.
 ---
@@ -48,19 +48,19 @@ Para obtener la autorización de entrada en determinados países o bajo ciertas 
 | --- | --- |
 | Visado Schengen de corta estancia | Cobertura mínima de 30.000 €, válida en todo el territorio Schengen, incluyendo repatriación. Consulta nuestra guía sobre el [seguro para el visado Schengen](key:schengen) |
 | Visado de visita a Emiratos | Seguro médico válido en los Emiratos Árabes Unidos en la mayoría de las vías de solicitud. Más detalles en [Dubái y Emiratos](key:uae) |
-| Súper visado de Canadá | Cobertura mínima de 100.000 CAD, con una vigencia de un año desde la fecha de entrada. Lee más en [Canadá](key:canada) |
+| Súper visado de Canadá | Cobertura mínima de 100.000 CAD durante al menos un año desde la entrada, con asegurador admisible conforme a IRCC. Lee más en [Canadá](key:canada) |
 | Visados de estudiante y larga estancia | Obligación de contar con cobertura médica para toda la duración de la estancia, a menudo con límites mínimos definidos |
 
 ## Países con seguro médico obligatorio para todos los visitantes
 
-Existen destinos que exigen a todos los viajeros extranjeros, independientemente de su nacionalidad o motivo de viaje, la contratación de un seguro específico. En algunos casos, como en Kenia o Tanzania, se requiere adquirir el seguro público local, por lo que una póliza privada internacional no sustituye este requisito.
+Existen destinos que exigen a determinadas categorías de visitantes extranjeros, con posibles exenciones según nacionalidad, residencia, visado o tránsito, la contratación de un seguro específico. En algunos casos, como en Kenia o Tanzania, se requiere adquirir un seguro local a través del sistema o asegurador designado, por lo que una póliza privada internacional no sustituye este requisito.
 
 | País | Desde | Qué se exige |
 | --- | --- | --- |
 | Georgia | 1 de enero de 2026 | Seguro de salud y accidentes de al menos 30.000 GEL para toda la estancia, aceptado en inglés o georgiano |
-| Kenia | 5 de octubre de 2026 | Seguro médico público keniano, gestionado mediante la eTA o el portal eCitizen (coste de 44 USD, hasta 90 días) |
-| Tanzania continental | 1 de octubre de 2026 | Seguro de la aseguradora pública NIC (44 USD, hasta 92 días); exentos residentes de la EAC y SADC |
-| Zanzíbar | 1 de octubre de 2024 | Seguro de ZIC (44 USD por adulto, 22 USD por niño); una póliza cubre Tanzania continental y Zanzíbar |
+| Kenia | 5 de octubre de 2026 | Seguro de entrada a través de proveedores designados en eCitizen; hasta 44 USD por persona y cobertura anunciada de hasta 90 días, con exenciones |
+| Tanzania continental | 1 de octubre de 2026 | Seguro NIC para entrada continental (44 USD por persona según el catálogo, confirmar vigencia y exenciones) |
+| Zanzíbar | 1 de octubre de 2024 | Seguro ZIC para entrada a Zanzíbar; confirmar tarifa, duración y validez para ambas zonas según el punto de entrada |
 | Cuba | 1 de mayo de 2010 | Seguro médico de viaje válido en Cuba para todos los visitantes extranjeros |
 | Bielorrusia | En vigor | Seguro médico de al menos 10.000 € válido en Bielorrusia, verificable en frontera o contratable al llegar |
 
@@ -72,6 +72,6 @@ Es importante aclarar que el ETIAS, la futura autorización de viaje de la Unió
 
 ## ¿Qué ocurre si el seguro no es obligatorio?
 
-En destinos como Estados Unidos, Japón, Tailandia, Australia y gran parte de Latinoamérica, no se solicita justificante de seguro para entrar como turista. No obstante, la ausencia de una póliza puede suponer un riesgo económico elevado ante cualquier imprevisto médico, dado que los costes asistenciales en estos países pueden ser extremadamente altos. Antes de decidir, le recomendamos leer si [merece la pena el seguro de viaje](key:worth-it).
+En destinos como Estados Unidos, Japón, Tailandia o Australia, la visita turística ordinaria generalmente no exige seguro; pueden existir requisitos diferentes según visado, itinerario o nacionalidad. En Latinoamérica las normas varían por país. No obstante, la ausencia de una póliza puede suponer un riesgo económico elevado ante cualquier imprevisto médico, dado que los costes asistenciales en estos países pueden ser extremadamente altos. Antes de decidir, le recomendamos leer si [merece la pena el seguro de viaje](key:worth-it).
 
 Recuerde que, cuando el seguro es obligatorio, el certificado debe reflejar con exactitud los datos exigidos por las autoridades (nombres, fechas, límites de cobertura y repatriación). Verifique siempre las fuentes oficiales de los consulados antes de emprender su viaje.

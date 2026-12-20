@@ -2,7 +2,7 @@
 lang: es
 translationKey: schengen-refused
 title: "Visado Schengen denegado: qué hacer con tu seguro de viaje"
-seoTitle: "Denegación de visado Schengen: cómo recuperar tu seguro"
+seoTitle: "Visado Schengen denegado: devolución de prima y recurso"
 description: "Si te deniegan el visado Schengen, descubre si puedes recuperar la prima de tu seguro, cómo interpretar la carta de denegación y qué pasos seguir para una nueva solicitud."
 category: visas
 pubDate: 2026-11-29
@@ -14,9 +14,9 @@ compare:
   purpose: schengen
 picks:
   title: "Seguros para el visado Schengen de nuestro comparador"
-  intro: "Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia."
+  intro: "Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado."
   button: "Comparar seguros para el visado Schengen"
-  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  disclaimer: "Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura."
   groups:
     - market: all
       items:
@@ -25,25 +25,25 @@ picks:
           badge: "Certificado Schengen"
           points:
             - "30.000 € de gastos médicos, el mínimo exigido"
-            - "Repatriación a coste real y asistencia 24 h"
-            - "Prima reembolsada si deniegan el visado (ver IPID)"
-            - "Viajeros hasta 75 años"
+            - "Repatriación y asistencia según condiciones"
+            - "Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €"
+            - "Límite de 74 años en oferta consultada; confirma elegibilidad"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Por encima del mínimo"
           points:
-            - "80.000 € de gastos médicos"
-            - "Certificado Schengen, válido en todos los Estados Schengen"
-            - "Prima reembolsada si deniegan el visado (ver IPID)"
-            - "Viajeros hasta 75 años"
+            - "80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida"
+            - "Certificado listado; confirma ámbito y validez con el consulado"
+            - "Reembolso por denegación sujeto a condiciones"
+            - "Límite de 75 años en oferta consultada; confirma elegibilidad"
         - name: "Schengen Start"
           insurer: "AIG"
           badge: "Enfermedades previas"
           points:
-            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones"
             - "30.000 € de gastos médicos y certificado Schengen"
-            - "Viajeros hasta 69 años"
-      note: "¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación."
+            - "Límite de 69 años en oferta consultada; confirma elegibilidad"
+      note: "La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación."
 related: [schengen, schengen-30k-50k, schengen-family, cancellation]
 sources:
   - title: "UE — Código de visados, Reglamento (CE) n.º 810/2009 (art. 32: denegación de visado y recurso)"
@@ -71,7 +71,7 @@ La posibilidad de recuperar el dinero invertido en el seguro depende de la polí
 
 | Situación | Lo que suele ocurrir |
 | --- | --- |
-| Visado denegado antes de la fecha de inicio | La prima suele devolverse al presentar la carta, a veces restando gastos de gestión |
+| Visado denegado antes de la fecha de inicio | Puede devolverse si la póliza prevé esa cláusula y se cumplen sus requisitos, con posibles gastos de gestión |
 | Visado denegado tras la fecha de inicio | El reembolso es menos frecuente; revisa el IPID de tu póliza |
 | Desistimiento voluntario sin denegación | Se aplican las condiciones generales de cancelación |
 | Visado concedido por menos días | Es preferible solicitar una modificación de fechas en el certificado |
@@ -80,7 +80,7 @@ Antes de contratar, verifica en el IPID o en las condiciones generales si existe
 
 ## Gestión de reservas de vuelos y hoteles
 
-Las pérdidas económicas derivadas de reservas de transporte o alojamiento no reembolsables solo estarán cubiertas si tu seguro incluye explícitamente la «denegación de visado» como causa de cancelación. Consulta nuestra guía sobre [seguro de cancelación](key:cancellation) para entender los requisitos temporales y las exclusiones habituales. Como recomendación práctica, prioriza siempre tarifas con cancelación gratuita hasta que el visado esté formalmente estampado en tu pasaporte.
+Las pérdidas por reservas no recuperables derivadas de una denegación pueden estar cubiertas si el motivo encaja en las garantías de cancelación contratadas y cumple sus requisitos. Consulta nuestra guía sobre [seguro de cancelación](key:cancellation) para entender los requisitos temporales y las exclusiones habituales. Como recomendación práctica, prioriza siempre tarifas con cancelación gratuita hasta que el visado esté formalmente estampado en tu pasaporte.
 
 ## Si la denegación fue por motivos del seguro
 
@@ -91,6 +91,6 @@ Si el motivo citado en la carta es la insuficiencia del seguro, verifica que tu 
 Tras una denegación, tienes dos caminos principales:
 
 1. Recurrir la decisión: Debes hacerlo dentro del plazo estipulado en el formulario oficial.
-2. Presentar una nueva solicitud: Esto requiere abonar nuevamente la tasa de visado. Si decides optar por esta vía, asegúrate de que las fechas del nuevo certificado de seguro coincidan exactamente con las nuevas fechas de viaje propuestas.
+2. Presentar una nueva solicitud: Esto requiere abonar nuevamente la tasa de visado. Si decides optar por esta vía, asegúrate de que el certificado cubra toda la nueva estancia prevista y siga siendo válido para la solicitud.
 
-Recuerda que la tasa de visado no es reembolsable bajo ninguna circunstancia, ya que corresponde a los costes administrativos de tramitación. Elige siempre una póliza con una política de reembolso clara y mantén toda la documentación oficial en orden para facilitar cualquier gestión futura.
+Recuerda que la tasa de tramitación no se reembolsa por la mera denegación; otras circunstancias administrativas tienen sus propias reglas. Elige siempre una póliza con una política de reembolso clara y mantén toda la documentación oficial en orden para facilitar cualquier gestión futura.

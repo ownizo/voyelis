@@ -14,9 +14,9 @@ compare:
   purpose: schengen
 picks:
   title: "Seguros para el visado Schengen de nuestro comparador"
-  intro: "Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia."
+  intro: "Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado."
   button: "Comparar seguros para el visado Schengen"
-  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  disclaimer: "Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura."
   groups:
     - market: all
       items:
@@ -25,25 +25,25 @@ picks:
           badge: "Certificado Schengen"
           points:
             - "30.000 € de gastos médicos, el mínimo exigido"
-            - "Repatriación a coste real y asistencia 24 h"
-            - "Prima reembolsada si deniegan el visado (ver IPID)"
-            - "Viajeros hasta 75 años"
+            - "Repatriación y asistencia según condiciones"
+            - "Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €"
+            - "Límite de 74 años en oferta consultada; confirma elegibilidad"
         - name: "Gold Plan"
           insurer: "Vyv International Assistance"
           badge: "Por encima del mínimo"
           points:
-            - "80.000 € de gastos médicos"
-            - "Certificado Schengen, válido en todos los Estados Schengen"
-            - "Prima reembolsada si deniegan el visado (ver IPID)"
-            - "Viajeros hasta 75 años"
+            - "80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida"
+            - "Certificado listado; confirma ámbito y validez con el consulado"
+            - "Reembolso por denegación sujeto a condiciones"
+            - "Límite de 75 años en oferta consultada; confirma elegibilidad"
         - name: "Schengen Start"
           insurer: "AIG"
           badge: "Enfermedades previas"
           points:
-            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones"
             - "30.000 € de gastos médicos y certificado Schengen"
-            - "Viajeros hasta 69 años"
-      note: "¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación."
+            - "Límite de 69 años en oferta consultada; confirma elegibilidad"
+      note: "La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación."
 related: [schengen, schengen-refused, schengen-family]
 sources:
   - title: "Código de visados de la UE, artículo 15"
@@ -71,16 +71,16 @@ Al presentar tu solicitud, el certificado de seguro debe contener:
 - Nombre completo del solicitante y, si se requiere, datos del pasaporte.
 - Número de póliza y datos de contacto de la aseguradora.
 - Teléfono de asistencia 24 horas.
-- Fechas exactas que coincidan con tu reserva de vuelo.
+- Fechas que cubran toda la estancia prevista, no solo los vuelos.
 - Cobertura explícita para todo el territorio Schengen.
 
 ## Consideraciones sobre tu residencia
 
-Es fundamental recordar que el precio y las opciones de seguro en Voyelis dependen de tu país de residencia actual. Si resides fuera de Pakistán, por ejemplo en Emiratos Árabes Unidos, Arabia Saudí o el Reino Unido, debes solicitar el visado en el consulado correspondiente a tu lugar de residencia y contratar un seguro que cumpla con las normas de dicho consulado.
+Es fundamental recordar que el precio y las opciones de seguro en Voyelis dependen de tu país de residencia actual. Si resides fuera de Pakistán, por ejemplo en Emiratos Árabes Unidos, Arabia Saudí o el Reino Unido, por regla general debes solicitarlo al consulado competente por destino principal y lugar de residencia legal y contratar un seguro que cumpla con las normas de dicho consulado.
 
 ## Consejos prácticos para evitar retrasos
 
-1. Contrata tu seguro solo cuando tengas las fechas y reservas de vuelo definitivas.
+1. Confirma las fechas previstas y los requisitos de la solicitud antes de contratar; no es necesario asumir reservas no reembolsables para comparar.
 2. Verifica que el certificado esté emitido en un idioma aceptado por el consulado.
 3. Lleva siempre una copia impresa y digital, ya que podrían solicitarla en el control fronterizo.
 
@@ -90,6 +90,6 @@ Algunas aseguradoras ofrecen el reembolso de la prima si presentas la carta ofic
 
 ## Comparativa de opciones
 
-El mercado ofrece distintas alternativas. Por ejemplo, el plan "Go Schengen" de Mutuaide ofrece 30.000 € de gastos médicos para viajeros hasta 75 años. El "Gold Plan" de Vyv International Assistance eleva la cobertura a 80.000 €. Para quienes buscan cobertura de enfermedades previas, "Schengen Start" de AIG cubre hasta 69 años. Ten en cuenta que, actualmente, no se muestran opciones para mayores de 75 años y ninguna de estas pólizas incluye cancelación de viaje.
+Como referencia histórica de un residente en India de 40 años con destino Francia, Go Schengen indicaba 30.000 € y edad máxima 74 años; Gold Plan, hasta 80.000 € hospitalarios de urgencia con condiciones; Schengen Start, edad máxima 69 años y afecciones previas sujetas a exclusiones. La búsqueda no incluía cancelación y no confirma ofertas para residentes en Pakistán ni otros perfiles.
 
 Para profundizar en los requisitos técnicos, consulta nuestra guía principal sobre el [seguro de viaje para el visado Schengen](key:schengen) y los detalles sobre la cobertura de [30.000 € o 50.000 €](key:schengen-30k-50k). Recuerda que Voyelis es una plataforma de comparación y que las pólizas son gestionadas por HelloSafe.
