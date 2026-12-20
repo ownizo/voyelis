@@ -1321,5 +1321,193 @@
     ],
     "faqReplacements": [],
     "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/equipaje-perdido-robado-seguro-de-viaje",
+    "edits": [
+      {
+        "field": "description",
+        "expected": "Descubre cómo reclamar si tu maleta se pierde o retrasa. La aerolínea es la primera responsable; el seguro complementa con compras de necesidad y protección ante robos. Guía paso a paso.",
+        "value": "Descubre cómo reclamar por equipaje perdido, retrasado o dañado, los plazos del transportista y qué puede añadir una póliza de viaje."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "ya que esta asume la responsabilidad legal básica. El seguro de viaje contratado a través de HelloSafe actúa como un complemento esencial, cubriendo gastos de primera necesidad, robos fuera del ámbito aeroportuario y ofreciendo límites de indemnización superiores.",
+        "value": "cuando sea responsable de la incidencia. Un seguro contratado a través de HelloSafe puede complementar la indemnización por gastos de primera necesidad o robos si incluye esas garantías y se cumplen sus condiciones."
+      },
+      {
+        "expected": "En vuelos internacionales, el Convenio de Montreal establece que la aerolínea es responsable del equipaje facturado.",
+        "value": "Cuando se aplica el Convenio de Montreal, la responsabilidad por equipaje facturado está sujeta a excepciones y límites. Desde el 28 de diciembre de 2024, el límite general es de 1.519 DEG por pasajero, no por maleta ni una indemnización automática; consulta [la revisión publicada por la OACI](https://www.icao.int/sites/default/files/inline-files/mtl99_en.pdf)."
+      },
+      {
+        "expected": "Este documento es imprescindible para cualquier reclamación posterior.",
+        "value": "Conserva el PIR como prueba y presenta además la reclamación escrita dentro del plazo aplicable."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: A menudo dentro del equipaje y efectos personales, con límite por objeto y franquicia, siempre que no estuviera desatendido. Suele exigirse denuncia rápida.",
+        "value": "    a: \"Puede estar cubierto si el contrato incluye el móvil, con límites por objeto, franquicia y exclusiones de determinadas circunstancias. Comprueba el plazo de denuncia.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/nuevas-normas-ue-retrasos-vuelo-2027",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "salvo que la aerolínea demuestre una circunstancia extraordinaria.",
+        "value": "salvo cuando se cumplan los requisitos de una exención: relación causal directa con circunstancias extraordinarias y adopción de todas las medidas razonables, entre otros."
+      },
+      {
+        "expected": "En 7 días naturales desde la solicitud, incluyendo gastos de gestión",
+        "value": "En 7 días naturales desde la elección del reembolso, incluidas las comisiones de intermediación aplicadas; puede ampliarse a 30 días en caso de activación del plan de contingencia del aeropuerto"
+      },
+      {
+        "expected": "Si en 3 horas no hay alternativa, puedes reservar por tu cuenta y reclamar hasta el 400 % del precio del billete",
+        "value": "Si, tras comunicar que deseas continuar, no se ofrece transporte comparable en 3 horas, podrás organizar una alternativa razonable y necesaria; reembolso hasta 400 % del precio del billete y comisiones aplicadas"
+      },
+      {
+        "expected": "Información sobre cómo reclamar enviada en las 96 horas posteriores al viaje",
+        "value": "Si puede existir derecho a compensación por los supuestos previstos, información electrónica en las 96 horas posteriores al viaje"
+      },
+      {
+        "expected": "Limitado a 3 noches en caso de circunstancias extraordinarias",
+        "value": "Puede limitarse a 3 noches en circunstancias extraordinarias inevitables; excepciones para pasajeros con necesidades específicas"
+      },
+      {
+        "expected": "Solo bajo aceptación expresa, con validez de 12 meses y reembolso del saldo no usado",
+        "value": "Solo con aceptación expresa; validez máxima de 12 meses, prorrogable una vez por acuerdo, y reembolso del saldo no usado"
+      },
+      {
+        "expected": "Un bulto de hasta 40 × 30 × 15 cm permitido gratis",
+        "value": "Un artículo personal gratuito: hasta 40 × 30 × 15 cm o que quepa bajo el asiento delantero, sujeto a seguridad"
+      },
+      {
+        "expected": "Gratuita si se solicita con 48 horas de antelación",
+        "value": "Corrección de errores de escritura o actualización administrativa gratuita al menos una vez si se solicita con 48 horas de antelación"
+      },
+      {
+        "expected": "No se puede denegar el embarque por no haber usado el trayecto de ida",
+        "value": "No se puede denegar el regreso ni cobrar por no haber utilizado la ida bajo el mismo contrato"
+      },
+      {
+        "expected": "Un niño menor de 14 años debe sentarse junto al adulto acompañante sin coste adicional",
+        "value": "Menores de 14 años: asiento junto al acompañante conforme a las condiciones de la norma, sin coste adicional"
+      },
+      {
+        "expected": "Los servicios de experiencias son gestionados por Viator.",
+        "value": "Las experiencias se reservan por separado a través de Viator. Voyelis puede recibir comisión por las reservas o contrataciones realizadas mediante sus enlaces."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/pasaporte-robado-extranjero",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "ya que será el documento que te exijan tanto el consulado para emitir un nuevo documento de viaje como tu aseguradora para tramitar cualquier reembolso.",
+        "value": "ya que puede ser necesaria para el consulado y para reclamar gastos a la aseguradora."
+      },
+      {
+        "expected": "En casos específicos, podrás obtener un",
+        "value": "Si reúnes los requisitos, especialmente si estás en un tercer país sin representación propia accesible, podrás solicitar un"
+      },
+      {
+        "expected": "La aseguradora, a través de HelloSafe, puede ofrecerte asistencia,",
+        "value": "La aseguradora puede ofrecerte asistencia según el contrato; HelloSafe intermedia en la contratación,"
+      },
+      {
+        "expected": "Recuerda: la denuncia es el documento maestro. Sin ella, el consulado tendrá dificultades para emitir un salvoconducto y la aseguradora difícilmente aceptará cualquier reclamación por gastos extra.",
+        "value": "Consulta cuanto antes con la representación consular, que indicará la documentación necesaria y si procede un pasaporte nuevo o un salvoconducto para regresar a España. Véanse las [preguntas frecuentes del Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/paginas/faqs.aspx). Los gastos asegurados y sus pruebas dependen del contrato."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Sí. Consulados y aseguradoras suelen pedir la denuncia del robo o la pérdida ante la policía local, idealmente en 24 horas.",
+        "value": "    a: \"Denuncia cuanto antes ante la policía local y pide una copia; consulta los requisitos del consulado y el plazo de comunicación de tu póliza.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/vuelo-perdido-conexion-seguro-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "la aerolínea tiene la obligación legal de reubicarte en el siguiente vuelo disponible.",
+        "value": "si se cumplen las condiciones de la normativa o del contrato, puedes tener derecho a transporte alternativo al destino final."
+      },
+      {
+        "expected": "la segunda aerolínea no tiene responsabilidad alguna si pierdes el vuelo debido al retraso del primero; te considerarán como pasajero no presentado.",
+        "value": "la segunda aerolínea no responde automáticamente por la pérdida de conexión debida al primer vuelo; consulta los derechos de cada trayecto y las condiciones de cambio."
+      },
+      {
+        "expected": "prioriza la reserva de conexiones en un solo billete para que la aerolínea asuma la responsabilidad.",
+        "value": "prioriza las conexiones en una sola reserva para poder ejercer los derechos que correspondan a ese itinerario."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Con una sola reserva, la aerolínea debe llevarte a destino y puede deberte compensación según las normas europeas. Con billetes separados, la segunda aerolínea no te debe nada y la cobertura de conexión perdida se vuelve importante.",
+        "value": "    a: \"Si ambos vuelos están en una sola reserva y te afecta la normativa europea, puedes tener derecho a transporte alternativo y, según la causa y demora final, compensación. Los billetes separados no tienen automáticamente la misma protección de conexión; revisa cada contrato.\""
+      },
+      {
+        "expected": "    a: Normalmente los gastos extra razonables de transporte y alojamiento para llegar a destino o retomar el viaje, hasta un límite.",
+        "value": "    a: \"Solo si la póliza cubre la causa y ese gasto. Comprueba límites, autorización, franquicia y justificantes de transporte y alojamiento.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/vuelo-retrasado-cancelado-seguro-de-viaje",
+    "edits": [
+      {
+        "field": "description",
+        "expected": "Ante retrasos y cancelaciones, primero rigen los derechos del pasajero (Reglamento 261/2004); el seguro cubre huecos como hoteles perdidos. Aprende a reclamar eficazmente.",
+        "value": "Compara tus derechos ante retrasos y cancelaciones con las garantías de viaje que pueden cubrir gastos no recuperables. Reglamento 261/2004 y cambios desde 2027."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "la jerarquía de responsabilidades es clara: primero responde la aerolínea bajo la normativa vigente y, posteriormente, el seguro de viaje puede cubrir los daños colaterales o gastos no reembolsables.",
+        "value": "comprueba los derechos frente a la aerolínea y comunica el incidente al seguro dentro de sus plazos. La póliza puede cubrir determinados gastos no recuperables según las garantías contratadas."
+      },
+      {
+        "expected": "Los importes de compensación de 250, 400 y 600 € se mantienen, así como el umbral de las 3 horas.",
+        "value": "Los importes generales de compensación de 250, 400 y 600 € se mantienen; el nuevo texto prevé compensación a solicitud del pasajero cuando la demora en destino excede tres horas, sujeta a las exenciones y reducciones de la norma."
+      },
+      {
+        "expected": "Reembolso obligatorio en un plazo de 7 días.",
+        "value": "Reembolso en 7 días naturales desde la elección, sujeto a la excepción por plan de contingencia."
+      },
+      {
+        "expected": "Derecho a contratar transporte alternativo por cuenta propia si la aerolínea no ofrece una solución en 3 horas (reembolsable hasta el 400 % del coste del billete).",
+        "value": "Transporte alternativo propio si no se ofrece una opción comparable en 3 horas tras comunicar tu elección de continuar, con gastos necesarios y razonables hasta el 400 % del billete y comisiones aplicadas."
+      },
+      {
+        "expected": "Limitación del alojamiento a 3 noches en casos de circunstancias extraordinarias.",
+        "value": "Posible límite de alojamiento de 3 noches en circunstancias extraordinarias inevitables, salvo las excepciones para pasajeros con necesidades específicas."
+      },
+      {
+        "expected": "El seguro de viaje es el complemento necesario para cubrir lo que la aerolínea no abona. Mientras que la aerolínea se centra en el transporte, el seguro protege tu inversión total.",
+        "value": "El seguro de viaje puede complementar lo que no abone el transportista, pero no protege automáticamente todos los gastos del viaje. Revisa las causas, límites y exclusiones."
+      },
+      {
+        "expected": "Presenta tu reclamación primero ante la aerolínea y, si existen gastos no cubiertos, contacta con tu aseguradora.",
+        "value": "Reclama a la aerolínea y contacta también con tu aseguradora dentro del plazo contractual, sin esperar necesariamente a la resolución."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Por lo general sí. La aseguradora descuenta lo que la aerolínea debe pagarte por los derechos del pasajero; algunas piden prueba de la reclamación.",
+        "value": "    a: \"Reclama los derechos que correspondan ante la aerolínea y avisa al seguro dentro de sus plazos. Los gastos indemnizados no se cobran dos veces; las prestaciones de suma fija pueden funcionar de manera diferente.\""
+      }
+    ],
+    "pickReplacements": []
   }
 ]
