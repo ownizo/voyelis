@@ -1,8 +1,8 @@
 ---
 lang: en
 translationKey: what-it-covers
-title: "What does travel insurance cover? A complete guide"
-description: "Understand the core components of travel insurance, from medical expenses and repatriation to cancellation and liability, to ensure you choose the right protection for your next trip."
+title: "What does travel insurance cover? Benefits, limits and exclusions"
+description: "Compare medical expenses, repatriation, cancellation, baggage and liability benefits. Learn which policy limits and exclusions matter for your trip."
 category: essentials
 pubDate: 2026-11-27
 readingTime: 4
@@ -22,54 +22,54 @@ faqs:
   - q: Does travel insurance cover COVID-19?
     a: Many policies now treat COVID-19 like any other illness for medical expenses abroad, and some include it as a cancellation reason. It is not universal, so check the IPID and the cancellation reasons of each offer.
   - q: When should I buy travel insurance?
-    a: Ideally as soon as you book. Medical cover only starts on departure, but cancellation cover protects you from the day you buy it — so a policy bought late leaves the weeks before departure unprotected.
-seoTitle: "What Does Travel Insurance Cover? A Complete Guide"
+    a: Ideally compare when booking. Cancellation start dates and purchase windows vary by contract; medical cover must match your travel dates. Buying late can leave existing events uninsured.
+seoTitle: "What travel insurance covers: benefits and limits"
 ---
 
 Travel insurance is a modular product composed of several distinct building blocks. Because two policies with identical names can offer vastly different levels of protection, understanding how these components function is essential to securing the right coverage for your specific itinerary.
 
 ## Medical Expenses Abroad
 
-Medical cover is the primary pillar of any travel insurance policy. It covers the costs of treatment required due to an illness or accident during your trip, including consultations, hospital stays, surgical procedures, prescribed medications, and occasionally emergency dental work.
+A travel medical benefit may cover medically necessary treatment for an illness or injury during the insured trip, according to eligibility, exclusions, limits and excess. Emergency dental treatment may have a separate sub-limit.
 
 When evaluating your options, consider these three factors:
 
 * The Limit: While a standard limit may suffice for travel within Europe, destinations such as the United States, Canada, or Japan often necessitate significantly higher limits or policies that cover costs at actual expense.
-* Direct Billing: The most effective policies provide direct billing to the medical facility, sparing you from the requirement to advance large sums of money during an emergency.
+* Direct Billing: The assistance team may arrange direct settlement for an eligible hospital admission. This depends on the hospital and the insurer, and outpatient charges may need to be paid first.
 * The Excess: Be aware that some policies require you to pay a fixed amount per claim, which is deducted from the total payout.
 
-Remember that the cheapest policy is often a false economy if its medical limit is exhausted within the first 24 hours of an intensive hospital stay. For more, see our guide on [medical cover](key:medical-cover).
+A low medical limit can leave significant unpaid costs. Compare the amount of cover and the exclusions rather than price alone. For more, see our guide on [medical cover](key:medical-cover).
 
 ## Repatriation and Medical Evacuation
 
-Should you suffer a serious injury or illness, the assistance provider is responsible for organising and financing your transport home or to the nearest appropriate medical facility, sometimes via air ambulance. This is frequently the most significant expense in a claim, which is why top-tier policies provide cover at actual cost rather than a capped limit. Most comprehensive plans also facilitate the return of a travelling companion and, in tragic circumstances, the repatriation of remains. You can learn more about [evacuation and repatriation](key:evacuation-repatriation) in our dedicated guide.
+Where included, emergency evacuation or medical repatriation may be arranged by the assistance team following a medical assessment. Check whether a separate limit or actual-cost benefit applies, and whether companion travel or repatriation of remains is included. You can learn more about [evacuation and repatriation](key:evacuation-repatriation) in our dedicated guide.
 
 ## Trip Cancellation
 
-Cancellation cover reimburses the non-refundable costs of your trip—such as flights, accommodation, and pre-booked tours—if you are forced to cancel your plans before departure due to a covered event. Common triggers include illness, accidents, the death of a close relative, significant damage to your home, or redundancy.
+If purchased, cancellation cover may reimburse the non-refundable costs of your trip—such as flights, accommodation, and pre-booked tours—if you are forced to cancel your plans before departure due to a covered event. Common triggers include illness, accidents, the death of a close relative, significant damage to your home, or redundancy.
 
 Policies generally fall into two categories:
 
 * Listed Reasons: Only specific events explicitly named in the policy wording are covered.
-* Any Justified Reason: Broader protection that covers unforeseeable events that you can substantiate.
+* Any Justified Reason: Some contracts define covered unforeseen events more broadly, with evidence requirements and exclusions. This is not the same as cancellation without a stated reason.
 
 For a deeper dive into how this works, see our [guide to trip cancellation insurance](/guides/trip-cancellation-insurance-guide) and our overview of [cancellation](key:cancellation).
 
 ## Early Return and Trip Interruption
 
-If you are required to cut your holiday short—for instance, due to a family emergency at home—this section of your policy covers the cost of your return travel and, in some cases, the value of the unused portion of your trip.
+If you are required to cut your holiday short—for instance, due to a family emergency at home—a trip interruption benefit may cover return transport and the unused portion of the trip if the event meets its conditions.
 
 ## Baggage and Delays
 
-Policies typically cover lost, stolen, or damaged luggage up to a specified limit. Note that these often include sub-limits for valuables and electronics. If your luggage is delayed, you may also be entitled to compensation for essential purchases. If you are travelling with high-value equipment, always verify the per-item limits before purchasing.
+Policies typically cover lost, stolen, or damaged luggage up to a specified limit. Note that these often include sub-limits for valuables and electronics. If your luggage is delayed, a baggage delay benefit may reimburse eligible essential purchases if its minimum delay and other requirements are met. If you are travelling with high-value equipment, always verify the per-item limits before purchasing.
 
 ## Personal Liability
 
-Personal liability cover protects you if you accidentally cause injury to another person or damage their property, such as during a skiing collision or if you break an item in a rented apartment. These limits are usually high but are frequently overlooked by travellers until a claim arises.
+Personal liability cover protects you if you accidentally cause injury to another person or damage their property, such as during a skiing collision or if you break an item in a rented apartment. Check exclusions for damage to rented property, sports and motor vehicles; they are not automatically insured by ordinary personal liability cover.
 
 ## 24/7 Assistance
 
-Your policy’s 24/7 assistance line is the bridge between having insurance and receiving actual support. This service is tasked with locating medical facilities, guaranteeing payments, liaising with local doctors, and coordinating transport. A responsive assistance service operating in your language is often more valuable than minor policy extras.
+Confirm the assistance line's hours and languages. It may help arrange treatment, liaise with medical providers and coordinate insured transport. A payment guarantee is subject to the contract and the situation. A responsive assistance service operating in your language is often more valuable than minor policy extras.
 
 ## Common Exclusions
 
@@ -81,7 +81,7 @@ Every policy contains specific exclusions. The most frequent include:
 * Travel to regions where your government has advised against all or all but essential travel, as noted by [GOV.UK — Foreign travel insurance](https://www.gov.uk/guidance/foreign-travel-insurance).
 * Routine or planned medical treatment abroad.
 
-Always review the IPID (Insurance Product Information Document) and general conditions—as required by [EU — Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj)—before finalising your purchase.
+For relevant EU non-life insurance, the IPID is a standardised summary under [EU — Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj). Read it alongside full policy wording. Voyelis provides comparison; HelloSafe distributes the insurance. For other markets, check the equivalent local product and contractual documents.
 
 ## How to Select Your Policy
 

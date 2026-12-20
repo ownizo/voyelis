@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: two-policies
-title: "Est-il possible de cumuler deux assurances voyage ?"
-seoTitle: "Cumuler deux assurances voyage : est-ce utile ?"
-description: "Peut-on souscrire deux assurances voyage ? Découvrez comment fonctionne le cumul d'assurances, la gestion des sinistres et quand un second contrat est réellement pertinent pour votre séjour."
+title: "Deux assurances voyage : cumul, complément et indemnisation"
+seoTitle: "Deux assurances voyage : comment fonctionne le cumul ?"
+description: "Carte bancaire et contrat individuel : identifiez les garanties complémentaires, les obligations de déclaration et les règles de remboursement en cas de cumul."
 category: buying
 pubDate: 2026-11-29
 readingTime: 3
@@ -14,15 +14,15 @@ sources:
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Les deux assureurs paient-ils si je déclare sur deux contrats ?
-    a: Pas deux fois. Seul le préjudice réel est indemnisé ; les assureurs se répartissent la charge ou l’un paie et se retourne contre l’autre. Vous devez déclarer l’autre contrat (cumul d’assurances).
+    a: Les garanties indemnitaires ne remboursent pas deux fois le même préjudice. En France, déclarez immédiatement les assurances portant sur le même intérêt et le même risque. Les prestations forfaitaires distinctes suivent leurs propres règles.
   - q: Quand un second contrat est-il utile ?
     a: "Quand il ajoute ce que le premier n’a pas : plafonds plus élevés que ceux de la carte bancaire, annulation à côté d’un contrat annuel médical, ou garantie sports pour un voyage précis."
   - q: Avoir deux contrats est-il une fraude ?
-    a: Non, c’est légal. Dissimuler l’un lors d’un sinistre ou réclamer deux fois le même préjudice, en revanche, est une fraude.
+    a: Détenir plusieurs contrats est légal. Une déclaration trompeuse visant à obtenir un double remboursement peut constituer une fraude.
 updatedDate: 2026-12-19
 ---
 
-Il est tout à fait légal de détenir plusieurs contrats d'assurance voyage simultanément. Cette situation est courante, notamment lorsque vous combinez la protection automatique liée à votre [carte bancaire](key:credit-card) avec une assurance voyage spécifique souscrite pour un séjour particulier. Toutefois, il est crucial de comprendre que le principe de l'assurance est de couvrir un préjudice réel. Vous ne pouvez pas être indemnisé deux fois pour le même sinistre. En cas d'incident, vous avez l'obligation de déclarer l'existence de vos deux contrats ; les assureurs se répartiront alors la charge de l'indemnisation.
+Il est tout à fait légal de détenir plusieurs contrats d'assurance voyage simultanément. Cette situation est courante, notamment lorsque vous combinez la protection automatique liée à votre [carte bancaire](key:credit-card) avec une assurance voyage spécifique souscrite pour un séjour particulier. Pour des garanties indemnitaires couvrant le même intérêt et le même risque, l'indemnisation ne peut dépasser le préjudice. En droit français, l'[article L121-4 du Code des assurances](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/) prévoit que vous informiez immédiatement chaque assureur des autres contrats concernés, avec leur nom et la somme assurée. Le règlement entre assureurs suit les règles légales ; les prestations forfaitaires distinctes peuvent obéir à d'autres règles.
 
 ## Quand un second contrat est-il réellement utile ?
 
@@ -34,7 +34,7 @@ Souscrire une assurance complémentaire est pertinent uniquement si elle comble 
 | Contrat annuel médical sans annulation | Annulation seule | Protéger une réservation coûteuse — voir [annulation seule ou multirisque](key:cancellation-only-vs-full) |
 | Contrat standard | Garantie sports ou plongée spécialisée | Couvrir une activité exclue |
 
-Pour les voyageurs seniors, cette stratégie est particulièrement utile si votre contrat de base comporte des exclusions liées à l'âge ou des plafonds de frais médicaux insuffisants pour la destination choisie.
+Pour les voyageurs seniors, vérifiez l'éligibilité en fonction de l'âge et les maladies préexistantes. Un second contrat n'augmente pas automatiquement le plafond du premier et ne couvre pas nécessairement ses exclusions ; confirmez la coordination avant de souscrire.
 
 ## Quand le cumul est inutile
 
@@ -42,9 +42,9 @@ Si vous souscrivez un second contrat offrant des garanties identiques, des plafo
 
 ## Procédure en cas de sinistre avec deux contrats
 
-1. Informez chaque assureur de l'existence de l'autre contrat dès la déclaration de sinistre.
+1. Informez chaque assureur dès que vous détenez des garanties indemnitaires pour le même risque, puis rappelez cette information lors du sinistre.
 2. Transmettez les justificatifs originaux ou copies conformes à chaque organisme si la procédure l'exige.
-3. Anticipez une gestion coordonnée : généralement, un assureur prend le pilotage du dossier tandis que le second contribue au remboursement selon les règles de répartition entre assureurs.
+3. Pour le cumul relevant du droit français, adressez-vous à l'assureur de votre choix dans les limites de ses garanties ; la contribution entre assureurs relève de leur coordination.
 
 Pour plus d'informations sur la prise en charge des soins, vous pouvez consulter les ressources de [Service-Public.fr — Soins à l’étranger](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
 

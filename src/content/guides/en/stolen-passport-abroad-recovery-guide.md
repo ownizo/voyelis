@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: passport
-title: "What to do if your passport is stolen while travelling abroad"
-seoTitle: "Stolen Passport Abroad: What to Do and Insurance Cover"
-description: "Discover the essential steps to take if your passport is stolen abroad, from securing emergency travel documents to understanding how your travel insurance policy may cover the associated costs."
+title: "Stolen passport abroad: emergency documents and insurance"
+seoTitle: "Stolen passport abroad: what to do next"
+description: "Find out how to report a stolen passport, request emergency consular help and check whether your insurance covers extra travel or document fees."
 category: claims
 pubDate: 2026-11-29
 readingTime: 3
@@ -18,9 +18,9 @@ faqs:
   - q: Does travel insurance pay for a new passport?
     a: Some policies reimburse the cost of an emergency travel document and the reasonable extra travel and accommodation needed to obtain it. Others do not cover documents at all. Check the "personal documents" or "passport" section.
   - q: What if my country has no embassy where I am?
-    a: EU citizens can ask any other EU country's embassy or consulate for help and, where conditions are met, an EU emergency travel document.
+    a: EU citizens who are unrepresented in a country outside the EU may request help at another EU country's embassy or consulate, including an EU emergency travel document if eligible.
   - q: Do I need a police report?
-    a: Yes. Embassies and insurers usually require a police report of the theft or loss, ideally within 24 hours.
+    a: Report theft promptly and ask for written evidence. Police reporting requirements depend on the passport authority and insurance contract; check their deadlines rather than assuming a universal 24-hour rule.
 updatedDate: 2026-12-19
 ---
 
@@ -28,8 +28,8 @@ Discovering your passport has been stolen while travelling is a stressful experi
 
 ## Immediate actions to take
 
-1. Report the theft to local police: Visit the nearest police station as soon as you notice the theft. Obtain a written police report, as this is essential for both your embassy application and any future insurance claim. Ideally, do this within 24 hours of the incident.
-2. Contact your embassy or consulate: Reach out to your home country's diplomatic mission. They will guide you through the process of obtaining an emergency travel document or a replacement passport. You will likely need to provide your police report, a passport-sized photo, and any copies of your original passport you may have.
+1. Report the theft to local police: Visit the nearest police station as soon as you notice the theft. Request written proof of the report and keep it for the authorities and the insurer. Aim to report within 24 hours where possible, but check whether your passport authority or insurer requires another deadline.
+2. Contact your embassy or consulate: Reach out to your home country's diplomatic mission. They will guide you through the process of obtaining an emergency travel document or a replacement passport. Check the exact application requirements with the issuing authority. British travellers should follow the [GOV.UK passport cancellation instructions](https://www.gov.uk/report-a-lost-or-stolen-passport); when applying for a UK emergency travel document, cancellation is part of that application.
 3. Notify travel providers: If your passport theft forces you to change your travel plans, inform your airline and accommodation providers immediately to minimise cancellation or rebooking fees.
 4. Contact your insurer: Call your travel insurance assistance line. They can offer practical advice on logistics and confirm what documentation you need to submit for a claim. Always keep receipts for every expense incurred.
 
@@ -43,14 +43,14 @@ Travel insurance does not replace the value of the passport itself, but it may c
 | Travel to the embassy | Sometimes |
 | Extra nights while waiting | Sometimes, if the policy includes it |
 | The passport itself | Not a replaceable item of value |
-| Cash stolen with the passport | Low limits, police report required |
+| Cash stolen with the passport | Only if covered; check cash limits and evidence requirements |
 
 ## Consular assistance for EU citizens
 
-If you are an EU citizen and your home country does not have an embassy or consulate in your current location, you are entitled to seek consular assistance from any other EU member state's embassy. In specific circumstances, they may issue an [EU emergency travel document](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_en.htm) to help you reach your destination.
+If you are an EU citizen in a country outside the EU where your own country is not represented, you may seek consular assistance from another EU country's embassy or consulate. In specific circumstances, they may issue an [EU emergency travel document](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_en.htm) to enable a single journey home or to another qualifying destination, subject to the issuing authority's decision.
 
 ## Practical tips for travellers
 
 To simplify the recovery process, keep a digital scan of your passport in a secure cloud storage account and carry a physical photocopy in a separate bag from your actual passport. Always utilise hotel safes for your documents when not in use. If you are planning a trip on your own, our guide on [solo travel insurance](key:solo) provides tailored advice for your needs.
 
-For further official guidance on securing travel documentation, consult the [GOV.UK emergency travel document](https://www.gov.uk/emergency-travel-document) information.
+British passport holders can consult the [GOV.UK emergency travel document](https://www.gov.uk/emergency-travel-document) service for eligibility, fees and application requirements. Other nationals should consult their own passport authority.

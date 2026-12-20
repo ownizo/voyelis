@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: luggage
-title: "Lost, Stolen or Delayed Luggage: A Guide to Insurance Claims"
-seoTitle: "Lost or Stolen Luggage: Travel Insurance Claims Guide"
-description: "Learn how to manage lost, delayed or stolen luggage. Understand airline liability, insurance coverage, essential documentation, and how to successfully file your claim."
+title: "Lost, delayed or stolen luggage: airline claims and insurance"
+seoTitle: "Lost luggage and travel insurance: how to claim"
+description: "Report missing luggage, check airline liability and claim deadlines, and find out which costs a travel insurance policy may reimburse."
 category: claims
 pubDate: 2026-11-29
 readingTime: 3
@@ -14,19 +14,19 @@ sources:
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm
 faqs:
   - q: What should I do at the airport if my bag does not arrive?
-    a: Report it at the airline's baggage desk before leaving the arrivals hall and get a Property Irregularity Report (PIR) with a reference number. Keep your boarding pass and baggage tag.
+    a: Report it promptly, ideally at the airline baggage desk before leaving arrivals, and request a Property Irregularity Report (PIR). Keep your baggage tag and boarding pass, then submit a separate written claim.
   - q: What are the deadlines to claim from the airline?
     a: Under the Montreal Convention, you must complain in writing within 7 days for damaged baggage and within 21 days of receiving delayed baggage. Insurers also have their own reporting deadlines.
   - q: Is a stolen phone covered?
-    a: Often under personal belongings, with a single-item limit and an excess, and only if it was not left unattended. A police report within a short deadline is usually required.
+    a: It depends on the contract. Check whether phones are insured, single-item limits, any excess, theft exclusions and the deadline for police and insurer notifications.
 updatedDate: 2026-12-19
 ---
 
-If your luggage goes missing, is delayed or arrives damaged, your first point of contact must always be the airline. While airlines have a legal responsibility for your bags under the Montreal Convention, travel insurance acts as a vital secondary layer, covering essential purchases during delays, theft outside of airport custody, and providing higher compensation limits. Understanding the distinction between these two protections is essential for a successful claim.
+If checked baggage fails to arrive or arrives damaged, report the incident to your airline. If belongings are stolen elsewhere, report the theft to local police and your insurer. A policy with baggage cover may contribute towards necessary purchases, lost belongings or theft, subject to the contract and any compensation from the carrier.
 
 ## The Airline's Responsibility
 
-For international travel, the Montreal Convention dictates that airlines are liable for checked baggage issues. Your immediate priority upon discovering a problem is to visit the airline's baggage desk before exiting the arrivals hall. You must obtain a Property Irregularity Report (PIR), which serves as the official record of the incident. Without this reference number, your subsequent insurance claim will likely be rejected.
+Where the Montreal Convention applies, airline liability for baggage is generally capped at 1,519 Special Drawing Rights per passenger, not per suitcase, unless a higher declaration of interest was accepted. This limit, effective 28 December 2024, is not an automatic payout: keep evidence of your actual loss. See the [ICAO liability limits](https://www.icao.int/news/international-air-travel-liability-limits-set-increase-enhancing-customer-compensation-0). Visit the airline's baggage desk promptly, ideally before leaving arrivals, and request a Property Irregularity Report (PIR). If this is not possible, report the problem through the airline's official channel as soon as possible. The PIR is useful evidence but does not replace a written claim.
 
 Strict deadlines apply to your correspondence with the airline:
 - Damaged baggage: You must submit a written complaint within 7 days of receiving your bag.
@@ -34,7 +34,7 @@ Strict deadlines apply to your correspondence with the airline:
 
 ## How Travel Insurance Complements Airline Cover
 
-Travel insurance is designed to cover the gaps left by airline liability. While airlines may offer limited compensation, your insurance policy can provide more comprehensive support.
+Compare the baggage benefit, excess, single-item limits and exclusions. Travel insurance may supplement airline compensation, but it does not necessarily cover every shortfall or pay twice for the same loss.
 
 | Situation | Typical Insurance Coverage |
 | --- | --- |
@@ -45,10 +45,10 @@ Travel insurance is designed to cover the gaps left by airline liability. While 
 
 ## Common Reasons for Claim Rejection
 
-Insurers apply strict criteria to baggage claims. Avoid these common pitfalls to ensure your claim is processed smoothly:
+Insurers apply strict criteria to baggage claims. Check the following conditions before relying on your policy:
 - Unattended items: Insurance rarely covers items left unattended in public spaces, such as on a beach, in an unlocked vehicle or in a hostel dormitory.
 - Missing documentation: Failure to provide a police report for theft or a PIR for airline issues is a frequent cause for refusal.
-- Prohibited items: Most policies explicitly exclude valuables packed in checked luggage; these should always be carried in your hand luggage.
+- Prohibited items: Some contracts exclude or limit valuables in checked baggage. Carry them in cabin baggage where permitted by applicable security and airline rules.
 - Depreciation: Remember that payouts are often calculated based on the current value of the item, accounting for wear and tear, rather than the original purchase price.
 
 ## Essential Documentation Checklist
@@ -65,4 +65,4 @@ If your travel documents were stolen alongside your luggage, please refer to our
 
 ## Practical Advice for Travellers
 
-If you are travelling with expensive equipment, such as professional cameras or high-end electronics, verify your policy's single-item limit before you depart. If the value of your gear exceeds these limits, you may need to purchase additional specific coverage. For older travellers or those with mobility concerns, ensure you have digital copies of all receipts and reports stored in a secure cloud account, making it easier to manage claims if physical documents are misplaced during the stress of travel.
+If you are travelling with expensive equipment, such as professional cameras or high-end electronics, verify your policy's single-item limit before you depart. If your equipment is worth more than those limits, check whether separate specialist cover is available before relying on it. For older travellers or those with mobility concerns, ensure you have digital copies of all receipts and reports stored in a secure cloud account, making it easier to manage claims if physical documents are misplaced during the stress of travel.

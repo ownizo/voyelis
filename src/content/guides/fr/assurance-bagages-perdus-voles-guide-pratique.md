@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: luggage
-title: "Bagages perdus, volés ou retardés : guide pratique de l'assurance voyage"
-seoTitle: "Assurance bagage : perte, vol et retard en voyage"
-description: "La compagnie aérienne est votre premier recours. L'assurance voyage complète cette protection. Découvrez les délais, justificatifs et exclusions pour vos bagages."
+title: "Bagages perdus, volés ou retardés : recours et assurance voyage"
+seoTitle: "Bagages perdus ou volés : recours et assurance"
+description: "Que faire si votre valise n'arrive pas ? Consultez les délais de réclamation, la responsabilité du transporteur et les conditions de l'assurance bagages."
 updatedDate: 2026-12-19
 category: claims
 pubDate: 2026-11-29
@@ -15,18 +15,18 @@ sources:
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_fr.htm
 faqs:
   - q: Que faire à l’aéroport si ma valise n’arrive pas ?
-    a: Signalez-le au comptoir bagages de la compagnie avant de quitter la zone d’arrivée et obtenez un constat d’irrégularité bagage (PIR) avec un numéro de dossier. Gardez carte d’embarquement et étiquette bagage.
+    a: Signalez la perte rapidement, idéalement au comptoir bagages avant de quitter la zone d’arrivée. Demandez un constat d’irrégularité (PIR), gardez vos justificatifs et adressez ensuite une réclamation écrite.
   - q: Quels délais pour réclamer à la compagnie ?
     a: Selon la convention de Montréal, réclamez par écrit sous 7 jours pour un bagage endommagé et sous 21 jours après la restitution d’un bagage retardé. Les assureurs ont aussi leurs propres délais.
   - q: Un téléphone volé est-il couvert ?
-    a: Souvent au titre des bagages et effets personnels, avec un plafond par objet et une franchise, à condition qu’il n’ait pas été laissé sans surveillance. Un dépôt de plainte rapide est généralement exigé.
+    a: Cela dépend du contrat. Vérifiez les exclusions visant les téléphones, le plafond par objet, la franchise, les circonstances du vol et les délais de déclaration.
 ---
 
-En cas de perte, de retard ou de détérioration de vos bagages lors d'un vol, la responsabilité de la compagnie aérienne constitue votre premier recours. L'assurance voyage intervient ensuite en complément pour couvrir les achats de première nécessité, le vol de vos effets personnels durant votre séjour ou pour pallier les plafonds limités imposés par les transporteurs. Une gestion rigoureuse de vos justificatifs est indispensable pour obtenir une indemnisation.
+Si votre bagage enregistré est perdu, retardé ou endommagé, signalez-le à la compagnie aérienne. En cas de vol ailleurs pendant le séjour, contactez les autorités locales et votre assureur. Selon le contrat, une garantie bagages peut compléter l'indemnisation du transporteur ou financer certains achats indispensables, sans constituer un remboursement automatique.
 
 ## La responsabilité de la compagnie aérienne
 
-Pour les vols internationaux, la convention de Montréal encadre la responsabilité des transporteurs. Si vos bagages enregistrés sont perdus, retardés ou endommagés, vous devez impérativement signaler l'incident au comptoir de la compagnie avant de quitter la zone d'arrivée. Vous recevrez alors un constat d'irrégularité bagage (PIR), document indispensable pour toute démarche ultérieure.
+Lorsque la convention de Montréal s'applique, le plafond général de responsabilité est de 1 519 droits de tirage spéciaux par passager, et non par valise, sauf déclaration spéciale de valeur acceptée. Depuis le 28 décembre 2024, ce plafond ne constitue pas un forfait : il faut justifier le préjudice. Consultez la [révision des plafonds publiée par l'OACI](https://www.icao.int/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_fr.pdf). Signalez l'incident dès que possible au comptoir bagages, idéalement avant de quitter la zone d'arrivée. Demandez un constat d'irrégularité bagage (PIR) ; si le guichet est fermé, utilisez le canal officiel du transporteur. Ce constat est une preuve utile mais ne remplace pas la réclamation écrite.
 
 Respectez scrupuleusement les délais légaux pour vos réclamations écrites :
 - En cas de dommage : vous disposez de 7 jours après la réception du bagage.
@@ -36,7 +36,7 @@ Pour plus de détails sur vos droits, consultez le portail officiel [Your Europe
 
 ## Complémentarité avec l'assurance voyage
 
-L'assurance voyage souscrite via un intermédiaire comme HelloSafe ne remplace pas la responsabilité de la compagnie, mais elle offre des garanties additionnelles essentielles.
+Les contrats comparés via Voyelis et distribués par HelloSafe peuvent comprendre une garantie bagages. Elle ne remplace pas la responsabilité du transporteur ; vérifiez son plafond, sa franchise, les exclusions et la coordination avec l'indemnisation de la compagnie.
 
 | Situation | Prise en charge habituelle |
 | --- | --- |
@@ -47,7 +47,7 @@ L'assurance voyage souscrite via un intermédiaire comme HelloSafe ne remplace p
 
 ## Les points de vigilance et exclusions
 
-Les assureurs appliquent des clauses d'exclusion strictes. Il est crucial de noter que les objets laissés sans surveillance, que ce soit sur une plage, dans une voiture non verrouillée ou dans un dortoir, ne sont généralement pas couverts. De même, l'absence de dépôt de plainte auprès des autorités locales en cas de vol entraîne systématiquement un refus d'indemnisation. Enfin, les objets de valeur ne doivent jamais être placés en soute, et l'indemnité versée prend souvent en compte la vétusté de vos biens.
+Les assureurs appliquent des clauses d'exclusion strictes. Il est crucial de noter que les objets laissés sans surveillance, que ce soit sur une plage, dans une voiture non verrouillée ou dans un dortoir, ne sont généralement pas couverts. En cas de vol, respectez les obligations de déclaration et les justificatifs prévus par le contrat, notamment le dépôt de plainte lorsque celui-ci est exigé. Certains contrats limitent ou excluent les objets de valeur placés en soute ; transportez-les en cabine si les règles de sûreté le permettent. L'indemnité peut aussi tenir compte de la vétusté.
 
 ## Justificatifs indispensables
 

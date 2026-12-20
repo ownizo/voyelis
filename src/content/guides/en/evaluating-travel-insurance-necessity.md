@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: worth-it
-title: "Is Travel Insurance Worth the Cost? A Practical Guide"
-seoTitle: "Is Travel Insurance Worth It? A Practical Guide"
-description: "Discover when travel insurance is a financial necessity and when you might skip certain add-ons. Learn how to evaluate your specific trip risks and coverage needs."
+title: "Is travel insurance worth it? Weighing costs and existing protection"
+seoTitle: "Is travel insurance worth it for your trip?"
+description: "Assess the financial risk of medical emergencies and cancellations, check existing card and health cover, and decide which travel insurance benefits matter."
 category: essentials
 pubDate: 2026-11-29
 readingTime: 3
@@ -26,7 +26,7 @@ Deciding whether travel insurance is worth the investment comes down to a simple
 
 ## The Essential Medical Core
 
-Your domestic health insurance rarely provides adequate cover when you are abroad. Even if you hold a European Health Insurance Card (EHIC) or a Global Health Insurance Card (GHIC), remember that these only grant access to state-provided healthcare within Europe. They do not cover private medical treatment, emergency repatriation to your home country, or the costs associated with trip disruptions. See [EHIC vs travel insurance](key:ehic) for a detailed breakdown. A single hospitalisation in countries outside of Europe can easily exceed the cost of years of insurance premiums, making this the primary reason to purchase a policy.
+Your domestic health insurance rarely provides adequate cover when you are abroad. An EHIC or UK GHIC can provide access to medically necessary public healthcare in eligible destinations under local conditions. UK GHIC also applies in some non-European destinations; see [NHSBSA's country list](https://www.nhsbsa.nhs.uk/get-healthcare-cover-travelling-abroad/where-you-can-use-your-card). They do not cover private medical treatment, emergency repatriation to your home country, or the costs associated with trip disruptions. See [EHIC vs travel insurance](key:ehic) for a detailed breakdown. A single hospitalisation in countries outside of Europe can easily exceed the cost of years of insurance premiums, making this the primary reason to purchase a policy.
 
 ## Evaluating Optional Coverage
 
@@ -37,7 +37,7 @@ Beyond medical emergencies, you should assess whether the following add-ons are 
 | [Cancellation](key:cancellation) | You have non-refundable costs |
 | Baggage | Your belongings are valuable and not insured elsewhere |
 | Delay and [missed connection](key:missed-flight) | Your itinerary is tight or has several flights |
-| Personal liability | You drive, ski, cycle or rent equipment |
+| Personal liability | You may cause accidental injury or damage; check skiing, rented property and vehicle exclusions separately |
 
 ## When You Might Skip Coverage
 
@@ -45,7 +45,7 @@ There are specific scenarios where purchasing additional travel insurance might 
 
 ## Is Coverage Mandatory?
 
-While travel insurance is generally a choice, it is sometimes a legal requirement. Certain countries require proof of insurance for visa applications, such as for Schengen visas, or for participation in specific international programmes. Always verify if your destination has entry requirements by checking [is travel insurance mandatory?](key:mandatory) before you book.
+While travel insurance is generally a choice, it is sometimes a legal requirement. Some destinations or visa categories require proof of insurance, including many Schengen short-stay visa applicants. Check the rules that apply to your nationality, residence and visa type. Always verify if your destination has entry requirements by checking [is travel insurance mandatory?](key:mandatory) before you book.
 
 ## Final Decision Path
 

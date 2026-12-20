@@ -1,8 +1,8 @@
 ---
 lang: fr
 translationKey: card-compare
-title: "Assurance voyage : carte bancaire ou contrat dédié ?"
-description: "Ne vous fiez pas uniquement aux plafonds de votre carte bancaire. Découvrez comment comparer efficacement les garanties pour protéger vos voyages en famille."
+title: "Carte bancaire ou assurance voyage dédiée : comparer les garanties"
+description: "Comparez les notices d'assistance et d'assurance de votre carte avec un contrat dédié : plafonds médicaux, durée, bénéficiaires, paiement et exclusions."
 category: buying
 pubDate: 2026-12-17
 readingTime: 2
@@ -16,19 +16,19 @@ sources:
 faqs:
   - q: "Le nom de la carte suffit-il pour connaître ma couverture ?"
     a: "Non. La notice du fournisseur et la situation réelle du voyage font foi."
-seoTitle: "Assurance voyage : choisir entre carte bancaire ou contrat"
+seoTitle: "Comparer assurance voyage et carte bancaire"
 updatedDate: 2026-12-19
 ---
 
-Avant de partir, il est crucial de ne pas se limiter aux plafonds annoncés par votre banque. La validité de votre couverture dépend de conditions strictes : la condition de paiement, le type de carte et la durée de votre séjour. Pour les voyageurs seniors ou les familles, ces détails sont déterminants pour éviter les mauvaises surprises en cas d'imprévu.
+Avant de partir, il est crucial de ne pas se limiter aux plafonds annoncés par votre banque. La validité de chaque garantie dépend du contrat de l'émetteur, du type de carte et de la durée du séjour. Les exigences de paiement peuvent différer entre assurance et assistance. Pour les voyageurs seniors ou les familles, ces détails sont déterminants pour éviter les mauvaises surprises en cas d'imprévu.
 
 ## Méthode pour comparer vos garanties
 
-Pour une analyse rigoureuse, créez un tableau comparatif intégrant les éléments suivants pour chaque carte : le plafond des frais médicaux, le montant de la franchise, les bénéficiaires couverts, ainsi que les garanties d'interruption, d'évacuation et les plafonds d'annulation. Il est impératif de recopier les chiffres exacts figurant dans la notice d'information spécifique à votre banque, car les conditions peuvent varier d'un établissement à l'autre.
+Pour une analyse rigoureuse, créez un tableau comparatif intégrant les éléments suivants pour chaque carte : le plafond des frais médicaux, le montant de la franchise, les bénéficiaires couverts, ainsi que les garanties d'interruption, d'évacuation et les plafonds d'annulation, ainsi que l'âge admissible et les définitions de maladies préexistantes. Il est impératif de recopier les chiffres exacts figurant dans la notice d'information spécifique à votre banque, car les conditions peuvent varier d'un établissement à l'autre.
 
 ## Analyse des réseaux de paiement
 
-Les avantages liés aux réseaux de cartes ne constituent pas un contrat d'assurance universel. Vous devez consulter les notices détaillées pour comparer les offres des gammes [Visa Premier](key:card-visa-premier), [Gold Mastercard](key:card-gold-mastercard), [Visa Infinite](key:card-visa-infinite) et [Amex Platinum](key:card-american-express-platinum). Chaque carte possède ses propres spécificités en termes d'assistance et d'assurance.
+Les avantages liés aux réseaux de cartes ne constituent pas un contrat d'assurance universel. Vous devez consulter les notices détaillées pour comparer les offres des gammes [Visa Premier](key:card-visa-premier), [Gold Mastercard](key:card-gold-mastercard), [Visa Infinite](key:card-visa-infinite) et [Amex Platinum](key:card-american-express-platinum). Chaque émetteur fixe les garanties contractuelles. Visa France précise que son [assistance médicale](https://www.visa.fr/services-en-ligne/faq/assistance-medicale.html) peut être accessible sans paiement du voyage ; les assurances liées au voyage peuvent, elles, exiger ce paiement.
 
 ## Les documents indispensables à conserver
 
@@ -39,6 +39,6 @@ Prenez le temps de relire les points suivants avant votre départ :
 - Les exclusions de garantie spécifiques.
 - Le montant de la franchise appliquée.
 - La durée maximale de voyage autorisée.
-- Les conditions de paiement (souvent le règlement du voyage avec la carte est obligatoire).
+- Les conditions de paiement propres à chaque garantie, indépendamment de la validité de la carte.
 
-Si les garanties de votre carte bancaire s'avèrent insuffisantes, comparez les offres d'assurance voyage dédiées en vous appuyant sur les documents contractuels. En cas de sinistre, n'oubliez pas de signaler l'existence d'un autre contrat à votre assureur, conformément aux obligations de déclaration. Pour plus d'informations sur les services, vous pouvez consulter les ressources de [Visa France](https://www.visa.fr/services-en-ligne/faq/en-voyage.html) ou les détails spécifiques de la [carte Visa Premier](https://www.visa.fr/services-en-ligne/faq/carte-visa-premier.html).
+Si les garanties de votre carte bancaire s'avèrent insuffisantes, comparez les offres d'assurance voyage dédiées en vous appuyant sur les documents contractuels. Pour des garanties indemnitaires couvrant le même risque et intérêt, informez vos assureurs conformément au [régime français du cumul](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/) lorsqu'il s'applique ; renseignez-vous sur la coordination avant de souscrire. Pour plus d'informations sur les services, vous pouvez consulter les ressources de [Visa France](https://www.visa.fr/services-en-ligne/faq/en-voyage.html) ou les détails spécifiques de la [carte Visa Premier](https://www.visa.fr/services-en-ligne/faq/carte-visa-premier.html).

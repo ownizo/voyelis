@@ -1,8 +1,8 @@
 ---
 lang: fr
 translationKey: united-kingdom
-title: "Assurance voyage pour le Royaume-Uni : guide pratique"
-description: "Préparez votre séjour au Royaume-Uni : soins, assistance, rapatriement et garanties essentielles pour voyager sereinement. Comparez avec Voyelis."
+title: "Assurance voyage Royaume-Uni : CEAM, ETA et garanties médicales"
+description: "Préparez un séjour au Royaume-Uni depuis la France. Vérifiez la CEAM, l'ETA, le rapatriement, les activités et l'annulation selon votre profil."
 category: destinations
 pubDate: 2026-12-17
 readingTime: 3
@@ -21,8 +21,8 @@ faqs:
   - q: "Le rapatriement est-il systématique ?"
     a: "Non. Il dépend des conditions médicales et contractuelles ; l’assistance organise le transfert lorsqu’il est justifié et couvert."
   - q: "Comment vérifier les formalités avant le départ ?"
-    a: "Consultez France Diplomatie et le consulat compétent pour votre nationalité et vos dates."
-seoTitle: "Assurance voyage Royaume-Uni : guide et conseils"
+    a: "Consultez France Diplomatie et GOV.UK pour les formalités applicables à votre nationalité, dont les règles de passeport et d’ETA."
+seoTitle: "Assurance voyage Royaume-Uni : CEAM et ETA"
 updatedDate: 2026-12-19
 ---
 
@@ -30,7 +30,7 @@ Vous préparez un voyage au départ de la France vers le Royaume-Uni, incluant p
 
 ## Santé et formalités administratives
 
-Si vous êtes éligible à la Carte européenne d’assurance maladie (CEAM), celle-ci vous permet d'accéder aux soins nécessaires dans le système public britannique (NHS). Toutefois, elle ne couvre jamais les frais de rapatriement sanitaire privé. Avant votre départ, vérifiez également les exigences liées à l'ETA (Electronic Travel Authorisation) selon votre nationalité. Consultez régulièrement le site de [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour les recommandations sanitaires et les formalités de passeport. Pour les voyageurs de plus de 65 ans ou ceux suivant un traitement médical, il est crucial de vérifier si les complications liées à une affection préexistante sont couvertes, ainsi que les plafonds associés. Rappelez-vous qu'une assurance voyage d'urgence ne remplace en aucun cas un suivi médical programmé.
+Si vous êtes éligible à la Carte européenne d’assurance maladie (CEAM), celle-ci vous permet d'accéder aux soins nécessaires dans le système public britannique (NHS). Toutefois, elle ne couvre jamais les frais de rapatriement sanitaire privé. Avant votre départ, vérifiez si vous devez obtenir une ETA (Electronic Travel Authorisation). Les touristes français dispensés de visa en ont généralement besoin, sauf exception ou autre autorisation valable. La [demande officielle](https://www.gov.uk/eta/apply) coûte 20 £ au 20 décembre 2026 ; consultez les [exceptions](https://www.gov.uk/eta/when-not-need-eta). Consultez régulièrement le site de [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour les recommandations sanitaires et les formalités de passeport. Pour les voyageurs de plus de 65 ans ou ceux suivant un traitement médical, il est crucial de vérifier si les complications liées à une affection préexistante sont couvertes, ainsi que les plafonds associés. Rappelez-vous qu'une assurance voyage d'urgence ne remplace en aucun cas un suivi médical programmé.
 
 ## Trois points de vigilance pour votre itinéraire
 
@@ -42,9 +42,9 @@ Avant de valider votre circuit, notez les dates précises de chaque étape. Votr
 
 ## Sélectionner une protection adaptée
 
-Lors de votre comparaison, examinez attentivement le plafond des frais médicaux, le montant de la franchise, les modalités de prise en charge hospitalière et les conditions de [rapatriement](key:evacuation-repatriation). La plupart des assureurs exigent un appel préalable à leur plateforme d'assistance avant toute intervention non urgente ; gardez toujours vos numéros de contrat à portée de main. Concernant la [garantie annulation](key:cancellation), vérifiez le délai de souscription, les motifs acceptés et le montant du capital remboursable. Un simple changement d'avis ou un événement déjà connu au moment de l'achat n'est généralement pas couvert.
+Lors de votre comparaison, examinez attentivement le plafond des frais médicaux, le montant de la franchise, les modalités de prise en charge hospitalière et les conditions de [rapatriement](key:evacuation-repatriation). Vérifiez les conditions d'accord préalable pour les soins non urgents ; en cas d'urgence, demandez des soins immédiatement puis contactez l'assistance dès que possible. Concernant la [garantie annulation](key:cancellation), vérifiez le délai de souscription, les motifs acceptés et le montant du capital remboursable. Un simple changement d'avis ou un événement déjà connu au moment de l'achat n'est généralement pas couvert.
 
-Pour organiser vos déplacements sur place, vous pouvez [rechercher des visites et transferts](page:experiences?q=Royaume-Uni%20et%20Londres) via Viator. Si vous avez un âge avancé, assurez-vous de consulter les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties spécifiques.
+Pour organiser vos déplacements sur place, vous pouvez [rechercher des visites et transferts](page:experiences?q=Royaume-Uni%20et%20Londres) via Viator. Si vous êtes senior, consultez les [offres adaptées aux seniors](product:senior) et vérifiez les limites d'âge ainsi que la prise en charge médicale et les exclusions.
 
 ## Comparer les offres avec Voyelis
 

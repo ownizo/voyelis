@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: natural-disasters
-title: "Travel Insurance and Natural Disasters: Coverage Explained"
-seoTitle: "Does Travel Insurance Cover Natural Disasters? Guide"
-description: "Learn how travel insurance handles natural disasters. Understand coverage for medical emergencies, trip cancellations, and the critical 'known event' rule."
+title: "Natural disasters and travel insurance: what your policy may cover"
+seoTitle: "Natural disasters: travel insurance coverage"
+description: "Compare medical, cancellation and disruption benefits for hurricanes, earthquakes and other natural events. Check known-event exclusions and airline rights."
 category: claims
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -19,35 +19,35 @@ faqs:
   - q: Are extra hotel nights covered if an eruption closes the airport?
     a: Some policies pay additional accommodation and travel costs when a natural event prevents your return; others exclude them. Airline obligations to provide care may also apply.
   - q: What if my hotel is damaged?
-    a: Your tour operator or accommodation provider must find an alternative or refund you under package travel rules. Travel insurance may cover extra costs not refunded elsewhere.
+    a: For a qualifying package, the organiser generally must remedy unavailable services or provide appropriate remedies under applicable package travel rules. Independent hotel bookings are governed by their own terms and law. Check whether insurance covers remaining losses.
   - q: "Does travel insurance cover earthquakes?"
-    a: "Injuries from an earthquake are covered as medical expenses. Cancelling before departure or paying for extra nights depends on whether the policy lists the event, and an event already announced when you bought the policy is not covered."
+    a: "Emergency treatment may be covered if there is no relevant exclusion. Cancellation and additional nights depend on the policy and whether the event was already known."
   - q: "Does travel insurance cover volcanic eruptions and wildfires?"
-    a: "Injuries and illness are treated like any other medical emergency. Cancellation, delays and extra nights depend on the policy wording, and are generally not covered once the event was known or forecast when you bought the policy."
+    a: "Medical expenses depend on the medical benefit and exclusions. Cancellation, delays and additional nights are separate benefits and may be excluded if the event was already known."
 ---
 
-When travelling, natural disasters such as hurricanes, earthquakes, and volcanic eruptions present significant risks to your itinerary. Whether you are protected depends entirely on the nature of your claim and the specific wording of your policy. If you sustain injuries during a natural event, medical expenses and emergency repatriation are generally treated as standard medical claims. However, coverage for trip cancellation, travel delays, or the cost of extra accommodation varies significantly between providers.
+When travelling, natural disasters such as hurricanes, earthquakes, and volcanic eruptions present significant risks to your itinerary. Whether you are protected depends entirely on the nature of your claim and the specific wording of your policy. Emergency medical treatment after a natural disaster may fall within the medical benefit if the event, destination and activity are covered. Evacuation or repatriation is a separate benefit, usually subject to medical necessity and assistance approval. However, coverage for trip cancellation, travel delays, or the cost of extra accommodation varies significantly between providers.
 
 ## Understanding Your Coverage
 
 | Situation | Typical Insurance Position |
 | --- | --- |
-| Injury during an earthquake, storm or flood | Covered as medical expenses |
-| Repatriation for medical reasons | Covered |
+| Injury during an earthquake, storm or flood | May be covered; check disaster exclusions |
+| Repatriation for medical reasons | Subject to medical necessity and the contract |
 | Extra nights when transport is suspended | Depends on the policy |
 | Cancellation before departure | Only if the policy lists the event |
 | Coming home early | Depends on the curtailment clause |
 
 ## The 'Known Event' Rule
 
-Insurance is designed to protect against unforeseen circumstances. Once a hurricane is named, a volcano begins erupting, or official government advice against travel is issued for your destination, the event is no longer considered 'unforeseen'. Consequently, purchasing a policy after these announcements means you will not be covered for any related consequences. This is why timing is critical; you should always refer to guidance on [when to buy](key:when-to-buy) and review the specific terms of [cancellation](key:cancellation) coverage before finalising your purchase.
+Insurance is designed to protect against unforeseen circumstances. Insurers commonly exclude losses linked to circumstances already known or reasonably foreseeable when cover starts. Some use a named storm or an official warning to define the cut-off; check the policy rather than assuming a universal date. This is why timing is critical; you should always refer to guidance on [when to buy](key:when-to-buy) and review the specific terms of [cancellation](key:cancellation) coverage before finalising your purchase.
 
 ## Obligations of Travel Providers
 
 It is important to recognise that insurers are not your only source of support. Airlines and tour operators have specific legal obligations:
 
-- Airlines: If you are travelling within or from the EU, airlines must provide care and re-routing options, even when the disruption is caused by 'extraordinary circumstances'. Refer to [flight delay and cancellation](key:flight-delay-cancellation) rules for further details.
-- Package Organisers: Under package travel regulations, you may be entitled to cancel your trip without penalty if unavoidable and extraordinary circumstances at your destination significantly impact your holiday.
+- Airlines: For flights within the EU, flights leaving the EU and flights arriving from outside the EU operated by an EU carrier (including equivalent EEA/Swiss rules), cancellation normally gives a choice of refund or rerouting and applicable care, even in extraordinary circumstances. Compensation is separate. Refer to [flight delay and cancellation](key:flight-delay-cancellation) rules for further details.
+- Package organisers: Under applicable [EU package travel rights](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm), you may cancel without fees before departure if unavoidable extraordinary circumstances at or near the destination substantially affect the package or transport to it; this does not automatically apply to separately booked hotels.
 
 ## Regional Risks and Preparation
 

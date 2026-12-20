@@ -1,12 +1,12 @@
 ---
 lang: fr
 translationKey: covid
-title: "Assurance voyage et Covid-19 : ce qu'il faut savoir avant de partir"
-seoTitle: "Assurance voyage et Covid-19 : garanties et exclusions"
-description: "Le Covid-19 est désormais traité comme une maladie classique par la plupart des assureurs. Découvrez ce qui est couvert pour vos soins, votre annulation et vos imprévus."
+title: "Covid-19 en voyage : soins, annulation et exclusions d'assurance"
+seoTitle: "Assurance voyage Covid-19 : soins et annulation"
+description: "Vérifiez les garanties maladie, rapatriement et annulation liées au Covid-19, ainsi que les exclusions épidémie et les restrictions de voyage."
 category: buying
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 73
 related: [cancellation, pre-existing, fear-of-travelling]
 sources:
@@ -14,7 +14,7 @@ sources:
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Les soins liés au Covid-19 à l’étranger sont-ils couverts ?
-    a: "Dans beaucoup de contrats, oui, comme une maladie, dans la limite du plafond. Certains excluent encore les épidémies ou pandémies : vérifiez les exclusions."
+    a: "Cela dépend de la garantie maladie, des plafonds et des exclusions relatives aux épidémies ou pandémies."
   - q: Puis-je annuler si je suis testé positif avant le départ ?
     a: Souvent, si le contrat couvre l’annulation pour maladie et qu’un médecin atteste que vous ne pouvez pas voyager. Un test positif seul peut ne pas suffire.
   - q: Les mesures gouvernementales sont-elles couvertes ?
@@ -22,26 +22,26 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-Aujourd'hui, la majorité des contrats d'assurance voyage intègrent le Covid-19 dans leurs garanties de base, le traitant comme n'importe quelle autre pathologie. HelloSafe, en tant qu'intermédiaire, vous permet de comparer ces offres, mais il reste essentiel de vérifier les conditions spécifiques de chaque assureur avant votre départ.
+Certains contrats d'assurance voyage prennent en charge le Covid-19 au titre de leur garantie maladie, d'autres appliquent des exclusions spécifiques. Voyelis permet de comparer les offres distribuées par HelloSafe, intermédiaire d'assurance. Vérifiez la notice de chaque produit avant de vous engager.
 
 ## Prise en charge des soins et rapatriement
 
-La plupart des polices couvrent les frais médicaux engagés à l'étranger en cas d'infection par le Covid-19, dans la limite des plafonds de garantie définis dans votre contrat. Le rapatriement médical est également inclus si votre état de santé nécessite un retour anticipé ou un transfert vers une structure adaptée. Pour plus d'informations sur vos droits, vous pouvez consulter les ressources sur les [soins à l'étranger](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
+Une infection par le Covid-19 peut être couverte par la garantie médicale en l'absence d'exclusion applicable, selon son plafond, sa franchise et les conditions du contrat. Un transfert ou rapatriement médical peut être organisé si cette garantie est souscrite et que le service d'assistance le juge nécessaire. Pour plus d'informations sur vos droits, vous pouvez consulter les ressources sur les [soins à l'étranger](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
 
 ## Annulation et frais imprévus
 
-L'annulation de votre voyage en raison du Covid-19 est généralement couverte si vous êtes testé positif et qu'un médecin certifie votre incapacité à voyager. Attention : un simple test positif ne suffit pas toujours ; un certificat médical est souvent requis pour valider le dossier.
+L'annulation pour Covid-19 peut être couverte si vous avez souscrit la garantie annulation, si la maladie répond aux causes prévues et si les justificatifs médicaux exigés sont fournis. Attention : un simple test positif ne suffit pas toujours ; un certificat médical est souvent requis pour valider le dossier.
 
 | Situation | Couverture habituelle |
 | --- | --- |
-| Soins médicaux à l'étranger | Couverts comme une maladie classique |
-| Rapatriement sanitaire | Couvert |
-| Annulation pour maladie | Couverte si justifiée médicalement |
+| Soins médicaux à l'étranger | Selon garantie maladie et exclusions |
+| Rapatriement sanitaire | Selon garantie et décision médicale |
+| Annulation pour maladie | Si garantie souscrite, motif prévu et justificatifs acceptés |
 | Frais d'hébergement prolongé | Parfois via l'extension de séjour |
 
 ## Ce qui reste généralement exclu
 
-Il est crucial de noter que les décisions des autorités gouvernementales ne sont pas couvertes par les assurances voyage. Cela inclut :
+Les mesures générales des autorités sont souvent exclues de l'annulation standard. Vérifiez notamment :
 - Les fermetures de frontières ou les nouvelles restrictions d'entrée dans le pays de destination.
 - Les mesures de confinement généralisé ou les couvre-feux imposés localement.
 - Les voyages entrepris malgré un avis officiel de non-déplacement émis par les autorités.
@@ -49,4 +49,4 @@ Il est crucial de noter que les décisions des autorités gouvernementales ne so
 
 ## Conseils pour bien choisir votre contrat
 
-Avant de souscrire, examinez attentivement les clauses d'exclusion de votre contrat. Certains assureurs maintiennent des exclusions spécifiques concernant les épidémies ou les pandémies. Si le contrat mentionne explicitement ces termes, lisez avec attention la portée de la clause. Pour les voyageurs seniors, vérifiez que les plafonds de garantie sont adaptés à vos besoins médicaux, car les coûts de santé peuvent varier considérablement selon la destination. Assurez-vous que le contrat couvre bien la maladie d'un proche comme motif d'annulation, ce qui est particulièrement pertinent pour les voyageurs ayant des responsabilités familiales. Enfin, gardez à l'esprit que le nombre de jours de couverture, comme par exemple 19 jours, peut influencer le choix de votre formule selon la durée réelle de votre séjour.
+Avant de souscrire, examinez attentivement les clauses d'exclusion de votre contrat. Certains assureurs maintiennent des exclusions spécifiques concernant les épidémies ou les pandémies. Si le contrat mentionne explicitement ces termes, lisez avec attention la portée de la clause. Pour les voyageurs seniors, vérifiez que les plafonds de garantie sont adaptés à vos besoins médicaux, car les coûts de santé peuvent varier considérablement selon la destination. Si l'annulation liée à la maladie d'un proche vous importe, vérifiez les personnes définies au contrat et le degré de gravité exigé. Choisissez des dates de couverture correspondant à la durée réelle du voyage et vérifiez les conditions d'une éventuelle prolongation.

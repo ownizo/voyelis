@@ -1,8 +1,8 @@
 ---
 lang: fr
 translationKey: what-it-covers
-title: "Que couvre une assurance voyage ? Le guide complet des garanties"
-description: "Frais médicaux, rapatriement, annulation : découvrez les garanties indispensables d'une assurance voyage et comment choisir la protection adaptée à vos besoins réels."
+title: "Que couvre une assurance voyage ? Garanties, plafonds et exclusions"
+description: "Comprenez les garanties de frais médicaux, rapatriement, annulation et bagages. Comparez leurs limites et exclusions selon votre destination et votre séjour."
 category: essentials
 pubDate: 2026-11-27
 readingTime: 4
@@ -22,52 +22,52 @@ faqs:
   - q: "Le COVID-19 est-il couvert ?"
     a: "De nombreux contrats traitent aujourd’hui le COVID-19 comme toute autre maladie pour les frais médicaux à l’étranger, et certains en font un motif d’annulation. Ce n’est pas systématique : vérifiez l’IPID et les motifs d’annulation de chaque offre."
   - q: "Quand souscrire son assurance voyage ?"
-    a: "Idéalement dès la réservation. La couverture médicale ne démarre qu’au départ, mais la garantie annulation vous protège dès la souscription : un contrat pris tardivement laisse les semaines avant le départ sans protection."
-seoTitle: "Assurance voyage : décryptage des garanties essentielles"
+    a: "Comparez dès la réservation. La date de début de l’annulation dépend du contrat et des éventuels délais de souscription ; la couverture médicale doit correspondre aux dates du séjour."
+seoTitle: "Assurance voyage : quelles garanties choisir ?"
 ---
 
 L'assurance voyage est un produit modulaire composé de plusieurs briques de protection. Deux contrats portant le même nom peuvent offrir des garanties radicalement différentes : il est essentiel de comprendre le rôle de chaque couverture pour choisir celle qui correspond réellement aux risques spécifiques de votre séjour.
 
 ## Frais médicaux à l'étranger
 
-C'est la garantie pilier de votre contrat. Elle prend en charge les soins nécessaires en cas de maladie soudaine ou d'accident pendant votre voyage : consultations, hospitalisation, chirurgie, médicaments et souvent les soins dentaires d'urgence.
+La garantie médicale, lorsqu'elle est incluse, peut rembourser les soins urgents et médicalement nécessaires à la suite d'une maladie ou d'un accident pendant le séjour, selon les plafonds, franchises et exclusions. Les soins dentaires urgents peuvent avoir un sous-plafond.
 
 Points de vigilance à surveiller :
 - Le plafond : En Europe, un plafond modéré peut suffire ; pour les États-Unis, le Canada, le Japon ou les longs séjours, visez des plafonds très élevés ou une prise en charge aux frais réels.
-- L'avance de frais : Les meilleurs contrats règlent directement l'hôpital, vous évitant d'avancer des sommes importantes.
+- L'avance de frais : l'assistance peut délivrer une garantie de paiement pour une hospitalisation couverte ; le règlement direct dépend du contrat et de l'établissement.
 - La franchise : Certains contrats laissent un montant fixe à votre charge par sinistre.
 
-> Le contrat le moins cher ne vaut rien si son plafond médical est épuisé dès la première semaine d'hospitalisation.
+Un plafond médical trop bas peut vous laisser des frais importants à régler. Comparez le niveau de prise en charge plutôt que le prix seul.
 
 ## Rapatriement et évacuation sanitaire
 
-En cas de maladie ou de blessure grave, la société d'assistance organise et paie votre transport vers votre domicile ou l'hôpital adapté le plus proche, parfois en avion sanitaire. C'est souvent la dépense la plus lourde : les meilleurs contrats la couvrent aux frais réels plutôt que jusqu'à un plafond. La plupart prennent aussi en charge le retour d'un accompagnant et, dans le pire des cas, le rapatriement du corps.
+Si la garantie est souscrite, le service d'assistance peut organiser un transfert ou un rapatriement médicalement nécessaire, y compris en avion sanitaire si approprié. Vérifiez le plafond ou les frais réels, la décision médicale requise et les garanties distinctes pour le retour d'un accompagnant ou le rapatriement du corps.
 
 ## Annulation de voyage
 
-La garantie annulation rembourse les frais non remboursables — vols, hébergement, excursions — si vous devez annuler avant le départ pour un motif couvert : maladie, accident, décès d'un proche, dommages graves au domicile, licenciement, etc., selon le contrat.
+Si elle est souscrite, la garantie annulation peut rembourser les frais non remboursables — vols, hébergement, excursions — si vous devez annuler avant le départ pour un motif couvert : maladie, accident, décès d'un proche, dommages graves au domicile, licenciement, etc., selon le contrat.
 
 Deux logiques existent :
 - Motifs listés : seuls les événements énumérés dans les conditions sont couverts.
-- Tout motif justifié : couverture plus large de tout événement imprévisible et justifiable.
+- Tout motif justifié : certains contrats prévoient une définition plus large de l'événement couvert, avec justificatifs et exclusions ; ce n'est pas une annulation sans motif.
 
 Tous les détails dans notre [guide de l'assurance annulation](/fr/guides/fonctionnement-assurance-annulation-voyage).
 
 ## Retour anticipé et interruption de séjour
 
-Si vous devez écourter votre voyage — un proche hospitalisé, par exemple —, cette garantie paie votre billet retour et parfois la part non utilisée du séjour.
+Si vous devez écourter votre voyage — un proche hospitalisé, par exemple —, une garantie interruption peut prendre en charge le billet retour et parfois la partie inutilisée du séjour si le motif est prévu.
 
 ## Bagages et retards
 
-Couvre les bagages perdus, volés ou endommagés jusqu'à un plafond, avec souvent des sous-limites pour les objets de valeur et l'électronique, ainsi que les achats de première nécessité en cas de retard. Rarement généreux : si vous voyagez avec du matériel coûteux, vérifiez les plafonds par objet.
+Une garantie bagages peut couvrir les biens perdus, volés ou endommagés selon ses conditions et son plafond, avec souvent des sous-limites pour les objets de valeur et l'électronique, ainsi que les achats de première nécessité en cas de retard. Rarement généreux : si vous voyagez avec du matériel coûteux, vérifiez les plafonds par objet.
 
 ## Responsabilité civile à l'étranger
 
-Si vous blessez quelqu'un ou endommagez un bien par accident — collision au ski, dégât dans une location —, cette garantie paie l'indemnisation due. Vérifiez si votre responsabilité civile habitation vous suit déjà à l'étranger.
+Si vous blessez quelqu'un ou endommagez un bien par accident — collision au ski, dégât dans une location —, la responsabilité civile privée peut intervenir dans les limites contractuelles. Les dommages aux biens loués, sports et véhicules peuvent être exclus. Vérifiez si votre responsabilité civile habitation vous suit déjà à l'étranger.
 
 ## Assistance 24 h/24
 
-C'est ce qui transforme un contrat en aide réelle : trouver un hôpital, garantir le paiement, parler aux médecins, organiser le transport. Une bonne assistance francophone disponible 24 h/24 vaut plus que de nombreux petits extras.
+Vérifiez les coordonnées, la disponibilité et les langues de l'assistance. Elle peut orienter vers un établissement, coordonner les soins et organiser les prestations assurées ; le paiement direct n'est pas automatique.
 
 ## Les exclusions fréquentes
 
@@ -77,7 +77,7 @@ C'est ce qui transforme un contrat en aide réelle : trouver un hôpital, garant
 - Voyages dans des pays déconseillés par les autorités.
 - Soins programmés à l'étranger.
 
-C'est pourquoi chaque offre sur Voyelis renvoie à son IPID (document d'information normalisé) et à ses conditions générales : lisez-les avant de souscrire.
+Pour les produits concernés, demandez l'IPID (document d'information normalisé), la notice et les conditions du contrat distribué par HelloSafe. Voyelis est l'outil de comparaison ; vérifiez les documents avant de souscrire.
 
 ## Bien choisir votre protection
 

@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: portugal
-title: "Travel Insurance for Portugal: Healthcare, Islands and Activities"
-seoTitle: "Travel Insurance for Portugal: Essential Coverage Guide"
-description: "Planning a trip to Portugal? Learn how the SNS works, why private care in the Algarve matters, and what to look for in your policy regarding island travel, car hire, and activity cover."
+title: "Portugal travel insurance: EHIC, island evacuation and activity cover"
+seoTitle: "Portugal travel insurance: GHIC, islands and activities"
+description: "Understand Portugal's public healthcare, private medical costs and island evacuation. Compare cover for Madeira, the Azores, surfing and car hire."
 category: destinations
 pubDate: 2026-12-05
 readingTime: 3
@@ -23,7 +23,7 @@ faqs:
   - q: Does the EHIC or GHIC work in Portugal?
     a: Yes, in SNS health centres and public hospitals. Private hospitals do not accept it, and it never pays for repatriation or cancellation.
   - q: Is there a health advice line?
-    a: Yes. SNS 24 (808 24 24 24) gives medical advice by phone and can direct you to the right service. For emergencies, call 112.
+    a: For non-emergency advice on the mainland, call SNS 24 (+351 808 24 24 24). Madeira and the Azores have regional numbers. For emergencies, call 112.
 updatedDate: 2026-12-19
 ---
 
@@ -33,7 +33,7 @@ Portugal is a popular destination for travellers from the UK, Ireland, France, C
 
 If you hold a valid [EHIC or GHIC](key:ehic), you can access the Portuguese public health system, the Serviço Nacional de Saúde (SNS), for necessary medical treatment in health centres and public hospital emergency departments. Be aware that waiting times in public facilities can be significant for non-urgent matters.
 
-In major tourist hubs like the Algarve and Lisbon, many travellers are directed to private hospitals. These facilities do not accept the EHIC or GHIC and will expect full payment or a guarantee from your insurer. If you need medical advice, the SNS 24 line (808 24 24 24) is a vital resource that can direct you to the appropriate care. For life-threatening emergencies, always dial 112.
+In major tourist hubs like the Algarve and Lisbon, many travellers are directed to private hospitals. Private care outside the state-funded system is not covered by EHIC or GHIC; providers may request payment or an insurance guarantee. For non-urgent advice, mainland Portugal's SNS 24 is +351 808 24 24 24; Madeira and Porto Santo use +351 800 24 24 20, and the Azores +351 808 24 60 24. See [FCDO health advice](https://www.gov.uk/foreign-travel-advice/portugal/health). For life-threatening emergencies, always dial 112.
 
 ## Island Travel and Repatriation
 
@@ -53,10 +53,10 @@ When reviewing your policy, consider these specific risks common to Portugal:
 
 ## Requirements for Schengen Visa Holders
 
-If you are a traveller who requires a [Schengen visa](key:schengen), your travel insurance is not optional. Your policy must provide at least 30,000 in coverage for medical expenses and repatriation, valid across the entire Schengen area for the full duration of your stay.
+If you are a traveller who requires a [Schengen visa](key:schengen), your travel insurance is not optional. Visa applicants subject to the insurance requirement must provide at least €30,000 of emergency medical, hospitalisation and repatriation cover valid throughout the Schengen area for the required stay.
 
 ## Practical Advice for Specific Travellers
 
-If you are travelling with a [pre-existing medical condition](key:pre-existing), it is critical to declare this during the quote process to ensure your medical cover remains valid. For those aged 65 or older, ensure your policy specifically caters to your age bracket, as medical limits and premiums can vary significantly. See [travel insurance for over 65s](product:senior) for more details.
+If you are travelling with a [pre-existing medical condition](key:pre-existing), answer all required medical questions and verify whether the condition is accepted; disclosure alone does not ensure cover. For those aged 65 or older, ensure your policy specifically caters to your age bracket, as medical limits and premiums can vary significantly. See [travel insurance for over 65s](product:senior) for more details.
 
-Ultimately, the most robust approach is to maintain your EHIC or GHIC for public system access while securing a comprehensive private travel insurance policy. This ensures you are covered for private hospital care, emergency repatriation, and trip cancellation, providing peace of mind from the moment you book your travel.
+Ultimately, the most robust approach is to maintain your EHIC or GHIC for public system access while securing a comprehensive private travel insurance policy. A suitable policy may cover eligible private care, medical repatriation or cancellation if the relevant benefits are included, subject to their terms, limits and start dates.
