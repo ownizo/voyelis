@@ -7817,5 +7817,973 @@
     ],
     "faqReplacements": [],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/esta-assurance-voyage-etats-unis",
+    "edits": [
+      {
+        "field": "title",
+        "value": "ESTA et assurance voyage USA en 2027 : formalités et frais médicaux",
+        "expected": "ESTA et assurance voyage pour les États-Unis : ce qu'il faut savoir en 2027"
+      },
+      {
+        "field": "seoTitle",
+        "value": "ESTA USA 2027 : frais, durée et assurance voyage",
+        "expected": "ESTA et assurance voyage USA : guide complet 2027"
+      },
+      {
+        "field": "description",
+        "value": "L'ESTA coûte 40,62 USD selon le CBP au 1er décembre 2026. Vérifiez la durée de validité, les conditions d'entrée et les garanties médicales à prévoir.",
+        "expected": "L'ESTA coûte 40,62 USD pour 90 jours de séjour. Bien qu'il ne soit pas obligatoire, souscrire une assurance voyage est essentiel face aux coûts de santé élevés aux États-Unis. Nos conseils."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "L’ESTA (Electronic System for Travel Authorization) est l’autorisation électronique indispensable pour les ressortissants des pays membres du Visa Waiver Program souhaitant entrer aux États-Unis sans visa.",
+        "value": "L’ESTA (Electronic System for Travel Authorization) est l’autorisation préalable requise pour les voyageurs éligibles au Visa Waiver Program qui se rendent aux États-Unis sans visa. Elle ne garantit pas l'admission sur le territoire."
+      },
+      {
+        "expected": "| Validité | Deux ans à partir de l’autorisation, ou jusqu’à l’expiration du passeport |",
+        "value": "| Validité | En général deux ans, sauf passeport expirant plus tôt ou exceptions selon la nationalité |"
+      },
+      {
+        "expected": "Tout changement de passeport, de nom ou de situation personnelle nécessite une nouvelle procédure.",
+        "value": "Un nouveau passeport, un changement de nom ou de citoyenneté, ou une modification des réponses aux questions d'éligibilité nécessite une nouvelle demande. Vérifiez les règles du [CBP au 1er décembre 2026](https://www.help.cbp.gov/s/article/Article-1290?language=en_US)."
+      },
+      {
+        "expected": "Aux États-Unis, le système de santé est privé et les tarifs pratiqués sont parmi les plus élevés au monde.",
+        "value": "Les États-Unis combinent systèmes publics et privés, mais les visiteurs ne bénéficient pas automatiquement d'une couverture locale. Les factures médicales peuvent être très élevées. Le droit à une évaluation et à une stabilisation en urgence dans les établissements relevant de l'[EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights) ne signifie pas que les soins sont gratuits."
+      },
+      {
+        "expected": "Il doit être couvert aux frais réels, car un retour médicalisé depuis les USA représente un coût extrêmement important.",
+        "value": "Comparez le plafond ou la prise en charge aux frais réels et les conditions de décision de l'assistance ; un retour médicalisé peut être coûteux."
+      },
+      {
+        "expected": "Il est recommandé de comparer les offres en temps réel pour obtenir un devis adapté à votre profil et aux dates précises de votre voyage.",
+        "value": "À titre d'exemple, le 20 décembre 2026, Voyelis a affiché 15 offres pour un résident français de 35 ans, du 1er au 14 avril 2027 aux États-Unis, sans annulation. Le tarif affiché le plus bas était de 44,30 € (Go Protect, plafond médical affiché de 300 000 €, franchise de 30 € ; vérifier le plafond territorial sur la notice). Cet exemple n'est ni un prix garanti ni une confirmation de couverture individuelle. Les offres sont distribuées via HelloSafe ; consultez les notices et comparez à nouveau pour vos dates."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. La demande d’ESTA ne demande aucune preuve d’assurance. L’assurance vous protège des frais médicaux américains, facturés intégralement aux visiteurs.",
+        "value": "    a: Non. L'ESTA n'exige pas de justificatif d'assurance. Les visiteurs peuvent devoir régler des frais importants ; l'assurance intervient selon les garanties et exclusions souscrites."
+      },
+      {
+        "expected": "    a: Deux ans à partir de l’autorisation, ou jusqu’à l’expiration du passeport si elle arrive avant, pour plusieurs voyages. Chaque séjour au titre du Visa Waiver Program est limité à 90 jours.",
+        "value": "    a: En général deux ans, ou jusqu'à l'expiration du passeport si elle intervient avant. Certaines nationalités ont une durée différente. Chaque séjour autorisé sous le Visa Waiver Program est limité à 90 jours."
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "Non, l’ESTA n’exige pas d’assurance voyage : il coûte **40,62 USD**, vaut **deux ans** (ou jusqu’à l’expiration du passeport) et permet des séjours de 90 jours maximum (CBP, 1er décembre 2026). Mais les hôpitaux américains facturent tout aux visiteurs : choisissez des frais médicaux élevés. Dans notre comparaison du 10 décembre 2026, deux semaines aux USA pour une personne de 35 ans résidant en France, avec au moins 300 000 € de frais médicaux, commençaient à **44,30 €**.",
+      "value": "L’ESTA n’exige pas d’assurance voyage. Selon le CBP au 1er décembre 2026, il coûte **40,62 USD**, vaut généralement deux ans (ou jusqu'à expiration du passeport, avec exceptions) et permet des séjours autorisés de 90 jours maximum. Le 20 décembre 2026, une comparaison pour un résident français de 35 ans, du 1er au 14 avril 2027 aux USA, sans annulation, affichait des offres dès **44,30 €**. Tarif indicatif ; vérifier plafonds territoriaux, franchise et exclusions."
+    }
+  },
+  {
+    "from": "/guides/esta-usa-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "ESTA and US travel insurance in 2027: entry requirements and medical costs",
+        "expected": "ESTA Requirements and Travel Insurance for the USA in 2027"
+      },
+      {
+        "field": "seoTitle",
+        "value": "ESTA 2027: US entry and travel insurance",
+        "expected": "ESTA and USA Travel Insurance: Essential Guide 2027"
+      },
+      {
+        "field": "description",
+        "value": "Check the US$40.62 ESTA fee, eligible stays and validity, then compare US medical expense, evacuation and travel insurance exclusions.",
+        "expected": "Understand the US$40.62 ESTA process and why travel insurance is vital for your 2027 trip. Learn how to protect yourself against high US medical costs and repatriation expenses."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "The Electronic System for Travel Authorization (ESTA) is the mandatory entry formality for citizens of countries participating in the Visa Waiver Program travelling to the United States.",
+        "value": "The Electronic System for Travel Authorization (ESTA) is the required advance authorisation for eligible travellers entering under the Visa Waiver Program. It does not guarantee admission to the United States."
+      },
+      {
+        "expected": "| Validity | Two years from approval, or until your passport expires, whichever comes first |",
+        "value": "| Validity | Generally two years or passport expiry, whichever is earlier; nationality-specific exceptions apply |"
+      },
+      {
+        "expected": "A new application and fee are required if you obtain a new passport, change your name, or experience a change in your citizenship status.",
+        "value": "A new application and fee are required if you obtain a new passport, change your name or citizenship, or an answer to a Visa Waiver Program eligibility question changes."
+      },
+      {
+        "expected": "The US healthcare system operates on a private basis, and hospitals charge visitors in full for all services. Without insurance, you are personally liable for these costs, which can be substantial for even minor procedures.",
+        "value": "The US has both public and private health systems, but visitors do not automatically qualify for local coverage. Treatment can generate substantial bills. Under [EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights), eligible emergency departments must screen and stabilise emergency conditions regardless of ability to pay; that does not make treatment free."
+      },
+      {
+        "expected": "Repatriation: Ensure the policy covers the full cost of medical transport back to your home country.",
+        "value": "Repatriation: Check the limit or actual-cost benefit and the medical assessment and authorisation required to arrange transport."
+      },
+      {
+        "expected": "Pre-existing conditions: You must declare all medical history. Failure to do so can invalidate your cover.",
+        "value": "Pre-existing conditions: Answer the insurer's health questions accurately and check exclusions or acceptance of each relevant condition."
+      },
+      {
+        "expected": "For example, on 10 December 2026, a search for a 35-year-old UK resident travelling to the USA for two weeks, with at least 300,000 of medical cover, showed prices starting from 41.17.",
+        "value": "For example, on 20 December 2026, a search for a UK resident aged 35 visiting the USA from 1 to 14 April 2027 without cancellation cover returned six offers. The lowest displayed quote was £41.23 (WorldSecure Basic, displayed medical limit €300,000). This is a dated example, not a binding offer or individual acceptance; check the policy documents supplied via HelloSafe or the applicable authorised partner."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. The ESTA application does not ask for proof of travel insurance. Insurance protects you from US medical bills, which are charged in full to visitors.",
+        "value": "    a: No. ESTA does not require proof of travel insurance. Visitors may face substantial medical costs; insurance may reimburse eligible expenses according to the policy."
+      },
+      {
+        "expected": "    a: Two years from approval, or until your passport expires if sooner, for multiple trips. Each stay under the Visa Waiver Program is limited to 90 days.",
+        "value": "    a: Generally two years or until passport expiry if sooner, subject to nationality-specific exceptions and revocation. Each authorised Visa Waiver Program stay is limited to 90 days."
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "No, the ESTA does not require travel insurance: it costs **US$40.62**, is valid for **two years** (or until your passport expires) and allows stays of up to 90 days (CBP, 1 December 2026). But US hospitals bill visitors in full, so choose high medical cover. In our comparison on 10 December 2026, two weeks in the USA for a UK resident aged 35 with at least €300,000 of medical cover started at **£41.17**.",
+      "value": "ESTA does not require travel insurance. CBP's 1 December 2026 guidance gives a fee of **US$40.62**, generally two years' validity or passport expiry (with exceptions), and stays of up to 90 days. On 20 December 2026, a quote for a UK resident aged 35 visiting the USA from 1 to 14 April 2027 without cancellation cover returned offers from **£41.23**. This dated example is not a guaranteed price or cover; check the terms and exclusions."
+    }
+  },
+  {
+    "from": "/guides/travel-insurance-usa",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance for the USA: medical bills, repatriation and exclusions",
+        "expected": "Travel Insurance for the USA: Medical Cover Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "USA travel insurance: medical costs and cover limits",
+        "expected": "USA Travel Insurance: Essential Medical Cover Guide"
+      },
+      {
+        "field": "description",
+        "value": "Visiting the United States? Compare medical limits, hospital payment arrangements, repatriation and exclusions. Check your visa requirements and existing cover.",
+        "expected": "Healthcare in the US is extremely expensive. Learn how to choose the right medical cover, avoid common exclusions and protect your finances while travelling in the United States."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Unlike many other regions, the US does not have a state-funded system for tourists.",
+        "value": "The US has public and private health programmes, but visitors do not automatically qualify for local cover."
+      },
+      {
+        "expected": "Prices are determined by individual hospitals and are significantly higher for those without domestic US health insurance.",
+        "value": "Prices and billing arrangements vary by provider, network and insurance status; visitors can face substantial out-of-pocket costs."
+      },
+      {
+        "expected": "Hospitals often require a guarantee of payment before providing non-urgent medical treatment.",
+        "value": "Some hospitals may request deposits or guarantees of payment for non-emergency care. Under [EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights), qualifying emergency departments must screen and stabilise emergency conditions irrespective of ability to pay; treatment is not necessarily free."
+      },
+      {
+        "expected": "Repatriation: Ensure this is covered at actual cost to avoid being left with a massive bill for medical transport.",
+        "value": "Repatriation: Check the limit, whether actual-cost cover applies and the medical decision required for transport."
+      },
+      {
+        "expected": "Direct billing: Choose a provider that offers direct billing, meaning the insurer pays the hospital directly rather than requiring you to pay upfront.",
+        "value": "Direct billing: Check whether assistance can arrange a hospital payment guarantee and whether you may need to pay expenses first."
+      },
+      {
+        "expected": "This is particularly relevant if you are driving or renting sports equipment.",
+        "value": "Check relevant sports and rented property exclusions; motor liability must be insured separately."
+      },
+      {
+        "expected": "On Voyelis, you can add the **United States** as a destination and sort the results by cover to prioritise policies with the highest medical limits.",
+        "value": "On Voyelis, select the United States and review medical limits for the offers available via HelloSafe or the applicable authorised partner. On 20 December 2026, a hypothetical UK resident aged 35 travelling on 1–14 April 2027 without cancellation cover received six offers, starting at £41.23 with a displayed medical limit of €300,000. The example is not a recommendation or guarantee of availability or cover."
+      },
+      {
+        "expected": "If you have a chronic illness, you must declare it. Failing to disclose a condition can lead to a claim being refused.",
+        "value": "Answer health questions accurately and verify whether chronic or pre-existing conditions are accepted. Failure to make required disclosures can affect claims."
+      },
+      {
+        "expected": "1. Contact the assistance number on your policy before visiting a hospital, unless the situation is a life-threatening emergency.",
+        "value": "1. Seek urgent medical care without delay; call 911 for emergencies. Contact the assistance number as soon as possible for guidance and authorisation."
+      },
+      {
+        "expected": "3. Do not sign any payment commitments without consulting your assistance provider first.",
+        "value": "3. For non-emergency expenses, send payment requests to your assistance provider before committing where possible; do not delay necessary treatment."
+      },
+      {
+        "expected": "If you visit a Manhattan emergency room, you will be billed as a self-paying patient.",
+        "value": "If you visit a Manhattan emergency room, you may be billed directly unless arrangements are made with an insurer."
+      },
+      {
+        "expected": "A 'worldwide excluding USA' policy will not cover you in New York, even for a brief stopover.",
+        "value": "A policy excluding the USA may also exclude a brief stopover; check its transit provisions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Neither the ESTA nor a tourist visa requires it. But US hospitals charge non-residents in full, so travelling without high medical cover is a major financial risk.",
+        "value": "    a: ESTA and ordinary tourist entry do not generally require travel insurance; other visa categories can have different rules. Visitors may face substantial medical bills, so consider adequate cover."
+      },
+      {
+        "expected": "    a: No. The EHIC and the UK GHIC only cover state healthcare in Europe. Outside Europe, only travel insurance protects you.",
+        "value": "    a: No. Neither EHIC nor UK GHIC is valid in the USA. Check any existing private health or travel insurance and its US territorial limits."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-canada",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Canada travel insurance: visitor medical costs, eTA and super visa",
+        "expected": "Travel Insurance for Canada: Medical Costs and Super Visa Requirements"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Canada travel insurance and super visa requirements",
+        "expected": "Canada Travel Insurance: Medical Cover & Super Visa Guide"
+      },
+      {
+        "field": "description",
+        "value": "Compare medical and repatriation benefits for Canada. Check your eTA or visa eligibility and the separate CAD 100,000 super visa insurance requirements.",
+        "expected": "Understand why travel insurance is essential for Canada, including high medical costs, eTA requirements, and mandatory coverage for the parent and grandparent super visa."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "provincial health plans are exclusively for residents. As a visitor, you are responsible for all medical costs, which are billed at non-resident rates. These expenses can quickly escalate to several thousand Canadian dollars per day if you require hospitalisation.",
+        "value": "provincial health plans generally do not cover ordinary visitors, although eligibility varies by province and status. Non-residents may face substantial hospital and ambulance costs, which vary by provider."
+      },
+      {
+        "expected": "While US citizens are exempt from this requirement, all other travellers should check their status well in advance.",
+        "value": "US citizens and lawful US permanent residents are among the exemptions. Some visa-required nationalities may qualify for an eTA by air. Use the [IRCC eligibility checker](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility.html) for your passport and arrival method."
+      },
+      {
+        "expected": "Provide at least 100,000 in emergency coverage.",
+        "value": "Provide at least CAD 100,000 in qualifying coverage."
+      },
+      {
+        "expected": "Since January 2025, be purchased from either Canadian or approved international insurers.",
+        "value": "Be paid in full or by instalments with a deposit (a quote alone is insufficient), and valid at each entry. Since 28 January 2025, eligible foreign insurers can also issue policies if authorised by OSFI for accident and sickness insurance, listed as federally regulated and issuing the policy through their Canadian insurance business. See [IRCC's announcement](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/change-health-insurance-requirement-makes-super-visa-more-accessible.html). Ordinary travel insurance is not automatically super visa compliant; no specific Voyelis policy has been verified for this visa."
+      },
+      {
+        "expected": "| Age | Premiums and conditions change after 65 or 70 |",
+        "value": "| Age | Check age thresholds and medical eligibility, which vary by contract |"
+      },
+      {
+        "expected": "On-piste skiing is often included, but off-piste, heli-skiing, and backcountry touring typically require specific extensions.",
+        "value": "Some contracts cover on-piste skiing, while others require a winter sports extension. Check off-piste, heli-skiing, backcountry and rescue exclusions separately."
+      },
+      {
+        "expected": "Always prioritise policies with high medical limits and repatriation at actual cost to ensure you are protected against the high-cost nature of Canadian medical services.",
+        "value": "Compare medical and repatriation limits, payment arrangements, exclusions and medical authorisation requirements; actual-cost cover does not remove other restrictions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Not for ordinary visitors. It is required for the super visa for parents and grandparents, which needs private medical insurance of at least CAD 100,000, valid for at least one year from entry and covering health care, hospitalisation and repatriation.",
+        "value": "    a: Not generally for ordinary visitors. The parent and grandparent super visa requires qualifying private medical insurance of at least CAD 100,000 for at least one year from entry, covering health care, hospitalisation and repatriation, with proof of payment and an eligible insurer."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-canadian-residents-2027",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance for Canadian residents: 2027 holiday and snowbird planning",
+        "expected": "Travel Insurance for Canadians: 2027 Planning and Destinations"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Travel insurance for Canadians in 2027",
+        "expected": "Travel Insurance for Canadians: 2027 Holiday Planner"
+      },
+      {
+        "field": "description",
+        "value": "Plan March Break, summer holidays and long winter stays. Check provincial health coverage, eligible travel insurance and the full trip duration.",
+        "expected": "Planning a 2027 trip? Discover top destinations for Canadians and essential insurance advice for March Break, summer holidays, and winter sun getaways."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In 2025, Statistics Canada reported that Canadians took 14.3 million trips overseas, a figure exceeding pre-pandemic levels.",
+        "value": "Statistics Canada's 2025 tourism activity publication reports 14.3 million overseas visits by Canadians, above 2019 levels. These visits exclude the United States."
+      },
+      {
+        "expected": "Mexico remains the most visited overseas country for Canadians across all quarters. Other top destinations include France, the United Kingdom, the Dominican Republic, Italy, Spain, Portugal, Cuba, Japan, and China.",
+        "value": "Mexico was the leading overseas destination in the 2025 tourism activity release. Europe, the Caribbean and Asia also attract Canadian travellers; destinations vary by season."
+      },
+      {
+        "expected": "the USA remains the most expensive jurisdiction for medical treatment.",
+        "value": "US medical treatment can be expensive for Canadian visitors."
+      },
+      {
+        "expected": "This represents the busiest family travel period of the winter. In Ontario, most school boards have scheduled the break for March 15 to 19, 2027. Quebec’s semaine de relâche typically falls in early March, while other provinces like British Columbia, Alberta, and Manitoba schedule their breaks between mid-March and early April. Destinations like Mexico and the Caribbean often sell out well in advance.",
+        "value": "Ontario's official school calendar lists March 15–19, 2027. In Quebec and other provinces, confirm the applicable school board dates before booking; holiday availability and prices vary."
+      },
+      {
+        "expected": "With Good Friday on March 26 and Easter Monday on March 29, 2027, this period extends the spring travel season significantly.",
+        "value": "Ontario's school calendar lists Good Friday on March 26 and Easter Monday on March 29, 2027. Employment and school holidays may differ by province."
+      },
+      {
+        "expected": "From Canada Day (July 1) to Labour Day (September 6, 2027), demand for European destinations like France, the UK, and Italy is at its highest.",
+        "value": "Canada Day (July 1) to Labour Day (September 6, 2027) is a useful summer travel planning window; availability depends on your dates and destination."
+      },
+      {
+        "expected": "Provincial health plans provide only limited coverage for emergency care outside of Canada and do not cover the costs of medical evacuation. To bridge this gap, consider the following when selecting your policy:",
+        "value": "According to [Travel.gc.ca](https://travel.gc.ca/travelling/documents/travel-insurance), provincial and territorial plans may pay none or only a small portion of medical and evacuation costs abroad, and will not pay bills upfront. Check your province's rules, including absence limits. Voyelis displays available products through HelloSafe or eligible authorised partners; Canadian residency does not guarantee eligibility. Consider:"
+      },
+      {
+        "expected": "purchase [trip cancellation insurance](key:cancellation) on the same day you book your trip to protect your investment.",
+        "value": "compare [trip cancellation insurance](key:cancellation) when you book and check the purchase window and covered reasons."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Only to a limited extent. Provincial plans pay a small part, if any, of emergency care outside Canada, and they do not pay for medical evacuation. Travel insurance covers the difference.",
+        "value": "    a: Provincial coverage may pay none or only a small share of foreign medical costs, including evacuation. Travel insurance may help with eligible costs according to policy terms."
+      },
+      {
+        "expected": "    a: In Ontario most school boards have set March Break for March 15 to 19, 2027. Quebec's semaine de relâche is usually in early March, and British Columbia, Alberta and other provinces set their own dates between mid-March and early April. Check your school board.",
+        "value": "    a: Ontario's official school calendar lists March 15 to 19, 2027. Confirm your school board's calendar, especially in other provinces."
+      },
+      {
+        "expected": "    a: Yes. Private hospitals in resort areas usually ask for payment or a guarantee before treatment, and cancellation cover protects the prepaid package.",
+        "value": "    a: Medical bills may be substantial and providers may request payment or guarantees. Consider medical and evacuation cover and an optional cancellation benefit for insured non-refundable costs."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-japan",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Japan travel insurance: medical costs, medicines and emergency assistance",
+        "expected": "Travel Insurance for Japan: Medical Costs and Essential Safety"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Japan travel insurance: medical and emergency cover",
+        "expected": "Travel Insurance for Japan: Essential Guide"
+      },
+      {
+        "field": "description",
+        "value": "Plan a Japan trip with appropriate medical and evacuation cover. Check payment arrangements, medicine import rules, sporting activities and emergency support.",
+        "expected": "Healthcare in Japan is expensive and billed directly to tourists. Learn why experts recommend travel insurance, including 24/7 assistance and medical cover, before your trip through November 2026."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While Japan does not legally mandate travel insurance for short tourist stays as of November 2026, the realities of the Japanese healthcare system make it a vital investment.",
+        "value": "Japan strongly recommends travel insurance for visitors. For an ordinary short tourist stay, no general proof-of-insurance requirement was identified in the official guidance reviewed on 20 December 2026; check current entry rules for your nationality."
+      },
+      {
+        "expected": "Japanese hospitals provide world-class care, but they operate on a system where visitors are billed in full.",
+        "value": "Visitors without applicable local or private health cover may need to pay medical fees directly."
+      },
+      {
+        "expected": "Because your domestic health insurance or national health service will not cover treatment in Japan, you are personally responsible for all medical expenses.",
+        "value": "Domestic health schemes may provide little or no cover in Japan, depending on residence and eligibility. Check whether reimbursement is available; visitors may need to pay costs upfront."
+      },
+      {
+        "expected": "| Repatriation / evacuation | At actual cost |",
+        "value": "| Repatriation / evacuation | Check actual-cost or capped benefit and medical authorisation |"
+      },
+      {
+        "expected": "| Direct payment | The insurer can guarantee payment to the hospital |",
+        "value": "| Direct payment | Ask whether assistance can arrange a payment guarantee |"
+      },
+      {
+        "expected": "While medical cover will protect you if injured, coverage for additional hotel nights or trip cancellation depends on your specific policy terms.",
+        "value": "Medical treatment, additional nights and cancellation depend on the relevant insured benefits and disaster exclusions."
+      },
+      {
+        "expected": "You must select an adventure sports add-on if these activities are part of your itinerary.",
+        "value": "Check the exact sport, altitude and rescue limits; an optional adventure sports extension may be required and may still exclude particular activities."
+      },
+      {
+        "expected": "Common items, including certain cold remedies containing pseudoephedrine or specific codeine-based painkillers, are banned. Being detained or having items confiscated at customs is not an insured event. Always verify your specific medications with the Japanese embassy before departure.",
+        "value": "Some medicines, including formulations containing pseudoephedrine or codeine, may be restricted or require advance permission. Check the exact substance, quantity and authorisation with Japan's [Ministry of Health](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) and [Narcotics Control Department](https://www.ncd.mhlw.go.jp/en/application2.html). Do not rely on insurance to resolve customs or legal issues."
+      },
+      {
+        "expected": "Losing a Japan Rail Pass or your luggage is only covered up to the limits specified in your policy, which often include a significant excess for high-value items.",
+        "value": "Loss of luggage or a travel pass is only reimbursable if included under the relevant benefit; check travel documents, valuables and excess separately."
+      },
+      {
+        "expected": "If you require medical attention, call your insurer’s assistance line immediately unless it is a life-threatening emergency, in which case you should dial 119 for an ambulance.",
+        "value": "For urgent medical needs, seek care without delay; dial 119 for an ambulance. Contact your assistance line as soon as possible."
+      },
+      {
+        "expected": "When at a hospital, request a guarantee of payment from your insurer to avoid upfront costs.",
+        "value": "Ask assistance whether a hospital payment guarantee can be arranged; direct settlement is not automatic."
+      },
+      {
+        "expected": "Always keep every receipt in a secure folder and ensure you obtain an English-language medical report before being discharged.",
+        "value": "Keep receipts and request a medical report, in English if available."
+      },
+      {
+        "expected": "Remember that 24/7 support is essential for peace of mind, and you should always check your policy for the 7 days or more of cover required for your specific needs, ensuring all 119 emergency protocols are understood.",
+        "value": "Check that assistance is accessible around the clock, that language support is available, and that cover spans your full itinerary."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. As of November 2026 Japan does not require proof of insurance for short tourist stays, but the Japanese government strongly recommends private travel insurance, and the subject of making it compulsory has been discussed publicly. Check the official sources before you travel.",
+        "value": "    a: No general requirement was identified for ordinary short tourist visits in the guidance reviewed on 20 December 2026. Japan strongly recommends insurance; confirm the latest entry rules for your nationality."
+      },
+      {
+        "expected": "    a: Some common medicines are banned in Japan, including products with pseudoephedrine and some codeine painkillers. Check each medicine with the Japanese authorities or embassy before you go; insurance does not cover the consequences of carrying a prohibited product.",
+        "value": "    a: Japan restricts some medicines and requires permission for certain controlled substances, including some codeine or pseudoephedrine formulations. Check the exact medicine and quantity with the Japanese authorities before departure."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-japon",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage Japon : soins, médicaments et assistance",
+        "expected": "Assurance voyage Japon : frais médicaux et conseils utiles"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Japon : soins et rapatriement",
+        "expected": "Assurance voyage Japon : guide complet et conseils"
+      },
+      {
+        "field": "description",
+        "value": "Préparez votre séjour au Japon : frais médicaux, assistance linguistique, importation de médicaments, sports et conditions de rapatriement.",
+        "expected": "L'assurance voyage n'est pas obligatoire au Japon, mais les frais médicaux y sont élevés. Découvrez nos conseils pour bien choisir vos garanties avant votre départ."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Si l'assurance voyage n'est pas une obligation légale pour un court séjour touristique en novembre 2026, elle est vivement recommandée par les autorités japonaises. Les hôpitaux locaux facturent l'intégralité des soins aux étrangers et exigent souvent une preuve de solvabilité ou une prise en charge immédiate avant toute intervention.",
+        "value": "L'assurance voyage est vivement recommandée par les autorités japonaises. Au 20 décembre 2026, les sources officielles consultées n'indiquaient pas d'attestation systématique pour un séjour touristique ordinaire ; vérifiez les conditions d'entrée applicables. Sans couverture locale, vous pouvez devoir avancer les frais ; certains établissements demandent une garantie de paiement."
+      },
+      {
+        "expected": "l'Assurance maladie française ne couvre que très partiellement les soins urgents hors d'Europe, sur la base des tarifs français, et ne prend jamais en charge le rapatriement.",
+        "value": "l'Assurance maladie française peut éventuellement rembourser des soins urgents et imprévus à votre retour, dans les limites applicables aux tarifs français. Ne comptez pas sur elle pour organiser votre rapatriement."
+      },
+      {
+        "expected": "Un contrat d'assurance voyage solide vous garantit un accès à un interprète et une organisation logistique en cas d'hospitalisation, ce qui est souvent aussi important que le plafond de remboursement lui-même.",
+        "value": "Vérifiez si le service d'assistance peut fournir un interprète, orienter vers un établissement et coordonner une hospitalisation ; les services varient selon le contrat."
+      },
+      {
+        "expected": "| Rapatriement | Aux frais réels |",
+        "value": "| Rapatriement | Plafond ou frais réels, décision médicale et conditions |"
+      },
+      {
+        "expected": "| Paiement direct | Prise en charge réglée par l'assureur à l'hôpital |",
+        "value": "| Paiement direct | Vérifier les conditions d'une garantie de paiement |"
+      },
+      {
+        "expected": "Certains produits courants (pseudoéphédrine, certains inhalateurs ou antidouleurs à la codéine) sont interdits. Une saisie douanière ne constitue pas un sinistre assurable. Vérifiez chaque produit auprès de l'ambassade du Japon.",
+        "value": "Certains médicaments, notamment des formulations contenant de la pseudoéphédrine ou de la codéine, sont réglementés et peuvent nécessiter une autorisation préalable. Consultez le [ministère japonais de la Santé](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) et le [service de contrôle des stupéfiants](https://www.ncd.mhlw.go.jp/en/application2.html) pour chaque substance et quantité. Ne comptez pas sur l'assurance pour régler un problème douanier."
+      },
+      {
+        "expected": "La perte de vos effets personnels est indemnisée selon les limites de votre contrat, souvent assorties d'une franchise.",
+        "value": "Une perte de bagages ou de titre de transport peut être indemnisée uniquement si le contrat prévoit cette garantie et que les conditions sont remplies."
+      },
+      {
+        "expected": "En cas de problème, contactez systématiquement votre assistance avant d'engager des frais, sauf en cas d'urgence vitale où vous devez composer le 119 pour appeler une ambulance. Demandez une prise en charge directe, conservez toutes les factures originales et exigez un compte rendu médical détaillé en anglais avant de quitter l'établissement de santé.",
+        "value": "En cas d'urgence médicale, demandez des soins sans attendre ; composez le 119 pour une ambulance. Contactez l'assistance dès que possible et demandez si une garantie de paiement est possible. Conservez les factures et sollicitez un compte rendu médical, en anglais si disponible."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. En novembre 2026, le Japon n’exige pas de justificatif d’assurance pour un court séjour touristique, mais le gouvernement japonais recommande vivement une assurance voyage privée et une obligation a été évoquée. Vérifiez les sources officielles avant le départ.",
+        "value": "    a: Les sources officielles consultées le 20 décembre 2026 n'indiquaient pas de justificatif systématique pour un séjour touristique ordinaire. Le Japon recommande vivement l'assurance ; vérifiez les règles d'entrée avant de partir."
+      },
+      {
+        "expected": "    a: En cas de soins urgents et imprévus hors d’Europe, l’Assurance maladie peut rembourser sur la base des tarifs français, très inférieurs aux prix pratiqués au Japon, et jamais le rapatriement. Une assurance voyage reste indispensable.",
+        "value": "    a: Un remboursement des soins urgents et imprévus est éventuellement possible à votre retour, selon les conditions et tarifs français. Il ne faut pas compter sur cette prise en charge pour un rapatriement."
+      },
+      {
+        "expected": "    a: Certains médicaments courants sont interdits au Japon, comme ceux contenant de la pseudoéphédrine ou certains antidouleurs à la codéine. Vérifiez chaque produit auprès de l’ambassade du Japon ; l’assurance ne couvre pas les conséquences d’un produit interdit.",
+        "value": "    a: Certains médicaments sont réglementés ou soumis à autorisation, notamment des formulations à base de codéine ou de pseudoéphédrine. Vérifiez le produit et sa quantité auprès des autorités japonaises avant le départ."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-australie",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage Australie : soins, évacuation et PVT",
+        "expected": "Assurance voyage Australie : les risques financiers et conseils"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Australie : santé et PVT",
+        "expected": "Assurance voyage Australie : guide et conseils santé"
+      },
+      {
+        "field": "description",
+        "value": "Vérifiez vos droits aux soins en Australie, les accords réciproques, les limites d'évacuation et les conditions du visa vacances-travail avant de souscrire.",
+        "expected": "La France n'a pas d'accord de santé avec l'Australie. Découvrez pourquoi une assurance voyage est indispensable pour couvrir vos frais médicaux et rapatriements."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En l'absence d'accord de santé bilatéral, chaque dépense médicale, de l'examen de routine à l'hospitalisation d'urgence, est à votre charge exclusive.",
+        "value": "Sans éligibilité à Medicare ou couverture privée, les frais médicaux peuvent être à votre charge. La France n'a pas d'accord de soins réciproques avec l'Australie."
+      },
+      {
+        "expected": "La Sécurité sociale française ne rembourse que sur la base des tarifs français, ce qui est dérisoire face à une facture d'hôpital australien.",
+        "value": "La caisse française peut éventuellement rembourser des soins urgents et imprévus à votre retour, dans les limites des tarifs français ; ce n'est pas un remboursement garanti."
+      },
+      {
+        "expected": "Même pour les ressortissants de ces pays, les accords sont limités",
+        "value": "Même pour les personnes éligibles selon les critères propres à chaque accord (qui ne reposent pas toujours sur la seule nationalité), les garanties sont limitées"
+      },
+      {
+        "expected": "Le Royal Flying Doctor Service assure des évacuations vitales, mais ces services sont facturés au prix fort aux non-résidents. Il est impératif de souscrire une assurance couvrant l'évacuation vers l'hôpital adapté le plus proche aux frais réels.",
+        "value": "Le Royal Flying Doctor Service et d'autres prestataires peuvent intervenir. La prise en charge et les frais dépendent du lieu, de l'éligibilité et du service. Vérifiez les garanties de secours et d'évacuation médicale, leur plafond et leurs modalités."
+      },
+      {
+        "expected": "| Frais médicaux | Facturation intégrale au prix fort |",
+        "value": "| Frais médicaux | Frais potentiellement élevés en l'absence d'éligibilité à Medicare |"
+      },
+      {
+        "expected": "| Durée du séjour | Un PVT nécessite un contrat spécifique long séjour |",
+        "value": "| Durée du séjour | Vérifier la durée et les activités de travail couvertes en PVT |"
+      },
+      {
+        "expected": "Pour ces séjours, privilégiez un contrat de type Working Holiday ou consultez les options d'[assurance long séjour](product:long-stay).",
+        "value": "Pour ces séjours, comparez les contrats couvrant spécifiquement le travail prévu et la durée du séjour, ou consultez les options d'[assurance long séjour](product:long-stay). Certains visas imposent des conditions de couverture médicale : vérifiez votre visa auprès du [Department of Home Affairs](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance)."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Seulement pour des soins urgents imprévus, remboursés sur la base des tarifs français, sans commune mesure avec les prix australiens. La France n’a pas d’accord de santé réciproque avec l’Australie : une assurance voyage est indispensable.\"",
+        "value": "    a: \"Un remboursement de soins urgents imprévus est éventuellement possible au retour, dans les limites des tarifs français. La France ne dispose pas d’accord de soins réciproques avec l’Australie.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-australia",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Australia travel insurance: Medicare eligibility, evacuation and working holidays",
+        "expected": "Travel Insurance for Australia: Essential Medical and Travel Advice"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Australia travel insurance: medical cover and visas",
+        "expected": "Travel Insurance for Australia: Essential Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check reciprocal healthcare eligibility, ambulance and evacuation gaps, sports and working holiday insurance requirements for your Australian itinerary.",
+        "expected": "Planning a trip to Australia? Understand how reciprocal health agreements work, why you need medical evacuation cover, and how to choose the right policy for your itinerary."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Residents of these nations may access medically necessary treatment in public hospitals under Medicare.",
+        "value": "Eligible visitors may access medically necessary public healthcare under Medicare. Conditions and benefits vary by agreement; check your residence, status and documents, including the UK rules if applicable."
+      },
+      {
+        "expected": "Visitors from countries without such agreements, such as Germany, France, Spain, or the United States, are responsible for the full cost of all medical treatments.",
+        "value": "Visitors without Medicare eligibility or other cover may have to pay the full cost of medical treatment, including visitors from countries without reciprocal agreements such as Germany, France, Spain and the United States."
+      },
+      {
+        "expected": "In such scenarios, air transfers—often coordinated by the Royal Flying Doctor Service—are common, and the costs are significant for non-residents. When selecting a policy, ensure it includes cover for medical evacuation to the nearest suitable hospital at actual cost.",
+        "value": "Air transfers may be arranged by services such as the Royal Flying Doctor Service. Charges and funding depend on the location, service, and eligibility. Check ambulance, remote rescue and medical evacuation limits and assistance approval requirements."
+      },
+      {
+        "expected": "| Medical limit | Private care and non-reciprocal costs are billed in full |",
+        "value": "| Medical limit | Costs can be substantial outside eligible public healthcare |"
+      },
+      {
+        "expected": "If you are travelling on a working holiday visa, it is vital to select a policy specifically designed for long-stay travel. You can find suitable options by choosing the working holiday trip type in our comparison tool or by reviewing our [long stay insurance](product:long-stay) guide.",
+        "value": "If travelling on a working holiday visa, check that the policy covers your whole trip and intended work, and consult the [Australian government's visa health insurance guidance](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance). Review our [long stay insurance](product:long-stay) guide; ordinary holiday cover is not automatically suitable or visa compliant."
+      },
+      {
+        "expected": "If you have a history of illness, ensure you declare it to remain covered.",
+        "value": "Answer required medical questions accurately and verify whether pre-existing conditions are accepted; disclosure alone does not ensure cover."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Germany, France and Spain do not have a reciprocal health care agreement with Australia. Visitors from these countries pay the full cost of treatment unless they are insured.",
+        "value": "    a: Germany, France and Spain have no reciprocal health care agreement with Australia. Visitors without independent Medicare eligibility or other cover may have to pay treatment costs themselves."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-dubai-uae",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Dubai and UAE travel insurance: visa conditions, medical care and activities",
+        "expected": "Travel Insurance for Dubai and the UAE: Essential Medical and Visa Guidance"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Dubai and UAE travel insurance: visa and medical cover",
+        "expected": "Travel Insurance for Dubai and the UAE: Medical & Visa Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check UAE visa insurance requirements, medical payment arrangements, controlled medicines and desert activity exclusions before travelling.",
+        "expected": "Planning a trip to the UAE? Learn about mandatory insurance for visa applications, private hospital costs in Dubai, and coverage for desert activities."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "The United Arab Emirates offers world-class healthcare, but it is exclusively private for visitors.",
+        "value": "The UAE has public and private healthcare facilities; visitors should not assume state-funded treatment is available to them."
+      },
+      {
+        "expected": "You must often provide health insurance issued by a provider authorised within the UAE.",
+        "value": "The [ICP's five-year tourist visa requirements](https://icp.gov.ae/en/services-details/?serviceid=68f5bc968c587a0011cb16cd) specify health insurance issued within the UAE with 180 days' validity."
+      },
+      {
+        "expected": "Visitors are billed in full for all services, and hospitals will typically require a payment guarantee or proof of insurance before admitting you for non-emergency care.",
+        "value": "Visitors may face significant charges and providers may request proof of insurance or payment for non-emergency care."
+      },
+      {
+        "expected": "This allows your insurer to settle bills directly with the hospital, preventing you from having to pay thousands of pounds upfront.",
+        "value": "Ask whether the assistance team can arrange direct payment for eligible hospital treatment; upfront payment may still be required."
+      },
+      {
+        "expected": "| Heat stroke and dehydration | Covered as illness; take heat seriously in summer |",
+        "value": "| Heat stroke and dehydration | Seek prompt care; treatment may fall under medical cover subject to exclusions |"
+      },
+      {
+        "expected": "Travel insurance does not cover legal costs arising from breaches of local law, such as public behaviour or alcohol-related incidents.",
+        "value": "Insurance may exclude legal expenses and losses related to unlawful conduct or alcohol. Check the law and policy; do not assume legal assistance will pay fines or criminal costs."
+      },
+      {
+        "expected": "If you are travelling with a pre-existing medical condition, ensure it is declared to your insurer to avoid claim rejection.",
+        "value": "Answer health questions accurately and verify whether pre-existing conditions are accepted rather than relying on disclosure alone."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Its conditions require health insurance issued in the UAE and valid during the stay; read the official requirements carefully, as an ordinary travel policy bought abroad may not be accepted for that visa.",
+        "value": "    a: ICP specifies insurance issued within the UAE and valid for 180 days. Check the exact visa conditions; an ordinary policy bought abroad is not automatically acceptable."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-royaume-uni",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage Royaume-Uni : CEAM, ETA et garanties médicales",
+        "expected": "Assurance voyage pour le Royaume-Uni : guide pratique"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Royaume-Uni : CEAM et ETA",
+        "expected": "Assurance voyage Royaume-Uni : guide et conseils"
+      },
+      {
+        "field": "description",
+        "value": "Préparez un séjour au Royaume-Uni depuis la France. Vérifiez la CEAM, l'ETA, le rapatriement, les activités et l'annulation selon votre profil.",
+        "expected": "Préparez votre séjour au Royaume-Uni : soins, assistance, rapatriement et garanties essentielles pour voyager sereinement. Comparez avec Voyelis."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Avant votre départ, vérifiez également les exigences liées à l'ETA (Electronic Travel Authorisation) selon votre nationalité.",
+        "value": "Avant votre départ, vérifiez si vous devez obtenir une ETA (Electronic Travel Authorisation). Les touristes français dispensés de visa en ont généralement besoin, sauf exception ou autre autorisation valable. La [demande officielle](https://www.gov.uk/eta/apply) coûte 20 £ au 20 décembre 2026 ; consultez les [exceptions](https://www.gov.uk/eta/when-not-need-eta)."
+      },
+      {
+        "expected": "La plupart des assureurs exigent un appel préalable à leur plateforme d'assistance avant toute intervention non urgente ; gardez toujours vos numéros de contrat à portée de main.",
+        "value": "Vérifiez les conditions d'accord préalable pour les soins non urgents ; en cas d'urgence, demandez des soins immédiatement puis contactez l'assistance dès que possible."
+      },
+      {
+        "expected": "Si vous avez un âge avancé, assurez-vous de consulter les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties spécifiques.",
+        "value": "Si vous êtes senior, consultez les [offres adaptées aux seniors](product:senior) et vérifiez les limites d'âge ainsi que la prise en charge médicale et les exclusions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Consultez France Diplomatie et le consulat compétent pour votre nationalité et vos dates.\"",
+        "value": "    a: \"Consultez France Diplomatie et GOV.UK pour les formalités applicables à votre nationalité, dont les règles de passeport et d’ETA.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-france",
+    "edits": [
+      {
+        "field": "title",
+        "value": "France travel insurance: EHIC, healthcare costs, skiing and strikes",
+        "expected": "Travel Insurance for France: Healthcare, Skiing and Strikes"
+      },
+      {
+        "field": "seoTitle",
+        "value": "France travel insurance: EHIC and ski rescue",
+        "expected": "Travel Insurance for France: Essential Coverage Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand healthcare reimbursements in France, EHIC and GHIC limits, mountain rescue, transport disruption and Schengen visa insurance criteria.",
+        "expected": "Understand why the EHIC only covers part of your medical costs in France. Learn about ski rescue, strike disruption, and mandatory insurance for Schengen visa holders."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Even if you hold an [EHIC](key:ehic), you are generally required to pay for medical services upfront.",
+        "value": "If eligible for an [EHIC](key:ehic) or UK GHIC, you may still need to pay part or all of the cost upfront depending on the provider."
+      },
+      {
+        "expected": "Crucially, many doctors operate in \"secteur 2,\" where they charge fees above the official government rate. You are responsible for the difference, along with any patient co-payments. Comprehensive travel insurance is designed to cover these remaining gaps and, in many cases, can arrange for direct billing with hospitals to avoid large upfront payments.",
+        "value": "Some doctors operate in secteur 2 with fees above official rates. Patient contributions and excess charges may remain payable; see the [European Commission's French EHIC guide](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/france-european-health-insurance-card_en). A travel medical policy may cover eligible remaining costs and assistance may arrange direct billing on covered hospital admissions."
+      },
+      {
+        "expected": "ensure your policy is fully declared to avoid claim rejections.",
+        "value": "answer medical questions accurately and verify the condition is accepted under your policy."
+      },
+      {
+        "expected": "Medical treatment for heat-related illness is covered, but trip disruption depends on your policy's [natural disasters](key:natural-disasters) clause",
+        "value": "Treatment may be covered under the medical benefit; trip disruption depends on the policy's [natural disasters](key:natural-disasters) clause"
+      },
+      {
+        "expected": "Your policy must offer at least 30,000 in medical expenses and repatriation coverage, valid across the entire Schengen area.",
+        "value": "For applicants subject to the visa insurance requirement, the minimum is €30,000 for emergency medical care, hospitalisation and repatriation, valid throughout the Schengen area and for the required stay. Confirm exemptions and documents with the competent consulate."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. You are treated on the same terms as French residents, who also pay part of the cost. Doctors' fees are reimbursed at 70% of the official rate and hospital care at 80%; extra fees and the patient's share stay with you.",
+        "value": "    a: Not necessarily. For eligible state-system care, reimbursement is generally 70% of official rates for non-hospital care and 80% for hospital care, with exceptions and patient contributions. Extra charges may remain payable."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-spain",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Spain travel insurance: public healthcare, islands and emergency cover",
+        "expected": "Travel Insurance for Spain: Essential Guide for Holidaymakers"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Spain travel insurance: GHIC, islands and medical cover",
+        "expected": "Travel Insurance for Spain: What You Need to Know"
+      },
+      {
+        "field": "description",
+        "value": "Compare medical and evacuation benefits for Spain, including its islands. Check public health card rules, sporting activities, transport and baggage exclusions.",
+        "expected": "Planning a trip to Spain? Understand why the EHIC isn't enough, how private clinics work, and what your travel insurance must cover for islands, city theft, and heatwaves."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In Spain, you can access public centros de salud and public hospitals using your EHIC or GHIC.",
+        "value": "In Spain, eligible holders of an EHIC or UK GHIC can access medically necessary public healthcare on local terms."
+      },
+      {
+        "expected": "they can often arrange direct payment to the facility, sparing you from upfront costs.",
+        "value": "ask whether assistance can arrange a payment guarantee for eligible care; upfront payment may still be necessary."
+      },
+      {
+        "expected": "| Heatwaves in July and August | Ensure your policy covers heatstroke and dehydration as standard illnesses. |",
+        "value": "| Heatwaves in July and August | Seek appropriate care; check the medical benefit and exclusions. |"
+      },
+      {
+        "expected": "| Wildfires | Medical costs are generally covered, but check your policy for [natural disasters](key:natural-disasters) regarding trip disruption. |",
+        "value": "| Wildfires | Medical costs may be covered; check the policy's [natural disasters](key:natural-disasters) and disruption exclusions. |"
+      },
+      {
+        "expected": "ensure you obtain a police report within 24 hours to support a claim.",
+        "value": "report theft promptly and follow the insurer's reporting deadline."
+      },
+      {
+        "expected": "Your policy must cover at least 30,000 in medical expenses and repatriation, valid across the entire [Schengen](key:schengen) area for the duration of your stay.",
+        "value": "For visa applicants subject to the insurance requirement, the minimum is €30,000 for emergency medical care, hospitalisation and repatriation, valid throughout the [Schengen](key:schengen) area for the required stay."
+      },
+      {
+        "expected": "it is vital to disclose these during the quote process to ensure your coverage is valid.",
+        "value": "answer required medical questions accurately and verify whether the conditions are accepted."
+      },
+      {
+        "expected": "Always buy your cancellation cover at the time of booking to protect your financial investment.",
+        "value": "Consider cancellation cover when booking and check its purchase window and covered reasons."
+      },
+      {
+        "expected": "In any emergency, dial 24, which is free to call from any phone in Spain.",
+        "value": "In an emergency in Spain, dial **112**, the free emergency number."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: 112, free from any phone, with operators who speak English in the main tourist areas.",
+        "value": "    a: Call 112 for police, ambulance or fire services. It is the free emergency number in Spain."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-portugal",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage Portugal : CEAM, soins, îles et activités",
+        "expected": "Assurance voyage Portugal : SNS, cliniques privées et risques locaux"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Portugal : CEAM et rapatriement",
+        "expected": "Assurance voyage Portugal : guide santé et garanties"
+      },
+      {
+        "field": "description",
+        "value": "Préparez votre séjour au Portugal avec la CEAM et une couverture adaptée aux soins privés, à Madère et aux Açores, à l'évacuation et aux activités.",
+        "expected": "La CEAM couvre le SNS portugais, mais les cliniques privées en Algarve ou Madère sont coûteuses. Découvrez comment assurer vos soins, votre rapatriement et vos activités."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le SNS (Serviço Nacional de Saúde) est accessible aux titulaires de la CEAM.",
+        "value": "La CEAM valide permet aux personnes éligibles d'accéder aux soins médicalement nécessaires du SNS (Serviço Nacional de Saúde) selon les conditions locales."
+      },
+      {
+        "expected": "Ces cliniques ne reconnaissent pas la CEAM et exigent un paiement immédiat. En cas de doute, composez le numéro du SNS 24 au 808 24 24 24 pour obtenir une orientation médicale.",
+        "value": "Les soins privés hors système public ou conventionné ne sont pas couverts par la CEAM ; l'établissement peut demander un paiement ou une garantie. Pour un problème non urgent, le SNS 24 (+351 808 24 24 24) oriente au Portugal continental. Madère et Porto Santo disposent du +351 800 24 24 20, les Açores du +351 808 24 60 24. En cas d'urgence, composez le 112."
+      },
+      {
+        "expected": "le transfert vers le continent portugais nécessite une logistique complexe.",
+        "value": "un transfert entre îles ou vers le continent peut être nécessaire selon la situation médicale."
+      },
+      {
+        "expected": "| Incendies estivaux | Les frais médicaux sont couverts, mais vérifiez les clauses liées aux [catastrophes naturelles](key:natural-disasters). |",
+        "value": "| Incendies estivaux | Les soins peuvent relever de la garantie médicale ; vérifiez les exclusions et les clauses liées aux [catastrophes naturelles](key:natural-disasters). |"
+      },
+      {
+        "expected": "Si vous êtes soumis à un visa pour entrer dans l’espace Schengen, vous devez impérativement souscrire une assurance voyage couvrant au minimum 30 000 € pour les frais médicaux et le rapatriement.",
+        "value": "Pour les demandes de visa Schengen soumises à l'obligation d'assurance, le minimum est de 30 000 € pour les soins et hospitalisations urgents ainsi que le rapatriement, sur tout le territoire Schengen et la durée requise."
+      },
+      {
+        "expected": "conservez votre CEAM pour les soins courants dans le secteur public, mais privilégiez une assurance privée pour couvrir les imprévus médicaux, le rapatriement et les risques liés à vos activités spécifiques.",
+        "value": "conservez votre CEAM pour les soins médicalement nécessaires du système public, puis comparez les garanties privées pour les frais éligibles, le rapatriement et les activités."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui. SNS 24 (808 24 24 24) conseille par téléphone et oriente vers le bon service. En cas d’urgence, composez le 112.",
+        "value": "    a: Pour un problème non urgent, SNS 24 (+351 808 24 24 24) oriente au Portugal continental. Madère et les Açores ont des lignes régionales. En cas d'urgence, appelez le 112."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-portugal",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Portugal travel insurance: EHIC, island evacuation and activity cover",
+        "expected": "Travel Insurance for Portugal: Healthcare, Islands and Activities"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Portugal travel insurance: GHIC, islands and activities",
+        "expected": "Travel Insurance for Portugal: Essential Coverage Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand Portugal's public healthcare, private medical costs and island evacuation. Compare cover for Madeira, the Azores, surfing and car hire.",
+        "expected": "Planning a trip to Portugal? Learn how the SNS works, why private care in the Algarve matters, and what to look for in your policy regarding island travel, car hire, and activity cover."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "These facilities do not accept the EHIC or GHIC and will expect full payment or a guarantee from your insurer. If you need medical advice, the SNS 24 line (808 24 24 24) is a vital resource that can direct you to the appropriate care.",
+        "value": "Private care outside the state-funded system is not covered by EHIC or GHIC; providers may request payment or an insurance guarantee. For non-urgent advice, mainland Portugal's SNS 24 is +351 808 24 24 24; Madeira and Porto Santo use +351 800 24 24 20, and the Azores +351 808 24 60 24. See [FCDO health advice](https://www.gov.uk/foreign-travel-advice/portugal/health)."
+      },
+      {
+        "expected": "Your policy must provide at least 30,000 in coverage for medical expenses and repatriation, valid across the entire Schengen area for the full duration of your stay.",
+        "value": "Visa applicants subject to the insurance requirement must provide at least €30,000 of emergency medical, hospitalisation and repatriation cover valid throughout the Schengen area for the required stay."
+      },
+      {
+        "expected": "it is critical to declare this during the quote process to ensure your medical cover remains valid.",
+        "value": "answer all required medical questions and verify whether the condition is accepted; disclosure alone does not ensure cover."
+      },
+      {
+        "expected": "This ensures you are covered for private hospital care, emergency repatriation, and trip cancellation, providing peace of mind from the moment you book your travel.",
+        "value": "A suitable policy may cover eligible private care, medical repatriation or cancellation if the relevant benefits are included, subject to their terms, limits and start dates."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes. SNS 24 (808 24 24 24) gives medical advice by phone and can direct you to the right service. For emergencies, call 112.",
+        "value": "    a: For non-emergency advice on the mainland, call SNS 24 (+351 808 24 24 24). Madeira and the Azores have regional numbers. For emergencies, call 112."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-italy",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Italy travel insurance: public healthcare, ski liability and delays",
+        "expected": "Travel Insurance for Italy: Essential Guide for Travellers"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Italy travel insurance: EHIC and mandatory ski liability",
+        "expected": "Travel Insurance for Italy: Essential Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check Italian public healthcare access, mandatory liability cover and helmet rules on alpine ski slopes, and travel insurance for disruption and repatriation.",
+        "expected": "Essential guide to travel insurance for Italy. Understand SSN healthcare, mandatory ski liability, and coverage for strikes and local risks."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Private clinics do not accept these cards and will bill you in full. Always contact your insurer’s emergency assistance team, as they can direct you to appropriate facilities and manage direct payments for care.",
+        "value": "Private providers outside the SSN or its contracted network are not required to accept the cards. Patient contributions may also apply within the SSN. Contact assistance for guidance and possible payment arrangements without delaying urgent care."
+      },
+      {
+        "expected": "Since 1 January 2022, Italian law requires all individuals using ski slopes to hold valid third-party liability insurance.",
+        "value": "Since 1 January 2022, Italian law requires users of alpine ski slopes to hold valid third-party liability insurance. Since the 2025/26 season, compliant helmets are also mandatory regardless of age for the specified winter activities; see [Dolomiti Superski guidance](https://www.dolomitisuperski.com/en/support-and-help/useful-information-and-safety)."
+      },
+      {
+        "expected": "many comprehensive travel insurance policies with a winter sports add-on already include this protection.",
+        "value": "some travel policies with winter sports cover include it, but a general sports benefit does not establish third-party liability compliance."
+      },
+      {
+        "expected": "| Summer heat in cities | Medical treatment for heat-related illness is typically covered as standard illness |",
+        "value": "| Summer heat in cities | Check emergency medical cover and exclusions for heat-related illness |"
+      },
+      {
+        "expected": "| Etna, Stromboli and seismic activity | Medical costs are covered; check policy wording for disruption. See [natural disasters](key:natural-disasters) |",
+        "value": "| Etna, Stromboli and seismic activity | Check medical and disruption benefits and exclusions. See [natural disasters](key:natural-disasters) |"
+      },
+      {
+        "expected": "If you are travelling on a Schengen visa, your insurance must meet specific regulatory standards.",
+        "value": "If you are applying for a Schengen visa subject to the insurance requirement, your insurance must meet specific regulatory standards."
+      },
+      {
+        "expected": "Your policy must provide at least €30,000 in coverage for medical expenses and repatriation across the entire Schengen area.",
+        "value": "It must provide at least €30,000 in emergency medical, hospitalisation and repatriation cover throughout the Schengen area for the required stay."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes. Since 1 January 2022, everyone on Italian ski slopes must have third-party liability insurance. Without it, skiers risk a fine of €100 to €150 and the withdrawal of their ski pass. Helmets are also compulsory.",
+        "value": "    a: Yes. Since 1 January 2022, alpine slope users need valid third-party liability insurance; failure may result in a €100–€150 fine and ski pass withdrawal. Helmets are compulsory for all ages in specified winter sports from the 2025/26 season."
+      },
+      {
+        "expected": "    a: Yes, in the public health service (SSN). Non-urgent visits to an emergency department can carry a fee, and private clinics do not accept the card.",
+        "value": "    a: Yes, for eligible public or SSN-contracted care. Patient contributions may apply, and private providers outside the network do not have to accept the card."
+      }
+    ],
+    "pickReplacements": []
   }
 ]
