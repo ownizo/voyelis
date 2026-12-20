@@ -8,7 +8,13 @@
         "value": "Étudier à l’étranger : quelle assurance pour un semestre, Erasmus ou un stage ?"
       }
     ],
-    "replacements": []
+    "replacements": [],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Elle donne accès aux soins publics du pays d’accueil aux mêmes conditions que les résidents, ce qui est une bonne base. Elle ne paie ni soins privés, ni rapatriement, ni responsabilité civile, ni bagages : beaucoup d’étudiants ajoutent un contrat pour la durée du séjour.\"",
+        "value": "    a: \"Pour un étudiant éligible en séjour temporaire, la CEAM permet les soins médicalement nécessaires dans le système public, selon les conditions locales. Elle ne remplace pas une assurance rapatriement, responsabilité civile ou bagages.\""
+      }
+    ]
   },
   {
     "from": "/travel-insurance/long-stay",
@@ -72,7 +78,50 @@
         "value": "Compare €100,000, €500,000 and higher medical limits according to your destination and circumstances. Understand the Schengen visa minimum."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "As a rule of thumb, you should aim for at least €100,000 for trips within Europe, several hundred thousand euros for most long-haul destinations, and limits in the millions or 'actual cost' coverage for the USA, Canada, or any trip where medical evacuation is a plausible requirement.",
+        "value": "There is no universal safe medical limit. For UK travellers, [MoneyHelper’s guidance](https://www.moneyhelper.org.uk/en/everyday-money/insurance/a-good-travel-insurance-policy) suggests at least £1 million in Europe and £2 million in the USA. Compare destination costs, separate evacuation limits and the policy’s exclusions rather than treating a lower limit as automatically adequate."
+      },
+      {
+        "expected": "| Limit | Typically suits |",
+        "value": "| Limit | Points to consider |"
+      },
+      {
+        "expected": "| €100,000 | Short trips in Europe, with an EHIC/GHIC for public care |",
+        "value": "| €100,000 | Lower than MoneyHelper’s UK guidance for Europe; EHIC/GHIC only applies where eligible |"
+      },
+      {
+        "expected": "| €300,000–€500,000 | Most long-haul trips outside North America |",
+        "value": "| €300,000–€500,000 | Compare emergency treatment and evacuation costs; no universal sufficiency |"
+      },
+      {
+        "expected": "| €1,000,000+ | USA, Canada, long trips, older travellers |",
+        "value": "| €1,000,000+ | Compare higher limits for expensive destinations, longer stays and individual needs |"
+      },
+      {
+        "expected": "| Unlimited / actual costs | Maximum peace of mind, notably for the [USA](key:usa) |",
+        "value": "| Unlimited / actual costs | Review exclusions, terms and separate benefit limits, notably for the [USA](key:usa) |"
+      },
+      {
+        "expected": "which prevents you from having to pay large sums upfront",
+        "value": "which may reduce advance payments subject to authorisation and provider arrangements"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: For short trips within Europe it is often sufficient, especially with an EHIC or GHIC. For the USA, Canada or remote destinations with possible evacuation, it can be used up quickly; higher limits or actual-cost cover are recommended.",
+        "value": "    a: \"There is no universally sufficient amount. UK MoneyHelper suggests at least £1m for Europe and £2m for the USA; check healthcare costs, exclusions, evacuation limits and any EHIC/GHIC entitlement.\""
+      },
+      {
+        "expected": "    a: That the insurer pays the reasonable and customary costs of necessary treatment without a fixed ceiling, subject to the policy's conditions and exclusions. It is not a promise to pay for anything at all.",
+        "value": "    a: \"An actual-cost benefit may have no fixed monetary cap for that benefit, but medical necessity, authorisation, territorial restrictions and exclusions still apply.\""
+      },
+      {
+        "expected": "    a: Usually less than people expect, because the probability of a very large claim is low. The difference between a modest and a high limit is often small compared with the cost of one night in intensive care.",
+        "value": "    a: \"Price differences depend on the policy and traveller. Compare actual quotes with equivalent benefits and exclusions.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-asie-du-sud-est",
@@ -88,7 +137,38 @@
         "value": "Assurance voyage Asie du Sud-Est : itinéraires et garanties"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "| [Vietnam](key:vietnam) | 45 jours sans visa | Rien d’autre d’obligatoire |",
+        "value": "| [Vietnam](key:vietnam) | Exemption jusqu’à 45 jours pour les Français, sous conditions | Vérifiez validité du passeport et formalités propres au séjour |"
+      },
+      {
+        "expected": "Notez que les frontières terrestres entre la Thaïlande et le Cambodge sont fermées : privilégiez l'avion ou un transit via le Laos ou le Vietnam.",
+        "value": "Les passages terrestres et les conseils de sécurité peuvent évoluer. Vérifiez les itinéraires et évitez les zones officiellement déconseillées ; France Diplomatie signale notamment un risque dans les zones frontalières cambodgiennes."
+      },
+      {
+        "expected": "la dengue et autres maladies soudaines doivent être couvertes avec une prise en charge directe à l'hôpital.",
+        "value": "vérifiez les exclusions de maladies soudaines, les plafonds et les modalités d’avance ou de paiement direct ; une prise en charge n’est pas automatique."
+      },
+      {
+        "expected": "les cas graves au Cambodge ou au Laos nécessitent souvent un transfert médicalisé vers Bangkok ou Singapour.",
+        "value": "un transfert médicalisé vers un établissement adapté peut être nécessaire selon la situation et la décision des professionnels et de l’assistance."
+      },
+      {
+        "expected": "le gouvernement britannique déconseille sauf raison impérative la bande de 20 km le long de la frontière Thaïlande–Cambodge, certaines provinces du sud de la Thaïlande et une partie de Mindanao. Les sinistres survenus dans ces zones sont généralement exclus de garantie.",
+        "value": "les avis officiels évoluent. France Diplomatie déconseille formellement les zones frontalières avec le Cambodge à 50 km à la date de cette vérification ; consultez également les avis pour chaque autre région de votre itinéraire et les clauses territoriales du contrat."
+      },
+      {
+        "expected": "L'annulation ne couvre que les événements imprévisibles au moment de la souscription",
+        "value": "Une garantie annulation dépend du motif, de la date de souscription, des exclusions et des frais non récupérables"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Les règles diffèrent : Thaïlande et Philippines 30 jours sans visa, Malaisie en général 90 jours, Vietnam 45 jours pour les Français, Cambodge et Laos avec visa, Sri Lanka avec ETA gratuite. Vérifiez chaque pays avant de partir.\"",
+        "value": "    a: \"Pour un passeport français ordinaire, les exemples de durée et d’exemption ci-dessous dépendent du motif du séjour, du mode d’entrée et des conditions à jour. Vérifiez le consulat et France Diplomatie pour chaque étape.\""
+      }
+    ]
   },
   {
     "from": "/guides/travel-insurance-pre-existing-medical-conditions",
@@ -247,7 +327,30 @@
         "value": "Annulation sans motif (CFAR) : conditions et limites"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Il s'agit d'une option additionnelle que vous pouvez greffer à un contrat d'assurance voyage complet.",
+        "value": "Il peut s’agir d’une option additionnelle sur certains marchés ou d’une formule distincte. La disponibilité du CFAR véritable pour un résident français n’est pas établie par le filtre annulation de Voyelis."
+      },
+      {
+        "expected": "Le CFAR est une pratique très répandue sur le marché nord-américain. En Europe, les assureurs privilégient davantage la garantie « toutes causes justifiées ». Toutefois, certains acteurs commencent à proposer des options d'annulation sans justificatif, souvent assorties d'une franchise plus importante.",
+        "value": "Le CFAR est notamment décrit par les régulateurs américains. En Europe, ne confondez pas une option sans motif avec une garantie « toutes causes justifiées », qui exige un événement répondant aux conditions contractuelles. Vérifiez la disponibilité dans votre pays de résidence."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Non. Le « cancel for any reason » rembourse en général 50 % à 75 % des frais prépayés non remboursables assurés. Seule une garantie annulation classique, pour un motif couvert, peut rembourser jusqu’à 100 %.\"",
+        "value": "    a: \"Le CFAR américain peut prévoir un remboursement partiel, souvent présenté à titre indicatif entre 50 % et 75 %. Le taux exact, le marché, les délais et les exclusions varient ; vérifiez l’offre réelle.\""
+      },
+      {
+        "expected": "    a: \"En général dans un délai court après le premier paiement du voyage — souvent entre 10 et 21 jours selon l’assureur. Passé ce délai, l’option n’est plus disponible pour ce voyage.\"",
+        "value": "    a: \"Certaines options imposent une souscription peu après le premier paiement. Les exemples de 10 à 21 jours ne constituent pas une règle universelle : vérifiez la date limite du contrat.\""
+      },
+      {
+        "expected": "    a: \"En règle générale, non. La plupart des contrats exigent d’annuler au moins 48 à 72 heures avant le départ.\"",
+        "value": "    a: \"Certaines offres exigent une annulation au moins 48 ou 72 heures avant le départ. Vérifiez le délai exact et l’éligibilité de votre contrat.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-annulation-voyage",
@@ -586,7 +689,13 @@
         "value": "Vérifiez les soins au centre médical du navire, l’évacuation sanitaire, les escales, le départ manqué et les modifications d’itinéraire avant votre croisière."
       }
     ],
-    "replacements": []
+    "replacements": [],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Non. Le centre médical du navire est une structure privée : la carte n’y est pas acceptée, même dans les eaux européennes. Seule une assurance voyage couvre les soins à bord.\"",
+        "value": "    a: \"La CEAM ne garantit pas les soins facturés par un prestataire privé à bord. Vérifiez les garanties de votre assurance, les arrangements du croisiériste et la prise en charge éventuelle auprès de votre caisse.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-etats-unis",
@@ -597,7 +706,38 @@
         "value": "Frais médicaux aux États-Unis : adapter votre assurance voyage au coût des soins"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Il est fréquent que les hôpitaux exigent une preuve de solvabilité ou une garantie de paiement avant d'engager des soins qui ne présentent pas un caractère d'urgence vitale immédiate.",
+        "value": "Les soins non urgents peuvent nécessiter une garantie de paiement. La règle fédérale [EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights) impose aux services d’urgence concernés un examen et, le cas échéant, la stabilisation ou un transfert approprié, indépendamment de la capacité de paiement ; cela ne signifie pas que les soins sont gratuits."
+      },
+      {
+        "expected": "évitant ainsi d'avancer des sommes colossales",
+        "value": "sous réserve de l’autorisation de l’assistance et des arrangements avec l’établissement"
+      },
+      {
+        "expected": "Indispensable dans un pays où les indemnisations en cas de dommages causés à autrui peuvent atteindre des sommets, notamment si vous louez un véhicule ou du matériel sportif.",
+        "value": "Vérifiez la responsabilité civile vie privée, ses plafonds et exclusions. Elle ne remplace pas l’assurance automobile obligatoire ni les garanties du loueur."
+      },
+      {
+        "expected": "Contactez le **numéro d'assistance** de votre assureur avant toute admission à l'hôpital, sauf en cas d'urgence vitale absolue.",
+        "value": "En cas d’urgence, demandez les soins nécessaires sans attendre une autorisation ; contactez le **numéro d'assistance** dès que possible. Pour les soins non urgents, suivez les modalités du contrat."
+      },
+      {
+        "expected": "Ne signez aucun document d'engagement de paiement sans avoir obtenu l'aval de votre plateforme d'assistance.",
+        "value": "Pour les engagements financiers non urgents, demandez une explication des frais et contactez l’assistance ; ne retardez pas des soins nécessaires pour obtenir son accord."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Non. Ni l’ESTA ni le visa touristique ne l’exigent. Mais les hôpitaux américains facturent tout aux non-résidents : partir sans plafond médical élevé est un risque financier majeur.\"",
+        "value": "    a: \"Pour un séjour touristique ordinaire, l’ESTA et le visa de tourisme n’imposent généralement pas cette assurance. Les exigences d’autres visas diffèrent. Les soins peuvent entraîner des frais importants.\""
+      },
+      {
+        "expected": "    a: \"Non. La CEAM ne couvre que les soins publics en Europe, et l’Assurance maladie ne rembourse les soins d’urgence hors d’Europe que sur la base des tarifs français, très loin des prix américains.\"",
+        "value": "    a: \"La CEAM n’est pas valable aux États-Unis. Pour un assuré français, certains soins urgents et imprévus peuvent éventuellement être remboursés au retour selon les règles de l’Assurance maladie, sans garantie de prise en charge.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-france",
@@ -619,7 +759,13 @@
         "value": "Assurance voyage Indonésie : îles, soins et évacuation"
       }
     ],
-    "replacements": []
+    "replacements": [],
+    "faqReplacements": [
+      {
+        "expected": "    a: Les blessures relèvent des frais médicaux. Les frais liés à un aéroport fermé ou un vol annulé dépendent des clauses d’interruption et de catastrophe naturelle.",
+        "value": "    a: \"Les blessures pendant une éruption peuvent relever des frais médicaux si l’événement et le territoire ne sont pas exclus. Les pertes de voyage dépendent de garanties distinctes.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-espagne",
@@ -630,7 +776,20 @@
         "value": "Assurance voyage Espagne : CEAM, soins privés et îles"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "| Canicules (juillet/août) | Coup de chaleur et déshydratation couverts comme maladie |",
+        "value": "| Canicules (juillet/août) | Vérifier les garanties médicales et exclusions pour coup de chaleur et déshydratation |"
+      },
+      {
+        "expected": "| Incendies de forêt | Frais médicaux et couverture en cas de perturbation du voyage |",
+        "value": "| Incendies de forêt | Vérifier séparément soins et perturbations : garanties, exclusions et événements connus |"
+      },
+      {
+        "expected": "| Vols (Barcelone/Madrid) | Plafonds d’indemnisation pour objets de valeur et nécessité de plainte sous 24 h |",
+        "value": "| Vols (Barcelone/Madrid) | Plafonds pour objets de valeur, dépôt de plainte et délai défini par le contrat |"
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-italie",
@@ -725,7 +884,18 @@
         "value": "Comparez les garanties pour les soins privés, les activités en cenote, la saison des ouragans et les déplacements en voiture de location au Mexique."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Le mal des montagnes est couvert au titre de maladie, mais l'ascension de volcans peut nécessiter une extension de garantie.",
+        "value": "Vérifiez la prise en charge du mal des montagnes et les restrictions d’altitude ou d’activité, notamment pour l’ascension de volcans."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Les soins en cas de blessure, oui. L’annulation ou les frais supplémentaires dus à un ouragan dépendent du contrat et de la date de souscription ; une tempête déjà nommée et annoncée n’est en général plus assurable.",
+        "value": "    a: \"Les soins après une blessure peuvent être couverts selon les conditions. Les garanties d’annulation ou de frais supplémentaires et les événements connus doivent être vérifiés séparément.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-maldives",
@@ -767,7 +937,13 @@
         "value": "Vérifiez les formalités eTravel, les conditions d’évacuation depuis les îles, la plongée et les risques liés aux typhons avant de comparer votre assurance."
       }
     ],
-    "replacements": []
+    "replacements": [],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Les frais médicaux après un accident ou une maladie pendant un typhon, oui. L’annulation ou le retard seulement si la tempête n’était ni nommée ni annoncée lors de la souscription et si le contrat prévoit cette garantie.\"",
+        "value": "    a: \"Les frais médicaux après un accident ou une maladie pendant un typhon peuvent être couverts, selon les exclusions ; l’annulation ou le retard dépend de garanties distinctes et des événements déjà connus.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-maroc",
@@ -920,7 +1096,13 @@
         "value": "Assurance voyage longue durée : séjours de 3 mois et plus"
       }
     ],
-    "replacements": []
+    "replacements": [],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Parfois, si vous le demandez avant la date de fin et sans sinistre en cours. Tous les assureurs ne l’acceptent pas ; sinon il faut un nouveau contrat souscrit depuis l’étranger, souvent avec un délai de carence.\"",
+        "value": "    a: \"Certains assureurs acceptent une prolongation avant échéance, sous conditions. Un nouveau contrat souscrit depuis l’étranger n’est pas toujours accessible et peut comporter un délai de carence.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-annulation-seule-ou-multirisque",
