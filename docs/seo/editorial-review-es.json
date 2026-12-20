@@ -2057,5 +2057,246 @@
         "value": "      note: \"La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación.\""
       }
     ]
+  },
+  {
+    "from": "/es/guias/cancelar-viaje-por-miedo",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Para que un seguro de cancelación sea efectivo, debe existir un hecho objetivo, documentado y ajeno a tu voluntad, como una enfermedad, un accidente o el fallecimiento de un familiar.",
+        "value": "En la cancelación convencional, debe concurrir un motivo amparado por el contrato, normalmente documentado, como una enfermedad, accidente o fallecimiento en las circunstancias previstas."
+      },
+      {
+        "expected": "la mejor estrategia es contratar una póliza con cobertura de [cancelación por cualquier motivo](key:cfar) o priorizar reservas que permitan la cancelación gratuita.",
+        "value": "valora reservas flexibles o una cobertura de [cancelación por cualquier motivo](key:cfar) si existe para tu residencia y perfil, comprobando porcentajes, plazos y exclusiones."
+      },
+      {
+        "expected": "mientras que los servicios de experiencias y traslados son gestionados por Viator.",
+        "value": "y las experiencias se reservan por separado a través de Viator. Voyelis puede recibir comisión por reservas o contrataciones mediante sus enlaces."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Algunas pólizas cubren la cancelación si la recomendación se publica después de contratar. En un viaje combinado, la ley permite resolver sin penalización ante circunstancias inevitables y extraordinarias.",
+        "value": "    a: \"Algunas pólizas incluyen este motivo con condiciones. En viajes combinados, pueden existir derechos de resolución sin penalización si hay circunstancias inevitables y extraordinarias en el destino que afectan significativamente a la ejecución o al transporte hasta allí.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/desastres-naturales-seguro-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "los gastos médicos y la repatriación suelen estar cubiertos bajo las garantías estándar de asistencia en viaje.",
+        "value": "comprueba si las garantías médicas y de repatriación incluyen las lesiones producidas por ese suceso y sus condiciones."
+      },
+      {
+        "expected": "| Gastos médicos cubiertos |",
+        "value": "| Posible cobertura según causas y exclusiones |"
+      },
+      {
+        "expected": "| Cubierta |",
+        "value": "| Según límites, necesidad médica y autorización |"
+      },
+      {
+        "expected": "el evento deja de ser un riesgo incierto. Si contratas tu póliza después de que el suceso haya sido anunciado o sea de conocimiento público, las consecuencias derivadas de este no estarán cubiertas.",
+        "value": "el evento puede considerarse conocido según el contrato. Las consecuencias pueden quedar excluidas si el suceso estaba anunciado o era conocido al contratar; no existe una regla universal basada únicamente en el nombre de la tormenta."
+      },
+      {
+        "expected": "asistencia y transporte alternativo en caso de cancelación, independientemente de si el motivo es un desastre natural.",
+        "value": "asistencia y elección entre reembolso o transporte alternativo cuando concurran los requisitos de la normativa, aunque el motivo sea un desastre natural."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Solo si tu póliza incluye los desastres naturales o una recomendación oficial de no viajar como causa cubierta y la contrataste antes de que la tormenta tuviera nombre o se anunciara. El simple miedo no suele cubrirse.",
+        "value": "    a: \"Depende del motivo cubierto, de cuándo se anunció el riesgo, de la fecha de contratación y de las exclusiones. Una tormenta con nombre puede ser relevante para algunas pólizas; el temor por sí solo normalmente no basta.\""
+      },
+      {
+        "expected": "    a: En un viaje combinado, el organizador debe ofrecer una alternativa o reembolsar. El seguro puede cubrir los gastos que nadie más reembolse.",
+        "value": "    a: \"En un viaje combinado, el organizador debe cumplir sus obligaciones según las circunstancias. El seguro puede cubrir determinados gastos no recuperables si están incluidos y se cumplen sus requisitos.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/huelgas-disturbios-guerra-terrorismo-seguro-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "las huelgas pueden estar cubiertas si no fueron anunciadas previamente, mientras que los actos de terrorismo tienen una cobertura médica frecuente pero una protección por cancelación limitada. La guerra y los viajes a zonas desaconsejadas por autoridades suelen estar excluidos de forma sistemática.",
+        "value": "algunas pólizas incluyen huelgas o determinados gastos médicos por incidentes de violencia; la guerra, el terrorismo o las advertencias oficiales pueden estar sujetos a exclusiones, incluso de asistencia médica. Comprueba el contrato."
+      },
+      {
+        "expected": "| Retraso o pérdida de conexión cubiertos si no estaba anunciada |",
+        "value": "| Posible cobertura de retraso o conexión según causas, avisos previos y contrato |"
+      },
+      {
+        "expected": "| Gastos médicos a menudo cubiertos; interrupción sujeta a condiciones |",
+        "value": "| Comprobar si están incluidos gastos médicos e interrupción |"
+      },
+      {
+        "expected": "| Gastos médicos frecuentes; cancelación limitada; algunas pólizas excluyen |",
+        "value": "| Gastos médicos y cancelación sujetos a condiciones y posibles exclusiones |"
+      },
+      {
+        "expected": "| Excluido |",
+        "value": "| Frecuentemente excluido; verificar excepciones y contrato |"
+      },
+      {
+        "expected": "| Excluido, incluyendo gastos médicos |",
+        "value": "| Puede estar excluido, incluidos gastos médicos, según autoridad y condiciones aplicables |"
+      },
+      {
+        "expected": "Si una zona es desaconsejada antes de tu partida, muchas pólizas anulan su cobertura, incluso en el ámbito sanitario.",
+        "value": "Si una zona se desaconseja antes de partir, algunas exclusiones pueden limitar la cobertura, incluso sanitaria; consulta qué autoridad reconoce el contrato y el alcance de la cláusula."
+      },
+      {
+        "expected": "Situación a 8 de diciembre de 2026, según datos de [Flight-Delayed.com](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights). Los planes pueden variar; verifica siempre con tu aerolínea.",
+        "value": "Como referencia histórica, [Flight-Delayed.com](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights) publicó un calendario el 8 de diciembre de 2026. Varias convocatorias han cambiado o se han cancelado desde entonces; por ejemplo, la [huelga aeroportuaria prevista en París se desconvocó](https://www.flight-delayed.com/en/news/2026/12/15/paris-airport-strike-17-20-december-2026). No utilices el listado inicial para planificar ni asumir una compensación; consulta los avisos actualizados de tu aerolínea."
+      },
+      {
+        "expected": "| Fechas | Ubicación | Personal | ¿Compensación aerolínea? |\n| --- | --- | --- | --- |\n| 21 dic - 7 ene | Barcelona El Prat | Seguridad | No |\n| 9 dic - 9 ene | Aeropuertos belgas | Controladores (skeyes) | No |\n| 14 de diciembre | Roma Fiumicino/Ciampino | Handling/Seguridad | Normalmente no |\n| 15 de diciembre | Bolonia | Controladores | No |\n| 17 - 20 diciembre | París CDG y Orly | Personal ADP | Normalmente no |\n| 18 dic - 7 ene | Italia | Transporte aéreo | No aplica |\n| 19 - 23 diciembre | easyJet Portugal | Tripulantes | Sí (personal propio) |",
+        "value": "La compensación depende de la incidencia real, la normativa aplicable y de si el transportista acredita las condiciones de una circunstancia extraordinaria; no se determina solamente por el nombre del sindicato o del aeropuerto."
+      },
+      {
+        "expected": "Independientemente de la huelga, la aerolínea tiene la obligación de ofrecer asistencia y transporte alternativo.",
+        "value": "En las incidencias cubiertas por el régimen europeo, existen derechos de asistencia y, cuando corresponda, de elección entre reembolso o transporte alternativo."
+      },
+      {
+        "expected": "si la huelga no era un \"suceso conocido\" al contratar.",
+        "value": "cuando la causa figura en la póliza y se cumplen los requisitos sobre avisos previos y fechas."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-cancelacion-motivos-tasados-o-justificados",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Si surge una urgencia laboral, un atasco imprevisto o una enfermedad leve que no requiere hospitalización pero impide viajar, no tendrás cobertura.",
+        "value": "Una urgencia laboral, un atasco o una enfermedad leve pueden no estar cubiertos si no encajan en las causas y requisitos del producto."
+      },
+      {
+        "expected": "La cobertura se activa ante cualquier evento que cumpla estas condiciones:",
+        "value": "Algunos contratos utilizan condiciones como estas, sin perjuicio de sus definiciones y exclusiones:"
+      },
+      {
+        "expected": "A cambio de esta libertad, el reembolso es parcial, oscilando habitualmente entre el 50 % y el 75 % del importe.",
+        "value": "En ejemplos de productos de EE. UU., el reembolso parcial suele estar entre el 50 % y el 75 % del importe asegurado. Los porcentajes y la disponibilidad en España y otros países dependen del producto."
+      },
+      {
+        "expected": "| Baja | A menudo porcentual | Incluida en el reembolso parcial |",
+        "value": "| Según contrato | Puede ser porcentual | Reembolso parcial según contrato |"
+      },
+      {
+        "expected": "| El más bajo | Más alto | El más alto |",
+        "value": "| Variable | Variable | Puede tener un suplemento |"
+      },
+      {
+        "expected": "indicando si se trata de «Motivos tasados» o «Cualquier motivo justificado», con enlaces directos al IPID y a las condiciones generales de cada aseguradora.",
+        "value": "según las características que se muestran en el catálogo de HelloSafe. Consulta el IPID y las condiciones; si no aparecen en la oferta, solicítalos antes de contratar."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Motivos enumerados uno a uno en la póliza: enfermedad grave, accidente, fallecimiento de un familiar cercano, daños en la vivienda, despido… Si tu motivo no está en la lista, se rechaza.\"",
+        "value": "    a: \"Son causas enumeradas en la póliza, como ciertos supuestos de enfermedad, accidente o daños. Verifica la definición, exclusiones y la documentación necesaria.\""
+      },
+      {
+        "expected": "    a: \"Cualquier hecho externo, repentino, imprevisible, ajeno a tu voluntad y que puedas demostrar con documentos. Mucho más amplio que una lista, pero no es una cancelación libre.\"",
+        "value": "    a: \"Es una denominación que puede abarcar hechos justificados además de listas cerradas, pero la definición, requisitos y exclusiones dependen del contrato. No equivale a cancelación libre.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-cancelacion-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Esto incluye:",
+        "value": "Según las partidas admitidas por tu póliza, puede incluir:"
+      },
+      {
+        "expected": "incluyendo cualquier imprevisto ajeno a tu voluntad que puedas acreditar documentalmente.",
+        "value": "incluyendo determinados imprevistos justificados conforme a las condiciones y exclusiones."
+      },
+      {
+        "expected": "Un motivo que ya existía al momento de contratar la póliza o que era previsible nunca estará cubierto.",
+        "value": "Los hechos anteriores, previsibles o conocidos al contratar pueden estar excluidos según la póliza."
+      },
+      {
+        "expected": "La cobertura comienza el día de la contratación; cada día que pasa sin seguro es un periodo de riesgo.",
+        "value": "La cobertura comienza en la fecha de efecto y, si existe, tras la carencia prevista por el contrato."
+      },
+      {
+        "expected": "para que todos los motivos de cancelación queden cubiertos.",
+        "value": "para poder activar las garantías contratadas, que siempre están limitadas por causas y exclusiones."
+      },
+      {
+        "expected": "Debes declarar el **coste total del viaje para todo el grupo**, incluyendo lo que queda por pagar.",
+        "value": "Calcula los **gastos no recuperables de las personas aseguradas** y confirma si deben declararse compromisos de pago pendientes."
+      },
+      {
+        "expected": "Si aseguras una cantidad inferior al coste real, el reembolso será proporcional.",
+        "value": "Si el capital asegurado es inferior al gasto real, pueden aplicarse límites o reglas de proporcionalidad según la póliza."
+      },
+      {
+        "expected": "y la aseguradora solo cubrirá los costes que correspondían al día del suceso.",
+        "value": "y algunas pólizas limitan los gastos que se habrían podido evitar cancelando a tiempo."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Sí, pero cuanto antes mejor. Muchas aseguradoras exigen contratarlo en un plazo determinado tras la reserva, y un motivo que ya existía al contratar nunca está cubierto.",
+        "value": "    a: \"Puede ser posible dentro del plazo que establece el contrato, a menudo desde la primera reserva. Las causas conocidas o anteriores suelen estar excluidas.\""
+      },
+      {
+        "expected": "    a: No. Cambiar de idea sin un motivo cubierto no se reembolsa. Solo las pólizas de «cancelación por cualquier causa», poco habituales y más caras, lo contemplan, normalmente con un reembolso parcial.",
+        "value": "    a: \"Una cobertura convencional exige un motivo cubierto. La cancelación por cualquier motivo (CFAR), cuando está disponible, puede reembolsar una parte, con plazos y restricciones; no equivale a causa justificada.\""
+      },
+      {
+        "expected": "    a: El coste total no reembolsable del viaje para todo el grupo — vuelos, alojamiento, excursiones y señales —, no solo lo que ya has pagado.",
+        "value": "    a: \"El importe asegurable según el contrato, normalmente los gastos no recuperables de las personas aseguradas; comprueba el tratamiento de pagos pendientes y límites por persona.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-solo-cancelacion-o-completo",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "| Sí | A menudo (si incluye cancelación) |",
+        "value": "| Solo por causas y gastos previstos | Si se contrata la garantía y se cumplen sus requisitos |"
+      },
+      {
+        "expected": "| Gastos médicos en el extranjero | No | Sí |\n| Repatriación y asistencia | No | Sí |",
+        "value": "| Gastos médicos en el extranjero | Normalmente no | Según cobertura y límites |\n| Repatriación y asistencia | Normalmente no | Según cobertura y condiciones |"
+      },
+      {
+        "expected": "Es indispensable si:",
+        "value": "Conviene valorar especialmente una póliza con las garantías adecuadas si:"
+      },
+      {
+        "expected": "mientras que la cancelación protege tu bolsillo antes de iniciar el viaje, el seguro completo es tu red de seguridad durante el mismo.",
+        "value": "la cancelación se refiere principalmente a los gastos previos, mientras que una póliza completa puede añadir asistencia durante el viaje si se cumplen sus condiciones."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Sí, elige el tipo de viaje «Solo cancelación»: el comparador muestra ofertas pensadas para proteger el coste del viaje.\"",
+        "value": "    a: \"Consulta la modalidad de cancelación en el comparador. La disponibilidad de pólizas solo cancelación depende de residencia y perfil; confirma que no se trate de una garantía incluida en otra modalidad.\""
+      },
+      {
+        "expected": "    a: \"El reembolso de los gastos no reembolsables si tienes que cancelar antes de salir —y a menudo interrumpir el viaje— por una causa prevista en la póliza: enfermedad, accidente, fallecimiento de un familiar, etc.\"",
+        "value": "    a: \"Puede reembolsar gastos no recuperables si cancelas por una causa prevista. La interrupción durante el viaje es otra garantía que debe estar incluida expresamente.\""
+      }
+    ],
+    "pickReplacements": []
   }
 ]
