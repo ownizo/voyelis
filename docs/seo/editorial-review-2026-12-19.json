@@ -6514,5 +6514,2276 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/guides/lost-stolen-luggage-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Lost, delayed or stolen luggage: airline claims and insurance",
+        "expected": "Lost, Stolen or Delayed Luggage: A Guide to Insurance Claims"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Lost luggage and travel insurance: how to claim",
+        "expected": "Lost or Stolen Luggage: Travel Insurance Claims Guide"
+      },
+      {
+        "field": "description",
+        "value": "Report missing luggage, check airline liability and claim deadlines, and find out which costs a travel insurance policy may reimburse.",
+        "expected": "Learn how to manage lost, delayed or stolen luggage. Understand airline liability, insurance coverage, essential documentation, and how to successfully file your claim."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "If your luggage goes missing, is delayed or arrives damaged, your first point of contact must always be the airline. While airlines have a legal responsibility for your bags under the Montreal Convention, travel insurance acts as a vital secondary layer, covering essential purchases during delays, theft outside of airport custody, and providing higher compensation limits. Understanding the distinction between these two protections is essential for a successful claim.",
+        "value": "If checked baggage fails to arrive or arrives damaged, report the incident to your airline. If belongings are stolen elsewhere, report the theft to local police and your insurer. A policy with baggage cover may contribute towards necessary purchases, lost belongings or theft, subject to the contract and any compensation from the carrier."
+      },
+      {
+        "expected": "For international travel, the Montreal Convention dictates that airlines are liable for checked baggage issues. Your immediate priority upon discovering a problem is to visit the airline's baggage desk before exiting the arrivals hall. You must obtain a Property Irregularity Report (PIR), which serves as the official record of the incident. Without this reference number, your subsequent insurance claim will likely be rejected.",
+        "value": "Where the Montreal Convention applies, airline liability for baggage is generally capped at 1,519 Special Drawing Rights per passenger, not per suitcase, unless a higher declaration of interest was accepted. This limit, effective 28 December 2024, is not an automatic payout: keep evidence of your actual loss. See the [ICAO liability limits](https://www.icao.int/news/international-air-travel-liability-limits-set-increase-enhancing-customer-compensation-0). Visit the airline's baggage desk promptly, ideally before leaving arrivals, and request a Property Irregularity Report (PIR). If this is not possible, report the problem through the airline's official channel as soon as possible. The PIR is useful evidence but does not replace a written claim."
+      },
+      {
+        "expected": "Travel insurance is designed to cover the gaps left by airline liability. While airlines may offer limited compensation, your insurance policy can provide more comprehensive support.",
+        "value": "Compare the baggage benefit, excess, single-item limits and exclusions. Travel insurance may supplement airline compensation, but it does not necessarily cover every shortfall or pay twice for the same loss."
+      },
+      {
+        "expected": "Avoid these common pitfalls to ensure your claim is processed smoothly:",
+        "value": "Check the following conditions before relying on your policy:"
+      },
+      {
+        "expected": "Most policies explicitly exclude valuables packed in checked luggage; these should always be carried in your hand luggage.",
+        "value": "Some contracts exclude or limit valuables in checked baggage. Carry them in cabin baggage where permitted by applicable security and airline rules."
+      },
+      {
+        "expected": "If the value of your gear exceeds these limits, you may need to purchase additional specific coverage.",
+        "value": "If your equipment is worth more than those limits, check whether separate specialist cover is available before relying on it."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Report it at the airline's baggage desk before leaving the arrivals hall and get a Property Irregularity Report (PIR) with a reference number. Keep your boarding pass and baggage tag.",
+        "value": "    a: Report it promptly, ideally at the airline baggage desk before leaving arrivals, and request a Property Irregularity Report (PIR). Keep your baggage tag and boarding pass, then submit a separate written claim."
+      },
+      {
+        "expected": "    a: Often under personal belongings, with a single-item limit and an excess, and only if it was not left unattended. A police report within a short deadline is usually required.",
+        "value": "    a: It depends on the contract. Check whether phones are insured, single-item limits, any excess, theft exclusions and the deadline for police and insurer notifications."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/bagages-perdus-voles-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Bagages perdus, volés ou retardés : recours et assurance voyage",
+        "expected": "Bagages perdus, volés ou retardés : guide pratique de l'assurance voyage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Bagages perdus ou volés : recours et assurance",
+        "expected": "Assurance bagage : perte, vol et retard en voyage"
+      },
+      {
+        "field": "description",
+        "value": "Que faire si votre valise n'arrive pas ? Consultez les délais de réclamation, la responsabilité du transporteur et les conditions de l'assurance bagages.",
+        "expected": "La compagnie aérienne est votre premier recours. L'assurance voyage complète cette protection. Découvrez les délais, justificatifs et exclusions pour vos bagages."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En cas de perte, de retard ou de détérioration de vos bagages lors d'un vol, la responsabilité de la compagnie aérienne constitue votre premier recours. L'assurance voyage intervient ensuite en complément pour couvrir les achats de première nécessité, le vol de vos effets personnels durant votre séjour ou pour pallier les plafonds limités imposés par les transporteurs. Une gestion rigoureuse de vos justificatifs est indispensable pour obtenir une indemnisation.",
+        "value": "Si votre bagage enregistré est perdu, retardé ou endommagé, signalez-le à la compagnie aérienne. En cas de vol ailleurs pendant le séjour, contactez les autorités locales et votre assureur. Selon le contrat, une garantie bagages peut compléter l'indemnisation du transporteur ou financer certains achats indispensables, sans constituer un remboursement automatique."
+      },
+      {
+        "expected": "Pour les vols internationaux, la convention de Montréal encadre la responsabilité des transporteurs. Si vos bagages enregistrés sont perdus, retardés ou endommagés, vous devez impérativement signaler l'incident au comptoir de la compagnie avant de quitter la zone d'arrivée. Vous recevrez alors un constat d'irrégularité bagage (PIR), document indispensable pour toute démarche ultérieure.",
+        "value": "Lorsque la convention de Montréal s'applique, le plafond général de responsabilité est de 1 519 droits de tirage spéciaux par passager, et non par valise, sauf déclaration spéciale de valeur acceptée. Depuis le 28 décembre 2024, ce plafond ne constitue pas un forfait : il faut justifier le préjudice. Consultez la [révision des plafonds publiée par l'OACI](https://www.icao.int/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_fr.pdf). Signalez l'incident dès que possible au comptoir bagages, idéalement avant de quitter la zone d'arrivée. Demandez un constat d'irrégularité bagage (PIR) ; si le guichet est fermé, utilisez le canal officiel du transporteur. Ce constat est une preuve utile mais ne remplace pas la réclamation écrite."
+      },
+      {
+        "expected": "L'assurance voyage souscrite via un intermédiaire comme HelloSafe ne remplace pas la responsabilité de la compagnie, mais elle offre des garanties additionnelles essentielles.",
+        "value": "Les contrats comparés via Voyelis et distribués par HelloSafe peuvent comprendre une garantie bagages. Elle ne remplace pas la responsabilité du transporteur ; vérifiez son plafond, sa franchise, les exclusions et la coordination avec l'indemnisation de la compagnie."
+      },
+      {
+        "expected": "De même, l'absence de dépôt de plainte auprès des autorités locales en cas de vol entraîne systématiquement un refus d'indemnisation. Enfin, les objets de valeur ne doivent jamais être placés en soute, et l'indemnité versée prend souvent en compte la vétusté de vos biens.",
+        "value": "En cas de vol, respectez les obligations de déclaration et les justificatifs prévus par le contrat, notamment le dépôt de plainte lorsque celui-ci est exigé. Certains contrats limitent ou excluent les objets de valeur placés en soute ; transportez-les en cabine si les règles de sûreté le permettent. L'indemnité peut aussi tenir compte de la vétusté."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Signalez-le au comptoir bagages de la compagnie avant de quitter la zone d’arrivée et obtenez un constat d’irrégularité bagage (PIR) avec un numéro de dossier. Gardez carte d’embarquement et étiquette bagage.",
+        "value": "    a: Signalez la perte rapidement, idéalement au comptoir bagages avant de quitter la zone d’arrivée. Demandez un constat d’irrégularité (PIR), gardez vos justificatifs et adressez ensuite une réclamation écrite."
+      },
+      {
+        "expected": "    a: Souvent au titre des bagages et effets personnels, avec un plafond par objet et une franchise, à condition qu’il n’ait pas été laissé sans surveillance. Un dépôt de plainte rapide est généralement exigé.",
+        "value": "    a: Cela dépend du contrat. Vérifiez les exclusions visant les téléphones, le plafond par objet, la franchise, les circonstances du vol et les délais de déclaration."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/stolen-passport-abroad",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Stolen passport abroad: emergency documents and insurance",
+        "expected": "What to do if your passport is stolen while travelling abroad"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Stolen passport abroad: what to do next",
+        "expected": "Stolen Passport Abroad: What to Do and Insurance Cover"
+      },
+      {
+        "field": "description",
+        "value": "Find out how to report a stolen passport, request emergency consular help and check whether your insurance covers extra travel or document fees.",
+        "expected": "Discover the essential steps to take if your passport is stolen abroad, from securing emergency travel documents to understanding how your travel insurance policy may cover the associated costs."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Obtain a written police report, as this is essential for both your embassy application and any future insurance claim. Ideally, do this within 24 hours of the incident.",
+        "value": "Request written proof of the report and keep it for the authorities and the insurer. Aim to report within 24 hours where possible, but check whether your passport authority or insurer requires another deadline."
+      },
+      {
+        "expected": "You will likely need to provide your police report, a passport-sized photo, and any copies of your original passport you may have.",
+        "value": "Check the exact application requirements with the issuing authority. British travellers should follow the [GOV.UK passport cancellation instructions](https://www.gov.uk/report-a-lost-or-stolen-passport); when applying for a UK emergency travel document, cancellation is part of that application."
+      },
+      {
+        "expected": "| Cash stolen with the passport | Low limits, police report required |",
+        "value": "| Cash stolen with the passport | Only if covered; check cash limits and evidence requirements |"
+      },
+      {
+        "expected": "If you are an EU citizen and your home country does not have an embassy or consulate in your current location, you are entitled to seek consular assistance from any other EU member state's embassy.",
+        "value": "If you are an EU citizen in a country outside the EU where your own country is not represented, you may seek consular assistance from another EU country's embassy or consulate."
+      },
+      {
+        "expected": "to help you reach your destination.",
+        "value": "to enable a single journey home or to another qualifying destination, subject to the issuing authority's decision."
+      },
+      {
+        "expected": "For further official guidance on securing travel documentation, consult the [GOV.UK emergency travel document](https://www.gov.uk/emergency-travel-document) information.",
+        "value": "British passport holders can consult the [GOV.UK emergency travel document](https://www.gov.uk/emergency-travel-document) service for eligibility, fees and application requirements. Other nationals should consult their own passport authority."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: EU citizens can ask any other EU country's embassy or consulate for help and, where conditions are met, an EU emergency travel document.",
+        "value": "    a: EU citizens who are unrepresented in a country outside the EU may request help at another EU country's embassy or consulate, including an EU emergency travel document if eligible."
+      },
+      {
+        "expected": "    a: Yes. Embassies and insurers usually require a police report of the theft or loss, ideally within 24 hours.",
+        "value": "    a: Report theft promptly and ask for written evidence. Police reporting requirements depend on the passport authority and insurance contract; check their deadlines rather than assuming a universal 24-hour rule."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/passeport-vole-etranger",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Passeport volé à l’étranger : démarches consulaires et assurance",
+        "expected": "Passeport volé à l’étranger : démarches et couverture assurance"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Passeport volé à l’étranger : que faire ?",
+        "expected": "Passeport volé en voyage : démarches et prise en charge"
+      },
+      {
+        "field": "description",
+        "value": "Déclarez le vol du passeport, contactez le consulat et vérifiez les garanties de votre assurance pour les documents d'urgence, le transport et l'hébergement.",
+        "expected": "Passeport volé en voyage ? Suivez ces étapes pour obtenir un document d’urgence et découvrez comment votre assurance voyage peut couvrir les frais induits par cette situation."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le vol de votre passeport à l’étranger est une situation stressante qui exige une réaction méthodique. Si HelloSafe agit en tant qu’intermédiaire pour vos contrats, rappelez-vous que seule l’administration consulaire est habilitée à remplacer vos documents officiels. Votre assurance voyage ne remplace pas votre passeport, mais elle peut prendre en charge certains frais logistiques imprévus.",
+        "value": "Le vol d'un passeport à l'étranger exige de prévenir les autorités compétentes. Voyelis permet de comparer des assurances distribuées par HelloSafe, mais les documents de voyage relèvent des autorités de délivrance. Selon votre contrat, certains frais liés à l'obtention d'un titre provisoire peuvent être remboursés."
+      },
+      {
+        "expected": "La première étape indispensable consiste à vous rendre au commissariat de police le plus proche pour effectuer une déclaration de vol. Ce document officiel est requis par les autorités consulaires et par votre assureur pour toute demande d’indemnisation. Tentez d’effectuer cette démarche dans les 24 heures suivant la perte.",
+        "value": "Si vous êtes de nationalité française, déclarez le vol à la police locale ainsi qu'à l'ambassade ou au consulat le plus proche, conformément à [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F21247). Demandez un justificatif et effectuez les démarches sans attendre, dans les 24 heures si possible. Vérifiez séparément le délai de déclaration prévu par l'assurance."
+      },
+      {
+        "expected": "Le consulat pourra alors délivrer un passeport d’urgence ou un laissez-passer.",
+        "value": "Le consulat déterminera le document approprié, les pièces à fournir et votre éligibilité à un passeport d'urgence ou à un laissez-passer ; leur délivrance n'est pas automatique."
+      },
+      {
+        "expected": "En l’absence de consulat français, les citoyens de l’UE peuvent solliciter l’ambassade ou le consulat de tout autre État membre de l’Union européenne.",
+        "value": "Dans un pays hors de l'UE où leur État de nationalité n'est pas représenté, les citoyens de l'UE peuvent demander assistance à une représentation d'un autre État membre."
+      },
+      {
+        "expected": "| Espèces volées avec | Plafonds bas, plainte exigée |",
+        "value": "| Espèces volées avec | Si elles sont couvertes, vérifier plafond et justificatifs |"
+      },
+      {
+        "expected": "Enfin, inscrivez-vous sur le portail Ariane pour faciliter votre localisation en cas de crise et prévenez immédiatement vos prestataires de transport ou d’hébergement si votre itinéraire est modifié par cet incident.",
+        "value": "Si vous êtes ressortissant français et voyagez moins de six mois, [Fil d'Ariane](https://fildariane.diplomatie.gouv.fr/fildariane-internet/accueil) permet de recevoir des alertes de sécurité et de communiquer vos coordonnées de séjour ; il ne s'agit pas d'un service de géolocalisation. Prévenez rapidement vos transporteurs et hébergeurs si vous devez modifier votre itinéraire."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Les citoyens de l’UE peuvent s’adresser à l’ambassade ou au consulat de tout autre État membre et obtenir, sous conditions, un titre de voyage provisoire de l’UE.",
+        "value": "    a: Les citoyens de l'UE non représentés dans un pays hors de l'Union peuvent demander l'assistance d'un autre État membre, y compris un titre de voyage provisoire si les conditions sont remplies."
+      },
+      {
+        "expected": "    a: Oui. Consulats et assureurs demandent en général une déclaration de vol ou de perte auprès de la police locale, idéalement sous 24 heures.",
+        "value": "    a: Pour un passeport français volé, déclarez le vol à la police locale et au consulat. Conservez les justificatifs et vérifiez le délai de déclaration à votre assureur."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/natural-disasters-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Natural disasters and travel insurance: what your policy may cover",
+        "expected": "Travel Insurance and Natural Disasters: Coverage Explained"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Natural disasters: travel insurance coverage",
+        "expected": "Does Travel Insurance Cover Natural Disasters? Guide"
+      },
+      {
+        "field": "description",
+        "value": "Compare medical, cancellation and disruption benefits for hurricanes, earthquakes and other natural events. Check known-event exclusions and airline rights.",
+        "expected": "Learn how travel insurance handles natural disasters. Understand coverage for medical emergencies, trip cancellations, and the critical 'known event' rule."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "If you sustain injuries during a natural event, medical expenses and emergency repatriation are generally treated as standard medical claims.",
+        "value": "Emergency medical treatment after a natural disaster may fall within the medical benefit if the event, destination and activity are covered. Evacuation or repatriation is a separate benefit, usually subject to medical necessity and assistance approval."
+      },
+      {
+        "expected": "| Injury during an earthquake, storm or flood | Covered as medical expenses |",
+        "value": "| Injury during an earthquake, storm or flood | May be covered; check disaster exclusions |"
+      },
+      {
+        "expected": "| Repatriation for medical reasons | Covered |",
+        "value": "| Repatriation for medical reasons | Subject to medical necessity and the contract |"
+      },
+      {
+        "expected": "Once a hurricane is named, a volcano begins erupting, or official government advice against travel is issued for your destination, the event is no longer considered 'unforeseen'. Consequently, purchasing a policy after these announcements means you will not be covered for any related consequences.",
+        "value": "Insurers commonly exclude losses linked to circumstances already known or reasonably foreseeable when cover starts. Some use a named storm or an official warning to define the cut-off; check the policy rather than assuming a universal date."
+      },
+      {
+        "expected": "Airlines: If you are travelling within or from the EU, airlines must provide care and re-routing options, even when the disruption is caused by 'extraordinary circumstances'.",
+        "value": "Airlines: For flights within the EU, flights leaving the EU and flights arriving from outside the EU operated by an EU carrier (including equivalent EEA/Swiss rules), cancellation normally gives a choice of refund or rerouting and applicable care, even in extraordinary circumstances. Compensation is separate."
+      },
+      {
+        "expected": "Package Organisers: Under package travel regulations, you may be entitled to cancel your trip without penalty if unavoidable and extraordinary circumstances at your destination significantly impact your holiday.",
+        "value": "Package organisers: Under applicable [EU package travel rights](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm), you may cancel without fees before departure if unavoidable extraordinary circumstances at or near the destination substantially affect the package or transport to it; this does not automatically apply to separately booked hotels."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Your tour operator or accommodation provider must find an alternative or refund you under package travel rules. Travel insurance may cover extra costs not refunded elsewhere.",
+        "value": "    a: For a qualifying package, the organiser generally must remedy unavailable services or provide appropriate remedies under applicable package travel rules. Independent hotel bookings are governed by their own terms and law. Check whether insurance covers remaining losses."
+      },
+      {
+        "expected": "    a: \"Injuries from an earthquake are covered as medical expenses. Cancelling before departure or paying for extra nights depends on whether the policy lists the event, and an event already announced when you bought the policy is not covered.\"",
+        "value": "    a: \"Emergency treatment may be covered if there is no relevant exclusion. Cancellation and additional nights depend on the policy and whether the event was already known.\""
+      },
+      {
+        "expected": "    a: \"Injuries and illness are treated like any other medical emergency. Cancellation, delays and extra nights depend on the policy wording, and are generally not covered once the event was known or forecast when you bought the policy.\"",
+        "value": "    a: \"Medical expenses depend on the medical benefit and exclusions. Cancellation, delays and additional nights are separate benefits and may be excluded if the event was already known.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/catastrophe-naturelle-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Catastrophes naturelles : que peut couvrir votre assurance voyage ?",
+        "expected": "Assurance voyage et catastrophes naturelles : guide pratique"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Catastrophes naturelles et assurance voyage",
+        "expected": "Assurance voyage et catastrophes naturelles : guide complet"
+      },
+      {
+        "field": "description",
+        "value": "Séisme, ouragan, éruption : distinguez assistance médicale, annulation et prolongation du séjour. Vérifiez les exclusions et les droits des voyageurs.",
+        "expected": "Découvrez comment l'assurance voyage couvre les catastrophes naturelles. Frais médicaux, annulation et retards : nos conseils pour bien choisir votre protection."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En cas de blessure causée par un séisme, une inondation ou une tempête, les frais médicaux et le rapatriement sont généralement pris en charge par votre assurance voyage, au même titre qu'un accident classique.",
+        "value": "Une blessure lors d'un séisme, d'une inondation ou d'une tempête peut relever de la garantie médicale en l'absence d'exclusion applicable. Le rapatriement médical est une garantie distincte, soumise à une décision médicale et aux conditions d'assistance."
+      },
+      {
+        "expected": "| Blessure lors d’un séisme, tempête ou inondation | Frais médicaux couverts |",
+        "value": "| Blessure lors d’un séisme, tempête ou inondation | Selon la garantie médicale et ses exclusions |"
+      },
+      {
+        "expected": "| Rapatriement médical | Couvert |",
+        "value": "| Rapatriement médical | Selon nécessité médicale et contrat |"
+      },
+      {
+        "expected": "Par conséquent, toute souscription effectuée après l'annonce publique de l'événement ne couvrira pas les conséquences directes ou indirectes.",
+        "value": "Un sinistre lié à un événement déjà connu ou raisonnablement prévisible peut être exclu. La date de référence et les critères exacts dépendent des conditions contractuelles."
+      },
+      {
+        "expected": "Si vous voyagez au sein de l'UE ou avec une compagnie européenne, elles ont l'obligation d'assurer votre prise en charge et votre réacheminement, même en cas de circonstances exceptionnelles.",
+        "value": "Pour un vol relevant du droit européen (au départ de l'UE, intra-UE ou à destination de l'UE depuis un pays tiers avec un transporteur européen), une annulation ouvre en principe un choix entre remboursement et réacheminement ainsi que les droits à la prise en charge applicables, même en cas de circonstances extraordinaires."
+      },
+      {
+        "expected": "Le Code du tourisme français prévoit que, en cas de circonstances exceptionnelles et inévitables survenant sur le lieu de destination, vous pouvez résoudre le contrat sans frais si ces événements affectent considérablement le déroulement du voyage.",
+        "value": "L'[article L211-14 du Code du tourisme](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006812820/) permet de résoudre un forfait avant le départ sans frais lorsque des circonstances exceptionnelles et inévitables à destination ou à proximité affectent notablement le forfait ou le transport vers le lieu de séjour."
+      },
+      {
+        "expected": "car elles seront nécessaires pour appuyer vos demandes d'indemnisation auprès de l'intermédiaire, tel que HelloSafe, ou de votre assureur.",
+        "value": "pour étayer votre demande. Déclarez le sinistre à l'assureur ou au gestionnaire désigné dans le contrat distribué par HelloSafe ; Voyelis est l'outil de comparaison."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Pour un voyage à forfait, l’organisateur doit proposer une solution ou rembourser. L’assurance peut couvrir les frais restants.",
+        "value": "    a: Pour un forfait éligible, l’organisateur doit remédier aux prestations non conformes ou appliquer les recours prévus par la loi. Pour un hôtel réservé seul, les règles diffèrent. Vérifiez les frais résiduels couverts par le contrat."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/strikes-civil-unrest-war-terrorism-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Strikes, war and civil unrest: travel insurance exclusions and passenger rights",
+        "expected": "Travel Insurance: Navigating Strikes, Unrest, War and Terrorism"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Travel insurance: strikes, war and unrest",
+        "expected": "Travel Insurance: Strikes, Unrest, War & Terrorism Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check how strikes, official travel warnings, terrorism and war exclusions can affect a claim, alongside your rights if a flight is cancelled.",
+        "expected": "Understand how travel insurance handles strikes, unrest and terrorism. Learn how official government travel advice impacts your coverage and claims eligibility."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Generally, strikes may be covered if they were unannounced at the time of purchase, while terrorism coverage varies significantly between providers. Conversely, events related to war or travel against official government advice are almost universally excluded from standard policies.",
+        "value": "Some contracts cover unanticipated transport strikes. War, terrorism, civil unrest and travel against official advice can be excluded or restricted, including emergency treatment. Read the actual exclusions before relying on cover."
+      },
+      {
+        "expected": "| Transport strike | Delay or [missed departure](key:missed-flight) covered if unannounced at purchase |",
+        "value": "| Transport strike | Delay or [missed departure](key:missed-flight) may be covered if included and not already known |"
+      },
+      {
+        "expected": "| Civil unrest, riots | Medical costs often covered; disruption cover depends on the policy |",
+        "value": "| Civil unrest, riots | Check medical, participation and disruption exclusions |"
+      },
+      {
+        "expected": "| Terrorism | Medical often covered; cancellation sometimes; some policies exclude it |",
+        "value": "| Terrorism | Medical and cancellation benefits depend on specific exclusions |"
+      },
+      {
+        "expected": "| War, invasion, nuclear risk | Excluded |",
+        "value": "| War, invasion, nuclear risk | Common exclusions; check wording |"
+      },
+      {
+        "expected": "| Travel against official advice | Usually excluded, including medical cover |",
+        "value": "| Travel against official advice | May invalidate some or all benefits, including medical cover |"
+      },
+      {
+        "expected": "If a government advises against all or all but essential travel to your destination before you depart, most policies will cease to provide cover, often including emergency medical expenses.",
+        "value": "If the relevant government advises against all or all but essential travel, the contract may restrict or exclude cover, including medical expenses. Check which authority and level of advice the policy refers to."
+      },
+      {
+        "expected": "Regardless of the cause, the airline is obligated to provide rerouting or a refund—refer to our guide on [flight delays and cancellations](key:flight-delay-cancellation) for more detail.",
+        "value": "For an eligible flight cancellation, the airline must offer the applicable refund or rerouting options and care; delay rights differ. Refer to our guide on [flight delays and cancellations](key:flight-delay-cancellation) for more detail."
+      },
+      {
+        "expected": "## Christmas 2026: European Airport Strike Outlook\n\nAs of 8 December 2026, the following strike activity has been noted. Please be aware that plans can change at short notice; always verify your flight status with your airline before travelling.\n\n| Dates | Location | Personnel | Airline Compensation |\n| --- | --- | --- | --- |\n| 21 December to 7 January | Barcelona El Prat | Security screeners | No: airport security |\n| 9 December to 9 January | Belgian airports | Air traffic controllers (skeyes) | No: air traffic control |\n| 14 December | Rome Fiumicino and Ciampino | Ground handling and security | Usually no |\n| 15 December | Bologna | Air traffic controllers | No |\n| 17 to 20 December | Paris CDG and Orly | Airport operator staff (ADP) | Usually no |\n| 18 December to 7 January | Italy | No air transport strikes | Not applicable |\n| 19 to 23 December | easyJet Portugal | Cabin crew: called off | Yes (airline's own staff) |\n\nIf your travel is disrupted, the airline must still provide care and options for rerouting. Your travel insurance may provide additional benefits for delays or lost prepaid costs, provided the strike was not a 'known event' when you purchased your policy. For further context on strike impacts, see [Flight-Delayed.com — Airport strikes over Christmas 2026](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights). Note that strike days were also recorded on 4, 5 and 8 December.",
+        "value": "## Check the latest strike notices before travelling\n\nStrike notices and cancellations can change quickly. A [December 2026 report by Flight-Delayed.com](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights) provides historical context, not a confirmed live timetable. Check the airport and operating airline directly for your flight. Under the applicable rules, an external strike does not automatically rule out compensation: the carrier must demonstrate its effect on your flight and that reasonable steps could not prevent the disruption."
+      },
+      {
+        "expected": "Unless you have specifically purchased [cancel for any reason](key:cfar) cover, you will likely be unable to recover your costs.",
+        "value": "An eligible [cancel for any reason](key:cfar) option may reimburse part of the cost, but availability and conditions vary; it is not confirmed as a Voyelis offer. Check refund rights with your travel provider first."
+      },
+      {
+        "expected": "and ensure you purchase your insurance as soon as you book your trip to prevent future strikes from being classified as 'known events' that are ineligible for cover.",
+        "value": "and consider buying insurance when you book, before a disruption becomes known. Early purchase does not override exclusions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Medical costs for injuries are covered by many policies; some exclude terrorism or limit it. Cancellation because of an attack depends on the policy and on official travel advice.",
+        "value": "    a: Medical costs and cancellation depend on the terrorism exclusion, travel advice and the relevant insured benefit. Do not assume treatment or evacuation is guaranteed."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/greve-troubles-guerre-terrorisme-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Grèves, guerre et troubles : exclusions et recours en assurance voyage",
+        "expected": "Grèves, troubles et terrorisme : quelle couverture en assurance voyage ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage : grèves, guerre et troubles",
+        "expected": "Grèves, guerre, terrorisme : quelle assurance voyage ?"
+      },
+      {
+        "field": "description",
+        "value": "Comparez les exclusions liées aux grèves, à la guerre et aux avis de sécurité. Identifiez les droits applicables lors d'une annulation de vol.",
+        "expected": "Découvrez comment les grèves, troubles et actes de terrorisme sont couverts par votre assurance voyage. Conseils pratiques pour anticiper et protéger votre séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Grève des transports | Retard ou départ manqué couverts si non annoncée à la souscription |",
+        "value": "| Grève des transports | Selon garanties retard ou départ manqué et événement non connu |"
+      },
+      {
+        "expected": "| Troubles, émeutes | Soins souvent couverts ; perturbations selon le contrat |",
+        "value": "| Troubles, émeutes | Vérifier les exclusions médicales, participation et perturbations |"
+      },
+      {
+        "expected": "| Terrorisme | Soins souvent couverts ; annulation parfois ; exclu par certains |",
+        "value": "| Terrorisme | Soins et annulation selon les garanties et exclusions |"
+      },
+      {
+        "expected": "| Guerre, invasion, risque nucléaire | Exclu |",
+        "value": "| Guerre, invasion, risque nucléaire | Exclusions fréquentes à vérifier |"
+      },
+      {
+        "expected": "| Voyage contre avis officiel | En général exclu, y compris les soins |",
+        "value": "| Voyage contre avis officiel | Certaines garanties, dont les soins, peuvent être exclues |"
+      },
+      {
+        "expected": "Si une zone est classée \"formellement déconseillée\" avant votre départ, la plupart des contrats cessent de vous couvrir, y compris pour les frais médicaux.",
+        "value": "Une zone déconseillée peut déclencher une exclusion selon le niveau d'alerte et l'autorité mentionnés au contrat. Cette exclusion peut aussi concerner les soins."
+      },
+      {
+        "expected": "Dans tous les cas, la compagnie a l'obligation de vous réacheminer ou de vous rembourser.",
+        "value": "En cas d'annulation d'un vol relevant du droit applicable, la compagnie doit proposer les options de remboursement ou de réacheminement et la prise en charge prévue. Les droits en cas de simple retard diffèrent."
+      },
+      {
+        "expected": "## Calendrier des grèves : Noël 2026\n\nVoici les mouvements sociaux identifiés au 8 décembre 2026, selon les données de [Flight-Delayed.com](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights). Ces informations sont susceptibles d'évoluer.\n\n| Dates | Lieu | Secteur | Indemnisation compagnie ? |\n| --- | --- | --- | --- |\n| Du 21 décembre au 7 janvier | Barcelone El Prat | Agents de sûreté | Non : sûreté aéroportuaire |\n| Préavis du 9 décembre au 9 janvier | Belgique | Contrôleurs aériens | Non : contrôle aérien |\n| 14 décembre | Rome Fiumicino et Ciampino | Assistance en escale | En général non |\n| 15 décembre | Bologne | Contrôleurs aériens | Non |\n| Du 17 au 20 décembre | Paris CDG et Orly | Personnel du gestionnaire (ADP) | En général non |\n| Du 18 décembre au 7 janvier | Italie | Transport aérien | Sans objet |\n| Du 19 au 23 décembre | easyJet Portugal | Personnel de cabine | Ce serait oui |",
+        "value": "## Vérifier les préavis de grève\n\nUn [article de Flight-Delayed.com publié en décembre 2026](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights) illustre la période de Noël, mais ne constitue pas un calendrier actualisé. Consultez directement les avis de l'aéroport et de la compagnie. Une grève externe ne dispense pas automatiquement le transporteur de l'indemnisation : il doit démontrer son lien avec la perturbation et l'impossibilité de l'éviter par des mesures raisonnables."
+      },
+      {
+        "expected": "Pour bénéficier d'une protection dans ce cas, il est nécessaire de souscrire une option [annulation toutes causes sans motif](key:cfar).",
+        "value": "Une option [annulation toutes causes sans motif](key:cfar), lorsqu'elle existe et que les conditions sont remplies, peut rembourser une partie des frais ; sa disponibilité via Voyelis n'est pas confirmée."
+      },
+      {
+        "expected": "Cela permet d'éviter que les grèves annoncées ne soient considérées comme des \"événements connus\" par votre assureur.",
+        "value": "Souscrire tôt peut limiter le risque d'exclusion pour événement déjà connu, sans supprimer les exclusions du contrat."
+      },
+      {
+        "expected": " Les chiffres clés à retenir incluent les dates de 2026 et 2027, ainsi que les références 4, 5, 7, 8, 9, 14, 15, 17, 18, 19, 20, 21, 23, 28, 2021 et 2202 qui structurent les cadres légaux et les calendriers de grèves mentionnés.",
+        "value": " Consultez les avis officiels avant le départ et conservez les justificatifs de vos frais."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Les frais médicaux des blessures sont couverts par beaucoup de contrats ; certains excluent ou limitent le terrorisme. L’annulation après un attentat dépend du contrat et des avis officiels.",
+        "value": "    a: Les soins, l'évacuation et l'annulation dépendent des garanties, des exclusions liées au terrorisme et des avis de sécurité. Vérifiez la police avant de compter sur une indemnisation."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-covid",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Covid-19 en voyage : soins, annulation et exclusions d'assurance",
+        "expected": "Assurance voyage et Covid-19 : ce qu'il faut savoir avant de partir"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Covid-19 : soins et annulation",
+        "expected": "Assurance voyage et Covid-19 : garanties et exclusions"
+      },
+      {
+        "field": "description",
+        "value": "Vérifiez les garanties maladie, rapatriement et annulation liées au Covid-19, ainsi que les exclusions épidémie et les restrictions de voyage.",
+        "expected": "Le Covid-19 est désormais traité comme une maladie classique par la plupart des assureurs. Découvrez ce qui est couvert pour vos soins, votre annulation et vos imprévus."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Aujourd'hui, la majorité des contrats d'assurance voyage intègrent le Covid-19 dans leurs garanties de base, le traitant comme n'importe quelle autre pathologie. HelloSafe, en tant qu'intermédiaire, vous permet de comparer ces offres, mais il reste essentiel de vérifier les conditions spécifiques de chaque assureur avant votre départ.",
+        "value": "Certains contrats d'assurance voyage prennent en charge le Covid-19 au titre de leur garantie maladie, d'autres appliquent des exclusions spécifiques. Voyelis permet de comparer les offres distribuées par HelloSafe, intermédiaire d'assurance. Vérifiez la notice de chaque produit avant de vous engager."
+      },
+      {
+        "expected": "La plupart des polices couvrent les frais médicaux engagés à l'étranger en cas d'infection par le Covid-19, dans la limite des plafonds de garantie définis dans votre contrat. Le rapatriement médical est également inclus si votre état de santé nécessite un retour anticipé ou un transfert vers une structure adaptée.",
+        "value": "Une infection par le Covid-19 peut être couverte par la garantie médicale en l'absence d'exclusion applicable, selon son plafond, sa franchise et les conditions du contrat. Un transfert ou rapatriement médical peut être organisé si cette garantie est souscrite et que le service d'assistance le juge nécessaire."
+      },
+      {
+        "expected": "L'annulation de votre voyage en raison du Covid-19 est généralement couverte si vous êtes testé positif et qu'un médecin certifie votre incapacité à voyager.",
+        "value": "L'annulation pour Covid-19 peut être couverte si vous avez souscrit la garantie annulation, si la maladie répond aux causes prévues et si les justificatifs médicaux exigés sont fournis."
+      },
+      {
+        "expected": "| Soins médicaux à l'étranger | Couverts comme une maladie classique |",
+        "value": "| Soins médicaux à l'étranger | Selon garantie maladie et exclusions |"
+      },
+      {
+        "expected": "| Rapatriement sanitaire | Couvert |",
+        "value": "| Rapatriement sanitaire | Selon garantie et décision médicale |"
+      },
+      {
+        "expected": "| Annulation pour maladie | Couverte si justifiée médicalement |",
+        "value": "| Annulation pour maladie | Si garantie souscrite, motif prévu et justificatifs acceptés |"
+      },
+      {
+        "expected": "Il est crucial de noter que les décisions des autorités gouvernementales ne sont pas couvertes par les assurances voyage. Cela inclut :",
+        "value": "Les mesures générales des autorités sont souvent exclues de l'annulation standard. Vérifiez notamment :"
+      },
+      {
+        "expected": "Assurez-vous que le contrat couvre bien la maladie d'un proche comme motif d'annulation, ce qui est particulièrement pertinent pour les voyageurs ayant des responsabilités familiales. Enfin, gardez à l'esprit que le nombre de jours de couverture, comme par exemple 19 jours, peut influencer le choix de votre formule selon la durée réelle de votre séjour.",
+        "value": "Si l'annulation liée à la maladie d'un proche vous importe, vérifiez les personnes définies au contrat et le degré de gravité exigé. Choisissez des dates de couverture correspondant à la durée réelle du voyage et vérifiez les conditions d'une éventuelle prolongation."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Dans beaucoup de contrats, oui, comme une maladie, dans la limite du plafond. Certains excluent encore les épidémies ou pandémies : vérifiez les exclusions.\"",
+        "value": "    a: \"Cela dépend de la garantie maladie, des plafonds et des exclusions relatives aux épidémies ou pandémies.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-covid-19",
+    "edits": [
+      {
+        "field": "title",
+        "value": "COVID-19 travel insurance: medical treatment and cancellation conditions",
+        "expected": "Does Travel Insurance Cover COVID-19? Medical and Cancellation Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "COVID-19 travel insurance: medical and cancellation",
+        "expected": "COVID-19 Travel Insurance: Medical & Cancellation Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check whether your policy covers COVID-19 treatment, medical evacuation or cancellation, and how pandemic exclusions and government restrictions may affect claims.",
+        "expected": "Discover how modern travel insurance handles COVID-19. Learn about medical coverage, cancellation conditions, and what remains excluded from your policy."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Modern travel insurance policies have largely evolved to treat COVID-19 as any other medical condition.",
+        "value": "Some travel insurance policies include COVID-19 within their illness cover, while others restrict or exclude it."
+      },
+      {
+        "expected": "For most travellers, a standard travel insurance policy will cover COVID-19 related medical expenses abroad, provided the policy does not contain a specific exclusion for pandemics. If you fall ill while travelling, your insurer will typically cover the costs of hospitalisation, outpatient care, and medically necessary repatriation up to the policy's overall medical limit.",
+        "value": "Treatment for COVID-19 abroad may be covered by an emergency medical benefit, subject to eligibility, exclusions, limits and excess. Medical repatriation may carry a separate limit and generally requires the assistance team's approval."
+      },
+      {
+        "expected": "If you test positive for COVID-19 before your departure and are certified by a doctor as unfit to travel, this is generally treated as a standard cancellation claim.",
+        "value": "A positive test and a doctor's certificate may support a claim if cancellation cover was purchased and the illness meets its insured reasons. Check when cover starts, exclusions and evidence requirements."
+      },
+      {
+        "expected": "| Treatment abroad for COVID-19 | Covered as illness |",
+        "value": "| Treatment abroad for COVID-19 | Subject to medical benefit and exclusions |"
+      },
+      {
+        "expected": "| Repatriation if medically needed | Covered |",
+        "value": "| Repatriation if medically needed | Subject to assistance decision and cover |"
+      },
+      {
+        "expected": "| Cancellation because you are ill | Covered if illness is a cancellation reason and certified by a doctor |",
+        "value": "| Cancellation because you are ill | If purchased, included as an insured reason and supported by required evidence |"
+      },
+      {
+        "expected": "There are 19 key considerations to keep in mind when reviewing your policy documents to ensure you have the protection you expect.",
+        "value": "Review your trip duration and whether an extension of cover is available if illness prevents you from returning."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: In many policies, yes, as an illness like any other, within the medical limit. Some policies still exclude epidemics or pandemics; check the exclusions before buying.",
+        "value": "    a: Some policies include COVID-19 as an illness within the medical limit. Check epidemic or pandemic exclusions, the excess and the conditions for treatment before purchasing."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/rental-car-accident-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Rental car accidents abroad: medical, vehicle and liability insurance",
+        "expected": "Rental Car Accidents Abroad: Understanding Insurance Coverage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Rental car accidents abroad: which insurance pays?",
+        "expected": "Rental Car Accident Abroad: Insurance Coverage Explained"
+      },
+      {
+        "field": "description",
+        "value": "Distinguish travel medical insurance from rental car damage waivers, excess reimbursement and motor liability. Check licence and activity exclusions before driving.",
+        "expected": "Discover how travel insurance interacts with rental car coverage. Learn who pays for medical bills, vehicle damage, and liability after an accident abroad."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Your hospital treatment | Travel insurance (medical expenses) |",
+        "value": "| Your hospital treatment | Potentially travel medical cover; subject to driving exclusions |"
+      },
+      {
+        "expected": "| Damage to the rental car | Rental company's CDW, minus your excess |",
+        "value": "| Damage to the rental car | CDW if included and valid; excess or excluded damage may remain payable |"
+      },
+      {
+        "expected": "| Injury or damage to others | The vehicle's compulsory motor liability insurance |",
+        "value": "| Injury or damage to others | Motor liability insurance, subject to applicable law and limits |"
+      },
+      {
+        "expected": "You must wear a helmet when operating motorbikes or scooters, and you must not be under the influence of alcohol or drugs.",
+        "value": "Use legally required safety equipment, including a suitable helmet when motorcycling. Never drive after drinking or using impairing substances; check policy restrictions even when local law permits an activity."
+      },
+      {
+        "expected": "Scooter accidents in [Thailand](key:thailand) and [Bali](key:bali) are among the most common reasons for refused claims, often due to travellers failing to meet these basic safety and licensing requirements.",
+        "value": "Before riding in [Thailand](key:thailand) or [Bali](key:bali), verify that your licence and any required international permit cover the vehicle category. A helmet and valid licence do not override a policy's engine-size or motorcycle exclusions."
+      },
+      {
+        "expected": "1. Call the police and an ambulance if needed; always obtain an official police report.",
+        "value": "1. Get to safety and call emergency services if anyone is injured. Follow local reporting rules and obtain a police report when required or available."
+      },
+      {
+        "expected": "4. Do not admit liability in writing or verbally at the scene.",
+        "value": "4. Cooperate with authorities, provide accurate facts and avoid speculative admissions of fault or private settlements before receiving advice."
+      },
+      {
+        "expected": "For further information on consumer rights, consult the [Your Europe — Car rental rights](https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_en.htm) guidance.",
+        "value": "For EU rentals, third-party motor insurance must be included in the rental price. See the [Your Europe — Car rental rights](https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_en.htm) guidance and its [current car hire section](https://europa.eu/youreurope/citizens/travel/driving-abroad/car-rental-abroad/index_en.htm). Outside the EU, verify the local compulsory insurance arrangements."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Medical expenses are often covered only if you held a valid licence for the vehicle, wore a helmet and were not under the influence of alcohol or drugs.",
+        "value": "    a: Medical cover depends on the contract, including motorcycle or engine-size exclusions, licence and permit requirements, safety equipment and alcohol restrictions. Check these before riding."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-alcohol",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance and alcohol: when an exclusion can affect a claim",
+        "expected": "Does Travel Insurance Cover Alcohol-Related Incidents?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Alcohol and travel insurance: exclusions and claims",
+        "expected": "Travel Insurance and Alcohol-Related Incidents"
+      },
+      {
+        "field": "description",
+        "value": "Understand the role of alcohol exclusions, policy wording and evidence in a travel insurance claim. Check driving, medical and liability restrictions.",
+        "expected": "Understand how alcohol consumption affects your travel insurance coverage, including common policy exclusions and how insurers assess claims involving alcohol."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While a single drink with dinner is unlikely to invalidate your policy, insurers often exclude or significantly reduce claims if alcohol is deemed to have caused or contributed to an accident.",
+        "value": "A drink does not necessarily invalidate cover. If an insurer invokes an alcohol exclusion, its scope and the facts of the incident matter; no amount of alcohol can be assumed to guarantee cover."
+      },
+      {
+        "expected": "| Driving or riding over the legal limit | Excluded |",
+        "value": "| Driving or riding over the legal limit | Common exclusion; separate motor liability rules may apply |"
+      },
+      {
+        "expected": "| Unrelated illness after a drink | Covered as normal |",
+        "value": "| Unrelated illness after a drink | Assess ordinary medical benefit and exclusions |"
+      },
+      {
+        "expected": "For instance, in destinations like [Thailand](key:thailand), the prevalence of scooter accidents combined with alcohol consumption frequently leads to denied medical claims. Furthermore, [rental car](key:rental-car) agreements and associated insurance policies strictly prohibit driving under the influence; failing to adhere to these local laws will almost certainly void your coverage.",
+        "value": "Before riding a scooter in [Thailand](key:thailand) or using a [rental car](key:rental-car), check licence, vehicle and motor insurance requirements. Do not drive after drinking; violations can affect claims and may have legal consequences."
+      },
+      {
+        "expected": "It is a common misconception that alcohol voids an entire policy; in reality, it typically only voids the specific claim to which it contributed.",
+        "value": "An alcohol exclusion does not automatically cancel every benefit. Its effect on a specific claim depends on the terms and applicable law. The UK [Financial Ombudsman Service's alcohol exclusion case studies](https://www.financial-ombudsman.org.uk/files/2865/issue120.pdf) explain the importance of medical and other evidence; outcomes depend on each case."
+      },
+      {
+        "expected": "If you suffer an injury, you must contact your insurer's emergency assistance line and provide an honest account of the events.",
+        "value": "Seek emergency care promptly if required, then contact your insurer's assistance line as soon as possible and give an accurate account."
+      },
+      {
+        "expected": "Attempting to misrepresent the circumstances of an accident is a serious matter and poses a greater risk to your claim than the alcohol exclusion itself.",
+        "value": "Misrepresenting the circumstances may lead to refusal and other consequences."
+      },
+      {
+        "expected": "Your policy remains active for incidents where alcohol played no role. This includes unrelated illnesses, theft of personal belongings, and trip cancellations due to covered reasons.",
+        "value": "Other claims may remain eligible if they meet their insured benefits and no relevant exclusion applies."
+      },
+      {
+        "expected": "Always prioritise safety: if you would not feel comfortable driving, you should avoid swimming, climbing, or operating any vehicle.",
+        "value": "Avoid driving, swimming or other hazardous activities after drinking; subjective feelings of impairment are not a reliable safety test."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Driving over the legal alcohol limit is excluded by virtually all travel and motor policies, and personal liability for vehicles is excluded from travel insurance anyway.",
+        "value": "    a: Driving under the influence commonly triggers exclusions. Travel insurance generally excludes motor liability; compulsory third-party motor insurance and recovery rules vary by jurisdiction."
+      },
+      {
+        "expected": "    a: Conditions resulting from alcohol abuse are commonly excluded. Food poisoning or an accident unrelated to drinking is covered as normal.",
+        "value": "    a: Alcohol-related illness may be excluded. Unrelated illness or injury must still satisfy the usual cover conditions; the wording and evidence matter."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/deux-assurances-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Deux assurances voyage : cumul, complément et indemnisation",
+        "expected": "Est-il possible de cumuler deux assurances voyage ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Deux assurances voyage : comment fonctionne le cumul ?",
+        "expected": "Cumuler deux assurances voyage : est-ce utile ?"
+      },
+      {
+        "field": "description",
+        "value": "Carte bancaire et contrat individuel : identifiez les garanties complémentaires, les obligations de déclaration et les règles de remboursement en cas de cumul.",
+        "expected": "Peut-on souscrire deux assurances voyage ? Découvrez comment fonctionne le cumul d'assurances, la gestion des sinistres et quand un second contrat est réellement pertinent pour votre séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Toutefois, il est crucial de comprendre que le principe de l'assurance est de couvrir un préjudice réel. Vous ne pouvez pas être indemnisé deux fois pour le même sinistre. En cas d'incident, vous avez l'obligation de déclarer l'existence de vos deux contrats ; les assureurs se répartiront alors la charge de l'indemnisation.",
+        "value": "Pour des garanties indemnitaires couvrant le même intérêt et le même risque, l'indemnisation ne peut dépasser le préjudice. En droit français, l'[article L121-4 du Code des assurances](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/) prévoit que vous informiez immédiatement chaque assureur des autres contrats concernés, avec leur nom et la somme assurée. Le règlement entre assureurs suit les règles légales ; les prestations forfaitaires distinctes peuvent obéir à d'autres règles."
+      },
+      {
+        "expected": "Pour les voyageurs seniors, cette stratégie est particulièrement utile si votre contrat de base comporte des exclusions liées à l'âge ou des plafonds de frais médicaux insuffisants pour la destination choisie.",
+        "value": "Pour les voyageurs seniors, vérifiez l'éligibilité en fonction de l'âge et les maladies préexistantes. Un second contrat n'augmente pas automatiquement le plafond du premier et ne couvre pas nécessairement ses exclusions ; confirmez la coordination avant de souscrire."
+      },
+      {
+        "expected": "1. Informez chaque assureur de l'existence de l'autre contrat dès la déclaration de sinistre.",
+        "value": "1. Informez chaque assureur dès que vous détenez des garanties indemnitaires pour le même risque, puis rappelez cette information lors du sinistre."
+      },
+      {
+        "expected": "3. Anticipez une gestion coordonnée : généralement, un assureur prend le pilotage du dossier tandis que le second contribue au remboursement selon les règles de répartition entre assureurs.",
+        "value": "3. Pour le cumul relevant du droit français, adressez-vous à l'assureur de votre choix dans les limites de ses garanties ; la contribution entre assureurs relève de leur coordination."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Pas deux fois. Seul le préjudice réel est indemnisé ; les assureurs se répartissent la charge ou l’un paie et se retourne contre l’autre. Vous devez déclarer l’autre contrat (cumul d’assurances).",
+        "value": "    a: Les garanties indemnitaires ne remboursent pas deux fois le même préjudice. En France, déclarez immédiatement les assurances portant sur le même intérêt et le même risque. Les prestations forfaitaires distinctes suivent leurs propres règles."
+      },
+      {
+        "expected": "    a: Non, c’est légal. Dissimuler l’un lors d’un sinistre ou réclamer deux fois le même préjudice, en revanche, est une fraude.",
+        "value": "    a: Détenir plusieurs contrats est légal. Une déclaration trompeuse visant à obtenir un double remboursement peut constituer une fraude."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/two-travel-insurance-policies",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Two travel insurance policies: when extra cover helps and how claims work",
+        "expected": "Is Holding Two Travel Insurance Policies Beneficial?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Can you have two travel insurance policies?",
+        "expected": "Can You Have Two Travel Insurance Policies? Expert Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand overlapping travel insurance, coordination of benefits and when a second policy may fill a gap instead of duplicating your existing cover.",
+        "expected": "Holding two travel insurance policies is legal, but you cannot profit from a claim. Learn how insurers coordinate coverage and when a second policy provides genuine value."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While having multiple policies is permitted, it is vital to understand that travel insurance is designed to indemnify you against a loss, not to provide a profit. You cannot be paid twice for the same incident.",
+        "value": "Overlapping indemnity cover generally cannot reimburse more than the actual loss. Fixed benefits for distinct insured events may operate differently, depending on the terms and applicable law."
+      },
+      {
+        "expected": "| Premium card with modest medical limits | Travel policy with high limits | Essential for high-cost regions like the [USA](key:usa) |",
+        "value": "| Premium card with modest medical limits | Travel policy with suitable medical limits | Review gaps for high-cost destinations like the [USA](key:usa) |"
+      },
+      {
+        "expected": "If you hold two policies with identical limits, exclusions, and benefits, you are likely paying for redundant coverage.",
+        "value": "If two policies have identical benefits, limits and exclusions, you may be paying for redundant cover. Limits do not necessarily add together: ask how the policies coordinate and whether a second policy accepts the risk the first excludes."
+      },
+      {
+        "expected": "1. Transparency: You are legally required to inform both insurers about the existence of the other policy at the time of your claim.",
+        "value": "1. Transparency: Tell each insurer about the other cover, following its notification requirements and any applicable law."
+      },
+      {
+        "expected": "3. Coordination: Insurers operate under the principle of contribution. Typically, one insurer will take the lead on the claim, and the two companies will share the financial liability between them.",
+        "value": "3. Coordination: The insurers may share or recover costs between themselves, depending on their contribution clauses and the law that applies. Ask which insurer will handle your claim."
+      },
+      {
+        "expected": "Attempting to hide a second policy or submitting the same claim to two insurers to receive double payment is considered insurance fraud.",
+        "value": "Deliberately concealing overlapping cover or seeking double reimbursement may constitute fraud. A legitimate notification to both insurers is not itself fraud."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Not twice. You can be reimbursed only for the actual loss; insurers usually share the cost or one pays and recovers part from the other. You must declare the other policy when you claim.",
+        "value": "    a: Indemnity benefits generally cannot reimburse the same loss twice. Inform insurers about other cover and check the contribution terms. Distinct fixed benefits may follow different rules."
+      },
+      {
+        "expected": "    a: No, holding two policies is legal. Hiding one when you claim, or claiming the same loss twice, is not.",
+        "value": "    a: Holding two policies is permitted. Deliberately concealing overlapping insurance or seeking double reimbursement may be fraudulent."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/que-couvre-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Que couvre une assurance voyage ? Garanties, plafonds et exclusions",
+        "expected": "Que couvre une assurance voyage ? Le guide complet des garanties"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage : quelles garanties choisir ?",
+        "expected": "Assurance voyage : décryptage des garanties essentielles"
+      },
+      {
+        "field": "description",
+        "value": "Comprenez les garanties de frais médicaux, rapatriement, annulation et bagages. Comparez leurs limites et exclusions selon votre destination et votre séjour.",
+        "expected": "Frais médicaux, rapatriement, annulation : découvrez les garanties indispensables d'une assurance voyage et comment choisir la protection adaptée à vos besoins réels."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "C'est la garantie pilier de votre contrat. Elle prend en charge les soins nécessaires en cas de maladie soudaine ou d'accident pendant votre voyage : consultations, hospitalisation, chirurgie, médicaments et souvent les soins dentaires d'urgence.",
+        "value": "La garantie médicale, lorsqu'elle est incluse, peut rembourser les soins urgents et médicalement nécessaires à la suite d'une maladie ou d'un accident pendant le séjour, selon les plafonds, franchises et exclusions. Les soins dentaires urgents peuvent avoir un sous-plafond."
+      },
+      {
+        "expected": "L'avance de frais : Les meilleurs contrats règlent directement l'hôpital, vous évitant d'avancer des sommes importantes.",
+        "value": "L'avance de frais : l'assistance peut délivrer une garantie de paiement pour une hospitalisation couverte ; le règlement direct dépend du contrat et de l'établissement."
+      },
+      {
+        "expected": "> Le contrat le moins cher ne vaut rien si son plafond médical est épuisé dès la première semaine d'hospitalisation.",
+        "value": "Un plafond médical trop bas peut vous laisser des frais importants à régler. Comparez le niveau de prise en charge plutôt que le prix seul."
+      },
+      {
+        "expected": "En cas de maladie ou de blessure grave, la société d'assistance organise et paie votre transport vers votre domicile ou l'hôpital adapté le plus proche, parfois en avion sanitaire. C'est souvent la dépense la plus lourde : les meilleurs contrats la couvrent aux frais réels plutôt que jusqu'à un plafond. La plupart prennent aussi en charge le retour d'un accompagnant et, dans le pire des cas, le rapatriement du corps.",
+        "value": "Si la garantie est souscrite, le service d'assistance peut organiser un transfert ou un rapatriement médicalement nécessaire, y compris en avion sanitaire si approprié. Vérifiez le plafond ou les frais réels, la décision médicale requise et les garanties distinctes pour le retour d'un accompagnant ou le rapatriement du corps."
+      },
+      {
+        "expected": "La garantie annulation rembourse les frais non remboursables",
+        "value": "Si elle est souscrite, la garantie annulation peut rembourser les frais non remboursables"
+      },
+      {
+        "expected": "Tout motif justifié : couverture plus large de tout événement imprévisible et justifiable.",
+        "value": "Tout motif justifié : certains contrats prévoient une définition plus large de l'événement couvert, avec justificatifs et exclusions ; ce n'est pas une annulation sans motif."
+      },
+      {
+        "expected": "cette garantie paie votre billet retour et parfois la part non utilisée du séjour.",
+        "value": "une garantie interruption peut prendre en charge le billet retour et parfois la partie inutilisée du séjour si le motif est prévu."
+      },
+      {
+        "expected": "Couvre les bagages perdus, volés ou endommagés jusqu'à un plafond",
+        "value": "Une garantie bagages peut couvrir les biens perdus, volés ou endommagés selon ses conditions et son plafond"
+      },
+      {
+        "expected": "cette garantie paie l'indemnisation due.",
+        "value": "la responsabilité civile privée peut intervenir dans les limites contractuelles. Les dommages aux biens loués, sports et véhicules peuvent être exclus."
+      },
+      {
+        "expected": "C'est ce qui transforme un contrat en aide réelle : trouver un hôpital, garantir le paiement, parler aux médecins, organiser le transport. Une bonne assistance francophone disponible 24 h/24 vaut plus que de nombreux petits extras.",
+        "value": "Vérifiez les coordonnées, la disponibilité et les langues de l'assistance. Elle peut orienter vers un établissement, coordonner les soins et organiser les prestations assurées ; le paiement direct n'est pas automatique."
+      },
+      {
+        "expected": "C'est pourquoi chaque offre sur Voyelis renvoie à son IPID (document d'information normalisé) et à ses conditions générales : lisez-les avant de souscrire.",
+        "value": "Pour les produits concernés, demandez l'IPID (document d'information normalisé), la notice et les conditions du contrat distribué par HelloSafe. Voyelis est l'outil de comparaison ; vérifiez les documents avant de souscrire."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Idéalement dès la réservation. La couverture médicale ne démarre qu’au départ, mais la garantie annulation vous protège dès la souscription : un contrat pris tardivement laisse les semaines avant le départ sans protection.\"",
+        "value": "    a: \"Comparez dès la réservation. La date de début de l’annulation dépend du contrat et des éventuels délais de souscription ; la couverture médicale doit correspondre aux dates du séjour.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/what-does-travel-insurance-cover",
+    "edits": [
+      {
+        "field": "title",
+        "value": "What does travel insurance cover? Benefits, limits and exclusions",
+        "expected": "What does travel insurance cover? A complete guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "What travel insurance covers: benefits and limits",
+        "expected": "What Does Travel Insurance Cover? A Complete Guide"
+      },
+      {
+        "field": "description",
+        "value": "Compare medical expenses, repatriation, cancellation, baggage and liability benefits. Learn which policy limits and exclusions matter for your trip.",
+        "expected": "Understand the core components of travel insurance, from medical expenses and repatriation to cancellation and liability, to ensure you choose the right protection for your next trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Medical cover is the primary pillar of any travel insurance policy. It covers the costs of treatment required due to an illness or accident during your trip, including consultations, hospital stays, surgical procedures, prescribed medications, and occasionally emergency dental work.",
+        "value": "A travel medical benefit may cover medically necessary treatment for an illness or injury during the insured trip, according to eligibility, exclusions, limits and excess. Emergency dental treatment may have a separate sub-limit."
+      },
+      {
+        "expected": "The most effective policies provide direct billing to the medical facility, sparing you from the requirement to advance large sums of money during an emergency.",
+        "value": "The assistance team may arrange direct settlement for an eligible hospital admission. This depends on the hospital and the insurer, and outpatient charges may need to be paid first."
+      },
+      {
+        "expected": "Remember that the cheapest policy is often a false economy if its medical limit is exhausted within the first 24 hours of an intensive hospital stay.",
+        "value": "A low medical limit can leave significant unpaid costs. Compare the amount of cover and the exclusions rather than price alone."
+      },
+      {
+        "expected": "Should you suffer a serious injury or illness, the assistance provider is responsible for organising and financing your transport home or to the nearest appropriate medical facility, sometimes via air ambulance. This is frequently the most significant expense in a claim, which is why top-tier policies provide cover at actual cost rather than a capped limit. Most comprehensive plans also facilitate the return of a travelling companion and, in tragic circumstances, the repatriation of remains.",
+        "value": "Where included, emergency evacuation or medical repatriation may be arranged by the assistance team following a medical assessment. Check whether a separate limit or actual-cost benefit applies, and whether companion travel or repatriation of remains is included."
+      },
+      {
+        "expected": "Cancellation cover reimburses the non-refundable costs",
+        "value": "If purchased, cancellation cover may reimburse the non-refundable costs"
+      },
+      {
+        "expected": "Any Justified Reason: Broader protection that covers unforeseeable events that you can substantiate.",
+        "value": "Any Justified Reason: Some contracts define covered unforeseen events more broadly, with evidence requirements and exclusions. This is not the same as cancellation without a stated reason."
+      },
+      {
+        "expected": "this section of your policy covers the cost of your return travel and, in some cases, the value of the unused portion of your trip.",
+        "value": "a trip interruption benefit may cover return transport and the unused portion of the trip if the event meets its conditions."
+      },
+      {
+        "expected": "you may also be entitled to compensation for essential purchases.",
+        "value": "a baggage delay benefit may reimburse eligible essential purchases if its minimum delay and other requirements are met."
+      },
+      {
+        "expected": "These limits are usually high but are frequently overlooked by travellers until a claim arises.",
+        "value": "Check exclusions for damage to rented property, sports and motor vehicles; they are not automatically insured by ordinary personal liability cover."
+      },
+      {
+        "expected": "Your policy’s 24/7 assistance line is the bridge between having insurance and receiving actual support. This service is tasked with locating medical facilities, guaranteeing payments, liaising with local doctors, and coordinating transport.",
+        "value": "Confirm the assistance line's hours and languages. It may help arrange treatment, liaise with medical providers and coordinate insured transport. A payment guarantee is subject to the contract and the situation."
+      },
+      {
+        "expected": "Always review the IPID (Insurance Product Information Document) and general conditions—as required by [EU — Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj)—before finalising your purchase.",
+        "value": "For relevant EU non-life insurance, the IPID is a standardised summary under [EU — Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj). Read it alongside full policy wording. Voyelis provides comparison; HelloSafe distributes the insurance. For other markets, check the equivalent local product and contractual documents."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Ideally as soon as you book. Medical cover only starts on departure, but cancellation cover protects you from the day you buy it — so a policy bought late leaves the weeks before departure unprotected.",
+        "value": "    a: Ideally compare when booking. Cancellation start dates and purchase windows vary by contract; medical cover must match your travel dates. Buying late can leave existing events uninsured."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/is-travel-insurance-worth-it",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Is travel insurance worth it? Weighing costs and existing protection",
+        "expected": "Is Travel Insurance Worth the Cost? A Practical Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Is travel insurance worth it for your trip?",
+        "expected": "Is Travel Insurance Worth It? A Practical Guide"
+      },
+      {
+        "field": "description",
+        "value": "Assess the financial risk of medical emergencies and cancellations, check existing card and health cover, and decide which travel insurance benefits matter.",
+        "expected": "Discover when travel insurance is a financial necessity and when you might skip certain add-ons. Learn how to evaluate your specific trip risks and coverage needs."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Even if you hold a European Health Insurance Card (EHIC) or a Global Health Insurance Card (GHIC), remember that these only grant access to state-provided healthcare within Europe.",
+        "value": "An EHIC or UK GHIC can provide access to medically necessary public healthcare in eligible destinations under local conditions. UK GHIC also applies in some non-European destinations; see [NHSBSA's country list](https://www.nhsbsa.nhs.uk/get-healthcare-cover-travelling-abroad/where-you-can-use-your-card)."
+      },
+      {
+        "expected": "| Personal liability | You drive, ski, cycle or rent equipment |",
+        "value": "| Personal liability | You may cause accidental injury or damage; check skiing, rented property and vehicle exclusions separately |"
+      },
+      {
+        "expected": "Certain countries require proof of insurance for visa applications, such as for Schengen visas, or for participation in specific international programmes.",
+        "value": "Some destinations or visa categories require proof of insurance, including many Schengen short-stay visa applicants. Check the rules that apply to your nationality, residence and visa type."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-utile",
+    "edits": [
+      {
+        "field": "title",
+        "value": "L’assurance voyage est-elle utile ? Évaluer les risques et les garanties existantes",
+        "expected": "L’assurance voyage est-elle vraiment utile ? Guide pratique"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage : est-elle vraiment utile ?",
+        "expected": "L’assurance voyage est-elle vraiment utile ? Guide pratique"
+      },
+      {
+        "field": "description",
+        "value": "Évaluez les frais médicaux et d'annulation que vous devriez assumer, votre CEAM et votre carte bancaire avant de choisir vos garanties.",
+        "expected": "L’assurance voyage est essentielle pour couvrir les risques financiers majeurs. Découvrez quand elle est indispensable et quand vous pouvez vous en passer."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En dehors de l’Europe, votre Assurance maladie française ne prend en charge les soins d’urgence qu’à hauteur des tarifs pratiqués en France, ce qui laisse souvent un reste à charge colossal. De plus, le rapatriement sanitaire n’est jamais couvert par la Sécurité sociale.",
+        "value": "Hors UE/EEE, Suisse et Royaume-Uni, la caisse française peut éventuellement rembourser des soins urgents et imprévus à votre retour, selon les conditions applicables et dans la limite des tarifs français. Des conventions peuvent modifier ces règles. Consultez [ameli](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/vacances-etranger). Ne comptez pas sur la Sécurité sociale pour organiser un rapatriement sanitaire."
+      },
+      {
+        "expected": "En Europe, la [carte européenne ou assurance voyage](key:ehic) vous donne accès au système public local, mais elle ne couvre ni les soins privés, ni le rapatriement, ni les frais d’annulation.",
+        "value": "Dans les pays éligibles, la [carte européenne ou assurance voyage](key:ehic) permet d'accéder aux soins nécessaires du système public ou conventionné selon les règles locales ; elle ne remplace pas l'assurance voyage pour le rapatriement, le privé hors système conventionné et l'annulation."
+      },
+      {
+        "expected": "| Responsabilité civile | Vous pratiquez des activités à risque ou louez du matériel |",
+        "value": "| Responsabilité civile | Vous pourriez causer un dommage à un tiers ; vérifier les exclusions sports, biens loués et véhicules |"
+      },
+      {
+        "expected": "Elle est [l’assurance voyage est-elle obligatoire ?](key:mandatory) pour obtenir certains visas, notamment pour l’espace Schengen ou pour des programmes d’expatriation spécifiques.",
+        "value": "Consultez notre guide [l’assurance voyage est-elle obligatoire ?](key:mandatory) : certains visas Schengen et d'autres catégories de séjour exigent une attestation répondant à des critères précis."
+      },
+      {
+        "expected": "Pour les voyageurs seniors ou ceux ayant des conditions médicales préexistantes, l’assurance est une sécurité de base.",
+        "value": "Pour les seniors et les personnes ayant des maladies préexistantes, vérifiez l'âge admissible, les exclusions et les conditions médicales acceptées avant de compter sur le contrat."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-pas-chere-ou-meilleure",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage pas chère : comment comparer le prix et la protection",
+        "expected": "Assurance voyage : choisir entre prix bas et protection réelle"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage pas chère ou mieux couverte ?",
+        "expected": "Assurance voyage : pas chère ou meilleure protection ?"
+      },
+      {
+        "field": "description",
+        "value": "Comparez primes, plafonds médicaux, franchises et exclusions. Repérez les garanties utiles au lieu de choisir uniquement le contrat le moins cher.",
+        "expected": "Les contrats bon marché réduisent souvent les plafonds et augmentent les franchises. Apprenez à distinguer une vraie économie d'un risque financier majeur pour votre prochain voyage."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Les contrats les moins chers réalisent leurs économies sur des points critiques : les plafonds de frais médicaux, le montant des franchises, les exclusions liées aux sports ou les conditions d'annulation.",
+        "value": "Une prime basse peut refléter des garanties plus limitées, mais le prix seul ne prouve ni le niveau de couverture ni sa qualité : comparez les plafonds, franchises, activités et conditions d'annulation."
+      },
+      {
+        "expected": "| Assistance | Moins d'avance de frais, remboursement a posteriori |",
+        "value": "| Assistance | Vérifier conditions de règlement direct et remboursement |"
+      },
+      {
+        "expected": "Vous partez pour un court week-end en Europe, disposez de votre carte européenne d'assurance maladie et n'avez engagé aucun frais de réservation important.",
+        "value": "Pour un court séjour dans un pays où votre CEAM est valide, vous disposez d'une protection publique partielle sans couvrir le rapatriement. Vérifiez ce risque même lorsque les frais de réservation sont faibles."
+      },
+      {
+        "expected": "une [assurance voyage senior](product:senior) adaptée est souvent nécessaire pour couvrir les spécificités liées à l'âge.",
+        "value": "une [assurance voyage senior](product:senior) doit d'abord être vérifiée pour l'âge, les plafonds et les exclusions médicales."
+      },
+      {
+        "expected": "Destinations isolées où une évacuation sanitaire est une probabilité réelle.",
+        "value": "Destinations isolées où une évacuation médicale pourrait être complexe et coûteuse."
+      },
+      {
+        "expected": "privilégiez un [contrat annuel](key:annual) qui s'avère souvent plus économique sur le long terme.",
+        "value": "comparez un [contrat annuel](key:annual) avec des contrats ponctuels en tenant compte des durées maximales par voyage et des départs couverts."
+      },
+      {
+        "expected": "Sur Voyelis, utilisez nos outils pour trier les offres par garanties et identifier immédiatement le contrat qui offre le meilleur compromis pour votre situation.",
+        "value": "Sur Voyelis, comparez les offres disponibles via HelloSafe et examinez les documents de chaque contrat ; les résultats ne couvrent pas la totalité du marché et ne garantissent pas une acceptation individuelle."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Parfois, pour un court séjour dans un pays peu cher, sans activité ni frais payés d’avance. Pour un long-courrier, un pays cher ou un voyageur âgé, les contrats bon marché laissent souvent des trous importants.",
+        "value": "    a: Le prix ne suffit pas pour décider. Même un court séjour nécessite d'évaluer les soins et le rapatriement ; vérifiez l'éligibilité, les activités, les franchises et les exclusions."
+      },
+      {
+        "expected": "    a: Plafonds, franchises, garantie annulation, limites d’âge, sports et qualité de l’assistance diffèrent. L’écart de prix reflète presque toujours un écart de garanties.",
+        "value": "    a: Tarification, plafonds, franchises, annulation, âge, activités et assistance peuvent différer. Un prix supérieur n'implique pas systématiquement de meilleures garanties."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/comment-comparer-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Comparer une assurance voyage : cinq étapes pour vérifier les garanties",
+        "expected": "Comment comparer efficacement votre assurance voyage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Comment comparer les assurances voyage ?",
+        "expected": "Comment comparer les assurances voyage : guide pratique"
+      },
+      {
+        "field": "description",
+        "value": "Identifiez votre profil, contrôlez les frais médicaux et le rapatriement, puis comparez franchises, exclusions et prix des contrats disponibles.",
+        "expected": "Apprenez à comparer les contrats d'assurance voyage en analysant les garanties essentielles, les plafonds et les exclusions pour choisir la protection adaptée à votre séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "destination (incluant les escales), dates exactes, âges des voyageurs, activités prévues, antécédents médicaux et montant total des frais non remboursables. Ces 5 points sont déterminants pour obtenir des devis valides.",
+        "value": "destination et escales, pays de résidence, dates exactes, âge des voyageurs, activités prévues, antécédents médicaux et frais non remboursables. Renseignez les informations demandées pour le devis et vérifiez séparément les conditions médicales."
+      },
+      {
+        "expected": "| Rapatriement | Prise en charge aux frais réels |",
+        "value": "| Rapatriement | Plafond ou frais réels, organisation et nécessité médicale |"
+      },
+      {
+        "expected": "| Paiement direct | L'assureur règle l'hôpital sans avance de fonds |",
+        "value": "| Paiement direct | Conditions de garantie de paiement et établissements acceptés |"
+      },
+      {
+        "expected": "| Responsabilité civile | Plafond élevé, indispensable en cas de dommages corporels |",
+        "value": "| Responsabilité civile | Plafond et exclusions, notamment activités, véhicules et biens loués |"
+      },
+      {
+        "expected": "obtenez toujours l'accord préalable de l'assistance avant d'engager des frais importants.",
+        "value": "demandez l'accord préalable de l'assistance lorsque le contrat l'exige, sans retarder les soins d'urgence."
+      },
+      {
+        "expected": "Si vous avez engagé des dépenses importantes, [l'annulation](key:cancellation) est essentielle.",
+        "value": "Si vous avez engagé des dépenses non remboursables importantes, évaluez la garantie [l'annulation](key:cancellation) et ses motifs."
+      },
+      {
+        "expected": "Gardez en tête que le coût d'une hospitalisation imprévue dépasse largement l'économie réalisée sur une prime d'assurance.",
+        "value": "Une hospitalisation peut coûter bien plus que l'écart de prime ; vérifiez le plafond et la couverture effective."
+      },
+      {
+        "expected": "Le comparateur HelloSafe intégré sur Voyelis vous permet de trier les offres par garanties plutôt que par simple prix. Consultez systématiquement l'IPID (document d'information sur le produit d'assurance) de chaque contrat pour valider les détails avant toute souscription.",
+        "value": "Voyelis permet de comparer les offres disponibles via HelloSafe, intermédiaire d'assurance. Examinez les garanties et le prix, ainsi que l'IPID lorsqu'il est applicable et les conditions générales. Le panel ne représente pas tout le marché."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Le comparateur est fourni par HelloSafe. Par défaut, les offres sont affichées par prix et vous pouvez les trier par garanties à tout moment. Voyelis n’influence pas l’ordre ; les offres affichées sont celles disponibles via HelloSafe, pas tout le marché.",
+        "value": "    a: Voyelis présente les offres disponibles via HelloSafe, qui distribue les contrats. Comparez les garanties et prix affichés ; le panel ne couvre pas l'ensemble du marché."
+      },
+      {
+        "expected": "    a: Dans l’IPID (document d’information sur le produit d’assurance) et les conditions générales, liés à chaque offre.",
+        "value": "    a: Dans les conditions générales et, pour les produits concernés, l'IPID. Demandez les documents manquants à l'intermédiaire ou à l'assureur avant la souscription."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-carte-bancaire",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage par carte bancaire : assistance, limites et compléments",
+        "expected": "Assurance voyage par carte bancaire : est-ce vraiment suffisant ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage carte bancaire : assistance et limites",
+        "expected": "Assurance voyage carte bancaire : limites et conseils"
+      },
+      {
+        "field": "description",
+        "value": "Visa Premier, Gold Mastercard, Infinite : distinguez assistance médicale et assurances liées au paiement. Vérifiez la durée, les bénéficiaires et l'attestation.",
+        "expected": "Visa Premier, Gold Mastercard : découvrez les garanties réelles de votre carte bancaire, leurs conditions strictes et les situations où une assurance dédiée est indispensable."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "**Paiement avec la carte :** La majorité des garanties ne s'activent que si le voyage, ou au moins une partie significative, a été réglé avec la carte bancaire.",
+        "value": "**Paiement avec la carte :** Distinguez assurance et assistance. Les assurances annulation ou bagages exigent souvent un paiement avec la carte ; l'[assistance médicale Visa France](https://www.visa.fr/services-en-ligne/faq/assistance-medicale.html) peut intervenir pour les porteurs éligibles sans paiement du voyage avec la carte. La notice de l'émetteur fait foi."
+      },
+      {
+        "expected": "**Durée du voyage :** La couverture est limitée dans le temps, s'arrêtant généralement après les premières semaines à l'étranger, souvent fixées à 90 jours maximum.",
+        "value": "**Durée du voyage :** Visa France indique 90 jours pour l'assistance médicale de la carte valide ; la durée et les conditions varient selon le produit, le pays d'émission et la garantie."
+      },
+      {
+        "expected": "**Gestion des frais :** Il est fréquent que vous deviez avancer les frais médicaux avant d'obtenir un remboursement ultérieur, ce qui peut peser lourd sur un budget vacances.",
+        "value": "**Gestion des frais :** Vérifiez si l'assistance peut délivrer une garantie de paiement pour une hospitalisation et quels frais doivent être avancés. Appelez-la dès que possible sans retarder les soins d'urgence."
+      },
+      {
+        "expected": "**Absence d'attestation :** Les cartes bancaires ne fournissent généralement pas l'attestation nominative exigée pour l'obtention de certains visas.",
+        "value": "**Attestation :** Visa France propose une attestation d'assistance médicale et rapatriement. Son existence ne garantit pas sa conformité au visa demandé ; contrôlez le territoire, la durée, le bénéficiaire et les garanties."
+      },
+      {
+        "expected": "Séjours dont la durée dépasse la limite de 90 jours de votre carte",
+        "value": "Séjours dont la durée dépasse la limite contractuelle de votre carte"
+      },
+      {
+        "expected": "Voyages à budget élevé nécessitant une couverture annulation totale",
+        "value": "Voyages à budget élevé dont les frais non remboursables dépassent le plafond d'annulation ou les motifs prévus"
+      },
+      {
+        "expected": "Voyageurs présentant des antécédents médicaux ou pratiquant des activités à risque",
+        "value": "Voyageurs présentant des antécédents médicaux ou pratiquant des activités à risque, si un contrat complémentaire accepte ces risques"
+      },
+      {
+        "expected": "Dans le cas contraire, un contrat d'assurance voyage complet reste la solution la plus sécurisée pour voyager sereinement.",
+        "value": "Si la couverture médicale ou l'assistance ne suffit pas, comparez un contrat dédié et vérifiez sa coordination avec la carte et ses propres exclusions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Dans la plupart des cas, oui — au moins une partie du voyage, souvent les billets ou le séjour. La condition exacte figure dans la notice d’assurance de votre carte.",
+        "value": "    a: Cela dépend de la garantie. L'assurance annulation ou bagages exige souvent le paiement par carte ; l'assistance médicale Visa France peut être accessible sans paiement du voyage. Vérifiez la notice de l'émetteur."
+      },
+      {
+        "expected": "    a: Rarement. Les consulats demandent une attestation nominative d’au moins 30 000 € valable dans tout l’espace Schengen, ce que les cartes fournissent rarement.",
+        "value": "    a: Une attestation de carte peut être acceptée si elle satisfait aux critères du visa, notamment 30 000 € minimum de couverture médicale et rapatriement, territoire Schengen et durée requise. Vérifiez auprès du consulat."
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "L’assurance de la carte bancaire peut servir de base, mais elle ne suffit souvent pas pour un long-courrier ou un voyage cher : elle ne joue en général que si le voyage a été payé avec la carte, couvre souvent seulement les premières semaines à l’étranger (couramment autour de 90 jours) et comporte des plafonds, franchises et exclusions fixés par le contrat de la banque. Lisez la notice de votre carte avant de compter dessus.",
+      "value": "L'assistance médicale et les assurances liées à une carte bancaire ont des conditions différentes. Certaines assurances exigent le paiement du voyage avec la carte, tandis que l'assistance médicale Visa France peut fonctionner sans paiement, dans les limites prévues (souvent 90 jours). Vérifiez la notice de votre émetteur, les plafonds, exclusions et bénéficiaires avant de comparer un contrat complémentaire."
+    }
+  },
+  {
+    "from": "/fr/guides/comparatif-assurance-voyage-cartes-bancaires",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Carte bancaire ou assurance voyage dédiée : comparer les garanties",
+        "expected": "Assurance voyage : carte bancaire ou contrat dédié ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Comparer assurance voyage et carte bancaire",
+        "expected": "Assurance voyage : choisir entre carte bancaire ou contrat"
+      },
+      {
+        "field": "description",
+        "value": "Comparez les notices d'assistance et d'assurance de votre carte avec un contrat dédié : plafonds médicaux, durée, bénéficiaires, paiement et exclusions.",
+        "expected": "Ne vous fiez pas uniquement aux plafonds de votre carte bancaire. Découvrez comment comparer efficacement les garanties pour protéger vos voyages en famille."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La validité de votre couverture dépend de conditions strictes : la condition de paiement, le type de carte et la durée de votre séjour.",
+        "value": "La validité de chaque garantie dépend du contrat de l'émetteur, du type de carte et de la durée du séjour. Les exigences de paiement peuvent différer entre assurance et assistance."
+      },
+      {
+        "expected": "les garanties d'interruption, d'évacuation et les plafonds d'annulation.",
+        "value": "les garanties d'interruption, d'évacuation et les plafonds d'annulation, ainsi que l'âge admissible et les définitions de maladies préexistantes."
+      },
+      {
+        "expected": "Chaque carte possède ses propres spécificités en termes d'assistance et d'assurance.",
+        "value": "Chaque émetteur fixe les garanties contractuelles. Visa France précise que son [assistance médicale](https://www.visa.fr/services-en-ligne/faq/assistance-medicale.html) peut être accessible sans paiement du voyage ; les assurances liées au voyage peuvent, elles, exiger ce paiement."
+      },
+      {
+        "expected": "Les conditions de paiement (souvent le règlement du voyage avec la carte est obligatoire).",
+        "value": "Les conditions de paiement propres à chaque garantie, indépendamment de la validité de la carte."
+      },
+      {
+        "expected": "En cas de sinistre, n'oubliez pas de signaler l'existence d'un autre contrat à votre assureur, conformément aux obligations de déclaration.",
+        "value": "Pour des garanties indemnitaires couvrant le même risque et intérêt, informez vos assureurs conformément au [régime français du cumul](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/) lorsqu'il s'applique ; renseignez-vous sur la coordination avant de souscrire."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/esta-assurance-voyage-etats-unis",
+    "edits": [
+      {
+        "field": "title",
+        "value": "ESTA et assurance voyage USA en 2027 : formalités et frais médicaux",
+        "expected": "ESTA et assurance voyage pour les États-Unis : ce qu'il faut savoir en 2027"
+      },
+      {
+        "field": "seoTitle",
+        "value": "ESTA USA 2027 : frais, durée et assurance voyage",
+        "expected": "ESTA et assurance voyage USA : guide complet 2027"
+      },
+      {
+        "field": "description",
+        "value": "L'ESTA coûte 40,62 USD selon le CBP au 1er décembre 2026. Vérifiez la durée de validité, les conditions d'entrée et les garanties médicales à prévoir.",
+        "expected": "L'ESTA coûte 40,62 USD pour 90 jours de séjour. Bien qu'il ne soit pas obligatoire, souscrire une assurance voyage est essentiel face aux coûts de santé élevés aux États-Unis. Nos conseils."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "L’ESTA (Electronic System for Travel Authorization) est l’autorisation électronique indispensable pour les ressortissants des pays membres du Visa Waiver Program souhaitant entrer aux États-Unis sans visa.",
+        "value": "L’ESTA (Electronic System for Travel Authorization) est l’autorisation préalable requise pour les voyageurs éligibles au Visa Waiver Program qui se rendent aux États-Unis sans visa. Elle ne garantit pas l'admission sur le territoire."
+      },
+      {
+        "expected": "| Validité | Deux ans à partir de l’autorisation, ou jusqu’à l’expiration du passeport |",
+        "value": "| Validité | En général deux ans, sauf passeport expirant plus tôt ou exceptions selon la nationalité |"
+      },
+      {
+        "expected": "Tout changement de passeport, de nom ou de situation personnelle nécessite une nouvelle procédure.",
+        "value": "Un nouveau passeport, un changement de nom ou de citoyenneté, ou une modification des réponses aux questions d'éligibilité nécessite une nouvelle demande. Vérifiez les règles du [CBP au 1er décembre 2026](https://www.help.cbp.gov/s/article/Article-1290?language=en_US)."
+      },
+      {
+        "expected": "Aux États-Unis, le système de santé est privé et les tarifs pratiqués sont parmi les plus élevés au monde.",
+        "value": "Les États-Unis combinent systèmes publics et privés, mais les visiteurs ne bénéficient pas automatiquement d'une couverture locale. Les factures médicales peuvent être très élevées. Le droit à une évaluation et à une stabilisation en urgence dans les établissements relevant de l'[EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights) ne signifie pas que les soins sont gratuits."
+      },
+      {
+        "expected": "Il doit être couvert aux frais réels, car un retour médicalisé depuis les USA représente un coût extrêmement important.",
+        "value": "Comparez le plafond ou la prise en charge aux frais réels et les conditions de décision de l'assistance ; un retour médicalisé peut être coûteux."
+      },
+      {
+        "expected": "Il est recommandé de comparer les offres en temps réel pour obtenir un devis adapté à votre profil et aux dates précises de votre voyage.",
+        "value": "À titre d'exemple, le 20 décembre 2026, Voyelis a affiché 15 offres pour un résident français de 35 ans, du 1er au 14 avril 2027 aux États-Unis, sans annulation. Le tarif affiché le plus bas était de 44,30 € (Go Protect, plafond médical affiché de 300 000 €, franchise de 30 € ; vérifier le plafond territorial sur la notice). Cet exemple n'est ni un prix garanti ni une confirmation de couverture individuelle. Les offres sont distribuées via HelloSafe ; consultez les notices et comparez à nouveau pour vos dates."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. La demande d’ESTA ne demande aucune preuve d’assurance. L’assurance vous protège des frais médicaux américains, facturés intégralement aux visiteurs.",
+        "value": "    a: Non. L'ESTA n'exige pas de justificatif d'assurance. Les visiteurs peuvent devoir régler des frais importants ; l'assurance intervient selon les garanties et exclusions souscrites."
+      },
+      {
+        "expected": "    a: Deux ans à partir de l’autorisation, ou jusqu’à l’expiration du passeport si elle arrive avant, pour plusieurs voyages. Chaque séjour au titre du Visa Waiver Program est limité à 90 jours.",
+        "value": "    a: En général deux ans, ou jusqu'à l'expiration du passeport si elle intervient avant. Certaines nationalités ont une durée différente. Chaque séjour autorisé sous le Visa Waiver Program est limité à 90 jours."
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "Non, l’ESTA n’exige pas d’assurance voyage : il coûte **40,62 USD**, vaut **deux ans** (ou jusqu’à l’expiration du passeport) et permet des séjours de 90 jours maximum (CBP, 1er décembre 2026). Mais les hôpitaux américains facturent tout aux visiteurs : choisissez des frais médicaux élevés. Dans notre comparaison du 10 décembre 2026, deux semaines aux USA pour une personne de 35 ans résidant en France, avec au moins 300 000 € de frais médicaux, commençaient à **44,30 €**.",
+      "value": "L’ESTA n’exige pas d’assurance voyage. Selon le CBP au 1er décembre 2026, il coûte **40,62 USD**, vaut généralement deux ans (ou jusqu'à expiration du passeport, avec exceptions) et permet des séjours autorisés de 90 jours maximum. Le 20 décembre 2026, une comparaison pour un résident français de 35 ans, du 1er au 14 avril 2027 aux USA, sans annulation, affichait des offres dès **44,30 €**. Tarif indicatif ; vérifier plafonds territoriaux, franchise et exclusions."
+    }
+  },
+  {
+    "from": "/guides/esta-usa-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "ESTA and US travel insurance in 2027: entry requirements and medical costs",
+        "expected": "ESTA Requirements and Travel Insurance for the USA in 2027"
+      },
+      {
+        "field": "seoTitle",
+        "value": "ESTA 2027: US entry and travel insurance",
+        "expected": "ESTA and USA Travel Insurance: Essential Guide 2027"
+      },
+      {
+        "field": "description",
+        "value": "Check the US$40.62 ESTA fee, eligible stays and validity, then compare US medical expense, evacuation and travel insurance exclusions.",
+        "expected": "Understand the US$40.62 ESTA process and why travel insurance is vital for your 2027 trip. Learn how to protect yourself against high US medical costs and repatriation expenses."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "The Electronic System for Travel Authorization (ESTA) is the mandatory entry formality for citizens of countries participating in the Visa Waiver Program travelling to the United States.",
+        "value": "The Electronic System for Travel Authorization (ESTA) is the required advance authorisation for eligible travellers entering under the Visa Waiver Program. It does not guarantee admission to the United States."
+      },
+      {
+        "expected": "| Validity | Two years from approval, or until your passport expires, whichever comes first |",
+        "value": "| Validity | Generally two years or passport expiry, whichever is earlier; nationality-specific exceptions apply |"
+      },
+      {
+        "expected": "A new application and fee are required if you obtain a new passport, change your name, or experience a change in your citizenship status.",
+        "value": "A new application and fee are required if you obtain a new passport, change your name or citizenship, or an answer to a Visa Waiver Program eligibility question changes."
+      },
+      {
+        "expected": "The US healthcare system operates on a private basis, and hospitals charge visitors in full for all services. Without insurance, you are personally liable for these costs, which can be substantial for even minor procedures.",
+        "value": "The US has both public and private health systems, but visitors do not automatically qualify for local coverage. Treatment can generate substantial bills. Under [EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights), eligible emergency departments must screen and stabilise emergency conditions regardless of ability to pay; that does not make treatment free."
+      },
+      {
+        "expected": "Repatriation: Ensure the policy covers the full cost of medical transport back to your home country.",
+        "value": "Repatriation: Check the limit or actual-cost benefit and the medical assessment and authorisation required to arrange transport."
+      },
+      {
+        "expected": "Pre-existing conditions: You must declare all medical history. Failure to do so can invalidate your cover.",
+        "value": "Pre-existing conditions: Answer the insurer's health questions accurately and check exclusions or acceptance of each relevant condition."
+      },
+      {
+        "expected": "For example, on 10 December 2026, a search for a 35-year-old UK resident travelling to the USA for two weeks, with at least 300,000 of medical cover, showed prices starting from 41.17.",
+        "value": "For example, on 20 December 2026, a search for a UK resident aged 35 visiting the USA from 1 to 14 April 2027 without cancellation cover returned six offers. The lowest displayed quote was £41.23 (WorldSecure Basic, displayed medical limit €300,000). This is a dated example, not a binding offer or individual acceptance; check the policy documents supplied via HelloSafe or the applicable authorised partner."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. The ESTA application does not ask for proof of travel insurance. Insurance protects you from US medical bills, which are charged in full to visitors.",
+        "value": "    a: No. ESTA does not require proof of travel insurance. Visitors may face substantial medical costs; insurance may reimburse eligible expenses according to the policy."
+      },
+      {
+        "expected": "    a: Two years from approval, or until your passport expires if sooner, for multiple trips. Each stay under the Visa Waiver Program is limited to 90 days.",
+        "value": "    a: Generally two years or until passport expiry if sooner, subject to nationality-specific exceptions and revocation. Each authorised Visa Waiver Program stay is limited to 90 days."
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "No, the ESTA does not require travel insurance: it costs **US$40.62**, is valid for **two years** (or until your passport expires) and allows stays of up to 90 days (CBP, 1 December 2026). But US hospitals bill visitors in full, so choose high medical cover. In our comparison on 10 December 2026, two weeks in the USA for a UK resident aged 35 with at least €300,000 of medical cover started at **£41.17**.",
+      "value": "ESTA does not require travel insurance. CBP's 1 December 2026 guidance gives a fee of **US$40.62**, generally two years' validity or passport expiry (with exceptions), and stays of up to 90 days. On 20 December 2026, a quote for a UK resident aged 35 visiting the USA from 1 to 14 April 2027 without cancellation cover returned offers from **£41.23**. This dated example is not a guaranteed price or cover; check the terms and exclusions."
+    }
+  },
+  {
+    "from": "/guides/travel-insurance-usa",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance for the USA: medical bills, repatriation and exclusions",
+        "expected": "Travel Insurance for the USA: Medical Cover Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "USA travel insurance: medical costs and cover limits",
+        "expected": "USA Travel Insurance: Essential Medical Cover Guide"
+      },
+      {
+        "field": "description",
+        "value": "Visiting the United States? Compare medical limits, hospital payment arrangements, repatriation and exclusions. Check your visa requirements and existing cover.",
+        "expected": "Healthcare in the US is extremely expensive. Learn how to choose the right medical cover, avoid common exclusions and protect your finances while travelling in the United States."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Unlike many other regions, the US does not have a state-funded system for tourists.",
+        "value": "The US has public and private health programmes, but visitors do not automatically qualify for local cover."
+      },
+      {
+        "expected": "Prices are determined by individual hospitals and are significantly higher for those without domestic US health insurance.",
+        "value": "Prices and billing arrangements vary by provider, network and insurance status; visitors can face substantial out-of-pocket costs."
+      },
+      {
+        "expected": "Hospitals often require a guarantee of payment before providing non-urgent medical treatment.",
+        "value": "Some hospitals may request deposits or guarantees of payment for non-emergency care. Under [EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights), qualifying emergency departments must screen and stabilise emergency conditions irrespective of ability to pay; treatment is not necessarily free."
+      },
+      {
+        "expected": "Repatriation: Ensure this is covered at actual cost to avoid being left with a massive bill for medical transport.",
+        "value": "Repatriation: Check the limit, whether actual-cost cover applies and the medical decision required for transport."
+      },
+      {
+        "expected": "Direct billing: Choose a provider that offers direct billing, meaning the insurer pays the hospital directly rather than requiring you to pay upfront.",
+        "value": "Direct billing: Check whether assistance can arrange a hospital payment guarantee and whether you may need to pay expenses first."
+      },
+      {
+        "expected": "This is particularly relevant if you are driving or renting sports equipment.",
+        "value": "Check relevant sports and rented property exclusions; motor liability must be insured separately."
+      },
+      {
+        "expected": "On Voyelis, you can add the **United States** as a destination and sort the results by cover to prioritise policies with the highest medical limits.",
+        "value": "On Voyelis, select the United States and review medical limits for the offers available via HelloSafe or the applicable authorised partner. On 20 December 2026, a hypothetical UK resident aged 35 travelling on 1–14 April 2027 without cancellation cover received six offers, starting at £41.23 with a displayed medical limit of €300,000. The example is not a recommendation or guarantee of availability or cover."
+      },
+      {
+        "expected": "If you have a chronic illness, you must declare it. Failing to disclose a condition can lead to a claim being refused.",
+        "value": "Answer health questions accurately and verify whether chronic or pre-existing conditions are accepted. Failure to make required disclosures can affect claims."
+      },
+      {
+        "expected": "1. Contact the assistance number on your policy before visiting a hospital, unless the situation is a life-threatening emergency.",
+        "value": "1. Seek urgent medical care without delay; call 911 for emergencies. Contact the assistance number as soon as possible for guidance and authorisation."
+      },
+      {
+        "expected": "3. Do not sign any payment commitments without consulting your assistance provider first.",
+        "value": "3. For non-emergency expenses, send payment requests to your assistance provider before committing where possible; do not delay necessary treatment."
+      },
+      {
+        "expected": "If you visit a Manhattan emergency room, you will be billed as a self-paying patient.",
+        "value": "If you visit a Manhattan emergency room, you may be billed directly unless arrangements are made with an insurer."
+      },
+      {
+        "expected": "A 'worldwide excluding USA' policy will not cover you in New York, even for a brief stopover.",
+        "value": "A policy excluding the USA may also exclude a brief stopover; check its transit provisions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Neither the ESTA nor a tourist visa requires it. But US hospitals charge non-residents in full, so travelling without high medical cover is a major financial risk.",
+        "value": "    a: ESTA and ordinary tourist entry do not generally require travel insurance; other visa categories can have different rules. Visitors may face substantial medical bills, so consider adequate cover."
+      },
+      {
+        "expected": "    a: No. The EHIC and the UK GHIC only cover state healthcare in Europe. Outside Europe, only travel insurance protects you.",
+        "value": "    a: No. Neither EHIC nor UK GHIC is valid in the USA. Check any existing private health or travel insurance and its US territorial limits."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-canada",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Canada travel insurance: visitor medical costs, eTA and super visa",
+        "expected": "Travel Insurance for Canada: Medical Costs and Super Visa Requirements"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Canada travel insurance and super visa requirements",
+        "expected": "Canada Travel Insurance: Medical Cover & Super Visa Guide"
+      },
+      {
+        "field": "description",
+        "value": "Compare medical and repatriation benefits for Canada. Check your eTA or visa eligibility and the separate CAD 100,000 super visa insurance requirements.",
+        "expected": "Understand why travel insurance is essential for Canada, including high medical costs, eTA requirements, and mandatory coverage for the parent and grandparent super visa."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "provincial health plans are exclusively for residents. As a visitor, you are responsible for all medical costs, which are billed at non-resident rates. These expenses can quickly escalate to several thousand Canadian dollars per day if you require hospitalisation.",
+        "value": "provincial health plans generally do not cover ordinary visitors, although eligibility varies by province and status. Non-residents may face substantial hospital and ambulance costs, which vary by provider."
+      },
+      {
+        "expected": "While US citizens are exempt from this requirement, all other travellers should check their status well in advance.",
+        "value": "US citizens and lawful US permanent residents are among the exemptions. Some visa-required nationalities may qualify for an eTA by air. Use the [IRCC eligibility checker](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility.html) for your passport and arrival method."
+      },
+      {
+        "expected": "Provide at least 100,000 in emergency coverage.",
+        "value": "Provide at least CAD 100,000 in qualifying coverage."
+      },
+      {
+        "expected": "Since January 2025, be purchased from either Canadian or approved international insurers.",
+        "value": "Be paid in full or by instalments with a deposit (a quote alone is insufficient), and valid at each entry. Since 28 January 2025, eligible foreign insurers can also issue policies if authorised by OSFI for accident and sickness insurance, listed as federally regulated and issuing the policy through their Canadian insurance business. See [IRCC's announcement](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/change-health-insurance-requirement-makes-super-visa-more-accessible.html). Ordinary travel insurance is not automatically super visa compliant; no specific Voyelis policy has been verified for this visa."
+      },
+      {
+        "expected": "| Age | Premiums and conditions change after 65 or 70 |",
+        "value": "| Age | Check age thresholds and medical eligibility, which vary by contract |"
+      },
+      {
+        "expected": "On-piste skiing is often included, but off-piste, heli-skiing, and backcountry touring typically require specific extensions.",
+        "value": "Some contracts cover on-piste skiing, while others require a winter sports extension. Check off-piste, heli-skiing, backcountry and rescue exclusions separately."
+      },
+      {
+        "expected": "Always prioritise policies with high medical limits and repatriation at actual cost to ensure you are protected against the high-cost nature of Canadian medical services.",
+        "value": "Compare medical and repatriation limits, payment arrangements, exclusions and medical authorisation requirements; actual-cost cover does not remove other restrictions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Not for ordinary visitors. It is required for the super visa for parents and grandparents, which needs private medical insurance of at least CAD 100,000, valid for at least one year from entry and covering health care, hospitalisation and repatriation.",
+        "value": "    a: Not generally for ordinary visitors. The parent and grandparent super visa requires qualifying private medical insurance of at least CAD 100,000 for at least one year from entry, covering health care, hospitalisation and repatriation, with proof of payment and an eligible insurer."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-canadian-residents-2027",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance for Canadian residents: 2027 holiday and snowbird planning",
+        "expected": "Travel Insurance for Canadians: 2027 Planning and Destinations"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Travel insurance for Canadians in 2027",
+        "expected": "Travel Insurance for Canadians: 2027 Holiday Planner"
+      },
+      {
+        "field": "description",
+        "value": "Plan March Break, summer holidays and long winter stays. Check provincial health coverage, eligible travel insurance and the full trip duration.",
+        "expected": "Planning a 2027 trip? Discover top destinations for Canadians and essential insurance advice for March Break, summer holidays, and winter sun getaways."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In 2025, Statistics Canada reported that Canadians took 14.3 million trips overseas, a figure exceeding pre-pandemic levels.",
+        "value": "Statistics Canada's 2025 tourism activity publication reports 14.3 million overseas visits by Canadians, above 2019 levels. These visits exclude the United States."
+      },
+      {
+        "expected": "Mexico remains the most visited overseas country for Canadians across all quarters. Other top destinations include France, the United Kingdom, the Dominican Republic, Italy, Spain, Portugal, Cuba, Japan, and China.",
+        "value": "Mexico was the leading overseas destination in the 2025 tourism activity release. Europe, the Caribbean and Asia also attract Canadian travellers; destinations vary by season."
+      },
+      {
+        "expected": "the USA remains the most expensive jurisdiction for medical treatment.",
+        "value": "US medical treatment can be expensive for Canadian visitors."
+      },
+      {
+        "expected": "This represents the busiest family travel period of the winter. In Ontario, most school boards have scheduled the break for March 15 to 19, 2027. Quebec’s semaine de relâche typically falls in early March, while other provinces like British Columbia, Alberta, and Manitoba schedule their breaks between mid-March and early April. Destinations like Mexico and the Caribbean often sell out well in advance.",
+        "value": "Ontario's official school calendar lists March 15–19, 2027. In Quebec and other provinces, confirm the applicable school board dates before booking; holiday availability and prices vary."
+      },
+      {
+        "expected": "With Good Friday on March 26 and Easter Monday on March 29, 2027, this period extends the spring travel season significantly.",
+        "value": "Ontario's school calendar lists Good Friday on March 26 and Easter Monday on March 29, 2027. Employment and school holidays may differ by province."
+      },
+      {
+        "expected": "From Canada Day (July 1) to Labour Day (September 6, 2027), demand for European destinations like France, the UK, and Italy is at its highest.",
+        "value": "Canada Day (July 1) to Labour Day (September 6, 2027) is a useful summer travel planning window; availability depends on your dates and destination."
+      },
+      {
+        "expected": "Provincial health plans provide only limited coverage for emergency care outside of Canada and do not cover the costs of medical evacuation. To bridge this gap, consider the following when selecting your policy:",
+        "value": "According to [Travel.gc.ca](https://travel.gc.ca/travelling/documents/travel-insurance), provincial and territorial plans may pay none or only a small portion of medical and evacuation costs abroad, and will not pay bills upfront. Check your province's rules, including absence limits. Voyelis displays available products through HelloSafe or eligible authorised partners; Canadian residency does not guarantee eligibility. Consider:"
+      },
+      {
+        "expected": "purchase [trip cancellation insurance](key:cancellation) on the same day you book your trip to protect your investment.",
+        "value": "compare [trip cancellation insurance](key:cancellation) when you book and check the purchase window and covered reasons."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Only to a limited extent. Provincial plans pay a small part, if any, of emergency care outside Canada, and they do not pay for medical evacuation. Travel insurance covers the difference.",
+        "value": "    a: Provincial coverage may pay none or only a small share of foreign medical costs, including evacuation. Travel insurance may help with eligible costs according to policy terms."
+      },
+      {
+        "expected": "    a: In Ontario most school boards have set March Break for March 15 to 19, 2027. Quebec's semaine de relâche is usually in early March, and British Columbia, Alberta and other provinces set their own dates between mid-March and early April. Check your school board.",
+        "value": "    a: Ontario's official school calendar lists March 15 to 19, 2027. Confirm your school board's calendar, especially in other provinces."
+      },
+      {
+        "expected": "    a: Yes. Private hospitals in resort areas usually ask for payment or a guarantee before treatment, and cancellation cover protects the prepaid package.",
+        "value": "    a: Medical bills may be substantial and providers may request payment or guarantees. Consider medical and evacuation cover and an optional cancellation benefit for insured non-refundable costs."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-japan",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Japan travel insurance: medical costs, medicines and emergency assistance",
+        "expected": "Travel Insurance for Japan: Medical Costs and Essential Safety"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Japan travel insurance: medical and emergency cover",
+        "expected": "Travel Insurance for Japan: Essential Guide"
+      },
+      {
+        "field": "description",
+        "value": "Plan a Japan trip with appropriate medical and evacuation cover. Check payment arrangements, medicine import rules, sporting activities and emergency support.",
+        "expected": "Healthcare in Japan is expensive and billed directly to tourists. Learn why experts recommend travel insurance, including 24/7 assistance and medical cover, before your trip through November 2026."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While Japan does not legally mandate travel insurance for short tourist stays as of November 2026, the realities of the Japanese healthcare system make it a vital investment.",
+        "value": "Japan strongly recommends travel insurance for visitors. For an ordinary short tourist stay, no general proof-of-insurance requirement was identified in the official guidance reviewed on 20 December 2026; check current entry rules for your nationality."
+      },
+      {
+        "expected": "Japanese hospitals provide world-class care, but they operate on a system where visitors are billed in full.",
+        "value": "Visitors without applicable local or private health cover may need to pay medical fees directly."
+      },
+      {
+        "expected": "Because your domestic health insurance or national health service will not cover treatment in Japan, you are personally responsible for all medical expenses.",
+        "value": "Domestic health schemes may provide little or no cover in Japan, depending on residence and eligibility. Check whether reimbursement is available; visitors may need to pay costs upfront."
+      },
+      {
+        "expected": "| Repatriation / evacuation | At actual cost |",
+        "value": "| Repatriation / evacuation | Check actual-cost or capped benefit and medical authorisation |"
+      },
+      {
+        "expected": "| Direct payment | The insurer can guarantee payment to the hospital |",
+        "value": "| Direct payment | Ask whether assistance can arrange a payment guarantee |"
+      },
+      {
+        "expected": "While medical cover will protect you if injured, coverage for additional hotel nights or trip cancellation depends on your specific policy terms.",
+        "value": "Medical treatment, additional nights and cancellation depend on the relevant insured benefits and disaster exclusions."
+      },
+      {
+        "expected": "You must select an adventure sports add-on if these activities are part of your itinerary.",
+        "value": "Check the exact sport, altitude and rescue limits; an optional adventure sports extension may be required and may still exclude particular activities."
+      },
+      {
+        "expected": "Common items, including certain cold remedies containing pseudoephedrine or specific codeine-based painkillers, are banned. Being detained or having items confiscated at customs is not an insured event. Always verify your specific medications with the Japanese embassy before departure.",
+        "value": "Some medicines, including formulations containing pseudoephedrine or codeine, may be restricted or require advance permission. Check the exact substance, quantity and authorisation with Japan's [Ministry of Health](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) and [Narcotics Control Department](https://www.ncd.mhlw.go.jp/en/application2.html). Do not rely on insurance to resolve customs or legal issues."
+      },
+      {
+        "expected": "Losing a Japan Rail Pass or your luggage is only covered up to the limits specified in your policy, which often include a significant excess for high-value items.",
+        "value": "Loss of luggage or a travel pass is only reimbursable if included under the relevant benefit; check travel documents, valuables and excess separately."
+      },
+      {
+        "expected": "If you require medical attention, call your insurer’s assistance line immediately unless it is a life-threatening emergency, in which case you should dial 119 for an ambulance.",
+        "value": "For urgent medical needs, seek care without delay; dial 119 for an ambulance. Contact your assistance line as soon as possible."
+      },
+      {
+        "expected": "When at a hospital, request a guarantee of payment from your insurer to avoid upfront costs.",
+        "value": "Ask assistance whether a hospital payment guarantee can be arranged; direct settlement is not automatic."
+      },
+      {
+        "expected": "Always keep every receipt in a secure folder and ensure you obtain an English-language medical report before being discharged.",
+        "value": "Keep receipts and request a medical report, in English if available."
+      },
+      {
+        "expected": "Remember that 24/7 support is essential for peace of mind, and you should always check your policy for the 7 days or more of cover required for your specific needs, ensuring all 119 emergency protocols are understood.",
+        "value": "Check that assistance is accessible around the clock, that language support is available, and that cover spans your full itinerary."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. As of November 2026 Japan does not require proof of insurance for short tourist stays, but the Japanese government strongly recommends private travel insurance, and the subject of making it compulsory has been discussed publicly. Check the official sources before you travel.",
+        "value": "    a: No general requirement was identified for ordinary short tourist visits in the guidance reviewed on 20 December 2026. Japan strongly recommends insurance; confirm the latest entry rules for your nationality."
+      },
+      {
+        "expected": "    a: Some common medicines are banned in Japan, including products with pseudoephedrine and some codeine painkillers. Check each medicine with the Japanese authorities or embassy before you go; insurance does not cover the consequences of carrying a prohibited product.",
+        "value": "    a: Japan restricts some medicines and requires permission for certain controlled substances, including some codeine or pseudoephedrine formulations. Check the exact medicine and quantity with the Japanese authorities before departure."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-japon",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage Japon : soins, médicaments et assistance",
+        "expected": "Assurance voyage Japon : frais médicaux et conseils utiles"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Japon : soins et rapatriement",
+        "expected": "Assurance voyage Japon : guide complet et conseils"
+      },
+      {
+        "field": "description",
+        "value": "Préparez votre séjour au Japon : frais médicaux, assistance linguistique, importation de médicaments, sports et conditions de rapatriement.",
+        "expected": "L'assurance voyage n'est pas obligatoire au Japon, mais les frais médicaux y sont élevés. Découvrez nos conseils pour bien choisir vos garanties avant votre départ."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Si l'assurance voyage n'est pas une obligation légale pour un court séjour touristique en novembre 2026, elle est vivement recommandée par les autorités japonaises. Les hôpitaux locaux facturent l'intégralité des soins aux étrangers et exigent souvent une preuve de solvabilité ou une prise en charge immédiate avant toute intervention.",
+        "value": "L'assurance voyage est vivement recommandée par les autorités japonaises. Au 20 décembre 2026, les sources officielles consultées n'indiquaient pas d'attestation systématique pour un séjour touristique ordinaire ; vérifiez les conditions d'entrée applicables. Sans couverture locale, vous pouvez devoir avancer les frais ; certains établissements demandent une garantie de paiement."
+      },
+      {
+        "expected": "l'Assurance maladie française ne couvre que très partiellement les soins urgents hors d'Europe, sur la base des tarifs français, et ne prend jamais en charge le rapatriement.",
+        "value": "l'Assurance maladie française peut éventuellement rembourser des soins urgents et imprévus à votre retour, dans les limites applicables aux tarifs français. Ne comptez pas sur elle pour organiser votre rapatriement."
+      },
+      {
+        "expected": "Un contrat d'assurance voyage solide vous garantit un accès à un interprète et une organisation logistique en cas d'hospitalisation, ce qui est souvent aussi important que le plafond de remboursement lui-même.",
+        "value": "Vérifiez si le service d'assistance peut fournir un interprète, orienter vers un établissement et coordonner une hospitalisation ; les services varient selon le contrat."
+      },
+      {
+        "expected": "| Rapatriement | Aux frais réels |",
+        "value": "| Rapatriement | Plafond ou frais réels, décision médicale et conditions |"
+      },
+      {
+        "expected": "| Paiement direct | Prise en charge réglée par l'assureur à l'hôpital |",
+        "value": "| Paiement direct | Vérifier les conditions d'une garantie de paiement |"
+      },
+      {
+        "expected": "Certains produits courants (pseudoéphédrine, certains inhalateurs ou antidouleurs à la codéine) sont interdits. Une saisie douanière ne constitue pas un sinistre assurable. Vérifiez chaque produit auprès de l'ambassade du Japon.",
+        "value": "Certains médicaments, notamment des formulations contenant de la pseudoéphédrine ou de la codéine, sont réglementés et peuvent nécessiter une autorisation préalable. Consultez le [ministère japonais de la Santé](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) et le [service de contrôle des stupéfiants](https://www.ncd.mhlw.go.jp/en/application2.html) pour chaque substance et quantité. Ne comptez pas sur l'assurance pour régler un problème douanier."
+      },
+      {
+        "expected": "La perte de vos effets personnels est indemnisée selon les limites de votre contrat, souvent assorties d'une franchise.",
+        "value": "Une perte de bagages ou de titre de transport peut être indemnisée uniquement si le contrat prévoit cette garantie et que les conditions sont remplies."
+      },
+      {
+        "expected": "En cas de problème, contactez systématiquement votre assistance avant d'engager des frais, sauf en cas d'urgence vitale où vous devez composer le 119 pour appeler une ambulance. Demandez une prise en charge directe, conservez toutes les factures originales et exigez un compte rendu médical détaillé en anglais avant de quitter l'établissement de santé.",
+        "value": "En cas d'urgence médicale, demandez des soins sans attendre ; composez le 119 pour une ambulance. Contactez l'assistance dès que possible et demandez si une garantie de paiement est possible. Conservez les factures et sollicitez un compte rendu médical, en anglais si disponible."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. En novembre 2026, le Japon n’exige pas de justificatif d’assurance pour un court séjour touristique, mais le gouvernement japonais recommande vivement une assurance voyage privée et une obligation a été évoquée. Vérifiez les sources officielles avant le départ.",
+        "value": "    a: Les sources officielles consultées le 20 décembre 2026 n'indiquaient pas de justificatif systématique pour un séjour touristique ordinaire. Le Japon recommande vivement l'assurance ; vérifiez les règles d'entrée avant de partir."
+      },
+      {
+        "expected": "    a: En cas de soins urgents et imprévus hors d’Europe, l’Assurance maladie peut rembourser sur la base des tarifs français, très inférieurs aux prix pratiqués au Japon, et jamais le rapatriement. Une assurance voyage reste indispensable.",
+        "value": "    a: Un remboursement des soins urgents et imprévus est éventuellement possible à votre retour, selon les conditions et tarifs français. Il ne faut pas compter sur cette prise en charge pour un rapatriement."
+      },
+      {
+        "expected": "    a: Certains médicaments courants sont interdits au Japon, comme ceux contenant de la pseudoéphédrine ou certains antidouleurs à la codéine. Vérifiez chaque produit auprès de l’ambassade du Japon ; l’assurance ne couvre pas les conséquences d’un produit interdit.",
+        "value": "    a: Certains médicaments sont réglementés ou soumis à autorisation, notamment des formulations à base de codéine ou de pseudoéphédrine. Vérifiez le produit et sa quantité auprès des autorités japonaises avant le départ."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-australie",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage Australie : soins, évacuation et PVT",
+        "expected": "Assurance voyage Australie : les risques financiers et conseils"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Australie : santé et PVT",
+        "expected": "Assurance voyage Australie : guide et conseils santé"
+      },
+      {
+        "field": "description",
+        "value": "Vérifiez vos droits aux soins en Australie, les accords réciproques, les limites d'évacuation et les conditions du visa vacances-travail avant de souscrire.",
+        "expected": "La France n'a pas d'accord de santé avec l'Australie. Découvrez pourquoi une assurance voyage est indispensable pour couvrir vos frais médicaux et rapatriements."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En l'absence d'accord de santé bilatéral, chaque dépense médicale, de l'examen de routine à l'hospitalisation d'urgence, est à votre charge exclusive.",
+        "value": "Sans éligibilité à Medicare ou couverture privée, les frais médicaux peuvent être à votre charge. La France n'a pas d'accord de soins réciproques avec l'Australie."
+      },
+      {
+        "expected": "La Sécurité sociale française ne rembourse que sur la base des tarifs français, ce qui est dérisoire face à une facture d'hôpital australien.",
+        "value": "La caisse française peut éventuellement rembourser des soins urgents et imprévus à votre retour, dans les limites des tarifs français ; ce n'est pas un remboursement garanti."
+      },
+      {
+        "expected": "Même pour les ressortissants de ces pays, les accords sont limités",
+        "value": "Même pour les personnes éligibles selon les critères propres à chaque accord (qui ne reposent pas toujours sur la seule nationalité), les garanties sont limitées"
+      },
+      {
+        "expected": "Le Royal Flying Doctor Service assure des évacuations vitales, mais ces services sont facturés au prix fort aux non-résidents. Il est impératif de souscrire une assurance couvrant l'évacuation vers l'hôpital adapté le plus proche aux frais réels.",
+        "value": "Le Royal Flying Doctor Service et d'autres prestataires peuvent intervenir. La prise en charge et les frais dépendent du lieu, de l'éligibilité et du service. Vérifiez les garanties de secours et d'évacuation médicale, leur plafond et leurs modalités."
+      },
+      {
+        "expected": "| Frais médicaux | Facturation intégrale au prix fort |",
+        "value": "| Frais médicaux | Frais potentiellement élevés en l'absence d'éligibilité à Medicare |"
+      },
+      {
+        "expected": "| Durée du séjour | Un PVT nécessite un contrat spécifique long séjour |",
+        "value": "| Durée du séjour | Vérifier la durée et les activités de travail couvertes en PVT |"
+      },
+      {
+        "expected": "Pour ces séjours, privilégiez un contrat de type Working Holiday ou consultez les options d'[assurance long séjour](product:long-stay).",
+        "value": "Pour ces séjours, comparez les contrats couvrant spécifiquement le travail prévu et la durée du séjour, ou consultez les options d'[assurance long séjour](product:long-stay). Certains visas imposent des conditions de couverture médicale : vérifiez votre visa auprès du [Department of Home Affairs](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance)."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Seulement pour des soins urgents imprévus, remboursés sur la base des tarifs français, sans commune mesure avec les prix australiens. La France n’a pas d’accord de santé réciproque avec l’Australie : une assurance voyage est indispensable.\"",
+        "value": "    a: \"Un remboursement de soins urgents imprévus est éventuellement possible au retour, dans les limites des tarifs français. La France ne dispose pas d’accord de soins réciproques avec l’Australie.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-australia",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Australia travel insurance: Medicare eligibility, evacuation and working holidays",
+        "expected": "Travel Insurance for Australia: Essential Medical and Travel Advice"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Australia travel insurance: medical cover and visas",
+        "expected": "Travel Insurance for Australia: Essential Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check reciprocal healthcare eligibility, ambulance and evacuation gaps, sports and working holiday insurance requirements for your Australian itinerary.",
+        "expected": "Planning a trip to Australia? Understand how reciprocal health agreements work, why you need medical evacuation cover, and how to choose the right policy for your itinerary."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Residents of these nations may access medically necessary treatment in public hospitals under Medicare.",
+        "value": "Eligible visitors may access medically necessary public healthcare under Medicare. Conditions and benefits vary by agreement; check your residence, status and documents, including the UK rules if applicable."
+      },
+      {
+        "expected": "Visitors from countries without such agreements, such as Germany, France, Spain, or the United States, are responsible for the full cost of all medical treatments.",
+        "value": "Visitors without Medicare eligibility or other cover may have to pay the full cost of medical treatment, including visitors from countries without reciprocal agreements such as Germany, France, Spain and the United States."
+      },
+      {
+        "expected": "In such scenarios, air transfers—often coordinated by the Royal Flying Doctor Service—are common, and the costs are significant for non-residents. When selecting a policy, ensure it includes cover for medical evacuation to the nearest suitable hospital at actual cost.",
+        "value": "Air transfers may be arranged by services such as the Royal Flying Doctor Service. Charges and funding depend on the location, service, and eligibility. Check ambulance, remote rescue and medical evacuation limits and assistance approval requirements."
+      },
+      {
+        "expected": "| Medical limit | Private care and non-reciprocal costs are billed in full |",
+        "value": "| Medical limit | Costs can be substantial outside eligible public healthcare |"
+      },
+      {
+        "expected": "If you are travelling on a working holiday visa, it is vital to select a policy specifically designed for long-stay travel. You can find suitable options by choosing the working holiday trip type in our comparison tool or by reviewing our [long stay insurance](product:long-stay) guide.",
+        "value": "If travelling on a working holiday visa, check that the policy covers your whole trip and intended work, and consult the [Australian government's visa health insurance guidance](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance). Review our [long stay insurance](product:long-stay) guide; ordinary holiday cover is not automatically suitable or visa compliant."
+      },
+      {
+        "expected": "If you have a history of illness, ensure you declare it to remain covered.",
+        "value": "Answer required medical questions accurately and verify whether pre-existing conditions are accepted; disclosure alone does not ensure cover."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Germany, France and Spain do not have a reciprocal health care agreement with Australia. Visitors from these countries pay the full cost of treatment unless they are insured.",
+        "value": "    a: Germany, France and Spain have no reciprocal health care agreement with Australia. Visitors without independent Medicare eligibility or other cover may have to pay treatment costs themselves."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-dubai-uae",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Dubai and UAE travel insurance: visa conditions, medical care and activities",
+        "expected": "Travel Insurance for Dubai and the UAE: Essential Medical and Visa Guidance"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Dubai and UAE travel insurance: visa and medical cover",
+        "expected": "Travel Insurance for Dubai and the UAE: Medical & Visa Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check UAE visa insurance requirements, medical payment arrangements, controlled medicines and desert activity exclusions before travelling.",
+        "expected": "Planning a trip to the UAE? Learn about mandatory insurance for visa applications, private hospital costs in Dubai, and coverage for desert activities."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "The United Arab Emirates offers world-class healthcare, but it is exclusively private for visitors.",
+        "value": "The UAE has public and private healthcare facilities; visitors should not assume state-funded treatment is available to them."
+      },
+      {
+        "expected": "You must often provide health insurance issued by a provider authorised within the UAE.",
+        "value": "The [ICP's five-year tourist visa requirements](https://icp.gov.ae/en/services-details/?serviceid=68f5bc968c587a0011cb16cd) specify health insurance issued within the UAE with 180 days' validity."
+      },
+      {
+        "expected": "Visitors are billed in full for all services, and hospitals will typically require a payment guarantee or proof of insurance before admitting you for non-emergency care.",
+        "value": "Visitors may face significant charges and providers may request proof of insurance or payment for non-emergency care."
+      },
+      {
+        "expected": "This allows your insurer to settle bills directly with the hospital, preventing you from having to pay thousands of pounds upfront.",
+        "value": "Ask whether the assistance team can arrange direct payment for eligible hospital treatment; upfront payment may still be required."
+      },
+      {
+        "expected": "| Heat stroke and dehydration | Covered as illness; take heat seriously in summer |",
+        "value": "| Heat stroke and dehydration | Seek prompt care; treatment may fall under medical cover subject to exclusions |"
+      },
+      {
+        "expected": "Travel insurance does not cover legal costs arising from breaches of local law, such as public behaviour or alcohol-related incidents.",
+        "value": "Insurance may exclude legal expenses and losses related to unlawful conduct or alcohol. Check the law and policy; do not assume legal assistance will pay fines or criminal costs."
+      },
+      {
+        "expected": "If you are travelling with a pre-existing medical condition, ensure it is declared to your insurer to avoid claim rejection.",
+        "value": "Answer health questions accurately and verify whether pre-existing conditions are accepted rather than relying on disclosure alone."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Its conditions require health insurance issued in the UAE and valid during the stay; read the official requirements carefully, as an ordinary travel policy bought abroad may not be accepted for that visa.",
+        "value": "    a: ICP specifies insurance issued within the UAE and valid for 180 days. Check the exact visa conditions; an ordinary policy bought abroad is not automatically acceptable."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-royaume-uni",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage Royaume-Uni : CEAM, ETA et garanties médicales",
+        "expected": "Assurance voyage pour le Royaume-Uni : guide pratique"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Royaume-Uni : CEAM et ETA",
+        "expected": "Assurance voyage Royaume-Uni : guide et conseils"
+      },
+      {
+        "field": "description",
+        "value": "Préparez un séjour au Royaume-Uni depuis la France. Vérifiez la CEAM, l'ETA, le rapatriement, les activités et l'annulation selon votre profil.",
+        "expected": "Préparez votre séjour au Royaume-Uni : soins, assistance, rapatriement et garanties essentielles pour voyager sereinement. Comparez avec Voyelis."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Avant votre départ, vérifiez également les exigences liées à l'ETA (Electronic Travel Authorisation) selon votre nationalité.",
+        "value": "Avant votre départ, vérifiez si vous devez obtenir une ETA (Electronic Travel Authorisation). Les touristes français dispensés de visa en ont généralement besoin, sauf exception ou autre autorisation valable. La [demande officielle](https://www.gov.uk/eta/apply) coûte 20 £ au 20 décembre 2026 ; consultez les [exceptions](https://www.gov.uk/eta/when-not-need-eta)."
+      },
+      {
+        "expected": "La plupart des assureurs exigent un appel préalable à leur plateforme d'assistance avant toute intervention non urgente ; gardez toujours vos numéros de contrat à portée de main.",
+        "value": "Vérifiez les conditions d'accord préalable pour les soins non urgents ; en cas d'urgence, demandez des soins immédiatement puis contactez l'assistance dès que possible."
+      },
+      {
+        "expected": "Si vous avez un âge avancé, assurez-vous de consulter les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties spécifiques.",
+        "value": "Si vous êtes senior, consultez les [offres adaptées aux seniors](product:senior) et vérifiez les limites d'âge ainsi que la prise en charge médicale et les exclusions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Consultez France Diplomatie et le consulat compétent pour votre nationalité et vos dates.\"",
+        "value": "    a: \"Consultez France Diplomatie et GOV.UK pour les formalités applicables à votre nationalité, dont les règles de passeport et d’ETA.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-france",
+    "edits": [
+      {
+        "field": "title",
+        "value": "France travel insurance: EHIC, healthcare costs, skiing and strikes",
+        "expected": "Travel Insurance for France: Healthcare, Skiing and Strikes"
+      },
+      {
+        "field": "seoTitle",
+        "value": "France travel insurance: EHIC and ski rescue",
+        "expected": "Travel Insurance for France: Essential Coverage Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand healthcare reimbursements in France, EHIC and GHIC limits, mountain rescue, transport disruption and Schengen visa insurance criteria.",
+        "expected": "Understand why the EHIC only covers part of your medical costs in France. Learn about ski rescue, strike disruption, and mandatory insurance for Schengen visa holders."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Even if you hold an [EHIC](key:ehic), you are generally required to pay for medical services upfront.",
+        "value": "If eligible for an [EHIC](key:ehic) or UK GHIC, you may still need to pay part or all of the cost upfront depending on the provider."
+      },
+      {
+        "expected": "Crucially, many doctors operate in \"secteur 2,\" where they charge fees above the official government rate. You are responsible for the difference, along with any patient co-payments. Comprehensive travel insurance is designed to cover these remaining gaps and, in many cases, can arrange for direct billing with hospitals to avoid large upfront payments.",
+        "value": "Some doctors operate in secteur 2 with fees above official rates. Patient contributions and excess charges may remain payable; see the [European Commission's French EHIC guide](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/france-european-health-insurance-card_en). A travel medical policy may cover eligible remaining costs and assistance may arrange direct billing on covered hospital admissions."
+      },
+      {
+        "expected": "ensure your policy is fully declared to avoid claim rejections.",
+        "value": "answer medical questions accurately and verify the condition is accepted under your policy."
+      },
+      {
+        "expected": "Medical treatment for heat-related illness is covered, but trip disruption depends on your policy's [natural disasters](key:natural-disasters) clause",
+        "value": "Treatment may be covered under the medical benefit; trip disruption depends on the policy's [natural disasters](key:natural-disasters) clause"
+      },
+      {
+        "expected": "Your policy must offer at least 30,000 in medical expenses and repatriation coverage, valid across the entire Schengen area.",
+        "value": "For applicants subject to the visa insurance requirement, the minimum is €30,000 for emergency medical care, hospitalisation and repatriation, valid throughout the Schengen area and for the required stay. Confirm exemptions and documents with the competent consulate."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. You are treated on the same terms as French residents, who also pay part of the cost. Doctors' fees are reimbursed at 70% of the official rate and hospital care at 80%; extra fees and the patient's share stay with you.",
+        "value": "    a: Not necessarily. For eligible state-system care, reimbursement is generally 70% of official rates for non-hospital care and 80% for hospital care, with exceptions and patient contributions. Extra charges may remain payable."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-spain",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Spain travel insurance: public healthcare, islands and emergency cover",
+        "expected": "Travel Insurance for Spain: Essential Guide for Holidaymakers"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Spain travel insurance: GHIC, islands and medical cover",
+        "expected": "Travel Insurance for Spain: What You Need to Know"
+      },
+      {
+        "field": "description",
+        "value": "Compare medical and evacuation benefits for Spain, including its islands. Check public health card rules, sporting activities, transport and baggage exclusions.",
+        "expected": "Planning a trip to Spain? Understand why the EHIC isn't enough, how private clinics work, and what your travel insurance must cover for islands, city theft, and heatwaves."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In Spain, you can access public centros de salud and public hospitals using your EHIC or GHIC.",
+        "value": "In Spain, eligible holders of an EHIC or UK GHIC can access medically necessary public healthcare on local terms."
+      },
+      {
+        "expected": "they can often arrange direct payment to the facility, sparing you from upfront costs.",
+        "value": "ask whether assistance can arrange a payment guarantee for eligible care; upfront payment may still be necessary."
+      },
+      {
+        "expected": "| Heatwaves in July and August | Ensure your policy covers heatstroke and dehydration as standard illnesses. |",
+        "value": "| Heatwaves in July and August | Seek appropriate care; check the medical benefit and exclusions. |"
+      },
+      {
+        "expected": "| Wildfires | Medical costs are generally covered, but check your policy for [natural disasters](key:natural-disasters) regarding trip disruption. |",
+        "value": "| Wildfires | Medical costs may be covered; check the policy's [natural disasters](key:natural-disasters) and disruption exclusions. |"
+      },
+      {
+        "expected": "ensure you obtain a police report within 24 hours to support a claim.",
+        "value": "report theft promptly and follow the insurer's reporting deadline."
+      },
+      {
+        "expected": "Your policy must cover at least 30,000 in medical expenses and repatriation, valid across the entire [Schengen](key:schengen) area for the duration of your stay.",
+        "value": "For visa applicants subject to the insurance requirement, the minimum is €30,000 for emergency medical care, hospitalisation and repatriation, valid throughout the [Schengen](key:schengen) area for the required stay."
+      },
+      {
+        "expected": "it is vital to disclose these during the quote process to ensure your coverage is valid.",
+        "value": "answer required medical questions accurately and verify whether the conditions are accepted."
+      },
+      {
+        "expected": "Always buy your cancellation cover at the time of booking to protect your financial investment.",
+        "value": "Consider cancellation cover when booking and check its purchase window and covered reasons."
+      },
+      {
+        "expected": "In any emergency, dial 24, which is free to call from any phone in Spain.",
+        "value": "In an emergency in Spain, dial **112**, the free emergency number."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: 112, free from any phone, with operators who speak English in the main tourist areas.",
+        "value": "    a: Call 112 for police, ambulance or fire services. It is the free emergency number in Spain."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-portugal",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage Portugal : CEAM, soins, îles et activités",
+        "expected": "Assurance voyage Portugal : SNS, cliniques privées et risques locaux"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Portugal : CEAM et rapatriement",
+        "expected": "Assurance voyage Portugal : guide santé et garanties"
+      },
+      {
+        "field": "description",
+        "value": "Préparez votre séjour au Portugal avec la CEAM et une couverture adaptée aux soins privés, à Madère et aux Açores, à l'évacuation et aux activités.",
+        "expected": "La CEAM couvre le SNS portugais, mais les cliniques privées en Algarve ou Madère sont coûteuses. Découvrez comment assurer vos soins, votre rapatriement et vos activités."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le SNS (Serviço Nacional de Saúde) est accessible aux titulaires de la CEAM.",
+        "value": "La CEAM valide permet aux personnes éligibles d'accéder aux soins médicalement nécessaires du SNS (Serviço Nacional de Saúde) selon les conditions locales."
+      },
+      {
+        "expected": "Ces cliniques ne reconnaissent pas la CEAM et exigent un paiement immédiat. En cas de doute, composez le numéro du SNS 24 au 808 24 24 24 pour obtenir une orientation médicale.",
+        "value": "Les soins privés hors système public ou conventionné ne sont pas couverts par la CEAM ; l'établissement peut demander un paiement ou une garantie. Pour un problème non urgent, le SNS 24 (+351 808 24 24 24) oriente au Portugal continental. Madère et Porto Santo disposent du +351 800 24 24 20, les Açores du +351 808 24 60 24. En cas d'urgence, composez le 112."
+      },
+      {
+        "expected": "le transfert vers le continent portugais nécessite une logistique complexe.",
+        "value": "un transfert entre îles ou vers le continent peut être nécessaire selon la situation médicale."
+      },
+      {
+        "expected": "| Incendies estivaux | Les frais médicaux sont couverts, mais vérifiez les clauses liées aux [catastrophes naturelles](key:natural-disasters). |",
+        "value": "| Incendies estivaux | Les soins peuvent relever de la garantie médicale ; vérifiez les exclusions et les clauses liées aux [catastrophes naturelles](key:natural-disasters). |"
+      },
+      {
+        "expected": "Si vous êtes soumis à un visa pour entrer dans l’espace Schengen, vous devez impérativement souscrire une assurance voyage couvrant au minimum 30 000 € pour les frais médicaux et le rapatriement.",
+        "value": "Pour les demandes de visa Schengen soumises à l'obligation d'assurance, le minimum est de 30 000 € pour les soins et hospitalisations urgents ainsi que le rapatriement, sur tout le territoire Schengen et la durée requise."
+      },
+      {
+        "expected": "conservez votre CEAM pour les soins courants dans le secteur public, mais privilégiez une assurance privée pour couvrir les imprévus médicaux, le rapatriement et les risques liés à vos activités spécifiques.",
+        "value": "conservez votre CEAM pour les soins médicalement nécessaires du système public, puis comparez les garanties privées pour les frais éligibles, le rapatriement et les activités."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui. SNS 24 (808 24 24 24) conseille par téléphone et oriente vers le bon service. En cas d’urgence, composez le 112.",
+        "value": "    a: Pour un problème non urgent, SNS 24 (+351 808 24 24 24) oriente au Portugal continental. Madère et les Açores ont des lignes régionales. En cas d'urgence, appelez le 112."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-portugal",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Portugal travel insurance: EHIC, island evacuation and activity cover",
+        "expected": "Travel Insurance for Portugal: Healthcare, Islands and Activities"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Portugal travel insurance: GHIC, islands and activities",
+        "expected": "Travel Insurance for Portugal: Essential Coverage Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand Portugal's public healthcare, private medical costs and island evacuation. Compare cover for Madeira, the Azores, surfing and car hire.",
+        "expected": "Planning a trip to Portugal? Learn how the SNS works, why private care in the Algarve matters, and what to look for in your policy regarding island travel, car hire, and activity cover."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "These facilities do not accept the EHIC or GHIC and will expect full payment or a guarantee from your insurer. If you need medical advice, the SNS 24 line (808 24 24 24) is a vital resource that can direct you to the appropriate care.",
+        "value": "Private care outside the state-funded system is not covered by EHIC or GHIC; providers may request payment or an insurance guarantee. For non-urgent advice, mainland Portugal's SNS 24 is +351 808 24 24 24; Madeira and Porto Santo use +351 800 24 24 20, and the Azores +351 808 24 60 24. See [FCDO health advice](https://www.gov.uk/foreign-travel-advice/portugal/health)."
+      },
+      {
+        "expected": "Your policy must provide at least 30,000 in coverage for medical expenses and repatriation, valid across the entire Schengen area for the full duration of your stay.",
+        "value": "Visa applicants subject to the insurance requirement must provide at least €30,000 of emergency medical, hospitalisation and repatriation cover valid throughout the Schengen area for the required stay."
+      },
+      {
+        "expected": "it is critical to declare this during the quote process to ensure your medical cover remains valid.",
+        "value": "answer all required medical questions and verify whether the condition is accepted; disclosure alone does not ensure cover."
+      },
+      {
+        "expected": "This ensures you are covered for private hospital care, emergency repatriation, and trip cancellation, providing peace of mind from the moment you book your travel.",
+        "value": "A suitable policy may cover eligible private care, medical repatriation or cancellation if the relevant benefits are included, subject to their terms, limits and start dates."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes. SNS 24 (808 24 24 24) gives medical advice by phone and can direct you to the right service. For emergencies, call 112.",
+        "value": "    a: For non-emergency advice on the mainland, call SNS 24 (+351 808 24 24 24). Madeira and the Azores have regional numbers. For emergencies, call 112."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-italy",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Italy travel insurance: public healthcare, ski liability and delays",
+        "expected": "Travel Insurance for Italy: Essential Guide for Travellers"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Italy travel insurance: EHIC and mandatory ski liability",
+        "expected": "Travel Insurance for Italy: Essential Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check Italian public healthcare access, mandatory liability cover and helmet rules on alpine ski slopes, and travel insurance for disruption and repatriation.",
+        "expected": "Essential guide to travel insurance for Italy. Understand SSN healthcare, mandatory ski liability, and coverage for strikes and local risks."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Private clinics do not accept these cards and will bill you in full. Always contact your insurer’s emergency assistance team, as they can direct you to appropriate facilities and manage direct payments for care.",
+        "value": "Private providers outside the SSN or its contracted network are not required to accept the cards. Patient contributions may also apply within the SSN. Contact assistance for guidance and possible payment arrangements without delaying urgent care."
+      },
+      {
+        "expected": "Since 1 January 2022, Italian law requires all individuals using ski slopes to hold valid third-party liability insurance.",
+        "value": "Since 1 January 2022, Italian law requires users of alpine ski slopes to hold valid third-party liability insurance. Since the 2025/26 season, compliant helmets are also mandatory regardless of age for the specified winter activities; see [Dolomiti Superski guidance](https://www.dolomitisuperski.com/en/support-and-help/useful-information-and-safety)."
+      },
+      {
+        "expected": "many comprehensive travel insurance policies with a winter sports add-on already include this protection.",
+        "value": "some travel policies with winter sports cover include it, but a general sports benefit does not establish third-party liability compliance."
+      },
+      {
+        "expected": "| Summer heat in cities | Medical treatment for heat-related illness is typically covered as standard illness |",
+        "value": "| Summer heat in cities | Check emergency medical cover and exclusions for heat-related illness |"
+      },
+      {
+        "expected": "| Etna, Stromboli and seismic activity | Medical costs are covered; check policy wording for disruption. See [natural disasters](key:natural-disasters) |",
+        "value": "| Etna, Stromboli and seismic activity | Check medical and disruption benefits and exclusions. See [natural disasters](key:natural-disasters) |"
+      },
+      {
+        "expected": "If you are travelling on a Schengen visa, your insurance must meet specific regulatory standards.",
+        "value": "If you are applying for a Schengen visa subject to the insurance requirement, your insurance must meet specific regulatory standards."
+      },
+      {
+        "expected": "Your policy must provide at least €30,000 in coverage for medical expenses and repatriation across the entire Schengen area.",
+        "value": "It must provide at least €30,000 in emergency medical, hospitalisation and repatriation cover throughout the Schengen area for the required stay."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes. Since 1 January 2022, everyone on Italian ski slopes must have third-party liability insurance. Without it, skiers risk a fine of €100 to €150 and the withdrawal of their ski pass. Helmets are also compulsory.",
+        "value": "    a: Yes. Since 1 January 2022, alpine slope users need valid third-party liability insurance; failure may result in a €100–€150 fine and ski pass withdrawal. Helmets are compulsory for all ages in specified winter sports from the 2025/26 season."
+      },
+      {
+        "expected": "    a: Yes, in the public health service (SSN). Non-urgent visits to an emergency department can carry a fee, and private clinics do not accept the card.",
+        "value": "    a: Yes, for eligible public or SSN-contracted care. Patient contributions may apply, and private providers outside the network do not have to accept the card."
+      }
+    ],
+    "pickReplacements": []
   }
 ]
