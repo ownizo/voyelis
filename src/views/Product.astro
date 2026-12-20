@@ -3,6 +3,7 @@
 import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
+import ArticleSalesCta from '../components/ArticleSalesCta.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import ProductPicks from '../components/ProductPicks.astro';
 import PageImage from '../components/PageImage.astro';
@@ -51,7 +52,7 @@ const pageLd = {
 };
 ---
 
-<Layout
+<Layout articleQuoteHref={"#compare-form"}
     locale={locale}
     title={post.data.seoTitle ?? post.data.title}
     description={post.data.description}
@@ -70,7 +71,7 @@ const pageLd = {
             </nav>
             <h1 class="mt-6 max-w-4xl !text-[2.1rem] sm:!text-[3.3rem]">{post.data.title}</h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">{post.data.description}</p>
-            <a href="#compare-form" data-cta="hero" class="btn-cta mt-8 px-8 py-4 text-base">{post.data.ctaLabel ?? ui.cta.button}</a>
+            <div class="mt-8"><ArticleSalesCta locale={locale} href="#compare-form" position="top" /></div>
         </div>
     </header>
 
@@ -88,11 +89,12 @@ const pageLd = {
         )
     }
 
-    {post.data.picks && <ProductPicks picks={post.data.picks} locale={locale} />}
+    {post.data.picks && <ProductPicks picks={post.data.picks} locale={locale} href="#compare-form" />}
 
     <div class="container-vy">
         {image && <PageImage image={image} locale={locale} class="max-w-[760px] pb-10" />}
         <div class="prose-vy max-w-[760px]"><Content /></div>
+        <div class="mt-10 max-w-[760px]"><ArticleSalesCta locale={locale} href="#compare-form" position="body" /></div>
         {post.data.priceTable && <div class="max-w-[760px]"><PriceReference locale={locale} /></div>}
     </div>
 
@@ -153,6 +155,7 @@ const pageLd = {
         </aside>
     </div>
 
+    <div class="container-vy mt-16"><ArticleSalesCta locale={locale} href="#compare-form" position="final" /></div>
     {
         related.length > 0 && (
             <section class="container-vy mt-24">
