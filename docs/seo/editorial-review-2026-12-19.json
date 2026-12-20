@@ -6734,5 +6734,769 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/guides/natural-disasters-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Natural disasters and travel insurance: what your policy may cover",
+        "expected": "Travel Insurance and Natural Disasters: Coverage Explained"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Natural disasters: travel insurance coverage",
+        "expected": "Does Travel Insurance Cover Natural Disasters? Guide"
+      },
+      {
+        "field": "description",
+        "value": "Compare medical, cancellation and disruption benefits for hurricanes, earthquakes and other natural events. Check known-event exclusions and airline rights.",
+        "expected": "Learn how travel insurance handles natural disasters. Understand coverage for medical emergencies, trip cancellations, and the critical 'known event' rule."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "If you sustain injuries during a natural event, medical expenses and emergency repatriation are generally treated as standard medical claims.",
+        "value": "Emergency medical treatment after a natural disaster may fall within the medical benefit if the event, destination and activity are covered. Evacuation or repatriation is a separate benefit, usually subject to medical necessity and assistance approval."
+      },
+      {
+        "expected": "| Injury during an earthquake, storm or flood | Covered as medical expenses |",
+        "value": "| Injury during an earthquake, storm or flood | May be covered; check disaster exclusions |"
+      },
+      {
+        "expected": "| Repatriation for medical reasons | Covered |",
+        "value": "| Repatriation for medical reasons | Subject to medical necessity and the contract |"
+      },
+      {
+        "expected": "Once a hurricane is named, a volcano begins erupting, or official government advice against travel is issued for your destination, the event is no longer considered 'unforeseen'. Consequently, purchasing a policy after these announcements means you will not be covered for any related consequences.",
+        "value": "Insurers commonly exclude losses linked to circumstances already known or reasonably foreseeable when cover starts. Some use a named storm or an official warning to define the cut-off; check the policy rather than assuming a universal date."
+      },
+      {
+        "expected": "Airlines: If you are travelling within or from the EU, airlines must provide care and re-routing options, even when the disruption is caused by 'extraordinary circumstances'.",
+        "value": "Airlines: For flights within the EU, flights leaving the EU and flights arriving from outside the EU operated by an EU carrier (including equivalent EEA/Swiss rules), cancellation normally gives a choice of refund or rerouting and applicable care, even in extraordinary circumstances. Compensation is separate."
+      },
+      {
+        "expected": "Package Organisers: Under package travel regulations, you may be entitled to cancel your trip without penalty if unavoidable and extraordinary circumstances at your destination significantly impact your holiday.",
+        "value": "Package organisers: Under applicable [EU package travel rights](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm), you may cancel without fees before departure if unavoidable extraordinary circumstances at or near the destination substantially affect the package or transport to it; this does not automatically apply to separately booked hotels."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Your tour operator or accommodation provider must find an alternative or refund you under package travel rules. Travel insurance may cover extra costs not refunded elsewhere.",
+        "value": "    a: For a qualifying package, the organiser generally must remedy unavailable services or provide appropriate remedies under applicable package travel rules. Independent hotel bookings are governed by their own terms and law. Check whether insurance covers remaining losses."
+      },
+      {
+        "expected": "    a: \"Injuries from an earthquake are covered as medical expenses. Cancelling before departure or paying for extra nights depends on whether the policy lists the event, and an event already announced when you bought the policy is not covered.\"",
+        "value": "    a: \"Emergency treatment may be covered if there is no relevant exclusion. Cancellation and additional nights depend on the policy and whether the event was already known.\""
+      },
+      {
+        "expected": "    a: \"Injuries and illness are treated like any other medical emergency. Cancellation, delays and extra nights depend on the policy wording, and are generally not covered once the event was known or forecast when you bought the policy.\"",
+        "value": "    a: \"Medical expenses depend on the medical benefit and exclusions. Cancellation, delays and additional nights are separate benefits and may be excluded if the event was already known.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/catastrophe-naturelle-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Catastrophes naturelles : que peut couvrir votre assurance voyage ?",
+        "expected": "Assurance voyage et catastrophes naturelles : guide pratique"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Catastrophes naturelles et assurance voyage",
+        "expected": "Assurance voyage et catastrophes naturelles : guide complet"
+      },
+      {
+        "field": "description",
+        "value": "Séisme, ouragan, éruption : distinguez assistance médicale, annulation et prolongation du séjour. Vérifiez les exclusions et les droits des voyageurs.",
+        "expected": "Découvrez comment l'assurance voyage couvre les catastrophes naturelles. Frais médicaux, annulation et retards : nos conseils pour bien choisir votre protection."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En cas de blessure causée par un séisme, une inondation ou une tempête, les frais médicaux et le rapatriement sont généralement pris en charge par votre assurance voyage, au même titre qu'un accident classique.",
+        "value": "Une blessure lors d'un séisme, d'une inondation ou d'une tempête peut relever de la garantie médicale en l'absence d'exclusion applicable. Le rapatriement médical est une garantie distincte, soumise à une décision médicale et aux conditions d'assistance."
+      },
+      {
+        "expected": "| Blessure lors d’un séisme, tempête ou inondation | Frais médicaux couverts |",
+        "value": "| Blessure lors d’un séisme, tempête ou inondation | Selon la garantie médicale et ses exclusions |"
+      },
+      {
+        "expected": "| Rapatriement médical | Couvert |",
+        "value": "| Rapatriement médical | Selon nécessité médicale et contrat |"
+      },
+      {
+        "expected": "Par conséquent, toute souscription effectuée après l'annonce publique de l'événement ne couvrira pas les conséquences directes ou indirectes.",
+        "value": "Un sinistre lié à un événement déjà connu ou raisonnablement prévisible peut être exclu. La date de référence et les critères exacts dépendent des conditions contractuelles."
+      },
+      {
+        "expected": "Si vous voyagez au sein de l'UE ou avec une compagnie européenne, elles ont l'obligation d'assurer votre prise en charge et votre réacheminement, même en cas de circonstances exceptionnelles.",
+        "value": "Pour un vol relevant du droit européen (au départ de l'UE, intra-UE ou à destination de l'UE depuis un pays tiers avec un transporteur européen), une annulation ouvre en principe un choix entre remboursement et réacheminement ainsi que les droits à la prise en charge applicables, même en cas de circonstances extraordinaires."
+      },
+      {
+        "expected": "Le Code du tourisme français prévoit que, en cas de circonstances exceptionnelles et inévitables survenant sur le lieu de destination, vous pouvez résoudre le contrat sans frais si ces événements affectent considérablement le déroulement du voyage.",
+        "value": "L'[article L211-14 du Code du tourisme](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006812820/) permet de résoudre un forfait avant le départ sans frais lorsque des circonstances exceptionnelles et inévitables à destination ou à proximité affectent notablement le forfait ou le transport vers le lieu de séjour."
+      },
+      {
+        "expected": "car elles seront nécessaires pour appuyer vos demandes d'indemnisation auprès de l'intermédiaire, tel que HelloSafe, ou de votre assureur.",
+        "value": "pour étayer votre demande. Déclarez le sinistre à l'assureur ou au gestionnaire désigné dans le contrat distribué par HelloSafe ; Voyelis est l'outil de comparaison."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Pour un voyage à forfait, l’organisateur doit proposer une solution ou rembourser. L’assurance peut couvrir les frais restants.",
+        "value": "    a: Pour un forfait éligible, l’organisateur doit remédier aux prestations non conformes ou appliquer les recours prévus par la loi. Pour un hôtel réservé seul, les règles diffèrent. Vérifiez les frais résiduels couverts par le contrat."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/strikes-civil-unrest-war-terrorism-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Strikes, war and civil unrest: travel insurance exclusions and passenger rights",
+        "expected": "Travel Insurance: Navigating Strikes, Unrest, War and Terrorism"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Travel insurance: strikes, war and unrest",
+        "expected": "Travel Insurance: Strikes, Unrest, War & Terrorism Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check how strikes, official travel warnings, terrorism and war exclusions can affect a claim, alongside your rights if a flight is cancelled.",
+        "expected": "Understand how travel insurance handles strikes, unrest and terrorism. Learn how official government travel advice impacts your coverage and claims eligibility."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Generally, strikes may be covered if they were unannounced at the time of purchase, while terrorism coverage varies significantly between providers. Conversely, events related to war or travel against official government advice are almost universally excluded from standard policies.",
+        "value": "Some contracts cover unanticipated transport strikes. War, terrorism, civil unrest and travel against official advice can be excluded or restricted, including emergency treatment. Read the actual exclusions before relying on cover."
+      },
+      {
+        "expected": "| Transport strike | Delay or [missed departure](key:missed-flight) covered if unannounced at purchase |",
+        "value": "| Transport strike | Delay or [missed departure](key:missed-flight) may be covered if included and not already known |"
+      },
+      {
+        "expected": "| Civil unrest, riots | Medical costs often covered; disruption cover depends on the policy |",
+        "value": "| Civil unrest, riots | Check medical, participation and disruption exclusions |"
+      },
+      {
+        "expected": "| Terrorism | Medical often covered; cancellation sometimes; some policies exclude it |",
+        "value": "| Terrorism | Medical and cancellation benefits depend on specific exclusions |"
+      },
+      {
+        "expected": "| War, invasion, nuclear risk | Excluded |",
+        "value": "| War, invasion, nuclear risk | Common exclusions; check wording |"
+      },
+      {
+        "expected": "| Travel against official advice | Usually excluded, including medical cover |",
+        "value": "| Travel against official advice | May invalidate some or all benefits, including medical cover |"
+      },
+      {
+        "expected": "If a government advises against all or all but essential travel to your destination before you depart, most policies will cease to provide cover, often including emergency medical expenses.",
+        "value": "If the relevant government advises against all or all but essential travel, the contract may restrict or exclude cover, including medical expenses. Check which authority and level of advice the policy refers to."
+      },
+      {
+        "expected": "Regardless of the cause, the airline is obligated to provide rerouting or a refund—refer to our guide on [flight delays and cancellations](key:flight-delay-cancellation) for more detail.",
+        "value": "For an eligible flight cancellation, the airline must offer the applicable refund or rerouting options and care; delay rights differ. Refer to our guide on [flight delays and cancellations](key:flight-delay-cancellation) for more detail."
+      },
+      {
+        "expected": "## Christmas 2026: European Airport Strike Outlook\n\nAs of 8 December 2026, the following strike activity has been noted. Please be aware that plans can change at short notice; always verify your flight status with your airline before travelling.\n\n| Dates | Location | Personnel | Airline Compensation |\n| --- | --- | --- | --- |\n| 21 December to 7 January | Barcelona El Prat | Security screeners | No: airport security |\n| 9 December to 9 January | Belgian airports | Air traffic controllers (skeyes) | No: air traffic control |\n| 14 December | Rome Fiumicino and Ciampino | Ground handling and security | Usually no |\n| 15 December | Bologna | Air traffic controllers | No |\n| 17 to 20 December | Paris CDG and Orly | Airport operator staff (ADP) | Usually no |\n| 18 December to 7 January | Italy | No air transport strikes | Not applicable |\n| 19 to 23 December | easyJet Portugal | Cabin crew: called off | Yes (airline's own staff) |\n\nIf your travel is disrupted, the airline must still provide care and options for rerouting. Your travel insurance may provide additional benefits for delays or lost prepaid costs, provided the strike was not a 'known event' when you purchased your policy. For further context on strike impacts, see [Flight-Delayed.com — Airport strikes over Christmas 2026](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights). Note that strike days were also recorded on 4, 5 and 8 December.",
+        "value": "## Check the latest strike notices before travelling\n\nStrike notices and cancellations can change quickly. A [December 2026 report by Flight-Delayed.com](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights) provides historical context, not a confirmed live timetable. Check the airport and operating airline directly for your flight. Under the applicable rules, an external strike does not automatically rule out compensation: the carrier must demonstrate its effect on your flight and that reasonable steps could not prevent the disruption."
+      },
+      {
+        "expected": "Unless you have specifically purchased [cancel for any reason](key:cfar) cover, you will likely be unable to recover your costs.",
+        "value": "An eligible [cancel for any reason](key:cfar) option may reimburse part of the cost, but availability and conditions vary; it is not confirmed as a Voyelis offer. Check refund rights with your travel provider first."
+      },
+      {
+        "expected": "and ensure you purchase your insurance as soon as you book your trip to prevent future strikes from being classified as 'known events' that are ineligible for cover.",
+        "value": "and consider buying insurance when you book, before a disruption becomes known. Early purchase does not override exclusions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Medical costs for injuries are covered by many policies; some exclude terrorism or limit it. Cancellation because of an attack depends on the policy and on official travel advice.",
+        "value": "    a: Medical costs and cancellation depend on the terrorism exclusion, travel advice and the relevant insured benefit. Do not assume treatment or evacuation is guaranteed."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/greve-troubles-guerre-terrorisme-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Grèves, guerre et troubles : exclusions et recours en assurance voyage",
+        "expected": "Grèves, troubles et terrorisme : quelle couverture en assurance voyage ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage : grèves, guerre et troubles",
+        "expected": "Grèves, guerre, terrorisme : quelle assurance voyage ?"
+      },
+      {
+        "field": "description",
+        "value": "Comparez les exclusions liées aux grèves, à la guerre et aux avis de sécurité. Identifiez les droits applicables lors d'une annulation de vol.",
+        "expected": "Découvrez comment les grèves, troubles et actes de terrorisme sont couverts par votre assurance voyage. Conseils pratiques pour anticiper et protéger votre séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Grève des transports | Retard ou départ manqué couverts si non annoncée à la souscription |",
+        "value": "| Grève des transports | Selon garanties retard ou départ manqué et événement non connu |"
+      },
+      {
+        "expected": "| Troubles, émeutes | Soins souvent couverts ; perturbations selon le contrat |",
+        "value": "| Troubles, émeutes | Vérifier les exclusions médicales, participation et perturbations |"
+      },
+      {
+        "expected": "| Terrorisme | Soins souvent couverts ; annulation parfois ; exclu par certains |",
+        "value": "| Terrorisme | Soins et annulation selon les garanties et exclusions |"
+      },
+      {
+        "expected": "| Guerre, invasion, risque nucléaire | Exclu |",
+        "value": "| Guerre, invasion, risque nucléaire | Exclusions fréquentes à vérifier |"
+      },
+      {
+        "expected": "| Voyage contre avis officiel | En général exclu, y compris les soins |",
+        "value": "| Voyage contre avis officiel | Certaines garanties, dont les soins, peuvent être exclues |"
+      },
+      {
+        "expected": "Si une zone est classée \"formellement déconseillée\" avant votre départ, la plupart des contrats cessent de vous couvrir, y compris pour les frais médicaux.",
+        "value": "Une zone déconseillée peut déclencher une exclusion selon le niveau d'alerte et l'autorité mentionnés au contrat. Cette exclusion peut aussi concerner les soins."
+      },
+      {
+        "expected": "Dans tous les cas, la compagnie a l'obligation de vous réacheminer ou de vous rembourser.",
+        "value": "En cas d'annulation d'un vol relevant du droit applicable, la compagnie doit proposer les options de remboursement ou de réacheminement et la prise en charge prévue. Les droits en cas de simple retard diffèrent."
+      },
+      {
+        "expected": "## Calendrier des grèves : Noël 2026\n\nVoici les mouvements sociaux identifiés au 8 décembre 2026, selon les données de [Flight-Delayed.com](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights). Ces informations sont susceptibles d'évoluer.\n\n| Dates | Lieu | Secteur | Indemnisation compagnie ? |\n| --- | --- | --- | --- |\n| Du 21 décembre au 7 janvier | Barcelone El Prat | Agents de sûreté | Non : sûreté aéroportuaire |\n| Préavis du 9 décembre au 9 janvier | Belgique | Contrôleurs aériens | Non : contrôle aérien |\n| 14 décembre | Rome Fiumicino et Ciampino | Assistance en escale | En général non |\n| 15 décembre | Bologne | Contrôleurs aériens | Non |\n| Du 17 au 20 décembre | Paris CDG et Orly | Personnel du gestionnaire (ADP) | En général non |\n| Du 18 décembre au 7 janvier | Italie | Transport aérien | Sans objet |\n| Du 19 au 23 décembre | easyJet Portugal | Personnel de cabine | Ce serait oui |",
+        "value": "## Vérifier les préavis de grève\n\nUn [article de Flight-Delayed.com publié en décembre 2026](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights) illustre la période de Noël, mais ne constitue pas un calendrier actualisé. Consultez directement les avis de l'aéroport et de la compagnie. Une grève externe ne dispense pas automatiquement le transporteur de l'indemnisation : il doit démontrer son lien avec la perturbation et l'impossibilité de l'éviter par des mesures raisonnables."
+      },
+      {
+        "expected": "Pour bénéficier d'une protection dans ce cas, il est nécessaire de souscrire une option [annulation toutes causes sans motif](key:cfar).",
+        "value": "Une option [annulation toutes causes sans motif](key:cfar), lorsqu'elle existe et que les conditions sont remplies, peut rembourser une partie des frais ; sa disponibilité via Voyelis n'est pas confirmée."
+      },
+      {
+        "expected": "Cela permet d'éviter que les grèves annoncées ne soient considérées comme des \"événements connus\" par votre assureur.",
+        "value": "Souscrire tôt peut limiter le risque d'exclusion pour événement déjà connu, sans supprimer les exclusions du contrat."
+      },
+      {
+        "expected": " Les chiffres clés à retenir incluent les dates de 2026 et 2027, ainsi que les références 4, 5, 7, 8, 9, 14, 15, 17, 18, 19, 20, 21, 23, 28, 2021 et 2202 qui structurent les cadres légaux et les calendriers de grèves mentionnés.",
+        "value": " Consultez les avis officiels avant le départ et conservez les justificatifs de vos frais."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Les frais médicaux des blessures sont couverts par beaucoup de contrats ; certains excluent ou limitent le terrorisme. L’annulation après un attentat dépend du contrat et des avis officiels.",
+        "value": "    a: Les soins, l'évacuation et l'annulation dépendent des garanties, des exclusions liées au terrorisme et des avis de sécurité. Vérifiez la police avant de compter sur une indemnisation."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-covid",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Covid-19 en voyage : soins, annulation et exclusions d'assurance",
+        "expected": "Assurance voyage et Covid-19 : ce qu'il faut savoir avant de partir"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage Covid-19 : soins et annulation",
+        "expected": "Assurance voyage et Covid-19 : garanties et exclusions"
+      },
+      {
+        "field": "description",
+        "value": "Vérifiez les garanties maladie, rapatriement et annulation liées au Covid-19, ainsi que les exclusions épidémie et les restrictions de voyage.",
+        "expected": "Le Covid-19 est désormais traité comme une maladie classique par la plupart des assureurs. Découvrez ce qui est couvert pour vos soins, votre annulation et vos imprévus."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Aujourd'hui, la majorité des contrats d'assurance voyage intègrent le Covid-19 dans leurs garanties de base, le traitant comme n'importe quelle autre pathologie. HelloSafe, en tant qu'intermédiaire, vous permet de comparer ces offres, mais il reste essentiel de vérifier les conditions spécifiques de chaque assureur avant votre départ.",
+        "value": "Certains contrats d'assurance voyage prennent en charge le Covid-19 au titre de leur garantie maladie, d'autres appliquent des exclusions spécifiques. Voyelis permet de comparer les offres distribuées par HelloSafe, intermédiaire d'assurance. Vérifiez la notice de chaque produit avant de vous engager."
+      },
+      {
+        "expected": "La plupart des polices couvrent les frais médicaux engagés à l'étranger en cas d'infection par le Covid-19, dans la limite des plafonds de garantie définis dans votre contrat. Le rapatriement médical est également inclus si votre état de santé nécessite un retour anticipé ou un transfert vers une structure adaptée.",
+        "value": "Une infection par le Covid-19 peut être couverte par la garantie médicale en l'absence d'exclusion applicable, selon son plafond, sa franchise et les conditions du contrat. Un transfert ou rapatriement médical peut être organisé si cette garantie est souscrite et que le service d'assistance le juge nécessaire."
+      },
+      {
+        "expected": "L'annulation de votre voyage en raison du Covid-19 est généralement couverte si vous êtes testé positif et qu'un médecin certifie votre incapacité à voyager.",
+        "value": "L'annulation pour Covid-19 peut être couverte si vous avez souscrit la garantie annulation, si la maladie répond aux causes prévues et si les justificatifs médicaux exigés sont fournis."
+      },
+      {
+        "expected": "| Soins médicaux à l'étranger | Couverts comme une maladie classique |",
+        "value": "| Soins médicaux à l'étranger | Selon garantie maladie et exclusions |"
+      },
+      {
+        "expected": "| Rapatriement sanitaire | Couvert |",
+        "value": "| Rapatriement sanitaire | Selon garantie et décision médicale |"
+      },
+      {
+        "expected": "| Annulation pour maladie | Couverte si justifiée médicalement |",
+        "value": "| Annulation pour maladie | Si garantie souscrite, motif prévu et justificatifs acceptés |"
+      },
+      {
+        "expected": "Il est crucial de noter que les décisions des autorités gouvernementales ne sont pas couvertes par les assurances voyage. Cela inclut :",
+        "value": "Les mesures générales des autorités sont souvent exclues de l'annulation standard. Vérifiez notamment :"
+      },
+      {
+        "expected": "Assurez-vous que le contrat couvre bien la maladie d'un proche comme motif d'annulation, ce qui est particulièrement pertinent pour les voyageurs ayant des responsabilités familiales. Enfin, gardez à l'esprit que le nombre de jours de couverture, comme par exemple 19 jours, peut influencer le choix de votre formule selon la durée réelle de votre séjour.",
+        "value": "Si l'annulation liée à la maladie d'un proche vous importe, vérifiez les personnes définies au contrat et le degré de gravité exigé. Choisissez des dates de couverture correspondant à la durée réelle du voyage et vérifiez les conditions d'une éventuelle prolongation."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Dans beaucoup de contrats, oui, comme une maladie, dans la limite du plafond. Certains excluent encore les épidémies ou pandémies : vérifiez les exclusions.\"",
+        "value": "    a: \"Cela dépend de la garantie maladie, des plafonds et des exclusions relatives aux épidémies ou pandémies.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-covid-19",
+    "edits": [
+      {
+        "field": "title",
+        "value": "COVID-19 travel insurance: medical treatment and cancellation conditions",
+        "expected": "Does Travel Insurance Cover COVID-19? Medical and Cancellation Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "COVID-19 travel insurance: medical and cancellation",
+        "expected": "COVID-19 Travel Insurance: Medical & Cancellation Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check whether your policy covers COVID-19 treatment, medical evacuation or cancellation, and how pandemic exclusions and government restrictions may affect claims.",
+        "expected": "Discover how modern travel insurance handles COVID-19. Learn about medical coverage, cancellation conditions, and what remains excluded from your policy."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Modern travel insurance policies have largely evolved to treat COVID-19 as any other medical condition.",
+        "value": "Some travel insurance policies include COVID-19 within their illness cover, while others restrict or exclude it."
+      },
+      {
+        "expected": "For most travellers, a standard travel insurance policy will cover COVID-19 related medical expenses abroad, provided the policy does not contain a specific exclusion for pandemics. If you fall ill while travelling, your insurer will typically cover the costs of hospitalisation, outpatient care, and medically necessary repatriation up to the policy's overall medical limit.",
+        "value": "Treatment for COVID-19 abroad may be covered by an emergency medical benefit, subject to eligibility, exclusions, limits and excess. Medical repatriation may carry a separate limit and generally requires the assistance team's approval."
+      },
+      {
+        "expected": "If you test positive for COVID-19 before your departure and are certified by a doctor as unfit to travel, this is generally treated as a standard cancellation claim.",
+        "value": "A positive test and a doctor's certificate may support a claim if cancellation cover was purchased and the illness meets its insured reasons. Check when cover starts, exclusions and evidence requirements."
+      },
+      {
+        "expected": "| Treatment abroad for COVID-19 | Covered as illness |",
+        "value": "| Treatment abroad for COVID-19 | Subject to medical benefit and exclusions |"
+      },
+      {
+        "expected": "| Repatriation if medically needed | Covered |",
+        "value": "| Repatriation if medically needed | Subject to assistance decision and cover |"
+      },
+      {
+        "expected": "| Cancellation because you are ill | Covered if illness is a cancellation reason and certified by a doctor |",
+        "value": "| Cancellation because you are ill | If purchased, included as an insured reason and supported by required evidence |"
+      },
+      {
+        "expected": "There are 19 key considerations to keep in mind when reviewing your policy documents to ensure you have the protection you expect.",
+        "value": "Review your trip duration and whether an extension of cover is available if illness prevents you from returning."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: In many policies, yes, as an illness like any other, within the medical limit. Some policies still exclude epidemics or pandemics; check the exclusions before buying.",
+        "value": "    a: Some policies include COVID-19 as an illness within the medical limit. Check epidemic or pandemic exclusions, the excess and the conditions for treatment before purchasing."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/rental-car-accident-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Rental car accidents abroad: medical, vehicle and liability insurance",
+        "expected": "Rental Car Accidents Abroad: Understanding Insurance Coverage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Rental car accidents abroad: which insurance pays?",
+        "expected": "Rental Car Accident Abroad: Insurance Coverage Explained"
+      },
+      {
+        "field": "description",
+        "value": "Distinguish travel medical insurance from rental car damage waivers, excess reimbursement and motor liability. Check licence and activity exclusions before driving.",
+        "expected": "Discover how travel insurance interacts with rental car coverage. Learn who pays for medical bills, vehicle damage, and liability after an accident abroad."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Your hospital treatment | Travel insurance (medical expenses) |",
+        "value": "| Your hospital treatment | Potentially travel medical cover; subject to driving exclusions |"
+      },
+      {
+        "expected": "| Damage to the rental car | Rental company's CDW, minus your excess |",
+        "value": "| Damage to the rental car | CDW if included and valid; excess or excluded damage may remain payable |"
+      },
+      {
+        "expected": "| Injury or damage to others | The vehicle's compulsory motor liability insurance |",
+        "value": "| Injury or damage to others | Motor liability insurance, subject to applicable law and limits |"
+      },
+      {
+        "expected": "You must wear a helmet when operating motorbikes or scooters, and you must not be under the influence of alcohol or drugs.",
+        "value": "Use legally required safety equipment, including a suitable helmet when motorcycling. Never drive after drinking or using impairing substances; check policy restrictions even when local law permits an activity."
+      },
+      {
+        "expected": "Scooter accidents in [Thailand](key:thailand) and [Bali](key:bali) are among the most common reasons for refused claims, often due to travellers failing to meet these basic safety and licensing requirements.",
+        "value": "Before riding in [Thailand](key:thailand) or [Bali](key:bali), verify that your licence and any required international permit cover the vehicle category. A helmet and valid licence do not override a policy's engine-size or motorcycle exclusions."
+      },
+      {
+        "expected": "1. Call the police and an ambulance if needed; always obtain an official police report.",
+        "value": "1. Get to safety and call emergency services if anyone is injured. Follow local reporting rules and obtain a police report when required or available."
+      },
+      {
+        "expected": "4. Do not admit liability in writing or verbally at the scene.",
+        "value": "4. Cooperate with authorities, provide accurate facts and avoid speculative admissions of fault or private settlements before receiving advice."
+      },
+      {
+        "expected": "For further information on consumer rights, consult the [Your Europe — Car rental rights](https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_en.htm) guidance.",
+        "value": "For EU rentals, third-party motor insurance must be included in the rental price. See the [Your Europe — Car rental rights](https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_en.htm) guidance and its [current car hire section](https://europa.eu/youreurope/citizens/travel/driving-abroad/car-rental-abroad/index_en.htm). Outside the EU, verify the local compulsory insurance arrangements."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Medical expenses are often covered only if you held a valid licence for the vehicle, wore a helmet and were not under the influence of alcohol or drugs.",
+        "value": "    a: Medical cover depends on the contract, including motorcycle or engine-size exclusions, licence and permit requirements, safety equipment and alcohol restrictions. Check these before riding."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-alcohol",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance and alcohol: when an exclusion can affect a claim",
+        "expected": "Does Travel Insurance Cover Alcohol-Related Incidents?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Alcohol and travel insurance: exclusions and claims",
+        "expected": "Travel Insurance and Alcohol-Related Incidents"
+      },
+      {
+        "field": "description",
+        "value": "Understand the role of alcohol exclusions, policy wording and evidence in a travel insurance claim. Check driving, medical and liability restrictions.",
+        "expected": "Understand how alcohol consumption affects your travel insurance coverage, including common policy exclusions and how insurers assess claims involving alcohol."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While a single drink with dinner is unlikely to invalidate your policy, insurers often exclude or significantly reduce claims if alcohol is deemed to have caused or contributed to an accident.",
+        "value": "A drink does not necessarily invalidate cover. If an insurer invokes an alcohol exclusion, its scope and the facts of the incident matter; no amount of alcohol can be assumed to guarantee cover."
+      },
+      {
+        "expected": "| Driving or riding over the legal limit | Excluded |",
+        "value": "| Driving or riding over the legal limit | Common exclusion; separate motor liability rules may apply |"
+      },
+      {
+        "expected": "| Unrelated illness after a drink | Covered as normal |",
+        "value": "| Unrelated illness after a drink | Assess ordinary medical benefit and exclusions |"
+      },
+      {
+        "expected": "For instance, in destinations like [Thailand](key:thailand), the prevalence of scooter accidents combined with alcohol consumption frequently leads to denied medical claims. Furthermore, [rental car](key:rental-car) agreements and associated insurance policies strictly prohibit driving under the influence; failing to adhere to these local laws will almost certainly void your coverage.",
+        "value": "Before riding a scooter in [Thailand](key:thailand) or using a [rental car](key:rental-car), check licence, vehicle and motor insurance requirements. Do not drive after drinking; violations can affect claims and may have legal consequences."
+      },
+      {
+        "expected": "It is a common misconception that alcohol voids an entire policy; in reality, it typically only voids the specific claim to which it contributed.",
+        "value": "An alcohol exclusion does not automatically cancel every benefit. Its effect on a specific claim depends on the terms and applicable law. The UK [Financial Ombudsman Service's alcohol exclusion case studies](https://www.financial-ombudsman.org.uk/files/2865/issue120.pdf) explain the importance of medical and other evidence; outcomes depend on each case."
+      },
+      {
+        "expected": "If you suffer an injury, you must contact your insurer's emergency assistance line and provide an honest account of the events.",
+        "value": "Seek emergency care promptly if required, then contact your insurer's assistance line as soon as possible and give an accurate account."
+      },
+      {
+        "expected": "Attempting to misrepresent the circumstances of an accident is a serious matter and poses a greater risk to your claim than the alcohol exclusion itself.",
+        "value": "Misrepresenting the circumstances may lead to refusal and other consequences."
+      },
+      {
+        "expected": "Your policy remains active for incidents where alcohol played no role. This includes unrelated illnesses, theft of personal belongings, and trip cancellations due to covered reasons.",
+        "value": "Other claims may remain eligible if they meet their insured benefits and no relevant exclusion applies."
+      },
+      {
+        "expected": "Always prioritise safety: if you would not feel comfortable driving, you should avoid swimming, climbing, or operating any vehicle.",
+        "value": "Avoid driving, swimming or other hazardous activities after drinking; subjective feelings of impairment are not a reliable safety test."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Driving over the legal alcohol limit is excluded by virtually all travel and motor policies, and personal liability for vehicles is excluded from travel insurance anyway.",
+        "value": "    a: Driving under the influence commonly triggers exclusions. Travel insurance generally excludes motor liability; compulsory third-party motor insurance and recovery rules vary by jurisdiction."
+      },
+      {
+        "expected": "    a: Conditions resulting from alcohol abuse are commonly excluded. Food poisoning or an accident unrelated to drinking is covered as normal.",
+        "value": "    a: Alcohol-related illness may be excluded. Unrelated illness or injury must still satisfy the usual cover conditions; the wording and evidence matter."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/deux-assurances-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Deux assurances voyage : cumul, complément et indemnisation",
+        "expected": "Est-il possible de cumuler deux assurances voyage ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Deux assurances voyage : comment fonctionne le cumul ?",
+        "expected": "Cumuler deux assurances voyage : est-ce utile ?"
+      },
+      {
+        "field": "description",
+        "value": "Carte bancaire et contrat individuel : identifiez les garanties complémentaires, les obligations de déclaration et les règles de remboursement en cas de cumul.",
+        "expected": "Peut-on souscrire deux assurances voyage ? Découvrez comment fonctionne le cumul d'assurances, la gestion des sinistres et quand un second contrat est réellement pertinent pour votre séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Toutefois, il est crucial de comprendre que le principe de l'assurance est de couvrir un préjudice réel. Vous ne pouvez pas être indemnisé deux fois pour le même sinistre. En cas d'incident, vous avez l'obligation de déclarer l'existence de vos deux contrats ; les assureurs se répartiront alors la charge de l'indemnisation.",
+        "value": "Pour des garanties indemnitaires couvrant le même intérêt et le même risque, l'indemnisation ne peut dépasser le préjudice. En droit français, l'[article L121-4 du Code des assurances](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/) prévoit que vous informiez immédiatement chaque assureur des autres contrats concernés, avec leur nom et la somme assurée. Le règlement entre assureurs suit les règles légales ; les prestations forfaitaires distinctes peuvent obéir à d'autres règles."
+      },
+      {
+        "expected": "Pour les voyageurs seniors, cette stratégie est particulièrement utile si votre contrat de base comporte des exclusions liées à l'âge ou des plafonds de frais médicaux insuffisants pour la destination choisie.",
+        "value": "Pour les voyageurs seniors, vérifiez l'éligibilité en fonction de l'âge et les maladies préexistantes. Un second contrat n'augmente pas automatiquement le plafond du premier et ne couvre pas nécessairement ses exclusions ; confirmez la coordination avant de souscrire."
+      },
+      {
+        "expected": "1. Informez chaque assureur de l'existence de l'autre contrat dès la déclaration de sinistre.",
+        "value": "1. Informez chaque assureur dès que vous détenez des garanties indemnitaires pour le même risque, puis rappelez cette information lors du sinistre."
+      },
+      {
+        "expected": "3. Anticipez une gestion coordonnée : généralement, un assureur prend le pilotage du dossier tandis que le second contribue au remboursement selon les règles de répartition entre assureurs.",
+        "value": "3. Pour le cumul relevant du droit français, adressez-vous à l'assureur de votre choix dans les limites de ses garanties ; la contribution entre assureurs relève de leur coordination."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Pas deux fois. Seul le préjudice réel est indemnisé ; les assureurs se répartissent la charge ou l’un paie et se retourne contre l’autre. Vous devez déclarer l’autre contrat (cumul d’assurances).",
+        "value": "    a: Les garanties indemnitaires ne remboursent pas deux fois le même préjudice. En France, déclarez immédiatement les assurances portant sur le même intérêt et le même risque. Les prestations forfaitaires distinctes suivent leurs propres règles."
+      },
+      {
+        "expected": "    a: Non, c’est légal. Dissimuler l’un lors d’un sinistre ou réclamer deux fois le même préjudice, en revanche, est une fraude.",
+        "value": "    a: Détenir plusieurs contrats est légal. Une déclaration trompeuse visant à obtenir un double remboursement peut constituer une fraude."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/two-travel-insurance-policies",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Two travel insurance policies: when extra cover helps and how claims work",
+        "expected": "Is Holding Two Travel Insurance Policies Beneficial?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Can you have two travel insurance policies?",
+        "expected": "Can You Have Two Travel Insurance Policies? Expert Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand overlapping travel insurance, coordination of benefits and when a second policy may fill a gap instead of duplicating your existing cover.",
+        "expected": "Holding two travel insurance policies is legal, but you cannot profit from a claim. Learn how insurers coordinate coverage and when a second policy provides genuine value."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While having multiple policies is permitted, it is vital to understand that travel insurance is designed to indemnify you against a loss, not to provide a profit. You cannot be paid twice for the same incident.",
+        "value": "Overlapping indemnity cover generally cannot reimburse more than the actual loss. Fixed benefits for distinct insured events may operate differently, depending on the terms and applicable law."
+      },
+      {
+        "expected": "| Premium card with modest medical limits | Travel policy with high limits | Essential for high-cost regions like the [USA](key:usa) |",
+        "value": "| Premium card with modest medical limits | Travel policy with suitable medical limits | Review gaps for high-cost destinations like the [USA](key:usa) |"
+      },
+      {
+        "expected": "If you hold two policies with identical limits, exclusions, and benefits, you are likely paying for redundant coverage.",
+        "value": "If two policies have identical benefits, limits and exclusions, you may be paying for redundant cover. Limits do not necessarily add together: ask how the policies coordinate and whether a second policy accepts the risk the first excludes."
+      },
+      {
+        "expected": "1. Transparency: You are legally required to inform both insurers about the existence of the other policy at the time of your claim.",
+        "value": "1. Transparency: Tell each insurer about the other cover, following its notification requirements and any applicable law."
+      },
+      {
+        "expected": "3. Coordination: Insurers operate under the principle of contribution. Typically, one insurer will take the lead on the claim, and the two companies will share the financial liability between them.",
+        "value": "3. Coordination: The insurers may share or recover costs between themselves, depending on their contribution clauses and the law that applies. Ask which insurer will handle your claim."
+      },
+      {
+        "expected": "Attempting to hide a second policy or submitting the same claim to two insurers to receive double payment is considered insurance fraud.",
+        "value": "Deliberately concealing overlapping cover or seeking double reimbursement may constitute fraud. A legitimate notification to both insurers is not itself fraud."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Not twice. You can be reimbursed only for the actual loss; insurers usually share the cost or one pays and recovers part from the other. You must declare the other policy when you claim.",
+        "value": "    a: Indemnity benefits generally cannot reimburse the same loss twice. Inform insurers about other cover and check the contribution terms. Distinct fixed benefits may follow different rules."
+      },
+      {
+        "expected": "    a: No, holding two policies is legal. Hiding one when you claim, or claiming the same loss twice, is not.",
+        "value": "    a: Holding two policies is permitted. Deliberately concealing overlapping insurance or seeking double reimbursement may be fraudulent."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/que-couvre-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Que couvre une assurance voyage ? Garanties, plafonds et exclusions",
+        "expected": "Que couvre une assurance voyage ? Le guide complet des garanties"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage : quelles garanties choisir ?",
+        "expected": "Assurance voyage : décryptage des garanties essentielles"
+      },
+      {
+        "field": "description",
+        "value": "Comprenez les garanties de frais médicaux, rapatriement, annulation et bagages. Comparez leurs limites et exclusions selon votre destination et votre séjour.",
+        "expected": "Frais médicaux, rapatriement, annulation : découvrez les garanties indispensables d'une assurance voyage et comment choisir la protection adaptée à vos besoins réels."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "C'est la garantie pilier de votre contrat. Elle prend en charge les soins nécessaires en cas de maladie soudaine ou d'accident pendant votre voyage : consultations, hospitalisation, chirurgie, médicaments et souvent les soins dentaires d'urgence.",
+        "value": "La garantie médicale, lorsqu'elle est incluse, peut rembourser les soins urgents et médicalement nécessaires à la suite d'une maladie ou d'un accident pendant le séjour, selon les plafonds, franchises et exclusions. Les soins dentaires urgents peuvent avoir un sous-plafond."
+      },
+      {
+        "expected": "L'avance de frais : Les meilleurs contrats règlent directement l'hôpital, vous évitant d'avancer des sommes importantes.",
+        "value": "L'avance de frais : l'assistance peut délivrer une garantie de paiement pour une hospitalisation couverte ; le règlement direct dépend du contrat et de l'établissement."
+      },
+      {
+        "expected": "> Le contrat le moins cher ne vaut rien si son plafond médical est épuisé dès la première semaine d'hospitalisation.",
+        "value": "Un plafond médical trop bas peut vous laisser des frais importants à régler. Comparez le niveau de prise en charge plutôt que le prix seul."
+      },
+      {
+        "expected": "En cas de maladie ou de blessure grave, la société d'assistance organise et paie votre transport vers votre domicile ou l'hôpital adapté le plus proche, parfois en avion sanitaire. C'est souvent la dépense la plus lourde : les meilleurs contrats la couvrent aux frais réels plutôt que jusqu'à un plafond. La plupart prennent aussi en charge le retour d'un accompagnant et, dans le pire des cas, le rapatriement du corps.",
+        "value": "Si la garantie est souscrite, le service d'assistance peut organiser un transfert ou un rapatriement médicalement nécessaire, y compris en avion sanitaire si approprié. Vérifiez le plafond ou les frais réels, la décision médicale requise et les garanties distinctes pour le retour d'un accompagnant ou le rapatriement du corps."
+      },
+      {
+        "expected": "La garantie annulation rembourse les frais non remboursables",
+        "value": "Si elle est souscrite, la garantie annulation peut rembourser les frais non remboursables"
+      },
+      {
+        "expected": "Tout motif justifié : couverture plus large de tout événement imprévisible et justifiable.",
+        "value": "Tout motif justifié : certains contrats prévoient une définition plus large de l'événement couvert, avec justificatifs et exclusions ; ce n'est pas une annulation sans motif."
+      },
+      {
+        "expected": "cette garantie paie votre billet retour et parfois la part non utilisée du séjour.",
+        "value": "une garantie interruption peut prendre en charge le billet retour et parfois la partie inutilisée du séjour si le motif est prévu."
+      },
+      {
+        "expected": "Couvre les bagages perdus, volés ou endommagés jusqu'à un plafond",
+        "value": "Une garantie bagages peut couvrir les biens perdus, volés ou endommagés selon ses conditions et son plafond"
+      },
+      {
+        "expected": "cette garantie paie l'indemnisation due.",
+        "value": "la responsabilité civile privée peut intervenir dans les limites contractuelles. Les dommages aux biens loués, sports et véhicules peuvent être exclus."
+      },
+      {
+        "expected": "C'est ce qui transforme un contrat en aide réelle : trouver un hôpital, garantir le paiement, parler aux médecins, organiser le transport. Une bonne assistance francophone disponible 24 h/24 vaut plus que de nombreux petits extras.",
+        "value": "Vérifiez les coordonnées, la disponibilité et les langues de l'assistance. Elle peut orienter vers un établissement, coordonner les soins et organiser les prestations assurées ; le paiement direct n'est pas automatique."
+      },
+      {
+        "expected": "C'est pourquoi chaque offre sur Voyelis renvoie à son IPID (document d'information normalisé) et à ses conditions générales : lisez-les avant de souscrire.",
+        "value": "Pour les produits concernés, demandez l'IPID (document d'information normalisé), la notice et les conditions du contrat distribué par HelloSafe. Voyelis est l'outil de comparaison ; vérifiez les documents avant de souscrire."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Idéalement dès la réservation. La couverture médicale ne démarre qu’au départ, mais la garantie annulation vous protège dès la souscription : un contrat pris tardivement laisse les semaines avant le départ sans protection.\"",
+        "value": "    a: \"Comparez dès la réservation. La date de début de l’annulation dépend du contrat et des éventuels délais de souscription ; la couverture médicale doit correspondre aux dates du séjour.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/what-does-travel-insurance-cover",
+    "edits": [
+      {
+        "field": "title",
+        "value": "What does travel insurance cover? Benefits, limits and exclusions",
+        "expected": "What does travel insurance cover? A complete guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "What travel insurance covers: benefits and limits",
+        "expected": "What Does Travel Insurance Cover? A Complete Guide"
+      },
+      {
+        "field": "description",
+        "value": "Compare medical expenses, repatriation, cancellation, baggage and liability benefits. Learn which policy limits and exclusions matter for your trip.",
+        "expected": "Understand the core components of travel insurance, from medical expenses and repatriation to cancellation and liability, to ensure you choose the right protection for your next trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Medical cover is the primary pillar of any travel insurance policy. It covers the costs of treatment required due to an illness or accident during your trip, including consultations, hospital stays, surgical procedures, prescribed medications, and occasionally emergency dental work.",
+        "value": "A travel medical benefit may cover medically necessary treatment for an illness or injury during the insured trip, according to eligibility, exclusions, limits and excess. Emergency dental treatment may have a separate sub-limit."
+      },
+      {
+        "expected": "The most effective policies provide direct billing to the medical facility, sparing you from the requirement to advance large sums of money during an emergency.",
+        "value": "The assistance team may arrange direct settlement for an eligible hospital admission. This depends on the hospital and the insurer, and outpatient charges may need to be paid first."
+      },
+      {
+        "expected": "Remember that the cheapest policy is often a false economy if its medical limit is exhausted within the first 24 hours of an intensive hospital stay.",
+        "value": "A low medical limit can leave significant unpaid costs. Compare the amount of cover and the exclusions rather than price alone."
+      },
+      {
+        "expected": "Should you suffer a serious injury or illness, the assistance provider is responsible for organising and financing your transport home or to the nearest appropriate medical facility, sometimes via air ambulance. This is frequently the most significant expense in a claim, which is why top-tier policies provide cover at actual cost rather than a capped limit. Most comprehensive plans also facilitate the return of a travelling companion and, in tragic circumstances, the repatriation of remains.",
+        "value": "Where included, emergency evacuation or medical repatriation may be arranged by the assistance team following a medical assessment. Check whether a separate limit or actual-cost benefit applies, and whether companion travel or repatriation of remains is included."
+      },
+      {
+        "expected": "Cancellation cover reimburses the non-refundable costs",
+        "value": "If purchased, cancellation cover may reimburse the non-refundable costs"
+      },
+      {
+        "expected": "Any Justified Reason: Broader protection that covers unforeseeable events that you can substantiate.",
+        "value": "Any Justified Reason: Some contracts define covered unforeseen events more broadly, with evidence requirements and exclusions. This is not the same as cancellation without a stated reason."
+      },
+      {
+        "expected": "this section of your policy covers the cost of your return travel and, in some cases, the value of the unused portion of your trip.",
+        "value": "a trip interruption benefit may cover return transport and the unused portion of the trip if the event meets its conditions."
+      },
+      {
+        "expected": "you may also be entitled to compensation for essential purchases.",
+        "value": "a baggage delay benefit may reimburse eligible essential purchases if its minimum delay and other requirements are met."
+      },
+      {
+        "expected": "These limits are usually high but are frequently overlooked by travellers until a claim arises.",
+        "value": "Check exclusions for damage to rented property, sports and motor vehicles; they are not automatically insured by ordinary personal liability cover."
+      },
+      {
+        "expected": "Your policy’s 24/7 assistance line is the bridge between having insurance and receiving actual support. This service is tasked with locating medical facilities, guaranteeing payments, liaising with local doctors, and coordinating transport.",
+        "value": "Confirm the assistance line's hours and languages. It may help arrange treatment, liaise with medical providers and coordinate insured transport. A payment guarantee is subject to the contract and the situation."
+      },
+      {
+        "expected": "Always review the IPID (Insurance Product Information Document) and general conditions—as required by [EU — Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj)—before finalising your purchase.",
+        "value": "For relevant EU non-life insurance, the IPID is a standardised summary under [EU — Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj). Read it alongside full policy wording. Voyelis provides comparison; HelloSafe distributes the insurance. For other markets, check the equivalent local product and contractual documents."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Ideally as soon as you book. Medical cover only starts on departure, but cancellation cover protects you from the day you buy it — so a policy bought late leaves the weeks before departure unprotected.",
+        "value": "    a: Ideally compare when booking. Cancellation start dates and purchase windows vary by contract; medical cover must match your travel dates. Buying late can leave existing events uninsured."
+      }
+    ],
+    "pickReplacements": []
   }
 ]
