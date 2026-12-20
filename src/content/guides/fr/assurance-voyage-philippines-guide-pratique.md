@@ -30,7 +30,7 @@ faqs:
   - q: "La plongée est-elle couverte aux Philippines ?"
     a: "Souvent, dans la limite de votre niveau et avec un centre certifié. Les plongées plus profondes, sur épave ou techniques peuvent nécessiter une option. Le caisson hyperbare et l’évacuation doivent être inclus."
   - q: "L’assurance couvre-t-elle les typhons ?"
-    a: "Les frais médicaux après un accident ou une maladie pendant un typhon, oui. L’annulation ou le retard seulement si la tempête n’était ni nommée ni annoncée lors de la souscription et si le contrat prévoit cette garantie."
+    a: "Les frais médicaux après un accident ou une maladie pendant un typhon peuvent être couverts, selon les exclusions ; l’annulation ou le retard dépend de garanties distinctes et des événements déjà connus."
   - q: "Combien coûte une assurance voyage pour les Philippines ?"
     a: "Dans nos devis en direct du 10 décembre 2026 pour 14 jours (1er–14 mars 2027, 35 ans), le contrat le moins cher coûtait 33,34 € (France). Le prix dépend de l’âge, des dates et des garanties."
 answer: "L’assurance voyage n’est pas exigée à l’entrée aux Philippines, mais avec les sauts d’île en île elle devient indispensable : les bons hôpitaux sont surtout à Manille et Cebu, et une évacuation depuis une petite île coûte cher. Enregistrez-vous sur eTravel dans les 72 heures avant l’arrivée. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France). Ajoutez la plongée si vous plongez."

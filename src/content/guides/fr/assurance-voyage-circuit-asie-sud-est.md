@@ -32,7 +32,7 @@ faqs:
   - q: "Combien coûte une assurance voyage pour 3 mois en Asie du Sud-Est ?"
     a: "Dans nos devis en direct du 10 décembre 2026, 90 jours en Thaïlande, au Vietnam, au Cambodge et au Laos pour 25 ans coûtaient à partir de 58,99 € avec une résidence en France (médiane 211,31 €). Le prix dépend de l’âge, des garanties et des dates."
   - q: "Faut-il un visa pour chaque pays ?"
-    a: "Les règles diffèrent : Thaïlande et Philippines 30 jours sans visa, Malaisie en général 90 jours, Vietnam 45 jours pour les Français, Cambodge et Laos avec visa, Sri Lanka avec ETA gratuite. Vérifiez chaque pays avant de partir."
+    a: "Pour un passeport français ordinaire, les exemples de durée et d’exemption ci-dessous dépendent du motif du séjour, du mode d’entrée et des conditions à jour. Vérifiez le consulat et France Diplomatie pour chaque étape."
 answer: "Un seul contrat peut couvrir un circuit en Asie du Sud-Est : indiquez tous les pays et la durée totale. Le 10/12/2026, 90 jours en Thaïlande, au Vietnam, au Cambodge et au Laos pour 25 ans coûtaient à partir de 58,99 € (résidence en France). Vérifiez le scooter, la plongée, l’évacuation aux frais réels et la durée maximale du séjour. Les formalités d’entrée diffèrent selon le pays."
 quoteWidget: true
 ---
@@ -44,14 +44,14 @@ Organiser un circuit en Asie du Sud-Est demande une préparation minutieuse, tan
 | Pays | Passeport français | Avant le départ |
 | --- | --- | --- |
 | [Thaïlande](key:thailand) | 30 jours sans visa (depuis le 15/09/2026) | Carte d’arrivée TDAC dans les 3 jours avant l’arrivée (gratuite) |
-| [Vietnam](key:vietnam) | 45 jours sans visa | Rien d’autre d’obligatoire |
+| [Vietnam](key:vietnam) | Exemption jusqu’à 45 jours pour les Français, sous conditions | Vérifiez validité du passeport et formalités propres au séjour |
 | [Cambodge](key:cambodia) | Visa (e-visa ou à l’arrivée) | Carte e-Arrival dans les 7 jours avant une arrivée par avion (gratuite) |
 | Laos | Visa (e-visa ou à l’arrivée), 30 jours | Formulaire numérique Lao Digital Immigration Form dans les 3 jours avant l’arrivée aux principaux postes |
 | [Philippines](key:philippines) | 30 jours sans visa | eTravel dans les 72 heures avant l’arrivée (gratuit) |
 | Malaisie | Sans visa, en général 90 jours | Carte d’arrivée en ligne (MDAC) avant le voyage |
 | [Sri Lanka](key:sri-lanka) | ETA gratuite de 30 jours | ETA avant le voyage |
 
-La Thaïlande a réduit le séjour sans visa de 60 à 30 jours le 15 septembre 2026 (Tourism Authority of Thailand) et limite les entrées sans visa par voie terrestre à deux par année civile. Notez que les frontières terrestres entre la Thaïlande et le Cambodge sont fermées : privilégiez l'avion ou un transit via le Laos ou le Vietnam.
+La Thaïlande a réduit le séjour sans visa de 60 à 30 jours le 15 septembre 2026 (Tourism Authority of Thailand) et limite les entrées sans visa par voie terrestre à deux par année civile. Les passages terrestres et les conseils de sécurité peuvent évoluer. Vérifiez les itinéraires et évitez les zones officiellement déconseillées ; France Diplomatie signale notamment un risque dans les zones frontalières cambodgiennes.
 
 ## Combien coûte une assurance voyage pour l’Asie du Sud-Est ?
 
@@ -69,16 +69,16 @@ Pour une protection efficace, votre contrat doit impérativement inclure les poi
 
 1. **Couverture géographique totale** : listez tous les pays du circuit, y compris les escapades imprévues comme un vol vers Bali ou une semaine au Sri Lanka.
 2. **Durée du séjour** : le contrat doit couvrir l'intégralité du voyage, du jour du départ au retour. Si vous dépassez six mois, orientez-vous vers une [assurance voyage longue durée](product:long-stay).
-3. **Évacuation et rapatriement aux frais réels** : indispensable, car les cas graves au Cambodge ou au Laos nécessitent souvent un transfert médicalisé vers Bangkok ou Singapour. Voir [rapatriement](key:evacuation-repatriation).
+3. **Évacuation et rapatriement aux frais réels** : indispensable, car un transfert médicalisé vers un établissement adapté peut être nécessaire selon la situation et la décision des professionnels et de l’assistance. Voir [rapatriement](key:evacuation-repatriation).
 4. **Pratique du deux-roues** : les accidents de scooter sont fréquents. Vérifiez les conditions : permis adapté, port du casque et absence d'alcool sont requis. Voir [accidents de scooter de location](key:rental-car).
 5. **Activités sportives** : la plongée (Koh Tao, Philippines, Bali), le trek ou le kitesurf peuvent nécessiter l'ajout d'une [option sports à risque](product:adventure).
-6. **Maladies tropicales** : la dengue et autres maladies soudaines doivent être couvertes avec une prise en charge directe à l'hôpital.
+6. **Maladies tropicales** : vérifiez les exclusions de maladies soudaines, les plafonds et les modalités d’avance ou de paiement direct ; une prise en charge n’est pas automatique.
 7. **Protection électronique** : vérifiez les plafonds d'indemnisation pour vos appareils (téléphones, ordinateurs), souvent limités.
 
 ## Conseils d'itinéraire et points de vigilance
 
-- **Zones à risque** : le gouvernement britannique déconseille sauf raison impérative la bande de 20 km le long de la frontière Thaïlande–Cambodge, certaines provinces du sud de la Thaïlande et une partie de Mindanao. Les sinistres survenus dans ces zones sont généralement exclus de garantie.
-- **Climat** : les typhons et moussons affectent le Vietnam et les Philippines (juin à novembre). L'annulation ne couvre que les événements imprévisibles au moment de la souscription ; voir [catastrophes naturelles](key:natural-disasters).
+- **Zones à risque** : les avis officiels évoluent. France Diplomatie déconseille formellement les zones frontalières avec le Cambodge à 50 km à la date de cette vérification ; consultez également les avis pour chaque autre région de votre itinéraire et les clauses territoriales du contrat.
+- **Climat** : les typhons et moussons affectent le Vietnam et les Philippines (juin à novembre). Une garantie annulation dépend du motif, de la date de souscription, des exclusions et des frais non récupérables ; voir [catastrophes naturelles](key:natural-disasters).
 - **Vie nocturne** : lors d'événements comme la Full Moon Party, les exclusions liées à l'alcool s'appliquent strictement ; voir [alcool et assurance voyage](key:alcohol).
 - **Souscription tardive** : si vous avez déjà quitté votre pays de résidence, consultez [souscrire une assurance voyage une fois parti](key:buy-abroad).
 

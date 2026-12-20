@@ -21,11 +21,11 @@ sources:
     url: https://content.naic.org/insurance-topics/travel-insurance
 faqs:
   - q: "L’annulation sans motif rembourse-t-elle 100 % du voyage ?"
-    a: "Non. Le « cancel for any reason » rembourse en général 50 % à 75 % des frais prépayés non remboursables assurés. Seule une garantie annulation classique, pour un motif couvert, peut rembourser jusqu’à 100 %."
+    a: "Le CFAR américain peut prévoir un remboursement partiel, souvent présenté à titre indicatif entre 50 % et 75 %. Le taux exact, le marché, les délais et les exclusions varient ; vérifiez l’offre réelle."
   - q: "Quand faut-il souscrire ?"
-    a: "En général dans un délai court après le premier paiement du voyage — souvent entre 10 et 21 jours selon l’assureur. Passé ce délai, l’option n’est plus disponible pour ce voyage."
+    a: "Certaines options imposent une souscription peu après le premier paiement. Les exemples de 10 à 21 jours ne constituent pas une règle universelle : vérifiez la date limite du contrat."
   - q: "Puis-je annuler la veille du départ ?"
-    a: "En règle générale, non. La plupart des contrats exigent d’annuler au moins 48 à 72 heures avant le départ."
+    a: "Certaines offres exigent une annulation au moins 48 ou 72 heures avant le départ. Vérifiez le délai exact et l’éligibilité de votre contrat."
   - q: "Est-ce la même chose que « toutes causes justifiées » ?"
     a: "Non. « Toutes causes justifiées » exige toujours un événement imprévisible, indépendant de votre volonté et prouvé. L’annulation sans motif ne demande aucune raison, mais ne rembourse qu’une partie."
 ---
@@ -34,7 +34,7 @@ faqs:
 
 ## Qu'est-ce que l'annulation sans motif ?
 
-Il s'agit d'une option additionnelle que vous pouvez greffer à un contrat d'assurance voyage complet. Elle vous autorise à annuler votre séjour pour une raison non couverte par les garanties standards — comme un simple changement de projet, une contrainte professionnelle imprévue ou une inquiétude personnelle concernant votre destination — et de récupérer une partie de vos frais engagés.
+Il peut s’agir d’une option additionnelle sur certains marchés ou d’une formule distincte. La disponibilité du CFAR véritable pour un résident français n’est pas établie par le filtre annulation de Voyelis. Elle vous autorise à annuler votre séjour pour une raison non couverte par les garanties standards — comme un simple changement de projet, une contrainte professionnelle imprévue ou une inquiétude personnelle concernant votre destination — et de récupérer une partie de vos frais engagés.
 
 Il existe trois grandes catégories de garanties annulation sur le marché :
 
@@ -77,7 +77,7 @@ Cette option est particulièrement pertinente dans les situations suivantes :
 
 ## Où trouver ces garanties ?
 
-Le CFAR est une pratique très répandue sur le marché nord-américain. En Europe, les assureurs privilégient davantage la garantie « toutes causes justifiées ». Toutefois, certains acteurs commencent à proposer des options d'annulation sans justificatif, souvent assorties d'une franchise plus importante.
+Le CFAR est notamment décrit par les régulateurs américains. En Europe, ne confondez pas une option sans motif avec une garantie « toutes causes justifiées », qui exige un événement répondant aux conditions contractuelles. Vérifiez la disponibilité dans votre pays de résidence.
 
 Sur Voyelis, chaque offre précise le fonctionnement de l'annulation : « Motifs listés » ou « Tout motif justifié ». Nous vous invitons à consulter attentivement l'IPID (Document d'information sur le produit d'assurance) et les conditions générales pour vérifier la franchise, les délais de souscription et les exclusions spécifiques.
 

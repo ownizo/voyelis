@@ -18,7 +18,7 @@ sources:
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: La carte européenne suffit-elle pour un semestre Erasmus ?
-    a: "Elle donne accès aux soins publics du pays d’accueil aux mêmes conditions que les résidents, ce qui est une bonne base. Elle ne paie ni soins privés, ni rapatriement, ni responsabilité civile, ni bagages : beaucoup d’étudiants ajoutent un contrat pour la durée du séjour."
+    a: "Pour un étudiant éligible en séjour temporaire, la CEAM permet les soins médicalement nécessaires dans le système public, selon les conditions locales. Elle ne remplace pas une assurance rapatriement, responsabilité civile ou bagages."
   - q: Mon université ou mon visa exige-t-il une assurance précise ?
     a: "Parfois. Certaines universités, certains pays et programmes de visa imposent des garanties minimales ou leur propre contrat. Vérifiez la lettre d’admission et la liste du consulat avant de souscrire."
   - q: Suis-je couvert si je rentre pour les vacances ?

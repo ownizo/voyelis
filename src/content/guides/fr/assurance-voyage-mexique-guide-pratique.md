@@ -21,7 +21,7 @@ faqs:
   - q: La plongée en cenote est-elle couverte ?
     a: La plongée en grotte ou en caverne est une activité spécialisée. Beaucoup de contrats couvrent la plongée loisir en eau libre selon votre niveau, mais excluent la spéléo-plongée ou exigent une option et une qualification.
   - q: L’assurance couvre-t-elle un ouragan ?
-    a: Les soins en cas de blessure, oui. L’annulation ou les frais supplémentaires dus à un ouragan dépendent du contrat et de la date de souscription ; une tempête déjà nommée et annoncée n’est en général plus assurable.
+    a: "Les soins après une blessure peuvent être couverts selon les conditions. Les garanties d’annulation ou de frais supplémentaires et les événements connus doivent être vérifiés séparément."
 updatedDate: 2026-12-19
 ---
 
@@ -37,7 +37,7 @@ Le Mexique présente des particularités géographiques et climatiques qui néce
 
 - **Ouragans :** La saison s'étend environ de juin à novembre, tant sur la côte Atlantique que Pacifique. Il est impératif de souscrire votre assurance le plus tôt possible, car une fois qu'une tempête est nommée et annoncée, elle est considérée comme un événement connu et n'est plus assurable. Consultez nos conseils sur les [catastrophes naturelles](key:natural-disasters).
 - **Cenotes et plongée :** Si la plongée en eau libre à Cozumel est généralement couverte par les contrats standards, la plongée en caverne ou en grotte au Yucatán est une activité spécialisée. Vérifiez si votre contrat inclut cette pratique ou s'il nécessite une option spécifique.
-- **Altitude :** La ville de Mexico se situe à environ 2 240 m d'altitude. Le mal des montagnes est couvert au titre de maladie, mais l'ascension de volcans peut nécessiter une extension de garantie.
+- **Altitude :** La ville de Mexico se situe à environ 2 240 m d'altitude. Vérifiez la prise en charge du mal des montagnes et les restrictions d’altitude ou d’activité, notamment pour l’ascension de volcans.
 - **Route :** L'assurance de votre voiture de location est soumise à des règles de responsabilité civile locale obligatoires. Votre assurance voyage ne remplace jamais cette couverture spécifique. Pour plus de détails, lisez notre guide sur l'[accident de voiture de location](key:rental-car).
 
 ## Tableau récapitulatif des points de vigilance

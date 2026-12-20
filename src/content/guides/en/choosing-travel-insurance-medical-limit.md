@@ -16,15 +16,15 @@ sources:
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
 faqs:
   - q: Is €100,000 of medical cover enough?
-    a: For short trips within Europe it is often sufficient, especially with an EHIC or GHIC. For the USA, Canada or remote destinations with possible evacuation, it can be used up quickly; higher limits or actual-cost cover are recommended.
+    a: "There is no universally sufficient amount. UK MoneyHelper suggests at least £1m for Europe and £2m for the USA; check healthcare costs, exclusions, evacuation limits and any EHIC/GHIC entitlement."
   - q: What does "unlimited" or "actual costs" mean?
-    a: That the insurer pays the reasonable and customary costs of necessary treatment without a fixed ceiling, subject to the policy's conditions and exclusions. It is not a promise to pay for anything at all.
+    a: "An actual-cost benefit may have no fixed monetary cap for that benefit, but medical necessity, authorisation, territorial restrictions and exclusions still apply."
   - q: Does a higher limit cost much more?
-    a: Usually less than people expect, because the probability of a very large claim is low. The difference between a modest and a high limit is often small compared with the cost of one night in intensive care.
+    a: "Price differences depend on the policy and traveller. Compare actual quotes with equivalent benefits and exclusions."
 updatedDate: 2026-12-19
 ---
 
-The short answer is that the €30,000 minimum required for a Schengen visa is a legal floor, not a recommendation for your actual needs. As a rule of thumb, you should aim for at least €100,000 for trips within Europe, several hundred thousand euros for most long-haul destinations, and limits in the millions or 'actual cost' coverage for the USA, Canada, or any trip where medical evacuation is a plausible requirement. You can use our [medical cover calculator](page:simulator) to get an indicative level for your specific journey.
+The short answer is that the €30,000 minimum required for a Schengen visa is a legal floor, not a recommendation for your actual needs. There is no universal safe medical limit. For UK travellers, [MoneyHelper’s guidance](https://www.moneyhelper.org.uk/en/everyday-money/insurance/a-good-travel-insurance-policy) suggests at least £1 million in Europe and £2 million in the USA. Compare destination costs, separate evacuation limits and the policy’s exclusions rather than treating a lower limit as automatically adequate. You can use our [medical cover calculator](page:simulator) to get an indicative level for your specific journey.
 
 ## Why the limit matters
 
@@ -32,13 +32,13 @@ A medical limit represents the maximum amount your insurer will pay for treatmen
 
 ## A practical scale for your coverage
 
-| Limit | Typically suits |
+| Limit | Points to consider |
 | --- | --- |
 | €30,000 | Legal minimum for Schengen visas — see [€30,000 vs €50,000](key:schengen-30k-50k) |
-| €100,000 | Short trips in Europe, with an EHIC/GHIC for public care |
-| €300,000–€500,000 | Most long-haul trips outside North America |
-| €1,000,000+ | USA, Canada, long trips, older travellers |
-| Unlimited / actual costs | Maximum peace of mind, notably for the [USA](key:usa) |
+| €100,000 | Lower than MoneyHelper’s UK guidance for Europe; EHIC/GHIC only applies where eligible |
+| €300,000–€500,000 | Compare emergency treatment and evacuation costs; no universal sufficiency |
+| €1,000,000+ | Compare higher limits for expensive destinations, longer stays and individual needs |
+| Unlimited / actual costs | Review exclusions, terms and separate benefit limits, notably for the [USA](key:usa) |
 
 ## Factors that influence your requirements
 
@@ -54,7 +54,7 @@ Several variables will change the level of cover you should consider:
 A high medical limit is only as effective as the conditions attached to it. When comparing policies, ensure you check for:
 
 - **Repatriation at actual cost:** Confirm this is included, as it is sometimes subject to a separate, lower limit.
-- **Direct payment:** Look for policies that offer direct payment to the hospital, which prevents you from having to pay large sums upfront.
+- **Direct payment:** Look for policies that offer direct payment to the hospital, which may reduce advance payments subject to authorisation and provider arrangements.
 - **Excess and exclusions:** Always review the policy excess and specific exclusions that apply to your medical history and travel plans.
 
 ## The bottom line

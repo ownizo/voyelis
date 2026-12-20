@@ -41,10 +41,10 @@ Sur les îles, la logistique médicale est plus complexe. Un accident grave peut
 
 | Risque | À vérifier dans votre contrat |
 | --- | --- |
-| Canicules (juillet/août) | Coup de chaleur et déshydratation couverts comme maladie |
-| Incendies de forêt | Frais médicaux et couverture en cas de perturbation du voyage |
+| Canicules (juillet/août) | Vérifier les garanties médicales et exclusions pour coup de chaleur et déshydratation |
+| Incendies de forêt | Vérifier séparément soins et perturbations : garanties, exclusions et événements connus |
 | Location de voiture | La franchise est rarement incluse par défaut |
-| Vols (Barcelone/Madrid) | Plafonds d’indemnisation pour objets de valeur et nécessité de plainte sous 24 h |
+| Vols (Barcelone/Madrid) | Plafonds pour objets de valeur, dépôt de plainte et délai défini par le contrat |
 | Ski (Sierra Nevada/Pyrénées) | Option sports d’hiver et secours en montagne |
 | Grèves aériennes | Garanties en cas de retard ou annulation de vol |
 

@@ -21,11 +21,11 @@ sources:
     url: https://esta.cbp.dhs.gov/
 faqs:
   - q: "L’assurance voyage est-elle obligatoire pour les États-Unis ?"
-    a: "Non. Ni l’ESTA ni le visa touristique ne l’exigent. Mais les hôpitaux américains facturent tout aux non-résidents : partir sans plafond médical élevé est un risque financier majeur."
+    a: "Pour un séjour touristique ordinaire, l’ESTA et le visa de tourisme n’imposent généralement pas cette assurance. Les exigences d’autres visas diffèrent. Les soins peuvent entraîner des frais importants."
   - q: "Quel plafond de frais médicaux pour les États-Unis ?"
     a: "Visez des plafonds très élevés — en millions — ou une prise en charge aux frais réels. Un plafond bas peut être épuisé en quelques jours de soins intensifs."
   - q: "Ma carte Vitale ou ma CEAM fonctionne-t-elle aux États-Unis ?"
-    a: "Non. La CEAM ne couvre que les soins publics en Europe, et l’Assurance maladie ne rembourse les soins d’urgence hors d’Europe que sur la base des tarifs français, très loin des prix américains."
+    a: "La CEAM n’est pas valable aux États-Unis. Pour un assuré français, certains soins urgents et imprévus peuvent éventuellement être remboursés au retour selon les règles de l’Assurance maladie, sans garantie de prise en charge."
 ---
 
 Les États-Unis figurent parmi les destinations les plus prisées des voyageurs français, mais ils représentent également l'un des environnements les plus onéreux au monde en matière de santé. Une simple consultation aux urgences, quelques nuits d'hospitalisation ou un transport en ambulance peuvent engendrer des factures dépassant largement les standards européens. Bien que l'assurance voyage ne soit pas une obligation légale pour entrer sur le territoire américain, elle s'avère indispensable pour éviter un risque financier majeur.
@@ -33,7 +33,7 @@ Les États-Unis figurent parmi les destinations les plus prisées des voyageurs 
 ## Pourquoi les États-Unis exigent une vigilance particulière
 
 - **Tarification libre :** Chaque établissement hospitalier fixe ses propres tarifs. Sans assurance américaine, les prix pratiqués pour les patients étrangers sont extrêmement élevés.
-- **Garantie de paiement :** Il est fréquent que les hôpitaux exigent une preuve de solvabilité ou une garantie de paiement avant d'engager des soins qui ne présentent pas un caractère d'urgence vitale immédiate.
+- **Garantie de paiement :** Les soins non urgents peuvent nécessiter une garantie de paiement. La règle fédérale [EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights) impose aux services d’urgence concernés un examen et, le cas échéant, la stabilisation ou un transfert approprié, indépendamment de la capacité de paiement ; cela ne signifie pas que les soins sont gratuits.
 - **Coûts de rapatriement :** L'évacuation sanitaire par avion médicalisé depuis l'Amérique du Nord vers la France représente un coût logistique et médical particulièrement lourd.
 
 C'est pour ces raisons que les assureurs considèrent souvent les États-Unis et le Canada comme des zones spécifiques. De nombreux contrats « monde » excluent ces pays par défaut ou appliquent une surprime. Vérifiez toujours que votre zone de couverture inclut explicitement les États-Unis.
@@ -44,8 +44,8 @@ Pour un voyage serein outre-Atlantique, vos garanties doivent être dimensionné
 
 - **Frais médicaux :** Visez des plafonds très élevés, idéalement exprimés en millions d'euros, ou optez pour une prise en charge aux frais réels.
 - **Rapatriement :** Cette garantie doit impérativement être prévue aux frais réels.
-- **Paiement direct :** Privilégiez les contrats incluant une option de prise en charge directe par l'assureur auprès de l'hôpital, évitant ainsi d'avancer des sommes colossales.
-- **Responsabilité civile :** Indispensable dans un pays où les indemnisations en cas de dommages causés à autrui peuvent atteindre des sommets, notamment si vous louez un véhicule ou du matériel sportif.
+- **Paiement direct :** Privilégiez les contrats incluant une option de prise en charge directe par l'assureur auprès de l'hôpital, sous réserve de l’autorisation de l’assistance et des arrangements avec l’établissement.
+- **Responsabilité civile :** Vérifiez la responsabilité civile vie privée, ses plafonds et exclusions. Elle ne remplace pas l’assurance automobile obligatoire ni les garanties du loueur.
 
 Sur Voyelis, assurez-vous de sélectionner les **États-Unis** comme destination lors de votre recherche. Triez ensuite les offres en priorité par le montant des plafonds médicaux.
 
@@ -64,9 +64,9 @@ Bien que les cartes haut de gamme incluent souvent des garanties d'assurance, le
 
 ## Procédure en cas d'urgence
 
-1. Contactez le **numéro d'assistance** de votre assureur avant toute admission à l'hôpital, sauf en cas d'urgence vitale absolue.
+1. En cas d’urgence, demandez les soins nécessaires sans attendre une autorisation ; contactez le **numéro d'assistance** dès que possible. Pour les soins non urgents, suivez les modalités du contrat.
 2. Conservez scrupuleusement tous les justificatifs : comptes rendus médicaux, factures détaillées et ordonnances.
-3. Ne signez aucun document d'engagement de paiement sans avoir obtenu l'aval de votre plateforme d'assistance.
+3. Pour les engagements financiers non urgents, demandez une explication des frais et contactez l’assistance ; ne retardez pas des soins nécessaires pour obtenir son accord.
 
 [Comparer les assurances pour les États-Unis](/fr/comparer?destinations=US).
 

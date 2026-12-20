@@ -22,7 +22,7 @@ faqs:
   - q: Une croisière plongée à Komodo ou Raja Ampat est-elle couverte ?
     a: Souvent seulement avec une option plongée et dans la limite de votre niveau. L’évacuation depuis le bateau et le caisson hyperbare doivent figurer au contrat ; une assurance plongée spécialisée est une alternative.
   - q: Les éruptions volcaniques sont-elles couvertes ?
-    a: Les blessures relèvent des frais médicaux. Les frais liés à un aéroport fermé ou un vol annulé dépendent des clauses d’interruption et de catastrophe naturelle.
+    a: "Les blessures pendant une éruption peuvent relever des frais médicaux si l’événement et le territoire ne sont pas exclus. Les pertes de voyage dépendent de garanties distinctes."
 ---
 
 L'Indonésie, vaste archipel de 17 000 îles, offre des paysages spectaculaires mais présente une infrastructure médicale très inégale. Si vous prévoyez de quitter les zones développées comme Bali ou Jakarta, la réalité du terrain impose une vigilance particulière. En cas d'accident grave, l'évacuation vers un centre hospitalier adapté est souvent la seule option, rendant le choix de votre assurance voyage déterminant.

@@ -17,7 +17,7 @@ sources:
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
   - q: Ma carte européenne d’assurance maladie fonctionne-t-elle à bord ?
-    a: "Non. Le centre médical du navire est une structure privée : la carte n’y est pas acceptée, même dans les eaux européennes. Seule une assurance voyage couvre les soins à bord."
+    a: "La CEAM ne garantit pas les soins facturés par un prestataire privé à bord. Vérifiez les garanties de votre assurance, les arrangements du croisiériste et la prise en charge éventuelle auprès de votre caisse."
   - q: Et si je rate le départ du navire ?
     a: Certains contrats paient le trajet pour rejoindre le navire à l’escale suivante si vous manquez le départ pour un motif garanti, comme un vol retardé. Arrivez la veille si possible.
   - q: Le confinement en cabine est-il couvert ?

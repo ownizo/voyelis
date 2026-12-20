@@ -20,7 +20,7 @@ faqs:
   - q: Quelle assurance choisir pour un voyage de 3 mois ?
     a: "Un contrat voyage unique ou long séjour qui couvre les 3 mois d’un seul tenant. Les contrats annuels plafonnent généralement chaque voyage à 30 à 90 jours : un voyage de 3 mois peut dépasser cette limite."
   - q: Peut-on prolonger le contrat si l’on reste plus longtemps ?
-    a: "Parfois, si vous le demandez avant la date de fin et sans sinistre en cours. Tous les assureurs ne l’acceptent pas ; sinon il faut un nouveau contrat souscrit depuis l’étranger, souvent avec un délai de carence."
+    a: "Certains assureurs acceptent une prolongation avant échéance, sous conditions. Un nouveau contrat souscrit depuis l’étranger n’est pas toujours accessible et peut comporter un délai de carence."
   - q: Que se passe-t-il si je rentre en cours de voyage ?
     a: "Les règles varient : certains contrats long séjour autorisent de courts retours, d’autres prennent fin. Lisez la clause sur les retours avant de souscrire."
 updatedDate: 2026-12-19
