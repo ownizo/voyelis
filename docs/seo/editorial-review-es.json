@@ -1069,5 +1069,257 @@
       "expected": "sí, a veces. Algunas aseguradoras aceptan a viajeros que ya están fuera, con un **periodo de carencia** antes de empezar la cobertura y **sin cubrir** lo que ya había ocurrido o empezado. La cancelación del viaje en curso no es posible.",
       "value": "Algunas pólizas aceptan viajes ya iniciados, según residencia, destino y fechas. Puede haber carencia y exclusión de hechos previos; no presupongas cobertura retroactiva ni cancelación del viaje en curso. Confirma por escrito la elegibilidad y el momento de efecto antes de pagar."
     }
+  },
+  {
+    "from": "/es/guias/seguro-cancelacion-viaje-personas-mayores",
+    "edits": [
+      {
+        "field": "description",
+        "expected": "Planifica tu viaje con seguridad. Aprende a elegir un seguro de cancelación adecuado para personas mayores y evita penalizaciones inesperadas al reservar.",
+        "value": "Revisa los límites de edad, causas cubiertas, plazos y gastos no recuperables al comparar seguros de cancelación para viajeros mayores."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "esta labor corresponde a HelloSafe como intermediario.",
+        "value": "HelloSafe intermedia en la contratación y la aseguradora decide la cobertura y gestiona los siniestros conforme al contrato."
+      },
+      {
+        "expected": "qué familiares están incluidos en la protección",
+        "value": "qué familiares contempla cada motivo de cancelación y si se exigen condiciones sobre afecciones previas"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-crucero-mayores-de-75",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "El comparador de HelloSafe te mostrará las ofertas disponibles según tu edad y fechas.",
+        "value": "El comparador puede mostrar ofertas de HelloSafe según residencia, edad, itinerario y fechas; verifica que el crucero figure en las condiciones antes de contratar."
+      },
+      {
+        "expected": "la Tarjeta Sanitaria Europea tiene limitaciones",
+        "value": "si tienes derecho a la Tarjeta Sanitaria Europea, ten en cuenta que no cubre asistencia privada ni repatriación y no garantiza el pago de la enfermería del barco"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-anual-mayores-65",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "las opciones disponibles para residentes en la UE, el EEE y Suiza aceptan viajeros hasta los 74 o 79 años, ofreciendo cobertura para estancias de hasta 90 días por viaje.",
+        "value": "el catálogo consultado en diciembre de 2026 indicaba para algunos residentes de la UE, EEE y Suiza edades máximas de 74 o 79 años y hasta 90 días por viaje, según condiciones."
+      },
+      {
+        "expected": "79 | 90 | Indicadas como cubiertas |\n| Go Annual",
+        "value": "79 | 90 | Sujetos a condiciones y exclusiones previas |\n| Go Annual"
+      },
+      {
+        "expected": "79 | 90 | Indicadas como cubiertas |\n| Secure Annual",
+        "value": "79 | 90 | Revisar inestabilidad y hospitalizaciones previas |\n| Secure Annual"
+      },
+      {
+        "expected": "74 | 90 | Indicadas como cubiertas |",
+        "value": "74 | 90 | Revisar recaídas de afecciones previas |"
+      },
+      {
+        "expected": "Los residentes en Estados Unidos o Australia actualmente no encuentran opciones anuales en nuestro comparador, por lo que deben asegurar cada viaje de forma independiente.",
+        "value": "La oferta anual depende de la residencia; si no se muestran propuestas para tu perfil, revisa las opciones por viaje."
+      },
+      {
+        "expected": "Además, simplifica la gestión al cubrir la cancelación desde el primer momento para todo el periodo.",
+        "value": "Además, puede simplificar la gestión; la cancelación solo estará cubierta si se contrata y se cumplen sus requisitos."
+      },
+      {
+        "expected": "Asegúrate de que tus estancias no superen los 90 días permitidos.",
+        "value": "Comprueba el límite de cada contrato; en estos ejemplos era de hasta 90 días."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Depende de la póliza. En nuestro comparador, las pólizas anuales aceptan viajeros hasta los 74 o 79 años al inicio de la cobertura. Las pólizas por viaje llegan más lejos: hasta los 98 o 99 años para residentes en la UE.\"",
+        "value": "    a: \"El catálogo consultado en diciembre de 2026 indicaba límites de 74 o 79 años para determinadas anuales, y hasta 98 o 99 para algunas por viaje. Comprueba residencia, edad aplicable y condiciones de aceptación.\""
+      },
+      {
+        "expected": "    a: \"Sí, hasta los 79 en nuestro comparador: Safe World y Go Annual indican las enfermedades preexistentes como cubiertas, con condiciones. Declara todo lo que pregunte el cuestionario.\"",
+        "value": "    a: \"Puede ser posible. En el catálogo Safe World y Go Annual figuraban hasta 79 años, pero las afecciones previas están sujetas a exclusiones y condiciones; no confirma aceptación ni cobertura individual.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Las pólizas anuales no se ofrecen en todos los países y dejan de aceptar viajeros antes que las de un solo viaje.\"",
+        "value": "  intro: \"Ejemplos de catálogo de diciembre de 2026; los límites de edad y duración varían según residencia y contrato. No implican aceptación individual.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos de catálogo de diciembre de 2026, sujetos a oferta y condiciones completas vigentes, incluida la elegibilidad médica. Voyelis facilita comparar y HelloSafe intermedia en la contratación.\""
+      },
+      {
+        "expected": "            - \"Acepta viajeros hasta los 79 años\"\n            - \"Enfermedades preexistentes indicadas como cubiertas (con condiciones)\"\n            - \"Viajes de hasta 90 días cada uno\"\n            - \"Gastos médicos hasta 500.000 €\"",
+        "value": "            - \"Edad máxima de catálogo: 79 años\"\n            - \"Las afecciones inestables o recientemente hospitalizadas pueden estar excluidas\"\n            - \"Hasta 90 días por viaje, sujeto al contrato\"\n            - \"Hasta 500.000 € según territorio; comprobar franquicia\""
+      },
+      {
+        "expected": "            - \"Acepta viajeros hasta los 74 años\"\n            - \"Gastos médicos hasta 1.000.000 €\"\n            - \"Enfermedades preexistentes indicadas como cubiertas (con condiciones)\"\n            - \"Viajes de hasta 90 días cada uno\"",
+        "value": "            - \"Edad máxima de catálogo: 74 años\"\n            - \"Hasta 1.000.000 € según condiciones y franquicia\"\n            - \"Las recaídas previas pueden quedar excluidas según las condiciones\"\n            - \"Hasta 90 días por viaje, sujeto al contrato\""
+      },
+      {
+        "expected": "            - \"Acepta viajeros hasta los 79 años\"\n            - \"Enfermedades preexistentes indicadas como cubiertas (con condiciones)\"\n            - \"Viajes de hasta 90 días cada uno\"\n            - \"Cancelación por cualquier motivo justificado\"",
+        "value": "            - \"Edad máxima de catálogo: 79 años\"\n            - \"Confirmar exclusiones de enfermedades previas y hospitalizaciones\"\n            - \"Hasta 90 días por viaje, sujeto al contrato\"\n            - \"Cancelación sujeta a motivos, importes y plazos contractuales\""
+      },
+      {
+        "expected": "      note: \"Residentes en Estados Unidos, Australia y la mayoría de países fuera de la UE: el comparador no muestra ahora ninguna póliza anual; compara cada viaje por separado.\"",
+        "value": "      note: \"La disponibilidad de pólizas anuales varía por país de residencia; si no hay ofertas, compara por viaje sin presumir cobertura.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-jubilados",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "la residencia efectiva es el factor determinante para la contratación de un seguro, por encima de la nacionalidad.",
+        "value": "la residencia habitual es uno de los requisitos de elegibilidad, junto con la edad, el destino, la duración y las reglas del producto."
+      },
+      {
+        "expected": "la Tarjeta Sanitaria Europea puede ser un complemento útil, pero en el segundo, necesitarás una cobertura médica privada robusta.",
+        "value": "si tienes derecho a la Tarjeta Sanitaria Europea, puede facilitar asistencia pública médicamente necesaria, pero no cubre repatriación ni asistencia privada. En Latinoamérica no es válida; revisa las opciones de atención médica y evacuación según tu itinerario."
+      },
+      {
+        "expected": "El comparador de HelloSafe muestra las ofertas disponibles según las fechas y edades indicadas.",
+        "value": "El comparador puede mostrar ofertas de HelloSafe según residencia, fechas, edad e itinerario, sujetas a aceptación y condiciones."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-mayores-de-80",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "existen opciones que aceptan viajeros de edades avanzadas, incluso hasta los 98 o 99 años. Para residentes fuera de estas regiones, como en el Reino Unido, Estados Unidos o Australia, las opciones son más limitadas, encontrando disponibilidad generalmente hasta los 84 años.",
+        "value": "el catálogo consultado en diciembre de 2026 indicaba edades máximas de 98 o 99 años en algunos productos. Para otros mercados figuraban opciones con límite de 84 años; confirma la disponibilidad real según el país de residencia."
+      },
+      {
+        "expected": "Se considera la edad el día de salida, no la fecha de reserva",
+        "value": "Confirma si se aplica la edad en la reserva, contratación, salida o renovación"
+      },
+      {
+        "expected": "Más riguroso; las enfermedades deben estar estables desde hace meses",
+        "value": "Revisa las preguntas médicas y condiciones específicas de estabilidad"
+      },
+      {
+        "expected": "Las hospitalizaciones suelen ser más largas; prioriza límites altos",
+        "value": "Prioriza los límites acordes al destino y tus necesidades"
+      },
+      {
+        "expected": "Debe cubrirse a coste real, incluyendo escolta médica si fuera necesario",
+        "value": "Verifica límites, autorización y posible escolta médica"
+      },
+      {
+        "expected": "Las pólizas disponibles para residentes en la UE, el EEE y Suiza suelen indicar las enfermedades preexistentes como cubiertas, siempre bajo las condiciones específicas detalladas en su IPID.",
+        "value": "Algunos productos indican protección para afecciones previas con condiciones, pero Go Protect puede excluir las inestables y SafeTrip Tourism las no consolidadas; verifica la póliza completa, no solo el resumen IPID."
+      },
+      {
+        "expected": "esté garantizada a coste real",
+        "value": "contemple los costes autorizados y los traslados necesarios según el contrato"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Sí, si resides en la UE, el EEE o Suiza: en nuestro comparador, Mutuaide Go Protect acepta viajeros hasta los 99 años y AIG SafeTrip Tourism hasta los 98. Para residentes de otros países, el comparador no muestra actualmente ninguna póliza por encima de los 84.\"",
+        "value": "    a: \"Puede haber opciones: el catálogo de diciembre de 2026 indicaba edades máximas de 99 y 98 años para Go Protect y SafeTrip Tourism en determinados perfiles europeos. Comprueba residencia, edad y condiciones vigentes; no hay aceptación garantizada.\""
+      },
+      {
+        "expected": "    a: \"En general sí: el precio sube con la edad porque los siniestros médicos son más frecuentes y las hospitalizaciones más largas. Compara con la edad exacta de cada viajero, porque los precios y el número de ofertas cambian en ciertas edades.\"",
+        "value": "    a: \"Puede aumentar según las tarifas, el destino, la duración y la edad. Compara con la edad exacta de cada viajero; las primas y la disponibilidad no son uniformes.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Las pólizas disponibles dependen de tu país de residencia y de tu edad exacta.\"",
+        "value": "  intro: \"Ejemplos del catálogo en diciembre de 2026: edad máxima, residencia y fechas no garantizan la aceptación ni la cobertura individual.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos del catálogo de diciembre de 2026: prevalecen la oferta, el IPID y las condiciones completas. Voyelis facilita comparar y HelloSafe intermedia; el asegurador decide la admisión y cobertura.\""
+      },
+      {
+        "expected": "            - \"Acepta viajeros hasta los 99 años\"\n            - \"Enfermedades preexistentes indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Edad máxima de catálogo: 99 años\"\n            - \"Afecciones inestables o recientemente hospitalizadas pueden estar excluidas\""
+      },
+      {
+        "expected": "            - \"Acepta viajeros hasta los 98 años\"\n            - \"Enfermedades preexistentes indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Edad máxima de catálogo: 98 años\"\n            - \"Afecciones preexistentes no consolidadas pueden quedar excluidas\""
+      },
+      {
+        "expected": "            - \"Cancelación por cualquier motivo justificado, hasta 12.000 €\"",
+        "value": "            - \"Cancelación hasta 12.000 € si se contrata y se cumplen las condiciones\""
+      },
+      {
+        "expected": "            - \"Gastos médicos hasta 300.000 €, repatriación a coste real\"",
+        "value": "            - \"Límite médico de catálogo 300.000 €; repatriación según necesidad y autorización\""
+      },
+      {
+        "expected": "            - \"Gastos médicos hasta 500.000 €, repatriación a coste real\"",
+        "value": "            - \"Límite médico de catálogo 500.000 €; repatriación según necesidad y autorización\""
+      },
+      {
+        "expected": "            - \"Acepta viajeros hasta los 84 años\"",
+        "value": "            - \"Edad máxima de catálogo: 84 años\""
+      },
+      {
+        "expected": "            - \"Cancelación incluida\"",
+        "value": "            - \"Comprobar si la oferta incluye cancelación y con qué condiciones\""
+      },
+      {
+        "expected": "      note: \"Residentes fuera de la UE, el EEE y Suiza con 85 años o más: el comparador no muestra actualmente ninguna póliza.\"",
+        "value": "      note: \"La disponibilidad fuera de la UE, EEE y Suiza varía por país de residencia y edad; consulta tu perfil sin presuponer ausencia de opciones en todo el mercado.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-mayores-estados-unidos",
+    "edits": [
+      {
+        "field": "description",
+        "expected": "Planifica tu viaje a Estados Unidos con seguridad. Descubre cómo elegir la mejor cobertura médica para viajeros de edad avanzada y evitar costes inesperados.",
+        "value": "Compara seguros de viaje a EE. UU. para mayores: gastos médicos, franquicias, asistencia hospitalaria, edad y condiciones de enfermedades preexistentes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "la garantía de pago directo a hospitales",
+        "value": "las condiciones y autorizaciones para gestionar el pago directo a hospitales"
+      },
+      {
+        "expected": "Para información general sobre asistencia sanitaria en el extranjero, puedes consultar [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm).",
+        "value": "La ley federal EMTALA exige en los centros de urgencias sujetos a ella una evaluación y, cuando corresponda, estabilización o traslado sin discriminar por capacidad de pago, pero no convierte la atención en gratuita. Consulta [CMS](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights). La información de [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) se refiere a estancias en Europa, no a cobertura sanitaria en EE. UU."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-sin-limite-de-edad",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "El comparador de Voyelis muestra las ofertas disponibles a través de HelloSafe según las fechas y edades que indiques.",
+        "value": "El comparador de Voyelis permite consultar las ofertas de HelloSafe según residencia, edad y fechas; las condiciones de aceptación se confirman con la aseguradora."
+      },
+      {
+        "expected": "no existen ofertas garantizadas para todas las edades y estados de salud.",
+        "value": "la publicidad no demuestra que exista una oferta válida para cualquier edad o estado de salud."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
   }
 ]
