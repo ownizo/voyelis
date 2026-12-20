@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20T05:02:30Z",
+  "asOf": "2026-12-20T05:56:00Z",
   "scope": "EN/FR 228 migrated Markdown pages plus 2 unchanged homepage URLs",
   "status": "all_targeted_corrections_recorded_final_factual_and_technical_review_pending",
   "definition": "targeted_correction_recorded means a staged patch exists; it does not certify every factual claim or the final rendered page. pending_specific_review means no targeted patch recorded; review needed even if no change ultimately required.",
@@ -30,7 +30,7 @@
       "patchCounts": {
         "metadata": 3,
         "body": 1,
-        "faq": 0,
+        "faq": 1,
         "answer": 0,
         "picks": 0
       },
@@ -212,10 +212,10 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
-        "faq": 0,
-        "answer": 0,
-        "picks": 0
+        "body": 15,
+        "faq": 9,
+        "answer": 1,
+        "picks": 8
       }
     },
     {
@@ -298,10 +298,10 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 2,
-        "body": 0,
-        "faq": 0,
-        "answer": 0,
-        "picks": 0
+        "body": 12,
+        "faq": 5,
+        "answer": 1,
+        "picks": 8
       }
     },
     {
@@ -354,10 +354,10 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 1,
-        "faq": 0,
+        "body": 9,
+        "faq": 3,
         "answer": 0,
-        "picks": 0
+        "picks": 6
       },
       "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
     },
@@ -840,8 +840,8 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 2,
-        "body": 0,
-        "faq": 0,
+        "body": 5,
+        "faq": 2,
         "answer": 0,
         "picks": 0
       }
@@ -1850,7 +1850,7 @@
         "body": 7,
         "faq": 2,
         "answer": 1,
-        "picks": 4
+        "picks": 10
       },
       "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
@@ -2344,7 +2344,7 @@
         "body": 22,
         "faq": 5,
         "answer": 1,
-        "picks": 11
+        "picks": 12
       }
     },
     {
@@ -2485,8 +2485,8 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 3,
-        "body": 8,
-        "faq": 2,
+        "body": 12,
+        "faq": 3,
         "answer": 0,
         "picks": 0
       }
@@ -2906,7 +2906,7 @@
         "body": 10,
         "faq": 3,
         "answer": 0,
-        "picks": 12
+        "picks": 13
       }
     },
     {
@@ -2993,7 +2993,7 @@
         "body": 5,
         "faq": 3,
         "answer": 0,
-        "picks": 5
+        "picks": 6
       }
     },
     {
@@ -3022,7 +3022,7 @@
         "body": 8,
         "faq": 2,
         "answer": 1,
-        "picks": 6
+        "picks": 7
       }
     },
     {
@@ -3080,7 +3080,7 @@
         "body": 6,
         "faq": 0,
         "answer": 0,
-        "picks": 5
+        "picks": 6
       }
     },
     {
@@ -3243,7 +3243,7 @@
         "body": 5,
         "faq": 3,
         "answer": 0,
-        "picks": 5
+        "picks": 6
       }
     },
     {
@@ -3257,7 +3257,7 @@
         "body": 8,
         "faq": 0,
         "answer": 0,
-        "picks": 5
+        "picks": 6
       }
     },
     {
@@ -3328,5 +3328,33 @@
       "/guides/credit-card-travel-insurance",
       "/fr/guides/assurance-visa-schengen-ressortissants-indiens"
     ]
+  },
+  "thirdPass": {
+    "scope": "Fetched all 228 current draft files. Checked per-language SEO title/description length and duplicates, screened all FAQ/answer fields for categorical guarantee language and all picks for eligibility/coverage and intermediary wording. Further targeted review of 14 pages; not a complete factual certification or rendered-site sign-off.",
+    "modifiedPages": [
+      "/guides/travel-insurance-pre-existing-medical-conditions",
+      "/fr/assurance-voyage/senior",
+      "/guides/travel-insurance-over-80",
+      "/fr/guides/assurance-ski-sports-hiver",
+      "/travel-insurance/seniors",
+      "/fr/guides/assurance-voyage-apres-80-ans",
+      "/fr/guides/assurance-voyage-annuelle-senior",
+      "/fr/guides/assurance-voyage-maladies-preexistantes",
+      "/fr/guides/assurance-voyage-annuelle",
+      "/guides/annual-travel-insurance-over-65",
+      "/guides/annual-multi-trip-travel-insurance",
+      "/guides/early-booking-summer-2027-travel-insurance",
+      "/travel-insurance/long-stay",
+      "/fr/guides/assurance-voyage-alcool"
+    ],
+    "sources": [
+      "https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition",
+      "https://www.gov.uk/guidance/foreign-travel-insurance",
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F2169",
+      "https://www.moneyhelper.org.uk/en/everyday-money/insurance/coronavirus-and-travel-insurance",
+      "docs/price-reference-gb-extra-2026-12-10.json",
+      "docs/price-reference-2026-12-10.json"
+    ],
+    "notes": "The base age-35 fixture confirms Safe Start prices but does not record the pre-existing cover flag; extra fixture does for age 65 and annual examples. Distinguish quote/age criteria from actual acceptance. No duplicate title/SEO title/description within locale; no missing or over-limit SEO title/description in current drafts."
   }
 }

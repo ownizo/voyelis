@@ -34,6 +34,12 @@
         "expected": "Voyelis is a comparison site; all policies are provided and sold by HelloSafe.",
         "value": "Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or an authorised partner where required, and the insurer issues the policy."
       }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Sometimes, if you ask before the end date and nothing has happened yet. Not every insurer allows it; otherwise you need a new policy bought from abroad, often with a waiting period.\"",
+        "value": "    a: \"Some insurers allow an extension before expiry, subject to eligibility and exclusions. A replacement policy from abroad may not be available and may have a waiting period; ask before expiry.\""
+      }
     ]
   },
   {
@@ -93,7 +99,144 @@
         "value": "Pre-Existing Conditions and Travel Insurance: What to Check"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Insurers typically look back over a period of two to five years.",
+        "value": "The look-back period varies by policy and condition; MoneyHelper describes two years as common in UK travel insurance, with longer periods possible."
+      },
+      {
+        "expected": "Consequently, the questions posed during the application process serve as the definitive list for that specific policy. Furthermore, some policies include a **stability clause**, requiring that your condition must have remained stable—meaning no changes in treatment or hospital admissions—for a specified period, often between 3 to 12 months, before your departure date.",
+        "value": "Answer the questions asked, and read the policy’s separate medical definitions and exclusions, even if no questionnaire is required. A **stability clause** may consider changes in treatment, hospitalisation or investigations over a product-specific period."
+      },
+      {
+        "expected": "Almost always excluded until diagnosed",
+        "value": "Check whether undiagnosed symptoms or pending investigations are excluded"
+      },
+      {
+        "expected": "Questionnaires often look back over a set period, frequently two to five years, and may include conditions affecting a close relative if you require cancellation cover related to their health.",
+        "value": "The period and definitions vary; cancellation cover may also have exclusions concerning a close relative’s known conditions."
+      },
+      {
+        "expected": "Any claim linked to the condition is rejected; standard cover applies elsewhere",
+        "value": "Claims resulting from the excluded condition may not be payable; read the other exclusions"
+      },
+      {
+        "expected": "Claims are covered provided you met the insurer's stability rule before departure",
+        "value": "Check the stability rule and all other policy conditions before departure"
+      },
+      {
+        "expected": "If a policy states \"not included,\" you should assume your condition is excluded and plan accordingly.",
+        "value": "A missing or negative entry is not evidence of cover. Even an included label does not establish that your particular condition is insured; ask for written confirmation."
+      },
+      {
+        "expected": "Your eligibility depends on your country of residence. As of December 2026, the comparison showed the following availability:",
+        "value": "Your residence and other eligibility criteria matter. The December 2026 catalogue and example quotes suggested the following plans to investigate, not confirmed cover for each resident or condition:"
+      },
+      {
+        "expected": "| United States, Australia | None listed | No annual policy shown |",
+        "value": "| United States, Australia | No verified example in these records | No verified annual example in these records |"
+      },
+      {
+        "expected": "For UK residents, the Safe Start policy covers single trips up to age 69. From age 70, the annual Safe World policy is the primary option in our comparison that lists pre-existing cover.",
+        "value": "The UK age-65 example displayed Safe Start; the catalogue gave an upper age criterion of 69. Safe World appeared in annual examples. Neither finding confirms that you qualify or that your condition is covered."
+      },
+      {
+        "expected": "| Policy (pre-existing listed as covered) | Age | Spain | Thailand | USA |",
+        "value": "| Policy in the price records | Age | Spain | Thailand | USA |"
+      },
+      {
+        "expected": "Please note that \"listed as covered\" is subject to the insurer's conditions and the outcome of any required medical declaration. Data source:",
+        "value": "The additional fixture records an included flag for Safe Start at age 65 and Safe World in annual examples; the age-35 single-trip price records do not specify that flag. These figures do not confirm individual medical cover. Sources: [base price records](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-2026-12-10.json) and"
+      },
+      {
+        "expected": "the insurer will request your medical records.",
+        "value": "the insurer may request relevant medical information."
+      },
+      {
+        "expected": "Most policies will never cover:",
+        "value": "Check exclusions particularly for:"
+      },
+      {
+        "expected": "A policy that excludes your condition may be cheaper, but it will not protect you against the most likely risks associated with your health.",
+        "value": "A policy that excludes your condition may leave related expenses unpaid even if other events are insured."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Definitions vary, but it usually means any illness, injury or symptom for which you have had treatment, medication, tests or advice in a set period before buying the policy (often the last two to five years), or that you are waiting to have investigated.",
+        "value": "    a: \"Definitions and look-back periods vary by policy; symptoms, consultations, treatment and pending investigations may count.\""
+      },
+      {
+        "expected": "    a: The insurer can refuse claims linked to that condition and sometimes cancel the policy. In the worst case you pay all the medical bills abroad yourself.",
+        "value": "    a: \"Omissions may affect claims or policy validity, depending on the questions, circumstances and applicable law. Answer accurately.\""
+      },
+      {
+        "expected": "    a: Some insurers accept unstable conditions with a higher premium or an exclusion; others refuse. Travelling against medical advice is excluded by almost all policies.",
+        "value": "    a: \"Specialist insurers may consider cover, special terms or exclusions. Discuss travel fitness with your clinician and obtain insurer confirmation.\""
+      },
+      {
+        "expected": "    a: \"No universal list exists. Each insurer sets its own definition and medical questionnaire, so the questions you are asked are the list that applies to that policy. Chronic illnesses, conditions under investigation, regular medication and recent hospital stays are typical examples.\"",
+        "value": "    a: \"No universal list exists. The policy definitions and exclusions apply as well as any questionnaire; check chronic illness, investigations, medication and hospital stays.\""
+      },
+      {
+        "expected": "    a: \"Yes, from specialist and mainstream insurers that screen your conditions. In our comparison, UK residents find pre-existing cover on the single-trip Safe Start policy (to age 69, from £39.21 for 14 days in Spain on 10 Dec 2026) and on the annual Safe World policy (to age 79). Declare every condition the questionnaire asks about.\"",
+        "value": "    a: \"UK specialist and mainstream insurers may consider medical conditions. In the 10 December examples Safe Start at age 65 and annual Safe World carried an included flag; the policy terms determine actual cover.\""
+      },
+      {
+        "expected": "    a: \"In our live quotes of 10 December 2026 for a UK resident (14 days, 1–14 March 2027), Mutuaide Safe Start, which lists pre-existing conditions as covered, cost £39.21 for Spain, £60.78 for Thailand and £84.30 for the USA at age 35, and £39.22 for Spain at 65. The annual Safe World policy cost £240.21 at 35 and £338.26 at 65. The insurer's conditions and medical questions still apply.\"",
+        "value": "    a: \"Historical UK price examples on 10 December 2026: Safe Start at 65 cost £39.22 for Spain and £84.32 for the USA; Safe World annual cost £240.21 at 35 and £338.26 at 65. The recorded medical flag is not an individual coverage decision.\""
+      },
+      {
+        "expected": "    a: \"In our comparison: for UK residents, Mutuaide Safe Start (single trip, to age 69) and Safe World (annual, to 79); for EU, EEA and Swiss residents, Mutuaide Go Protect (to 99), AIG SafeTrip Tourism (to 98) and the annual policies Go Annual and Safe World. None of the policies shown to US or Australian residents lists that cover.\"",
+        "value": "    a: \"Examples to investigate include Safe Start and Safe World for UK residents, Go Protect and SafeTrip Tourism for French residents. Their catalogue entries and age limits do not prove eligibility or cover for any condition.\""
+      },
+      {
+        "expected": "    a: \"If the questionnaire asks about conditions you take medication for, yes, even when the condition is well controlled. Controlled high blood pressure is often accepted after screening, but leaving it out can void claims for a heart problem or stroke.\"",
+        "value": "    a: \"Answer questions about treated conditions even if controlled. Omissions may affect a claim; check the exact policy and seek written confirmation.\""
+      },
+      {
+        "expected": "    a: \"Not always. In our 10 December 2026 quotes, the UK policy that lists pre-existing cover cost £39.21 for Spain against £28.92 for the cheapest policy that does not. The price you see is before any medical screening the insurer may require.\"",
+        "value": "    a: \"Not always. In the historical UK Spain example at age 65 Safe Start cost £39.22; prices before individual assessment do not establish the eventual premium or acceptance.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Which policies you can buy depends on your country of residence. These are the ones the comparison currently shows with pre-existing conditions listed as covered.\"",
+        "value": "  intro: \"Catalogue and quote examples from December 2026; check eligibility, medical definitions and exclusions for your own circumstances.\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Travellers up to age 99\"\n            - \"Cancellation for any justified reason, up to €12,000\"\n            - \"Medical expenses up to €300,000\"",
+        "value": "            - \"Unstable or recently hospitalised pre-existing conditions excluded\"\n            - \"Catalogue upper age 99, subject to eligibility\"\n            - \"Cancellation depends on the option and covered reasons\"\n            - \"Spain quote medical limit €300,000, subject to terms\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Travellers up to age 98\"\n            - \"Medical expenses up to €500,000\"\n            - \"Cancellation up to €12,000\"",
+        "value": "            - \"Non-consolidated pre-existing conditions excluded; check individual cover\"\n            - \"Catalogue upper age 98, subject to eligibility\"\n            - \"Spain quote medical limit €500,000, subject to terms\"\n            - \"Cancellation depends on cover purchased and terms\""
+      },
+      {
+        "expected": "      note: \"Several trips a year? The annual policies Go Annual (Mutuaide) and Safe World also list pre-existing cover, up to age 79.\"",
+        "value": "      note: \"The annual plans Go Annual and Safe World have their own medical exclusions and age criteria; check stability and hospitalisation restrictions.\""
+      },
+      {
+        "expected": "            - \"Shown to UK residents up to age 69\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Medical expenses up to €500,000, €30 excess\"\n            - \"From £39.21 for 14 days in Spain (quote of 10 Dec 2026)\"",
+        "value": "            - \"UK age-65 quote; catalogue upper age 69, subject to eligibility\"\n            - \"Age-65 quote lists pre-existing cover; individual exclusions apply\"\n            - \"Age-65 Spain quote: €500,000 medical limit and €30 excess\"\n            - \"£39.22 for 14 days in Spain at age 65 (10 Dec 2026)\""
+      },
+      {
+        "expected": "            - \"Shown to residents of the UK\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Travellers up to age 79, trips up to 90 days each\"\n            - \"Cancellation for any justified reason\"",
+        "value": "            - \"Example annual quotes for UK residents; check eligibility\"\n            - \"Included medical flag in examples; individual exclusions apply\"\n            - \"Catalogue limits: age 79 and 90 days per trip; verify terms\"\n            - \"Cancellation subject to purchased cover and insured reasons\""
+      },
+      {
+        "expected": "      note: \"Residents of the US and Australia: none of the policies the comparison currently shows lists pre-existing cover, and no annual policy is offered. Declare your conditions when asked and read the exclusions in the IPID.\"",
+        "value": "      note: \"No verified US or Australian pre-existing cover example is established by these records. Check specialist providers and the applicable policy wording.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples based on December 2026 quote and catalogue data; availability and cover depend on the traveller and policy. Read the IPID, full terms, excesses and exclusions. Voyelis is a marketing and comparison site; HelloSafe distributes insurance and insurers provide cover.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "yes: you can often buy travel insurance with a pre-existing medical condition, but it depends on the policy: the condition may be excluded by default, covered only if it is stable, or covered after you declare it and accept a surcharge or an exclusion. The single most important rule: declare everything the policy asks about, and check the \"pre-existing conditions\" line before you buy.",
+      "value": "Cover for a pre-existing medical condition depends on the definition, exclusions, stability requirements and any medical declaration. Check the full terms even if no questionnaire is required; ask for written confirmation for your condition."
+    }
   },
   {
     "from": "/fr/guides/assurance-annulation-toutes-causes-sans-motif",
@@ -142,7 +285,116 @@
         "value": "Comparez les offres d’assurance voyage après 65 ou 70 ans. Vérifiez l’âge maximal, les antécédents médicaux, l’annulation et le rapatriement."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "| Limite d’âge | Âge maximum au départ, souvent plus strict en annuel ou long séjour |",
+        "value": "| Limite d’âge | Âge maximal et date de référence définis dans le contrat ; vérifier aussi les règles de renouvellement |"
+      },
+      {
+        "expected": "| Frais médicaux | Plafonds élevés requis ; les hospitalisations durent souvent plus longtemps |",
+        "value": "| Frais médicaux | Comparer les coûts locaux, plafonds, franchises et exclusions |"
+      },
+      {
+        "expected": "| Rapatriement | Aux frais réels, avec accompagnement médical si nécessaire |",
+        "value": "| Rapatriement | Vérifier les frais pris en charge, les conditions de décision de l’assistance et l’accompagnement médical |"
+      },
+      {
+        "expected": "| Annulation | Maladie du conjoint, des enfants ou petits-enfants parmi les motifs |",
+        "value": "| Annulation | Vérifier l’option souscrite, les proches visés, les motifs et les exclusions |"
+      },
+      {
+        "expected": "Voici les disponibilités observées dans notre comparateur en décembre 2026, selon votre pays de résidence :",
+        "value": "Voici des pistes tirées du catalogue de décembre 2026. Elles ne constituent pas une confirmation de disponibilité pour chaque résidence ou état de santé :"
+      },
+      {
+        "expected": "| 70–74 ans | La plupart des contrats, dont IMA Secure Gold (jusqu’à 74 ans) | World Travel, Go Explore, Go Explore + |",
+        "value": "| 70–74 ans | Vérifier notamment IMA Secure Gold (limite catalogue 74 ans) | Vérifier World Travel, Go Explore et Go Explore + selon profil |"
+      },
+      {
+        "expected": "| 85 ans et plus | Go Protect (jusqu’à 99 ans), AIG SafeTrip Tourism (jusqu’à 98 ans) | Aucun contrat actuellement |",
+        "value": "| 85 ans et plus | Go Protect et SafeTrip Tourism (limites catalogue 99 et 98 ans) | Aucun exemple vérifié dans ces données ; consulter les spécialistes |"
+      },
+      {
+        "expected": "Une pathologie existante est la cause principale de refus de prise en charge.",
+        "value": "Une pathologie préexistante peut faire l’objet d’une exclusion, même sans questionnaire médical."
+      },
+      {
+        "expected": "Veillez à transporter vos médicaments dans leur emballage d’origine, accompagnés d’une ordonnance, particulièrement pour les traitements injectables ou les stupéfiants.",
+        "value": "Préparez vos médicaments avec votre médecin ou pharmacien et vérifiez les règles du pays de destination, notamment pour l’ordonnance et les substances contrôlées."
+      },
+      {
+        "expected": "sont garantis aux frais réels et que le service d’assistance est en mesure de communiquer dans votre langue",
+        "value": "prévoient les circonstances, frais et modalités d’intervention adaptés à votre situation ; vérifiez aussi la langue du service d’assistance"
+      },
+      {
+        "expected": "les offres présentées sont celles disponibles pour votre âge précis",
+        "value": "les offres présentées correspondent à la simulation ; confirmez les conditions d’éligibilité et les exclusions"
+      },
+      {
+        "expected": "Voyelis ne vend pas d’assurance : les contrats sont vendus par HelloSafe.",
+        "value": "Voyelis est un outil de comparaison et de marketing ; HelloSafe intervient comme intermédiaire et l’assureur fournit la couverture."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Cela dépend de l’assureur et du contrat. Certains contrats voyage unique acceptent des voyageurs très âgés, tandis que les contrats annuels et longs séjours ont souvent des limites plus strictes. Le comparateur n’affiche que les offres disponibles pour les âges saisis.\"",
+        "value": "    a: \"Les critères d’âge et de renouvellement diffèrent selon la durée et le contrat. Saisissez l’âge exact et confirmez les critères d’éligibilité auprès de l’assureur.\""
+      },
+      {
+        "expected": "    a: \"Pas forcément. Beaucoup de contrats standard vous acceptent encore, mais le prix augmente avec l’âge et certains limitent la durée ou posent plus de questions médicales. Nous traitons 65 et 70 ans sur une seule page car les vérifications sont les mêmes.\"",
+        "value": "    a: \"Pas forcément. Les conditions d’âge, la durée, le tarif et les exclusions médicales diffèrent selon les contrats ; comparez votre profil précis.\""
+      },
+      {
+        "expected": "    a: \"Oui, lorsque l’assureur le demande. Une maladie non déclarée peut entraîner un refus de prise en charge, même pour une urgence sans rapport. Répondez sincèrement et gardez une copie.\"",
+        "value": "    a: \"Répondez sincèrement aux questions posées et vérifiez les exclusions même sans questionnaire. Les conséquences d’une omission dépendent du droit applicable et des circonstances.\""
+      },
+      {
+        "expected": "    a: \"Cela dépend de l’assureur et du contrat : certains contrats voyage unique acceptent des voyageurs très âgés, tandis que les contrats annuels et longs séjours ont souvent des limites plus strictes. Indiquez l’âge exact de chaque voyageur : le comparateur n’affiche que les offres disponibles pour cet âge.\"",
+        "value": "    a: \"Des offres peuvent être disponibles après 75 ans, selon le profil. Comparez les conditions exactes, notamment l’âge maximal et les exclusions.\""
+      },
+      {
+        "expected": "    a: \"Oui, mais moins de contrats vous acceptent. Dans notre comparateur, les résidents de l’UE, de l’EEE ou de Suisse peuvent encore choisir Go Protect (jusqu’à 99 ans) ou AIG SafeTrip Tourism (jusqu’à 98 ans). Indiquez l’âge exact de chaque voyageur.\"",
+        "value": "    a: \"Les simulations françaises du 19 décembre 2026 à 85 et 90 ans, pour l’Espagne, affichaient Go Protect et SafeTrip Tourism. Cela ne garantit ni l’éligibilité ni les garanties pour un autre profil.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Les offres disponibles dépendent du pays de résidence et de l’âge de chaque voyageur. Voici les contrats que le comparateur affiche actuellement pour les seniors.\"",
+        "value": "  intro: \"Exemples du catalogue et de devis de décembre 2026, sous réserve d’éligibilité et des conditions médicales et contractuelles.\""
+      },
+      {
+        "expected": "            - Accepte les voyageurs jusqu’à 99 ans\n            - Maladies préexistantes indiquées comme couvertes (sous conditions)\n            - Annulation pour tout motif justifié, jusqu’à 12 000 €\n            - Frais médicaux jusqu’à 300 000 €, rapatriement aux frais réels",
+        "value": "            - \"Limite catalogue : 99 ans, selon profil\"\n            - \"Affections non stabilisées ou récemment hospitalisées exclues\"\n            - \"Annulation selon option, motifs et conditions\"\n            - \"Devis Espagne : 300 000 € frais médicaux, franchise 30 € ; rapatriement selon contrat\""
+      },
+      {
+        "expected": "            - Accepte les voyageurs jusqu’à 98 ans\n            - Maladies préexistantes indiquées comme couvertes (sous conditions)\n            - Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels\n            - Annulation jusqu’à 12 000 € et interruption de séjour",
+        "value": "            - \"Limite catalogue : 98 ans, selon profil\"\n            - \"Affections non consolidées exclues ; couverture individuelle à confirmer\"\n            - \"Devis Espagne : 500 000 € frais médicaux ; rapatriement selon contrat\"\n            - \"Annulation et interruption selon garanties souscrites\""
+      },
+      {
+        "expected": "      note: \"Moins de 75 ans ? Le comparateur affiche aussi Secure Gold d’IMA Assurances (frais médicaux jusqu’à 600 000 €, maladies préexistantes indiquées comme couvertes), accepté jusqu’à 74 ans.\"",
+        "value": "      note: \"Secure Gold (IMA Assurances) : limite catalogue 74 ans, garanties et exclusions médicales à confirmer selon le profil.\""
+      },
+      {
+        "expected": "            - Accepte les voyageurs jusqu’à 84 ans\n            - Garantie annulation incluse\n            - Rapatriement aux frais réels, assistance 24 h/24",
+        "value": "            - \"Limite catalogue : 84 ans, selon profil\"\n            - \"Vérifier l’annulation, ses motifs et ses conditions\"\n            - \"Rapatriement et assistance selon les modalités du contrat\""
+      },
+      {
+        "expected": "            - Accepte les voyageurs jusqu’à 79 ans\n            - Le plafond de frais médicaux le plus élevé de ces contrats\n            - Pas d’annulation ; maladies préexistantes non indiquées comme couvertes",
+        "value": "            - \"Limite catalogue : 79 ans, selon profil\"\n            - \"Comparer le plafond médical pour la destination\"\n            - \"Vérifier l’absence éventuelle d’annulation et les exclusions médicales\""
+      },
+      {
+        "expected": "      note: \"Pour une résidence hors UE/EEE et Suisse, le comparateur n’affiche actuellement aucun contrat voyage unique couvrant les maladies préexistantes ; pour une résidence au Royaume-Uni, le contrat annuel Safe World les couvre (jusqu’à 79 ans). Si aucune offre n’apparaît avec l’annulation, essayez sans : World Travel l’inclut déjà.\"",
+        "value": "      note: \"Vérifiez les exclusions de Safe World et des contrats voyage unique selon votre résidence. Si aucun résultat ne correspond, consultez un spécialiste ; ne présumez pas que l’annulation est incluse après l’avoir retirée des critères.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Une assurance voyage reste possible après 65 ans, 70 ans et plus, mais les limites d’âge, le questionnaire médical et le prix varient selon l’assureur et le contrat ; les contrats annuels et les longs séjours ont souvent des limites plus strictes. Choisissez des plafonds de frais médicaux élevés et un rapatriement aux frais réels, déclarez vos problèmes de santé comme demandé et comparez uniquement les offres disponibles pour l’âge exact de chaque voyageur, comme le fait le comparateur ci-dessous.",
+      "value": "Des offres peuvent exister après 65, 70 ou 80 ans. Comparez l’âge maximal, la durée, les frais médicaux, les exclusions et les conditions du rapatriement pour votre profil. Répondez précisément aux questions médicales éventuelles et demandez confirmation des garanties."
+    }
   },
   {
     "from": "/fr/guides/annuler-voyage-par-peur",
@@ -234,6 +486,78 @@
       {
         "expected": "The results will be filtered to show only those policies available for your specific age and country of residence. Please note that Voyelis does not sell insurance products directly; all policies are provided and sold by HelloSafe.",
         "value": "The results display offers for the information entered, subject to eligibility and terms. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or authorised partners where required; the insurer issues the policy."
+      },
+      {
+        "expected": "Finding appropriate travel insurance once you reach your 80th birthday is entirely possible, though the range of available providers often narrows. Your options are primarily dictated by your country of residence and your exact age at the time of your departure. For residents of the EU, the EEA, or Switzerland, there are specific policies available that cover travellers up to age 98 or 99. Conversely, residents of the UK, the US, Australia, and other non-EU regions may find that options become increasingly limited after age 84.",
+        "value": "Travel insurance may be available after 80, but eligibility varies with residence, age, trip and health. On 19 December 2026 our hypothetical French-resident examples aged 85 and 90, travelling to Spain from 1–14 April 2027 without cancellation, showed Go Protect (€48.93) and SafeTrip Tourism (€90.40). The catalogue gave age limits of 99 and 98 respectively; it does not establish eligibility across countries or cover for any individual condition."
+      },
+      {
+        "expected": "| Age limit | The age on the day of departure, not when you book |",
+        "value": "| Age limit | The policy’s age criteria and date used to assess age, including renewal |"
+      },
+      {
+        "expected": "| Medical questions | More detailed; some conditions must be stable for months |",
+        "value": "| Medical questions | Check questions, stability criteria and exclusions even if no questionnaire is required |"
+      },
+      {
+        "expected": "| Medical limit | Hospital stays last longer with age: choose a high limit |",
+        "value": "| Medical limit | Assess costs at the destination, limits, excesses and exclusions |"
+      },
+      {
+        "expected": "| Repatriation | At actual cost, with a medical escort if needed |",
+        "value": "| Repatriation | Check limits, medical necessity, assistance authorisation and escort provisions |"
+      },
+      {
+        "expected": "Always ensure you are using your age at the time of travel, as this is the figure insurers use to determine eligibility.",
+        "value": "Enter your accurate date of birth or age as requested, and check which date the policy uses to determine eligibility."
+      },
+      {
+        "expected": "It is common for travellers over 80 to have at least one health condition to declare. Transparency is vital; you must answer all medical questions honestly. Failing to disclose a condition can lead to a rejected claim. For those in the EU, EEA, or Switzerland, certain policies explicitly list pre-existing conditions as covered, subject to the terms in the IPID.",
+        "value": "Answer the insurer’s questions accurately and review exclusions even if no questionnaire is required. In the French examples, Go Protect excluded unstable or recently hospitalised pre-existing conditions; SafeTrip Tourism excluded non-consolidated conditions. Ask for written confirmation of cover for your own circumstances."
+      },
+      {
+        "expected": "at actual cost, which should include the provision of a medical escort or stretcher flight if deemed necessary by medical professionals",
+        "value": "with terms addressing medical necessity, prior assistance authorisation and arrangements for an escort or stretcher if required"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Yes, if you live in the EU, the EEA or Switzerland: in our comparison, Mutuaide Go Protect accepts travellers up to 99 and AIG SafeTrip Tourism up to 98. For residents of other countries, the comparison currently shows no policy beyond age 84.\"",
+        "value": "    a: \"The French-resident simulations aged 85 and 90 on 19 December 2026 showed Go Protect and SafeTrip Tourism for Spain. Confirm eligibility and exclusions for your own circumstances.\""
+      },
+      {
+        "expected": "    a: \"Generally yes: the price rises with age because medical claims are more frequent and hospital stays longer. Compare with each traveller's exact age, because prices and the number of offers change at specific ages.\"",
+        "value": "    a: \"Age and the available plans can affect premiums, but prices do not necessarily rise at every birthday. Compare each traveller’s precise details.\""
+      },
+      {
+        "expected": "    a: \"Usually not a medical examination, but you must answer the insurer's medical questions honestly. An undeclared condition can lead to a refused claim.\"",
+        "value": "    a: \"Requirements vary. Answer questions accurately, read medical exclusions even without a questionnaire and seek written confirmation of cover.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Which policies you can buy depends on your country of residence and on your exact age.\"",
+        "value": "  intro: \"December 2026 quote and catalogue examples; residence, age, trip and policy conditions determine eligibility.\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to age 99\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Cancellation for any justified reason, up to €12,000\"\n            - \"Medical expenses up to €300,000, repatriation at actual cost\"",
+        "value": "            - \"Catalogue upper age 99, subject to eligibility\"\n            - \"Unstable or recently hospitalised pre-existing conditions excluded\"\n            - \"Cancellation subject to purchased option and covered reasons\"\n            - \"Spain quote: €300,000 medical cover; repatriation subject to terms\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to age 98\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Medical expenses up to €500,000, repatriation at actual cost\"\n            - \"Cancellation up to €12,000 and trip interruption cover\"",
+        "value": "            - \"Catalogue upper age 98, subject to eligibility\"\n            - \"Non-consolidated pre-existing conditions excluded; check individual cover\"\n            - \"Spain quote: €500,000 medical cover; repatriation subject to terms\"\n            - \"Cancellation and interruption subject to selected cover\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to age 84\"\n            - \"Trip cancellation cover included\"\n            - \"Repatriation at actual cost and 24/7 assistance\"",
+        "value": "            - \"Catalogue upper age 84, subject to eligibility\"\n            - \"Check cancellation cover, reasons and exclusions\"\n            - \"Repatriation and assistance subject to policy conditions\""
+      },
+      {
+        "expected": "      note: \"Residents of the UK, the US, Australia and other non-EU countries aged 85 or over: the comparison currently shows no policy.\"",
+        "value": "      note: \"If no offer matches your residence and age, consider specialist providers; no offer in the comparison is not proof of no cover on the market.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples based on December 2026 quote and catalogue data; availability and cover depend on the traveller and policy. Read the IPID, full terms, excesses and exclusions. Voyelis is a marketing and comparison site; HelloSafe distributes insurance and insurers provide cover.\""
       }
     ]
   },
@@ -527,7 +851,38 @@
         "value": "Assurance voyage et alcool : exclusions et indemnisation"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "votre assureur est en droit de refuser la prise en charge des frais médicaux ou du rapatriement.",
+        "value": "la garantie peut être refusée selon le libellé de l’exclusion, les circonstances et le droit applicable."
+      },
+      {
+        "expected": "| Conduite au-delà du taux légal | Exclu |",
+        "value": "| Conduite au-delà du taux légal | Vérifier les exclusions et la couverture automobile distincte |"
+      },
+      {
+        "expected": "| Maladie sans lien avec l’alcool | Couverte normalement |",
+        "value": "| Maladie sans lien avec l’alcool | Selon les garanties et autres exclusions |"
+      },
+      {
+        "expected": "restent actives. En cas de blessure",
+        "value": "peuvent rester mobilisables selon les conditions du contrat. En cas de blessure"
+      },
+      {
+        "expected": "l’assureur appliquera les clauses d’exclusion prévues. La sobriété reste la meilleure garantie pour assurer la pérennité de votre protection durant votre séjour.",
+        "value": "les clauses d’exclusion peuvent s’appliquer selon le contrat et les circonstances. Pour votre sécurité, évitez de conduire ou de pratiquer des activités à risque après avoir consommé de l’alcool."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. Conduire au-delà du taux légal est exclu par quasiment tous les contrats, et la responsabilité civile automobile ne relève pas de l’assurance voyage.",
+        "value": "    a: \"Vérifiez les exclusions liées à la conduite, l’alcool et les règles locales. La responsabilité civile automobile relève d’une assurance automobile distincte.\""
+      },
+      {
+        "expected": "    a: Les conséquences d’un abus d’alcool sont souvent exclues. Une intoxication alimentaire ou un accident sans lien avec l’alcool est couvert normalement.",
+        "value": "    a: \"Un sinistre sans rapport avec l’alcool peut être couvert s’il répond aux garanties et aux autres conditions du contrat.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/accident-voiture-location-etranger",
@@ -4571,6 +4926,10 @@
       {
         "expected": "      note: \"Résidents hors UE/EEE et Suisse âgés de 85 ans ou plus : le comparateur n’affiche actuellement aucun contrat.\"",
         "value": "      note: \"Si aucun résultat ne s’affiche pour votre résidence et votre âge, cherchez une solution spécialisée ; ce n’est pas une preuve d’absence d’assurance sur le marché.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
       }
     ]
   },
@@ -4749,6 +5108,10 @@
       {
         "expected": "            - Accepts travellers up to age 98\n            - Pre-existing conditions listed as covered (conditions apply)\n            - Medical expenses up to €500,000, repatriation at actual cost\n            - Cancellation up to €12,000 and trip interruption cover",
         "value": "            - \"Catalogue age limit 98, subject to eligibility\"\n            - \"Non-consolidated pre-existing conditions excluded; individual cover not confirmed\"\n            - \"Spain example: €500,000 medical cover; repatriation according to policy\"\n            - \"Cancellation and trip interruption subject to selected cover and terms\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples based on December 2026 quote and catalogue data; availability and cover depend on the traveller and policy. Read the IPID, full terms, excesses and exclusions. Voyelis is a marketing and comparison site; HelloSafe distributes insurance and insurers provide cover.\""
       }
     ],
     "answerReplacement": {
@@ -5185,6 +5548,10 @@
       {
         "expected": "  intro: \"Les contrats annuels ne sont pas proposés dans tous les pays, et ils cessent d’accepter les voyageurs plus tôt que les contrats au voyage.\"",
         "value": "  intro: \"Exemples issus de devis du 19 décembre 2026 et du catalogue. Éligibilité, garanties et options varient selon le profil et le séjour.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
       }
     ]
   },
@@ -5263,6 +5630,10 @@
       {
         "expected": "  intro: \"Annual policies are not offered in every country, and they stop accepting new travellers earlier than single-trip policies.\"",
         "value": "  intro: \"Examples from 19 December 2026 quotes and the catalogue. Exact eligibility, terms and options depend on each traveller and trip.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples based on December 2026 quote and catalogue data; availability and cover depend on the traveller and policy. Read the IPID, full terms, excesses and exclusions. Voyelis is a marketing and comparison site; HelloSafe distributes insurance and insurers provide cover.\""
       }
     ]
   },
@@ -5332,6 +5703,10 @@
       {
         "expected": "  intro: \"Les contrats annuels multivoyages ne sont pas proposés dans tous les pays. Voici ceux que le comparateur affiche actuellement.\"",
         "value": "  intro: \"Exemples issus de devis du 19 décembre 2026 et du catalogue. Éligibilité, garanties et options varient selon le profil et le séjour.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
       }
     ]
   },
@@ -5409,6 +5784,10 @@
       {
         "expected": "  intro: \"Annual multi-trip policies are not offered in every country. These are the ones the comparison currently shows.\"",
         "value": "  intro: \"Examples from 19 December 2026 quotes and the catalogue. Exact eligibility, terms and options depend on each traveller and trip.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026. Age limits and cover can change: the offers shown in the comparison and each policy's IPID prevail. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Examples based on December 2026 quote and catalogue data; availability and cover depend on the traveller and policy. Read the IPID, full terms, excesses and exclusions. Voyelis is a marketing and comparison site; HelloSafe distributes insurance and insurers provide cover.\""
       }
     ]
   },
@@ -5499,6 +5878,10 @@
       {
         "expected": "      note: \"En voyage unique, le comparateur n’affiche actuellement aucun contrat couvrant les maladies préexistantes pour une résidence au Royaume-Uni, aux États-Unis ou en Australie ; aucun contrat annuel n’est proposé aux résidents des États-Unis et d’Australie.\"",
         "value": "      note: \"Une simulation britannique à 65 ans avait affiché Safe Start avec une indication de couverture des antécédents sous conditions. Ne généralisez pas à d’autres pays, âges ou états de santé.\""
+      },
+      {
+        "expected": "  disclaimer: \"Synthèse établie à partir des données du comparateur en décembre 2026. Limites d’âge et garanties peuvent évoluer : les offres affichées dans le comparateur et l’IPID de chaque contrat font foi. Voyelis ne vend pas d’assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
       }
     ],
     "answerReplacement": {
@@ -6468,6 +6851,22 @@
       {
         "expected": "Early booking is an excellent way to reduce travel costs, but it only makes financial sense if you protect that investment from the moment you pay your deposit.",
         "value": "Early booking can save money but may involve cancellation fees. Review refundable alternatives, cancellation cover and the benefit start date before committing."
+      },
+      {
+        "expected": "it will not be covered. An earlier purchase",
+        "value": "the known-event exclusion may apply. An earlier purchase"
+      },
+      {
+        "expected": "When purchasing your policy, you must declare the total non-refundable cost of the trip for every person in your group, rather than just the amount you have paid to date.",
+        "value": "Check how the insurer defines the insured cost, including future balances, for everyone travelling. Do not assume a deposit-only declaration covers the remaining balance."
+      },
+      {
+        "expected": "Personal reasons, such as a sudden illness, do not fall under this protection, [Trip cancellation insurance]",
+        "value": "Personal illness is not automatically a fee-free cancellation reason under these extraordinary-circumstances provisions. [Trip cancellation insurance]"
+      },
+      {
+        "expected": "which refunds non-refundable costs for specific events listed in the policy",
+        "value": "which may reimburse eligible unrecovered costs for specific events listed in the policy"
       }
     ],
     "faqReplacements": [
@@ -6478,6 +6877,10 @@
       {
         "expected": "    a: No. EU package rules let you cancel without a fee only when unavoidable and extraordinary circumstances at the destination significantly affect the trip. If you cancel for a personal reason, such as illness, the organiser can charge a cancellation fee — which is what cancellation insurance can refund.",
         "value": "    a: EU package rights allow fee-free termination in qualifying extraordinary circumstances at or near the destination, among other rights. Personal illness may involve cancellation fees; insurance may reimburse them if the contract covers the reason."
+      },
+      {
+        "expected": "    a: The full non-refundable cost of the trip for everyone travelling, including the balance you will pay later. Insuring only the deposit leaves the balance unprotected once it is paid.",
+        "value": "    a: \"Check the policy’s required insured costs and limit, including future balances and later bookings. Update cover if required; only eligible unrecovered costs for a covered reason may be reimbursed.\""
       }
     ],
     "pickReplacements": []
@@ -9017,6 +9420,30 @@
       {
         "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
         "value": "            - \"Affections préexistantes à vérifier ; les affections non consolidées peuvent être exclues\""
+      },
+      {
+        "expected": "  disclaimer: \"Résumé établi à partir des données du comparateur en décembre 2026, pour les résidents de l'UE/EEE et de Suisse. Limites d'âge et garanties peuvent changer : les offres du comparateur et le document d'information (IPID) de chaque contrat font foi. Les franchises (la part d'un sinistre qui reste à votre charge) varient selon le contrat et la garantie : vérifiez-les dans chaque offre avant de souscrire. Voyelis ne vend pas d'assurance ; les contrats sont vendus par HelloSafe.\"",
+        "value": "  disclaimer: \"Exemples de devis et de catalogue de décembre 2026, sous réserve d’éligibilité et des conditions. Vérifiez l’IPID, les conditions, les franchises et les exclusions. Voyelis est un site de comparaison et de marketing ; HelloSafe distribue les contrats et les assureurs fournissent les garanties.\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu'à 98 ans\"",
+        "value": "            - \"Limite catalogue : 98 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Pour les voyageurs jusqu'à 99 ans\"",
+        "value": "            - \"Limite catalogue : 99 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Pour les voyageurs jusqu'à 65 ans\"",
+        "value": "            - \"Limite catalogue : 65 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Annulation jusqu'à 12 000 € et interruption de séjour\"",
+        "value": "            - \"Annulation et interruption selon garanties souscrites, motifs et exclusions\""
+      },
+      {
+        "expected": "            - \"Annulation jusqu'au prix du voyage, max. 9 000 €\"",
+        "value": "            - \"Plafond catalogue annulation 9 000 €, selon option et conditions\""
       }
     ]
   },
