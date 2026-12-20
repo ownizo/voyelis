@@ -5705,5 +5705,814 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/vol-rate-correspondance-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Vol ou correspondance manqués : recours et garanties à vérifier",
+        "expected": "Vol manqué ou correspondance ratée : que couvre l'assurance ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Vol Raté ou Correspondance Manquée : Assurance Voyage",
+        "expected": "Vol raté ou correspondance manquée : êtes-vous couvert ?"
+      },
+      {
+        "field": "description",
+        "value": "Comparez les recours selon la réservation, la cause du départ manqué, les justificatifs et les plafonds de réacheminement ou d’hébergement.",
+        "expected": "Rater un vol par négligence n'est pas couvert. Découvrez quand votre assurance voyage intervient en cas de correspondance manquée due à des imprévus garantis."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Dans ce cas, seule une assurance voyage incluant une garantie « correspondance manquée » peut couvrir les frais de rachat d'un nouveau billet.",
+        "value": "Une assurance incluant la garantie correspondance manquée peut financer des frais justifiés, sous conditions. Vérifiez aussi les engagements de l’agence ou de l’organisateur si les vols ont été vendus ensemble."
+      },
+      {
+        "expected": "| Cause garantie | Défaillance des transports publics, accident, panne, intempéries |",
+        "value": "| Cause garantie | Exemples selon contrat : panne de transport public, accident ou intempéries |"
+      },
+      {
+        "expected": "La garantie « correspondance manquée » est particulièrement recommandée si vous voyagez avec des billets séparés ou si votre itinéraire comporte 3 étapes ou plus, augmentant ainsi statistiquement les risques d'aléa.",
+        "value": "Si vous voyagez avec des billets séparés ou de multiples étapes, vérifiez que la garantie couvre le type de transfert et la cause du retard. Un nombre d’étapes ne suffit pas à définir le risque ou le droit à remboursement."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Sur une réservation unique, la compagnie doit vous réacheminer et peut vous devoir une indemnisation selon les règles européennes. Avec des billets séparés, la seconde compagnie ne vous doit rien : une garantie correspondance manquée devient importante.\"",
+        "value": "    a: \"Sur une réservation unique, le transporteur peut avoir des obligations de prise en charge et de réacheminement selon les droits applicables. Avec des billets séparés, le second transporteur n’est généralement pas responsable du premier retard. Vérifiez les conditions de vente et la garantie.\""
+      },
+      {
+        "expected": "    a: En général les frais supplémentaires raisonnables de transport et d’hébergement pour rejoindre votre destination, dans la limite d’un plafond.",
+        "value": "    a: Si la garantie est souscrite et que les circonstances sont couvertes, elle peut rembourser des frais supplémentaires raisonnables, dans les limites et selon les justificatifs exigés."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/vol-retarde-annule-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Vol retardé ou annulé : droits des passagers et recours à l’assurance",
+        "expected": "Vol retardé ou annulé : recours et assurance voyage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Vol Retardé ou Annulé : Droits et Assurance Voyage",
+        "expected": "Vol retardé ou annulé : vos droits et l'assurance voyage"
+      },
+      {
+        "field": "description",
+        "value": "Vérifiez les droits actuels des passagers, la réforme applicable en octobre 2027 et les garanties d’assurance pour les pertes non remboursées.",
+        "expected": "Face à un vol retardé ou annulé, comprenez vos droits selon le règlement 261/2004 et le rôle complémentaire de votre assurance voyage pour vos frais non remboursables."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "tandis que l'assurance voyage intervient en complément pour couvrir les pertes financières annexes.",
+        "value": "tandis que l’assurance voyage peut intervenir en complément si les frais et la cause sont garantis."
+      },
+      {
+        "expected": "Pour les vols au départ de l'UE ou vers l'UE avec une compagnie européenne, vous pouvez prétendre à :",
+        "value": "Pour les vols entrant dans le champ du règlement, notamment les départs de l’UE et certaines arrivées vers l’UE opérées par un transporteur européen, les droits peuvent inclure :"
+      },
+      {
+        "expected": "Une prise en charge immédiate : repas, boissons et hébergement en cas de retard important.",
+        "value": "Une prise en charge : repas, boissons et hébergement si nécessaire, selon les seuils et conditions applicables."
+      },
+      {
+        "expected": "Une indemnisation forfaitaire si votre vol arrive avec au moins 3 heures de retard ou est annulé, sauf en cas de circonstances extraordinaires (météo, par exemple).",
+        "value": "Une indemnisation forfaitaire si l’arrivée est retardée d’au moins 3 heures ou en cas d’annulation sans préavis suffisant, sous réserve des exceptions et circonstances extraordinaires. La compagnie doit justifier l’exception invoquée."
+      },
+      {
+        "expected": "Le règlement (UE) 2026/2202 entrera en vigueur le 23 octobre 2027.",
+        "value": "Le règlement (UE) 2026/2202 est entré en vigueur en octobre 2026 et s’appliquera à partir du 23 octobre 2027."
+      },
+      {
+        "expected": "un remboursement sous 7 jours, une capacité d'auto-réacheminement remboursable jusqu'à 400 % du prix du billet si la compagnie est défaillante après 3 heures, un délai de 9 mois pour réclamer et une limitation de l'hébergement à 3 nuits en cas de circonstances exceptionnelles.",
+        "value": "un remboursement dans les 7 jours après le choix du passager, le droit de rechercher un réacheminement dans certaines situations faute d’offre comparable sous 3 heures (frais nécessaires et raisonnables plafonnés à 400 % du prix des billets et frais d’intermédiation applicables), un délai de 9 mois pour réclamer l’indemnisation et une limite possible de 3 nuits d’hôtel si les conditions extraordinaires et les mesures raisonnables sont établies."
+      },
+      {
+        "expected": "des grèves externes (contrôle aérien, aéroport), considérées comme extraordinaires.",
+        "value": "des grèves externes qui peuvent constituer des circonstances extraordinaires, notamment celles du contrôle aérien. L’exonération d’indemnisation dépend des faits et des mesures raisonnables prises."
+      },
+      {
+        "expected": "L'assurance intervient là où la compagnie s'arrête, notamment pour les frais induits ou les forfaits de retard.",
+        "value": "L’assurance peut compléter les droits de la compagnie pour des frais induits ou forfaits de retard effectivement prévus au contrat."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: En général oui. L’assureur déduit ce que la compagnie doit au titre des droits des passagers ; certains demandent la preuve de votre réclamation.",
+        "value": "    a: Réclamez les sommes dues à la compagnie et respectez aussi les délais de notification de votre assureur. Les frais déjà remboursés ne sont généralement pas indemnisés deux fois ; les forfaits peuvent obéir à des règles différentes."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/new-eu-flight-delay-rules-2027",
+    "edits": [
+      {
+        "field": "title",
+        "value": "EU air passenger rights from 23 October 2027: compensation, refunds and insurance",
+        "expected": "New EU Flight Delay Rules from October 2027: What Changes"
+      },
+      {
+        "field": "seoTitle",
+        "value": "EU Flight Rights From 23 October 2027: What Changes",
+        "expected": "EU Air Passenger Rights Update: Effective 23 October 2027"
+      },
+      {
+        "field": "description",
+        "value": "Review Regulation 2026/2202: application date, compensation, refund and rerouting rules, claim deadlines and possible travel insurance gaps.",
+        "expected": "Regulation (EU) 2026/2202 updates air passenger rights from 23 October 2027. Understand new refund timelines, self-rerouting rights, and how travel insurance fills the remaining gaps."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "The compensation tiers remain tied to flight distance:",
+        "value": "Subject to the Regulation’s eligibility and reduction rules, compensation is based on the journey distance:"
+      },
+      {
+        "expected": "- €600 for longer journeys.",
+        "value": "- €600 for longer journeys; for qualifying long-haul rerouting or delays of up to four hours, the amount may be reduced by half."
+      },
+      {
+        "expected": "Airlines are still required to provide care, including meals, refreshments, and hotel accommodation, during long waits. These rules apply to all flights departing from the EU and flights arriving in the EU operated by an EU-based carrier.",
+        "value": "Care can include meals, refreshments and hotel accommodation according to the circumstances. The rules have defined territorial and carrier scope, including EU departures and qualifying arrivals on EU carriers."
+      },
+      {
+        "expected": "| Refund Timeline | Within 7 calendar days via bank transfer |",
+        "value": "| Refund Timeline | Within 7 calendar days of the passenger’s choice; intermediary fees where applicable; bank transfer unless agreed otherwise |"
+      },
+      {
+        "expected": "| Self-Rerouting | If no comparable flight is offered within 3 hours, you may book your own; costs reimbursed up to 400% of the ticket price |",
+        "value": "| Self-Rerouting | In qualifying cases with no comparable option within 3 hours; necessary, reasonable costs capped at 400% of full ticket price and applicable intermediary fees; reimbursement within 14 calendar days of request |"
+      },
+      {
+        "expected": "| Notification | Airlines must provide claim instructions within 96 hours of the disruption |",
+        "value": "| Notification | Where compensation may be due, claim instructions within 96 hours of journey end |"
+      },
+      {
+        "expected": "| Hotel Cap | May be limited to 3 nights during extraordinary circumstances |",
+        "value": "| Hotel Cap | May be limited to 3 nights if extraordinary circumstances could not have been avoided despite reasonable measures |"
+      },
+      {
+        "expected": "| Vouchers | Only if you explicitly accept; valid up to 12 months; unused value refunded automatically |",
+        "value": "| Vouchers | Explicit acceptance; up to 12 months, extendable once by mutual agreement; unused balance refunded according to the Regulation |"
+      },
+      {
+        "expected": "Travel insurance acts as a vital safety net for scenarios where the airline is not liable or where costs exceed the new caps.",
+        "value": "Travel insurance may cover some costs beyond the carrier’s liability if the specific benefit, trigger and expense qualify."
+      },
+      {
+        "expected": "Note that some policies may include a 12 or 22 day window for specific claims depending on the provider.",
+        "value": "Check the notification and claim deadlines of your specific insurer; the statutory airline deadline is not the insurance deadline."
+      },
+      {
+        "expected": "please note that all insurance policies are provided by HelloSafe, not Voyelis.",
+        "value": "insurance is distributed by HelloSafe or authorised partners where required and issued by the insurer; Voyelis is a comparison tool."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"No. Compensation stays at €250, €400 or €600 depending on distance, and the right to compensation for arriving more than three hours late is written into the Regulation.\"",
+        "value": "    a: \"The €250, €400 and €600 tiers remain, with eligibility and potential reductions. The right for a qualifying arrival delay over three hours is incorporated into the amended Regulation.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/nouvelles-regles-ue-retard-vol-2027",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Droits des passagers aériens au 23 octobre 2027 : indemnisation et recours",
+        "expected": "Droits des passagers aériens : les évolutions du règlement européen prévues pour octobre 2027 et le rôle de l'assurance"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Droits Aériens au 23 Octobre 2027 : Ce Qui Change",
+        "expected": "Droits aériens : les changements au 23 octobre 2027"
+      },
+      {
+        "field": "description",
+        "value": "Règlement 2026/2202 : date d’application, remboursements, réacheminement, délai de réclamation et garanties d’assurance complémentaires.",
+        "expected": "Dès le 23/10/2027, le règlement 2026/2202 ajuste le 261/2004 : remboursements sous 7 jours, réacheminement autonome et délais de 9 mois. Découvrez comment l'assurance voyage complète ces droits."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ces nouvelles dispositions entreront en vigueur le 23 octobre 2027.",
+        "value": "Le règlement est entré en vigueur en octobre 2026 ; les nouvelles dispositions s’appliqueront le 23 octobre 2027."
+      },
+      {
+        "expected": "les fondements de la protection des passagers sont préservés pour garantir une équité minimale :",
+        "value": "les règles d’indemnisation et de prise en charge restent soumises à des critères et exceptions :"
+      },
+      {
+        "expected": "et 600 € pour les distances supérieures.",
+        "value": "et 600 € pour les autres trajets. Le montant des longs trajets peut être réduit de moitié dans certaines situations de retard ou de réacheminement jusqu’à quatre heures."
+      },
+      {
+        "expected": "| Remboursement | Sous 7 jours calendaires après votre choix, par virement |",
+        "value": "| Remboursement | Sous 7 jours calendaires après votre choix, frais d’intermédiation applicables inclus, par virement sauf accord contraire |"
+      },
+      {
+        "expected": "| Réacheminement | Sans solution sous 3 heures, vous pouvez réserver vous-même ; remboursement jusqu'à 400 % du prix du billet |",
+        "value": "| Réacheminement | Dans les cas prévus, faute d’offre comparable sous 3 heures ; frais nécessaires et raisonnables, plafonnés à 400 % des billets et frais d’intermédiation applicables ; remboursement sous 14 jours calendaires après demande |"
+      },
+      {
+        "expected": "| Information | Notification de la marche à suivre sous 96 heures après le voyage |",
+        "value": "| Information | Si une indemnisation est susceptible d’être due, instructions sous 96 heures après la fin du voyage |"
+      },
+      {
+        "expected": "| Hôtel | Limitation possible à 3 nuits en cas de circonstances extraordinaires |",
+        "value": "| Hôtel | Limitation possible à 3 nuits si les circonstances extraordinaires étaient inévitables malgré des mesures raisonnables |"
+      },
+      {
+        "expected": "| Bons d'achat | Uniquement sur accord explicite ; validité 12 mois ; solde remboursable |",
+        "value": "| Bons d'achat | Accord explicite ; jusqu’à 12 mois, prolongeable une fois d’un commun accord ; remboursement du solde selon le règlement |"
+      },
+      {
+        "expected": "l'assurance voyage reste indispensable pour couvrir les zones grises ou les frais annexes non pris en charge par la compagnie aérienne.",
+        "value": "l’assurance voyage peut intervenir pour certains frais annexes non pris en charge, selon les garanties et conditions."
+      },
+      {
+        "expected": "Prestations prépayées perdus",
+        "value": "Prestations prépayées perdues"
+      },
+      {
+        "expected": "L'assurance voyage intervient en complément pour les frais non couverts, comme les longues attentes excédant les limites légales ou les prestations touristiques perdues.",
+        "value": "L’assurance peut intervenir pour certains frais non couverts si la cause, la dépense et le délai sont garantis."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Non. L'indemnisation reste de 250, 400 ou 600 € selon la distance, et le droit à indemnisation au-delà de trois heures de retard à l'arrivée est inscrit dans le règlement.\"",
+        "value": "    a: \"Les montants de 250, 400 et 600 € restent prévus selon la distance, sous réserve des conditions et réductions éventuelles. Le droit pour un retard admissible de plus de trois heures est intégré au règlement.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/ees-etias-vol-rate-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "EES, ETIAS et vol manqué : contrôler ses droits et son assurance",
+        "expected": "Vol raté aux frontières : EES, ETIAS et garanties en 2027"
+      },
+      {
+        "field": "seoTitle",
+        "value": "EES, ETIAS et Vol Raté : Droits et Assurance Voyage",
+        "expected": "EES, ETIAS 2027 et vol raté : êtes-vous couvert ?"
+      },
+      {
+        "field": "description",
+        "value": "L’EES est opérationnel depuis avril 2026 ; ETIAS est prévu en 2027. Vérifiez les règles officielles, les risques de retard et les garanties de départ manqué.",
+        "expected": "Le système EES cause des files depuis 2026, et ETIAS est prévu au 2e trimestre 2027. Découvrez si votre assurance voyage couvre un vol raté à cause des contrôles aux frontières."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "les voyageurs non européens font face à des files d'attente prolongées aux frontières extérieures de 29 pays.",
+        "value": "certains voyageurs soumis à l’EES ont signalé des attentes aux frontières extérieures des 29 pays concernés."
+      },
+      {
+        "expected": "la plupart des contrats d'assurance voyage ne couvrent pas cet incident.",
+        "value": "il n’existe pas de garantie générale de prise en charge de cet incident."
+      },
+      {
+        "expected": "L'EES enregistre les données biométriques (empreintes digitales et image faciale) des ressortissants non européens lors de chaque passage de frontière.",
+        "value": "L’EES enregistre les franchissements de la frontière extérieure des voyageurs non européens en court séjour concernés, ainsi que les données requises, dont les données biométriques. Les citoyens de l’UE et certains titulaires de titres de séjour ou de visas de long séjour ne sont pas soumis à cette procédure : consultez les [règles officielles EES](https://travel-europe.europa.eu/ees/faq)."
+      },
+      {
+        "expected": "Ce processus, opérationnel depuis le 10 avril 2026, allonge considérablement le temps de traitement au départ et à l'arrivée.",
+        "value": "Le système est pleinement opérationnel depuis le 10 avril 2026 ; les durées d’attente varient selon le lieu, le moment et le profil."
+      },
+      {
+        "expected": "Les frais s'élèveront à 20 € pour une validité de 3 ans.",
+        "value": "Les frais annoncés sont de 20 € ; la validité sera de 3 ans maximum ou jusqu’à l’expiration du passeport si elle survient avant."
+      },
+      {
+        "expected": "Les voyageurs de moins de 18 ans et de plus de 70 ans sont exonérés de frais.",
+        "value": "Les moins de 18 ans, les plus de 70 ans et certains membres de famille répondant aux critères sont exonérés de frais. Voir les [FAQ officielles ETIAS](https://travel-europe.europa.eu/etias/faq)."
+      },
+      {
+        "expected": "| Correspondance ratée (même billet) | Réacheminement obligatoire par la compagnie | Inutile pour la partie aérienne |",
+        "value": "| Correspondance ratée (même billet) | Réacheminement selon les droits applicables et le motif | Vérifier les autres frais admissibles |"
+      },
+      {
+        "expected": "| Correspondance ratée (billets séparés) | Aucune obligation | Garantie [vol ou correspondance manqués](key:missed-flight) si souscrite |",
+        "value": "| Correspondance ratée (billets séparés) | Le second transporteur n’est généralement pas responsable du premier retard | Garantie [vol ou correspondance manqués](key:missed-flight) si incluse et motif garanti |"
+      },
+      {
+        "expected": "Souscrivez votre assurance voyage dès la réservation de votre séjour pour éviter que les nouveaux délais ne soient considérés comme des « événements connus ».",
+        "value": "Souscrivez suffisamment tôt pour respecter les délais d’achat. Cela ne transforme pas les files d’attente en motif garanti si elles sont exclues par le contrat."
+      },
+      {
+        "expected": "Voyelis compare les offres, mais les contrats sont émis par HelloSafe, qui agit en tant qu'intermédiaire.",
+        "value": "Voyelis compare les offres ; HelloSafe distribue les contrats, émis par les assureurs."
+      },
+      {
+        "expected": "Prévoyez toujours 1 marge de sécurité, 4 heures pour les vols internationaux, et 8 ou 10 minutes supplémentaires pour vos transferts, tout en gardant à l'esprit que les conditions générales de votre police prévalent sur toute autre considération.",
+        "value": "Suivez les recommandations actualisées de votre aéroport et transporteur concernant l’arrivée, les contrôles et les correspondances. Les marges varient ; aucun délai fixe ne garantit l’embarquement ou l’indemnisation."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"20 € selon le site officiel de l'UE. Les demandeurs de moins de 18 ans ou de plus de 70 ans sont exonérés. Une autorisation accordée sera valable trois ans.\"",
+        "value": "    a: \"20 € selon le site officiel de l’UE, avec exonérations notamment avant 18 ans, après 70 ans et pour certaines familles éligibles. Validité maximale de trois ans ou jusqu’à expiration du document de voyage.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/ees-etias-missed-flight-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "EES, ETIAS and missed flights: border checks and insurance conditions",
+        "expected": "EES Delays and ETIAS 2027: Will Your Insurance Cover a Missed Flight?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "EES, ETIAS and Missed Flights: Insurance and Rights",
+        "expected": "EES Queues, ETIAS 2027 and Missed Flight Insurance"
+      },
+      {
+        "field": "description",
+        "value": "Check the EU border system, planned ETIAS launch, missed departure conditions, passenger rights and evidence you may need if airport queues disrupt travel.",
+        "expected": "Since the 2026 EES launch, airport queues have caused missed flights. Learn if travel insurance covers these delays and how ETIAS in 2027 affects your travel plans."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "most standard travel insurance policies will not cover the resulting costs.",
+        "value": "travel insurance does not automatically cover the resulting costs."
+      },
+      {
+        "expected": "EU citizens and those with valid residence permits are exempt from this registration.",
+        "value": "EU citizens and certain residence permit and long-stay visa holders are exempt; check the [official EES rules](https://travel-europe.europa.eu/ees/faq) for your profile."
+      },
+      {
+        "expected": "Authorisations will be valid for three years.",
+        "value": "Authorisations will be valid for up to three years or until the associated passport expires, whichever is earlier. Some qualifying family members are also exempt from the fee; see the [official ETIAS FAQ](https://travel-europe.europa.eu/etias/faq)."
+      },
+      {
+        "expected": "| You miss a connection on separate tickets | No obligation | Possible cover under missed connection clauses; see [missed-flight](key:missed-flight) |",
+        "value": "| You miss a connection on separate tickets | The second carrier is generally not responsible for the first delay | Possible cover under missed connection clauses if the trigger is insured; see [missed-flight](key:missed-flight) |"
+      },
+      {
+        "expected": "This helps ensure that any subsequent travel disruption is not classified as a 'known event' by your insurer.",
+        "value": "This can help meet purchase deadlines, but does not make an excluded queue or known event an insured reason."
+      },
+      {
+        "expected": "Insurance remains a distinct necessity, particularly for those applying for a Schengen visa.",
+        "value": "Insurance remains separate; it is required for Schengen visa applicants subject to the Visa Code insurance obligation, with applicable exceptions."
+      },
+      {
+        "expected": "policies are sold by HelloSafe, not by us.",
+        "value": "policies are distributed by HelloSafe or authorised partners where required and issued by insurers, not by Voyelis."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"€20, according to the official EU site. Applicants under 18 or over 70 do not pay the fee. An approved authorisation will be valid for three years.\"",
+        "value": "    a: \"€20 according to the official EU site, with exemptions under 18, over 70 and for qualifying family members. Maximum validity is three years or passport expiry, whichever is sooner.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-annulation-maladie-proche",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Annuler un voyage pour maladie d’un proche : conditions et justificatifs",
+        "expected": "Assurance annulation : maladie d'un proche"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Annulation Voyage : Maladie d’un Proche",
+        "expected": "Assurance annulation voyage : maladie d'un proche"
+      },
+      {
+        "field": "description",
+        "value": "Vérifiez les proches reconnus, les critères médicaux, les exclusions antérieures, les frais non remboursables et les preuves requises.",
+        "expected": "Vous craignez d'annuler votre voyage pour la santé d'un proche ? Découvrez comment fonctionne la garantie annulation et les points de vigilance contractuels indispensables."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le degré de parenté exigé par l'assureur.",
+        "value": "Le lien de parenté ou la définition exacte du proche exigés ; un petit-enfant ou un autre aidant n’est pas automatiquement inclus."
+      },
+      {
+        "expected": "Il est essentiel de noter qu'un diagnostic médical connu avant la souscription de votre contrat ne constitue généralement pas un événement imprévu et peut entraîner un refus de prise en charge.",
+        "value": "Un diagnostic antérieur n’est pas automatiquement un motif couvert. Selon les conditions, une aggravation imprévisible peut être traitée différemment d’un événement déjà connu. Demandez une confirmation écrite pour la situation précise."
+      },
+      {
+        "expected": "Le comparateur HelloSafe vous permet d'accéder aux offres disponibles selon les informations saisies.",
+        "value": "Voyelis compare les offres distribuées par HelloSafe selon le profil saisi. Le seul affichage d’un prix ne confirme pas la prise en charge d’une annulation."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "  - q: \"Ce contrat est-il garanti à mon âge ?\"",
+        "value": "  - q: \"Une maladie de mon petit-enfant permet-elle d’annuler ?\""
+      },
+      {
+        "expected": "    a: \"La disponibilité dépend de la résidence, des dates et du produit ; saisissez votre âge réel et vérifiez les critères.\"",
+        "value": "    a: \"Seulement si le contrat inclut ce lien familial et que la gravité, la date de survenance et les autres conditions sont remplies.\""
+      },
+      {
+        "expected": "  - q: \"Puis-je me fier au seul tarif affiché ?\"",
+        "value": "  - q: \"Quels justificatifs faut-il conserver ?\""
+      },
+      {
+        "expected": "    a: \"Non. Vérifiez les exclusions, franchises et documents applicables, et demandez une confirmation lorsque votre situation l’exige.\"",
+        "value": "    a: \"Vérifiez les certificats médicaux requis, les factures, la preuve du lien familial et les frais de résiliation. Transmettez les informations médicales via le canal sécurisé de l’assureur.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/trip-cancellation-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Trip cancellation insurance: eligible reasons, deadlines and refunds",
+        "expected": "Trip Cancellation Insurance: A Practical Guide to Protection"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Trip Cancellation Insurance: Reasons, Costs and Claims",
+        "expected": "Trip Cancellation Insurance: How It Works and What It Covers"
+      },
+      {
+        "field": "description",
+        "value": "Check how cancellation cover works, eligible non-refundable costs, named and justified reasons, purchase deadlines and the documents to keep.",
+        "expected": "Understand how trip cancellation insurance works, what costs are covered, and why buying early is essential for your travel protection."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "As an intermediary, HelloSafe facilitates these policies, ensuring that travellers have a safety net when plans change unexpectedly.",
+        "value": "Voyelis compares offers distributed by HelloSafe; cover is provided by insurers according to the policy terms."
+      },
+      {
+        "expected": "These policies offer broader protection, covering any unforeseeable event beyond your control that can be substantiated with documentation.",
+        "value": "These policies may cover a broader range of unexpected events beyond your control, if the policy definition, documentation and exclusions are satisfied."
+      },
+      {
+        "expected": "Important: Insurance never covers events that were foreseeable or already known at the time of purchase, nor does it cover a simple change of mind.",
+        "value": "Standard cancellation does not cover a simple change of mind or known events excluded by the contract. CFAR, where available, has separate eligibility, refund limits and deadlines."
+      },
+      {
+        "expected": "Coverage typically begins the day the policy is issued, meaning any delay leaves you exposed.",
+        "value": "Cancellation cover may start at issue or after a specified waiting period. The start of other benefits can be different."
+      },
+      {
+        "expected": "you must declare the total non-refundable cost of the trip for the entire group, including any outstanding balances. Under-insuring your trip can result in only a proportional refund, leaving you out of pocket.",
+        "value": "check how the policy calculates the insured amount, including non-refundable balances and all insured travellers. An insufficient sum or failure to meet full-cost requirements may restrict payment."
+      },
+      {
+        "expected": "Insurers typically only cover the fees applicable on the date the event occurred.",
+        "value": "Check when cancellation must be notified and whether avoidable increases in fees are excluded."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, but buy it as early as possible. Many insurers require purchase within a set number of days after booking for full cover, and a reason that already existed when you bought the policy is never covered.",
+        "value": "    a: Often possible, subject to the deadline and effective date of cover. Check the treatment of known circumstances, exclusions and the eligible cancellation reasons."
+      },
+      {
+        "expected": "    a: No. A change of plans without a covered reason is not refunded. Only \"cancel for any reason\" products, which are rare and more expensive, offer that, usually with a partial refund.",
+        "value": "    a: Standard cancellation requires a covered reason. CFAR, where available, may allow cancellation without a named reason, subject to separate conditions and a partial benefit."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/annulation-motifs-garantis-ou-toutes-causes-justifiees",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance annulation : motifs listés, toutes causes justifiées ou sans motif",
+        "expected": "Assurance annulation : motifs garantis, toutes causes ou sans motif ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Annulation : Motifs Listés, Justifiés ou CFAR",
+        "expected": "Assurance annulation : motifs garantis vs toutes causes"
+      },
+      {
+        "field": "description",
+        "value": "Distinguez les garanties annulation sur motifs listés, toutes causes justifiées et sans motif. Vérifiez les preuves, plafonds, franchises et délais.",
+        "expected": "Comprenez les différences entre les garanties annulation : motifs listés, toutes causes justifiées et sans motif. Guide pratique pour choisir la protection adaptée à vos besoins."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "HelloSafe, en tant qu'intermédiaire, vous aide à décrypter ces nuances pour éviter les mauvaises surprises.",
+        "value": "Voyelis présente des offres distribuées par HelloSafe ; les garanties et exclusions relèvent des conditions de chaque assureur."
+      },
+      {
+        "expected": "**Points forts :** La prime est généralement plus basse et la franchise est souvent faible, voire nulle, pour les motifs médicaux.",
+        "value": "**À comparer :** La prime et la franchise peuvent être différentes selon le motif médical ou autre ; une garantie sur liste n’est pas nécessairement moins chère."
+      },
+      {
+        "expected": "Au lieu d'une liste fermée, cette garantie couvre **tout événement** répondant à quatre critères cumulatifs :",
+        "value": "Au lieu d’une liste fermée, cette garantie peut couvrir davantage d’événements. Vérifiez les critères cumulatifs définis dans votre notice, notamment :"
+      },
+      {
+        "expected": "Cette formule, souvent appelée CFAR, ne demande ni motif ni justificatif. En contrepartie, le remboursement est **partiel** — généralement compris entre 50 % et 75 % du montant — et soumis à des délais de souscription très stricts.",
+        "value": "Le CFAR peut permettre une annulation sans motif nommé, mais vous devrez prouver les frais et l’annulation dans les délais. Le remboursement est partiel : par exemple, une [offre externe de Travel Insured International](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) prévoit jusqu’à 75 % sous conditions. La disponibilité locale et sur Voyelis n’est pas établie."
+      },
+      {
+        "expected": "| Motif demandé | Oui, dans la liste | Oui, tout événement imprévisible | Non |\n| Justificatif | Oui | Oui | Non |\n| Remboursement habituel | Jusqu’à 100 % moins franchise | Jusqu’à 100 % moins franchise | 50 à 75 % |\n| Franchise | Faible | Souvent en pourcentage | Comprise dans le remboursement partiel |\n| Prix | Le plus bas | Plus élevé | Le plus élevé |",
+        "value": "| Motif demandé | Oui, dans la liste | Oui, selon la définition du contrat | Pas de motif nommé |\n| Justificatif | Motif et frais | Motif et frais | Annulation et frais, selon contrat |\n| Remboursement | Frais admissibles selon plafond et franchise | Frais admissibles selon plafond et franchise | Fraction définie au contrat |\n| Franchise | Selon motif | Selon motif, parfois en pourcentage | Selon conditions |\n| Prix | Comparer | Comparer | Vérifier le surcoût |"
+      },
+      {
+        "expected": "Si vous redoutez une maladie ou une urgence familiale classique, les motifs garantis offrent un excellent rapport qualité-prix.",
+        "value": "Si vous redoutez une maladie ou urgence familiale, vérifiez la définition du proche, la gravité requise et les exclusions médicales."
+      },
+      {
+        "expected": "Sur Voyelis, chaque offre précise si elle propose des **« Motifs listés »** ou **« Tout motif justifié »**.",
+        "value": "Lorsque l’information est disponible, comparez le type de garantie indiqué, puis vérifiez-le dans les conditions complètes. Ne confondez pas toutes causes justifiées et CFAR."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Tout événement extérieur, soudain, imprévisible, indépendant de votre volonté et prouvé par des justificatifs. Bien plus large qu’une liste, mais ce n’est pas une annulation libre.\"",
+        "value": "    a: \"Un événement répondant aux critères précis du contrat, généralement imprévisible, indépendant de votre volonté et justifié. Les exclusions restent applicables.\""
+      },
+      {
+        "expected": "    a: \"En général, plus la garantie est large, plus la franchise est élevée. « Toutes causes justifiées » comporte souvent une franchise en pourcentage, et l’annulation sans justificatif davantage encore.\"",
+        "value": "    a: \"Cela varie selon la garantie et le motif. Comparez les franchises en euros ou en pourcentage et le remboursement partiel éventuel.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/named-reasons-vs-any-justified-reason-cancellation",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Trip cancellation cover: named, justified and any-reason options explained",
+        "expected": "Choosing Between Named Reasons, Any Justified Reason and CFAR Cancellation Cover"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Trip Cancellation Cover: Named, Justified and CFAR",
+        "expected": "Trip Cancellation: Named vs Justified vs CFAR Explained"
+      },
+      {
+        "field": "description",
+        "value": "Compare cancellation definitions, claim evidence, deductibles, partial refunds and deadlines without confusing justified reasons with true CFAR.",
+        "expected": "Compare the three main types of travel cancellation cover. Learn what triggers a refund, the proof required, and how to select the right policy for your trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Strengths: These policies typically carry the lowest premiums and often feature low or zero excess for medical-related claims.",
+        "value": "Strengths: A named-reason policy can suit specific concerns. Premiums and excesses depend on the product and reason."
+      },
+      {
+        "expected": "Coverage depth varies significantly between providers; some policies list only 1 or 2 events, while others include several dozen.",
+        "value": "Coverage varies significantly between providers. Check the complete list, definitions and exclusions."
+      },
+      {
+        "expected": "these policies provide cover for any event that meets specific criteria.",
+        "value": "these policies may cover more events if they meet the defined criteria and exclusions."
+      },
+      {
+        "expected": "This is the most flexible option, requiring no specific reason or proof for cancellation. However, refunds are partial, typically ranging from 50% to 75% of the non-refundable costs.",
+        "value": "True CFAR may allow cancellation without a named reason, but proof of cancellation and costs is still required. A partial reimbursement percentage applies; for example, [Travel Insured International](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) advertises up to 75% subject to conditions. This is an external example, not confirmed availability through Voyelis."
+      },
+      {
+        "expected": "| Reason needed | Yes, from the list | Yes, any unforeseeable event | No |\n| Proof needed | Yes | Yes | No |\n| Typical refund | Up to 100% minus excess | Up to 100% minus excess | 50%–75% |\n| Excess | Low | Often a percentage | Built into the partial refund |\n| Price | Lowest | Higher | Highest |",
+        "value": "| Reason needed | Yes, from the list | Yes, as defined in the contract | No named reason |\n| Proof needed | Event and expenses | Event and expenses | Cancellation and expenses, according to terms |\n| Refund | Eligible costs subject to limits and excess | Eligible costs subject to limits and excess | Contractual fraction |\n| Excess | Depends on reason | Depends on reason, sometimes a percentage | Check conditions |\n| Price | Compare quotes | Compare quotes | Check added cost |"
+      },
+      {
+        "expected": "named reasons policies are often sufficient and more cost-effective.",
+        "value": "check whether the named reasons include that person, illness and severity, and compare the price."
+      },
+      {
+        "expected": "On Voyelis, every offer is clearly marked as \"Listed reasons\" or \"Any justified reason.\"",
+        "value": "Where a cancellation type is provided in the comparison, use it as a starting point. Verify the wording and do not assume broad justified-reason cover is CFAR."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Any event that is external, sudden, unforeseeable and outside your control, which you can prove with documents. It is much broader than a list, but it is not a free cancellation.\"",
+        "value": "    a: \"Events meeting the specific contract definition, often unforeseen and outside your control, supported by evidence. Exclusions and limits still apply.\""
+      },
+      {
+        "expected": "    a: \"Usually the broader the cover, the higher the excess. \\\"Any justified reason\\\" often carries a percentage excess, and cancellation without proof even more.\"",
+        "value": "    a: \"It varies by insurer and reason. Compare fixed and percentage excesses, benefit limits and partial repayment conditions.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/cancel-for-any-reason-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Cancel for any reason travel insurance: conditions, refund limits and eligibility",
+        "expected": "Cancel for Any Reason (CFAR) Travel Insurance: A Practical Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Cancel for Any Reason (CFAR): Refunds and Deadlines",
+        "expected": "Cancel for Any Reason (CFAR) Insurance: A Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand true CFAR, how it differs from justified-reason cover, partial reimbursements, purchase deadlines and eligibility by market.",
+        "expected": "Understand how CFAR travel insurance works, including strict purchase deadlines, refund percentages, and when this optional upgrade is a sensible investment for your trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While it offers unparalleled flexibility, it is essential to understand the specific conditions and limitations before relying on it for your travel plans.",
+        "value": "It can increase flexibility where available, but eligibility and refund terms vary by jurisdiction and policy."
+      },
+      {
+        "expected": "CFAR allows you to cancel for any reason at all—whether it is a change in work commitments, personal preference, or general uncertainty about your destination—and still recover a portion of your prepaid costs.",
+        "value": "CFAR may allow an eligible traveller to cancel without a named reason and recover a defined portion of prepaid non-refundable costs, provided the purchase, cancellation and evidence conditions are met."
+      },
+      {
+        "expected": "| Cancel for any reason | No reason required | Usually 50% to 75% of insured cost |",
+        "value": "| Cancel for any reason | No named reason; proof of expenses and cancellation required | Contractual fraction, e.g. up to 75% in an external US product |"
+      },
+      {
+        "expected": "You must purchase CFAR within a specific timeframe after your first trip payment, typically between 10 and 21 days. If you miss this window, the option is usually unavailable for that trip.",
+        "value": "A purchase deadline usually applies. For example, [Travel Insured International](https://www.travelinsured.com/benefits/trip-cancellation-interruption) describes 14- or 21-day windows depending on the plan. This is a market example, not a confirmed Voyelis offer."
+      },
+      {
+        "expected": "Most policies mandate that you cancel at least 48 to 72 hours before your scheduled departure. If you cancel later than this, you will not be eligible for a refund.",
+        "value": "Check the cancellation deadline. The [external example](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) requires cancellation at least 48 hours before departure; other policies can differ."
+      },
+      {
+        "expected": "standard cancellation cover already provides up to 100% reimbursement for these specific, documented events.",
+        "value": "standard cancellation may reimburse eligible expenses for specified and documented events, subject to limits and excess."
+      },
+      {
+        "expected": "CFAR is most prevalent in the North American market. In Europe, insurers are more likely to offer \"any justified reason\" cover, which still requires proof of an event but covers a broader range of circumstances. Some European providers have begun offering cancellation without proof, though this often comes with a significantly higher excess.",
+        "value": "CFAR availability varies by country and product. The example above comes from a US provider; European justified-reason cover is not the same thing. Do not assume true CFAR is sold by HelloSafe or available for your residence without confirming the actual product."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"No. CFAR usually refunds between 50% and 75% of the prepaid, non-refundable costs you insured. Only standard cancellation cover, for a covered reason, can refund up to 100%.\"",
+        "value": "    a: \"The refund is normally partial; the contract defines the percentage, expenses and limits. Standard cancellation may pay eligible costs up to the insured limit for a covered reason, less any excess.\""
+      },
+      {
+        "expected": "    a: \"Usually within a short window after your first trip payment — commonly between 10 and 21 days, depending on the insurer. After that window it is no longer available for that trip.\"",
+        "value": "    a: \"Check the specific purchase window. An external US example uses 14 or 21 days after first payment depending on the plan, not a universal rule.\""
+      },
+      {
+        "expected": "    a: \"Generally not. Most CFAR policies require you to cancel at least 48 to 72 hours before departure. Cancelling later means no CFAR refund.\"",
+        "value": "    a: \"Check your policy’s cancellation deadline. An external example requires at least 48 hours; later cancellation would not qualify for that benefit.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/early-booking-summer-2027-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Summer 2027 holiday travel insurance: deposits and cancellation deadlines",
+        "expected": "Booking a summer 2027 holiday? Insure it the day you pay your deposit"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Summer 2027 Travel Insurance: Cancellation and Deposits",
+        "expected": "Summer 2027 Travel Insurance: Booking Protection Tips"
+      },
+      {
+        "field": "description",
+        "value": "Booking summer 2027 early? Check the cancellation benefit start date, insured costs, package rights and purchase deadlines before paying.",
+        "expected": "Planning a summer 2027 getaway? Discover why purchasing travel insurance the day you pay your deposit is essential to protect your early-booking investment."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "the most important step is to purchase travel insurance with cancellation cover on the very same day you pay your initial deposit.",
+        "value": "consider cancellation cover as early as the first non-refundable payment and check the purchase deadline and actual start date."
+      },
+      {
+        "expected": "Travel insurance only protects you against events that occur after the policy is purchased, making timing essential.",
+        "value": "Cancellation is not retroactive and a new event must meet a covered reason and the other terms after that benefit takes effect."
+      },
+      {
+        "expected": "By purchasing cover in January rather than waiting until June, you ensure that more potential future events are included under your policy protection.",
+        "value": "An earlier purchase may extend the period during which eligible future events are insured, but does not remove exclusions or waiting periods."
+      },
+      {
+        "expected": "This fee is only waived in cases of unavoidable and extraordinary circumstances at the destination that significantly impact the trip.",
+        "value": "A traveller has a right under the Directive to cancel without a termination fee in qualifying unavoidable and extraordinary circumstances at or near the destination that significantly affect performance or transport there. Other fee-free rights may apply, for example if the organiser proposes significant changes, or under more flexible contractual terms."
+      },
+      {
+        "expected": "which is why [trip cancellation insurance](key:cancellation) is necessary.",
+        "value": "[Trip cancellation insurance](key:cancellation) may cover these fees if the reason and other conditions qualify."
+      },
+      {
+        "expected": "While useful for travellers with uncertain plans, these policies are more expensive and come with strict conditions.",
+        "value": "These options can cost more and have strict conditions; availability varies by market."
+      },
+      {
+        "expected": "an [annual policy](key:annual) is often more convenient and cost-effective than purchasing individual policies for every trip.",
+        "value": "an [annual policy](key:annual) may be convenient; compare prices and equivalent benefits against individual cover."
+      },
+      {
+        "expected": "Early booking is an excellent way to reduce travel costs, but it only makes financial sense if you protect that investment from the moment you pay your deposit.",
+        "value": "Early booking can save money but may involve cancellation fees. Review refundable alternatives, cancellation cover and the benefit start date before committing."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: On the day you book, or as soon as possible after. Cancellation cover only protects you from events that happen after you buy it, and some insurers set a deadline for cancellation cover counted from the booking date.",
+        "value": "    a: Compare at booking or as soon as possible afterwards. Check the deadline, benefit start date, insured reasons and waiting periods."
+      },
+      {
+        "expected": "    a: No. EU package rules let you cancel without a fee only when unavoidable and extraordinary circumstances at the destination significantly affect the trip. If you cancel for a personal reason, such as illness, the organiser can charge a cancellation fee — which is what cancellation insurance can refund.",
+        "value": "    a: EU package rights allow fee-free termination in qualifying extraordinary circumstances at or near the destination, among other rights. Personal illness may involve cancellation fees; insurance may reimburse them if the contract covers the reason."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/reservation-anticipee-ete-2027-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Vacances été 2027 : assurance annulation, acompte et conditions de réservation",
+        "expected": "Vacances été 2027 : sécurisez vos réservations dès le premier acompte"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage Été 2027 : Acompte et Annulation",
+        "expected": "Assurance voyage été 2027 : bien réserver et s'assurer"
+      },
+      {
+        "field": "description",
+        "value": "Réservez l’été 2027 en vérifiant les frais non remboursables, les délais de souscription, la prise d’effet et les droits des voyages à forfait.",
+        "expected": "Préparez votre été 2027 dès janvier. Découvrez pourquoi souscrire une assurance annulation le jour de votre acompte est essentiel pour protéger votre budget vacances contre les imprévus."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La règle est simple : souscrivez une assurance voyage avec garantie annulation le jour même du versement de votre acompte.",
+        "value": "Avant le premier paiement non remboursable, comparez les garanties annulation et vérifiez leur délai d’achat, leur date d’effet et leurs exclusions."
+      },
+      {
+        "expected": "les risques de maladie, de changement professionnel ou d'imprévus familiaux augmentent mécaniquement.",
+        "value": "une période plus longue s’écoule avant le départ, durant laquelle un événement peut modifier vos projets."
+      },
+      {
+        "expected": "Une assurance annulation ne couvre que les événements survenus après la souscription. Si vous attendez, tout problème médical ou professionnel déclaré avant la signature du contrat sera considéré comme un événement préexistant et sera exclu de toute indemnisation.",
+        "value": "Une assurance annulation ne couvre pas rétroactivement les événements antérieurs. Un événement nouveau doit encore être garanti et survenir après la prise d’effet, en tenant compte des exclusions médicales et des délais éventuels."
+      },
+      {
+        "expected": "L'[assurance annulation](key:cancellation) intervient précisément pour couvrir ces frais que la loi ne prend pas en charge.",
+        "value": "L’organisateur doit renoncer aux frais dans certains cas de circonstances exceptionnelles et inévitables affectant significativement le voyage ou son transport ; d’autres droits ou conditions plus souples peuvent exister. L'[assurance annulation](key:cancellation) peut rembourser les frais admissibles si le motif est garanti."
+      },
+      {
+        "expected": "Annulation toutes causes (CFAR) : Cette option permet d'être remboursé même sans motif spécifique. Bien que plus coûteuse, elle offre une flexibilité totale, idéale si vos projets sont incertains.",
+        "value": "Annulation sans motif (CFAR) : distincte des toutes causes justifiées, qui exigent un événement admissible et des preuves. Le CFAR, s’il est disponible pour votre résidence, rembourse généralement une fraction des frais selon des conditions et délais stricts."
+      },
+      {
+        "expected": "Si vous complétez vos réservations ultérieurement, veillez à mettre à jour votre contrat pour que le plafond de garantie corresponde toujours au montant total engagé.",
+        "value": "Si vous complétez vos réservations, demandez si le contrat permet ou exige de déclarer les nouveaux frais et de relever le montant garanti."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Le jour de la réservation, ou le plus tôt possible ensuite. La garantie annulation ne couvre que les événements survenus après la souscription, et certains assureurs imposent un délai de souscription compté à partir de la réservation.",
+        "value": "    a: Comparez dès la réservation et vérifiez le délai d’achat et la date d’effet de la garantie, les motifs et les exclusions."
+      },
+      {
+        "expected": "    a: Non. Selon les règles européennes, l’annulation sans frais n’est possible qu’en cas de circonstances exceptionnelles et inévitables à destination qui affectent considérablement le voyage. Pour un motif personnel, comme une maladie, l’organisateur peut facturer des frais de résiliation — que l’assurance annulation peut rembourser.",
+        "value": "    a: Les droits européens prévoient notamment l’annulation sans frais dans certaines circonstances exceptionnelles et inévitables ; d’autres droits et tarifs souples sont possibles. L’assurance peut rembourser des frais de résiliation personnels si le motif est couvert."
+      },
+      {
+        "expected": "  - q: L’annulation « toutes causes / sans motif » vaut-elle le coup pour une réservation anticipée ?",
+        "value": "  - q: Quelle différence entre toutes causes justifiées et annulation sans motif ?"
+      },
+      {
+        "expected": "    a: Elle peut l’être, car plus l’écart entre réservation et départ est long, plus les choses peuvent changer. Ces formules coûtent plus cher, ne remboursent qu’une partie du voyage et ont des conditions strictes ; comparez-les d’abord avec la garantie annulation classique.",
+        "value": "    a: Toutes causes justifiées exige un événement répondant aux critères du contrat et des justificatifs. Le CFAR sans motif nommé, s’il est disponible, est généralement partiel et soumis à des délais particuliers."
+      }
+    ],
+    "pickReplacements": []
   }
 ]
