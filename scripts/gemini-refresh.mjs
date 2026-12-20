@@ -10,9 +10,10 @@ import { createHash } from 'node:crypto';
 
 const manifest = 'src/data/seo-migrations.json';
 const redirects = 'public/_redirects';
-const locales = ['en', 'fr'];
+const locales = ['en', 'fr', 'es'];
+const bothLocales = ['en', 'fr'];
 const kinds = ['products', 'guides'];
-const prefixes = {en: {guides: '/guides', products: '/travel-insurance'}, fr: {guides: '/fr/guides', products: '/fr/assurance-voyage'}};
+const prefixes = {en: {guides: '/guides', products: '/travel-insurance'}, fr: {guides: '/fr/guides', products: '/fr/assurance-voyage'}, es: {guides: '/es/guias', products: '/es/seguro-de-viaje'}};
 const slugRE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const keys = ['title', 'seoTitle', 'description', 'slug', 'body'];
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -61,7 +62,8 @@ export function sourceNumberTokens(original) {
 // check, not proof that the linked page supports any new factual claim.
 const referenceDomains = [
     'europa.eu','gov.uk','moneyhelper.org.uk','nhs.uk','gouv.fr','service-public.fr',
-    'gov','gc.ca','canada.ca','gov.au','govt.nz','go.id','who.int'
+    'gov','gc.ca','canada.ca','gov.au','govt.nz','go.id','who.int',
+    'gob.es','seg-social.es','aena.es','aesan.gob.es','gob.mx','gob.ar','gov.co','gob.pe','gob.cl','gob.ec','gob.uy','gob.do','gob.cr','gob.pa','gob.gt'
 ];
 export function trustedExternalReference(link) {
     try {
@@ -209,9 +211,10 @@ export function updateRedirects(prior, migrations) {
 async function gemini(file, original, occupied, key, model, feedback = '', previousDraft = null) {
     const prompt = [
         'You are a senior editorial writer working on Voyelis, a travel insurance comparison and marketing website for travellers. HelloSafe, not Voyelis, is the insurance intermediary; insurers provide coverage. Viator experiences are a separate service.',
-        'Rewrite the entire Markdown ARTICLE BODY in '+(file.locale==='en'?'natural English (British English when appropriate, preserve country-specific terminology)':'idiomatic French for the relevant francophone market')+'. Keep the existing topic, jurisdiction, market, audience, and factual substance. Write genuinely useful, specific guidance with a clear reader decision path, practical examples grounded only in supplied facts, varied sentence lengths, and concise meaningful headings. Do not gratuitously insert senior wording into non-senior topics; offer practical guidance for older travellers when relevant.',
+        'Rewrite the entire Markdown ARTICLE BODY in '+(file.locale==='en'?'natural English (British English when appropriate, preserve country-specific terminology)':file.locale==='fr'?'idiomatic French for the relevant francophone market':'idiomatic Spanish, appropriate to the existing Spanish or Latin American jurisdiction and residence market (do not assume all Spanish-language users reside in Spain)')+'. Keep the existing topic, jurisdiction, market, audience, and factual substance. Write genuinely useful, specific guidance with a clear reader decision path, practical examples grounded only in supplied facts, varied sentence lengths, and concise meaningful headings. Do not gratuitously insert senior wording into non-senior topics; offer practical guidance for older travellers when relevant.',
         'For destination guides, reorganize around the actual destination-specific itinerary decisions in the source. Avoid generic destination introductions, interchangeable paragraphs and repeated boilerplate headings. Preserve factual source passages and exact link targets, but do not merely paraphrase the source template. Rewrite every editorial title and description substantively, not just punctuation or casing.',
-        'Keep EVERY existing number exactly as written, excluding list numbering; add NO new numerical figures or claims. Preserve dates, policy names, age restrictions, currencies, examples, conditions, contraindications, exceptions, quotes and all existing link targets exactly; do not remove or alter them. You may add a directly relevant reference already recorded in the source metadata, a valid related Voyelis guide, or a trustworthy official government, EU, NHS, MoneyHelper or WHO reference known to exist. Do not guess or fabricate URLs. Each newly introduced official URL will be checked for availability and editorial relevance. Do not invent coverage, eligibility, regulations, prices, research, sources, experiences, author credentials, or guarantees. Do not state that time-sensitive claims were externally verified.',
+        'Keep EVERY existing number exactly as written, excluding list numbering; add NO new numerical figures or claims. Preserve dates, policy names, age restrictions, currencies, examples, conditions, contraindications, exceptions, quotes and all existing link targets exactly; do not remove or alter them. You may add a directly relevant reference already recorded in the source metadata, a valid related Voyelis guide, or a trustworthy official government, EU, national health or consumer protection authority (including Spanish and Latin American official sources where applicable), NHS, MoneyHelper or WHO reference known to exist. Do not guess or fabricate URLs. Each newly introduced official URL will be checked for availability and editorial relevance. Do not invent coverage, eligibility, regulations, prices, research, sources, experiences, author credentials, or guarantees. Do not state that time-sensitive claims were externally verified.',
+        ...(file.locale==='es'?['Use clear natural Spanish and preserve Spain-specific and Latin American distinctions, currencies, nationalities and residence conditions. Do not equate Spain\'s TSE with benefits outside its scope or imply eligibility for Imserso, visa, insurance, or coverage. Voyelis is a digital comparison and marketing platform, not the intermediary; HelloSafe handles insurance purchase and Viator handles tours/tickets. Preserve original affiliate disclosures and identify conditions, not guaranteed outcomes.']:[]),
         'Return a unique, descriptive new URL slug in ASCII lowercase kebab case, semantically specific to this exact topic, avoiding artificial dates or keyword stuffing. Do not use any existing/reserved slug. Write a new H1 title, SEO title <=60 characters and meta description <=200 characters. No frontmatter in body; no raw HTML, scripts or H1, no fake quotes or boilerplate. Do not add a generic FAQ or repeat the supplied frontmatter FAQ. Keep headings Markdown and tables valid. Output the structured JSON only.',
         'Preserve real line breaks: each H2/H3 on its own line, blank lines between sections, each table row on its own line. The JSON body string must contain escaped newline characters that become actual newlines after parsing; never collapse paragraphs/headings/tables into one line. Keep all source qualifications and exceptions, do not strengthen a conditional statement into a guarantee.',
         'Body length must be at least '+Math.ceil(original.body.length*.65)+' characters and contain all practical information; preserve all source numeric values and links verbatim.',
@@ -238,7 +241,7 @@ async function requestGemini(prompt,key,model,fields,maxOutputTokens) {
 }
 async function repairMetadata(file,original,draft,fields,key,model) {
     const prompt = [
-        'You are a travel insurance editor for Voyelis. Write ONLY the requested metadata fields in '+(file.locale==='en'?'natural English':'idiomatic French')+'. Voyelis is a marketing/comparison site; HelloSafe is the insurance intermediary and insurers provide cover.',
+        'You are a travel insurance editor for Voyelis. Write ONLY the requested metadata fields in '+(file.locale==='en'?'natural English':file.locale==='fr'?'idiomatic French':'idiomatic Spanish for the specific Spanish-speaking market')+'. Voyelis is a marketing/comparison site; HelloSafe is the insurance intermediary and insurers provide cover.',
         'Return genuinely different editorial wording from the SOURCE and FAILED metadata. Do not merely change punctuation or casing. Keep the specific topic, language, destination, market, audience and search intent. Use concrete, accurate wording based on the source. Never promise coverage, prices or eligibility; do not introduce new claims.',
         'Requested fields: '+fields.join(', ')+'. Maximum lengths: title 150, seoTitle 60, description 200 characters. Aim for 45–58 characters for SEO title and 120–160 for description. Do not change any policy figures or introduce numbers not in the source.',
         'Allowed source numbers: '+JSON.stringify([...sourceNumberTokens(original)]),
@@ -262,7 +265,7 @@ async function walk(dir) {
 function args() {
     const arg = name=>{const i=process.argv.indexOf('--'+name);return i===-1?undefined:process.argv[i+1];};
     const locale=arg('locale')??'both', limit=Number(arg('limit')??12);
-    if (!['both',...locales].includes(locale) || !Number.isInteger(limit) || limit<1 || limit>230) throw new Error('Expected --locale en|fr|both and --limit 1..230');
+    if (!['both',...locales].includes(locale) || !Number.isInteger(limit) || limit<1 || limit>230) throw new Error('Expected --locale en|fr|es|both and --limit 1..230');
     return {locale,limit,list:process.argv.includes('--list')};
 }
 async function main() {
@@ -280,12 +283,13 @@ async function main() {
         }
     }
     let retryReferences = new Set();
-    const rejectedPath = 'docs/seo/rejected-gemini-drafts.json';
+    const rejectedPath = opts.locale==='es'?'docs/seo/rejected-gemini-drafts-es.json':'docs/seo/rejected-gemini-drafts.json';
+    const batchPath = opts.locale==='es'?'docs/seo/latest-gemini-batch-es.json':'docs/seo/latest-gemini-batch.json';
     let rejected = {};
     try { rejected = JSON.parse(await fs.readFile(rejectedPath,'utf8')); }
     catch(e) { if(e.code!=='ENOENT') throw e; }
     try {
-        const previous = JSON.parse(await fs.readFile('docs/seo/latest-gemini-batch.json','utf8'));
+        const previous = JSON.parse(await fs.readFile(batchPath,'utf8'));
         retryReferences = new Set((previous.failed??[]).filter(f=>/Unexpected new link|Reference unavailable/i.test(f.error)).map(f=>f.file));
     } catch (e) { if(e.code!=='ENOENT') throw e; }
     for(const kind of kinds)for(const locale of locales){
@@ -303,19 +307,19 @@ async function main() {
             const route=prefixes[locale][kind]+'/'+name.slice(0,-3);
             targets.add(route); targets.add('https://voyelis.com'+route);
             if(migrations.some(m=>m.kind===kind&&m.locale===locale&&m.translationKey===translationKey))continue;
-            if(opts.locale!=='both'&&locale!==opts.locale)continue;
+            if(opts.locale==='both'?!bothLocales.includes(locale):locale!==opts.locale)continue;
             files.push({kind,locale,dir,filename,raw,original,translationKey,slug:name.slice(0,-3)});
         }
     }
     // Commercial/senior pages first, then alternate markets while preserving topic relevance.
     // Match whole age-related words; the French word "voyage" is not "age".
-    const rank=f=> (f.kind==='products'?0:10000)+(rejected[f.filename]?.failedAttempts??(rejected[f.filename]?1:0))*100+(/(?:^|-)(?:seniors?|ans|age)(?:-|$)|over-\d+|pre-existing|preexist|m[eé]dical/i.test(f.slug)?0:20)+(retryReferences.has(f.filename)?-5:0);
+    const rank=f=> (f.kind==='products'?0:10000)+(rejected[f.filename]?.failedAttempts??(rejected[f.filename]?1:0))*100+(/(?:^|-)(?:seniors?|ans|age|mayores|jubilad[oa]s?|edad)(?:-|$)|over-\d+|pre-existing|preexist|m[eé]dic/i.test(f.slug)?0:20)+(retryReferences.has(f.filename)?-5:0);
     files.sort((a,b)=>rank(a)-rank(b)||a.slug.localeCompare(b.slug));
     // Alternate languages across all priority ranks, not only within a rank.
     // Attempt every pending guide before repeatedly retrying a stubborn rejection.
     if (opts.locale === 'both') {
         const interleaved=[];
-        const queues=locales.map(lang=>files.filter(f=>f.locale===lang));
+        const queues=bothLocales.map(lang=>files.filter(f=>f.locale===lang));
         while(queues.some(q=>q.length)) for(const queue of queues) if(queue.length)interleaved.push(queue.shift());
         files.splice(0,files.length,...interleaved);
     }
@@ -381,7 +385,7 @@ async function main() {
     }
     await fs.mkdir('docs/seo',{recursive:true});
     await fs.writeFile(rejectedPath,JSON.stringify(rejected,null,2)+'\n');
-    await fs.writeFile('docs/seo/latest-gemini-batch.json',JSON.stringify({generated:additions.length,failed:errors,remaining:files.length-additions.length,accessBlocked,editorialReviewRequired:true},null,2)+'\n');
+    await fs.writeFile(batchPath,JSON.stringify({generated:additions.length,failed:errors,remaining:files.length-additions.length,accessBlocked,editorialReviewRequired:true},null,2)+'\n');
     if(!additions.length){console.warn('No valid drafts generated; preserved rejection checkpoint for review.');return;}
     const merged=[...migrations,...additions];
     const redirectContent=updateRedirects(await fs.readFile(redirects,'utf8'),merged);
@@ -393,7 +397,7 @@ async function main() {
     await fs.writeFile(redirects,redirectContent);
     await fs.writeFile(manifest,JSON.stringify(merged,null,2)+'\n');
     for(const f of [...await walk('src'),...await walk('public')]){
-        if(f===manifest||f===redirects||! /\.(md|astro|ts|js|json|html|txt|xml|mdx)$/.test(f))continue;
+        if(f===manifest||f===redirects||/^(?:src\/content\/legal\/|src\/content\/[^/]+\/pt\/|src\/views\/(?:Legal|Compare)\.astro$)/i.test(f)||! /\.(md|astro|ts|js|json|html|txt|xml|mdx)$/.test(f))continue;
         const before=await fs.readFile(f,'utf8');
         const after=rewritePaths(before,additions);
         if(after!==before)await fs.writeFile(f,after);

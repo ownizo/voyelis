@@ -74,12 +74,16 @@ export function applyEditorialReview(raw,review) {
 }
 async function main(){
     const manifest=JSON.parse(await fs.readFile('src/data/seo-migrations.json','utf8'));
-    const review=JSON.parse(await fs.readFile('docs/seo/editorial-review-2026-12-19.json','utf8'));
+    const es=process.argv.includes('--es');
+    const reviewPath=es?'docs/seo/editorial-review-es.json':'docs/seo/editorial-review-2026-12-19.json';
+    let review;
+    try{review=JSON.parse(await fs.readFile(reviewPath,'utf8'));}
+    catch(e){if(es&&e.code==='ENOENT'){console.log('No Spanish editorial patches yet; review still required.');return;}throw e;}
     let changed=0;
     for(const item of review){
         const m=manifest.find(x=>x.from===item.from);
         if(!m)throw Error('Review target not in migration manifest: '+item.from);
-        if(!['en','fr'].includes(m.locale))throw Error('Unexpected editorial locale '+m.locale);
+        if(!(es?['es']:['en','fr']).includes(m.locale))throw Error('Unexpected editorial locale '+m.locale);
         const file=path.join('src/content',m.kind,m.locale,m.newSlug+'.md');
         const raw=await fs.readFile(file,'utf8'),next=applyEditorialReview(raw,item);
         if(next!==raw){await fs.writeFile(file,next);changed++;}

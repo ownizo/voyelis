@@ -146,3 +146,13 @@ test('permits exact source figures from visible FAQ and product/answer/citation 
     assert.throws(()=>validateResult({...draft,body:draft.body+' Claim 42.'},source,'old',new Set()),/Unexpected new number: 42/);
     assert.throws(()=>validateResult({...draft,body:draft.body+' Claim 2026.'},source,'old',new Set()),/Unexpected new number: 2026/);
 });
+
+test('Spanish draft preserves numeric context and localized link and validates new metadata',()=>{
+    const source=splitMd('---\nlang: es\ntranslationKey: senior\ntitle: Seguro de viaje para mayores\nseoTitle: Seguro para mayores\ndescription: Comprueba tu seguro antes de viajar.\n---\n\n## Antes de viajar\nA los 65 años, revisa [las condiciones](product:senior) antes de contratar.');
+    const draft={title:'Cómo comparar seguros de viaje después de los 65 años',seoTitle:'Seguros de viaje a partir de los 65 años',description:'Revisa las garantías de asistencia antes de elegir una póliza para viajar.',slug:'comparar-seguro-viaje-mayores',body:'## Revisa las condiciones\nSi tienes 65 años, consulta [las condiciones](product:senior) antes de seleccionar una oferta.'};
+    assert.equal(validateResult(draft,source,'mayores',new Set()).slug,draft.slug);
+    assert.throws(()=>validateResult({...draft,body:draft.body.replace('65','70')},source,'mayores',new Set()));
+    assert.equal(rewritePaths('/es/guias/antiguo /fr/guides/antiguo https://voyelis.com/es/guias/antiguo',[{from:'/es/guias/antiguo',to:'/es/guias/nuevo'}]),'/es/guias/nuevo /fr/guides/antiguo https://voyelis.com/es/guias/nuevo');
+    assert.equal(trustedExternalReference('https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Consejos-de-viaje.aspx'),true);
+    assert.equal(trustedExternalReference('https://www.gob.es.example.com/'),false);
+});

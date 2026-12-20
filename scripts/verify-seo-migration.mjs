@@ -17,7 +17,7 @@ for(const m of map){
     if(!html)throw new Error('Migrated page not built: '+m.to);
     const canonical=html.match(/<link\b[^>]*\brel=["']canonical["'][^>]*>/i)?.[0];
     if(!canonical?.includes('href="'+site+m.to+'"'))throw new Error('Incorrect canonical: '+m.to);
-    const lang=html.match(/<link\b[^>]*\bhreflang=["'](?:en|fr)["'][^>]*>/gi)??[];
+    const lang=html.match(/<link\b[^>]*\bhreflang=["'](?:en|fr|es)["'][^>]*>/gi)??[];
     if(!lang.some(link=>link.includes('hreflang="'+m.locale+'"')&&link.includes('href="'+site+m.to+'"')))throw new Error('Missing self hreflang: '+m.to);
 }
 console.log('Verified '+map.length+' migrated URLs in the built pages, redirects and sitemap.');
@@ -42,24 +42,31 @@ function checkAlternate(html,locale,urlPath) {
     if(!tags.some(t=>attr(t,'rel')==='alternate'&&attr(t,'hreflang')===locale&&normalize(attr(t,'href')??'')===normalize(site+urlPath)))
         throw Error('Missing reciprocal hreflang '+locale+': '+urlPath);
 }
+const languages = map.some(x=>x.locale==='es') ? ['en','fr','es'] : ['en','fr'];
 let pairs=0;
-for(const m of map.filter(x=>x.locale==='en')){
-    const fr=map.find(x=>x.locale==='fr'&&x.kind===m.kind&&x.translationKey===m.translationKey);
-    if(!fr)continue;
-    checkAlternate(await readRendered(m.to),'fr',fr.to);
-    checkAlternate(await readRendered(fr.to),'en',m.to);
-    pairs++;
+for(const [i,locale] of languages.entries()){
+    for(const m of map.filter(x=>x.locale===locale)){
+        for(const targetLocale of languages.slice(i+1)){
+            const counterpart=map.find(x=>x.locale===targetLocale&&x.kind===m.kind&&x.translationKey===m.translationKey);
+            if(!counterpart)continue;
+            checkAlternate(await readRendered(m.to),targetLocale,counterpart.to);
+            checkAlternate(await readRendered(counterpart.to),locale,m.to);
+            pairs++;
+        }
+    }
 }
-for(const [locale,home,otherLocale,other] of [['en','/','fr','/fr'],['fr','/fr','en','/']]){
+const homes={en:'/',fr:'/fr',es:'/es'};
+for(const locale of languages){
+    const home=homes[locale];
     const html=await readRendered(home);
     const tag=(html.match(/<link\b[^>]*>/gi)??[]).find(t=>attr(t,'rel')==='canonical');
     if(!tag||normalize(attr(tag,'href')??'')!==normalize(site+home))throw Error('Incorrect homepage canonical '+home);
-    checkAlternate(html,locale,home);checkAlternate(html,otherLocale,other);
+    for(const otherLocale of languages)checkAlternate(html,otherLocale,homes[otherLocale]);
     if((html.match(/<h1(?:\s|>)/gi)??[]).length!==1)throw Error('Homepage needs one H1: '+home);
     if(!xml.includes('<loc>'+site+home+'</loc>')&&!xml.includes('<loc>'+normalize(site+home)+'</loc>'))throw Error('Missing homepage sitemap entry: '+home);
 }
 const stale=[];
-for(const urlPath of [...map.map(x=>x.to),'/','/fr']){
+for(const urlPath of [...map.map(x=>x.to),...languages.map(l=>homes[l])]){
     const html=await readRendered(urlPath);
     for(const tag of html.match(/<a\b[^>]*>/gi)??[]){
         const href=attr(tag,'href');if(!href)continue;
@@ -69,4 +76,4 @@ for(const urlPath of [...map.map(x=>x.to),'/','/fr']){
     }
 }
 if(stale.length)throw Error('Internal links still point at redirects:\n'+[...new Set(stale)].slice(0,40).join('\n'));
-console.log('Verified '+pairs+' reciprocal EN/FR translation pairs, both homepages and migrated internal links.');
+console.log('Verified '+pairs+' reciprocal migrated translation pairs, '+languages.length+' homepages and migrated internal links.');

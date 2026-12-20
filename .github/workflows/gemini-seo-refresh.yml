@@ -8,7 +8,7 @@ on:
       locale:
         description: Language to refresh
         type: choice
-        options: [both, en, fr]
+        options: [both, en, fr, es]
         default: both
       limit:
         description: Maximum pages to attempt in this batch (free quota applies)
@@ -48,7 +48,7 @@ jobs:
             ? JSON.parse(fs.readFileSync('docs/seo/gemini-run.json','utf8'))
             : { locale:process.env.REQUEST_LOCALE,limit:Number(process.env.REQUEST_LIMIT),batches:Number(process.env.REQUEST_BATCHES) };
           const batches=Number(p.batches??1), limit=Number(p.limit);
-          if (!['both','en','fr'].includes(p.locale) || !Number.isInteger(limit) || limit<1 || limit>50 || !Number.isInteger(batches) || batches<1 || batches>10) throw Error('Invalid batch plan');
+          if (!['both','en','fr','es'].includes(p.locale) || !Number.isInteger(limit) || limit<1 || limit>50 || !Number.isInteger(batches) || batches<1 || batches>10) throw Error('Invalid batch plan');
           fs.appendFileSync(process.env.GITHUB_OUTPUT,'locale='+p.locale+'\nlimit='+limit+'\nbatches='+JSON.stringify(Array.from({length:batches},(_,i)=>i+1))+'\n');
           JS
   draft:
@@ -62,7 +62,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
-      DRAFT_BRANCH: automation/gemini-en-fr-content
+      DRAFT_BRANCH: ${{ needs.prepare.outputs.locale == 'es' && 'automation/gemini-es-content' || 'automation/gemini-en-fr-content' }}
+      REVIEW_BRANCH: ${{ needs.prepare.outputs.locale == 'es' && 'automation/voyelis-homepage-es' || 'automation/voyelis-homepages-en-fr' }}
+      BATCH_PATH: ${{ needs.prepare.outputs.locale == 'es' && 'docs/seo/latest-gemini-batch-es.json' || 'docs/seo/latest-gemini-batch.json' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -81,8 +83,8 @@ jobs:
           fi
           # Integrate separately reviewed homepage and metadata changes without
           # modifying main or racing an existing writer on the draft branch.
-          if git ls-remote --exit-code --heads origin automation/voyelis-homepages-en-fr >/dev/null 2>&1; then
-            git fetch origin automation/voyelis-homepages-en-fr
+          if git ls-remote --exit-code --heads origin "$REVIEW_BRANCH" >/dev/null 2>&1; then
+            git fetch origin "$REVIEW_BRANCH"
             git merge --no-edit FETCH_HEAD
           fi
       - uses: actions/setup-node@v4
@@ -99,7 +101,12 @@ jobs:
           LIMIT: ${{ needs.prepare.outputs.limit }}
         run: node scripts/gemini-refresh.mjs --locale "$LOCALE" --limit "$LIMIT"
       - name: Apply checkpointed editorial review
-        run: node scripts/apply-gemini-editorial-review.mjs
+        run: |
+          if [ "${{ needs.prepare.outputs.locale }}" = es ]; then
+            node scripts/apply-gemini-editorial-review.mjs --es
+          else
+            node scripts/apply-gemini-editorial-review.mjs
+          fi
       - name: Validate repository and built URLs
         run: |
           npm test
@@ -109,7 +116,7 @@ jobs:
         run: |
           git add -- src public docs/seo
           if ! git diff --cached --quiet; then
-            git commit -m "draft: refresh Voyelis EN/FR content with Gemini"
+            git commit -m "draft: refresh Voyelis content with Gemini"
           fi
           git push origin "HEAD:refs/heads/$DRAFT_BRANCH"
           echo "Review: https://github.com/${GITHUB_REPOSITORY}/compare/main...${DRAFT_BRANCH}?expand=1" >> "$GITHUB_STEP_SUMMARY"
@@ -118,7 +125,7 @@ jobs:
         run: |
           node --input-type=module <<'JS'
           import fs from 'node:fs';
-          const batch=JSON.parse(fs.readFileSync('docs/seo/latest-gemini-batch.json','utf8'));
+          const batch=JSON.parse(fs.readFileSync(process.env.BATCH_PATH,'utf8'));
           if (batch.accessBlocked) {
             console.error('Gemini HTTP '+batch.accessBlocked+'; checkpoint saved. Resume after resolving access/free quota.');
             process.exitCode=1;

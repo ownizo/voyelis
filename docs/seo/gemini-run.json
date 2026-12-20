@@ -1,6 +1,6 @@
 {
-  "locale": "both",
-  "limit": 1,
-  "batches": 1,
-  "request": "Final integrated EN/FR editorial sign-off; 13 refinements and all technical checks; no new generation"
+  "locale": "es",
+  "limit": 40,
+  "batches": 4,
+  "request": "Draft 133 Spanish guides and commercial pages in checkpointed batches using existing free Gemini API; separate review branch; no production publication."
 }
