@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "74_individually_reviewed_remaining_guides_pending",
+  "status": "85_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -121,7 +121,9 @@
     },
     {
       "path": "src/content/guides/es/esta-seguro-de-viaje-estados-unidos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/esta-y-seguro-de-viaje-eeuu-guia-2027",
+      "notes": "CBP confirmed 40.62 USD, general validity/90 days and exceptions; checked ES-US fixture; qualified medical bills and insurance."
     },
     {
       "path": "src/content/guides/es/huelgas-disturbios-guerra-terrorismo-seguro-de-viaje.md",
@@ -143,7 +145,9 @@
     },
     {
       "path": "src/content/guides/es/merece-la-pena-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/merece-la-pena-seguro-de-viaje-guia",
+      "notes": "Reviewed public healthcare and EHIC, Schengen visa scope, motor RC and bank coverage."
     },
     {
       "path": "src/content/guides/es/nuevas-normas-ue-retrasos-vuelo-2027.md",
@@ -159,7 +163,9 @@
     },
     {
       "path": "src/content/guides/es/que-cubre-un-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/que-cubre-un-seguro-de-viaje-guia-completa",
+      "notes": "Reviewed IPID, medical assistance, repatriation, cancellation and FAQ; removed guaranteed benefits."
     },
     {
       "path": "src/content/guides/es/repatriacion-evacuacion-medica.md",
@@ -203,15 +209,21 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-esqui-deportes-de-invierno.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-esqui-deportes-de-invierno-2027",
+      "notes": "Reviewed Italy ski rules and French rescue costs, catalogue picks and conditions; removed categorical ski acceptance and relative accident claim."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-alcohol.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-y-alcohol-exclusiones",
+      "notes": "Reviewed alcohol exclusion, contract and BOE; removed universal rejection and unsupported frequency claim."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-andorra.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-andorra-guia-cobertura",
+      "notes": "MAEC Andorra bilateral agreement verified, TSE not applicable; corrected certificate/costs and Viator commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-anual-mayores-65.md",
@@ -227,23 +239,33 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-argentina.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-argentina-guia-coberturas",
+      "notes": "Checked Argentina DNU 366/2025 article 34 and qualified implementation; no guaranteed private payment, Viator disclosure."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-australia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-australia-guia-coberturas",
+      "notes": "Services Australia reciprocal country list confirmed; clarified eligibility, medical transfer billing and Working Holiday contract."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-bali.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-bali-guia-cobertura",
+      "notes": "Official Bali levy 150,000 IDR confirmed; corrected evacuation, upfront payment, scooter eligibility and rabies advice."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-barato-o-mejor.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-barato-o-mejor-guia",
+      "notes": "Reviewed policy comparison and IPID; price not coverage guarantee, qualified presentation."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-brasil.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-brasil-guia-cobertura",
+      "notes": "Reviewed MAEC Brazil travel advice, SUS vs private, visa distinction and yellow-fever referral; qualified medical deposits."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-camboya.md",
@@ -692,5 +714,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 59
+  "remaining": 48
 }
