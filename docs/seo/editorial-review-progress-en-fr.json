@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-20T04:03:00Z",
   "scope": "EN/FR 228 migrated Markdown pages plus 2 unchanged homepage URLs",
   "status": "partial editorial checkpoint — not approval to publish",
   "definition": "targeted_correction_recorded means a staged patch exists; it does not certify every factual claim or the final rendered page. pending_specific_review means no targeted patch recorded; review needed even if no change ultimately required.",
   "patchFile": "docs/seo/editorial-review-2026-12-19.json",
-  "stagePatchCount": 164,
-  "remainingWithoutSpecificPatch": 64,
+  "stagePatchCount": 208,
+  "remainingWithoutSpecificPatch": 20,
   "pages": [
     {
       "locale": "en",
@@ -250,7 +250,15 @@
       "from": "/fr/guides/assurance-voyage-bresil",
       "to": "/fr/guides/assurance-voyage-bresil-conseils",
       "translationKey": "brazil",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
@@ -468,7 +476,15 @@
       "from": "/fr/guides/assurance-voyage-ile-maurice",
       "to": "/fr/guides/assurance-voyage-ile-maurice-conseils",
       "translationKey": "mauritius",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
@@ -674,7 +690,15 @@
       "from": "/fr/guides/assurance-voyage-afrique-du-sud",
       "to": "/fr/guides/assurance-voyage-afrique-du-sud-conseils",
       "translationKey": "south-africa",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
@@ -751,7 +775,15 @@
       "from": "/fr/guides/destinations-europe-seniors-mobilite-reduite",
       "to": "/fr/guides/voyage-europe-seniors-mobilite-reduite",
       "translationKey": "plan-accessible-europe",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "fr",
@@ -786,7 +818,15 @@
       "from": "/fr/guides/voyage-organise-seniors-seuls",
       "to": "/fr/guides/conseils-voyage-organise-seniors-seuls",
       "translationKey": "plan-senior-solo-organized",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "fr",
@@ -1020,14 +1060,30 @@
       "from": "/guides/kenya-tanzania-safari-travel-insurance",
       "to": "/guides/kenya-tanzania-safari-insurance-guide",
       "translationKey": "kenya-tanzania",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-laponie",
       "to": "/fr/guides/assurance-voyage-laponie-2027-guide",
       "translationKey": "lapland",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
     },
     {
       "locale": "en",
@@ -1093,14 +1149,30 @@
       "from": "/fr/guides/assurance-voyage-tunisie",
       "to": "/fr/guides/assurance-voyage-tunisie-guide-pratique",
       "translationKey": "tunisia",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-turquie",
       "to": "/fr/guides/assurance-voyage-turquie-guide-pratique",
       "translationKey": "turkey",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
     },
     {
       "locale": "fr",
@@ -1136,7 +1208,15 @@
       "from": "/fr/guides/assurance-voyage-voyageur-solo",
       "to": "/fr/guides/assurance-voyage-voyageur-solo-guide",
       "translationKey": "solo",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "en",
@@ -1157,7 +1237,15 @@
       "from": "/fr/guides/attestation-assurance-voyage-visa-premier",
       "to": "/fr/guides/attestation-assurance-visa-premier-guide",
       "translationKey": "visa-certificate",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
@@ -1179,7 +1267,15 @@
       "from": "/fr/guides/circuit-maroc-10-jours",
       "to": "/fr/guides/conseils-circuit-maroc-10-jours",
       "translationKey": "plan-morocco-10-days",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "fr",
@@ -1261,14 +1357,30 @@
       "from": "/guides/travel-insurance-bali",
       "to": "/guides/travel-insurance-bali-guide",
       "translationKey": "bali",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "en",
       "from": "/guides/travel-insurance-brazil",
       "to": "/guides/travel-insurance-brazil-guide",
       "translationKey": "brazil",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "en",
@@ -1290,7 +1402,15 @@
       "from": "/fr/guides/hiver-soleil-retraite-destinations",
       "to": "/fr/guides/guide-hiver-soleil-retraite-long-sejour",
       "translationKey": "plan-winter-sun-retired",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "en",
@@ -1312,14 +1432,30 @@
       "from": "/fr/guides/ou-partir-vacances-retraite",
       "to": "/fr/guides/organiser-vacances-retraite-guide",
       "translationKey": "plan-retirement-destinations",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/partir-hors-saison-europe",
       "to": "/fr/guides/voyager-europe-hors-saison-conseils",
       "translationKey": "plan-europe-offseason",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "en",
@@ -1341,7 +1477,15 @@
       "from": "/fr/guides/passer-hiver-portugal-retraite",
       "to": "/fr/guides/guide-retraite-hiver-portugal",
       "translationKey": "plan-winter-portugal-retirement",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
@@ -1362,7 +1506,15 @@
       "from": "/guides/travel-insurance-indonesia",
       "to": "/guides/travel-insurance-indonesia-remote-islands",
       "translationKey": "indonesia",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "fr",
@@ -1426,7 +1578,15 @@
       "from": "/guides/travel-insurance-maldives",
       "to": "/guides/travel-insurance-maldives-essential-guide",
       "translationKey": "maldives",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "fr",
@@ -1447,7 +1607,15 @@
       "from": "/guides/travel-insurance-mexico",
       "to": "/guides/travel-insurance-mexico-guide",
       "translationKey": "mexico",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "fr",
@@ -1582,7 +1750,15 @@
       "from": "/fr/guides/assurance-carte-bancaire-sejour-plus-90-jours",
       "to": "/fr/guides/assurance-carte-bancaire-limites-long-sejour",
       "translationKey": "card-over-90-days",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "en",
@@ -1618,7 +1794,15 @@
       "from": "/fr/guides/assurance-retraites-hiver-portugal",
       "to": "/fr/guides/assurance-voyage-retraites-hiver-portugal",
       "translationKey": "retired-winter-portugal",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "en",
@@ -1639,49 +1823,105 @@
       "from": "/fr/guides/assurance-ski-sports-hiver",
       "to": "/fr/guides/assurance-ski-sports-hiver-2027-guide-pratique",
       "translationKey": "ski",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 2,
+        "answer": 1,
+        "picks": 4
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-albanie",
       "to": "/fr/guides/assurance-voyage-albanie-guide-pratique",
       "translationKey": "albania",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-chine",
       "to": "/fr/guides/assurance-voyage-chine-conseils-pratiques",
       "translationKey": "china",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-madagascar",
       "to": "/fr/guides/assurance-voyage-madagascar-guide-pratique",
       "translationKey": "madagascar",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-montenegro",
       "to": "/fr/guides/assurance-voyage-montenegro-conseils-pratiques",
       "translationKey": "montenegro",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-retraites-etranger",
       "to": "/fr/guides/assurance-voyage-retraites-conseils",
       "translationKey": "retired-abroad",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-senegal",
       "to": "/fr/guides/assurance-voyage-senegal-conseils-pratiques",
       "translationKey": "senegal",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
     },
     {
       "locale": "en",
@@ -1972,7 +2212,15 @@
       "from": "/guides/travel-insurance-georgia",
       "to": "/guides/georgia-travel-insurance-requirements-2027",
       "translationKey": "georgia",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "en",
@@ -2009,7 +2257,15 @@
       "from": "/guides/travel-insurance-lapland",
       "to": "/guides/travel-insurance-lapland-2027-guide",
       "translationKey": "lapland",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
     },
     {
       "locale": "en",
@@ -2249,7 +2505,15 @@
       "from": "/fr/guides/assurance-voyage-bali",
       "to": "/fr/guides/assurance-voyage-bali-guide-pratique",
       "translationKey": "bali",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "en",
@@ -2284,7 +2548,15 @@
       "from": "/fr/guides/assurance-voyage-inde",
       "to": "/fr/guides/assurance-voyage-inde-guide-pratique",
       "translationKey": "india",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "en",
@@ -2354,7 +2626,15 @@
       "from": "/fr/guides/assurance-voyage-visa-infinite",
       "to": "/fr/guides/assurance-voyage-visa-infinite-guide-pratique",
       "translationKey": "card-visa-infinite",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
@@ -2431,14 +2711,30 @@
       "from": "/guides/travel-insurance-india",
       "to": "/guides/travel-insurance-india-guide",
       "translationKey": "india",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/prix-assurance-voyage",
       "to": "/fr/guides/prix-assurance-voyage-facteurs-tarifs-reels",
       "translationKey": "cost",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 10,
+        "faq": 0,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "fr",
@@ -2608,7 +2904,15 @@
       "from": "/guides/travel-insurance-irish-residents-2027",
       "to": "/guides/travel-insurance-for-irish-travellers-2027",
       "translationKey": "market-ireland",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "fr",
@@ -2650,7 +2954,15 @@
       "from": "/guides/travel-insurance-south-africa",
       "to": "/guides/travel-insurance-south-africa-guide",
       "translationKey": "south-africa",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
     },
     {
       "locale": "fr",
@@ -2685,21 +2997,45 @@
       "from": "/guides/travel-insurance-turkey",
       "to": "/guides/travel-insurance-turkey-essential-guide",
       "translationKey": "turkey",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-voyage-residents-france-2027",
       "to": "/fr/guides/assurance-voyage-france-calendrier-2027",
       "translationKey": "market-france",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "en",
       "from": "/guides/travel-insurance-uk-residents-2027",
       "to": "/guides/uk-travel-insurance-planning-guide-2027",
       "translationKey": "market-uk",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "fr",
@@ -2713,7 +3049,15 @@
       "from": "/guides/travel-insurance-us-residents-2027",
       "to": "/guides/us-travel-insurance-planning-2027",
       "translationKey": "market-usa",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "fr",
@@ -2769,7 +3113,15 @@
       "from": "/guides/how-much-does-travel-insurance-cost",
       "to": "/guides/how-much-does-travel-insurance-cost-factors",
       "translationKey": "cost",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 0,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
     },
     {
       "locale": "en",
