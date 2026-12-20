@@ -57,7 +57,12 @@
         "value": "Seniors en Vacances ANCV : quelles garanties vérifier ?"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "permet aux personnes âgées et à leurs aidants de bénéficier de séjours à tarifs préférentiels.",
+        "value": "propose des séjours tout compris hors transport à tarifs préférentiels ; vérifiez les conditions d’éligibilité des seniors et des aidants auprès de l’ANCV."
+      }
+    ]
   },
   {
     "from": "/guides/how-much-medical-cover-travel-insurance",
@@ -415,7 +420,16 @@
         "value": "Assurance voyage Cuba : soins, assistance et formalités"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Les autorités peuvent exiger une preuve de couverture médicale : vérifiez les conditions à jour auprès du consulat.",
+        "value": "Selon [France Diplomatie](https://www.diplomatie.gouv.fr/fr/information-par-pays/cuba/conseils-aux-voyageurs-entree-sejour), une assurance voyage ou médicale valable à Cuba est exigée. Emportez l’attestation ; vérifiez auprès du consulat les formalités applicables."
+      },
+      {
+        "expected": "; Viator gère la réservation et le paiement.",
+        "value": "; Viator gère la réservation et le paiement et Voyelis peut percevoir une commission."
+      }
+    ]
   },
   {
     "from": "/fr/assurance-voyage/senior",
@@ -775,7 +789,16 @@
         "value": "Carte American Express Gold en France : les garanties voyage à vérifier"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "si la American Express Gold",
+        "value": "si la carte American Express Gold"
+      },
+      {
+        "expected": "Deux contrats ne permettent pas d’être indemnisé deux fois pour la même dépense.",
+        "value": "Pour les garanties indemnitaires, les remboursements cumulés ne doivent pas dépasser le préjudice ; vérifiez séparément les prestations forfaitaires."
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-croisiere",
@@ -850,7 +873,38 @@
         "value": "Assurance voyage pour visiter la France : soins et ski"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "la gratuité des soins n'existe pas, même pour les ressortissants européens munis de la Carte Européenne d'Assurance Maladie (CEAM).",
+        "value": "la Carte européenne d’assurance maladie (CEAM) n’assure pas la gratuité de tous les soins : elle dépend de l’affiliation et donne accès aux soins médicalement nécessaires selon les règles françaises."
+      },
+      {
+        "expected": "Une assurance voyage complémentaire est donc indispensable pour couvrir ces frais restants et, idéalement, bénéficier d'une prise en charge directe par l'assureur auprès des établissements hospitaliers.",
+        "value": "Vérifiez si votre complémentaire ou une assurance voyage peut couvrir certains frais restants, ainsi que les conditions de paiement direct."
+      },
+      {
+        "expected": "Les secours sur piste et le transport médicalisé vers une clinique sont des services privés facturés par les stations de ski.",
+        "value": "Les secours sur piste peuvent être facturés séparément ; le transport médicalisé dépend du prestataire et des règles applicables."
+      },
+      {
+        "expected": "Les canicules sont traitées comme des maladies ; vérifiez les conditions",
+        "value": "Vérifiez la couverture des conséquences médicales des canicules et les conditions"
+      },
+      {
+        "expected": "les frais médicaux d'urgence et le rapatriement sanitaire sur l'ensemble de l'espace Schengen.",
+        "value": "les soins urgents, l’hospitalisation d’urgence et le rapatriement pour raisons médicales ou décès, valable dans tous les États concernés pendant le séjour, selon les règles du Code des visas."
+      },
+      {
+        "expected": "Une assurance voyage complète vous protège contre les imprévus financiers, les coûts élevés des secours en montagne et les perturbations de transport, vous permettant de profiter pleinement de votre voyage.",
+        "value": "Une assurance voyage peut compléter votre protection pour les risques admissibles, notamment les secours en montagne et les perturbations de transport, selon les garanties effectivement souscrites."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. Le visiteur est soigné aux mêmes conditions qu’un assuré français, qui paie lui aussi une part. Les honoraires sont remboursés à 70 % du tarif de la Sécurité sociale et l’hospitalisation à 80 % ; dépassements et ticket modérateur restent à sa charge.",
+        "value": "    a: \"La CEAM donne accès aux soins médicalement nécessaires du système public ou conventionné selon les règles locales. Les taux ordinaires sont de 70 % du tarif conventionné pour les soins ambulatoires et 80 % pour l’hospitalisation, sous réserve d’exceptions, participations et dépassements.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-indonesie",
@@ -1018,7 +1072,26 @@
         "value": "Avant de réserver un séjour aux Maldives, vérifiez l’évacuation depuis les atolls, les conditions de plongée et la garantie annulation."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "les hydravions étant cloués au sol après le coucher du soleil.",
+        "value": "les horaires et possibilités de transfert pouvant être limités de nuit."
+      },
+      {
+        "expected": "Les destinations de transfert courantes incluent le Sri Lanka, l'Inde, les Émirats arabes unis ou Singapour. Vérifiez que votre contrat prend en charge ces transferts aux frais réels.",
+        "value": "L’établissement adapté et la destination d’évacuation dépendent de la décision médicale et de l’assistance. Vérifiez les plafonds et transports admissibles."
+      },
+      {
+        "expected": "pour bénéficier de plafonds de garantie et d'une assistance adaptés.",
+        "value": "en vérifiant les limites d’âge, les plafonds et les modalités d’assistance."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: En général seulement si la plongée est incluse ou ajoutée en option et que vous avez plongé dans la limite de votre niveau.",
+        "value": "    a: \"Vérifiez explicitement le caisson hyperbare, l’évacuation, la profondeur et le niveau de plongée autorisés ; une option plongée ne garantit pas à elle seule chaque soin.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-philippines",
@@ -1056,7 +1129,20 @@
         "value": "Assurance voyage Maroc : Atlas, soins et assistance"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Il est impératif de prévoir une garantie de prise en charge directe pour les soins sur place afin d'éviter d'avancer des frais médicaux parfois élevés.",
+        "value": "Vérifiez les éventuels accords de sécurité sociale applicables à votre situation, ainsi que les modalités d’avance ou de paiement direct, qui ne sont pas garanties pour tous les soins."
+      },
+      {
+        "expected": "qui gère la réservation et le paiement. Si vous êtes un voyageur senior",
+        "value": "qui gère la réservation et le paiement ; Voyelis peut percevoir une commission. Si vous êtes un voyageur senior"
+      },
+      {
+        "expected": "pour bénéficier de garanties spécifiques.",
+        "value": "en vérifiant les garanties et conditions réelles."
+      }
+    ]
   },
   {
     "from": "/fr/guides/circuit-vietnam-seniors-15-jours",
@@ -1102,7 +1188,32 @@
         "value": "Assurance voyage Sri Lanka : ETA, soins et déplacements"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Les établissements privés exigent systématiquement un paiement immédiat ou une preuve de prise en charge par votre assureur.",
+        "value": "Les établissements privés peuvent demander une avance ou une garantie de paiement ; ne présumez pas d’un paiement direct."
+      },
+      {
+        "expected": "un **rapatriement aux frais réels**, indispensable en cas de transfert",
+        "value": "des garanties d’évacuation et de rapatriement dont les plafonds et conditions conviennent à un éventuel transfert"
+      },
+      {
+        "expected": "Les safaris, en tant que passager avec un opérateur agréé, sont habituellement inclus.",
+        "value": "Pour les safaris en tant que passager, vérifiez l’activité autorisée et les conditions du contrat."
+      },
+      {
+        "expected": "La dengue est couverte par les assurances voyage au titre des maladies soudaines.",
+        "value": "Une dengue contractée pendant le séjour peut relever des frais médicaux, selon les conditions et exclusions du contrat."
+      },
+      {
+        "expected": "Ces événements ne sont couverts que s'ils n'étaient pas connus ou prévisibles au moment de la souscription.",
+        "value": "Les conséquences médicales et les perturbations du voyage relèvent de garanties distinctes ; vérifiez les événements connus, les exclusions et les conditions."
+      }
+    ],
+    "answerReplacement": {
+      "expected": "L’assurance voyage n’est pas exigée pour le Sri Lanka, mais les hôpitaux privés de Colombo se font payer et les cas graves hors de la capitale doivent être transférés. Demandez l’ETA avant le départ : depuis le 25 mai 2026, elle est gratuite pour 30 jours pour 40 pays, dont la France, la Belgique et la Suisse. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France).",
+      "value": "Selon les formalités vérifiées au 10 décembre 2026, l’assurance voyage n’est pas exigée pour un séjour touristique ordinaire au Sri Lanka. Une évacuation peut toutefois être nécessaire. Depuis le 25 mai 2026, l’ETA touristique de 30 jours est gratuite pour les ressortissants de 40 pays éligibles, dont la France, la Belgique et la Suisse. Exemple du 10/12/2026 : dès 33,34 € pour 14 jours, résidence France, 35 ans, sans annulation."
+    }
   },
   {
     "from": "/fr/guides/vacances-seniors-tout-compris",
@@ -1214,7 +1325,20 @@
         "value": "Assurance voyage Suisse : Alpes, soins et secours"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Toutefois, elle ne couvre pas systématiquement la participation aux frais, l’assistance ou le rapatriement.",
+        "value": "La CEAM concerne les soins médicalement nécessaires dans le cadre du régime local, et ne couvre pas le rapatriement ; vérifiez la participation aux frais et les garanties d’assistance."
+      },
+      {
+        "expected": "Viator gère la réservation et le paiement de ces services.",
+        "value": "Viator gère la réservation et le paiement de ces services ; Voyelis peut percevoir une commission."
+      },
+      {
+        "expected": "pour bénéficier de conditions plus souples.",
+        "value": "en vérifiant précisément les critères d’âge et garanties."
+      }
+    ]
   },
   {
     "from": "/fr/assurance-voyage/long-sejour",
