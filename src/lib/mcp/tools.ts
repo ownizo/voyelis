@@ -27,10 +27,10 @@ export const DISCLOSURE =
     `${SITE.name} receives a commission from ${PARTNER.name} for policies purchased through its links; the traveller pays the same price.`;
 
 /** Languages of the HelloSafe quote and subscription funnel. */
-const ATLAS_LANGUAGES = ['bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'et', 'fi', 'fr', 'hr', 'hu', 'is', 'it', 'lt', 'lv', 'mt', 'nl', 'no', 'pl', 'pt', 'ro', 'sk', 'sl', 'sv', 'tr'];
+export const ATLAS_LANGUAGES = ['bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'et', 'fi', 'fr', 'hr', 'hu', 'is', 'it', 'lt', 'lv', 'mt', 'nl', 'no', 'pl', 'pt', 'ro', 'sk', 'sl', 'sv', 'tr'];
 
 /** Friendly trip types → HelloSafe intents. */
-const TRIP_TYPES: Record<string, string> = {
+export const TRIP_TYPES: Record<string, string> = {
     holiday: 'forTourism',
     business: 'forTourism',
     schengen_visa: 'schengenArea',
@@ -47,7 +47,7 @@ const TRIP_TYPES: Record<string, string> = {
 };
 
 /** Default price currency by country of residence (otherwise EUR). */
-const RESIDENCE_CURRENCY: Record<string, string> = { GB: 'GBP', US: 'USD', CA: 'CAD', AU: 'AUD', NZ: 'NZD', CH: 'CHF', LI: 'CHF', SE: 'SEK', NO: 'NOK', DK: 'DKK', PL: 'PLN', CZ: 'CZK', HU: 'HUF', RO: 'RON', BG: 'BGN', SG: 'SGD', HK: 'HKD', JP: 'JPY', IN: 'INR', BR: 'BRL', MX: 'MXN', ZA: 'ZAR', AE: 'AED', IL: 'ILS', TR: 'TRY' };
+export const RESIDENCE_CURRENCY: Record<string, string> = { GB: 'GBP', US: 'USD', CA: 'CAD', AU: 'AUD', NZ: 'NZD', CH: 'CHF', LI: 'CHF', SE: 'SEK', NO: 'NOK', DK: 'DKK', PL: 'PLN', CZ: 'CZK', HU: 'HUF', RO: 'RON', BG: 'BGN', SG: 'SGD', HK: 'HKD', JP: 'JPY', IN: 'INR', BR: 'BRL', MX: 'MXN', ZA: 'ZAR', AE: 'AED', IL: 'ILS', TR: 'TRY' };
 
 export class ToolInputError extends Error {
     /** Safe reason code (input_invalid, input_invalid:<field>, or not_found). Never includes the invalid value. */
@@ -148,7 +148,7 @@ function compactGuarantees(g: Json | undefined): Json {
     }
     return out;
 }
-function formatOffer(o: Json, guaranteeCurrency?: string): Json {
+export function formatOffer(o: Json, guaranteeCurrency?: string): Json {
     return {
         offer_id: o.id,
         rank: o.position,

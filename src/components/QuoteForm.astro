@@ -1,13 +1,17 @@
 ---
 import type { Locale } from '../i18n/routes';
-import { pagePath } from '../i18n/routes';
+import { pagePath, LOCALE_META } from '../i18n/routes';
 import { t } from '../i18n/ui';
+import { quoteUI, QUOTE_PURPOSES } from '../i18n/quote';
+import { countries } from '../lib/countries';
 import type { ComparePrefill } from '../lib/markdown';
 
 /**
- * HelloSafe comparison widget (embedded iframe, loaded by https://atlas.hellosafe.com/widget.js).
- * Quotes and purchase happen inside the widget. Residence follows ?residence=, then the visitor's country, then the site language.
- * ?destinations=, ?ages=, ?purpose= and the page's `defaults` are copied onto the iframe URL (the loader itself only forwards residence and trip type).
+ * Voyelis travel insurance comparator, on the HelloSafe Atlas API (src/pages/api/quote.ts and checkout.ts).
+ * The form and the offers are drawn by Voyelis; when the traveller chooses an offer, the HelloSafe checkout for that exact quote
+ * opens in a window on the same page (iframe, embed=1), where they enter their details and pay. Nothing is bought on Voyelis.
+ * Residence follows ?residence=, then the visitor's country (/api/geo), then the site language.
+ * ?destinations=, ?ages=, ?purpose=, ?cancellation=1, ?extreme=1 and the page's `defaults` prefill the form.
  * After a quote, and only if the visitor has not paid, a single email field offers the comparison link and a 5% promo code by email
  * (src/pages/api/lead.ts), with one reminder 24 hours later and nothing else. Voyelis does not phone and does not handle claims.
  */
@@ -20,15 +24,97 @@ interface Props {
 const { locale, defaults = {}, compact = false } = Astro.props;
 const RESIDENCE: Record<Locale, string> = { en: 'GB', de: 'DE', fr: 'FR', es: 'ES', nl: 'NL', pl: 'PL', sv: 'SE', da: 'DK' };
 const ui = t(locale);
+const q = quoteUI(locale);
 const lead = ui.lead;
+const intl = LOCALE_META[locale].intl;
+const list = countries(intl);
+const purpose = defaults.cancellation && !defaults.purpose ? 'cancellation' : (defaults.purpose ?? 'leisure');
+const config = { lang: locale, intl, ui: q };
 ---
 
 <p class:list={['mb-3 text-sm font-semibold text-ink', compact && 'hidden sm:block']}>{ui.cta.secure}</p>
-<div id="quote-widget" class="card relative min-h-[420px] overflow-hidden bg-white p-1.5 sm:p-4" data-lang={locale} data-residence={RESIDENCE[locale]} data-purpose={defaults.purpose ?? ''} data-cancellation={defaults.cancellation ? '1' : ''} data-extreme={defaults.extreme ? '1' : ''} data-destinations={(defaults.destinations ?? []).join(',')} data-ages={(defaults.ages ?? []).join(',')}>
-    <div data-loader class="pointer-events-none absolute inset-x-0 top-24 flex justify-center" aria-hidden="true">
-        <span class="h-8 w-8 animate-spin rounded-full border-[3px] border-lagoon/20 border-t-lagoon"></span>
+<div
+    id="quote-widget"
+    class="card relative bg-white p-4 sm:p-6"
+    data-config={JSON.stringify(config)}
+    data-residence={RESIDENCE[locale]}
+    data-purpose={purpose}
+    data-cancellation={defaults.cancellation ? '1' : ''}
+    data-extreme={defaults.extreme ? '1' : ''}
+    data-destinations={(defaults.destinations ?? []).join(',')}
+    data-ages={(defaults.ages ?? []).join(',')}
+>
+    <form id="vq-form" class="grid gap-4" novalidate>
+        <div>
+            <label class="field-label" for="vq-residence">{q.residence}</label>
+            <select id="vq-residence" class="field" required>
+                {list.map((c) => <option value={c.code}>{c.name}</option>)}
+            </select>
+        </div>
+        <div>
+            <label class="field-label" for="vq-dest">{q.destinations}</label>
+            <ul id="vq-chips" class="mb-2 flex flex-wrap gap-2 empty:hidden" aria-live="polite"></ul>
+            <select id="vq-dest" class="field">
+                <option value="">{q.addDestination}</option>
+            </select>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+            <div>
+                <label class="field-label" for="vq-start">{q.departure}</label>
+                <input id="vq-start" type="date" class="field" required />
+            </div>
+            <div>
+                <label class="field-label" for="vq-end">{q.return}</label>
+                <input id="vq-end" type="date" class="field" required />
+            </div>
+        </div>
+        <fieldset>
+            <legend class="field-label">{q.ages}</legend>
+            <div id="vq-ages" class="flex flex-wrap items-center gap-2"></div>
+            <button type="button" id="vq-add-age" class="mt-2 text-sm font-semibold text-lagoon-deep underline underline-offset-4">{q.addTraveller}</button>
+        </fieldset>
+        <div>
+            <label class="field-label" for="vq-purpose">{q.purpose}</label>
+            <select id="vq-purpose" class="field">
+                {QUOTE_PURPOSES.map((k) => <option value={k} selected={k === purpose}>{q.purposes[k]}</option>)}
+            </select>
+        </div>
+        <div class="grid gap-2 text-sm">
+            <label class="flex items-center gap-2"><input id="vq-cancel" type="checkbox" class="h-4 w-4 accent-lagoon" /> {q.cancellation}</label>
+            <div id="vq-cost-wrap" hidden>
+                <label class="field-label mt-1" for="vq-cost">{q.tripCost}</label>
+                <input id="vq-cost" type="number" min="1" step="1" inputmode="numeric" class="field" />
+            </div>
+            <label class="flex items-center gap-2"><input id="vq-extreme" type="checkbox" class="h-4 w-4 accent-lagoon" /> {q.extreme}</label>
+        </div>
+        <p id="vq-error" class="hidden text-sm font-semibold text-danger" role="alert"></p>
+        <button type="submit" class="btn-cta w-full py-3.5 text-base">{q.submit}</button>
+    </form>
+
+    <div id="vq-loading" class="hidden py-10 text-center text-sm font-semibold text-ink-soft" role="status">
+        <span class="mx-auto mb-3 block h-8 w-8 animate-spin rounded-full border-[3px] border-lagoon/20 border-t-lagoon"></span>
+        {q.loading}
     </div>
+
+    <section id="vq-results" class="hidden" aria-live="polite">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+            <p id="vq-count" class="font-bold text-ink"></p>
+            <button type="button" id="vq-edit" class="text-sm font-semibold text-lagoon-deep underline underline-offset-4">{q.edit}</button>
+        </div>
+        <p id="vq-summary" class="mb-3 text-sm text-ink-soft"></p>
+        <div class="mb-4 flex items-center gap-2">
+            <label for="vq-sort" class="text-xs font-bold uppercase tracking-[0.12em] text-ink-soft">{q.sort}</label>
+            <select id="vq-sort" class="rounded-lg border border-ink/15 bg-white px-3 py-2 text-sm">
+                <option value="rank">{q.sortRecommended}</option>
+                <option value="price">{q.sortPrice}</option>
+                <option value="medical">{q.sortMedical}</option>
+            </select>
+        </div>
+        <ol id="vq-list" class="grid gap-3"></ol>
+        <button type="button" id="vq-more" class="btn-ghost mt-4 hidden w-full py-3">{q.showMore}</button>
+    </section>
 </div>
+
 <form id="quote-followup" class="mt-4 hidden rounded-3xl border border-ink/10 bg-white p-5" hidden>
     <p class="font-bold">{lead.title}</p>
     <p class="mt-1 text-sm leading-relaxed text-ink-soft">{lead.text}</p>
@@ -42,48 +128,162 @@ const lead = ui.lead;
     <p data-error class="mt-3 hidden text-sm font-semibold text-coral">{lead.error}</p>
 </form>
 
+<div id="vq-checkout" class="fixed inset-0 z-50 hidden items-stretch justify-center bg-ink/60 sm:items-center sm:p-6" role="dialog" aria-modal="true" aria-labelledby="vq-checkout-title">
+    <div class="flex h-[100dvh] w-full max-w-5xl flex-col overflow-hidden bg-white sm:h-[92vh] sm:rounded-3xl">
+        <div class="flex items-center justify-between gap-3 border-b border-ink/10 px-4 py-3">
+            <div class="min-w-0">
+                <p id="vq-checkout-title" class="truncate text-sm font-bold text-ink">{q.checkoutTitle}</p>
+                <p class="hidden truncate text-xs text-ink-soft sm:block">{q.checkoutNote}</p>
+            </div>
+            <div class="flex shrink-0 items-center gap-3">
+                <a id="vq-newtab" href="#" target="_blank" rel="noopener" class="hidden text-xs font-semibold text-lagoon-deep underline sm:inline">{q.newTab}</a>
+                <button type="button" id="vq-close" class="rounded-full bg-ink px-4 py-2 text-sm font-semibold text-paper">{q.close}</button>
+            </div>
+        </div>
+        <iframe id="vq-frame" title={q.checkoutTitle} class="w-full flex-1 border-0" allow="payment *; clipboard-write"></iframe>
+    </div>
+</div>
+
 <script>
-    const REF = 'j7vbdj9a-78xexiei';
-    const INTENT: Record<string, string> = {
-        leisure: 'forTourism',
-        business: 'forTourism',
-        cruise: 'forTourism',
-        annual: 'annual',
-        schengen: 'schengenArea',
-        cancellation: 'cancellation',
-        study: 'studyInternship',
-        'working-holiday': 'whv',
-        humanitarian: 'humanitarian'
+    type Offer = {
+        id: number;
+        insurer?: string;
+        name?: string;
+        price: { amount: number; currency: string; is_starting_price?: boolean };
+        coverCurrency?: string;
+        medical: number;
+        cover: Record<string, { state: string; value?: number | string; franchise?: number | string }>;
+        included: string[];
+        documents?: { ipid?: string; terms?: string };
+        rank?: number;
     };
     type Payload = Record<string, unknown>;
     const pick = (d: Payload, keys: string[]) => keys.map((k) => d[k]).find((v) => v !== undefined && v !== null && v !== '');
+    const track = (e: string, p?: Record<string, unknown>) => ((window as any).vyTrack as ((e: string, p?: Record<string, unknown>) => void) | undefined)?.(e, p);
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
     const root = document.getElementById('quote-widget');
     if (root && !root.dataset.mounted) {
         root.dataset.mounted = '1';
+        const cfg = JSON.parse(root.dataset.config!);
+        const ui = cfg.ui;
+        const lang: string = cfg.lang;
+        const intl: string = cfg.intl;
         const params = new URLSearchParams(location.search);
-        const residenceParam = (params.get('residence') ?? '').toUpperCase();
-        const purpose = params.get('purpose') || (params.get('cancellation') === '1' ? 'cancellation' : '') || root.dataset.purpose || (root.dataset.cancellation ? 'cancellation' : '');
         const isCode = (c: unknown): c is string => typeof c === 'string' && /^[A-Z]{2}$/.test(c);
-        const codes = (raw: string) =>
-            raw
-                .toUpperCase()
-                .split(',')
-                .map((s) => s.trim())
-                .filter((c) => isCode(c));
-        const ages = (params.get('ages') || root.dataset.ages || '')
-            .split(',')
-            .map((s) => s.trim())
-            .filter((s) => /^\d{1,3}$/.test(s) && Number(s) <= 120);
-        const destinations = codes(params.get('destinations') || root.dataset.destinations || '');
-        const extreme = params.get('extreme') === '1' || root.dataset.extreme === '1';
+        const codes = (raw: string) => raw.toUpperCase().split(',').map((s) => s.trim()).filter(isCode);
 
-        // Country of residence: ?residence= → visitor's country (cached per session) → site language.
+        const form = $<HTMLFormElement>('vq-form');
+        const residenceEl = $<HTMLSelectElement>('vq-residence');
+        const destEl = $<HTMLSelectElement>('vq-dest');
+        const chips = $<HTMLUListElement>('vq-chips');
+        const startEl = $<HTMLInputElement>('vq-start');
+        const endEl = $<HTMLInputElement>('vq-end');
+        const agesEl = $<HTMLDivElement>('vq-ages');
+        const purposeEl = $<HTMLSelectElement>('vq-purpose');
+        const cancelEl = $<HTMLInputElement>('vq-cancel');
+        const costWrap = $<HTMLDivElement>('vq-cost-wrap');
+        const costEl = $<HTMLInputElement>('vq-cost');
+        const extremeEl = $<HTMLInputElement>('vq-extreme');
+        const errorEl = $<HTMLParagraphElement>('vq-error');
+        const loading = $<HTMLDivElement>('vq-loading');
+        const results = $<HTMLElement>('vq-results');
+        const listEl = $<HTMLOListElement>('vq-list');
+        const sortEl = $<HTMLSelectElement>('vq-sort');
+        const moreEl = $<HTMLButtonElement>('vq-more');
+        const names = new Map([...residenceEl.options].map((o) => [o.value, o.text]));
+
+        // ---------- destinations ----------
+        for (const o of residenceEl.options) destEl.add(new Option(o.text, o.value));
+        const destinations: string[] = [];
+        function renderChips() {
+            chips.replaceChildren(
+                ...destinations.map((c) => {
+                    const li = document.createElement('li');
+                    li.className = 'inline-flex items-center gap-1 rounded-full bg-mist px-3 py-1 text-sm font-semibold text-ink';
+                    li.textContent = names.get(c) ?? c;
+                    const x = document.createElement('button');
+                    x.type = 'button';
+                    x.className = 'ml-1 text-ink-soft hover:text-ink';
+                    x.setAttribute('aria-label', `${ui.remove} ${names.get(c) ?? c}`);
+                    x.textContent = '×';
+                    x.onclick = () => {
+                        destinations.splice(destinations.indexOf(c), 1);
+                        renderChips();
+                    };
+                    li.append(x);
+                    return li;
+                })
+            );
+        }
+        const addDestination = (c: string) => {
+            if (names.has(c) && !destinations.includes(c) && destinations.length < 20) destinations.push(c);
+            renderChips();
+        };
+        destEl.addEventListener('change', () => {
+            if (destEl.value) addDestination(destEl.value);
+            destEl.value = '';
+        });
+        codes(params.get('destinations') || root.dataset.destinations || '').forEach(addDestination);
+
+        // ---------- travellers ----------
+        function addAge(value = '') {
+            if (agesEl.querySelectorAll('input').length >= 10) return;
+            const wrap = document.createElement('span');
+            wrap.className = 'inline-flex items-center gap-1';
+            const input = document.createElement('input');
+            input.type = 'number';
+            input.min = '0';
+            input.max = '120';
+            input.inputMode = 'numeric';
+            input.placeholder = ui.age;
+            input.setAttribute('aria-label', ui.age);
+            input.className = 'field !w-20 !min-h-11 !px-3 text-center';
+            input.value = value;
+            wrap.append(input);
+            if (agesEl.children.length) {
+                const x = document.createElement('button');
+                x.type = 'button';
+                x.className = 'px-1 text-lg text-ink-soft hover:text-ink';
+                x.setAttribute('aria-label', ui.remove);
+                x.textContent = '×';
+                x.onclick = () => wrap.remove();
+                wrap.append(x);
+            }
+            agesEl.append(wrap);
+            return input;
+        }
+        const prefillAges = (params.get('ages') || root.dataset.ages || '').split(',').map((s) => s.trim()).filter((s) => /^\d{1,3}$/.test(s) && Number(s) <= 120);
+        (prefillAges.length ? prefillAges : ['']).slice(0, 10).forEach((a) => addAge(a));
+        $('vq-add-age').addEventListener('click', () => addAge()?.focus());
+
+        // ---------- dates, purpose, options ----------
+        const today = new Date().toISOString().slice(0, 10);
+        startEl.min = today;
+        endEl.min = today;
+        startEl.addEventListener('change', () => {
+            endEl.min = startEl.value || today;
+            if (endEl.value && endEl.value < startEl.value) endEl.value = startEl.value;
+        });
+        const urlPurpose = params.get('purpose') || (params.get('cancellation') === '1' ? 'cancellation' : '');
+        if (urlPurpose && [...purposeEl.options].some((o) => o.value === urlPurpose)) purposeEl.value = urlPurpose;
+        cancelEl.checked = params.get('cancellation') === '1' || root.dataset.cancellation === '1' || purposeEl.value === 'cancellation';
+        extremeEl.checked = params.get('extreme') === '1' || root.dataset.extreme === '1';
+        const syncCost = () => {
+            if (purposeEl.value === 'cancellation') cancelEl.checked = true;
+            costWrap.hidden = !cancelEl.checked;
+        };
+        purposeEl.addEventListener('change', syncCost);
+        cancelEl.addEventListener('change', syncCost);
+        syncCost();
+
+        // ---------- residence: ?residence= → visitor's country (cached per session) → site language ----------
         let source = 'language';
         async function detectResidence(): Promise<string> {
-            if (isCode(residenceParam)) {
+            const fromParam = (params.get('residence') ?? '').toUpperCase();
+            if (isCode(fromParam) && names.has(fromParam)) {
                 source = 'param';
-                return residenceParam;
+                return fromParam;
             }
             try {
                 const cached = sessionStorage.getItem('vy-geo');
@@ -95,10 +295,7 @@ const lead = ui.lead;
                 /* storage unavailable */
             }
             try {
-                const ctrl = new AbortController();
-                const timer = setTimeout(() => ctrl.abort(), 1500);
-                const res = await fetch('/api/geo', { signal: ctrl.signal, cache: 'no-store' });
-                clearTimeout(timer);
+                const res = await fetch('/api/geo', { signal: AbortSignal.timeout(1500), cache: 'no-store' });
                 const country = res.ok ? (await res.json())?.country : null;
                 try {
                     sessionStorage.setItem('vy-geo', isCode(country) ? country : '');
@@ -114,99 +311,254 @@ const lead = ui.lead;
             }
             return root!.dataset.residence!;
         }
-
-        const loader = root.querySelector('[data-loader]');
-        const hideLoader = () => loader?.remove();
-        setTimeout(hideLoader, 10000);
-        // The official loader only forwards residence and trip type. Copy destination, ages and options onto the iframe once.
-        const patchFrame = (frame: HTMLIFrameElement) => {
-            if (frame.dataset.vyPatched || !frame.src) return;
-            frame.dataset.vyPatched = '1';
-            try {
-                const url = new URL(frame.src);
-                if (destinations.length && !url.searchParams.has('arrivalCountries')) url.searchParams.set('arrivalCountries', destinations.join(','));
-                if (ages.length && !url.searchParams.has('ages')) url.searchParams.set('ages', ages.join(','));
-                if (purpose === 'annual' && !url.searchParams.has('isAnnual')) url.searchParams.set('isAnnual', 'true');
-                if (extreme && !url.searchParams.has('shouldCoverExtremeSports')) url.searchParams.set('shouldCoverExtremeSports', 'true');
-                if (url.toString() !== frame.src) frame.src = url.toString();
-            } catch {
-                /* the loader's own URL stands */
-            }
-        };
-        new MutationObserver((_, obs) => {
-            const frame = root.querySelector('iframe');
-            if (!frame) return;
-            obs.disconnect();
-            patchFrame(frame);
-            frame.addEventListener('load', hideLoader, { once: true });
-        }).observe(root, { childList: true, subtree: true });
-
-        detectResidence().then((residence) => {
-            const s = document.createElement('script');
-            s.src = 'https://atlas.hellosafe.com/widget.js';
-            s.async = true;
-            s.dataset.ref = REF;
-            s.dataset.lang = root.dataset.lang!;
-            s.dataset.residence = residence;
-            if (INTENT[purpose]) s.dataset.intent = INTENT[purpose];
-            s.dataset.bg = 'transparent';
-            s.dataset.contact = 'off';
-            s.dataset.height = window.matchMedia('(max-width: 639px)').matches ? '900' : '1100';
-            root.appendChild(s);
-            const track = (window as any).vyTrack as ((e: string, p?: Record<string, unknown>) => void) | undefined;
-            track?.('widget_residence', { residence, source });
-            // Lets other blocks of the page (ProductPicks.astro) follow the residence the widget opens with.
+        const announceResidence = (residence: string) => {
+            // Lets other blocks of the page (ProductPicks.astro) follow the visitor's residence.
             (window as any).vyResidence = residence;
             window.dispatchEvent(new CustomEvent('vy:residence', { detail: { residence } }));
+        };
+        residenceEl.value = root.dataset.residence!;
+        detectResidence().then((residence) => {
+            if (names.has(residence) && !residenceEl.dataset.touched) residenceEl.value = residence;
+            track('widget_residence', { residence: residenceEl.value, source });
+            announceResidence(residenceEl.value);
+        });
+        residenceEl.addEventListener('change', () => {
+            residenceEl.dataset.touched = '1';
+            announceResidence(residenceEl.value);
         });
 
+        // ---------- formatting ----------
+        const money = (amount: number, currency: string, digits?: number) => {
+            try {
+                return new Intl.NumberFormat(intl, { style: 'currency', currency, maximumFractionDigits: digits ?? (Number.isInteger(amount) ? 0 : 2), minimumFractionDigits: digits === 0 ? 0 : undefined }).format(amount);
+            } catch {
+                return `${amount} ${currency}`;
+            }
+        };
+        const coverText = (g: Offer['cover'][string], currency?: string) => {
+            let v: string;
+            if (g.state === 'value' && typeof g.value === 'number') v = currency ? money(g.value, currency, 0) : g.value.toLocaleString(intl);
+            else if (g.state === 'value' && g.value) v = String(g.value);
+            else if (g.state === 'actual_costs') v = ui.actualCosts;
+            else if (g.state === 'unlimited') v = ui.unlimited;
+            else v = ui.included;
+            const f = g.franchise;
+            if (f !== undefined && f !== null && f !== '' && f !== 0) v += ` (${ui.excess} ${typeof f === 'number' && currency ? money(f, currency, 0) : f})`;
+            return v;
+        };
+        const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]!);
+        const safeUrl = (u?: string) => (u && /^https:\/\//.test(u) ? u : '');
+
+        // ---------- quote ----------
+        let state: { key: string; offers: Offer[]; shown: number; purpose: string; trip: Record<string, unknown> } | null = null;
+        const PAGE = 6;
+
+        function showError(msg: string) {
+            errorEl.textContent = msg;
+            errorEl.classList.remove('hidden');
+        }
+        function setView(view: 'form' | 'loading' | 'results') {
+            form.classList.toggle('hidden', view !== 'form');
+            loading.classList.toggle('hidden', view !== 'loading');
+            results.classList.toggle('hidden', view !== 'results');
+        }
+        function sorted(offers: Offer[]) {
+            const s = [...offers];
+            if (sortEl.value === 'price') s.sort((a, b) => a.price.amount - b.price.amount);
+            else if (sortEl.value === 'medical') s.sort((a, b) => b.medical - a.medical || a.price.amount - b.price.amount);
+            else s.sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
+            return s;
+        }
+        function renderOffers() {
+            if (!state) return;
+            const offers = sorted(state.offers).slice(0, state.shown);
+            listEl.innerHTML = offers
+                .map((o) => {
+                    const cover = Object.entries(o.cover)
+                        .map(([slug, g]) => `<li class="flex justify-between gap-3"><span class="text-ink-soft">${esc(ui.cover[slug] ?? slug)}</span><span class="text-right font-semibold text-ink">${esc(coverText(g, o.coverCurrency))}</span></li>`)
+                        .join('');
+                    const docs = [safeUrl(o.documents?.ipid) && `<a href="${esc(o.documents!.ipid)}" target="_blank" rel="noopener nofollow" class="underline">${esc(ui.ipid)}</a>`, safeUrl(o.documents?.terms) && `<a href="${esc(o.documents!.terms)}" target="_blank" rel="noopener nofollow" class="underline">${esc(ui.terms)}</a>`]
+                        .filter(Boolean)
+                        .join(' · ');
+                    return `<li class="rounded-2xl border border-ink/10 bg-paper/60 p-4">
+  <div class="flex items-start justify-between gap-3">
+    <div class="min-w-0"><p class="text-xs font-bold uppercase tracking-[0.1em] text-ink-soft">${esc(o.insurer)}</p><p class="font-bold text-ink">${esc(o.name)}</p></div>
+    <div class="shrink-0 text-right"><p class="text-xl font-extrabold text-ink">${o.price.is_starting_price ? `<span class="text-xs font-semibold text-ink-soft">${esc(ui.from)} </span>` : ''}${esc(money(o.price.amount, o.price.currency, 2))}</p><p class="text-[11px] text-ink-soft">${esc(ui.total)}</p></div>
+  </div>
+  ${cover ? `<ul class="mt-3 grid gap-1 text-sm">${cover}</ul>` : ''}
+  <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+    <p class="text-xs text-lagoon-deep">${docs}</p>
+    <button type="button" data-offer="${o.id}" class="btn-cta px-5 py-2.5 text-sm">${esc(ui.choose)}</button>
+  </div>
+</li>`;
+                })
+                .join('');
+            moreEl.classList.toggle('hidden', state.shown >= state.offers.length);
+        }
+        sortEl.addEventListener('change', () => {
+            renderOffers();
+            track('quote_sorted', { sort: sortEl.value });
+        });
+        moreEl.addEventListener('click', () => {
+            if (!state) return;
+            state.shown += PAGE;
+            renderOffers();
+        });
+        $('vq-edit').addEventListener('click', () => {
+            setView('form');
+            form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+
+        form.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            errorEl.classList.add('hidden');
+            const ages = [...agesEl.querySelectorAll<HTMLInputElement>('input')].map((i) => i.value.trim()).filter((v) => v !== '');
+            const purpose = purposeEl.value;
+            const cancellation = cancelEl.checked || purpose === 'cancellation';
+            const body = {
+                residence: residenceEl.value,
+                destinations: [...destinations],
+                start: startEl.value,
+                end: endEl.value,
+                ages: ages.map(Number),
+                purpose,
+                cancellation,
+                tripCost: cancellation ? Number(costEl.value) : undefined,
+                extreme: extremeEl.checked,
+                lang
+            };
+            if (!body.destinations.length) return showError(ui.errors.destinations);
+            if (!body.start || body.start < today) return showError(ui.errors.start);
+            if (!body.end || body.end < body.start) return showError(ui.errors.end);
+            if (!ages.length || ages.length !== agesEl.querySelectorAll('input').length || body.ages.some((n) => !Number.isInteger(n) || n < 0 || n > 120)) return showError(ui.errors.ages);
+            if (cancellation && !(Number(costEl.value) > 0)) return showError(ui.errors.tripCost);
+
+            setView('loading');
+            try {
+                const res = await fetch('/api/quote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+                const data = await res.json().catch(() => ({}));
+                if (res.status === 400) {
+                    setView('form');
+                    return showError(ui.errors[data.field] ?? ui.errors.trip);
+                }
+                if (!res.ok) throw new Error(data.error || 'unavailable');
+                state = { key: data.key, offers: data.offers ?? [], shown: PAGE, purpose, trip: body };
+                sortEl.value = 'rank';
+                $('vq-count').textContent = state.offers.length ? ui.found.replace('{n}', String(state.offers.length)) : ui.none;
+                const dateFmt = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'short' });
+                $('vq-summary').textContent = [
+                    `${names.get(body.residence)} → ${body.destinations.map((c) => names.get(c)).join(', ')}`,
+                    `${dateFmt.format(new Date(body.start))} – ${dateFmt.format(new Date(body.end))}`,
+                    `${ui.ages}: ${ages.join(', ')}`
+                ].join(' · ');
+                renderOffers();
+                setView('results');
+                results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                track('hellosafe_quote_viewed', { purpose, offers: state.offers.length, residence: body.residence, destinations: body.destinations.join(',') });
+                if (state.offers.length) showFollowUp();
+            } catch {
+                setView('form');
+                showError(ui.unavailable);
+            }
+        });
+
+        // ---------- checkout window ----------
+        const modal = $<HTMLDivElement>('vq-checkout');
+        const frame = $<HTMLIFrameElement>('vq-frame');
+        const newTab = $<HTMLAnchorElement>('vq-newtab');
+        let lastFocus: HTMLElement | null = null;
+        function openCheckout(embedUrl: string, url: string) {
+            lastFocus = document.activeElement as HTMLElement | null;
+            frame.src = embedUrl;
+            newTab.href = url;
+            newTab.classList.remove('hidden');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.documentElement.style.overflow = 'hidden';
+            $('vq-close').focus();
+        }
+        function closeCheckout() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            frame.src = 'about:blank';
+            document.documentElement.style.overflow = '';
+            lastFocus?.focus();
+        }
+        $('vq-close').addEventListener('click', closeCheckout);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeCheckout();
+        });
+
+        listEl.addEventListener('click', async (event) => {
+            const button = (event.target as HTMLElement).closest<HTMLButtonElement>('button[data-offer]');
+            if (!button || !state) return;
+            const offerId = Number(button.dataset.offer);
+            const offer = state.offers.find((o) => o.id === offerId);
+            const label = button.textContent;
+            button.disabled = true;
+            button.textContent = ui.opening;
+            track('hellosafe_offer_clicked', { purpose: state.purpose, insurer: offer?.insurer, value: offer?.price.amount, currency: offer?.price.currency });
+            try {
+                const res = await fetch('/api/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key: state.key, offerId, lang }) });
+                const data = await res.json().catch(() => ({}));
+                if (res.status === 410) {
+                    setView('form');
+                    showError(ui.expired);
+                    return;
+                }
+                if (!res.ok || !data.embedUrl) throw new Error('checkout');
+                openCheckout(data.embedUrl, data.url);
+            } catch {
+                alert(ui.unavailable);
+            } finally {
+                button.disabled = false;
+                button.textContent = label;
+            }
+        });
+
+        // ---------- events from the HelloSafe checkout (sale confirmed) ----------
         window.addEventListener('message', (event) => {
             if (event.origin !== 'https://hellosafe.com') return;
-            hideLoader();
             const msg = event.data;
             if (!msg || msg.type !== 'hellosafe:embed:event' || !msg.name) return;
-            const track = (window as any).vyTrack as ((e: string, p?: Record<string, unknown>) => void) | undefined;
+            const purpose = state?.purpose ?? '';
             const data: Payload = msg.data ?? {};
-            // Same names as HelloSafe's own snippet: hellosafe_quote_viewed, hellosafe_offer_clicked, hellosafe_sale_confirmed.
-            track?.(`hellosafe_${msg.name}`, { ...data, purpose });
-            // A confirmed sale also goes out as GA4's standard "purchase" event (key event, revenue).
-            if (msg.name === 'sale_confirmed') {
-                const value = Number(pick(data, ['amount', 'value', 'price', 'total', 'premium']));
-                const currency = pick(data, ['currency', 'currencyCode', 'currency_code']);
-                const transactionId = pick(data, ['orderNumber', 'order_number', 'orderId', 'order_id', 'reference', 'saleId', 'sale_id', 'id']);
-                const insurer = pick(data, ['insurer', 'insurerName', 'insurer_name', 'provider']);
-                // Same sale under the name used for the GA4 key event.
-                track?.('sale_confirmed', {
-                    ...(transactionId ? { transaction_id: String(transactionId) } : {}),
-                    ...(Number.isFinite(value) ? { value } : {}),
-                    ...(currency ? { currency: String(currency).toUpperCase() } : {}),
-                    source_of_sale: 'widget',
-                    purpose
-                });
-                track?.('purchase', {
-                    ...(transactionId ? { transaction_id: String(transactionId) } : {}),
-                    ...(Number.isFinite(value) ? { value } : {}),
-                    ...(currency ? { currency: String(currency).toUpperCase() } : {}),
-                    items: [{ item_name: 'Travel insurance', ...(insurer ? { item_brand: String(insurer) } : {}), item_category: purpose || 'travel' }],
-                    purpose
-                });
-            }
-            const follow = document.getElementById('quote-followup');
-            if (!follow) return;
-            if (msg.name === 'sale_confirmed') {
-                follow.hidden = true;
-                follow.classList.add('hidden');
-                try {
-                    sessionStorage.setItem('vy-lead-bought', '1');
-                    // An email was left earlier in this session: tell the server, so the 24-hour reminder is skipped.
-                    const leadEmail = sessionStorage.getItem('vy-lead-email');
-                    if (leadEmail) fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: leadEmail, bought: true }), keepalive: true }).catch(() => {});
-                } catch {
-                    /* storage unavailable */
-                }
+            if (msg.name !== 'sale_confirmed') {
+                track(`hellosafe_${msg.name}`, { ...data, purpose, source_of_sale: 'api' });
                 return;
             }
-            if (msg.name !== 'quote_viewed' && msg.name !== 'offer_clicked') return;
+            const value = Number(pick(data, ['amount', 'value', 'price', 'total', 'premium']));
+            const currency = pick(data, ['currency', 'currencyCode', 'currency_code']);
+            const transactionId = pick(data, ['orderNumber', 'order_number', 'orderId', 'order_id', 'reference', 'saleId', 'sale_id', 'id']);
+            const insurer = pick(data, ['insurer', 'insurerName', 'insurer_name', 'provider']);
+            const sale = {
+                ...(transactionId ? { transaction_id: String(transactionId) } : {}),
+                ...(Number.isFinite(value) ? { value } : {}),
+                ...(currency ? { currency: String(currency).toUpperCase() } : {}),
+                purpose
+            };
+            track('hellosafe_sale_confirmed', { ...data, purpose });
+            track('sale_confirmed', { ...sale, source_of_sale: 'api' });
+            track('purchase', { ...sale, items: [{ item_name: 'Travel insurance', ...(insurer ? { item_brand: String(insurer) } : {}), item_category: purpose || 'travel' }] });
+            const follow = document.getElementById('quote-followup');
+            if (follow) {
+                follow.hidden = true;
+                follow.classList.add('hidden');
+            }
+            try {
+                sessionStorage.setItem('vy-lead-bought', '1');
+                // An email was left earlier in this session: tell the server, so the 24-hour reminder is skipped.
+                const leadEmail = sessionStorage.getItem('vy-lead-email');
+                if (leadEmail) fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: leadEmail, bought: true }), keepalive: true }).catch(() => {});
+            } catch {
+                /* storage unavailable */
+            }
+        });
+
+        // ---------- email follow-up after a quote ----------
+        function showFollowUp() {
+            const follow = document.getElementById('quote-followup');
+            if (!follow) return;
             try {
                 if (sessionStorage.getItem('vy-lead-bought') || sessionStorage.getItem('vy-lead-sent')) return;
             } catch {
@@ -214,8 +566,7 @@ const lead = ui.lead;
             }
             follow.hidden = false;
             follow.classList.remove('hidden');
-        });
-
+        }
         const follow = document.getElementById('quote-followup') as HTMLFormElement | null;
         follow?.addEventListener('submit', async (event) => {
             event.preventDefault();
@@ -226,18 +577,19 @@ const lead = ui.lead;
             error?.classList.add('hidden');
             const button = follow.querySelector<HTMLButtonElement>('button[type="submit"]');
             if (button) button.disabled = true;
+            const trip = (state?.trip ?? {}) as Record<string, any>;
             try {
                 const res = await fetch('/api/lead', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
                         email,
-                        locale: root.dataset.lang || 'en',
+                        locale: lang,
                         path: location.pathname,
-                        residence: (window as any).vyResidence || root.dataset.residence || '',
-                        purpose,
-                        destinations: destinations.join(','),
-                        ages: ages.join(',')
+                        residence: residenceEl.value,
+                        purpose: state?.purpose ?? purposeEl.value,
+                        destinations: (trip.destinations ?? destinations).join(','),
+                        ages: (trip.ages ?? []).join(',')
                     })
                 });
                 if (!res.ok) throw new Error('lead');
@@ -247,7 +599,7 @@ const lead = ui.lead;
                 } catch {
                     /* storage unavailable */
                 }
-                (window as any).vyTrack?.('lead_saved', { purpose });
+                track('lead_saved', { purpose: state?.purpose });
                 follow.querySelector('div')?.classList.add('hidden');
                 thanks?.classList.remove('hidden');
             } catch {

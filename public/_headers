@@ -32,7 +32,3 @@
   Content-Type: application/ai-catalog+json
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
-
-/teste-checkout.html
-  X-Robots-Tag: noindex, nofollow
-  Cache-Control: no-cache
