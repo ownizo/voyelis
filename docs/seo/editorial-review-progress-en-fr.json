@@ -1,0 +1,3155 @@
+{
+  "asOf": "2026-12-20T04:03:00Z",
+  "scope": "EN/FR 228 migrated Markdown pages plus 2 unchanged homepage URLs",
+  "status": "partial editorial checkpoint — not approval to publish",
+  "definition": "targeted_correction_recorded means a staged patch exists; it does not certify every factual claim or the final rendered page. pending_specific_review means no targeted patch recorded; review needed even if no change ultimately required.",
+  "patchFile": "docs/seo/editorial-review-2026-12-19.json",
+  "stagePatchCount": 208,
+  "remainingWithoutSpecificPatch": 20,
+  "pages": [
+    {
+      "locale": "en",
+      "from": "/travel-insurance/digital-nomads",
+      "to": "/travel-insurance/digital-nomad-insurance-guide",
+      "translationKey": "digital-nomad",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/travel-insurance/long-stay",
+      "to": "/travel-insurance/long-stay-travel-insurance-guide",
+      "translationKey": "long-stay",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/assurance-voyage/etudiant",
+      "to": "/fr/assurance-voyage/assurance-etudiant-etranger",
+      "translationKey": "student",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/assurance-voyage/famille",
+      "to": "/fr/assurance-voyage/assurance-voyage-famille-guide",
+      "translationKey": "family",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/assurance-voyage/long-sejour",
+      "to": "/fr/assurance-voyage/assurance-voyage-longue-duree",
+      "translationKey": "long-stay",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/assurance-voyage/nomade-digital",
+      "to": "/fr/assurance-voyage/assurance-nomade-digital-teleravail",
+      "translationKey": "digital-nomad",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/assurance-voyage/sports-extremes",
+      "to": "/fr/assurance-voyage/assurance-voyage-sports-extremes-guide",
+      "translationKey": "adventure",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/travel-insurance/adventure-sports",
+      "to": "/travel-insurance/extreme-sports-travel-insurance-guide",
+      "translationKey": "adventure",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 3,
+        "answer": 1,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/travel-insurance/students",
+      "to": "/travel-insurance/student-travel-insurance-guide",
+      "translationKey": "student",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/ancv-seniors-en-vacances-assurance",
+      "to": "/fr/guides/ancv-seniors-en-vacances-assurance-voyage",
+      "translationKey": "ancv-senior",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/how-much-medical-cover-travel-insurance",
+      "to": "/guides/choosing-travel-insurance-medical-limit",
+      "translationKey": "medical-cover",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/lost-stolen-luggage-travel-insurance",
+      "to": "/guides/managing-lost-stolen-delayed-luggage-claims",
+      "translationKey": "luggage",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-annulation-toutes-causes-sans-motif",
+      "to": "/fr/guides/guide-assurance-annulation-sans-motif-cfar",
+      "translationKey": "cfar",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-over-75",
+      "to": "/guides/travel-insurance-for-travellers-aged-75-plus",
+      "translationKey": "over-75",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 13,
+        "faq": 3,
+        "answer": 1,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-pre-existing-medical-conditions",
+      "to": "/guides/travel-insurance-pre-existing-medical-conditions-guide",
+      "translationKey": "pre-existing",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-american-express-platinum",
+      "to": "/fr/guides/assurance-voyage-american-express-platinum-guide",
+      "translationKey": "card-american-express-platinum",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 2,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-asie-du-sud-est",
+      "to": "/fr/guides/assurance-voyage-circuit-asie-sud-est",
+      "translationKey": "southeast-asia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-bresil",
+      "to": "/fr/guides/assurance-voyage-bresil-conseils",
+      "translationKey": "brazil",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-carte-bancaire",
+      "to": "/fr/guides/limites-assurance-voyage-carte-bancaire",
+      "translationKey": "credit-card",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "latestReviewNote": "Visa France medical assistance distinct from payment-triggered insurance; Schengen certificate criteria."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-cuba",
+      "to": "/fr/guides/assurance-voyage-cuba-conseils",
+      "translationKey": "cuba",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/assurance-voyage/senior",
+      "to": "/fr/assurance-voyage/assurance-voyage-senior-conseils",
+      "translationKey": "senior",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/annuler-voyage-par-peur",
+      "to": "/fr/guides/annulation-voyage-peur-couverture",
+      "translationKey": "fear-of-travelling",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/medical-evacuation-repatriation",
+      "to": "/guides/medical-evacuation-repatriation-guide",
+      "translationKey": "evacuation-repatriation",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-annulation-voyage",
+      "to": "/fr/guides/fonctionnement-assurance-annulation-voyage",
+      "translationKey": "cancellation",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-over-80",
+      "to": "/guides/travel-insurance-for-travellers-over-80",
+      "translationKey": "over-80",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-american-express-gold",
+      "to": "/fr/guides/assurance-voyage-american-express-gold-guide",
+      "translationKey": "card-american-express-gold",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-canada",
+      "to": "/fr/guides/assurance-voyage-canada-guide-pratique",
+      "translationKey": "canada",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-croisiere",
+      "to": "/fr/guides/assurance-voyage-croisiere-guide",
+      "translationKey": "cruise",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-dubai-emirats",
+      "to": "/fr/guides/assurance-voyage-dubai-emirats-arabes-unis",
+      "translationKey": "uae",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-egypte",
+      "to": "/fr/guides/assurance-voyage-egypte-conseils",
+      "translationKey": "egypt",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-espagne",
+      "to": "/fr/guides/assurance-voyage-espagne-conseils-pratiques",
+      "translationKey": "spain",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-etats-unis",
+      "to": "/fr/guides/assurance-voyage-etats-unis-plafond-medical",
+      "translationKey": "usa",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-france",
+      "to": "/fr/guides/assurance-voyage-visite-france",
+      "translationKey": "france",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-ile-maurice",
+      "to": "/fr/guides/assurance-voyage-ile-maurice-conseils",
+      "translationKey": "mauritius",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-indonesie",
+      "to": "/fr/guides/assurance-voyage-indonesie-hors-bali",
+      "translationKey": "indonesia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/travel-insurance/family",
+      "to": "/travel-insurance/family-travel-insurance-guide",
+      "translationKey": "family",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-croisiere-seniors-plus-75-ans",
+      "to": "/fr/guides/assurance-croisiere-seniors-75-ans-et-plus",
+      "translationKey": "senior-cruise-75",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-australie",
+      "to": "/fr/guides/assurance-voyage-australie-conseils-pratiques",
+      "translationKey": "australia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Australia Medicare agreement eligibility and visa requirements, evacuation terms."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-cambodge",
+      "to": "/fr/guides/assurance-voyage-cambodge-guide-pratique",
+      "translationKey": "cambodia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-italie",
+      "to": "/fr/guides/assurance-voyage-italie-guide-pratique",
+      "translationKey": "italy",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-japon",
+      "to": "/fr/guides/assurance-voyage-japon-conseils-pratiques",
+      "translationKey": "japan",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Japan controlled medicines, emergency 119, reimbursement conditional."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-kenya-tanzanie-safari",
+      "to": "/fr/guides/assurance-voyage-safari-kenya-tanzanie-2027",
+      "translationKey": "kenya-tanzania",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-maldives",
+      "to": "/fr/guides/assurance-voyage-maldives-conseils",
+      "translationKey": "maldives",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-mexique",
+      "to": "/fr/guides/assurance-voyage-mexique-guide-pratique",
+      "translationKey": "mexico",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-obligatoire",
+      "to": "/fr/guides/assurance-voyage-obligatoire-guide-pratique",
+      "translationKey": "mandatory",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-pas-chere-ou-meilleure",
+      "to": "/fr/guides/assurance-voyage-prix-bas-vs-meilleures-garanties",
+      "translationKey": "cheapest-vs-best",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "No automatic price-to-cover association; CEAM and age eligibility."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-philippines",
+      "to": "/fr/guides/assurance-voyage-philippines-guide-pratique",
+      "translationKey": "philippines",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-carte-bancaire-apres-70-ans",
+      "to": "/fr/guides/assurance-voyage-carte-bancaire-apres-70-ans-guide",
+      "translationKey": "card-over-70",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-afrique-du-sud",
+      "to": "/fr/guides/assurance-voyage-afrique-du-sud-conseils",
+      "translationKey": "south-africa",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-maroc",
+      "to": "/fr/guides/assurance-voyage-maroc-guide-pratique",
+      "translationKey": "morocco",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-republique-dominicaine",
+      "to": "/fr/guides/assurance-voyage-republique-dominicaine-guide",
+      "translationKey": "dominican-republic",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-residents-canada-2027",
+      "to": "/fr/guides/assurance-voyage-canadiens-calendrier-2027",
+      "translationKey": "market-canada",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-sri-lanka",
+      "to": "/fr/guides/assurance-voyage-sri-lanka-guide-pratique",
+      "translationKey": "sri-lanka",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/circuit-vietnam-seniors-15-jours",
+      "to": "/fr/guides/circuit-vietnam-15-jours-seniors",
+      "translationKey": "plan-vietnam-senior-tour",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/destinations-europe-seniors-mobilite-reduite",
+      "to": "/fr/guides/voyage-europe-seniors-mobilite-reduite",
+      "translationKey": "plan-accessible-europe",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/destinations-voyager-apres-70-ans",
+      "to": "/fr/guides/conseils-voyage-apres-70-ans",
+      "translationKey": "plan-over-70-destinations",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 1,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/vacances-seniors-tout-compris",
+      "to": "/fr/guides/guide-vacances-seniors-tout-compris",
+      "translationKey": "plan-senior-allinclusive",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/voyage-organise-seniors-seuls",
+      "to": "/fr/guides/conseils-voyage-organise-seniors-seuls",
+      "translationKey": "plan-senior-solo-organized",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-alcool",
+      "to": "/fr/guides/assurance-voyage-et-alcool",
+      "translationKey": "alcohol",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-royaume-uni",
+      "to": "/fr/guides/assurance-voyage-royaume-uni-guide-pratique",
+      "translationKey": "united-kingdom",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "UK ETA £20 at check date, exceptions; CEAM limitations."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-suisse",
+      "to": "/fr/guides/assurance-voyage-suisse-conseils-pratiques",
+      "translationKey": "switzerland",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 1,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/accident-hospitalised-abroad",
+      "to": "/guides/emergency-hospital-care-abroad",
+      "translationKey": "accident-hospital",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/accident-hospitalisation-etranger",
+      "to": "/fr/guides/accident-hospitalisation-etranger-guide-pratique",
+      "translationKey": "accident-hospital",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/accident-voiture-location-etranger",
+      "to": "/fr/guides/accident-voiture-location-etranger-guide",
+      "translationKey": "rental-car",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 2,
+        "body": 0,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/buy-travel-insurance-after-leaving-home",
+      "to": "/guides/buying-travel-insurance-after-departure",
+      "translationKey": "buy-abroad",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 4,
+        "answer": 1,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-annulation-seule-ou-multirisque",
+      "to": "/fr/guides/choisir-entre-assurance-annulation-seule-ou-multirisque",
+      "translationKey": "cancellation-only-vs-full",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/cancel-trip-fear-of-travelling",
+      "to": "/guides/cancellation-due-to-fear-of-travel",
+      "translationKey": "fear-of-travelling",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/cancellation-only-vs-full-travel-insurance",
+      "to": "/guides/cancellation-only-vs-full-travel-insurance-comparison",
+      "translationKey": "cancellation-only-vs-full",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/cheapest-vs-best-travel-insurance",
+      "to": "/guides/cheapest-vs-best-travel-insurance-guide",
+      "translationKey": "cheapest-vs-best",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/credit-card-travel-insurance",
+      "to": "/guides/credit-card-travel-insurance-evaluation",
+      "translationKey": "credit-card",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/cruise-travel-insurance",
+      "to": "/guides/essential-cruise-travel-insurance-guide",
+      "translationKey": "cruise",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/is-travel-insurance-mandatory",
+      "to": "/guides/is-travel-insurance-mandatory-international-trips",
+      "translationKey": "mandatory",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 16,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-covid",
+      "to": "/fr/guides/assurance-voyage-covid-19-guide",
+      "translationKey": "covid",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "COVID medical/cancellation conditions; arbitrary 19-day filler removed."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/is-travel-insurance-worth-it",
+      "to": "/guides/evaluating-travel-insurance-necessity",
+      "translationKey": "worth-it",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "GHIC coverage outside Europe, motor liability exclusions, visa conditions."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/kenya-tanzania-safari-travel-insurance",
+      "to": "/guides/kenya-tanzania-safari-insurance-guide",
+      "translationKey": "kenya-tanzania",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-laponie",
+      "to": "/fr/guides/assurance-voyage-laponie-2027-guide",
+      "translationKey": "lapland",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/natural-disasters-travel-insurance",
+      "to": "/guides/travel-insurance-natural-disasters-guide",
+      "translationKey": "natural-disasters",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Disaster/known-event exclusions, EU airline rights and package travel."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-portugal",
+      "to": "/fr/guides/assurance-voyage-portugal-guide-pratique",
+      "translationKey": "portugal",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Portugal SNS emergency and non-urgent regional lines, visa criteria."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/rental-car-accident-travel-insurance",
+      "to": "/guides/rental-car-accident-insurance-guide",
+      "translationKey": "rental-car",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Rental vehicle liability/CDW, licensing, safe emergency response."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-insurance-30000-vs-50000",
+      "to": "/guides/schengen-visa-insurance-limits-explained",
+      "translationKey": "schengen-30k-50k",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 13,
+        "faq": 2,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-tunisie",
+      "to": "/fr/guides/assurance-voyage-tunisie-guide-pratique",
+      "translationKey": "tunisia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-turquie",
+      "to": "/fr/guides/assurance-voyage-turquie-guide-pratique",
+      "translationKey": "turkey",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-utile",
+      "to": "/fr/guides/assurance-voyage-utilite-guide",
+      "translationKey": "worth-it",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Ameli possible reimbursement, CEAM, visa wording."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-visa-insurance-indian-citizens",
+      "to": "/guides/schengen-visa-insurance-indian-citizens-guide",
+      "translationKey": "schengen-india",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-voyageur-solo",
+      "to": "/fr/guides/assurance-voyage-voyageur-solo-guide",
+      "translationKey": "solo",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-visa-travel-insurance",
+      "to": "/guides/schengen-visa-travel-insurance-guide",
+      "translationKey": "schengen",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/attestation-assurance-voyage-visa-premier",
+      "to": "/fr/guides/attestation-assurance-visa-premier-guide",
+      "translationKey": "visa-certificate",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/catastrophe-naturelle-assurance-voyage",
+      "to": "/fr/guides/catastrophe-naturelle-assurance-voyage-guide",
+      "translationKey": "natural-disasters",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Disaster exclusions, French package travel law L211-14."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/circuit-maroc-10-jours",
+      "to": "/fr/guides/conseils-circuit-maroc-10-jours",
+      "translationKey": "plan-morocco-10-days",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/comment-comparer-assurance-voyage",
+      "to": "/fr/guides/guide-comparaison-assurance-voyage-efficace",
+      "translationKey": "how-to-compare",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Comparison conditions, assistance and non-universal ordering claims."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-alcohol",
+      "to": "/guides/travel-insurance-alcohol-coverage-guide",
+      "translationKey": "alcohol",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Alcohol exclusion evidence and UK ombudsman case guidance."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/comparatif-assurance-voyage-cartes-bancaires",
+      "to": "/fr/guides/comparatif-assurance-voyage-carte-bancaire-contrat",
+      "translationKey": "card-compare",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Card cover and French cumulative insurance."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-australia",
+      "to": "/guides/travel-insurance-for-australia-guide",
+      "translationKey": "australia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Australia eligibility and working holiday insurance; remote rescue cost not universal."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/deux-assurances-voyage",
+      "to": "/fr/guides/cumul-deux-assurances-voyage-guide",
+      "translationKey": "two-policies",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "France L121-4: immediate notification and indemnity versus fixed benefits."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-bali",
+      "to": "/guides/travel-insurance-bali-guide",
+      "translationKey": "bali",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-brazil",
+      "to": "/guides/travel-insurance-brazil-guide",
+      "translationKey": "brazil",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-canada",
+      "to": "/guides/travel-insurance-canada-guide",
+      "translationKey": "canada",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Canada entry eTA exceptions, super visa eligibility/payment/OSFI requirements."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/hiver-soleil-retraite-destinations",
+      "to": "/fr/guides/guide-hiver-soleil-retraite-long-sejour",
+      "translationKey": "plan-winter-sun-retired",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-dubai-uae",
+      "to": "/guides/travel-insurance-dubai-uae-guide",
+      "translationKey": "uae",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "UAE ICP 5-year visa 180-day local insurance requirement."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/ou-partir-vacances-retraite",
+      "to": "/fr/guides/organiser-vacances-retraite-guide",
+      "translationKey": "plan-retirement-destinations",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/partir-hors-saison-europe",
+      "to": "/fr/guides/voyager-europe-hors-saison-conseils",
+      "translationKey": "plan-europe-offseason",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-france",
+      "to": "/guides/travel-insurance-france-essential-guide",
+      "translationKey": "france",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "France EHIC rates, conditional insurance, Schengen €30,000."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/passer-hiver-portugal-retraite",
+      "to": "/fr/guides/guide-retraite-hiver-portugal",
+      "translationKey": "plan-winter-portugal-retirement",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/prolonger-assurance-voyage-etranger",
+      "to": "/fr/guides/assurance-voyage-expiration-etranger-guide",
+      "translationKey": "extend-abroad",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-indonesia",
+      "to": "/guides/travel-insurance-indonesia-remote-islands",
+      "translationKey": "indonesia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/quand-souscrire-assurance-voyage",
+      "to": "/fr/guides/quand-souscrire-assurance-voyage-guide",
+      "translationKey": "when-to-buy",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/quel-plafond-frais-medicaux-assurance-voyage",
+      "to": "/fr/guides/choisir-plafond-frais-medicaux-assurance-voyage",
+      "translationKey": "medical-cover",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-italy",
+      "to": "/guides/travel-insurance-italy-guide",
+      "translationKey": "italy",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Italy alpine slope liability and helmets, public contracted care, visa criteria."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/rapatriement-evacuation-sanitaire",
+      "to": "/fr/guides/rapatriement-evacuation-sanitaire-guide",
+      "translationKey": "evacuation-repatriation",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-maldives",
+      "to": "/guides/travel-insurance-maldives-essential-guide",
+      "translationKey": "maldives",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/vol-rate-correspondance-assurance-voyage",
+      "to": "/fr/guides/vol-rate-correspondance-manquee-assurance",
+      "translationKey": "missed-flight",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-mexico",
+      "to": "/guides/travel-insurance-mexico-guide",
+      "translationKey": "mexico",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/vol-retarde-annule-assurance-voyage",
+      "to": "/fr/guides/vol-retarde-annule-recours-assurance-voyage",
+      "translationKey": "flight-delay-cancellation",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/voyager-avec-petits-enfants",
+      "to": "/fr/guides/voyager-avec-ses-petits-enfants-guide-pratique",
+      "translationKey": "plan-grandchildren-travel",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-pregnancy",
+      "to": "/guides/travel-insurance-pregnancy-guide",
+      "translationKey": "pregnancy",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-solo-travellers",
+      "to": "/guides/travel-insurance-for-solo-travellers-guide",
+      "translationKey": "solo",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-senior-apres-infarctus",
+      "to": "/fr/guides/assurance-voyage-senior-apres-infarctus-conseils",
+      "translationKey": "senior-heart",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 4,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-spain",
+      "to": "/guides/travel-insurance-spain-guide",
+      "translationKey": "spain",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Spain emergency number corrected from erroneous 24 to 112; visa and exclusions."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-senior-diabete",
+      "to": "/fr/guides/assurance-voyage-senior-diabete-guide-pratique",
+      "translationKey": "senior-diabetes",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 4,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-senior-sans-questionnaire-medical",
+      "to": "/fr/guides/assurance-voyage-senior-sans-questionnaire-medical-guide",
+      "translationKey": "senior-no-questionnaire",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 4,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-usa",
+      "to": "/guides/travel-insurance-usa-medical-cover-guide",
+      "translationKey": "usa",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 12,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "US emergency care and bills, insurance limitations, fresh GB hypothetical quote."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-annulation-maladie-proche",
+      "to": "/fr/guides/assurance-annulation-maladie-proche-guide-pratique",
+      "translationKey": "relative-illness",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 4,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-carte-bancaire-sejour-plus-90-jours",
+      "to": "/fr/guides/assurance-carte-bancaire-limites-long-sejour",
+      "translationKey": "card-over-90-days",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/trip-cancellation-insurance",
+      "to": "/guides/trip-cancellation-insurance-guide",
+      "translationKey": "cancellation",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/two-travel-insurance-policies",
+      "to": "/guides/holding-multiple-travel-insurance-policies",
+      "translationKey": "two-policies",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Overlapping indemnity versus fixed benefits; avoid universal legal claims."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-retraites-hiver-portugal",
+      "to": "/fr/guides/assurance-voyage-retraites-hiver-portugal",
+      "translationKey": "retired-winter-portugal",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/when-to-buy-travel-insurance",
+      "to": "/guides/optimal-timing-for-buying-travel-insurance",
+      "translationKey": "when-to-buy",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 4,
+        "answer": 1,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-ski-sports-hiver",
+      "to": "/fr/guides/assurance-ski-sports-hiver-2027-guide-pratique",
+      "translationKey": "ski",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 2,
+        "answer": 1,
+        "picks": 4
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-albanie",
+      "to": "/fr/guides/assurance-voyage-albanie-guide-pratique",
+      "translationKey": "albania",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-chine",
+      "to": "/fr/guides/assurance-voyage-chine-conseils-pratiques",
+      "translationKey": "china",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-madagascar",
+      "to": "/fr/guides/assurance-voyage-madagascar-guide-pratique",
+      "translationKey": "madagascar",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-montenegro",
+      "to": "/fr/guides/assurance-voyage-montenegro-conseils-pratiques",
+      "translationKey": "montenegro",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-retraites-etranger",
+      "to": "/fr/guides/assurance-voyage-retraites-conseils",
+      "translationKey": "retired-abroad",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-senegal",
+      "to": "/fr/guides/assurance-voyage-senegal-conseils-pratiques",
+      "translationKey": "senegal",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/strikes-civil-unrest-war-terrorism-travel-insurance",
+      "to": "/guides/travel-insurance-strikes-unrest-war-terrorism-guide",
+      "translationKey": "unrest-war",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Strike rights, C-28/20, extraordinary circumstances; outdated Christmas table removed from evergreen copy, historical source retained."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-singapore",
+      "to": "/guides/travel-insurance-singapore-guide",
+      "translationKey": "singapore",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-vietnam",
+      "to": "/guides/vietnam-travel-insurance-guide",
+      "translationKey": "vietnam",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 14,
+        "faq": 3,
+        "answer": 1,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-retraites-hiver-maroc",
+      "to": "/fr/guides/assurance-voyage-retraites-hiver-maroc",
+      "translationKey": "retired-winter-morocco",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 4,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/flight-delay-cancellation-travel-insurance",
+      "to": "/guides/flight-delay-cancellation-insurance-guide",
+      "translationKey": "flight-delay-cancellation",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/how-to-compare-travel-insurance",
+      "to": "/guides/how-to-compare-travel-insurance-policies",
+      "translationKey": "how-to-compare",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-gold-mastercard",
+      "to": "/fr/guides/assurance-voyage-gold-mastercard-guide-pratique",
+      "translationKey": "card-gold-mastercard",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/missed-flight-connection-travel-insurance",
+      "to": "/guides/missed-flight-connection-insurance-guide",
+      "translationKey": "missed-flight",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-grece",
+      "to": "/fr/guides/assurance-voyage-grece-guide-pratique",
+      "translationKey": "greece",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-grossesse",
+      "to": "/fr/guides/assurance-voyage-grossesse-guide-pratique",
+      "translationKey": "pregnancy",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 10,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-travel-insurance-us-citizens",
+      "to": "/guides/schengen-travel-insurance-us-citizens-guide",
+      "translationKey": "schengen-us",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 12,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-mastercard-world-elite",
+      "to": "/fr/guides/assurance-voyage-mastercard-world-elite-guide-pratique",
+      "translationKey": "card-mastercard-world-elite",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-norvege",
+      "to": "/fr/guides/assurance-voyage-norvege-guide-pratique",
+      "translationKey": "norway",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/ski-winter-sports-travel-insurance",
+      "to": "/guides/ski-winter-sports-travel-insurance-2027",
+      "translationKey": "ski",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 1,
+        "picks": 13
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-visa-premier",
+      "to": "/fr/guides/assurance-voyage-visa-premier-guide-pratique",
+      "translationKey": "card-visa-premier",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/carte-europeenne-assurance-maladie-voyage",
+      "to": "/fr/guides/ceam-vs-assurance-voyage-guide",
+      "translationKey": "ehic",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-covid-19",
+      "to": "/guides/travel-insurance-covid-19-coverage-guide",
+      "translationKey": "covid",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "COVID medical and cancellation conditions; arbitrary 19-point filler removed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/esta-assurance-voyage-etats-unis",
+      "to": "/fr/guides/esta-assurance-voyage-etats-unis-2027",
+      "translationKey": "esta",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "latestReviewNote": "CBP 40.62 USD, nationality exception, EMTALA, fresh FR hypothetical USA quote."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/greve-troubles-guerre-terrorisme-assurance-voyage",
+      "to": "/fr/guides/couverture-assurance-voyage-greves-troubles-terrorisme",
+      "translationKey": "unrest-war",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "French strike rights and known-event exclusions; invalid numeric filler removed."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-expires-abroad",
+      "to": "/guides/travel-insurance-expiration-abroad-guide",
+      "translationKey": "extend-abroad",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-georgia",
+      "to": "/guides/georgia-travel-insurance-requirements-2027",
+      "translationKey": "georgia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-japan",
+      "to": "/guides/travel-insurance-japan-guide",
+      "translationKey": "japan",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 13,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Japan medicine restrictions and medical assistance, remove invalid numeric filler."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/que-couvre-assurance-voyage",
+      "to": "/fr/guides/comprendre-garanties-assurance-voyage",
+      "translationKey": "what-it-covers",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Medical, evacuation, cancellation, baggage, liability and IPID limits."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-lapland",
+      "to": "/guides/travel-insurance-lapland-2027-guide",
+      "translationKey": "lapland",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-sri-lanka",
+      "to": "/guides/travel-insurance-sri-lanka-guide",
+      "translationKey": "sri-lanka",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/croisiere-nil-apres-60-ans",
+      "to": "/fr/guides/croisiere-nil-apres-60-ans-preparation",
+      "translationKey": "plan-nile-cruise-seniors",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/visiter-japon-apres-65-ans",
+      "to": "/fr/guides/visiter-japon-apres-65-ans-conseils-itineraire",
+      "translationKey": "plan-japan-after-65",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/travel-insurance/seniors",
+      "to": "/travel-insurance/senior-travel-insurance-guide",
+      "translationKey": "senior",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 22,
+        "faq": 5,
+        "answer": 1,
+        "picks": 11
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/what-does-travel-insurance-cover",
+      "to": "/guides/understanding-travel-insurance-coverage",
+      "translationKey": "what-it-covers",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Core benefits and exclusions, jurisdiction of IPID; distinguish Voyelis and HelloSafe."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/annulation-motifs-garantis-ou-toutes-causes-justifiees",
+      "to": "/fr/guides/comparatif-garanties-annulation-voyage-guide",
+      "translationKey": "cancellation-reasons",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/winter-sun-travel-insurance-retirees",
+      "to": "/guides/winter-sun-travel-insurance-for-retirees",
+      "translationKey": "winter-sun-seniors",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-schengen-30000-ou-50000",
+      "to": "/fr/guides/assurance-visa-schengen-plafond-30000-50000",
+      "translationKey": "schengen-30k-50k",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 2,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-schengen-citoyens-americains",
+      "to": "/fr/guides/assurance-voyage-citoyens-americains-europe",
+      "translationKey": "schengen-us",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-visa-schengen-famille",
+      "to": "/fr/guides/assurance-visa-schengen-famille-guide-pratique",
+      "translationKey": "schengen-family",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 1,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/backpacker-travel-insurance",
+      "to": "/guides/backpacker-travel-insurance-essentials",
+      "translationKey": "backpackers",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/guides/cancel-for-any-reason-travel-insurance",
+      "to": "/guides/cancel-for-any-reason-travel-insurance-guide",
+      "translationKey": "cfar",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-visa-schengen-ressortissants-indiens",
+      "to": "/fr/guides/assurance-visa-schengen-pour-ressortissants-indiens",
+      "translationKey": "schengen-india",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/early-booking-summer-2027-travel-insurance",
+      "to": "/guides/early-booking-summer-2027-travel-insurance-guide",
+      "translationKey": "early-booking-summer",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-visa-schengen-ressortissants-pakistanais",
+      "to": "/fr/guides/assurance-visa-schengen-pakistan-guide-exigences",
+      "translationKey": "schengen-pakistan",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 2,
+        "faq": 0,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-visa-schengen-ressortissants-russes",
+      "to": "/fr/guides/assurance-visa-schengen-ressortissants-russes-2025",
+      "translationKey": "schengen-russia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 2,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/esta-usa-travel-insurance",
+      "to": "/guides/esta-usa-travel-insurance-guide",
+      "translationKey": "esta",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "latestReviewNote": "CBP, EMTALA, fresh GB hypothetical USA quote."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/ghic-ehic-vs-travel-insurance",
+      "to": "/guides/ghic-ehic-vs-travel-insurance-guide",
+      "translationKey": "ehic",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-backpacker",
+      "to": "/fr/guides/assurance-voyage-backpacker-guide-pratique",
+      "translationKey": "backpackers",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/guides/grandparents-travelling-with-grandchildren",
+      "to": "/guides/grandparents-travelling-with-grandchildren-guide",
+      "translationKey": "grandparents-grandchildren",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-bali",
+      "to": "/fr/guides/assurance-voyage-bali-guide-pratique",
+      "translationKey": "bali",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/named-reasons-vs-any-justified-reason-cancellation",
+      "to": "/guides/cancellation-insurance-types-explained",
+      "translationKey": "cancellation-reasons",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/new-eu-flight-delay-rules-2027",
+      "to": "/guides/new-eu-flight-delay-rules-2027-guide",
+      "translationKey": "eu-flight-rules-2027",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-inde",
+      "to": "/fr/guides/assurance-voyage-inde-guide-pratique",
+      "translationKey": "india",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-visa-insurance-family",
+      "to": "/guides/schengen-visa-insurance-family-guide",
+      "translationKey": "schengen-family",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 1,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-singapour",
+      "to": "/fr/guides/assurance-voyage-singapour-guide-pratique",
+      "translationKey": "singapore",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-visa-insurance-pakistani-citizens",
+      "to": "/guides/schengen-visa-insurance-pakistan-guide",
+      "translationKey": "schengen-pakistan",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 0,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-visa-insurance-russian-citizens",
+      "to": "/guides/schengen-visa-insurance-russian-citizens-guide",
+      "translationKey": "schengen-russia",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 2,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-visa-refused-travel-insurance",
+      "to": "/guides/schengen-visa-refused-travel-insurance-guide",
+      "translationKey": "schengen-refused",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-visa-infinite",
+      "to": "/fr/guides/assurance-voyage-visa-infinite-guide-pratique",
+      "translationKey": "card-visa-infinite",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-visa-schengen",
+      "to": "/fr/guides/assurance-voyage-visa-schengen-guide-attestation",
+      "translationKey": "schengen",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/stolen-passport-abroad",
+      "to": "/guides/stolen-passport-abroad-recovery-guide",
+      "translationKey": "passport",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/nouvelles-regles-ue-retard-vol-2027",
+      "to": "/fr/guides/nouvelles-regles-ue-retard-vol-2027-guide",
+      "translationKey": "eu-flight-rules-2027",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/ou-partir-soleil-janvier",
+      "to": "/fr/guides/planifier-voyage-soleil-janvier",
+      "translationKey": "plan-january-sun",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-egypt",
+      "to": "/guides/travel-insurance-egypt-2027",
+      "translationKey": "egypt",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/passeport-vole-etranger",
+      "to": "/fr/guides/passeport-vole-etranger-demarches-assurance",
+      "translationKey": "passport",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-india",
+      "to": "/guides/travel-insurance-india-guide",
+      "translationKey": "india",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/prix-assurance-voyage",
+      "to": "/fr/guides/prix-assurance-voyage-facteurs-tarifs-reels",
+      "translationKey": "cost",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 10,
+        "faq": 0,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/refus-visa-schengen-assurance-voyage",
+      "to": "/fr/guides/refus-visa-schengen-remboursement-assurance",
+      "translationKey": "schengen-refused",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 1,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/reservation-anticipee-ete-2027-assurance-voyage",
+      "to": "/fr/guides/assurance-voyage-reservation-anticipee-ete-2027",
+      "translationKey": "early-booking-summer",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 4,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-portugal",
+      "to": "/guides/travel-insurance-portugal-guide",
+      "translationKey": "portugal",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "Portugal regional advice lines, conditional medical and cancellation benefits."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-visa-schengen-plus-de-75-ans",
+      "to": "/fr/guides/assurance-visa-schengen-plus-75-ans-guide",
+      "translationKey": "schengen-over-75",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-apres-80-ans",
+      "to": "/fr/guides/assurance-voyage-apres-80-ans-guide-pratique",
+      "translationKey": "over-80",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 10,
+        "faq": 3,
+        "answer": 0,
+        "picks": 12
+      }
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/meilleures-croisieres-seniors",
+      "to": "/fr/guides/choisir-croisiere-senior-mer-fleuve",
+      "translationKey": "plan-senior-best-cruises",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/bagages-perdus-voles-assurance-voyage",
+      "to": "/fr/guides/assurance-bagages-perdus-voles-guide-pratique",
+      "translationKey": "luggage",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/southeast-asia-travel-insurance",
+      "to": "/guides/southeast-asia-travel-insurance-multi-country-guide",
+      "translationKey": "southeast-asia",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/ees-etias-vol-rate-assurance-voyage",
+      "to": "/fr/guides/ees-etias-vol-rate-assurance-voyage-2027",
+      "translationKey": "ees-etias",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-cambodia",
+      "to": "/guides/travel-insurance-cambodia-essential-guide",
+      "translationKey": "cambodia",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-annuelle-senior",
+      "to": "/fr/guides/assurance-voyage-annuelle-senior-guide-pratique",
+      "translationKey": "annual-over-65",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 3,
+        "answer": 0,
+        "picks": 5
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-canadian-residents-2027",
+      "to": "/guides/travel-insurance-for-canadians-2027",
+      "translationKey": "market-canada",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      },
+      "latestReviewNote": "StatsCan visits, Ontario school calendar, provincial cover and Canada eligibility."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-maladies-preexistantes",
+      "to": "/fr/guides/assurance-voyage-maladies-preexistantes-guide-complet",
+      "translationKey": "pre-existing",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 2,
+        "answer": 1,
+        "picks": 6
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-irish-residents-2027",
+      "to": "/guides/travel-insurance-for-irish-travellers-2027",
+      "translationKey": "market-ireland",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-visa-schengen-ressortissants-chinois",
+      "to": "/fr/guides/assurance-visa-schengen-ressortissants-chinois-exigences",
+      "translationKey": "schengen-china",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 8
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-philippines",
+      "to": "/guides/philippines-travel-insurance-guide",
+      "translationKey": "philippines",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-annuelle",
+      "to": "/fr/guides/assurance-voyage-annuelle-rentabilite-guide",
+      "translationKey": "annual",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 0,
+        "answer": 0,
+        "picks": 5
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-south-africa",
+      "to": "/guides/travel-insurance-south-africa-guide",
+      "translationKey": "south-africa",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-circuit-organise",
+      "to": "/fr/guides/assurance-voyage-circuit-organise-guide",
+      "translationKey": "organized-tour",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-thailand",
+      "to": "/guides/travel-insurance-thailand-guide",
+      "translationKey": "thailand",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-deja-parti",
+      "to": "/fr/guides/souscrire-assurance-voyage-deja-parti-guide",
+      "translationKey": "buy-abroad",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-turkey",
+      "to": "/guides/travel-insurance-turkey-essential-guide",
+      "translationKey": "turkey",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-residents-france-2027",
+      "to": "/fr/guides/assurance-voyage-france-calendrier-2027",
+      "translationKey": "market-france",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-uk-residents-2027",
+      "to": "/guides/uk-travel-insurance-planning-guide-2027",
+      "translationKey": "market-uk",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-thailande",
+      "to": "/fr/guides/assurance-voyage-thailande-conseils-pratiques",
+      "translationKey": "thailand",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/guides/travel-insurance-us-residents-2027",
+      "to": "/guides/us-travel-insurance-planning-2027",
+      "translationKey": "market-usa",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "fr",
+      "from": "/fr/guides/assurance-voyage-vietnam",
+      "to": "/fr/guides/assurance-voyage-vietnam-guide-pratique",
+      "translationKey": "vietnam",
+      "status": "pending_specific_review"
+    },
+    {
+      "locale": "en",
+      "from": "/guides/annual-travel-insurance-over-65",
+      "to": "/guides/annual-travel-insurance-over-65-guide",
+      "translationKey": "annual-over-65",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 3,
+        "answer": 0,
+        "picks": 5
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/annual-multi-trip-travel-insurance",
+      "to": "/guides/annual-multi-trip-travel-insurance-guide",
+      "translationKey": "annual",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 0,
+        "answer": 0,
+        "picks": 5
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/ees-etias-missed-flight-travel-insurance",
+      "to": "/guides/ees-etias-missed-flight-travel-insurance-guide",
+      "translationKey": "ees-etias",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      }
+    },
+    {
+      "locale": "en",
+      "from": "/guides/how-much-does-travel-insurance-cost",
+      "to": "/guides/how-much-does-travel-insurance-cost-factors",
+      "translationKey": "cost",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 0,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+    },
+    {
+      "locale": "en",
+      "from": "/guides/schengen-visa-insurance-chinese-citizens",
+      "to": "/guides/schengen-visa-insurance-chinese-citizens-guide",
+      "translationKey": "schengen-china",
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 8
+      }
+    }
+  ],
+  "homepages": [
+    {
+      "locale": "en",
+      "url": "/",
+      "status": "targeted_correction_recorded",
+      "note": "Homepage staging review; URL retained; final render and language links pending final approval."
+    },
+    {
+      "locale": "fr",
+      "url": "/fr",
+      "status": "targeted_correction_recorded",
+      "note": "Homepage staging review; URL retained; final render and language links pending final approval."
+    }
+  ]
+}

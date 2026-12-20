@@ -8785,5 +8785,2252 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/attestation-assurance-voyage-visa-premier",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Obtenir une attestation d'assurance pour votre carte Visa Premier",
+        "value": "Attestation Visa Premier : comment la demander et vérifier sa validité"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Attestation Assurance Visa Premier : Guide et Procédure",
+        "value": "Attestation Visa Premier : demande et garanties"
+      },
+      {
+        "field": "description",
+        "expected": "Apprenez comment obtenir une attestation d'assurance pour votre carte Visa Premier et vérifiez si elle répond aux exigences de vos voyages.",
+        "value": "Obtenez votre attestation d’assistance Visa Premier, vérifiez les bénéficiaires, dates et plafonds, notamment pour un dossier de visa Schengen."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Pour obtenir ce document, vous devez contacter directement votre banque ou le service d'assistance associé à votre [Visa Premier](key:card-visa-premier).",
+        "value": "Demandez ce document à votre banque ou au service d’assistance de votre [Visa Premier](key:card-visa-premier). Visa France propose également de télécharger une [attestation d’assistance médicale et de rapatriement](https://www.visa.fr/services-en-ligne/faq/assistance-medicale.html)."
+      },
+      {
+        "expected": "les conditions de paiement obligatoires pour activer les garanties.",
+        "value": "les conditions de paiement propres à chaque garantie : Visa France distingue l’assistance médicale, accessible aux porteurs éligibles même si le voyage n’a pas été payé avec la carte, des garanties d’assurance soumises aux conditions de la notice."
+      },
+      {
+        "expected": "n'oubliez pas de signaler l'existence de tout autre contrat d'assurance lors d'une déclaration de sinistre.",
+        "value": "si plusieurs contrats indemnitaires couvrent le même intérêt contre le même risque, informez immédiatement chaque assureur des autres contrats ([article L121-4 du Code des assurances](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/))."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-carte-bancaire-sejour-plus-90-jours",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance carte bancaire et séjours de plus de 90 jours",
+        "value": "Carte bancaire et voyage de plus de 90 jours : quelles garanties subsistent ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance carte bancaire : limites au-delà de 90 jours",
+        "value": "Carte bancaire et voyage de plus de 90 jours"
+      },
+      {
+        "field": "description",
+        "expected": "Vous partez plus de 90 jours ? Comprenez les limites de l'assurance de votre carte bancaire et comment sécuriser votre couverture pour les longs séjours à l'étranger.",
+        "value": "Vérifiez les durées distinctes de l’assistance et de l’assurance carte bancaire, puis préparez une couverture adaptée avant un séjour prolongé."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La majorité des contrats limitent la couverture aux 90 premiers jours de votre déplacement. Au-delà, vos garanties d'assistance et d'assurance cessent généralement de s'appliquer, même si vous avez réglé vos prestations avec votre carte.",
+        "value": "Visa France indique que son assistance médicale s’applique pendant les 90 premiers jours du déplacement, sous réserve d’éligibilité. Les garanties d’assurance peuvent obéir à d’autres durées : consultez chacune des notices de votre banque, même si le voyage a été payé avec la carte."
+      },
+      {
+        "expected": "Les assureurs considèrent souvent ces retours comme une continuité du voyage initial, ce qui ne remet pas le compteur à zéro.",
+        "value": "Un bref retour ne réinitialise pas nécessairement les garanties : demandez à votre assureur comment le contrat définit un nouveau voyage."
+      },
+      {
+        "expected": "une option pertinente si vous multipliez les déplacements dans l'année.",
+        "value": "une option pour plusieurs voyages distincts dans l’année, sous réserve de la durée maximale de chaque séjour."
+      },
+      {
+        "expected": "En cas de sinistre, vous avez l'obligation de signaler l'existence d'un autre contrat lors de votre déclaration.",
+        "value": "En France, pour plusieurs contrats indemnitaires couvrant le même intérêt contre le même risque, informez immédiatement chaque assureur des autres contrats ([article L121-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/))."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-visa-infinite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Visa Infinite : guide des garanties et limites",
+        "value": "Visa Infinite à l’étranger : assistance, assurance et limites du contrat"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Visa Infinite : décryptage des garanties",
+        "value": "Visa Infinite : assurance voyage et limites"
+      },
+      {
+        "field": "description",
+        "expected": "Analysez les garanties voyage de votre carte Visa Infinite : conditions de paiement, bénéficiaires et nécessité d'une assurance complémentaire pour vos séjours.",
+        "value": "Distinguez assistance et assurance Visa Infinite, vérifiez durée, paiement, bénéficiaires, affections préexistantes et plafonds avant votre départ."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La carte Visa Infinite est souvent perçue comme le sésame ultime pour les voyageurs fréquents.",
+        "value": "La carte Visa Infinite peut inclure plusieurs garanties utiles en voyage."
+      },
+      {
+        "expected": "souvent activés dès la détention de la carte",
+        "value": "accessibles selon la notice aux porteurs éligibles même sans paiement du voyage avec la carte"
+      },
+      {
+        "expected": "La seule source fiable est la notice d'information spécifique à votre carte Visa Infinite",
+        "value": "La référence contractuelle est la notice d'information spécifique à votre carte Visa Infinite"
+      },
+      {
+        "expected": "il est impossible de percevoir deux fois une indemnisation pour le même préjudice. Les assureurs appliquent des règles de coordination des garanties.",
+        "value": "les garanties indemnitaires ne permettent pas de dépasser le préjudice réel. Si plusieurs contrats couvrent le même intérêt contre le même risque en France, informez immédiatement chaque assureur ([article L121-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/)). Les prestations forfaitaires peuvent obéir à d’autres règles."
+      },
+      {
+        "expected": "Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.",
+        "value": "Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties. Les offres d’assurance dédiées sont proposées via le courtier HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-ski-sports-hiver",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance ski et sports d'hiver 2027 : secours, hors-piste et garanties",
+        "value": "Assurance ski 2027 : secours sur piste, hors-piste et responsabilité civile"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance ski 2027 : secours, hors-piste et garanties",
+        "value": "Assurance ski 2027 : secours et responsabilité civile"
+      },
+      {
+        "field": "description",
+        "expected": "Tout savoir sur l'assurance ski en 2027 : frais médicaux, secours en hélicoptère, responsabilité civile et hors-piste. Guide pratique pour bien choisir votre couverture.",
+        "value": "Comparez plafonds de secours, frais médicaux et responsabilité civile au ski. Vérifiez le hors-piste, les franchises et les règles italiennes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le ski et les sports d'hiver présentent des risques d'accidents plus élevés que les séjours balnéaires classiques. Contrairement aux idées reçues, ce sont souvent les frais de secours qui pèsent le plus lourd sur votre budget en cas de pépin.",
+        "value": "Une chute à ski peut entraîner des frais de secours sur piste distincts des frais médicaux. Un plafond médical élevé ne suffit donc pas à établir la couverture d’un secours en montagne."
+      },
+      {
+        "expected": "Selon les données de Stiftung Warentest, un hélicoptère de secours coûte environ 60 à 90 € la minute de vol.",
+        "value": "Stiftung Warentest cite à titre indicatif des coûts de 60 à 90 € par minute de vol pour un hélicoptère de secours. Ce chiffre historique n’est pas un devis pour la saison 2027 ; les tarifs varient selon le lieu et l’intervention."
+      },
+      {
+        "expected": "elle ne couvre ni les frais de secours en montagne, ni les cliniques privées, ni le rapatriement.",
+        "value": "elle ne garantit pas les secours en montagne, les prestataires privés hors du régime public ni le rapatriement."
+      },
+      {
+        "expected": "Par ailleurs, le port du casque est obligatoire pour le ski alpin, le snowboard et la luge, sous peine d'une amende allant de 100 à 150 €.",
+        "value": "Depuis la saison 2025/26, le casque est obligatoire quel que soit l’âge pour les disciplines concernées, notamment ski alpin, snowboard et luge. Consultez les [règles de sécurité des stations italiennes](https://www.dolomitisuperski.com/en/support-and-help/useful-information-and-safety)."
+      },
+      {
+        "expected": "Les accidents survenus sous l'emprise de l'alcool sont quasi systématiquement exclus des garanties, même sur les pistes",
+        "value": "Les exclusions liées à l’alcool, notamment leurs critères de causalité, dépendent du contrat, y compris sur les pistes"
+      },
+      {
+        "expected": "une [assurance annulation](key:cancellation) est recommandée pour protéger votre investissement en cas de maladie.",
+        "value": "une [assurance annulation](key:cancellation) peut couvrir les frais non récupérables en cas de maladie répondant aux critères du contrat."
+      },
+      {
+        "expected": "pour filtrer les offres adaptées à votre pratique.",
+        "value": "pour identifier des offres à examiner ; ce filtre ne valide pas à lui seul une activité ni ses conditions de pratique."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Souvent seulement sur piste balisée, et parfois uniquement avec une option sports d'hiver. Le hors-piste, le ski de randonnée, le freeride et la compétition sont fréquemment exclus ou couverts seulement avec un guide. Vérifiez la liste des activités dans les conditions.\"",
+        "value": "    a: \"Cela dépend de la discipline, du contrat et de l’option souscrite. Vérifiez les conditions de pratique, notamment hors-piste, randonnée, freeride et compétition, ainsi que l’exigence éventuelle d’un guide.\""
+      },
+      {
+        "expected": "    a: \"Selon Stiftung Warentest, un hélicoptère de secours coûte environ 60 à 90 € la minute de vol ; une intervention atteint vite plusieurs milliers d'euros. Vérifiez le plafond recherche et secours, pas seulement celui des frais médicaux.\"",
+        "value": "    a: \"Stiftung Warentest donnait un ordre de grandeur de 60 à 90 € la minute de vol ; les coûts réels varient selon le lieu et l’intervention. Vérifiez le plafond recherche et secours, distinct des frais médicaux.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "au ski, le risque d'accident est plus élevé qu'en vacances balnéaires, et ce qui coûte cher est souvent le secours, pas les soins. Choisissez un contrat qui cite le ski comme couvert, avec des frais médicaux élevés, un plafond **recherche et secours** distinct, le rapatriement et la responsabilité civile. Vérifiez les règles du hors-piste et la **franchise** de chaque garantie.",
+      "value": "Au ski, les secours et les soins peuvent faire l’objet de plafonds distincts. Vérifiez que le contrat couvre votre discipline, la recherche et les secours, le rapatriement et la responsabilité civile. Contrôlez les règles du hors-piste et la franchise de chaque garantie."
+    },
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Cochez l'option sports à risque dans le comparateur. Ces contrats indiquent les sports à risque comme couverts.\"",
+        "value": "  intro: \"Le filtre sports à risque permet de repérer des offres, mais ne confirme ni la couverture du ski ni celle du hors-piste. Vérifiez la discipline, les limites et exclusions dans la notice.\""
+      },
+      {
+        "expected": "          badge: \"Ski inclus\"",
+        "value": "          badge: \"Sports à risque à vérifier\""
+      },
+      {
+        "expected": "            - \"Annulation pour tout motif justifié, jusqu'à 12 000 €\"",
+        "value": "            - \"Annulation jusqu’à 12 000 € selon option, motifs admis et conditions\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"",
+        "value": "            - \"Affections préexistantes à vérifier ; les affections non consolidées peuvent être exclues\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-retraites-etranger",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour retraités : guide pratique",
+        "value": "Assurance voyage des retraités à l’étranger : âge, durée et soins"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage pour retraités : conseils et comparatif",
+        "value": "Assurance voyage retraités : âge et durée du séjour"
+      },
+      {
+        "field": "description",
+        "expected": "Retraité résidant en France ? Découvrez comment bien choisir votre assurance voyage pour vos séjours ponctuels ou longs séjours à l'étranger en toute sérénité.",
+        "value": "Choisissez votre assurance voyage selon l’âge, la résidence, les antécédents et les durées. Distinguez séjour temporaire, CEAM et expatriation."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "c'est votre résidence fiscale qui détermine votre éligibilité aux contrats d'assurance voyage proposés par les intermédiaires comme HelloSafe.",
+        "value": "l’éligibilité dépend notamment du pays de résidence habituelle défini par le contrat, de l’âge et du voyage, et pas de la seule résidence fiscale."
+      },
+      {
+        "expected": "tournez-vous vers une assurance santé internationale (expatriation) pour couvrir vos soins courants.",
+        "value": "vérifiez d’abord vos droits dans le pays d’installation. Les retraités relevant du régime français qui s’installent dans l’UE peuvent notamment relever du formulaire S1 ; consultez [l’Assurance maladie](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/retraite-etranger). Une couverture complémentaire ou internationale peut être pertinente selon votre situation."
+      },
+      {
+        "expected": "bien qu'elle ne remplace pas une assurance voyage privée pour le rapatriement ou les frais médicaux élevés.",
+        "value": "si vous y êtes éligible. Elle facilite l’accès aux soins médicalement nécessaires selon le régime public local mais ne finance pas le rapatriement ni tous les frais restant à votre charge."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-retraites-hiver-portugal",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour retraités : passer l’hiver au Portugal",
+        "value": "Retraités au Portugal en hiver : CEAM et assurance long séjour"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage pour retraités au Portugal en hiver",
+        "value": "Assurance voyage retraités au Portugal en hiver"
+      },
+      {
+        "field": "description",
+        "expected": "Vous partez passer l'hiver au Portugal ? Découvrez comment bien choisir votre assurance voyage adaptée aux retraités pour un séjour en toute sérénité.",
+        "value": "Préparez vos mois d’hiver au Portugal : CEAM, résidence, durée exacte du voyage, antécédents médicaux et assistance au retour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La CEAM facilite l’accès aux soins publics, mais elle ne couvre pas les frais de rapatriement sanitaire ou les soins dans le secteur privé.",
+        "value": "Si vous êtes éligible, la CEAM donne accès aux soins médicalement nécessaires selon le régime public portugais et ses tarifs. Elle ne couvre pas le rapatriement ni les soins privés hors du régime public."
+      },
+      {
+        "expected": "Pour ces besoins spécifiques, il est recommandé de souscrire une assurance voyage longue durée via un intermédiaire comme HelloSafe.",
+        "value": "Pour ces besoins, comparez les contrats de long séjour proposés via HelloSafe. Si vous transférez votre résidence, renseignez-vous auprès de votre caisse de retraite et de l’[Assurance maladie sur le formulaire S1](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/retraite-etranger), selon les conditions d’affiliation."
+      },
+      {
+        "expected": "[notre guide lié à votre situation](key:portugal)",
+        "value": "[notre guide de l’assurance voyage au Portugal](key:portugal)"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/passer-hiver-portugal-retraite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Passer l’hiver au Portugal à la retraite : guide pratique",
+        "value": "Passer l’hiver au Portugal à la retraite : choisir son logement et ses soins"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Retraite au Portugal : guide pour passer l'hiver",
+        "value": "Hiver au Portugal à la retraite : préparer son séjour"
+      },
+      {
+        "field": "description",
+        "expected": "Vous envisagez de passer l'hiver au Portugal ? Découvrez nos conseils pour choisir votre destination, gérer votre budget et sécuriser votre séjour en toute sérénité.",
+        "value": "Préparez un hiver en Algarve, à Lisbonne ou à Madère : logement accessible, transports, budget, droits de santé et assurance long séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Pour votre 1 semaine, privilégiez un séjour d’essai à Lagos ou Tavira, où l’accès aux commerces est facilité. La 2 semaine doit être consacrée à une comparaison concrète",
+        "value": "Pour la première semaine, envisagez un séjour d’essai à Lagos ou Tavira, en vérifiant l’accès réel aux commerces. La deuxième semaine peut être consacrée à une comparaison concrète"
+      },
+      {
+        "expected": "Il est crucial de ne pas confondre la CEAM (Carte Européenne d’Assurance Maladie), les droits liés à une résidence permanente et une assurance voyage temporaire.",
+        "value": "Ne confondez pas la CEAM (carte européenne d’assurance maladie), destinée aux séjours temporaires, et l’affiliation en cas de transfert de résidence. Les retraités concernés peuvent notamment demander le formulaire S1 selon les règles de coordination ; consultez [l’Assurance maladie](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/retraite-etranger). La CEAM ne couvre pas le rapatriement."
+      },
+      {
+        "expected": "Vous pouvez [explorer les excursions, billets et transferts à Algarve]",
+        "value": "Vous pouvez [explorer les excursions, billets et transferts en Algarve]"
+      },
+      {
+        "expected": "Exigez des garanties spécifiquement adaptées à vos dates de voyage, à votre lieu de résidence et à votre âge.",
+        "value": "Vérifiez que les dates, la résidence, l’âge et les activités correspondent aux critères du contrat proposé via HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-bresil",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour le Brésil : guide complet",
+        "value": "Assurance voyage Brésil : soins, évacuation et formalités d’entrée"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Brésil : conseils et garanties",
+        "value": "Assurance voyage Brésil : soins et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Le système public brésilien est gratuit, mais les voyageurs privilégient le privé. Découvrez les garanties essentielles pour votre séjour au Brésil.",
+        "value": "Vérifiez les formalités d’entrée, les soins publics et privés, l’évacuation depuis l’Amazonie et les exclusions de votre assurance voyage au Brésil."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "la réalité du terrain pousse la majorité des voyageurs à privilégier les structures privées, souvent onéreuses et exigeant une garantie de paiement.",
+        "value": "les délais et ressources du secteur public peuvent varier ; les structures privées peuvent demander une preuve de financement."
+      },
+      {
+        "expected": "En tant que voyageur, vous vous tournerez probablement vers le secteur privé à São Paulo, Rio de Janeiro ou Salvador. Ces établissements offrent des soins de haute qualité, mais les tarifs sont élevés et peuvent nécessiter une avance de fonds importante. Une assurance voyage robuste permet d'éviter ces débours en assurant une prise en charge directe par l'assureur.",
+        "value": "Dans les grandes villes, des établissements privés existent mais peuvent demander une avance de fonds. Une assurance avec assistance peut organiser une garantie de paiement si la situation et le contrat le permettent. Voir les [conseils sanitaires britanniques](https://www.gov.uk/foreign-travel-advice/brazil/health)."
+      },
+      {
+        "expected": "doivent impérativement obtenir un e-visa pour entrer sur le territoire brésilien.",
+        "value": "doivent obtenir un visa pour les visites touristiques, notamment un [visa électronique](https://www.gov.br/mre/pt-br/consulado-miami/information-about-visas-in-english/electronic-visitor-visa-e-visa), sous réserve des exceptions applicables."
+      },
+      {
+        "expected": "Votre contrat doit impérativement inclure une garantie d'évacuation sanitaire aux frais réels.",
+        "value": "Vérifiez les frais d’évacuation sanitaire depuis les zones éloignées, le plafond et les modalités d’autorisation."
+      },
+      {
+        "expected": "| Évacuation | Indispensable pour l'Amazonie ou le Pantanal, aux frais réels |",
+        "value": "| Évacuation | Vérifiez les zones isolées, destinations de transfert et plafonds |"
+      },
+      {
+        "expected": "pour bénéficier de garanties adaptées à votre profil.",
+        "value": "pour vérifier l’âge d’admission, les exclusions et les garanties réellement proposées via HelloSafe."
+      },
+      {
+        "expected": "En résumé, assurez le privé, l'évacuation et vos effets personnels pour voyager l'esprit tranquille.",
+        "value": "Avant le départ, conservez vos documents et le numéro d’assistance. Pour une urgence médicale, le SAMU est joignable au 192 ([informations officielles](https://www.gov.uk/foreign-travel-advice/brazil/getting-help))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, le SUS assure gratuitement les urgences pour tous, étrangers compris. Mais l’attente et les moyens varient beaucoup, et la plupart des voyageurs assurés vont dans le privé, facturé au prix fort.",
+        "value": "    a: Les étrangers peuvent accéder aux urgences des hôpitaux publics. Dans le privé, une preuve de financement peut être nécessaire. Les conditions et délais varient selon l’établissement."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-brazil",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Brazil: Essential Medical and Safety Advice",
+        "value": "Brazil travel insurance: public healthcare, evacuation and entry rules"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Brazil: Medical and Safety Guide",
+        "value": "Brazil travel insurance: medical and evacuation cover"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Brazil? Learn why private medical cover, remote evacuation, and theft protection are vital for your journey. Compare options today.",
+        "value": "Check Brazil’s public emergency care, private hospital costs, e-Visa rules, remote evacuation and policy exclusions before comparing travel insurance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "most travellers prefer private hospitals for their quality and language accessibility. Private facilities in major cities like São Paulo and Salvador are excellent but expensive, often requiring a guarantee of payment from your insurer to avoid significant upfront costs.",
+        "value": "resources and waiting times vary. Private facilities in cities such as São Paulo and Salvador may require evidence of funds or insurance before treatment."
+      },
+      {
+        "expected": "Private healthcare is the standard for tourists, and costs can escalate quickly. Ensure your policy includes high medical limits and, crucially, direct payment capabilities.",
+        "value": "Private care can be costly. Check medical limits, excesses and whether assistance can arrange payment rather than assuming cashless care. See [FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/brazil/health)."
+      },
+      {
+        "expected": "to ensure you are fully covered.",
+        "value": "to identify exclusions and obtain confirmation where needed."
+      },
+      {
+        "expected": "are required to obtain an e-Visa for entry.",
+        "value": "generally require a visitor visa, including the e-Visa route, for tourist entry."
+      },
+      {
+        "expected": "ensure your policy covers medical evacuation at actual cost.",
+        "value": "check evacuation limits, remote-area exclusions and approval requirements."
+      },
+      {
+        "expected": "insurance covers treatment, but not the cost of preventative vaccinations.",
+        "value": "check emergency treatment terms; preventive vaccinations are not generally a travel insurance benefit."
+      },
+      {
+        "expected": "you must obtain a police report within 24 to 48 hours to support a claim.",
+        "value": "report the theft promptly to the police and check the reporting deadline in your policy; some contracts require reports within 24 to 48 hours."
+      },
+      {
+        "expected": "| Evacuation | Coverage from remote areas at actual cost |",
+        "value": "| Evacuation | Check remote-area cover, limits and transport approval |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, the SUS provides emergency care to anyone, including foreigners. Waiting times and conditions vary widely, so most visitors use private hospitals, which bill in full.",
+        "value": "    a: Foreign nationals can access emergency care in Brazilian public hospitals. Private providers may require evidence of funds or insurance; waiting times and facilities vary."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-ile-maurice",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Île Maurice : guide et comparatif",
+        "value": "Assurance voyage à Maurice : soins privés, activités et rapatriement"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Île Maurice : Conseils et Comparatif",
+        "value": "Assurance voyage île Maurice : soins et rapatriement"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour à l'Île Maurice : soins, rapatriement, activités et annulation. Comparez les meilleures offres avec Voyelis pour voyager sereinement.",
+        "value": "Préparez vos vacances à Maurice : absence de CEAM, soins privés, plongée, randonnée, annulation et comparaison des garanties selon votre âge."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ce guide vous accompagne dans l'analyse des documents contractuels pour faire un choix éclairé, sans présumer de garanties automatiques.",
+        "value": "À Maurice, France Diplomatie recommande une couverture adaptée aux frais médicaux et au rapatriement. Comparez les conditions selon votre itinéraire et votre profil."
+      },
+      {
+        "expected": "Consultez systématiquement les conseils officiels de France Diplomatie",
+        "value": "Consultez les [conseils sanitaires de France Diplomatie](https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice/conseils-aux-voyageurs-sante) et les formalités officielles"
+      },
+      {
+        "expected": "Si vous avez un âge élevé, n'hésitez pas à consulter les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties plus spécifiques.",
+        "value": "Si vous voyagez après 65 ans, consultez les [offres pour seniors](product:senior) et vérifiez l’âge, les conditions médicales et la durée admise."
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui agit en tant qu'intermédiaire commercialisant les contrats.",
+        "value": "Voyelis présente les offres du comparateur HelloSafe, courtier qui commercialise les contrats."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-afrique-du-sud",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Afrique du Sud : guide pratique pour vos soins et safaris",
+        "value": "Assurance voyage Afrique du Sud : soins privés, safari et évacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Afrique du Sud : conseils et garanties",
+        "value": "Assurance voyage Afrique du Sud : safari et soins"
+      },
+      {
+        "field": "description",
+        "expected": "Voyage en Afrique du Sud : pourquoi une assurance avec prise en charge en hôpital privé et évacuation est indispensable pour les safaris et road-trips.",
+        "value": "Comparez les frais médicaux, transferts depuis les parcs, garanties safari, location de voiture et exclusions avant un voyage en Afrique du Sud."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "un secteur public saturé et un secteur privé performant mais onéreux. Pour un voyageur, l’accès aux soins privés est la norme, mais il exige une garantie de paiement immédiate.",
+        "value": "des services publics et privés dont les ressources et coûts varient. Un établissement privé peut demander une preuve de financement."
+      },
+      {
+        "expected": "l’admission est conditionnée par la présentation d’une preuve d’assurance ou le versement d’un dépôt de garantie substantiel. En cas d’urgence, votre assureur doit être en mesure d’émettre une prise en charge directe pour éviter toute avance de frais lourde.",
+        "value": "une preuve d’assurance ou un dépôt peut être demandé. Contactez l’assistance pour vérifier si une garantie de paiement peut être organisée, sans différer les soins urgents."
+      },
+      {
+        "expected": "Il est impératif que votre contrat couvre ces frais aux frais réels.",
+        "value": "Vérifiez les plafonds, restrictions géographiques et critères de décision médicale du contrat."
+      },
+      {
+        "expected": "afin de bénéficier de garanties adaptées à votre profil de santé.",
+        "value": "pour comparer les conditions d’admission et demander confirmation si nécessaire. Pour une urgence médicale, appelez le 112 depuis un mobile ou le 10177 ([conseils sanitaires officiels](https://www.gov.uk/foreign-travel-advice/south-africa/health))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Pas pour une entrée touristique en novembre 2026. Un certificat de vaccination contre la fièvre jaune est exigé si vous arrivez d’un pays à risque ou y avez transité.",
+        "value": "    a: Pas d’obligation générale identifiée pour le tourisme en décembre 2026. Le certificat contre la fièvre jaune peut être exigé selon votre provenance et vos transits ; confirmez les conditions officielles."
+      },
+      {
+        "expected": "    a: Les hôpitaux privés demandent en général un justificatif d’assurance ou un dépôt avant l’admission, sauf urgence vitale. Une prise en charge de votre assureur évite les retards.",
+        "value": "    a: Un justificatif de financement ou un dépôt peut être demandé. Contactez l’assistance pour vérifier les modalités de paiement, sans retarder les soins d’urgence."
+      },
+      {
+        "expected": "    a: Les safaris en véhicule avec des opérateurs agréés relèvent normalement du tourisme classique. Safaris à pied, vols de brousse et lodges isolés rendent l’évacuation indispensable ; vérifiez les exclusions.",
+        "value": "    a: Vérifiez les conditions de chaque activité, y compris les safaris en véhicule, à pied et les vols de brousse. Examinez aussi les modalités d’évacuation depuis votre lodge."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-south-africa",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for South Africa: Private Care and Safaris",
+        "value": "South Africa travel insurance: safari activities, healthcare and evacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for South Africa: Essential Coverage Guide",
+        "value": "South Africa travel insurance: safari and medical cover"
+      },
+      {
+        "field": "description",
+        "expected": "Essential guide for South Africa travel insurance: securing private hospital access, emergency evacuation, safari activity cover and managing common theft claims.",
+        "value": "Check private hospital payment terms, evacuation from remote parks, safari activities, rental-car limits and travel insurance exclusions in South Africa."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "securing a policy that provides a direct payment guarantee to the hospital is essential to avoid substantial out-of-pocket expenses or delays in care. Public hospitals are often under considerable strain, making private care the standard for visitors.",
+        "value": "check whether emergency assistance can arrange a hospital payment guarantee when covered. Facilities and waiting times vary between providers."
+      },
+      {
+        "expected": "Your policy must cover the actual cost of road or air ambulance transport.",
+        "value": "Check the limits, authorisation process and geographic restrictions for road and air ambulance transport."
+      },
+      {
+        "expected": "While standard game drives with licensed operators are generally covered as routine tourism, more adventurous pursuits require careful checking.",
+        "value": "Check your policy’s activity list even for game drives with licensed operators."
+      },
+      {
+        "expected": "You must tick the relevant adventure activity options when purchasing your policy to ensure you are covered.",
+        "value": "A sports option may be needed, but selecting the option does not itself establish that an activity is covered; read the terms."
+      },
+      {
+        "expected": "for immediate access during a road trip or medical emergency.",
+        "value": "for immediate access during a road trip or medical emergency. For medical emergencies, call 112 from a mobile or 10177 for an ambulance ([FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/south-africa/health))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Not for tourist entry as of November 2026. A yellow fever vaccination certificate is required if you arrive from, or transited through, a country with yellow fever risk.",
+        "value": "    a: No general tourist insurance requirement was identified in December 2026. Yellow fever certificate requirements depend on your journey and transit; consult current official entry advice."
+      },
+      {
+        "expected": "    a: Private hospitals generally ask for proof of insurance or a deposit before admission, except in life-threatening emergencies. A payment guarantee from your insurer avoids delays.",
+        "value": "    a: Private hospitals may ask for proof of funding or a deposit. Contact assistance about payment arrangements without delaying urgent care."
+      },
+      {
+        "expected": "    a: Game drives with licensed operators are normally ordinary tourism. Walking safaris, bush flights and remote lodges make evacuation cover essential; check any activity exclusions.",
+        "value": "    a: Check the terms for game drives, walking safaris and bush flights individually, and the evacuation arrangements for remote lodges."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/kenya-tanzania-safari-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Kenya and Tanzania Safari 2027: Mandatory Local Insurance and Essential Supplementary Cover",
+        "value": "Kenya and Tanzania safari insurance 2027: entry policies and private cover"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Kenya & Tanzania 2027: Mandatory Safari Insurance Guide",
+        "value": "Kenya and Tanzania safari: mandatory insurance 2027"
+      },
+      {
+        "field": "description",
+        "expected": "Since late 2026, Kenya and Tanzania require local travel insurance. Learn how these mandatory policies work alongside your private cover for a safari.",
+        "value": "Check the separate Kenyan and Tanzanian entry insurance rules, policy limits, Zanzibar arrangements and additional cover for safaris and trekking."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Most non-Kenyan visitors on short stays, including children. Exemptions apply to Kenyan citizens, residents, diplomatic passport holders, and transit passengers who do not pass through immigration.",
+        "value": "The Kenyan foreign ministry notice of 22 October 2026 specifies eligible visitors staying less than 12 months, including children, with exemptions including Kenyan citizens and residents, EAC nationals, specified passport holders and transit passengers not clearing immigration. The portal FAQ describes stays under three months; confirm longer stays directly with the authorities."
+      },
+      {
+        "expected": "The policy provides a cumulative benefit limit of up to USD 50,000.",
+        "value": "The eCitizen portal lists a cumulative USD 50,000 limit, with separate USD 25,000 emergency transport and USD 20,000 medical expense limits; do not treat the cumulative amount as the evacuation limit."
+      },
+      {
+        "expected": "Residents of EAC and SADC countries are exempt.",
+        "value": "Qualifying travellers from EAC and SADC countries are exempt from the mainland requirement; this does not automatically exempt them from Zanzibar’s requirements."
+      },
+      {
+        "expected": "If your itinerary includes both the mainland and Zanzibar, you do not need to purchase separate policies. One valid policy covers travel between both regions.",
+        "value": "For visitors covered under the mainland/Zanzibar scheme, the first point of entry determines whether to buy NIC or ZIC coverage, and the same provider handles covered incidents across Tanzania. Confirm your eligibility and the certificate for your itinerary with the [Tanzanian Ministry of Finance notice](https://www.it.tzembassy.go.tz/resources/view/implementation-of-inbound-travel-insurance-for-foreign-visitors-entering-mainland-tanzania)."
+      },
+      {
+        "expected": "The NIC policy provides emergency medical treatment and [evacuation and repatriation](key:evacuation-repatriation) up to USD 50,000, with no excess.",
+        "value": "The NIC policy lists emergency medical treatment and [evacuation and repatriation](key:evacuation-repatriation); check the individual limits and excess on the certificate rather than assuming a USD 50,000 limit for each benefit."
+      },
+      {
+        "expected": "| Medical flight home | Limited to USD 50,000 | Repatriation at actual cost or high limit |",
+        "value": "| Medical flight home | Kenya transport limit USD 25,000; check the relevant NIC/ZIC limit | Check separate medical transport and repatriation terms |"
+      },
+      {
+        "expected": "| Pre-existing conditions | Limited or excluded | Covered under specific conditions |",
+        "value": "| Pre-existing conditions | Limited or excluded | May be excluded or covered under specific conditions |"
+      },
+      {
+        "expected": "You must add a specific adventure or winter sports option to ensure you are covered for high-altitude trekking.",
+        "value": "Check that your exact altitude, trekking route and evacuation are expressly covered; an adventure option alone is not confirmation."
+      },
+      {
+        "expected": "While hot-air balloon safaris are often covered as a passenger with licensed operators, always verify this in your policy wording.",
+        "value": "Check whether hot-air balloon safaris as a passenger with a licensed operator are included or excluded by your policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Yes. Since 1 October 2026, foreign visitors entering mainland Tanzania need the inbound travel insurance issued by NIC (USD 44, up to 92 days). Zanzibar has required its own ZIC policy since October 2024. One policy covers both if you travel between the mainland and Zanzibar. Residents of EAC and SADC countries are exempt on the mainland.\"",
+        "value": "    a: \"Yes, subject to exemptions. From 1 October 2026 eligible visitors entering mainland Tanzania need NIC cover (USD 44, up to 92 days). Zanzibar has required ZIC cover since October 2024. The first point of entry determines the provider; check certificate scope and local exemptions.\""
+      },
+      {
+        "expected": "    a: \"Usually not on its own. It covers emergencies in the country up to set limits (up to USD 50,000 according to NIC and the Kenyan portal), but not cancellation before you leave, and its limits may be low for a long-haul air ambulance. Keep your own travel insurance as well.\"",
+        "value": "    a: \"Local policies have individual limits. Kenya lists USD 50,000 cumulative, but USD 25,000 for emergency transport and USD 20,000 for medical expenses. Check NIC/ZIC terms separately, and consider private cover for cancellation, onward travel and any gaps.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-bali",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Bali: Essential Safety and Coverage Advice",
+        "value": "Bali travel insurance: scooters, surfing, medical evacuation and the levy"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Bali: Scooter, Surf and Medical Guide",
+        "value": "Bali travel insurance: scooter, surf and evacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Bali? Learn why medical evacuation is critical, how to handle the tourist levy, and the strict requirements for scooter insurance coverage.",
+        "value": "Check Bali’s tourist levy, valid motorcycle licence, activity exclusions, hospital payment arrangements and emergency evacuation before buying cover."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "patients are frequently evacuated to Jakarta, Singapore, or Australia. Because medical evacuation is often the most expensive component of a claim, ensuring your policy covers this at actual cost is vital.",
+        "value": "a transfer to a suitable facility in Jakarta or elsewhere may be needed. Check evacuation limits and who decides the destination and transfer. See [FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/indonesia/health)."
+      },
+      {
+        "expected": "all foreign visitors must pay a one-off tourist levy of IDR 150,000 per person.",
+        "value": "foreign tourists generally pay a one-off tourist levy of IDR 150,000 per person, subject to visa-based exemptions."
+      },
+      {
+        "expected": "Must be covered at actual cost to avoid significant out-of-pocket expenses.",
+        "value": "Check limits, remote-area restrictions and medical authorisation."
+      },
+      {
+        "expected": "Any alcohol consumption invalidates your cover.",
+        "value": "Never ride after drinking alcohol. Insurance exclusions and their application depend on the wording and circumstances."
+      },
+      {
+        "expected": "Minor ailments like 'Bali belly', coral cuts, or animal bites (which require immediate rabies protocols) are common. These are typically processed as standard medical expenses.",
+        "value": "Gastrointestinal illness, coral cuts and animal bites may require medical attention. Seek immediate medical advice after animal bites or scratches because of rabies risk; check treatment benefits and exclusions rather than assuming reimbursement."
+      },
+      {
+        "expected": "ensure you select a policy tailored to your needs",
+        "value": "check eligibility and exclusions before selecting a policy"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Only if you have a licence valid for motorcycles in Indonesia (typically an international driving permit with the motorcycle category), wear a helmet and are sober. Without these, most policies refuse the claim.",
+        "value": "    a: A valid motorcycle licence and required international permit, helmet and lawful riding are important. Check the policy’s engine-size, alcohol, rider and passenger exclusions as well; these conditions alone do not guarantee cover."
+      },
+      {
+        "expected": "    a: No. Indonesia does not require travel insurance for tourist entry as of November 2026. Visitors to Bali must pay a one-off foreign tourist levy of IDR 150,000 per person, which is a tax, not insurance.",
+        "value": "    a: No general tourist entry insurance requirement was identified in December 2026. The foreign tourist levy is IDR 150,000 per person, subject to exemptions; it is a tax, not insurance."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-indonesia",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Indonesia: Beyond Bali and Remote Islands",
+        "value": "Indonesia travel insurance: remote islands, diving and evacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Indonesia: Beyond Bali Guide",
+        "value": "Indonesia travel insurance: diving and remote islands"
+      },
+      {
+        "field": "description",
+        "expected": "Planning an Indonesian adventure? Learn why medical evacuation and specialist activity cover are essential for remote islands like Komodo, Raja Ampat, and Java.",
+        "value": "Prepare for Indonesian island travel with medical evacuation limits, diving depth and activity terms, volcano disruption and multi-country coverage."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "a serious medical emergency will almost certainly require a transfer to a facility in Bali, Jakarta, or even abroad.",
+        "value": "a serious emergency may require transfer to a facility in Bali, Jakarta or elsewhere, depending on local resources."
+      },
+      {
+        "expected": "ensure it provides cover for medical evacuation to the nearest suitable hospital at actual cost, rather than just repatriation to your home country.",
+        "value": "check cover for medical evacuation to a suitable hospital, its limits and authorisation requirements, distinct from repatriation to your home country. See [FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/indonesia/health)."
+      },
+      {
+        "expected": "require specific coverage extensions to be valid.",
+        "value": "may require specific extensions, licences and compliance with safety requirements."
+      },
+      {
+        "expected": "While medical expenses resulting from injuries are typically covered, the costs associated with extended hotel stays or rebooking flights depend entirely on your policy's specific clauses",
+        "value": "Medical expenses and extra costs associated with extended hotel stays or rebooking flights depend on the insured events and exclusions in your policy, including clauses"
+      },
+      {
+        "expected": "| Evacuation | To the nearest suitable hospital, at actual cost |",
+        "value": "| Evacuation | Suitable facility, transport authorisation and limits |"
+      },
+      {
+        "expected": "| Assistance | 24/7 support, ideally reachable via satellite or messaging apps |",
+        "value": "| Assistance | 24/7 support; confirm contact options and local connectivity |"
+      },
+      {
+        "expected": "it is vital to disclose this information to your insurer to ensure your [senior](product:senior) coverage remains valid.",
+        "value": "answer the insurer’s medical questions accurately and check the [senior](product:senior) policy criteria; disclosure alone does not establish cover."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Injuries are covered as medical expenses. Extra costs from closed airports or cancelled flights depend on the policy's travel disruption and natural disaster clauses.",
+        "value": "    a: Check medical cover for injuries and the specific travel disruption and natural disaster clauses. Neither treatment nor additional travel costs are automatically insured."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-bali",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Bali : scooter, surf et évacuation sanitaire",
+        "value": "Assurance voyage Bali : scooter, taxe touristique et évacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Bali : les garanties indispensables",
+        "value": "Assurance voyage Bali : scooter et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Pas d'assurance obligatoire pour Bali, mais les cas graves nécessitent souvent une évacuation. Conseils sur le scooter, le surf, le mont Batur et la taxe touristique.",
+        "value": "Vérifiez la taxe touristique, le permis moto valable, les activités, les soins privés et l’évacuation sanitaire avant de comparer votre assurance Bali."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Les cliniques privées du sud, notamment à Denpasar, Kuta, Seminyak et Nusa Dua, prennent en charge la majorité des touristes.",
+        "value": "Le sud de Bali dispose notamment de cliniques privées à Denpasar, Kuta, Seminyak et Nusa Dua."
+      },
+      {
+        "expected": "une évacuation hors de l'île est souvent nécessaire. C'est le poste le plus coûteux d'un sinistre.",
+        "value": "une évacuation hors de l’île peut être nécessaire selon l’état du patient et les capacités locales ; vérifiez ses limites et modalités."
+      },
+      {
+        "expected": "Bali perçoit une taxe touristique unique de 150 000 IDR par personne",
+        "value": "Bali perçoit une taxe touristique unique de 150 000 IDR par touriste étranger, sous réserve d’exemptions"
+      },
+      {
+        "expected": "Une garantie d'évacuation et de rapatriement aux frais réels.",
+        "value": "Une garantie d’évacuation et de rapatriement avec plafonds et procédure vérifiés."
+      },
+      {
+        "expected": "Une option « sports » pour les activités comme le surf",
+        "value": "Une couverture explicite, éventuellement avec option « sports », pour les activités comme le surf"
+      },
+      {
+        "expected": "Le scooter est la première cause de blessures chez les visiteurs.",
+        "value": "Les accidents de deux-roues sont un risque important pour les visiteurs."
+      },
+      {
+        "expected": "Si l'une de ces conditions manque, la prise en charge sera refusée. Notez que le scooter lui-même n'est pas couvert",
+        "value": "Vérifiez les exclusions précises, notamment la cylindrée et les conditions du conducteur. Ne conduisez pas après avoir consommé de l’alcool. Les dommages au scooter relèvent généralement d’une assurance distincte"
+      },
+      {
+        "expected": "Ces soins relèvent des frais médicaux, souvent avec une petite franchise.",
+        "value": "Vérifiez les frais médicaux, leur franchise et exclusions. Après une morsure ou griffure animale, consultez immédiatement un professionnel de santé en raison du risque rabique ([conseils sanitaires](https://www.gov.uk/foreign-travel-advice/indonesia/health))."
+      },
+      {
+        "expected": "Pour Bali, le bon contrat est celui qui paie une évacuation et n'exclut pas vos activités réelles.",
+        "value": "Pour Bali, examinez les conditions et plafonds d’évacuation ainsi que la liste des activités couvertes."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Uniquement avec un permis valable pour les deux-roues en Indonésie (en général le permis international avec la catégorie moto), un casque et sans alcool. Sinon, la plupart des contrats refusent.",
+        "value": "    a: Il faut respecter les règles locales, notamment le permis moto valable et le casque. Vérifiez aussi l’alcool, la cylindrée, les conditions de conducteur et de passager dans la notice ; ces critères ne suffisent pas à confirmer la garantie."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-inde",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Inde : guide pratique pour vos soins et treks",
+        "value": "Assurance voyage Inde : hôpitaux, trekking en altitude et mousson"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Inde : conseils et garanties essentielles",
+        "value": "Assurance voyage Inde : santé et trekking en altitude"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour en Inde avec nos conseils sur l'assurance voyage, les soins médicaux, les risques liés aux treks et les spécificités pour les seniors.",
+        "value": "Comparez les garanties pour l’Inde : soins privés, évacuation en Himalaya, limites d’altitude, mousson, e-visa et antécédents médicaux."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "ces établissements privés exigent le paiement immédiat ou un dépôt de garantie avant toute admission. Une assurance voyage solide permet à votre assistance de garantir ce paiement directement auprès de l'hôpital, vous évitant de devoir avancer des sommes importantes.",
+        "value": "ces établissements privés peuvent demander un dépôt ou une preuve de financement. Contactez l’assistance pour vérifier si une garantie de paiement peut être organisée sans retarder les soins urgents."
+      },
+      {
+        "expected": "La plupart des assurances couvrent le trekking jusqu'à une certaine hauteur (souvent entre 3 000 et 6 000 m). Une évacuation par hélicoptère depuis l'Himalaya représente un coût extrêmement élevé qui doit être couvert aux frais réels.",
+        "value": "Les limites de trekking varient selon le contrat, parfois de 3 000 à 6 000 m. Vérifiez si l’itinéraire, le guide et une éventuelle évacuation par hélicoptère sont couverts, avec quels plafonds."
+      },
+      {
+        "expected": "nécessitent une couverture pour frais médicaux courants",
+        "value": "peuvent nécessiter des soins imprévus, soumis aux critères de la garantie médicale"
+      },
+      {
+        "expected": "il est crucial de déclarer vos [maladies préexistantes](key:pre-existing) lors de la souscription pour éviter tout refus de prise en charge.",
+        "value": "répondez précisément aux questions sur vos [maladies préexistantes](key:pre-existing) et obtenez une confirmation si nécessaire ; une déclaration ne garantit pas la prise en charge."
+      },
+      {
+        "expected": "qui prend en compte les besoins médicaux accrus et les risques liés à l'âge.",
+        "value": "en vérifiant limites d’âge et exclusions. Pour les urgences médicales, le 112 est indiqué par les [conseils sanitaires officiels](https://www.gov.uk/foreign-travel-advice/india/health)."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, comme frais médicaux, souvent après une petite franchise. Gardez le compte rendu du médecin et les factures.",
+        "value": "    a: Une maladie digestive survenant pendant le séjour peut relever des frais médicaux couverts, sous réserve des exclusions et de la franchise. Gardez les justificatifs médicaux."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-india",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for India: Medical, Mountain and Monsoon Cover",
+        "value": "India travel insurance: medical care, altitude limits and monsoon disruption"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for India: Essential Coverage Guide",
+        "value": "India travel insurance: medical and trekking cover"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to India? Understand why medical evacuation, altitude limits and hospital cover are vital for your travel insurance policy in this guide.",
+        "value": "Check India travel insurance for hospital deposits, high-altitude trekking, medical evacuation, monsoon disruption and the official tourist e-Visa."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "you will find private hospitals that meet international standards. While these facilities are often more affordable than those in Europe or North America, they still operate on a private-pay basis.",
+        "value": "private hospitals are available, but facilities, standards and charges vary."
+      },
+      {
+        "expected": "they can often provide a guarantee of payment to the hospital, saving you from significant out-of-pocket expenses.",
+        "value": "ask whether they can arrange a payment guarantee for covered treatment; do not delay urgent treatment."
+      },
+      {
+        "expected": "standard travel insurance does not cover you if you are driving a vehicle yourself",
+        "value": "travel insurance can cover some medical costs from road accidents subject to licensing and exclusions, but vehicle damage and motor liability are separate"
+      },
+      {
+        "expected": "These are typically covered as medical expenses, provided you keep all doctor reports and receipts.",
+        "value": "These may be covered emergency medical expenses subject to the policy terms. Keep medical reports and receipts."
+      },
+      {
+        "expected": "it is vital to disclose this during the application process to ensure you are fully protected",
+        "value": "answer the insurer’s medical questions accurately and check whether your condition is covered"
+      },
+      {
+        "expected": "as these often provide more appropriate medical coverage limits",
+        "value": "checking age limits, health exclusions and medical limits rather than relying on a senior label"
+      },
+      {
+        "expected": "Always check the latest [GOV.UK India travel advice](https://www.gov.uk/foreign-travel-advice/india) before your departure.",
+        "value": "Check the latest [GOV.UK India travel advice](https://www.gov.uk/foreign-travel-advice/india) before departure. For medical emergencies, call 112 ([FCDO health guidance](https://www.gov.uk/foreign-travel-advice/india/health))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, gastrointestinal illness is covered as medical expenses, usually after a small excess. Keep the doctor's report and receipts.",
+        "value": "    a: Sudden gastrointestinal illness may be covered under emergency medical expenses, subject to exclusions and excess. Keep the medical report and receipts."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-georgia",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Georgia Travel Insurance 2027: The 30,000 GEL Requirement",
+        "value": "Georgia travel insurance 2027: 30,000 GEL entry rule and certificate"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Georgia Travel Insurance: 30,000 GEL Entry Mandate 2027",
+        "value": "Georgia travel insurance: 30,000 GEL entry requirement"
+      },
+      {
+        "field": "description",
+        "expected": "Since 1 January 2026, all tourists entering Georgia must hold health and accident insurance of at least 30,000 GEL. Learn what your policy must include and how to ensure compliance.",
+        "value": "Georgia requires eligible tourists to show health and accident insurance worth at least 30,000 GEL. Check dates, certificate language and exemptions."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "applies to every visitor staying at least one night, regardless of their visa-free status.",
+        "value": "applies to tourists subject to the requirement, including visa-free visitors; exemptions apply to specified categories."
+      },
+      {
+        "expected": "Because Georgia is not part of the EU, your GHIC or EHIC card provides no coverage.",
+        "value": "Georgia is not a destination covered by the UK GHIC or the EU EHIC scheme; check any separate entitlement with your health authority."
+      },
+      {
+        "expected": "| Risks | Clearly defined health and accident coverage |",
+        "value": "| Risks | Subject matter and insured health and accident risks |"
+      },
+      {
+        "expected": "| Payment | Details of the premium paid |",
+        "value": "| Payment | Premium amount, place and terms of payment |"
+      },
+      {
+        "expected": "ensure your policy includes an adventure or winter sports extension.",
+        "value": "check that your specific activities and rescue arrangements are covered, with an extension where required."
+      },
+      {
+        "expected": "holders of diplomatic or special passports",
+        "value": "holders of diplomatic or special visas and diplomatic, official, service or special passports"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Yes. Since 1 January 2026, under Georgia's Law on Tourism, every tourist entering Georgia must hold valid health and accident insurance covering the whole stay, with a sum insured of at least 30,000 GEL. Visa-free entry does not exempt you.\"",
+        "value": "    a: \"Yes, subject to statutory exemptions. Since 1 January 2026 tourists must hold health and accident insurance covering the full stay, including arrival and departure, of at least 30,000 GEL. Visa-free entry alone does not exempt you.\""
+      },
+      {
+        "expected": "    a: \"About €10,700 or USD 11,600 at the official rate of early December 2026 (1 EUR = 2.81 GEL; 1 USD = 2.59 GEL). Most European travel policies, with medical limits of €100,000 or more, are well above this.\"",
+        "value": "    a: \"About €10,700 or USD 11,600 using the historical rates quoted for early December 2026 (1 EUR = 2.81 GEL; 1 USD = 2.59 GEL). Check the current exchange rate and the certificate, since a medical limit alone does not establish compliance.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-maldives",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for the Maldives: Essential Coverage Guide",
+        "value": "Maldives travel insurance: island evacuation, diving and prepaid resorts"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Maldives Travel Insurance: Diving & Evacuation Advice",
+        "value": "Maldives travel insurance: diving and evacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to the Maldives? Discover why medical evacuation, diving cover, and trip cancellation are vital for your island holiday.",
+        "value": "Check medical evacuation from your resort, diving and decompression cover, transfer disruption, prepaid cancellation and senior eligibility in the Maldives."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "For any serious injury or illness, you will likely require a transfer to Malé by speedboat or seaplane. Given that seaplanes do not operate at night and transfers are subject to weather conditions, robust medical protection is essential.",
+        "value": "For a serious injury or illness, a transfer may be necessary. Fully equipped hospitals are located in Malé and Hulhumalé; transfers depend on weather, availability and medical needs ([FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/maldives/health))."
+      },
+      {
+        "expected": "Always verify that your policy covers these costs at their actual expense rather than a capped limit that may be insufficient for private air ambulance services.",
+        "value": "Check the transport limits and authorisation procedure, including whether the selected facility and mode of transport are medically appropriate."
+      },
+      {
+        "expected": "While standard policies cover illness or injury, be aware that monsoon weather or general travel disruption due to climate is typically not a valid reason for a cancellation claim.",
+        "value": "Illness or injury may qualify if the contract’s criteria are met; monsoon weather or disruption does not automatically trigger cancellation cover."
+      },
+      {
+        "expected": "it is vital to disclose this during the quote process",
+        "value": "answer any medical questions accurately and confirm whether your condition is covered"
+      },
+      {
+        "expected": "for guidance on how to ensure you are fully covered.",
+        "value": "for guidance on checking exclusions and admission conditions."
+      },
+      {
+        "expected": "a policy that provides comprehensive medical support without age-related exclusions",
+        "value": "the actual age limits, exclusions and medical benefits rather than a senior label"
+      },
+      {
+        "expected": "| Evacuation | Speedboat, seaplane and international transfer at actual cost |",
+        "value": "| Evacuation | Speedboat, seaplane and international transfer terms and limits |"
+      },
+      {
+        "expected": "| Cancellation | Up to the full prepaid amount |",
+        "value": "| Cancellation | Non-refundable insured amounts and covered reasons |"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-mexico",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Essential Travel Insurance Guide for Mexico",
+        "value": "Mexico travel insurance: hospital costs, hurricanes and cenote diving"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Mexico: Medical & Trip Coverage",
+        "value": "Mexico travel insurance: medical and hurricane cover"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Mexico? Learn why private medical cover is vital, how to handle hurricane risks, and what to check for diving and rental cars.",
+        "value": "Check Mexico healthcare, hospital payment arrangements, hurricane exclusions, cenote diving, rental-car liability and US stopovers before buying cover."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "you will almost certainly be directed to private clinics. These facilities provide high-quality care but operate on a commercial basis, often requiring a credit card guarantee or full payment upfront before treatment begins.",
+        "value": "private clinics are available and may request a deposit or proof of funding. Facilities and charges vary; outside major centres emergency services can be limited."
+      },
+      {
+        "expected": "once a storm is named or forecast, it is considered a known event and is generally excluded from coverage.",
+        "value": "a storm already named or forecast may be treated as a known event under your insurer’s definitions; buying early does not guarantee cancellation cover."
+      },
+      {
+        "expected": "While standard policies typically cover altitude sickness as an illness",
+        "value": "While illness arising at altitude may be covered subject to exclusions"
+      },
+      {
+        "expected": "it is essential to disclose this during the application process to ensure your cover remains valid",
+        "value": "answer medical questions accurately and verify whether your condition is covered"
+      },
+      {
+        "expected": "Always prioritise robust medical cover, and if you are travelling during the hurricane season, ensure your cancellation protection is in place early.",
+        "value": "Check medical benefits, evacuation and cancellation terms early. For a medical emergency, call 911 ([FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/mexico/health))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Medical costs from injuries are covered. Cancellation or extra costs caused by a hurricane depend on the policy and on when you bought it; once a storm is named and forecast, it is usually no longer insurable.",
+        "value": "    a: Injury treatment, cancellation and extra costs depend on the insured events and exclusions. A named or forecast storm may already fall within a known-event exclusion; check the contract and purchase date."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-albanie",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Albanie : guide et conseils pratiques",
+        "value": "Assurance voyage Albanie : soins à Tirana, randonnée et circuit Balkan"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Albanie : guide et conseils pratiques",
+        "value": "Assurance voyage Albanie : soins et randonnée"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour en Albanie. Soins, assistance, risques liés à l’itinéraire, exclusions et comparateur Voyelis pour votre protection.",
+        "value": "Préparez Tirana, Berat et les Alpes albanaises : absence de CEAM, soins, secours, location de voiture et couverture d’un circuit dans les Balkans."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ce guide vous aide à comparer les documents contractuels avec discernement, sans jamais présumer qu'une garantie est acquise d'office.",
+        "value": "Identifiez les zones éloignées, l’accès aux soins et les activités avant de comparer les contrats."
+      },
+      {
+        "expected": "Vous devez donc anticiper les modalités de paiement et de transfert médical.",
+        "value": "Vérifiez auprès de votre caisse si un remboursement de soins inopinés est possible, sans le présumer. France Diplomatie recommande une couverture médicale et de rapatriement ([conseils sanitaires](https://www.diplomatie.gouv.fr/fr/information-par-pays/albanie/conseils-aux-voyageurs-sante))."
+      },
+      {
+        "expected": "L'assurance voyage personnelle est complémentaire aux garanties obligatoires de votre transporteur ou de votre tour-opérateur.",
+        "value": "L’assurance personnelle est distincte des droits et obligations de votre transporteur ou organisateur."
+      },
+      {
+        "expected": "pour bénéficier de garanties spécifiques.",
+        "value": "et vérifiez les limites d’âge et exclusions médicales."
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles commercialisées par HelloSafe, notre partenaire intermédiaire.",
+        "value": "Voyelis présente les offres disponibles via HelloSafe, courtier en assurances."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-chine",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Chine : bien choisir ses garanties",
+        "value": "Assurance voyage Chine : soins, transferts et formalités pour les Français"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Chine : conseils et garanties essentielles",
+        "value": "Assurance voyage Chine : soins et formalités"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour en Chine : soins, assistance, risques liés à votre itinéraire et comparatif des garanties indispensables pour voyager sereinement.",
+        "value": "Préparez Pékin, Xi’an et Shanghai : séjour sans visa selon conditions, absence de CEAM, assistance multilingue et transferts médicaux."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Il n’existe pas de convention de type CEAM pour la Chine ; les conditions de prise en charge des soins et les formalités varient selon votre itinéraire et votre nationalité.",
+        "value": "La CEAM ne s’applique pas en Chine. Pour les titulaires de passeports ordinaires français, France Diplomatie indique au 8 décembre 2026 une exemption de visa jusqu’au 31 décembre 2028 pour les séjours de 30 jours maximum répondant aux motifs admis, dont le tourisme. Vérifiez les [conditions d’entrée officielles](https://www.diplomatie.gouv.fr/fr/information-par-pays/chine/conseils-aux-voyageurs-entree-sejour)."
+      },
+      {
+        "expected": "Pour plus d'informations sur les soins à l'étranger, consultez le site [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441).",
+        "value": "Pour les droits liés à la CEAM, consultez [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441). France Diplomatie recommande une assurance couvrant les soins et le rapatriement ([santé en Chine](https://www.diplomatie.gouv.fr/fr/information-par-pays/chine/conseils-aux-voyageurs-sante))."
+      },
+      {
+        "expected": "Si vous avez un âge élevé",
+        "value": "Si vous voyagez après 65 ans"
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats",
+        "value": "Voyelis présente les offres du courtier HelloSafe, qui commercialise les contrats"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-montenegro",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Monténégro : garanties et points de vigilance",
+        "value": "Assurance voyage Monténégro : soins, convention et secours en montagne"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Monténégro : guide des garanties",
+        "value": "Assurance voyage Monténégro : soins et secours"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour au Monténégro avec nos conseils sur l'assurance voyage, les soins médicaux, le rapatriement et les points de vigilance pour vos activités.",
+        "value": "Vérifiez la couverture santé au Monténégro, l’exception de la convention franco-monténégrine, les secours dans le Durmitor et les trajets transfrontaliers."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Il est crucial de noter que la Carte européenne d’assurance maladie (CEAM) n’est pas valable au Monténégro.",
+        "value": "La CEAM ne s’applique pas au Monténégro. Une exception conventionnelle existe pour certains ressortissants monténégrins affiliés en France, en congés payés, avec le formulaire SE 21-04 A ; vérifiez les conditions précises auprès du [Cleiss](https://www.cleiss.fr/particuliers/partir/vacances/montenegro.html)."
+      },
+      {
+        "expected": "pour garantir une couverture continue pendant le transit.",
+        "value": "puis vérifiez dans le contrat que la couverture s’applique aussi durant les transits."
+      },
+      {
+        "expected": "un événement déjà connu au moment de la réservation",
+        "value": "un événement déjà connu au moment de la souscription"
+      },
+      {
+        "expected": "pour bénéficier de garanties plus spécifiques.",
+        "value": "et vérifiez les conditions d’âge, de santé et de durée."
+      },
+      {
+        "expected": "Les tarifs et les conditions des contrats HelloSafe varient selon ces critères.",
+        "value": "Les tarifs et conditions des contrats commercialisés par le courtier HelloSafe varient selon ces critères."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/destinations-europe-seniors-mobilite-reduite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyager en Europe avec une mobilité réduite : guide pratique",
+        "value": "Voyager en Europe après 65 ans avec une mobilité réduite"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Voyage seniors mobilité réduite : destinations et conseils",
+        "value": "Voyages seniors en Europe : accessibilité et assistance"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez vos séjours en Europe avec une mobilité réduite. Conseils sur l'accessibilité, le budget et les garanties d'assurance indispensables pour les seniors.",
+        "value": "Comparez les destinations selon l’accès réel aux transports, hôtels et visites. Préparez l’assistance passager, le matériel de mobilité et l’assurance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Paris est réputée pour ses musées dotés de dispositifs d’accueil performants, Barcelone offre des promenades en bord de mer aménagées, tandis que Rome propose des visites adaptées malgré son architecture historique.",
+        "value": "À Paris, vérifiez l’accessibilité de chaque musée et station ; à Barcelone, repérez les parcours du front de mer et les accès aux plages ; à Rome, renseignez-vous sur les pavés, marches et entrées adaptées des monuments."
+      },
+      {
+        "expected": "Faites préciser par écrit les conditions d’accès avant de valider toute réservation d’excursion.",
+        "value": "Faites préciser par écrit les conditions d’accès avant de réserver une excursion. Dans l’UE, les voyageurs concernés ont droit à une assistance gratuite dans les transports couverts par la réglementation ; indiquez vos besoins à la compagnie aérienne de préférence 48 heures avant le départ. Voir les [droits européens des passagers à mobilité réduite](https://europa.eu/youreurope/citizens/travel/transport-disability/reduced-mobility/index_fr.htm)."
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:pre-existing)",
+        "value": "[le guide des affections préexistantes](key:pre-existing)"
+      },
+      {
+        "expected": "Exigez des garanties parfaitement adaptées à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Vérifiez les conditions d’admission, le matériel de mobilité, les besoins de soins et l’assistance selon vos dates, votre résidence et votre âge."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/voyage-organise-seniors-seuls",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyage organisé pour seniors seuls : guide pratique",
+        "value": "Voyage organisé pour seniors seuls : groupe, chambre et assurance"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Voyage organisé pour seniors seuls : conseils et choix",
+        "value": "Voyage organisé senior solo : groupe et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Vous partez seul en voyage organisé ? Découvrez nos conseils pour choisir votre séjour, gérer votre budget et vérifier vos garanties d'assurance avant le départ.",
+        "value": "Choisissez un circuit ou une croisière en solo selon le rythme, le supplément individuel, l’accessibilité et l’assistance en cas d’hospitalisation."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "le confort d'un encadrement sécurisant.",
+        "value": "la présence d’un accompagnateur et d’autres voyageurs, sans présumer d’une assistance médicale."
+      },
+      {
+        "expected": "une option confortable offrant une stabilité logistique appréciable.",
+        "value": "une option limitant les changements d’hôtel ; vérifiez les marches et les conditions d’accès à chaque escale."
+      },
+      {
+        "expected": "[explorer les excursions, billets et transferts à France]",
+        "value": "[explorer les excursions, billets et transferts en France]"
+      },
+      {
+        "expected": "Ne partez jamais sans une couverture adaptée.",
+        "value": "Vérifiez les droits liés au voyage organisé et les prestations effectivement fournies ; une assurance personnelle n’est pas identique à l'assistance du voyagiste."
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:solo)",
+        "value": "[le guide d’assurance pour voyageurs solo](key:solo)"
+      },
+      {
+        "expected": "Exigez des garanties qui correspondent à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Vérifiez notamment la présence d’un proche en cas d’hospitalisation, l’annulation du supplément individuel, l’assistance et leurs conditions dans les offres proposées via HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-voyageur-solo",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage en solo : les garanties indispensables",
+        "value": "Assurance voyage solo : hospitalisation, présence d’un proche et bagages"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage : guide pour voyageur solo",
+        "value": "Assurance voyage solo : assistance et hospitalisation"
+      },
+      {
+        "field": "description",
+        "expected": "Voyager seul demande une protection adaptée : assistance 24 h/24, présence d'un proche en cas d'hospitalisation et couverture contre le vol.",
+        "value": "Voyager seul : vérifiez la présence d’un proche, les contacts d’urgence, le supplément chambre individuelle, l’annulation et les plafonds bagages."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "HelloSafe, en tant qu'intermédiaire, vous permet de comparer les offres pour trouver une couverture qui anticipe votre autonomie.",
+        "value": "Voyelis présente les offres du courtier HelloSafe pour comparer les garanties selon votre profil."
+      },
+      {
+        "expected": "Votre contrat doit impérativement inclure une assistance disponible 24 h/24, joignable par téléphone, application ou messagerie instantanée.",
+        "value": "Vérifiez les horaires d’assistance, notamment 24 h/24, et les canaux réellement proposés par votre contrat ; conservez aussi les contacts d’urgence locaux."
+      },
+      {
+        "expected": "la garantie « présence d'un proche » est cruciale.",
+        "value": "la garantie « présence d’un proche » peut être utile si elle est incluse et que les critères sont remplis."
+      },
+      {
+        "expected": "pour faciliter votre localisation en cas de crise.",
+        "value": "pour recevoir des alertes relatives à votre séjour. Ce service n’est ni une assurance ni un dispositif de géolocalisation ([conditions officielles](https://fildariane.diplomatie.gouv.fr/fildariane-internet/conditionsGenerales))."
+      },
+      {
+        "expected": "| Assistance | 24 h/24, en français, via application ou messagerie |",
+        "value": "| Assistance | Disponibilité 24 h/24, langue et canaux confirmés |"
+      },
+      {
+        "expected": "La qualité de l'assistance est souvent plus déterminante que les plafonds de remboursement pour un voyageur solo.",
+        "value": "La disponibilité de l’assistance et les plafonds médicaux sont deux critères à comparer ensemble."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Les primes sont en général calculées par personne : pas de pénalité en solo. Ce qui coûte plus, c’est le supplément single sur les circuits ou les cabines, à protéger par une garantie annulation.\"",
+        "value": "    a: \"Le prix dépend du profil, du voyage et du contrat. Un supplément individuel peut augmenter les frais non récupérables à déclarer pour l’annulation ; vérifiez son admissibilité.\""
+      },
+      {
+        "expected": "    a: Seulement au titre de la garantie bagages, souvent avec un plafond par objet bas et une franchise. Les appareils coûteux sont parfois mieux protégés par une assurance multimédia.",
+        "value": "    a: Cela dépend des garanties bagages ou électroniques, des exclusions, plafonds par objet et franchises. Une couverture spécifique peut être utile."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/circuit-maroc-10-jours",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Circuit au Maroc en 10 jours : conseils et préparation",
+        "value": "Circuit au Maroc en 10 jours : Marrakech, Essaouira et rythme de voyage"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Circuit au Maroc en 10 jours : guide pratique et conseils",
+        "value": "Maroc en 10 jours : itinéraire, budget et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Organisez votre circuit de 10 jours au Maroc en optimisant vos trajets et en sécurisant votre voyage avec une assurance adaptée.",
+        "value": "Organisez dix jours au Maroc entre médina et côte, ou villes impériales. Vérifiez trajets, riads, accessibilité, réservations et couverture santé."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "jours 6 et 7 pour une étape de transition en campagne ou sur la côte, et enfin jours 8 à 10 pour profiter du temps libre avant votre départ.",
+        "value": "jours 6 et 7 pour une étape de transition sur la côte, puis jours 8 à 10 près de votre aéroport de retour avec du temps libre. Évitez d’ajouter une longue étape le jour du vol."
+      },
+      {
+        "expected": "renseignez-vous sur l'accessibilité des médinas et la possibilité d'organiser des visites guidées plus courtes ou adaptées.",
+        "value": "demandez si les médinas se visitent sans marches excessives, si le riad dispose de chambres au rez-de-chaussée et où le véhicule peut vous déposer."
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:morocco) ainsi que [les contrats pour seniors](product:senior) pour garantir une protection optimale.",
+        "value": "[le guide d’assurance pour le Maroc](key:morocco) ainsi que [les contrats pour seniors](product:senior) pour examiner les conditions."
+      },
+      {
+        "expected": "Il est crucial d'exiger des garanties qui correspondent précisément à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Comparez les plafonds médicaux, conditions d’évacuation depuis les étapes éloignées, durée, âge et résidence dans les offres proposées via HelloSafe."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/hiver-soleil-retraite-destinations",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Passer l'hiver au soleil : guide pour les retraités",
+        "value": "Passer l’hiver au soleil à la retraite : Algarve, Canaries ou Maroc"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Où passer l'hiver au soleil à la retraite ? Guide pratique",
+        "value": "Hiver au soleil à la retraite : choisir et préparer"
+      },
+      {
+        "field": "description",
+        "expected": "Vous envisagez un séjour prolongé au soleil ? Découvrez nos conseils pour organiser votre hiver au chaud, gérer votre budget et choisir une assurance adaptée à vos besoins.",
+        "value": "Comparez un séjour de plusieurs mois en Algarve, aux Canaries ou à Agadir : logement, droits de santé, transport, budget et assurance longue durée."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Un séjour d'hiver de un à trois mois",
+        "value": "Un séjour d’hiver d’un à trois mois"
+      },
+      {
+        "expected": "une couverture santé adaptée à votre durée de séjour. Attention",
+        "value": "une couverture santé adaptée à votre durée de séjour. La CEAM peut faciliter les soins nécessaires en Algarve ou aux Canaries pour les assurés éligibles, mais pas au Maroc ni pour le rapatriement. Attention"
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:retired-winter-morocco)",
+        "value": "[le guide d’assurance pour passer l’hiver au Maroc](key:retired-winter-morocco)"
+      },
+      {
+        "expected": "Exigez des garanties spécifiquement adaptées à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Vérifiez la durée continue admise, les antécédents et l’âge dans les offres proposées via HelloSafe. En cas de transfert de résidence, renseignez-vous sur l’affiliation locale plutôt que de prolonger une assurance tourisme."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/ou-partir-vacances-retraite",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Organiser ses vacances à la retraite : conseils et préparation",
+        "value": "Où partir à la retraite ? Séjours hors saison, circuits et croisières"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Vacances à la retraite : guide d'organisation et assurance",
+        "value": "Vacances à la retraite : destinations, rythme et budget"
+      },
+      {
+        "field": "description",
+        "expected": "Profitez de votre liberté pour voyager hors saison. Découvrez nos conseils pour structurer vos séjours, gérer votre budget et choisir une assurance adaptée à votre profil.",
+        "value": "Choisissez vos vacances de retraité selon les trajets, les soins, l’accessibilité, le climat et le budget. Comparez assurance et durée du séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Cette flexibilité permet de profiter de tarifs plus avantageux et d'une fréquentation touristique réduite.",
+        "value": "Cette flexibilité peut faciliter la comparaison des tarifs et des périodes moins fréquentées, sans garantie de prix."
+      },
+      {
+        "expected": "Le Portugal ou l'Italie offrent des infrastructures accessibles et une grande richesse culturelle.",
+        "value": "Le Portugal ou l’Italie permettent d’envisager des séjours de proximité depuis la France ; vérifiez l’accessibilité du quartier, de l’hôtel et des visites."
+      },
+      {
+        "expected": "[explorer les excursions, billets et transferts à Portugal]",
+        "value": "[explorer les excursions, billets et transferts au Portugal]"
+      },
+      {
+        "expected": "[le guide d’assurance correspondant](key:retired-abroad)",
+        "value": "[le guide d’assurance des retraités à l’étranger](key:retired-abroad)"
+      },
+      {
+        "expected": "Exigez des protections adaptées à vos dates de voyage, à votre pays de résidence et à votre âge.",
+        "value": "Vérifiez âge d’admission, durée par séjour, affections préexistantes et franchises dans les offres via HelloSafe. La CEAM, si applicable, ne couvre pas le rapatriement."
+      },
+      {
+        "expected": "consultez les [France Diplomatie — Conseils par destination]",
+        "value": "consultez [France Diplomatie — Conseils par destination]"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/partir-hors-saison-europe",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyager en Europe hors saison : guide pratique",
+        "value": "Voyager en Europe hors saison : rythme, budget et couverture santé"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Voyager en Europe hors saison : conseils et assurance",
+        "value": "Europe hors saison : itinéraires et budget seniors"
+      },
+      {
+        "field": "description",
+        "expected": "Optimisez vos séjours hors saison en Europe avec nos conseils sur la planification, le budget, l'accessibilité et les garanties d'assurance nécessaires.",
+        "value": "Comparez printemps, automne et hiver en Europe. Vérifiez les horaires hors saison, les transports, la CEAM et les garanties d’assistance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "C'est la période idéale pour comparer Lisbonne, Rome ou Athènes, où les températures sont clémentes avant les fortes chaleurs estivales.",
+        "value": "Comparez Lisbonne, Rome ou Athènes en tenant compte des températures et de la météo prévues pour vos dates."
+      },
+      {
+        "expected": "qui bénéficient d'une lumière douce et d'une affluence moindre.",
+        "value": "en vérifiant la météo, les événements locaux et la fréquentation attendue."
+      },
+      {
+        "expected": "afin d'obtenir des garanties robustes en matière d'assistance, de rapatriement et d'annulation.",
+        "value": "pour comparer l’assistance, le rapatriement et l’annulation selon les offres disponibles via HelloSafe ; la CEAM ne couvre pas le rapatriement."
+      },
+      {
+        "expected": "Notez que ces réservations sont gérées par Viator ;",
+        "value": "Ces réservations sont gérées par Viator, qui assure le paiement et le service client ; Voyelis peut percevoir une commission. Avant de réserver,"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/prix-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Prix d’une assurance voyage : les facteurs clés et tarifs réels",
+        "value": "Prix de l’assurance voyage : exemples réels et facteurs de tarif"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Prix assurance voyage : tarifs réels et comparatif 2026",
+        "value": "Prix assurance voyage : exemples chiffrés et critères"
+      },
+      {
+        "field": "description",
+        "expected": "Découvrez les facteurs influençant le coût de votre assurance voyage. Tarifs relevés le 10/12/2026 : dès 33,34 € pour l'Espagne et 44,30 € pour les États-Unis. Comparez pour économiser.",
+        "value": "Relevé HelloSafe du 10/12/2026 : dès 33,34 € pour l’Espagne et 44,30 € pour les États-Unis, profil et conditions précisés. Comparez les garanties."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Pour un voyageur de 35 ans résidant en France, une couverture de deux semaines avec au moins 300 000 € de frais médicaux coûtait à partir de 33,34 € pour l'Espagne ou la Thaïlande, et à partir de 44,30 € pour les États-Unis selon nos relevés du 10/12/2026. L'offre médiane se situait entre 56 et 96 €.",
+        "value": "Relevé du 10/12/2026 via HelloSafe : un voyageur de 35 ans résidant en France, en vacances du 1er au 14 mars 2027 sans option annulation, avait accès à 15 offres pour chacune des destinations suivantes. Les premières offres affichaient 300 000 € de frais médicaux : WorldSecure Basic à 33,34 € pour l’Espagne ou la Thaïlande, Go Protect à 44,30 € pour les États-Unis. Les médianes de toutes les offres, y compris celles dont les plafonds différaient, étaient de 56,16 €, 70,06 € et 96,05 € respectivement. Ces tarifs historiques et résumés ne constituent pas une confirmation contractuelle."
+      },
+      {
+        "expected": "La prime est proportionnelle à la durée de votre séjour.",
+        "value": "La durée influe sur la prime, selon les barèmes et seuils propres à chaque contrat."
+      },
+      {
+        "expected": "Cette option est calculée en fonction du coût total de votre voyage.",
+        "value": "Le coût de cette option dépend notamment du montant des frais non récupérables que vous souhaitez assurer."
+      },
+      {
+        "expected": "Si votre couverture médicale est suffisante, vous pourriez ne souscrire qu'une option d'annulation.",
+        "value": "Examinez séparément frais médicaux, assistance et annulation ; une autre police peut combler les manques si disponible."
+      },
+      {
+        "expected": "Pour plus de 2 voyages par an, le [contrat annuel](key:annual) est souvent plus rentable.",
+        "value": "Pour plus de 2 voyages par an, comparez le [contrat annuel](key:annual) avec le total des contrats ponctuels, à garanties et durées comparables."
+      },
+      {
+        "expected": "Acceptez une franchise sur les bagages plutôt que sur les frais médicaux, qui constituent le pilier de votre protection.",
+        "value": "Comparez les franchises et les montants que vous seriez en mesure de payer en cas de sinistre."
+      },
+      {
+        "expected": "Surtout pour les destinations long-courriers où une hospitalisation peut dépasser 300 000 €.",
+        "value": "À adapter aux coûts possibles des soins dans votre destination."
+      },
+      {
+        "expected": "Il doit impérativement être prévu aux frais réels.",
+        "value": "Vérifiez les plafonds, les critères médicaux et l’organisation par l’assistance."
+      },
+      {
+        "expected": "Déclarez toujours vos antécédents médicaux. Une omission peut entraîner l'annulation totale de votre indemnisation.",
+        "value": "Répondez exactement aux questions de l’assureur et vérifiez les exclusions ; les conséquences d’une omission dépendent du contrat et du droit applicable."
+      },
+      {
+        "expected": "Sur Voyelis, nous vous conseillons de trier les résultats par niveau de garantie avant de considérer le prix final.",
+        "value": "Dans le comparateur disponible sur Voyelis via HelloSafe, examinez les garanties et exclusions avant de retenir un prix."
+      }
+    ],
+    "faqReplacements": [],
+    "answerReplacement": {
+      "expected": "Pour un voyageur de 35 ans résidant en France, une assurance voyage de deux semaines avec au moins 300 000 € de frais médicaux coûtait **à partir de 33,34 € (Espagne, Thaïlande)** et **à partir de 44,30 € (États-Unis)** dans notre comparateur le 10 décembre 2026 ; l’offre médiane se situait entre 56 et 96 €. Le prix dépend surtout de la destination, de l’âge, de la durée du séjour et de l’option annulation.",
+      "value": "Relevé HelloSafe du 10 décembre 2026 : résident français de 35 ans, vacances du 1er au 14 mars 2027, sans annulation. Offres depuis 33,34 € (Espagne, Thaïlande) ou 44,30 € (États-Unis), avec 300 000 € de frais médicaux affichés. Médianes des 15 offres par destination : 56,16 €, 70,06 € et 96,05 € ; les garanties différaient. Tarifs historiques, non garantis pour votre voyage."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/how-much-does-travel-insurance-cost",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "How Much Does Travel Insurance Cost? Understanding the Factors",
+        "value": "How much does travel insurance cost? Real UK quotes and price factors"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance Costs: How Premiums Are Calculated",
+        "value": "Travel insurance cost: UK quote examples and factors"
+      },
+      {
+        "field": "description",
+        "expected": "Compare travel insurance by destination, age, trip length and cover. Understand the price factors and how to avoid paying for duplicate cover.",
+        "value": "See historical UK quote examples from December 2026 and compare price factors: destination, age, trip duration, cancellation, limits and excess."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "As a historical example, the original 10 December 2026 comparison showed two weeks in Spain from £28.92 and the USA from £41.17 with at least €300,000 in medical cover. Prices are not a promise for your own trip.",
+        "value": "Historical HelloSafe quotes collected on 10 December 2026 for a UK resident aged 35, holiday from 1 to 14 March 2027, without cancellation cover: six offers per destination. WorldSecure Basic displayed £28.92 for Spain or Thailand, and £41.17 for the USA, with €300,000 medical cover shown. The medians of all six offers (with different limits) were £48.10, £50.55 and £82.34 respectively. Prices and displayed terms are not a guarantee of current or individual cover."
+      },
+      {
+        "expected": "Your premium increases alongside the length of your trip.",
+        "value": "Trip length affects pricing according to the policy’s rate bands and limits."
+      },
+      {
+        "expected": "The cost of cancellation cover is directly linked to the total trip cost you choose to insure.",
+        "value": "The cost of cancellation cover is influenced by the non-refundable trip cost insured and other underwriting and pricing factors."
+      },
+      {
+        "expected": "Opting for higher medical limits, full repatriation at actual cost, or lower excess levels will increase your premium.",
+        "value": "Higher medical limits, different repatriation terms and lower excesses may influence your premium; compare the actual offers."
+      },
+      {
+        "expected": "Prices for identical levels of cover can vary significantly between insurers.",
+        "value": "Prices for apparently similar limits can vary; check wording and exclusions before treating offers as equivalent."
+      },
+      {
+        "expected": "Ensure your policy covers repatriation at actual cost.",
+        "value": "Check the limits, medical criteria and assistance authorisation for repatriation."
+      },
+      {
+        "expected": "Always declare all pre-existing medical conditions and planned activities. Failing to do so can lead to a rejected claim, rendering your insurance effectively useless.",
+        "value": "Answer the insurer’s medical and activity questions accurately and verify whether your circumstances are covered. Consequences of errors depend on the wording and applicable law."
+      }
+    ],
+    "faqReplacements": [],
+    "answerReplacement": {
+      "expected": "For a UK resident aged 35, two weeks of single-trip cover with at least €300,000 of medical expenses started at **£28.92 for Spain or Thailand** and **£41.17 for the USA** in our comparison on 10 December 2026; the median offer was £48 to £82. The price rises mainly with the destination, your age, the length of the trip and cancellation cover.",
+      "value": "Historical HelloSafe quotes from 10 December 2026 for a UK resident aged 35, holiday 1–14 March 2027 without cancellation: £28.92 for Spain or Thailand and £41.17 for the USA, displaying €300,000 medical cover. Median prices across all six offers per destination, with varying benefits, were £48.10, £50.55 and £82.34. Current quotes may differ."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-irish-residents-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Irish Residents: 2027 Planning Guide",
+        "value": "Travel insurance for Irish residents 2027: school breaks and trips abroad"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Ireland Travel Insurance 2027: Destinations & Planning",
+        "value": "Irish travel insurance 2027: school breaks and trips"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a 2027 trip? From Spain to the Rugby World Cup in Australia, ensure your travel insurance covers your specific itinerary and school holiday dates.",
+        "value": "Plan 2027 trips from Ireland around school breaks, public holidays and the Rugby World Cup. Check EHIC, family cover, cancellation and trip length."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Irish residents undertook 15.1 million overnight trips abroad in 2025, marking an 11% increase on the 2024 figures.",
+        "value": "The [CSO’s 2025 travel survey](https://www.cso.ie/en/releasesandpublications/ep/p-hts/householdtravelsurveyquarter4andyear2025/) reports 15.1 million outbound overnight trips by Irish residents, up 11% on 2024."
+      },
+      {
+        "expected": "Spain, including the Balearics and the Canary Islands, remains the primary choice for Irish travellers; the Canaries also led in early 2026 in the original cited figures. Portugal, the UK, and the USA follow closely in popularity, while long-haul destinations like the Caribbean and Thailand attract significant interest.",
+        "value": "Consider destinations such as mainland Spain, the Balearics, Canaries, Portugal, the UK and longer journeys to the USA, Caribbean or Thailand. The right cover depends on the itinerary rather than popularity."
+      },
+      {
+        "expected": "### February mid-term — 15 to 19 February 2027",
+        "value": "### February mid-term — 15 to 19 February 2027 for post-primary schools"
+      },
+      {
+        "expected": "Sun in the Canaries or a ski week. Ski trips need winter sports and mountain rescue cover.",
+        "value": "Primary schools have 18 and 19 February off and can extend the break using discretionary days. Check the [official school calendar](https://assets.gov.ie/static/documents/2602a673/2026.01.30_FINAL_Circular_SSY_2026.29_30_Jan_2026_English.pdf). For a ski week, check winter sports and mountain rescue cover."
+      },
+      {
+        "expected": "Summer bookings open in January",
+        "value": "Some early-booking offers may be available before or during January"
+      },
+      {
+        "expected": "Always purchase your insurance on the day you book your trip to ensure you are covered for unforeseen cancellations.",
+        "value": "Check cancellation options when you book; cover depends on the effective date, covered reasons and exclusions."
+      },
+      {
+        "expected": "ensure they are included under a [family](product:family) travel insurance plan to keep all members protected under one policy.",
+        "value": "check who is eligible under a [family](product:family) travel insurance plan, including age and residence requirements."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: If you take three or more trips a year, including weekends, an annual multi-trip policy is usually simpler. Check the cancellation limit and maximum length per trip.",
+        "value": "    a: Compare annual cover with separate policies if you take several trips, including weekends. Check cancellation limits, residency and the maximum duration of each trip."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-residents-france-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage 2027 : destinations, calendrier et conseils",
+        "value": "Assurance voyage 2027 pour les résidents français : vacances et ponts"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage 2027 : destinations et calendrier scolaire",
+        "value": "Assurance voyage 2027 : calendrier vacances et ponts"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez vos voyages 2027 en Espagne, Italie, Portugal ou Maroc. Calendrier scolaire, ponts et conseils pour choisir votre assurance voyage selon votre destination.",
+        "value": "Anticipez les vacances scolaires françaises 2027, ponts et grands événements. Vérifiez CEAM, assurance annulation, carte bancaire et long-courrier."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "aucune convention ne se substitue à une assurance dédiée.",
+        "value": "vérifiez les éventuels droits conventionnels et les conditions de remboursement auprès de votre caisse ; une assurance dédiée peut couvrir certains risques non pris en charge, dont le rapatriement."
+      },
+      {
+        "expected": "Si un club français s’y qualifie, vols et hôtels vers Madrid seront pris d’assaut : assurez le voyage dès l’achat du billet.",
+        "value": "Les tarifs et disponibilités peuvent évoluer si un club français se qualifie ; vérifiez l’annulation du transport et de l’hébergement dès la réservation, sans présumer que l’indisponibilité ou l’annulation du match est couverte."
+      },
+      {
+        "expected": "Les offres de réservation anticipée ouvrent en janvier",
+        "value": "Les offres de réservation anticipée peuvent être proposées avant ou pendant janvier"
+      },
+      {
+        "expected": "**À noter :** les dates de vacances de l’année scolaire 2027-2028 (Toussaint 2027, Noël 2027) relèvent d’un autre arrêté ; vérifiez-les avant de réserver.",
+        "value": "L’arrêté du 21 juillet 2026 fixe déjà le calendrier 2027-2028 : vacances de la Toussaint du samedi 23 octobre au lundi 8 novembre 2027 pour les zones A, B et C. Consultez le [calendrier officiel](https://www.service-public.gouv.fr/particuliers/actualites/A18008), les dates pouvant différer en Corse et outre-mer."
+      },
+      {
+        "expected": "une [assurance annuelle](key:annual) est souvent plus rentable.",
+        "value": "comparez le prix et les garanties d’une [assurance annuelle](key:annual) à ceux des contrats ponctuels, en vérifiant la durée de chaque séjour."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non, elle n’est valable que dans l’Union européenne, l’Espace économique européen, la Suisse et le Royaume-Uni (dans certaines conditions). Hors de ces pays, seule une assurance voyage prend en charge les frais médicaux importants et le rapatriement.",
+        "value": "    a: Non. La CEAM s’applique dans l’UE, l’EEE, en Suisse et au Royaume-Uni selon l’éligibilité. Hors de ces territoires, renseignez-vous sur les droits conventionnels ou remboursements éventuels et vérifiez une assurance adaptée pour le rapatriement et les frais non pris en charge."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-uk-residents-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "UK Travel Insurance 2027: Planning Your Trips and Coverage",
+        "value": "UK travel insurance 2027: school holidays, bank holidays and travel cover"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "UK Travel Insurance 2027: Planning for Peak Dates",
+        "value": "UK travel insurance 2027: holiday planning and cover"
+      },
+      {
+        "field": "description",
+        "expected": "Essential travel insurance guidance for UK residents planning 2027 trips. Protect your bookings around key school holidays, peak travel seasons and major international events.",
+        "value": "Plan travel from the UK around 2027 term dates, bank holidays, football and rugby. Check GHIC, cancellation cover, medical limits and annual policies."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In 2025, UK residents undertook nearly 100 million trips abroad, with Spain alone accounting for approximately one in five of these visits.",
+        "value": "The [ONS 2025 travel estimates](https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/articles/traveltrends/2025) report 99.9 million visits abroad by UK residents, including 95.5 million by Great Britain residents. Spain accounted for approximately one in five GB visits."
+      },
+      {
+        "expected": "Official ONS data for 2025 identifies the top destinations for British travellers",
+        "value": "ONS estimates (official statistics in development) for 2025 identify the top destinations for Great Britain residents"
+      },
+      {
+        "expected": "### Easter holidays — 26 March to 9 April 2027 (England, most councils)",
+        "value": "### Easter holidays — around 26 March to 9 April 2027 (example England dates)"
+      },
+      {
+        "expected": "Buy travel insurance with your match ticket and accommodation; strikes, delays and cancelled flights around a single date are exactly what the policy is for.",
+        "value": "Check cancellation and disruption terms when you book your accommodation and ticket. A match cancellation or change of date is not automatically an insured event."
+      },
+      {
+        "expected": "Early-booking offers open in January",
+        "value": "Early-booking offers may be available before or during January"
+      },
+      {
+        "expected": "Check your child's school before you book.",
+        "value": "Check your child’s school before booking using the [local term dates service](https://www.gov.uk/school-term-holiday-dates). Public holidays also vary by nation; see [GOV.UK bank holidays](https://www.gov.uk/bank-holidays)."
+      },
+      {
+        "expected": "You must declare all relevant health conditions. Failure to do so is a leading cause of rejected claims.",
+        "value": "Answer medical questions accurately and check whether your circumstances are covered. An omission may affect cover."
+      },
+      {
+        "expected": "an [annual multi-trip policy](key:annual) is often more cost-effective than purchasing separate single-trip policies.",
+        "value": "compare an [annual multi-trip policy](key:annual) with individual policies on like-for-like duration, destinations and benefits."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Most local authorities in England have set February half-term for 15 to 19 February 2027, May half-term for 31 May to 4 June 2027 and October half-term for 25 to 29 October 2027. Dates vary by council and school, and Scotland, Wales and Northern Ireland have their own calendars.",
+        "value": "    a: Example dates in England are 15–19 February, 31 May–4 June and 25–29 October 2027. Confirm your council and school; Scotland, Wales and Northern Ireland have separate calendars."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-us-residents-2027",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for US Residents: 2027 Destinations and Planning",
+        "value": "Travel insurance for US residents 2027: federal holidays and overseas trips"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "US Travel Insurance 2027: Destinations & Holiday Planning",
+        "value": "US travel insurance 2027: holidays and overseas trips"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a 2027 trip? Discover top US destinations like Mexico, the UK, and Japan, and learn how to choose the right travel insurance for your specific travel dates.",
+        "value": "Plan 2027 international travel from the US around federal holidays. Check health-plan gaps, Medicare, evacuation, cancellation and Schengen rules."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In 2024, US residents undertook a record 107.7 million international trips.",
+        "value": "NTTO reported 107.7 million international outbound departures by US citizens in 2024; this is a departure count, not a count of individual resident travellers."
+      },
+      {
+        "expected": "Mexico remains the most popular destination for US travellers, with hotspots including Cancún, Mexico City, Los Cabos, Guadalajara, and Puerto Vallarta.",
+        "value": "Mexico is a major destination for US travellers, including Cancún, Mexico City, Los Cabos, Guadalajara, and Puerto Vallarta."
+      },
+      {
+        "expected": "For those travelling further afield, the United Kingdom, the Dominican Republic, Japan, France, and Italy led the rankings in early 2025.",
+        "value": "For overseas air travel, the NTTO’s Q1 2025 survey includes major markets such as the United Kingdom, Dominican Republic, Japan, France and Italy."
+      },
+      {
+        "expected": "### Winter long weekends — MLK Day (January 18) and Presidents' Day (February 15)",
+        "value": "### Winter long weekends — MLK Day (January 18) and Washington’s Birthday (February 15)"
+      },
+      {
+        "expected": "Early-booking offers open in January",
+        "value": "Early-booking offers may be available before or during January"
+      },
+      {
+        "expected": "The Labor Day weekend is one of the busiest international travel periods, with London, Paris, Rome and Athens among the most popular destinations. September and October bring milder weather and lower prices in southern Europe.",
+        "value": "Labor Day offers a possible long weekend. For London, Paris, Rome or Athens later in September or October, compare actual weather, dates and prices rather than assuming savings."
+      },
+      {
+        "expected": "Crowded airports mean more delays and missed connections",
+        "value": "Busy airports may make delays and missed connections a concern"
+      },
+      {
+        "expected": "Medicare generally does not provide coverage outside the United States.",
+        "value": "Original Medicare generally does not provide coverage outside the United States, subject to limited exceptions ([Medicare guidance](https://www.medicare.gov/coverage/travel-outside-the-u.s.))."
+      },
+      {
+        "expected": "If you are a senior, see [travel insurance for seniors](product:senior) to find appropriate coverage levels.",
+        "value": "If you are a senior, see [travel insurance for seniors](product:senior) and verify age, state of residence, exclusions and medical limits. Confirm federal holiday dates on the [OPM calendar](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/)."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: It is not a legal requirement for US citizens visiting the Schengen area for short stays, but a hospital stay or medical repatriation from Europe can be very expensive. Travel insurance covers that, plus cancellation and delays.",
+        "value": "    a: Visa-exempt US citizens visiting for eligible short stays generally do not have a Schengen visa insurance requirement. Check separate rules for other stays. Travel insurance may cover medical care, repatriation, cancellation and delays subject to the contract."
+      },
+      {
+        "expected": "    a: On the day you book flights or pay a deposit. Cancellation cover only protects you from events that happen after you buy it.",
+        "value": "    a: Check options when booking flights or paying deposits. Cancellation cover is subject to effective dates, insured reasons, known-event exclusions and any time-sensitive purchase requirements."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-laponie",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage en Laponie 2027 : guide pratique",
+        "value": "Assurance voyage Laponie 2027 : motoneige, CEAM et secours"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Laponie 2027 : bien se protéger",
+        "value": "Assurance Laponie 2027 : motoneige et secours"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre voyage en Laponie pour 2027 : couverture médicale, motoneige, chiens de traîneau et conseils pour choisir votre assurance.",
+        "value": "Préparez la Laponie : accès aux soins publics, motoneige et franchise du prestataire, secours, traîneau et activités de neige."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Clinique ou médecin privé en station | Non | Oui, dans la limite du plafond |",
+        "value": "| Clinique ou médecin privé en station | Hors régime public : non | Selon garanties, limites et exclusions |"
+      },
+      {
+        "expected": "Les autorités finlandaises appliquent une tolérance zéro concernant l'alcool sur les pistes.",
+        "value": "Ne conduisez pas après avoir bu de l’alcool. En Finlande, Traficom indique que la réglementation de conduite sous alcool s’applique aussi aux motoneiges, avec un seuil légal de 0,5 ‰ ([règles officielles](https://www.traficom.fi/en/drivers-and-vehicles/tips-traffic/snowmobiler-do-you-know-rules))."
+      },
+      {
+        "expected": "Les safaris en traîneaux à chiens ou à rennes sont généralement considérés comme des activités touristiques standards par les assureurs.",
+        "value": "Vérifiez les conditions de garantie pour les traîneaux à chiens ou à rennes, selon que vous êtes conducteur ou passager."
+      },
+      {
+        "expected": "Tout accident survenu sous l'emprise de l'alcool est quasi systématiquement exclu des garanties d'assurance",
+        "value": "Les accidents liés à l’alcool peuvent faire l’objet d’exclusions selon le contrat"
+      },
+      {
+        "expected": "Cochez les options pour les sports à risque si vous pratiquez la motoneige ou le ski.",
+        "value": "Vérifiez la liste des activités et les options requises ; cocher une option ne suffit pas à confirmer la couverture de la motoneige ou du ski."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"En safari, le conducteur doit en général avoir 18 ans et un permis voiture (catégorie B) valide ; les enfants prennent place dans le traîneau tiré par le guide. Gardez votre permis ou une copie sur vous.\"",
+        "value": "    a: \"Les prestataires exigent généralement 18 ans et un permis voiture valide. Les modalités de transport des enfants varient selon le programme et la météo ; vérifiez-les et emportez votre permis original.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-lapland",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Lapland 2027: Essential Winter Planning",
+        "value": "Lapland travel insurance 2027: snowmobiles, GHIC and winter rescue"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Lapland Travel Insurance 2027: Essential Guide",
+        "value": "Lapland travel insurance 2027: snowmobile and rescue"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Lapland in 2027? Learn how the EHIC/GHIC works, how to handle snowmobile excesses, and why specific winter sports cover is vital for your safety.",
+        "value": "Check EHIC/GHIC in Finland, Sweden and Norway, snowmobile operator excess, cold-weather activities, rescue and winter sports policy terms."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "provides access to public healthcare in Finland and Sweden on the same terms as local residents.",
+        "value": "can provide access to medically necessary public healthcare in Finland, Sweden and Norway for eligible holders on local terms ([NHSBSA card rules](https://www.nhsbsa.nhs.uk/get-healthcare-cover-travelling-abroad/where-you-can-use-your-card))."
+      },
+      {
+        "expected": "| Private clinic or doctor in a resort | No | Yes, within the limit |",
+        "value": "| Private clinic or doctor in a resort | No, outside the public system | Subject to limits and exclusions |"
+      },
+      {
+        "expected": "your standard personal liability insurance typically excludes motor vehicles, meaning it will not cover damage to a rented snowmobile.",
+        "value": "personal liability or medical cover should not be assumed to include damage to a rented motor vehicle."
+      },
+      {
+        "expected": "ensure your travel insurance includes an adventure sports extension to cover your own medical treatment following an accident.",
+        "value": "check that the specific snowmobile activity, licence and medical expenses are covered under the extension."
+      },
+      {
+        "expected": "which are generally covered under medical emergency clauses.",
+        "value": "which may require emergency treatment, subject to the insurance terms."
+      },
+      {
+        "expected": "You must add a [ski and winter sports travel insurance](key:ski) extension to your policy to ensure you are covered for emergency rescue, equipment loss and the specific excesses associated with winter sports.",
+        "value": "Check the [ski and winter sports travel insurance](key:ski) terms for the actual activity, rescue, equipment loss and excess; an extension alone does not guarantee every benefit."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"The EHIC works in the public healthcare systems of Finland, Sweden and Norway, and the UK GHIC in Finland and Sweden, on the same terms as for residents and with local patient fees. Neither covers private clinics, rescue or the trip home.\"",
+        "value": "    a: \"For eligible holders, EHIC and UK GHIC can be used in Finland, Sweden and Norway for medically necessary state care on local terms. They do not replace cover for private care, mountain rescue or repatriation.\""
+      },
+      {
+        "expected": "    a: \"On safaris the driver usually must be 18 and hold a valid car driving licence (category B); children ride in a sledge pulled by the guide. Carry your licence or a copy.\"",
+        "value": "    a: \"Operators generally require drivers to be 18 and hold a valid driving licence. Transport arrangements for children vary by programme and conditions. Check local licence rules and bring the original licence.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-tunisie",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Tunisie : guide pratique pour votre séjour",
+        "value": "Assurance voyage Tunisie : soins, convention et circuit dans le Sud"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Tunisie : garanties et conseils utiles",
+        "value": "Assurance voyage Tunisie : soins et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre voyage en Tunisie avec nos conseils sur l'assurance, les soins médicaux et les garanties indispensables pour votre itinéraire.",
+        "value": "Préparez Tunis, Djerba et Tozeur : CEAM non applicable, exception conventionnelle, frais médicaux, activités et évacuation depuis les zones éloignées."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Avant votre départ, vérifiez auprès de votre caisse d'assurance maladie si des accords de sécurité sociale spécifiques s'appliquent à votre situation.",
+        "value": "La convention franco-tunisienne peut toutefois s’appliquer à certains ressortissants tunisiens assurés en France au titre de leur activité ou du chômage indemnisé, en congé. Vérifiez le formulaire SE 351-04 et les conditions auprès du [Cleiss](https://www.cleiss.fr/particuliers/partir/vacances/tunisie.html) et de votre caisse."
+      },
+      {
+        "expected": "via Viator.",
+        "value": "via Viator, qui gère la réservation et le paiement."
+      },
+      {
+        "expected": "pour bénéficier de garanties spécifiques à votre profil.",
+        "value": "pour vérifier l’âge d’admission, les exclusions médicales et la durée."
+      },
+      {
+        "expected": "HelloSafe, en tant qu'intermédiaire, propose divers contrats",
+        "value": "HelloSafe, courtier en assurances, propose divers contrats"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-turquie",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Turquie : guide pratique pour vos soins et activités",
+        "value": "Assurance voyage Turquie : soins, convention et tourisme médical"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Turquie : guide et conseils santé",
+        "value": "Assurance voyage Turquie : soins et exclusions"
+      },
+      {
+        "field": "description",
+        "expected": "La carte européenne d’assurance maladie est inutile en Turquie. Découvrez comment couvrir vos frais médicaux, vos activités comme la montgolfière et les risques liés au tourisme médical.",
+        "value": "Vérifiez les droits aux soins en Turquie hors CEAM, les hôpitaux privés, la montgolfière et les exclusions liées au tourisme médical."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "L'Assurance maladie française ne prend en charge les soins d'urgence qu'à hauteur des tarifs français, ce qui laisse un reste à charge souvent très élevé dans les établissements privés locaux.",
+        "value": "Pour les assurés français en séjour temporaire, la caisse peut rembourser certains soins inopinés sur justificatifs ; ce n’est pas automatique. Vérifiez aussi l’éventuelle application de la convention franco-turque auprès du [Cleiss](https://www.cleiss.fr/particuliers/partir/vacances/turquie.html)."
+      },
+      {
+        "expected": "Cela permet à votre assureur de régler les frais d'hospitalisation directement auprès de l'établissement, vous évitant ainsi d'avancer des sommes importantes.",
+        "value": "L’assistance peut organiser une garantie de paiement pour une hospitalisation couverte ; le paiement direct n’est pas systématique."
+      },
+      {
+        "expected": "excluent systématiquement les soins programmés à l'étranger. Par conséquent, les complications post-opératoires ou les réhospitalisations liées à ces interventions ne seront pas couvertes.",
+        "value": "excluent généralement les soins programmés à l’étranger et leurs complications. Vérifiez la rédaction exacte de l’exclusion, sans supposer qu’une complication est couverte."
+      },
+      {
+        "expected": "| Séismes | Les soins médicaux sont couverts, mais vérifiez les clauses d'interruption de séjour liées aux [catastrophes naturelles](key:natural-disasters) |",
+        "value": "| Séismes | Vérifiez les frais médicaux et l’interruption de séjour liés aux [catastrophes naturelles](key:natural-disasters) |"
+      },
+      {
+        "expected": "| Problèmes digestifs | Les frais liés à une gastro-entérite ou une insolation sont couverts comme maladie classique |",
+        "value": "| Problèmes digestifs | Vérifiez les soins d’urgence, exclusions et franchise |"
+      },
+      {
+        "expected": "il est impératif de déclarer vos [maladies préexistantes](key:pre-existing) lors de la souscription pour éviter tout refus de garantie.",
+        "value": "répondez aux questions de l’assureur sur vos [maladies préexistantes](key:pre-existing) et obtenez confirmation si nécessaire."
+      },
+      {
+        "expected": "afin de bénéficier de plafonds de frais médicaux adaptés et d'une assistance rapatriement robuste.",
+        "value": "afin de comparer les plafonds, l’assistance et les exclusions, sans présumer l’admission."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Non, la Turquie n’est ni dans l’UE ni dans l’EEE. Hors d’Europe, l’Assurance maladie ne rembourse les soins urgents qu’au tarif français et jamais le rapatriement : l’assurance voyage reste la solution fiable.\"",
+        "value": "    a: \"Non, la CEAM ne s’applique pas. Un remboursement de soins inopinés est parfois possible auprès de la caisse française ; une convention peut s’appliquer à certains assurés. Vérifiez séparément le rapatriement.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-turkey",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Turkey: Medical Care, Activities and Costs",
+        "value": "Turkey travel insurance: medical care, activity exclusions and real UK quotes"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Turkey: Medical Cover & Costs Guide",
+        "value": "Turkey travel insurance: medical cover and UK prices"
+      },
+      {
+        "field": "description",
+        "expected": "Learn why your EHIC/GHIC is invalid in Turkey, how to access private medical care, and guidance on insuring activities like Cappadocia balloon flights and pre-existing conditions.",
+        "value": "Check healthcare outside EHIC/GHIC, planned treatment exclusions, Cappadocia balloon flights and six historical UK quote examples for Turkey."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Tourists are typically treated in private hospitals, which charge full market rates for medical care. Having comprehensive travel insurance is essential to ensure your insurer can arrange direct payment to these facilities.",
+        "value": "Private hospitals may charge significant fees. Check whether emergency assistance can arrange a payment guarantee for covered treatment; do not assume direct payment."
+      },
+      {
+        "expected": "a assistance line",
+        "value": "an assistance line"
+      },
+      {
+        "expected": "These figures illustrate the range of available cover:",
+        "value": "These historical HelloSafe quotes, without cancellation cover, show the displayed limits, not confirmed individual eligibility:"
+      },
+      {
+        "expected": "strictly exclude planned medical treatments and any subsequent complications.",
+        "value": "generally exclude planned procedures abroad and related complications; check the precise wording."
+      },
+      {
+        "expected": "Usually covered if you are a passenger with a licensed operator, but check your specific policy.",
+        "value": "Check whether the activity as a passenger with a licensed operator is listed or excluded."
+      },
+      {
+        "expected": "Medical costs arising from [natural disasters](key:natural-disasters) are generally covered, though trip disruption benefits vary by provider.",
+        "value": "Check injury treatment and trip disruption provisions for [natural disasters](key:natural-disasters)."
+      },
+      {
+        "expected": "Common issues like heatstroke or gastroenteritis are treated as standard illnesses.",
+        "value": "Heat-related or gastrointestinal illness may require emergency medical care; check terms and excess."
+      },
+      {
+        "expected": "ensure you declare them during the quote process to avoid claim denials.",
+        "value": "answer the insurer’s questions accurately and verify whether they are covered."
+      },
+      {
+        "expected": "We have reviewed these requirements for 12 months of travel planning, ensuring that travellers aged 65 and above have access to the necessary 30 days or more of coverage for their 2027 trips.",
+        "value": "Check eligibility for your actual age and trip duration, including any medical exclusions. The historical example for a 35-year-old does not confirm availability for older travellers."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Turkey is not in the EU or the EEA, so the European card and the UK GHIC are not accepted. Travel insurance is the only way to cover medical costs.",
+        "value": "    a: No, EHIC/GHIC do not apply in Turkey. Check any other health entitlement or private cover separately, especially for emergency treatment and evacuation."
+      },
+      {
+        "expected": "    a: \"In our live quotes of 10 December 2026 for a UK resident aged 35 travelling from 1 to 14 March 2027, six policies were offered, from £28.93 (MGEN WorldSecure Basic) to £63.73 (MGEN Go Explore +). Mutuaide Safe Start, which lists pre-existing conditions as covered, cost £60.79.\"",
+        "value": "    a: \"Six HelloSafe offers for a UK resident aged 35, 1–14 March 2027 without cancellation, were displayed on 10 December 2026: £28.93 to £63.73. Safe Start was £60.79; its pre-existing-condition indicator does not establish cover for a particular condition.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Turkey is outside the EHIC and GHIC area, so a European health card is useless there, and tourists are usually treated in private hospitals at private prices. Travel insurance for Turkey is not required for most visitors but is strongly advisable. On 10 Dec 2026, 14 days for a UK resident started at £28.93.",
+      "value": "EHIC/GHIC do not apply in Turkey. Check medical and evacuation benefits, planned treatment exclusions and visa-specific requirements. A historical HelloSafe quote for a UK resident aged 35 from 1–14 March 2027 without cancellation started at £28.93 on 10 December 2026; this is not a guaranteed price or cover."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-madagascar",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Madagascar : garanties et points de vigilance",
+        "value": "Assurance voyage Madagascar : soins, parcs éloignés et cyclones"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Madagascar : guide et conseils pratiques",
+        "value": "Assurance voyage Madagascar : soins et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour à Madagascar : soins, rapatriement, risques liés aux déplacements et conseils pour choisir votre assurance voyage avec Voyelis.",
+        "value": "Préparez Antananarivo, Nosy Be et les parcs : frais médicaux, secours depuis les zones isolées, transports, météo et conditions de rapatriement."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Il n'existe pas de [CEAM](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) pour Madagascar ; évaluez surtout le coût d’une évacuation depuis une zone isolée et la garantie de paiement auprès d’un hôpital adapté.",
+        "value": "La [CEAM](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) ne s’applique pas à Madagascar ; demandez à votre caisse si un remboursement de soins inopinés est possible. Vérifiez aussi les conditions de transfert depuis les zones isolées et de paiement hospitalier."
+      },
+      {
+        "expected": "Si vous avez un âge élevé",
+        "value": "Si vous voyagez après 65 ans"
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats",
+        "value": "Voyelis présente les offres du courtier HelloSafe, qui commercialise les contrats"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-senegal",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Sénégal : bien choisir ses garanties",
+        "value": "Assurance voyage Sénégal : Dakar, Petite-Côte et évacuation sanitaire"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Sénégal : guide et comparatif",
+        "value": "Assurance voyage Sénégal : soins et assistance"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour au Sénégal : soins, assistance, risques, exclusions et conseils pour comparer les contrats d'assurance voyage adaptés à votre itinéraire.",
+        "value": "Vérifiez les frais médicaux à Dakar et les transferts depuis Saint-Louis ou le Saloum, les excursions en pirogue et les exclusions de votre contrat."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La Carte européenne d'assurance maladie (CEAM) ne s'applique pas au Sénégal ; examinez le réseau d'assistance médicale à Dakar et les modalités de transfert depuis d'autres régions.",
+        "value": "La carte européenne d’assurance maladie (CEAM) ne s’applique pas au Sénégal. Vérifiez auprès de votre caisse la possibilité de remboursement des soins inopinés, selon votre situation, et les modalités de transfert vers une structure adaptée depuis les régions éloignées."
+      },
+      {
+        "expected": "Si vous avez un âge élevé",
+        "value": "Si vous voyagez après 65 ans"
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats",
+        "value": "Voyelis présente les offres du courtier HelloSafe, qui commercialise les contrats"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
   }
 ]
