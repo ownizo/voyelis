@@ -513,20 +513,20 @@ const es: ExperiencesStrings = {
         kicker: 'Tours y actividades',
         title: '¿Bien asegurado? Ahora',
         accent: 'planifica los días',
-        body: 'Reserva tours, entradas, excursiones y traslados al aeropuerto en más de 2.500 destinos, con Viator. Cancelación gratuita en la mayoría de las experiencias y precios en tu moneda.',
+        body: 'Busca tours, entradas, excursiones y traslados al aeropuerto en el catálogo de Viator, que abarca más de 2.500 destinos. Comprueba los precios disponibles y las condiciones de cancelación de cada actividad.',
         cats: [
-            { t: 'Traslados al aeropuerto', b: 'Un conductor te espera a la llegada.', q: PLACES_Q.transfer },
-            { t: 'Excursiones de un día', b: 'Lo mejor de los alrededores, sin horarios.', q: PLACES_Q.day },
-            { t: 'Entradas sin colas', b: 'Menos espera, más visita.', q: PLACES_Q.tickets },
+            { t: 'Traslados al aeropuerto', b: 'Consulta las modalidades de recogida y los horarios.', q: PLACES_Q.transfer },
+            { t: 'Excursiones de un día', b: 'Explora los alrededores al ritmo que te convenga.', q: PLACES_Q.day },
+            { t: 'Entradas sin colas', b: 'Comprueba las condiciones de acceso y la hora de entrada.', q: PLACES_Q.tickets },
             { t: 'Paseos en barco', b: 'Costas y ríos a un ritmo tranquilo.', q: PLACES_Q.boat }
         ],
         places: 'Destinos populares:',
         cta: 'Buscar actividades',
         introAddon: 'Y después, planifica el viaje: tours, entradas y traslados al aeropuerto en más de 2.500 destinos.',
-        description: 'Compara en tiempo real seguros de viaje de varias aseguradoras y reserva tours, entradas, excursiones y traslados al aeropuerto en todo el mundo. Gratis y sin datos personales.',
+        description: 'Compara seguros de viaje según tu edad, destino y fechas. Explora también tours, entradas y traslados a través de Viator.',
         faq: [
             '¿También puedo reservar tours y actividades?',
-            'Sí. Voyelis muestra más de 300.000 tours, entradas, excursiones y traslados al aeropuerto de Viator, una empresa de Tripadvisor. Reservas y pagas en Viator, que gestiona las entradas, los cambios y los reembolsos. Voyelis puede recibir una comisión; tu precio no cambia. Comprueba que tu seguro de viaje cubre las actividades que reservas.'
+            'Sí. Voyelis muestra más de 300.000 tours, entradas, excursiones y traslados al aeropuerto de Viator, una empresa de Tripadvisor. Reservas y pagas en Viator, que gestiona las entradas, los cambios y los reembolsos. Voyelis puede recibir una comisión; tu precio no cambia. Comprueba si las actividades que reservas están cubiertas por tu póliza.'
         ]
     }
 };
