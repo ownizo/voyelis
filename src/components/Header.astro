@@ -17,24 +17,27 @@ const ui = t(locale);
 const path = Astro.url.pathname.replace(/\.html$/, '');
 const isHome = (alternates[locale] ?? path).replace(/\/$/, '') === pagePath('home', locale).replace(/\/$/, '');
 const quoteHref = articleQuoteHref ?? (isHome ? '#compare' : pagePath('compare', locale));
+const experience = EXPERIENCES[locale];
+const isExperience = (alternates[locale] ?? path).replace(/\/$/, '') === pagePath('experiences', locale).replace(/\/$/, '');
 const quoteLabel = (isHome || articleQuoteHref) ? HOME_SALES[locale].button : ui.nav.cta;
+const actionHref = isExperience ? '#experience-search' : quoteHref;
+const actionLabel = isExperience ? experience.home.cta : quoteLabel;
 const nav = [
     { href: pagePath('compare', locale), label: ui.nav.compare },
     { href: pagePath('experiences', locale), label: EXPERIENCES[locale].nav },
     { href: pagePath('insurance', locale), label: ui.nav.insurance },
     { href: pagePath('guides', locale), label: ui.nav.guides },
-    ...(isGrowthLocale(locale) ? [{ href: GROWTH[locale].hub, label: locale === 'fr' ? 'Voyages' : 'Viajes' }] : []),
-    { href: pagePath('about', locale), label: ui.nav.about }
+    ...(isGrowthLocale(locale) ? [{ href: GROWTH[locale].hub, label: locale === 'fr' ? 'Voyages' : 'Viajes' }] : [])
 ];
 // Language switcher: same page in the other language, or that language's home page.
 const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l), meta: LOCALE_META[l] }));
 ---
 
-<header class="sticky top-0 z-40 border-b border-ink/5 bg-paper/85 backdrop-blur-md">
-    <div class="container-vy flex h-[76px] items-center justify-between gap-6">
+<header class="sticky top-0 z-40 border-b border-ink/5 bg-white/95 backdrop-blur-md">
+    <div class="container-vy flex h-[76px] items-center justify-between gap-3">
         <a href={pagePath('home', locale)} class="no-underline" aria-label="Voyelis"><Logo /></a>
 
-        <nav class="hidden items-center gap-4 xl:gap-7 lg:flex" aria-label="Main">
+        <nav class="hidden items-center gap-3 xl:gap-4 xl:flex" aria-label="Main">
             {
                 nav.map((item) => (
                     <a href={item.href} class:list={['text-sm font-semibold transition hover:text-lagoon-deep', path.startsWith(item.href) ? 'text-lagoon-deep' : 'text-ink']}>
@@ -46,7 +49,7 @@ const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l
 
         <div class="flex items-center gap-3">
             <details class="lang relative">
-                <summary class="flex h-11 cursor-pointer list-none items-center gap-1.5 rounded-full border border-ink/15 px-4 text-xs font-bold tracking-wider" aria-label={ui.nav.language}>
+                <summary class="flex h-12 cursor-pointer list-none items-center gap-1.5 rounded-full border border-ink/15 px-3 text-sm font-bold tracking-wide" aria-label={ui.nav.language}>
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"
                         ><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" stroke="currentColor" stroke-width="1.6"></path></svg
                     >
@@ -65,17 +68,17 @@ const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l
                     }
                 </ul>
             </details>
-            <a href={quoteHref} data-cta={articleQuoteHref ? "article-header" : isHome ? "header" : undefined} class:list={[articleQuoteHref ? "article-sales-button" : "btn-cta", "hidden sm:inline-flex"]}>{quoteLabel}</a>
-            <button id="menu-toggle" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 lg:hidden" aria-label={ui.nav.menu} aria-expanded="false" aria-controls="mobile-menu">
+            <a data-header-action href={actionHref} data-vy-experience-header={isExperience ? "true" : undefined} data-experience-cta={isExperience ? "header" : undefined} data-search-label={isExperience ? experience.home.cta : undefined} data-booking-label={isExperience ? experience.booking.title : undefined} data-cta={articleQuoteHref ? "article-header" : isHome ? "header" : undefined} class:list={[isExperience ? "btn-experience" : articleQuoteHref ? "article-sales-button" : "btn-cta", "hidden md:inline-flex max-w-[240px]"]}>{actionLabel}</a>
+            <button id="menu-toggle" class="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-ink/15 xl:hidden" aria-label={ui.nav.menu} aria-expanded="false" aria-controls="mobile-menu">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
             </button>
         </div>
     </div>
 
-    <div id="mobile-menu" class="hidden border-t border-ink/5 bg-paper lg:hidden">
+    <div id="mobile-menu" class="hidden border-t border-ink/5 bg-white xl:hidden">
         <nav class="container-vy flex flex-col py-4" aria-label="Mobile">
             {nav.map((item) => <a href={item.href} class="border-b border-ink/5 py-3.5 text-base font-semibold">{item.label}</a>)}
-            <a href={quoteHref} data-cta={articleQuoteHref ? "article-menu" : isHome ? "menu" : undefined} class:list={[articleQuoteHref ? "article-sales-button" : "btn-cta", "mt-3 py-3.5"]}>{quoteLabel}</a>
+            <a href={actionHref} data-vy-experience-header={isExperience ? "true" : undefined} data-experience-cta={isExperience ? "menu" : undefined} data-search-label={isExperience ? experience.home.cta : undefined} data-booking-label={isExperience ? experience.booking.title : undefined} data-cta={articleQuoteHref ? "article-menu" : isHome ? "menu" : undefined} class:list={[isExperience ? "btn-experience" : articleQuoteHref ? "article-sales-button" : "btn-cta", "mt-3 py-3.5"]}>{actionLabel}</a>
             <InstallApp locale={locale} variant="menu" />
         </nav>
     </div>
@@ -89,7 +92,7 @@ const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l
         toggle.setAttribute('aria-expanded', String(open));
     });
     menu?.addEventListener('click', (e) => {
-        if ((e.target as Element).closest('a[href="#compare"]')) {
+        if ((e.target as Element).closest('a[href="#compare"], a[href="#experience-search"], a[href="#experience-booking"]')) {
             menu.classList.add('hidden');
             toggle?.setAttribute('aria-expanded', 'false');
         }
@@ -100,6 +103,21 @@ const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l
             toggle?.setAttribute('aria-expanded', 'false');
         }
     });
+    const experienceLinks = document.querySelectorAll<HTMLAnchorElement>('[data-vy-experience-header]');
+    if (experienceLinks.length) {
+        const sync = () => {
+            const booking = new URLSearchParams(location.search).has('p') && !document.querySelector<HTMLElement>('[data-exp-detail]')?.hidden && document.getElementById('experience-booking');
+            for (const link of experienceLinks) {
+                const href = booking ? '#experience-booking' : '#experience-search';
+                const label = booking ? link.dataset.bookingLabel : link.dataset.searchLabel;
+                if (link.getAttribute('href') !== href) link.setAttribute('href', href);
+                if (label && link.textContent !== label) link.textContent = label;
+            }
+        };
+        addEventListener('vy:experience-navigation', sync);
+        addEventListener('popstate', sync);
+        sync();
+    }
     // Close the language menu when clicking elsewhere; remember an explicit choice.
     const lang = document.querySelector<HTMLDetailsElement>('details.lang');
     document.addEventListener('click', (e) => {

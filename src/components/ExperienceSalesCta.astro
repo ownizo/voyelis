@@ -1,0 +1,12 @@
+---
+import { EXPERIENCES } from '../i18n/experiences';
+import { pagePath, type Locale } from '../i18n/routes';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const x = EXPERIENCES[locale].home;
+---
+<aside class="vy-experience-panel p-5">
+    <h2 class="!text-xl">{x.title} <span class="accent">{x.accent}</span></h2>
+    <p class="mt-2 text-base leading-relaxed text-ink-soft">{x.body}</p>
+    <a class="btn-experience mt-4" data-experience-cta="guide-cross-sell" href={pagePath('experiences', locale)}>{x.cta} →</a>
+</aside>

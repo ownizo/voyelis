@@ -1,22 +1,26 @@
 @import 'tailwindcss';
 
 @theme {
-    --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, sans-serif;
-    --font-serif: 'Fraunces Variable', Georgia, serif;
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    --font-serif: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    --text-sm: .9375rem;
+    --text-xs: .8125rem;
 
-    /* Voyelis palette, aligned with the logo (navy #06275C + gold #F19F15).
-       Token names are kept from the first palette: "lagoon" = brand blues, "coral" = gold call-to-action. */
-    --color-paper: #f7f6f2;
-    --color-shell: #edebe4;
-    --color-ink: #06275c;
-    --color-ink-soft: #435a74;
-    --color-lagoon: #2b6aa0;
-    --color-lagoon-deep: #0b4a80;
-    --color-mist: #e5edf5;
-    --color-coral: #f19f15;
-    --color-coral-deep: #d98a0a;
-    --color-peach: #f19f15;
+    /* Sunny travel palette, distinct from the partner checkouts and existing logo. */
+    --color-paper: #f5f8ff;
+    --color-shell: #e7edf7;
+    --color-ink: #102653;
+    --color-ink-soft: #364963;
+    --color-lagoon: #194db5;
+    --color-lagoon-deep: #163f92;
+    --color-mist: #e6f0ff;
+    --color-coral: #ffcf35;
+    --color-coral-deep: #f5b900;
+    --color-peach: #ffcf35;
     --color-danger: #b3261e;
+    --color-experience: #194db5;
+    --color-experience-hover: #123b8d;
+    --color-azure: #d7edff;
     /* Logo colours */
     --color-brand: #06275c;
     --color-ochre: #f19f15;
@@ -29,6 +33,8 @@
 
     body {
         @apply bg-paper font-sans text-ink antialiased;
+        font-size: 17px;
+        line-height: 1.65;
     }
 
     ::selection {
@@ -55,7 +61,7 @@
     }
 
     h1 {
-        @apply text-4xl leading-[1.04] sm:text-6xl;
+        @apply text-4xl leading-[1.12] sm:text-5xl;
     }
 
     h2 {
@@ -78,7 +84,8 @@
 }
 
 @utility btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-200;
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-5 py-3 text-base font-bold transition duration-200;
+    line-height: 1.3; text-align:center;
 }
 
 @layer components {
@@ -96,15 +103,16 @@
     }
 
     .accent {
-        @apply font-serif font-normal italic text-lagoon;
+        @apply font-sans font-bold not-italic text-lagoon;
     }
 
     .btn-primary {
-        @apply btn bg-ink text-paper hover:bg-lagoon-deep;
+        @apply btn bg-lagoon text-white hover:bg-lagoon-deep;
     }
 
     .btn-cta {
         @apply btn bg-coral text-ink hover:bg-coral-deep;
+        box-shadow:0 3px 0 #b98210,0 6px 16px #10265318;
     }
 
     .btn-ghost {
@@ -112,21 +120,21 @@
     }
 
     .card {
-        @apply rounded-3xl border border-ink/10 bg-white/70 p-7;
+        @apply rounded-2xl border border-ink/10 bg-white p-6 shadow-[0_4px_18px_rgba(16,38,83,0.06)];
     }
 
     .field-label {
-        @apply mb-1.5 block text-xs font-bold uppercase tracking-[0.12em] text-ink-soft;
+        @apply mb-1.5 block text-base font-semibold text-ink;
     }
 
     .field {
-        @apply min-h-12 w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-base text-ink sm:text-[15px] transition placeholder:text-ink/35 focus:border-lagoon focus:ring-4 focus:ring-lagoon/15 focus:outline-none;
+        @apply min-h-12 w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-base text-ink transition placeholder:text-ink-soft/80 focus:border-lagoon focus:ring-4 focus:ring-lagoon/15 focus:outline-none;
     }
 
     .horizon {
         background-image:
-            radial-gradient(circle at 12% 8%, rgba(43, 106, 160, 0.1), transparent 42%),
-            radial-gradient(circle at 88% 22%, rgba(242, 182, 50, 0.12), transparent 38%);
+            radial-gradient(circle at 12% 8%, rgba(25, 77, 181, 0.085), transparent 42%),
+            radial-gradient(circle at 88% 22%, rgba(255, 207, 53, 0.12), transparent 38%);
     }
 
     .flight-path {
@@ -138,7 +146,7 @@
 
     /* Articles and legal pages */
     .prose-vy {
-        @apply text-[17px] leading-[1.8] text-ink-soft;
+        @apply text-[18px] leading-[1.75] text-ink-soft;
     }
 
     .prose-vy > * + * {
@@ -198,7 +206,7 @@
 
     @media (max-width: 639px) {
         .prose-vy {
-            @apply text-base leading-[1.75];
+            @apply text-[17px] leading-[1.75];
         }
         .prose-vy th,
         .prose-vy td {
@@ -223,9 +231,45 @@
         @apply block text-base text-ink;
     }
     .prose-vy .cta-inline a.btn-cta {
-        @apply shrink-0 text-white no-underline hover:text-white;
+        @apply shrink-0 text-ink no-underline hover:text-ink;
     }
     .prose-vy .sources-note {
         @apply text-sm;
     }
 }
+
+/* Insurance is sunny yellow; experiences are booking blue. */
+@layer components {
+    .btn-experience {
+        @apply btn bg-experience text-white hover:bg-experience-hover;
+        box-shadow:0 4px 12px #194db52b;
+    }
+}
+.vy-hero {background:linear-gradient(120deg,#e6f0ff 0%,#d7edff 65%,#f8faff 100%);}
+.vy-quote-panel {border:1px solid #b9cce9; box-shadow:0 12px 32px #10265312;}
+.vy-experience-panel {background:#fff; border:1px solid #bbd0ef; border-radius:20px; box-shadow:0 5px 24px #1026530a;}
+.vy-experience-hero {background:linear-gradient(125deg,#d7edff,#f5f8ff);}
+.vy-hero-photo {width:100%; aspect-ratio: 16/7; object-fit:cover; border-radius:16px;}
+.vy-hero .eyebrow {color:var(--color-lagoon-deep);}
+.vy-experience-search input {min-height:48px; font-size:16px;}
+.vy-experience-search input:focus-visible {outline:3px solid var(--color-lagoon);outline-offset:-2px;}
+.vy-quote-panel :is(input[type=checkbox]) {width:20px;height:20px;flex-shrink:0;}
+.vy-quote-panel #vq-add-age {min-height:44px;}
+.vy-quote-panel [data-offer] {min-height:48px;}
+[data-booking] [data-pax], [data-booking] [data-month] {min-width:44px;min-height:44px;}
+[data-exp-results] [data-card] .btn-experience {pointer-events:none;}
+@media (min-width:640px) {
+    .vy-quote-panel #vq-form {grid-template-columns:repeat(2,minmax(0,1fr));}
+    .vy-quote-panel #vq-form > * {grid-column:1/-1;min-width:0;}
+    .vy-quote-panel #vq-form > :nth-child(-n+2) {grid-column:auto;}
+}
+@media (max-width:767px) {
+    #vq-form input, #vq-form select {min-width:0;}
+}
+@media (max-width:767px){[data-header-action]{display:none!important;}}
+@media(prefers-reduced-motion:no-preference){.btn-cta:hover,.btn-experience:hover{transform:translateY(-1px);}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important;}}
+
+/* Allow long translated labels to wrap instead of squeezing the inputs. */
+[data-header-action] {overflow-wrap:anywhere;}
+@media (max-width:767px){[data-exp-form] input {flex-basis:75%;} #vq-form input[type=date]{padding-inline:8px;}}

@@ -16,7 +16,7 @@ const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('compare',
 
 <Layout locale={locale} title={c.title} description={c.description} alternates={alternates}>
     <PageHeader eyebrow={c.eyebrow} title={c.h1} accent={c.accent} intro={c.intro} />
-    <section class="container-vy max-w-4xl">
+    <section class="container-vy max-w-4xl scroll-mt-24">
         <QuoteForm locale={locale} />
     </section>
 </Layout>

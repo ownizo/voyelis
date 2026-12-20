@@ -4,6 +4,7 @@ import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ArticleSalesCta from '../components/ArticleSalesCta.astro';
+import ExperienceSalesCta from '../components/ExperienceSalesCta.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import ProductPicks from '../components/ProductPicks.astro';
 import PageImage from '../components/PageImage.astro';
@@ -95,6 +96,7 @@ const pageLd = {
         {image && <PageImage image={image} locale={locale} class="max-w-[760px] pb-10" />}
         <div class="prose-vy max-w-[760px]"><Content /></div>
         <div class="mt-10 max-w-[760px]"><ArticleSalesCta locale={locale} href="#compare-form" position="body" /></div>
+        <div class="mt-5 max-w-[760px]"><ExperienceSalesCta locale={locale} /></div>
         {post.data.priceTable && <div class="max-w-[760px]"><PriceReference locale={locale} /></div>}
     </div>
 
