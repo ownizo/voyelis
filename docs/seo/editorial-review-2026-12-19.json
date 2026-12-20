@@ -361,7 +361,50 @@
         "value": "Assurance annulation voyage : motifs, frais et délais"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "l'assurance annulation intervient pour couvrir les frais",
+        "value": "l’assurance annulation peut indemniser les frais admissibles lorsque le motif et les autres conditions sont remplis"
+      },
+      {
+        "expected": "L'assurance annulation prend en charge les frais non remboursables engagés pour votre voyage, dans la limite du plafond de garantie souscrit.",
+        "value": "Une garantie annulation peut indemniser les frais admissibles non récupérables, dans les limites du contrat et après application des franchises et exclusions."
+      },
+      {
+        "expected": "Pour une flexibilité totale",
+        "value": "Pour examiner une option plus flexible lorsqu’elle est disponible"
+      },
+      {
+        "expected": "un motif déjà connu ou prévisible au moment de la souscription n'est jamais couvert",
+        "value": "vérifiez les exclusions relatives aux événements déjà connus ou prévisibles au moment de la souscription"
+      },
+      {
+        "expected": "La garantie prend effet le jour de la souscription : chaque jour d'attente est une période sans protection.",
+        "value": "La date de prise d’effet dépend du contrat ; une souscription tardive peut laisser une période sans couverture."
+      },
+      {
+        "expected": "Une sous-assurance entraînerait un remboursement proportionnel en cas de sinistre.",
+        "value": "Une déclaration insuffisante peut limiter l’indemnité selon les règles de votre contrat ; vérifiez leur application et la possibilité d’ajuster le montant."
+      },
+      {
+        "expected": "l'assureur ne rembourse que les frais dus au jour de l'événement.",
+        "value": "les frais supplémentaires résultant d’un retard d’annulation peuvent être exclus ; lisez les modalités exactes."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, mais le plus tôt possible. De nombreux assureurs exigent une souscription dans un délai donné après la réservation, et un motif déjà connu au moment de la souscription n’est jamais couvert.",
+        "value": "    a: \"Parfois. Vérifiez le délai de souscription, la prise d’effet, les exclusions relatives aux événements connus et les délais de carence.\""
+      },
+      {
+        "expected": "    a: Non. Un changement de projet sans motif couvert n’est pas remboursé. Seules les formules « annulation toutes causes », rares et plus chères, le prévoient, généralement avec un remboursement partiel.",
+        "value": "    a: \"Un simple changement de projet n’est généralement pas un motif garanti. Ne confondez pas « toutes causes justifiées » avec une option sans motif, dont la disponibilité et le remboursement partiel dépendent du marché et du contrat.\""
+      },
+      {
+        "expected": "    a: Le coût total non remboursable du voyage pour tout le groupe — vols, hébergement, excursions et acomptes — et pas seulement la part déjà payée.",
+        "value": "    a: \"Vérifiez le montant non récupérable à déclarer, les plafonds par personne et par voyage, les soldes à payer et la procédure d’ajout de nouvelles réservations.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-cuba",
@@ -513,7 +556,22 @@
         "value": "Peur de voyager : conditions de l’assurance annulation"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "| Voyage à forfait et circonstances exceptionnelles | Résolution sans frais selon le Code du tourisme |",
+        "value": "| Voyage à forfait et circonstances exceptionnelles | Résolution sans frais si les conditions légales sont réunies |"
+      },
+      {
+        "expected": "En cas de circonstances exceptionnelles et inévitables survenant sur le lieu de destination, le Code du tourisme permet parfois de résoudre le contrat sans frais.",
+        "value": "Selon [l’article L211-14 du Code du tourisme](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006812820/), les circonstances exceptionnelles et inévitables à destination ou à proximité doivent notamment affecter de manière importante le séjour ou le transport vers ce lieu pour ouvrir ce droit."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Certains contrats couvrent alors l’annulation si l’avis est postérieur à la souscription. Pour un voyage à forfait, le Code du tourisme permet de résoudre sans frais en cas de circonstances exceptionnelles et inévitables.",
+        "value": "    a: \"Certains contrats prévoient un motif lié à un avis officiel, sous conditions. Pour un forfait touristique, l’article L211-14 du Code du tourisme impose notamment des conséquences importantes des circonstances exceptionnelles et inévitables sur le séjour ou le transport vers la destination.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-dubai-emirats",
@@ -524,7 +582,34 @@
         "value": "Assurance voyage Dubaï : soins privés et garanties"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "une attestation d'assurance santé valable aux Émirats est presque toujours exigée dans le dossier",
+        "value": "l’assurance santé peut être une condition ; vérifiez les documents requis par l’autorité compétente"
+      },
+      {
+        "expected": "Ce type de visa impose des conditions spécifiques, incluant souvent l'obligation d'une assurance santé émise directement aux Émirats.",
+        "value": "Pour ce visa, l’[ICP](https://icp.gov.ae/en/services-details/?serviceid=68f5bc968c587a0011cb16cd) précise que l’assurance santé doit être émise aux Émirats et valable 180 jours."
+      },
+      {
+        "expected": "l'Assurance maladie française ne rembourse les frais d'urgence qu'à hauteur des tarifs pratiqués en France, ce qui laisse un reste à charge très important.",
+        "value": "pour un assuré français, certains soins urgents et imprévus peuvent éventuellement être remboursés au retour selon les conditions de l’Assurance maladie, sans garantie de prise en charge."
+      },
+      {
+        "expected": "| Coup de chaleur, déshydratation | Couvert comme maladie ; prudence l’été |",
+        "value": "| Coup de chaleur, déshydratation | Vérifier les garanties médicales et exclusions ; prudence l’été |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Cela dépend du mode d’entrée. Les Français entrent sans visa pour un court séjour et l’assurance n’est en général pas contrôlée. Pour une demande de visa touristique ou de visite, une assurance santé valable aux Émirats fait le plus souvent partie du dossier.",
+        "value": "    a: \"Les formalités dépendent de la nationalité et du statut d’entrée. Vérifiez les conditions de visa et d’assurance auprès de l’autorité compétente pour votre voyage.\""
+      },
+      {
+        "expected": "    a: \"Oui, ses conditions prévoient une assurance santé émise aux Émirats. Un contrat souscrit à l’étranger peut ne pas être accepté pour ce visa : lisez les exigences officielles.\"",
+        "value": "    a: \"Pour le visa touristique de cinq ans, l’ICP prévoit une assurance santé émise aux Émirats, valable 180 jours. Vérifiez les exigences propres à votre demande.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-canada",
@@ -545,7 +630,24 @@
         "value": "Préparez votre séjour au Canada en vérifiant les frais médicaux, les sports d’hiver et les exigences d’assurance du super visa."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "son système de santé est exclusivement réservé aux résidents. Pour les visiteurs, chaque acte médical est facturé au tarif non-résident",
+        "value": "un visiteur touristique n’est généralement pas admissible à l’assurance maladie provinciale. Les soins peuvent lui être facturés"
+      },
+      {
+        "expected": "L'Assurance maladie française ne prend en charge que les soins urgents, et ce, uniquement sur la base des tarifs français, laissant un reste à charge massif.",
+        "value": "Pour les assurés français, certains soins urgents et imprévus peuvent éventuellement être remboursés au retour selon les règles de l’Assurance maladie ; ce n’est ni automatique ni nécessairement au coût canadien."
+      },
+      {
+        "expected": "- La possibilité de souscrire auprès d'assureurs agréés hors du Canada.",
+        "value": "- Une assurance auprès d’un assureur canadien admissible ou d’un assureur étranger remplissant les exigences d’IRCC, notamment l’autorisation requise au Canada ; vérifiez la liste et les modalités de paiement officielles."
+      },
+      {
+        "expected": "assurez-vous que le rapatriement est couvert aux frais réels",
+        "value": "vérifiez les plafonds et modalités médicales, d’autorisation et de prise en charge du rapatriement"
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-egypte",
@@ -1074,7 +1176,34 @@
         "value": "Distinguez assurance voyage, responsabilité civile du véhicule et rachat de franchise après un accident à l’étranger. Vérifiez les conditions de chaque contrat."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "La garantie « Collision Damage Waiver » (CDW) incluse dans votre contrat de location est celle qui prend en charge les réparations du véhicule, sous réserve d'une franchise parfois élevée.",
+        "value": "Une garantie « Collision Damage Waiver » (CDW), si elle est incluse ou souscrite, peut limiter les frais facturés pour certains dommages au véhicule ; vérifiez la franchise et les exclusions."
+      },
+      {
+        "expected": "toute infraction à ces règles entraîne systématiquement l'exclusion de la garantie.",
+        "value": "les exclusions peuvent s’appliquer selon les termes du contrat, les circonstances et le droit applicable."
+      },
+      {
+        "expected": "sont une cause majeure de refus d'indemnisation par les assureurs en raison du non-respect de ces règles de sécurité.",
+        "value": "nécessitent une vigilance particulière en raison des risques routiers et des exclusions propres aux véhicules motorisés."
+      },
+      {
+        "expected": "Un procès-verbal est indispensable pour toute réclamation ultérieure.",
+        "value": "Demandez les justificatifs exigés par le loueur et l’assureur, dont le procès-verbal lorsqu’il est nécessaire."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: En général non. Les dommages au véhicule relèvent de la garantie du loueur (CDW), moins la franchise. Certains contrats proposent en option le remboursement de la franchise location.",
+        "value": "    a: \"En général, non. Vérifiez si une CDW est incluse ou optionnelle et ses exclusions et franchises. Une garantie séparée de rachat de franchise peut être proposée.\""
+      },
+      {
+        "expected": "    a: Les frais médicaux le sont souvent seulement avec un permis valable pour le véhicule, un casque et sans alcool ni stupéfiants.",
+        "value": "    a: \"Vérifiez si les deux-roues sont couverts, les permis, équipements, cylindrées et exclusions prévus. Respecter les règles locales ne garantit pas la couverture.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-suisse",
