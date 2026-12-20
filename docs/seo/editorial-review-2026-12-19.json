@@ -11293,5 +11293,265 @@
     ],
     "faqReplacements": [],
     "pickReplacements": []
+  },
+  {
+    "from": "/guides/winter-sun-travel-insurance-retirees",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Winter Sun Travel Insurance for Retirees: Spain and Portugal",
+        "value": "Winter sun travel insurance for retirees in Spain or Portugal"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Retirees: Winter Sun Guide",
+        "value": "Winter Sun Insurance for Retirees: Spain and Portugal"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a winter escape to Spain or Portugal? Learn how to navigate trip length limits, the 90/180-day rule, and essential medical coverage for retirees aged 70.",
+        "value": "Compare stay limits, GHIC eligibility, Schengen visitor rules and a dated example for a 70-year-old spending the winter in Spain."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "These quotes were generated on 15 December 2026 for a policy without cancellation cover:",
+        "value": "These three offers were reconfirmed on 20 December 2026 using the same profile, without optional cancellation cover:"
+      },
+      {
+        "expected": "| Mutuaide World Travel | £167 | €300,000 | €50 |\n| MGEN Go Explore | £231 | €250,000 | none listed |\n| MGEN Go Explore+ | £247 | €500,000 | none listed |",
+        "value": "| Mutuaide World Travel | £166.88 | €300,000 | €50 |\n| MGEN Go Explore | £230.69 | €250,000 | none listed |\n| MGEN Go Explore+ | £246.39 | €500,000 | none listed |"
+      },
+      {
+        "expected": "Each of these options includes repatriation at actual cost and provides direct billing arrangements with hospitals.",
+        "value": "The catalogue lists actual-cost repatriation and direct billing for eligible hospitalisation on all three. This is not a guarantee of payment: assistance approval, policy terms and exclusions apply. All three exclude known illnesses or conditions before departure."
+      },
+      {
+        "expected": "UK residents should always carry a valid UK Global Health Insurance Card (GHIC) when travelling to Spain or Portugal.",
+        "value": "Eligible UK travellers should carry a valid GHIC or EHIC when travelling to Spain or Portugal."
+      },
+      {
+        "expected": "While the GHIC provides access to state-provided healthcare on the same terms as local residents",
+        "value": "While the GHIC provides access to medically necessary state-provided healthcare during a temporary stay on the same terms as local residents"
+      },
+      {
+        "expected": "As a UK citizen, you are permitted to stay in the Schengen area—which includes both Spain and Portugal—for up to 90 days within any 180-day period without a visa.",
+        "value": "A short-stay visitor with a full British citizen passport can normally stay in the Schengen area, including Spain and Portugal, for up to 90 days in any rolling 180-day period. Count visits across the whole area; residence rights or other nationalities can change the rules."
+      },
+      {
+        "expected": "You must declare all [pre-existing medical conditions](key:pre-existing) accurately when purchasing your policy to ensure you remain covered.",
+        "value": "Answer all insurer questions accurately about [pre-existing medical conditions](key:pre-existing) and confirm whether those conditions are eligible; disclosure alone does not establish cover."
+      },
+      {
+        "expected": "The system will filter for policies that accept the full length of your intended stay. Please remember that Voyelis does not sell insurance directly; all policies are provided by the intermediary HelloSafe, and coverage is issued by the respective insurers.",
+        "value": "The comparison displays offers for the information entered, subject to eligibility and policy terms. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or an authorised partner where required, and the insurer issues the policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Usually not: annual multi-trip policies limit the length of each trip, often to 31, 45 or 60 days. For a longer stay, compare single-trip policies for the full dates.\"",
+        "value": "    a: \"It depends on the maximum duration of each trip and any age-related limit; compare annual and single-trip policies for the full dates.\""
+      },
+      {
+        "expected": "    a: \"No. The GHIC gives access to state healthcare on the same terms as residents, but it does not pay for repatriation, private clinics or the extra costs of a medical problem abroad. Travel insurance covers those.\"",
+        "value": "    a: \"An eligible card helps with medically necessary state care in a temporary stay. It does not generally cover private care, repatriation or extra accommodation costs; check whether travel insurance covers those expenses.\""
+      },
+      {
+        "expected": "    a: \"UK citizens can stay in the Schengen area for up to 90 days in any 180-day period as visitors. A longer stay needs a visa or residence permit.\"",
+        "value": "    a: \"British passport holders visiting visa-free generally have a maximum of 90 days in any 180-day period across Schengen. Check your nationality, residence status and intended stay with the relevant authorities.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "**Check the maximum trip length first**: many policies cover 31, 45 or 60 days per trip, which is shorter than a winter away. In our comparison on 15 December 2026, a UK resident aged 70 spending two months in Spain (10 January to 10 March 2027) had **3 offers from £167**, all with medical cover of €250,000 to €500,000 and repatriation at actual cost.",
+      "value": "**Check the maximum trip length first.** On 20 December 2026, a hypothetical UK resident aged 70 visiting Spain from 10 January to 10 March 2027 had three offers from £166.88 without optional cancellation cover. Displayed medical limits were €250,000 to €500,000; repatriation and other benefits depend on insured events and exclusions."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/backpacker-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Backpacker Travel Insurance: A Guide to Long-Term Coverage",
+        "value": "Backpacker travel insurance: long trips, activities and belongings"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Backpacker Travel Insurance: How to Choose the Right Cover",
+        "value": "Backpacker Travel Insurance: Long Trips and Activities"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a long-term trip? Learn how to select backpacker insurance for multi-country travel, adventure activities, and how to buy cover while already abroad.",
+        "value": "Check backpacker travel insurance for long stays, multiple countries, adventure activities, luggage and cover purchased after departure."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "you should seek a dedicated backpacker or long-stay policy designed to provide continuous cover for several months across diverse regions.",
+        "value": "compare long-stay or backpacker policies and confirm that the actual dates, locations and activities are eligible."
+      },
+      {
+        "expected": "Most insurers require you to provide a police report for stolen items and will reject claims for items left unattended in public or semi-public spaces.",
+        "value": "Check reporting deadlines, evidence of theft and exclusions for unattended possessions; a police report may be required."
+      },
+      {
+        "expected": "these usually include a mandatory waiting period before the cover becomes active.",
+        "value": "a waiting period may apply and events already known or underway may be excluded."
+      },
+      {
+        "expected": "Matches your plans, extendable",
+        "value": "Matches the entire itinerary; confirm whether extensions are allowed"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Some insurers sell policies to travellers already abroad, usually with a waiting period before cover starts. See our guide on buying after leaving home.",
+        "value": "    a: \"Some contracts permit purchase after departure; confirm eligibility, any waiting period and exclusions for existing events.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-backpacker",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage backpacker : guide pour aventuriers",
+        "value": "Assurance voyage backpacker : longs séjours et activités"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage sac à dos : bien choisir sa protection",
+        "value": "Assurance voyage backpacker : durée, pays et activités"
+      },
+      {
+        "field": "description",
+        "expected": "Le backpacking implique des défis uniques. Découvrez comment choisir votre assurance pour vos longs séjours, activités sportives et imprévus en auberge.",
+        "value": "Comparez les assurances pour un voyage sac à dos : durée, pays visités, sports, bagages et conditions de souscription après le départ."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "un retour temporaire dans votre pays de résidence peut parfois entraîner la résiliation automatique de votre contrat.",
+        "value": "un retour dans le pays de résidence peut mettre fin à la période de couverture selon le contrat."
+      },
+      {
+        "expected": "assurez-vous de souscrire une option dédiée, comme détaillé dans notre page",
+        "value": "vérifiez que l'activité précise, le niveau de pratique, le permis requis et les restrictions sont couverts par le contrat ou l’option choisie, comme détaillé dans notre page"
+      },
+      {
+        "expected": "un dépôt de plainte est systématiquement exigé par l'assureur.",
+        "value": "vérifiez les délais de déclaration et les justificatifs exigés par l'assureur, dont éventuellement un dépôt de plainte."
+      },
+      {
+        "expected": "Ces contrats incluent presque toujours un délai de carence avant que les garanties ne prennent effet.",
+        "value": "Un délai de carence peut s’appliquer ; un événement déjà connu ou en cours peut être exclu."
+      },
+      {
+        "expected": "Adaptée et prolongeable",
+        "value": "Adaptée à toutes les dates ; vérifier la possibilité de prolongation"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Certains assureurs acceptent les voyageurs déjà à l’étranger, avec en général un délai de carence. Voir notre guide sur la souscription après le départ.",
+        "value": "    a: \"Certains contrats acceptent les voyageurs déjà partis ; vérifiez l’éligibilité, le délai de carence et les exclusions des événements déjà connus.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/grandparents-travelling-with-grandchildren",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel insurance guide for grandparents taking grandchildren on holiday",
+        "value": "Travel insurance for grandparents travelling with grandchildren"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Grandparents and Grandchildren",
+        "value": "Travel Insurance for Grandparents and Grandchildren"
+      },
+      {
+        "field": "description",
+        "expected": "Taking grandchildren on holiday? Learn how to insure the whole group, manage parental consent, and why the oldest traveller's age influences your policy options.",
+        "value": "Compare insurance for grandparents and grandchildren travelling together, parental permission, eligibility, cancellation and dated family quotes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "When taking grandchildren on holiday without their parents, the most straightforward approach is to secure a single travel insurance policy covering everyone.",
+        "value": "A single policy may be convenient if it accepts both grandparents and grandchildren; compare separate policies if the group is not eligible."
+      },
+      {
+        "expected": "The system will only display policies that accept every member of your party.",
+        "value": "The comparison displays offers for the entered ages and trip details, subject to the insurer’s eligibility and terms."
+      },
+      {
+        "expected": "we conducted a search on 15 December 2026",
+        "value": "we reconfirmed the hypothetical search on 20 December 2026"
+      },
+      {
+        "expected": "The search yielded 3 distinct offers starting from £172 for the entire group, with medical coverage limits ranging from €250,000 to €500,000.",
+        "value": "Without optional cancellation cover, three offers appeared from £171.79 for the group, with displayed medical limits of €250,000 to €500,000."
+      },
+      {
+        "expected": "| MGEN Go Explore | £172 | €250,000 |\n| Mutuaide World Travel | £212 | €300,000, excess €50 |\n| MGEN Go Explore+ | £214 | €500,000 |",
+        "value": "| MGEN Go Explore | £171.79 | €250,000 |\n| Mutuaide World Travel | £212.03 | €300,000, excess €50 |\n| MGEN Go Explore+ | £214.00 | €500,000 |"
+      },
+      {
+        "expected": "All three policies listed above include repatriation at actual cost.",
+        "value": "All three catalogue entries list actual-cost repatriation for eligible events, subject to assistance approval and terms. Known illnesses or pre-existing conditions are excluded; check the relevant policy documents."
+      },
+      {
+        "expected": "Border officials and airline staff may request proof of your authority to travel with minors.",
+        "value": "For UK departures, get permission from everyone with parental responsibility or a court unless an applicable exception applies. Border officials and airlines may ask for evidence; check destination requirements."
+      },
+      {
+        "expected": "Authorises you to approve urgent medical treatment",
+        "value": "May help document parental wishes; local law governs consent"
+      },
+      {
+        "expected": "Provides access to state healthcare in the EU (for UK residents)",
+        "value": "Medically necessary state healthcare for eligible UK travellers"
+      },
+      {
+        "expected": "Essential for contacting the insurer before hospital admission",
+        "value": "Contact assistance as soon as possible; do not delay urgent treatment"
+      },
+      {
+        "expected": "While children may have lower medical risks, grandparents often require higher levels of coverage. Always select a medical limit appropriate for the oldest traveller in your group.",
+        "value": "Choose appropriate medical and assistance limits for every member; age alone does not determine individual medical risk."
+      },
+      {
+        "expected": "The comparison tool will filter policies that accept your specific group composition and provide the Insurance Product Information Document (IPID) for each. Please be aware that Voyelis is a comparison service; all insurance policies are provided and sold by HelloSafe.",
+        "value": "Review eligibility, IPID and policy terms for the group. Voyelis is a marketing and comparison platform; HelloSafe or an authorised partner where required handles distribution, and the insurer issues the policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Not necessarily. Many family policies only cover children travelling with their own parents. If the grandparents travel without the parents, insure the whole group on one policy and enter every traveller's exact age.\"",
+        "value": "    a: \"Check whether the parents’ family policy covers children travelling with grandparents. Compare group and separate policies, entering every traveller’s exact age.\""
+      },
+      {
+        "expected": "    a: \"It is strongly advised. Border officers and airlines can ask for proof that the parents agree. Take a signed consent letter with the parents' contact details and copies of the children's birth certificates.\"",
+        "value": "    a: \"Permission from everyone with parental responsibility or a court is required for UK departures unless an exception applies. A signed letter, contact details and evidence of family relationship may help demonstrate permission; verify destination rules.\""
+      },
+      {
+        "expected": "    a: \"The policy must accept every traveller in the group, so the oldest traveller's age decides which offers are available. From 65, and again from 75 and 80, the choice narrows.\"",
+        "value": "    a: \"Age limits and other eligibility criteria apply to each traveller. The number of available options may fall as travellers get older, depending on the product and trip.\""
+      },
+      {
+        "expected": "    a: \"Ask the parents for a signed letter authorising you to consent to urgent medical treatment, with the child's medical details and the GP's contact. It speeds things up at a hospital abroad.\"",
+        "value": "    a: \"Ask the parents about medical consent and emergency contacts before departure. A letter can help, but consent requirements depend on local law and circumstances; ask the relevant authorities or medical provider.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "**One policy can cover grandparents and grandchildren together**, but the offers depend on the age of the oldest traveller. In our comparison on 15 December 2026, two UK grandparents aged 68 and 70 taking two grandchildren aged 8 and 10 to France for 10 days had **3 offers from £172 for all four**, with medical cover of €250,000 to €500,000.",
+      "value": "One policy may cover the group if eligible. On 20 December 2026, a hypothetical quote for UK grandparents aged 68 and 70 with grandchildren aged 8 and 10 visiting France from 20 to 30 July 2027 showed three offers from £171.79 for all four, without optional cancellation cover. Displayed medical limits were €250,000 to €500,000, subject to policy terms."
+    },
+    "pickReplacements": []
   }
 ]
