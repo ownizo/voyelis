@@ -21,3 +21,52 @@ for(const m of map){
     if(!lang.some(link=>link.includes('hreflang="'+m.locale+'"')&&link.includes('href="'+site+m.to+'"')))throw new Error('Missing self hreflang: '+m.to);
 }
 console.log('Verified '+map.length+' migrated URLs in the built pages, redirects and sitemap.');
+
+// Validate cross-language counterparts, stable homepages, and old URL links in
+// rendered content. The redirect remains available for external/legacy links.
+const rendered = new Map();
+async function readRendered(urlPath) {
+    if(rendered.has(urlPath)) return rendered.get(urlPath);
+    const candidates=urlPath==='/' ? ['dist/index.html'] :
+        [path.join('dist',urlPath+'.html'),path.join('dist',urlPath,'index.html')];
+    for(const f of candidates) {
+        try { const html=await fs.readFile(f,'utf8'); rendered.set(urlPath,html); return html; }
+        catch(e){if(e.code!=='ENOENT')throw e;}
+    }
+    throw Error('Expected rendered page missing: '+urlPath);
+}
+const attr = (tag,name) => tag.match(new RegExp('(?:^|\\s)'+name+'=["\']([^"\']*)["\']','i'))?.[1];
+const normalize = url => url.replace(/\/$/,'');
+function checkAlternate(html,locale,urlPath) {
+    const tags=html.match(/<link\b[^>]*>/gi)??[];
+    if(!tags.some(t=>attr(t,'rel')==='alternate'&&attr(t,'hreflang')===locale&&normalize(attr(t,'href')??'')===normalize(site+urlPath)))
+        throw Error('Missing reciprocal hreflang '+locale+': '+urlPath);
+}
+let pairs=0;
+for(const m of map.filter(x=>x.locale==='en')){
+    const fr=map.find(x=>x.locale==='fr'&&x.kind===m.kind&&x.translationKey===m.translationKey);
+    if(!fr)continue;
+    checkAlternate(await readRendered(m.to),'fr',fr.to);
+    checkAlternate(await readRendered(fr.to),'en',m.to);
+    pairs++;
+}
+for(const [locale,home,otherLocale,other] of [['en','/','fr','/fr'],['fr','/fr','en','/']]){
+    const html=await readRendered(home);
+    const tag=(html.match(/<link\b[^>]*>/gi)??[]).find(t=>attr(t,'rel')==='canonical');
+    if(!tag||normalize(attr(tag,'href')??'')!==normalize(site+home))throw Error('Incorrect homepage canonical '+home);
+    checkAlternate(html,locale,home);checkAlternate(html,otherLocale,other);
+    if((html.match(/<h1(?:\s|>)/gi)??[]).length!==1)throw Error('Homepage needs one H1: '+home);
+    if(!xml.includes('<loc>'+site+home+'</loc>')&&!xml.includes('<loc>'+normalize(site+home)+'</loc>'))throw Error('Missing homepage sitemap entry: '+home);
+}
+const stale=[];
+for(const urlPath of [...map.map(x=>x.to),'/','/fr']){
+    const html=await readRendered(urlPath);
+    for(const tag of html.match(/<a\b[^>]*>/gi)??[]){
+        const href=attr(tag,'href');if(!href)continue;
+        let target;
+        try{const u=new URL(href,site+urlPath);if(u.origin!==site)continue;target=normalize(u.pathname);}catch{continue;}
+        if(slugs.has(target))stale.push(urlPath+' -> '+target);
+    }
+}
+if(stale.length)throw Error('Internal links still point at redirects:\n'+[...new Set(stale)].slice(0,40).join('\n'));
+console.log('Verified '+pairs+' reciprocal EN/FR translation pairs, both homepages and migrated internal links.');
