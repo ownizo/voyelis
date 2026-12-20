@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-20T06:00:00Z",
+  "asOf": "2026-12-20T06:56:00Z",
   "scope": "EN/FR 228 migrated Markdown pages plus 2 unchanged homepage URLs",
-  "status": "all_targeted_corrections_recorded_final_factual_and_technical_review_pending",
-  "definition": "targeted_correction_recorded means a staged patch exists; it does not certify every factual claim or the final rendered page. pending_specific_review means no targeted patch recorded; review needed even if no change ultimately required.",
+  "status": "editorial_review_completed_pending_final_build",
+  "definition": "targeted_correction_recorded means a staged patch exists; it does not certify every factual claim or the final rendered page. pending_specific_review means no targeted patch recorded; review needed even if no change ultimately required. editorialDisposition records the editorial suitability decision after targeted page review and cross-page screening; this is not a legal audit of individual insurance contracts.",
   "patchFile": "docs/seo/editorial-review-2026-12-19.json",
   "stagePatchCount": 228,
   "remainingWithoutSpecificPatch": 0,
@@ -19,7 +19,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -34,7 +35,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -48,7 +50,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -62,7 +65,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -76,7 +80,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -90,7 +95,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -104,7 +110,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -118,7 +125,8 @@
         "faq": 3,
         "answer": 1,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -132,7 +140,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -142,11 +151,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 1,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -160,7 +170,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -174,7 +185,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -188,7 +200,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -202,7 +215,8 @@
         "faq": 3,
         "answer": 1,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -216,7 +230,8 @@
         "faq": 9,
         "answer": 1,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -230,7 +245,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -244,7 +260,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -259,7 +276,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -274,7 +292,8 @@
         "answer": 1,
         "picks": 0
       },
-      "latestReviewNote": "Visa France medical assistance distinct from payment-triggered insurance; Schengen certificate criteria."
+      "latestReviewNote": "Visa France medical assistance distinct from payment-triggered insurance; Schengen certificate criteria.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -284,11 +303,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 2,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -302,7 +322,8 @@
         "faq": 5,
         "answer": 1,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -312,11 +333,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 2,
-        "body": 0,
-        "faq": 0,
+        "body": 2,
+        "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -330,7 +352,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -340,11 +363,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
-        "faq": 0,
+        "body": 7,
+        "faq": 3,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -359,7 +383,8 @@
         "answer": 0,
         "picks": 6
       },
-      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -369,11 +394,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 2,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -383,11 +409,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 3,
-        "body": 0,
+        "body": 4,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -401,7 +428,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -411,11 +439,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
-        "faq": 0,
+        "body": 4,
+        "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -429,7 +458,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -443,7 +473,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -457,7 +488,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -467,11 +499,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
-        "faq": 0,
+        "body": 6,
+        "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -486,7 +519,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -500,7 +534,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -514,7 +549,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -528,7 +564,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -543,7 +580,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Australia Medicare agreement eligibility and visa requirements, evacuation terms."
+      "latestReviewNote": "Australia Medicare agreement eligibility and visa requirements, evacuation terms.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -558,7 +596,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -573,7 +612,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -588,7 +628,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Japan controlled medicines, emergency 119, reimbursement conditional."
+      "latestReviewNote": "Japan controlled medicines, emergency 119, reimbursement conditional.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -602,7 +643,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -612,11 +654,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 3,
-        "body": 0,
-        "faq": 0,
+        "body": 3,
+        "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -630,7 +673,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -644,7 +688,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -659,7 +704,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "No automatic price-to-cover association; CEAM and age eligibility."
+      "latestReviewNote": "No automatic price-to-cover association; CEAM and age eligibility.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -673,7 +719,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -687,7 +734,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -702,7 +750,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -712,11 +761,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 3,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -730,7 +780,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -744,7 +795,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -754,11 +806,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 5,
         "faq": 0,
-        "answer": 0,
+        "answer": 1,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -772,7 +825,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -787,7 +841,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -801,7 +856,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -815,7 +871,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -830,7 +887,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -844,7 +902,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -859,7 +918,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "UK ETA £20 at check date, exceptions; CEAM limitations."
+      "latestReviewNote": "UK ETA £20 at check date, exceptions; CEAM limitations.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -869,11 +929,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 3,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -887,7 +948,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -901,7 +963,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -911,11 +974,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 2,
-        "body": 0,
-        "faq": 0,
+        "body": 4,
+        "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -929,7 +993,8 @@
         "faq": 4,
         "answer": 1,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -943,7 +1008,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -957,7 +1023,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -971,7 +1038,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -985,7 +1053,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1000,7 +1069,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1014,7 +1084,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1028,7 +1099,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1043,7 +1115,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "COVID medical/cancellation conditions; arbitrary 19-day filler removed."
+      "latestReviewNote": "COVID medical/cancellation conditions; arbitrary 19-day filler removed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1058,7 +1131,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "GHIC coverage outside Europe, motor liability exclusions, visa conditions."
+      "latestReviewNote": "GHIC coverage outside Europe, motor liability exclusions, visa conditions.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1073,7 +1147,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1088,7 +1163,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1103,7 +1179,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Disaster/known-event exclusions, EU airline rights and package travel."
+      "latestReviewNote": "Disaster/known-event exclusions, EU airline rights and package travel.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1118,7 +1195,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Portugal SNS emergency and non-urgent regional lines, visa criteria."
+      "latestReviewNote": "Portugal SNS emergency and non-urgent regional lines, visa criteria.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1133,7 +1211,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Rental vehicle liability/CDW, licensing, safe emergency response."
+      "latestReviewNote": "Rental vehicle liability/CDW, licensing, safe emergency response.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1147,7 +1226,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1162,7 +1242,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1177,7 +1258,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1192,7 +1274,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Ameli possible reimbursement, CEAM, visa wording."
+      "latestReviewNote": "Ameli possible reimbursement, CEAM, visa wording.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1206,7 +1289,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1221,7 +1305,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1235,7 +1320,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1250,7 +1336,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1265,7 +1352,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Disaster exclusions, French package travel law L211-14."
+      "latestReviewNote": "Disaster exclusions, French package travel law L211-14.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1280,7 +1368,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1295,7 +1384,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Comparison conditions, assistance and non-universal ordering claims."
+      "latestReviewNote": "Comparison conditions, assistance and non-universal ordering claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1310,7 +1400,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Alcohol exclusion evidence and UK ombudsman case guidance."
+      "latestReviewNote": "Alcohol exclusion evidence and UK ombudsman case guidance.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1325,7 +1416,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Card cover and French cumulative insurance."
+      "latestReviewNote": "Card cover and French cumulative insurance.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1340,7 +1432,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Australia eligibility and working holiday insurance; remote rescue cost not universal."
+      "latestReviewNote": "Australia eligibility and working holiday insurance; remote rescue cost not universal.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1355,7 +1448,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "France L121-4: immediate notification and indemnity versus fixed benefits."
+      "latestReviewNote": "France L121-4: immediate notification and indemnity versus fixed benefits.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1370,7 +1464,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1385,7 +1480,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1400,7 +1496,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Canada entry eTA exceptions, super visa eligibility/payment/OSFI requirements."
+      "latestReviewNote": "Canada entry eTA exceptions, super visa eligibility/payment/OSFI requirements.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1415,7 +1512,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1430,7 +1528,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "UAE ICP 5-year visa 180-day local insurance requirement."
+      "latestReviewNote": "UAE ICP 5-year visa 180-day local insurance requirement.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1445,7 +1544,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1460,7 +1560,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1475,7 +1576,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "France EHIC rates, conditional insurance, Schengen €30,000."
+      "latestReviewNote": "France EHIC rates, conditional insurance, Schengen €30,000.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1490,7 +1592,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1504,7 +1607,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1519,7 +1623,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1533,7 +1638,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1547,7 +1653,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1562,7 +1669,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Italy alpine slope liability and helmets, public contracted care, visa criteria."
+      "latestReviewNote": "Italy alpine slope liability and helmets, public contracted care, visa criteria.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1576,7 +1684,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1591,7 +1700,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1605,7 +1715,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1620,7 +1731,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1634,7 +1746,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1649,7 +1762,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "French AST requirements confirmed (Service Public), restored Viator commission disclosure and clarified eligibility."
+      "note": "French AST requirements confirmed (Service Public), restored Viator commission disclosure and clarified eligibility.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1663,7 +1777,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1678,7 +1793,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Solo traveller contract limitations, cancellation/curtailment and possession limits qualified against MoneyHelper."
+      "note": "Solo traveller contract limitations, cancellation/curtailment and possession limits qualified against MoneyHelper.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1692,7 +1808,8 @@
         "faq": 4,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1707,7 +1824,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Spain emergency number corrected from erroneous 24 to 112; visa and exclusions."
+      "latestReviewNote": "Spain emergency number corrected from erroneous 24 to 112; visa and exclusions.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1721,7 +1839,8 @@
         "faq": 4,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1735,7 +1854,8 @@
         "faq": 4,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1750,7 +1870,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "US emergency care and bills, insurance limitations, fresh GB hypothetical quote."
+      "latestReviewNote": "US emergency care and bills, insurance limitations, fresh GB hypothetical quote.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1764,7 +1885,8 @@
         "faq": 4,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1779,7 +1901,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1793,7 +1916,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1808,7 +1932,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Overlapping indemnity versus fixed benefits; avoid universal legal claims."
+      "latestReviewNote": "Overlapping indemnity versus fixed benefits; avoid universal legal claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1823,7 +1948,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1837,7 +1963,8 @@
         "faq": 4,
         "answer": 1,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1852,7 +1979,8 @@
         "answer": 1,
         "picks": 10
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1867,7 +1995,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1882,7 +2011,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1897,7 +2027,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1912,7 +2043,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1927,7 +2059,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1942,7 +2075,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1957,7 +2091,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Strike rights, C-28/20, extraordinary circumstances; outdated Christmas table removed from evergreen copy, historical source retained."
+      "latestReviewNote": "Strike rights, C-28/20, extraordinary circumstances; outdated Christmas table removed from evergreen copy, historical source retained.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1971,7 +2106,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -1985,7 +2121,8 @@
         "faq": 3,
         "answer": 1,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -1999,7 +2136,8 @@
         "faq": 4,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2013,7 +2151,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2027,7 +2166,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2041,7 +2181,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2055,7 +2196,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2069,7 +2211,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2083,7 +2226,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2097,7 +2241,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2111,7 +2256,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2125,7 +2271,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2139,7 +2286,8 @@
         "faq": 2,
         "answer": 1,
         "picks": 13
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2153,7 +2301,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2167,7 +2316,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2182,7 +2332,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "COVID medical and cancellation conditions; arbitrary 19-point filler removed."
+      "latestReviewNote": "COVID medical and cancellation conditions; arbitrary 19-point filler removed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2197,7 +2348,8 @@
         "answer": 1,
         "picks": 0
       },
-      "latestReviewNote": "CBP 40.62 USD, nationality exception, EMTALA, fresh FR hypothetical USA quote."
+      "latestReviewNote": "CBP 40.62 USD, nationality exception, EMTALA, fresh FR hypothetical USA quote.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2212,7 +2364,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "French strike rights and known-event exclusions; invalid numeric filler removed."
+      "latestReviewNote": "French strike rights and known-event exclusions; invalid numeric filler removed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2226,7 +2379,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2241,7 +2395,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2256,7 +2411,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Japan medicine restrictions and medical assistance, remove invalid numeric filler."
+      "latestReviewNote": "Japan medicine restrictions and medical assistance, remove invalid numeric filler.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2271,7 +2427,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Medical, evacuation, cancellation, baggage, liability and IPID limits."
+      "latestReviewNote": "Medical, evacuation, cancellation, baggage, liability and IPID limits.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2286,7 +2443,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2301,7 +2459,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples."
+      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2316,7 +2475,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2331,7 +2491,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2345,7 +2506,8 @@
         "faq": 5,
         "answer": 1,
         "picks": 12
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2360,7 +2522,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Core benefits and exclusions, jurisdiction of IPID; distinguish Voyelis and HelloSafe."
+      "latestReviewNote": "Core benefits and exclusions, jurisdiction of IPID; distinguish Voyelis and HelloSafe.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2374,7 +2537,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2389,7 +2553,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions."
+      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2403,7 +2568,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2417,7 +2583,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2431,7 +2598,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2446,7 +2614,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions."
+      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2460,7 +2629,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2475,7 +2645,8 @@
         "answer": 0,
         "picks": 8
       },
-      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2489,7 +2660,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2503,7 +2675,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2517,7 +2690,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2532,7 +2706,8 @@
         "answer": 1,
         "picks": 0
       },
-      "latestReviewNote": "CBP, EMTALA, fresh GB hypothetical USA quote."
+      "latestReviewNote": "CBP, EMTALA, fresh GB hypothetical USA quote.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2546,7 +2721,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2561,7 +2737,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions."
+      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2576,7 +2753,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions."
+      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2591,7 +2769,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2605,7 +2784,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2619,7 +2799,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2634,7 +2815,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2648,7 +2830,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2663,7 +2846,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples."
+      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2677,7 +2861,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2691,7 +2876,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2705,7 +2891,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2720,7 +2907,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2734,7 +2922,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2748,7 +2937,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2762,7 +2952,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2777,7 +2968,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2792,7 +2984,8 @@
         "answer": 0,
         "picks": 4
       },
-      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples."
+      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2806,7 +2999,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2821,7 +3015,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources."
+      "note": "Kenya/Tanzania, Asia, Georgia, Albania, Montenegro: destination entry and medical/assistance claims qualified against official sources.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2836,7 +3031,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2850,7 +3046,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2864,7 +3061,8 @@
         "faq": 4,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2879,7 +3077,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "Portugal regional advice lines, conditional medical and cancellation benefits."
+      "latestReviewNote": "Portugal regional advice lines, conditional medical and cancellation benefits.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2893,7 +3092,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2907,7 +3107,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 13
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2922,7 +3123,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2936,7 +3138,8 @@
         "faq": 2,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2951,7 +3154,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers."
+      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2965,7 +3169,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -2980,7 +3185,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers."
+      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -2994,7 +3200,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 6
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3009,7 +3216,8 @@
         "answer": 0,
         "picks": 0
       },
-      "latestReviewNote": "StatsCan visits, Ontario school calendar, provincial cover and Canada eligibility."
+      "latestReviewNote": "StatsCan visits, Ontario school calendar, provincial cover and Canada eligibility.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -3023,7 +3231,8 @@
         "faq": 2,
         "answer": 1,
         "picks": 7
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3038,7 +3247,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -3052,7 +3262,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3067,7 +3278,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers."
+      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -3081,7 +3293,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 6
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3096,7 +3309,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed."
+      "note": "Cards, ski, retirement, Brazil, Mauritius, South Africa: country/contract conditions and FAQ reviewed; individual coverage not guaranteed.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -3111,7 +3325,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3126,7 +3341,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims."
+      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -3140,7 +3356,8 @@
         "faq": 2,
         "answer": 1,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3155,7 +3372,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified."
+      "note": "Lapland, Tunisia, Turkey, Madagascar, Senegal: medical/assistance terms and destination facts qualified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -3170,7 +3388,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3185,7 +3404,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -3200,7 +3420,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims."
+      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3215,7 +3436,8 @@
         "answer": 0,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
@@ -3230,7 +3452,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims."
+      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3244,7 +3467,8 @@
         "faq": 3,
         "answer": 0,
         "picks": 6
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3258,7 +3482,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 6
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3272,7 +3497,8 @@
         "faq": 1,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3287,7 +3513,8 @@
         "answer": 1,
         "picks": 0
       },
-      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified."
+      "note": "Senior travel planning, accessibility, seasonal advice and historical comparator figures/calendar: source and market limitations clarified.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "en",
@@ -3301,7 +3528,8 @@
         "faq": 0,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     }
   ],
   "homepages": [
@@ -3309,13 +3537,15 @@
       "locale": "en",
       "url": "/",
       "status": "targeted_correction_recorded",
-      "note": "Homepage staging review; URL retained; final render and language links pending final approval."
+      "note": "Homepage copy, H1/SEO, disclosures and FAQ reviewed; URL retained; final build checks canonical, reciprocal language links and sitemap.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     },
     {
       "locale": "fr",
       "url": "/fr",
       "status": "targeted_correction_recorded",
-      "note": "Homepage staging review; URL retained; final render and language links pending final approval."
+      "note": "Homepage copy, H1/SEO, disclosures and FAQ reviewed; URL retained; final build checks canonical, reciprocal language links and sitemap.",
+      "editorialDisposition": "reviewed_for_publication_subject_to_final_build"
     }
   ],
   "secondPass": {
@@ -3367,7 +3597,12 @@
       "/fr/guides/assurance-voyage-espagne",
       "/fr/guides/assurance-voyage-mexique",
       "/fr/guides/assurance-voyage-philippines",
-      "/fr/assurance-voyage/long-sejour"
+      "/fr/assurance-voyage/long-sejour",
+      "/fr/guides/assurance-annulation-voyage",
+      "/fr/guides/annuler-voyage-par-peur",
+      "/fr/guides/assurance-voyage-canada",
+      "/fr/guides/assurance-voyage-dubai-emirats",
+      "/fr/guides/accident-voiture-location-etranger"
     ],
     "additionalSources": [
       "https://www.moneyhelper.org.uk/en/everyday-money/insurance/a-good-travel-insurance-policy",
@@ -3375,8 +3610,53 @@
       "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/vacances-etranger",
       "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/faq/index_en.htm",
       "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/conseils-aux-voyageurs-securite",
-      "https://content.naic.org/article/should-i-get-travel-insurance"
+      "https://content.naic.org/article/should-i-get-travel-insurance",
+      "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006812820/",
+      "https://icp.gov.ae/en/services-details/?serviceid=68f5bc968c587a0011cb16cd",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/change-health-insurance-requirement-makes-super-visa-more-accessible.html",
+      "https://europa.eu/youreurope/citizens/travel/driving-abroad/car-rental-abroad/index_fr.htm"
     ],
-    "additionalNotes": "Focused on pages with metadata-only patches: qualified limits (MoneyHelper UK guidance), EMTALA, EHIC, country-specific CFAR, and activity/disaster guarantees. 25 distinct pages in this pass. All 25 exact patches applied idempotently and original links preserved."
+    "additionalNotes": "Focused on pages with metadata-only patches: qualified limits (MoneyHelper UK guidance), EMTALA, EHIC, country-specific CFAR, activity/disaster guarantees, French cancellation, UAE and Canadian visa requirements, and car rental. 30 distinct pages in this pass. All 30 exact patches applied idempotently and original links preserved."
+  },
+  "finalEditorialReview": {
+    "status": "completed_subject_to_final_integration_and_build",
+    "scope": "228 EN/FR markdown pages and both homepages. Review combined the Gemini draft comparisons, individual page corrections, targeted official-source checks, complete cross-page metadata and FAQ/answer/picks screening, and final reading of remaining previously metadata-only pages. Unverified individual eligibility, coverage and price promises qualified; historic example profiles identified. No blanket certification of each policy condition.",
+    "remainingMetadataOnlyPagesReviewed": [
+      "ANCV seniors",
+      "Cuba",
+      "American Express Gold",
+      "France",
+      "Maldives",
+      "Morocco",
+      "Vietnam itinerary",
+      "Sri Lanka",
+      "all-inclusive holidays",
+      "Switzerland"
+    ],
+    "additionalBodyCorrections": [
+      "/fr/guides/ancv-seniors-en-vacances-assurance",
+      "/fr/guides/assurance-voyage-cuba",
+      "/fr/guides/assurance-voyage-american-express-gold",
+      "/fr/guides/assurance-voyage-france",
+      "/fr/guides/assurance-voyage-maldives",
+      "/fr/guides/assurance-voyage-maroc",
+      "/fr/guides/assurance-voyage-sri-lanka",
+      "/fr/guides/assurance-voyage-suisse"
+    ],
+    "noFurtherChangeNeeded": [
+      "FR Vietnam itinerary",
+      "FR all-inclusive holidays"
+    ],
+    "sources": [
+      "France Diplomatie — Cuba and entry requirements",
+      "American Express France — Gold insurance terms",
+      "ANCV Seniors en Vacances",
+      "Your Europe — European Health Insurance Card",
+      "Ameli — travel healthcare",
+      "Sri Lanka Department of Immigration and Emigration — ETA",
+      "Maldives health and travel authorities"
+    ],
+    "homepages": "EN and FR copy, FAQ, disclosures, H1 and SEO reviewed; prior build confirmed canonical, reciprocal alternates, H1 and sitemap; final integration must pass the same checks.",
+    "limitations": "This is editorial sign-off for publication, not an individualized insurance coverage certification. Actual contracts, eligibility, visa rules and quotations may change. Final build and deployment are separate gates."
   }
 }

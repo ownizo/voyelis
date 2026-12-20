@@ -57,7 +57,12 @@
         "value": "Seniors en Vacances ANCV : quelles garanties vérifier ?"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "permet aux personnes âgées et à leurs aidants de bénéficier de séjours à tarifs préférentiels.",
+        "value": "propose des séjours tout compris hors transport à tarifs préférentiels ; vérifiez les conditions d’éligibilité des seniors et des aidants auprès de l’ANCV."
+      }
+    ]
   },
   {
     "from": "/guides/how-much-medical-cover-travel-insurance",
@@ -361,7 +366,50 @@
         "value": "Assurance annulation voyage : motifs, frais et délais"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "l'assurance annulation intervient pour couvrir les frais",
+        "value": "l’assurance annulation peut indemniser les frais admissibles lorsque le motif et les autres conditions sont remplis"
+      },
+      {
+        "expected": "L'assurance annulation prend en charge les frais non remboursables engagés pour votre voyage, dans la limite du plafond de garantie souscrit.",
+        "value": "Une garantie annulation peut indemniser les frais admissibles non récupérables, dans les limites du contrat et après application des franchises et exclusions."
+      },
+      {
+        "expected": "Pour une flexibilité totale",
+        "value": "Pour examiner une option plus flexible lorsqu’elle est disponible"
+      },
+      {
+        "expected": "un motif déjà connu ou prévisible au moment de la souscription n'est jamais couvert",
+        "value": "vérifiez les exclusions relatives aux événements déjà connus ou prévisibles au moment de la souscription"
+      },
+      {
+        "expected": "La garantie prend effet le jour de la souscription : chaque jour d'attente est une période sans protection.",
+        "value": "La date de prise d’effet dépend du contrat ; une souscription tardive peut laisser une période sans couverture."
+      },
+      {
+        "expected": "Une sous-assurance entraînerait un remboursement proportionnel en cas de sinistre.",
+        "value": "Une déclaration insuffisante peut limiter l’indemnité selon les règles de votre contrat ; vérifiez leur application et la possibilité d’ajuster le montant."
+      },
+      {
+        "expected": "l'assureur ne rembourse que les frais dus au jour de l'événement.",
+        "value": "les frais supplémentaires résultant d’un retard d’annulation peuvent être exclus ; lisez les modalités exactes."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, mais le plus tôt possible. De nombreux assureurs exigent une souscription dans un délai donné après la réservation, et un motif déjà connu au moment de la souscription n’est jamais couvert.",
+        "value": "    a: \"Parfois. Vérifiez le délai de souscription, la prise d’effet, les exclusions relatives aux événements connus et les délais de carence.\""
+      },
+      {
+        "expected": "    a: Non. Un changement de projet sans motif couvert n’est pas remboursé. Seules les formules « annulation toutes causes », rares et plus chères, le prévoient, généralement avec un remboursement partiel.",
+        "value": "    a: \"Un simple changement de projet n’est généralement pas un motif garanti. Ne confondez pas « toutes causes justifiées » avec une option sans motif, dont la disponibilité et le remboursement partiel dépendent du marché et du contrat.\""
+      },
+      {
+        "expected": "    a: Le coût total non remboursable du voyage pour tout le groupe — vols, hébergement, excursions et acomptes — et pas seulement la part déjà payée.",
+        "value": "    a: \"Vérifiez le montant non récupérable à déclarer, les plafonds par personne et par voyage, les soldes à payer et la procédure d’ajout de nouvelles réservations.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-cuba",
@@ -372,7 +420,16 @@
         "value": "Assurance voyage Cuba : soins, assistance et formalités"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Les autorités peuvent exiger une preuve de couverture médicale : vérifiez les conditions à jour auprès du consulat.",
+        "value": "Selon [France Diplomatie](https://www.diplomatie.gouv.fr/fr/information-par-pays/cuba/conseils-aux-voyageurs-entree-sejour), une assurance voyage ou médicale valable à Cuba est exigée. Emportez l’attestation ; vérifiez auprès du consulat les formalités applicables."
+      },
+      {
+        "expected": "; Viator gère la réservation et le paiement.",
+        "value": "; Viator gère la réservation et le paiement et Voyelis peut percevoir une commission."
+      }
+    ]
   },
   {
     "from": "/fr/assurance-voyage/senior",
@@ -513,7 +570,22 @@
         "value": "Peur de voyager : conditions de l’assurance annulation"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "| Voyage à forfait et circonstances exceptionnelles | Résolution sans frais selon le Code du tourisme |",
+        "value": "| Voyage à forfait et circonstances exceptionnelles | Résolution sans frais si les conditions légales sont réunies |"
+      },
+      {
+        "expected": "En cas de circonstances exceptionnelles et inévitables survenant sur le lieu de destination, le Code du tourisme permet parfois de résoudre le contrat sans frais.",
+        "value": "Selon [l’article L211-14 du Code du tourisme](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006812820/), les circonstances exceptionnelles et inévitables à destination ou à proximité doivent notamment affecter de manière importante le séjour ou le transport vers ce lieu pour ouvrir ce droit."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Certains contrats couvrent alors l’annulation si l’avis est postérieur à la souscription. Pour un voyage à forfait, le Code du tourisme permet de résoudre sans frais en cas de circonstances exceptionnelles et inévitables.",
+        "value": "    a: \"Certains contrats prévoient un motif lié à un avis officiel, sous conditions. Pour un forfait touristique, l’article L211-14 du Code du tourisme impose notamment des conséquences importantes des circonstances exceptionnelles et inévitables sur le séjour ou le transport vers la destination.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-dubai-emirats",
@@ -524,7 +596,34 @@
         "value": "Assurance voyage Dubaï : soins privés et garanties"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "une attestation d'assurance santé valable aux Émirats est presque toujours exigée dans le dossier",
+        "value": "l’assurance santé peut être une condition ; vérifiez les documents requis par l’autorité compétente"
+      },
+      {
+        "expected": "Ce type de visa impose des conditions spécifiques, incluant souvent l'obligation d'une assurance santé émise directement aux Émirats.",
+        "value": "Pour ce visa, l’[ICP](https://icp.gov.ae/en/services-details/?serviceid=68f5bc968c587a0011cb16cd) précise que l’assurance santé doit être émise aux Émirats et valable 180 jours."
+      },
+      {
+        "expected": "l'Assurance maladie française ne rembourse les frais d'urgence qu'à hauteur des tarifs pratiqués en France, ce qui laisse un reste à charge très important.",
+        "value": "pour un assuré français, certains soins urgents et imprévus peuvent éventuellement être remboursés au retour selon les conditions de l’Assurance maladie, sans garantie de prise en charge."
+      },
+      {
+        "expected": "| Coup de chaleur, déshydratation | Couvert comme maladie ; prudence l’été |",
+        "value": "| Coup de chaleur, déshydratation | Vérifier les garanties médicales et exclusions ; prudence l’été |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Cela dépend du mode d’entrée. Les Français entrent sans visa pour un court séjour et l’assurance n’est en général pas contrôlée. Pour une demande de visa touristique ou de visite, une assurance santé valable aux Émirats fait le plus souvent partie du dossier.",
+        "value": "    a: \"Les formalités dépendent de la nationalité et du statut d’entrée. Vérifiez les conditions de visa et d’assurance auprès de l’autorité compétente pour votre voyage.\""
+      },
+      {
+        "expected": "    a: \"Oui, ses conditions prévoient une assurance santé émise aux Émirats. Un contrat souscrit à l’étranger peut ne pas être accepté pour ce visa : lisez les exigences officielles.\"",
+        "value": "    a: \"Pour le visa touristique de cinq ans, l’ICP prévoit une assurance santé émise aux Émirats, valable 180 jours. Vérifiez les exigences propres à votre demande.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-canada",
@@ -545,7 +644,24 @@
         "value": "Préparez votre séjour au Canada en vérifiant les frais médicaux, les sports d’hiver et les exigences d’assurance du super visa."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "son système de santé est exclusivement réservé aux résidents. Pour les visiteurs, chaque acte médical est facturé au tarif non-résident",
+        "value": "un visiteur touristique n’est généralement pas admissible à l’assurance maladie provinciale. Les soins peuvent lui être facturés"
+      },
+      {
+        "expected": "L'Assurance maladie française ne prend en charge que les soins urgents, et ce, uniquement sur la base des tarifs français, laissant un reste à charge massif.",
+        "value": "Pour les assurés français, certains soins urgents et imprévus peuvent éventuellement être remboursés au retour selon les règles de l’Assurance maladie ; ce n’est ni automatique ni nécessairement au coût canadien."
+      },
+      {
+        "expected": "- La possibilité de souscrire auprès d'assureurs agréés hors du Canada.",
+        "value": "- Une assurance auprès d’un assureur canadien admissible ou d’un assureur étranger remplissant les exigences d’IRCC, notamment l’autorisation requise au Canada ; vérifiez la liste et les modalités de paiement officielles."
+      },
+      {
+        "expected": "assurez-vous que le rapatriement est couvert aux frais réels",
+        "value": "vérifiez les plafonds et modalités médicales, d’autorisation et de prise en charge du rapatriement"
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-egypte",
@@ -673,7 +789,16 @@
         "value": "Carte American Express Gold en France : les garanties voyage à vérifier"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "si la American Express Gold",
+        "value": "si la carte American Express Gold"
+      },
+      {
+        "expected": "Deux contrats ne permettent pas d’être indemnisé deux fois pour la même dépense.",
+        "value": "Pour les garanties indemnitaires, les remboursements cumulés ne doivent pas dépasser le préjudice ; vérifiez séparément les prestations forfaitaires."
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-croisiere",
@@ -748,7 +873,38 @@
         "value": "Assurance voyage pour visiter la France : soins et ski"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "la gratuité des soins n'existe pas, même pour les ressortissants européens munis de la Carte Européenne d'Assurance Maladie (CEAM).",
+        "value": "la Carte européenne d’assurance maladie (CEAM) n’assure pas la gratuité de tous les soins : elle dépend de l’affiliation et donne accès aux soins médicalement nécessaires selon les règles françaises."
+      },
+      {
+        "expected": "Une assurance voyage complémentaire est donc indispensable pour couvrir ces frais restants et, idéalement, bénéficier d'une prise en charge directe par l'assureur auprès des établissements hospitaliers.",
+        "value": "Vérifiez si votre complémentaire ou une assurance voyage peut couvrir certains frais restants, ainsi que les conditions de paiement direct."
+      },
+      {
+        "expected": "Les secours sur piste et le transport médicalisé vers une clinique sont des services privés facturés par les stations de ski.",
+        "value": "Les secours sur piste peuvent être facturés séparément ; le transport médicalisé dépend du prestataire et des règles applicables."
+      },
+      {
+        "expected": "Les canicules sont traitées comme des maladies ; vérifiez les conditions",
+        "value": "Vérifiez la couverture des conséquences médicales des canicules et les conditions"
+      },
+      {
+        "expected": "les frais médicaux d'urgence et le rapatriement sanitaire sur l'ensemble de l'espace Schengen.",
+        "value": "les soins urgents, l’hospitalisation d’urgence et le rapatriement pour raisons médicales ou décès, valable dans tous les États concernés pendant le séjour, selon les règles du Code des visas."
+      },
+      {
+        "expected": "Une assurance voyage complète vous protège contre les imprévus financiers, les coûts élevés des secours en montagne et les perturbations de transport, vous permettant de profiter pleinement de votre voyage.",
+        "value": "Une assurance voyage peut compléter votre protection pour les risques admissibles, notamment les secours en montagne et les perturbations de transport, selon les garanties effectivement souscrites."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. Le visiteur est soigné aux mêmes conditions qu’un assuré français, qui paie lui aussi une part. Les honoraires sont remboursés à 70 % du tarif de la Sécurité sociale et l’hospitalisation à 80 % ; dépassements et ticket modérateur restent à sa charge.",
+        "value": "    a: \"La CEAM donne accès aux soins médicalement nécessaires du système public ou conventionné selon les règles locales. Les taux ordinaires sont de 70 % du tarif conventionné pour les soins ambulatoires et 80 % pour l’hospitalisation, sous réserve d’exceptions, participations et dépassements.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-indonesie",
@@ -916,7 +1072,26 @@
         "value": "Avant de réserver un séjour aux Maldives, vérifiez l’évacuation depuis les atolls, les conditions de plongée et la garantie annulation."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "les hydravions étant cloués au sol après le coucher du soleil.",
+        "value": "les horaires et possibilités de transfert pouvant être limités de nuit."
+      },
+      {
+        "expected": "Les destinations de transfert courantes incluent le Sri Lanka, l'Inde, les Émirats arabes unis ou Singapour. Vérifiez que votre contrat prend en charge ces transferts aux frais réels.",
+        "value": "L’établissement adapté et la destination d’évacuation dépendent de la décision médicale et de l’assistance. Vérifiez les plafonds et transports admissibles."
+      },
+      {
+        "expected": "pour bénéficier de plafonds de garantie et d'une assistance adaptés.",
+        "value": "en vérifiant les limites d’âge, les plafonds et les modalités d’assistance."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: En général seulement si la plongée est incluse ou ajoutée en option et que vous avez plongé dans la limite de votre niveau.",
+        "value": "    a: \"Vérifiez explicitement le caisson hyperbare, l’évacuation, la profondeur et le niveau de plongée autorisés ; une option plongée ne garantit pas à elle seule chaque soin.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-philippines",
@@ -954,7 +1129,20 @@
         "value": "Assurance voyage Maroc : Atlas, soins et assistance"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Il est impératif de prévoir une garantie de prise en charge directe pour les soins sur place afin d'éviter d'avancer des frais médicaux parfois élevés.",
+        "value": "Vérifiez les éventuels accords de sécurité sociale applicables à votre situation, ainsi que les modalités d’avance ou de paiement direct, qui ne sont pas garanties pour tous les soins."
+      },
+      {
+        "expected": "qui gère la réservation et le paiement. Si vous êtes un voyageur senior",
+        "value": "qui gère la réservation et le paiement ; Voyelis peut percevoir une commission. Si vous êtes un voyageur senior"
+      },
+      {
+        "expected": "pour bénéficier de garanties spécifiques.",
+        "value": "en vérifiant les garanties et conditions réelles."
+      }
+    ]
   },
   {
     "from": "/fr/guides/circuit-vietnam-seniors-15-jours",
@@ -1000,7 +1188,32 @@
         "value": "Assurance voyage Sri Lanka : ETA, soins et déplacements"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Les établissements privés exigent systématiquement un paiement immédiat ou une preuve de prise en charge par votre assureur.",
+        "value": "Les établissements privés peuvent demander une avance ou une garantie de paiement ; ne présumez pas d’un paiement direct."
+      },
+      {
+        "expected": "un **rapatriement aux frais réels**, indispensable en cas de transfert",
+        "value": "des garanties d’évacuation et de rapatriement dont les plafonds et conditions conviennent à un éventuel transfert"
+      },
+      {
+        "expected": "Les safaris, en tant que passager avec un opérateur agréé, sont habituellement inclus.",
+        "value": "Pour les safaris en tant que passager, vérifiez l’activité autorisée et les conditions du contrat."
+      },
+      {
+        "expected": "La dengue est couverte par les assurances voyage au titre des maladies soudaines.",
+        "value": "Une dengue contractée pendant le séjour peut relever des frais médicaux, selon les conditions et exclusions du contrat."
+      },
+      {
+        "expected": "Ces événements ne sont couverts que s'ils n'étaient pas connus ou prévisibles au moment de la souscription.",
+        "value": "Les conséquences médicales et les perturbations du voyage relèvent de garanties distinctes ; vérifiez les événements connus, les exclusions et les conditions."
+      }
+    ],
+    "answerReplacement": {
+      "expected": "L’assurance voyage n’est pas exigée pour le Sri Lanka, mais les hôpitaux privés de Colombo se font payer et les cas graves hors de la capitale doivent être transférés. Demandez l’ETA avant le départ : depuis le 25 mai 2026, elle est gratuite pour 30 jours pour 40 pays, dont la France, la Belgique et la Suisse. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France).",
+      "value": "Selon les formalités vérifiées au 10 décembre 2026, l’assurance voyage n’est pas exigée pour un séjour touristique ordinaire au Sri Lanka. Une évacuation peut toutefois être nécessaire. Depuis le 25 mai 2026, l’ETA touristique de 30 jours est gratuite pour les ressortissants de 40 pays éligibles, dont la France, la Belgique et la Suisse. Exemple du 10/12/2026 : dès 33,34 € pour 14 jours, résidence France, 35 ans, sans annulation."
+    }
   },
   {
     "from": "/fr/guides/vacances-seniors-tout-compris",
@@ -1074,7 +1287,34 @@
         "value": "Distinguez assurance voyage, responsabilité civile du véhicule et rachat de franchise après un accident à l’étranger. Vérifiez les conditions de chaque contrat."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "La garantie « Collision Damage Waiver » (CDW) incluse dans votre contrat de location est celle qui prend en charge les réparations du véhicule, sous réserve d'une franchise parfois élevée.",
+        "value": "Une garantie « Collision Damage Waiver » (CDW), si elle est incluse ou souscrite, peut limiter les frais facturés pour certains dommages au véhicule ; vérifiez la franchise et les exclusions."
+      },
+      {
+        "expected": "toute infraction à ces règles entraîne systématiquement l'exclusion de la garantie.",
+        "value": "les exclusions peuvent s’appliquer selon les termes du contrat, les circonstances et le droit applicable."
+      },
+      {
+        "expected": "sont une cause majeure de refus d'indemnisation par les assureurs en raison du non-respect de ces règles de sécurité.",
+        "value": "nécessitent une vigilance particulière en raison des risques routiers et des exclusions propres aux véhicules motorisés."
+      },
+      {
+        "expected": "Un procès-verbal est indispensable pour toute réclamation ultérieure.",
+        "value": "Demandez les justificatifs exigés par le loueur et l’assureur, dont le procès-verbal lorsqu’il est nécessaire."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: En général non. Les dommages au véhicule relèvent de la garantie du loueur (CDW), moins la franchise. Certains contrats proposent en option le remboursement de la franchise location.",
+        "value": "    a: \"En général, non. Vérifiez si une CDW est incluse ou optionnelle et ses exclusions et franchises. Une garantie séparée de rachat de franchise peut être proposée.\""
+      },
+      {
+        "expected": "    a: Les frais médicaux le sont souvent seulement avec un permis valable pour le véhicule, un casque et sans alcool ni stupéfiants.",
+        "value": "    a: \"Vérifiez si les deux-roues sont couverts, les permis, équipements, cylindrées et exclusions prévus. Respecter les règles locales ne garantit pas la couverture.\""
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-suisse",
@@ -1085,7 +1325,20 @@
         "value": "Assurance voyage Suisse : Alpes, soins et secours"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Toutefois, elle ne couvre pas systématiquement la participation aux frais, l’assistance ou le rapatriement.",
+        "value": "La CEAM concerne les soins médicalement nécessaires dans le cadre du régime local, et ne couvre pas le rapatriement ; vérifiez la participation aux frais et les garanties d’assistance."
+      },
+      {
+        "expected": "Viator gère la réservation et le paiement de ces services.",
+        "value": "Viator gère la réservation et le paiement de ces services ; Voyelis peut percevoir une commission."
+      },
+      {
+        "expected": "pour bénéficier de conditions plus souples.",
+        "value": "en vérifiant précisément les critères d’âge et garanties."
+      }
+    ]
   },
   {
     "from": "/fr/assurance-voyage/long-sejour",
