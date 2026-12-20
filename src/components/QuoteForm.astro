@@ -454,7 +454,10 @@ const config = { lang: locale, intl, ui: q };
                 renderOffers();
                 setView('results');
                 results.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                track('hellosafe_quote_viewed', { purpose, offers: state.offers.length, residence: body.residence, destinations: body.destinations.join(',') });
+                const viewed = { purpose, offers: state.offers.length, residence: body.residence, destinations: body.destinations.join(',') };
+                track('hellosafe_quote_viewed', viewed);
+                window.dispatchEvent(new CustomEvent('vy:quote-event', { detail: { name: 'quote_viewed', data: viewed } }));
+                root.dataset.purpose = purpose;
                 if (state.offers.length) showFollowUp();
             } catch {
                 setView('form');
@@ -497,7 +500,9 @@ const config = { lang: locale, intl, ui: q };
             const label = button.textContent;
             button.disabled = true;
             button.textContent = ui.opening;
-            track('hellosafe_offer_clicked', { purpose: state.purpose, insurer: offer?.insurer, value: offer?.price.amount, currency: offer?.price.currency });
+            const clicked = { purpose: state.purpose, insurer: offer?.insurer, value: offer?.price.amount, currency: offer?.price.currency };
+            track('hellosafe_offer_clicked', clicked);
+            window.dispatchEvent(new CustomEvent('vy:quote-event', { detail: { name: 'offer_clicked', data: clicked } }));
             try {
                 const res = await fetch('/api/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key: state.key, offerId, lang }) });
                 const data = await res.json().catch(() => ({}));

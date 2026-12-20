@@ -70,5 +70,12 @@
             const tripType = new URLSearchParams(location.search).get('purpose') || widget?.dataset.purpose || '';
             send({ action: 'widget-event', event: msg.name, visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType, data: msg.data ?? {} }, msg.name === 'sale_confirmed');
         });
+        // API comparator (QuoteForm.astro): quotes shown and offers chosen arrive as an event of the page itself.
+        window.addEventListener('vy:quote-event', (e) => {
+            const { name, data } = (e as CustomEvent).detail ?? {};
+            if (!['quote_viewed', 'offer_clicked'].includes(name)) return;
+            const widget = document.getElementById('quote-widget');
+            send({ action: 'widget-event', event: name, visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType: widget?.dataset.purpose || '', data: data ?? {} }, false);
+        });
     }
 </script>
