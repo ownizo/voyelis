@@ -57,10 +57,15 @@
     // Clicks from an article or commercial page to the comparator.
     const comparePaths = new Set(['/compare', '/de/vergleich', '/fr/comparer', '/es/comparar', '/nl/vergelijken', '/pl/porownaj', '/sv/jamfor', '/da/sammenlign']);
     document.addEventListener('click', (e) => {
-        if (ctx.page_type !== 'guide' && ctx.page_type !== 'product') return;
         const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
         if (!a) return;
         const url = new URL(a.href, location.href);
+        const isHome = ['/', '/de', '/fr', '/es', '/nl', '/pl', '/sv', '/da'].includes(location.pathname.replace(/\/$/, '') || '/');
+        if (isHome && url.origin === location.origin && (comparePaths.has(url.pathname) || (url.pathname === location.pathname && ['#compare', '#compare-form', '#quote-widget'].includes(url.hash)))) {
+            vyTrack('homepage_quote_cta_click', { cta_position: a.dataset.cta ?? 'link', destinations: url.searchParams.get('destinations') ?? '', purpose: url.searchParams.get('purpose') ?? '' });
+            return;
+        }
+        if (ctx.page_type !== 'guide' && ctx.page_type !== 'product') return;
         const toCompare = url.origin === location.origin && (comparePaths.has(url.pathname) || (url.pathname === location.pathname && url.hash === '#compare-form'));
         if (!toCompare) return;
         vyTrack('article_to_comparator_click', { cta_position: a.dataset.cta ?? a.closest('[data-cta]')?.getAttribute('data-cta') ?? 'link', destinations: url.searchParams.get('destinations') ?? '', purpose: url.searchParams.get('purpose') ?? '' });

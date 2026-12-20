@@ -6,8 +6,10 @@ interface Props {
     locale: Locale;
     /** Target of the button; defaults to the comparator page. Pass '#compare' on pages that embed the comparator. */
     href?: string;
+    button?: string;
+    position?: string;
 }
-const { locale, href } = Astro.props;
+const { locale, href, button, position } = Astro.props;
 const ui = t(locale);
 ---
 
@@ -20,7 +22,7 @@ const ui = t(locale);
                 <h2 class="text-paper">{ui.cta.title}</h2>
                 <p class="mt-4 max-w-xl text-paper/75">{ui.cta.text}</p>
             </div>
-            <a href={href ?? pagePath('compare', locale)} class="btn-cta px-8 py-4 text-base">{ui.cta.button}</a>
+            <a href={href ?? pagePath('compare', locale)} data-cta={position} class="btn-cta px-8 py-4 text-base">{button ?? ui.cta.button}</a>
         </div>
     </div>
 </section>

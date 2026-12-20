@@ -5,6 +5,7 @@ import QuoteForm from '../components/QuoteForm.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { t } from '../i18n/ui';
+import { HOME_SALES } from '../i18n/home-sales';
 import { EXPERIENCES } from '../i18n/experiences';
 import { LOCALES, guidePath, pagePath, productPath, type Locale } from '../i18n/routes';
 import { guidesFor, guideSlug, productsFor, productSlug } from '../lib/content';
@@ -17,6 +18,9 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const h = ui.home;
+const sell = HOME_SALES[locale];
+const destinationNames = new Intl.DisplayNames([locale], { type: 'region' });
+const destinations = ['US', 'ES', 'FR', 'IT', 'TH', 'JP'].map(code => ({ code, name: destinationNames.of(code) ?? code }));
 const xp = EXPERIENCES[locale].home;
 const xpBase = pagePath('experiences', locale);
 const faqs: [string, string][] = [...h.faqs, xp.faq];
@@ -64,7 +68,7 @@ const popular = [
 ].slice(0, 9);
 ---
 
-<Layout locale={locale} title={ui.meta.homeTitle} description={xp.description} alternates={alternates} jsonLd={faqLd(faqs.map(([q, a]) => ({ q, a })))}>
+<Layout locale={locale} title={ui.meta.homeTitle} description={sell.description} alternates={alternates} jsonLd={faqLd(faqs.map(([q, a]) => ({ q, a })))}>
     <section class="horizon relative overflow-hidden">
         <div class="container-vy grid gap-4 pb-10 pt-3 sm:gap-12 sm:pb-20 sm:pt-20 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
             <div class="lg:sticky lg:top-28 lg:self-start">
@@ -72,9 +76,8 @@ const popular = [
                 <h1 class="text-[1.5rem] leading-[1.1] sm:mt-6 sm:text-6xl sm:leading-[1.04]">
                     {h.title}<br /><span class="accent">{h.accent}</span>
                 </h1>
-                <p class="mt-2 max-w-xl text-[13.5px] leading-snug text-ink-soft sm:mt-5 sm:text-base sm:leading-relaxed">{h.intro} <span class="hidden sm:inline">{xp.introAddon}</span></p>
-                <a href={xpBase} class="mt-4 hidden items-center gap-2 text-sm font-semibold text-lagoon-deep underline-offset-4 hover:underline sm:inline-flex">{xp.cta} <span aria-hidden="true">→</span></a>
-                <p class="mt-4 hidden max-w-xl rounded-2xl border border-lagoon/20 bg-white/70 px-4 py-3 text-sm leading-relaxed text-ink lg:block" data-price-example>{PRICE_EXAMPLE[locale]}</p>
+                <p class="mt-2 max-w-xl text-[13.5px] leading-snug text-ink-soft sm:mt-5 sm:text-base sm:leading-relaxed">{sell.prompt}</p>
+                <a href="#compare" data-cta="hero" class="btn-cta mt-4 inline-flex px-6 py-3.5">{sell.button} <span aria-hidden="true">→</span></a>
                 <ul class="mt-6 hidden space-y-3 lg:block">
                     {
                         h.trust.map((item) => (
@@ -98,7 +101,7 @@ const popular = [
                 </div>
             </div>
             <div id="compare" class="scroll-mt-20 sm:scroll-mt-24">
-                <h2 class="mb-3 sr-only text-2xl sm:not-sr-only">{h.formTitle}</h2>
+                <h2 class="mb-3 text-lg sm:text-2xl">{sell.form}</h2>
                 <QuoteForm locale={locale} compact />
                 <p class="mt-4 text-xs leading-relaxed text-ink-soft" data-broker-note>
                     {h.broker}
@@ -106,9 +109,9 @@ const popular = [
                 </p>
             </div>
         </div>
-        <div class="container-vy space-y-4 pb-6 lg:hidden">
+        <div class="container-vy space-y-4 pb-6">
             <p class="rounded-2xl border border-lagoon/20 bg-white/70 px-4 py-3 text-xs leading-relaxed text-ink sm:text-sm" data-price-example-mobile>{PRICE_EXAMPLE[locale]}</p>
-            <ul class="space-y-3">
+            <ul class="space-y-3 lg:hidden">
                 {
                     h.trust.map((item) => (
                         <li class="flex items-center gap-3 text-sm font-semibold">
@@ -125,18 +128,18 @@ const popular = [
         </div>
     </section>
 
-    {isGrowthLocale(locale) && <section class="container-vy mt-8 mb-10">
-        <div class="rounded-3xl border border-lagoon/20 bg-mist p-6 sm:p-8">
-            <h2 class="text-2xl">{GROWTH[locale].hubTitle}</h2>
-            <p class="mt-2 max-w-3xl text-ink-soft">{GROWTH[locale].hubDescription}</p>
-            <div class="mt-4 flex flex-wrap gap-3">
-                <a class="btn-cta" href={GROWTH[locale].hub}>{locale === 'fr' ? 'Itinéraires et destinations' : 'Rutas y destinos'}</a>
-                <a class="btn-ghost" href={toolPath(locale,'age')}>{GROWTH[locale].entries.age.title}</a>
-                <a class="btn-ghost" href={GROWTH[locale].tools}>{locale === 'fr' ? 'Tous les outils' : 'Todas las herramientas'}</a>
-            </div>
+    <section class="container-vy mt-10" aria-labelledby="destination-quote">
+        <h2 id="destination-quote" class="text-2xl">{sell.destinations}</h2>
+        <p class="mt-2 text-ink-soft">{sell.destinationIntro}</p>
+        <div class="mt-5 grid gap-3 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
+            {destinations.map(({ code, name }) => (
+                <a href={`${compare}?destinations=${code}`} data-cta="destination" class="flex items-center justify-between gap-2 rounded-2xl border border-lagoon/25 bg-white px-4 py-4 font-semibold text-ink hover:border-lagoon">
+                    {name}<span aria-hidden="true" class="text-lagoon-deep">→</span>
+                </a>
+            ))}
         </div>
-    </section>}
-    <section class="container-vy mt-8">
+    </section>
+    <section class="container-vy mt-16">
         <span class="eyebrow">{h.stepsEyebrow}</span>
         <h2 class="mt-5 max-w-2xl">{h.stepsTitle} <span class="accent">{h.stepsAccent}</span></h2>
         <ol class="mt-12 grid gap-5 md:grid-cols-3">
@@ -150,29 +153,7 @@ const popular = [
                 ))
             }
         </ol>
-    </section>
-
-    <section class="container-vy mt-24" aria-labelledby="experiences-title">
-        <div class="overflow-hidden rounded-[2rem] bg-mist p-6 sm:p-10">
-            <span class="eyebrow">{xp.kicker}</span>
-            <h2 id="experiences-title" class="mt-5 max-w-3xl">{xp.title} <span class="accent">{xp.accent}</span></h2>
-            <p class="mt-5 max-w-2xl leading-relaxed text-ink-soft">{xp.body}</p>
-            <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                {
-                    xp.cats.map((c) => (
-                        <a href={`${xpBase}?q=${encodeURIComponent(c.q)}`} class="group rounded-3xl border border-ink/10 bg-white p-5 transition hover:border-lagoon/40">
-                            <span class="block font-bold group-hover:text-lagoon-deep">{c.t}</span>
-                            <span class="mt-1 block text-sm text-ink-soft">{c.b}</span>
-                        </a>
-                    ))
-                }
-            </div>
-            <div class="mt-6 flex flex-wrap items-center gap-2 text-sm">
-                <span class="text-ink-soft">{xp.places}</span>
-                {XP_PLACES.map((pl) => <a href={`${xpBase}?q=${encodeURIComponent(pl)}`} class="rounded-full border border-ink/15 bg-white px-3 py-1 font-semibold hover:border-lagoon hover:text-lagoon-deep">{pl}</a>)}
-            </div>
-            <a href={xpBase} class="btn-cta mt-8">{xp.cta}</a>
-        </div>
+        <a href="#compare" data-cta="steps" class="btn-cta mt-6">{sell.button}</a>
     </section>
 
     <section class="mt-24 bg-ink py-24 text-paper">
@@ -213,7 +194,7 @@ const popular = [
         <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {
                 h.types.map(([title, text, purpose]) => (
-                    <a href={typeHref(purpose)} class="group flex items-center justify-between gap-6 rounded-3xl border border-ink/10 bg-white/70 p-6 transition hover:border-lagoon/40 hover:bg-white">
+                    <a href={typeHref(purpose)} data-cta="trip-type" class="group flex items-center justify-between gap-6 rounded-3xl border border-ink/10 bg-white/70 p-6 transition hover:border-lagoon/40 hover:bg-white">
                         <span>
                             <span class="block font-bold group-hover:text-lagoon-deep">{title}</span>
                             <span class="mt-1 block text-sm text-ink-soft">{text}</span>
@@ -222,6 +203,40 @@ const popular = [
                     </a>
                 ))
             }
+        </div>
+    </section>
+
+    {isGrowthLocale(locale) && <section class="container-vy mt-8 mb-10">
+        <div class="rounded-3xl border border-lagoon/20 bg-mist p-6 sm:p-8">
+            <h2 class="text-2xl">{GROWTH[locale].hubTitle}</h2>
+            <p class="mt-2 max-w-3xl text-ink-soft">{GROWTH[locale].hubDescription}</p>
+            <div class="mt-4 flex flex-wrap gap-3">
+                <a class="btn-cta" href={GROWTH[locale].hub}>{locale === 'fr' ? 'Itinéraires et destinations' : 'Rutas y destinos'}</a>
+                <a class="btn-ghost" href={toolPath(locale,'age')}>{GROWTH[locale].entries.age.title}</a>
+                <a class="btn-ghost" href={GROWTH[locale].tools}>{locale === 'fr' ? 'Tous les outils' : 'Todas las herramientas'}</a>
+            </div>
+        </div>
+    </section>}
+    <section class="container-vy mt-24" aria-labelledby="experiences-title">
+        <div class="overflow-hidden rounded-[2rem] bg-mist p-6 sm:p-10">
+            <span class="eyebrow">{xp.kicker}</span>
+            <h2 id="experiences-title" class="mt-5 max-w-3xl">{xp.title} <span class="accent">{xp.accent}</span></h2>
+            <p class="mt-5 max-w-2xl leading-relaxed text-ink-soft">{xp.body}</p>
+            <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                {
+                    xp.cats.map((c) => (
+                        <a href={`${xpBase}?q=${encodeURIComponent(c.q)}`} class="group rounded-3xl border border-ink/10 bg-white p-5 transition hover:border-lagoon/40">
+                            <span class="block font-bold group-hover:text-lagoon-deep">{c.t}</span>
+                            <span class="mt-1 block text-sm text-ink-soft">{c.b}</span>
+                        </a>
+                    ))
+                }
+            </div>
+            <div class="mt-6 flex flex-wrap items-center gap-2 text-sm">
+                <span class="text-ink-soft">{xp.places}</span>
+                {XP_PLACES.map((pl) => <a href={`${xpBase}?q=${encodeURIComponent(pl)}`} class="rounded-full border border-ink/15 bg-white px-3 py-1 font-semibold hover:border-lagoon hover:text-lagoon-deep">{pl}</a>)}
+            </div>
+            <a href={xpBase} class="btn-cta mt-8">{xp.cta}</a>
         </div>
     </section>
 
@@ -281,5 +296,5 @@ const popular = [
         </div>
     </section>
 
-    <CtaBanner locale={locale} href="#compare" />
+    <CtaBanner locale={locale} href="#compare" button={sell.button} position="final" />
 </Layout>

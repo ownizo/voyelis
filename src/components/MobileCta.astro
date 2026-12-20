@@ -21,7 +21,10 @@ const { locale } = Astro.props;
     const form = document.getElementById('quote-widget');
     const cookie = document.getElementById('cookie-banner');
     // On a page that embeds the comparator, the bar scrolls to it instead of opening the empty compare page.
-    if (bar && form) bar.querySelector('a')?.setAttribute('href', '#compare-form');
+    if (bar && form) {
+        const target = document.getElementById('compare-form') ?? document.getElementById('compare') ?? form;
+        bar.querySelector('a')?.setAttribute('href', `#${target.id}`);
+    }
     // The bar repeats the page's own call to action when it is short enough for one line on a phone.
     const label = document.querySelector<HTMLAnchorElement>('main a[data-cta="hero"], main a[data-cta="picks"]')?.textContent?.trim();
     if (bar && label && label.length <= 36) bar.querySelector('a')!.textContent = label;
