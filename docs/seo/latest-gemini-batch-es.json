@@ -1,0 +1,40 @@
+{
+  "generated": 32,
+  "failed": [
+    {
+      "file": "src/content/products/es/mayores.md",
+      "error": "Missing source number: 50"
+    },
+    {
+      "file": "src/content/guides/es/seguro-de-viaje-enfermedades-preexistentes.md",
+      "error": "Unexpected new number: 2; Unexpected new number: 5"
+    },
+    {
+      "file": "src/content/guides/es/seguro-de-viaje-jubilados-solos.md",
+      "error": "Body length or rewrite check failed"
+    },
+    {
+      "file": "src/content/guides/es/seguro-de-viaje-mayores-enfermedades-cronicas.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/es/seguro-de-viaje-mayores-problemas-cardiacos.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/es/como-comparar-seguros-de-viaje.md",
+      "error": "Unexpected new number: 12"
+    },
+    {
+      "file": "src/content/guides/es/cuando-contratar-seguro-de-viaje.md",
+      "error": "Body length or rewrite check failed"
+    },
+    {
+      "file": "src/content/guides/es/donde-viajar-semana-santa-2027.md",
+      "error": "Unexpected new link: https://www.boe.es/eli/es/res/2026/10/08/1; Unexpected new number: 2; Unexpected new number: 3"
+    }
+  ],
+  "remaining": 101,
+  "accessBlocked": null,
+  "editorialReviewRequired": true
+}
