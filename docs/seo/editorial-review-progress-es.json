@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "52_individually_reviewed_remaining_guides_pending",
+  "status": "100_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -13,31 +13,45 @@
   "pages": [
     {
       "path": "src/content/guides/es/accidente-coche-alquiler-extranjero.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/accidente-coche-alquiler-seguro-viaje",
+      "notes": "Reviewed EU rental-car consumer rules and CDW, liability, scooter exclusions; removed unsupported claim rejection statistic."
     },
     {
       "path": "src/content/guides/es/accidente-hospitalizacion-extranjero.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/accidente-hospitalizacion-extranjero-guia",
+      "notes": "Reviewed emergency call, guarantee of payment, companion and extended accommodation; qualified police and coverage obligations."
     },
     {
       "path": "src/content/guides/es/alternativas-viajes-imserso.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/alternativas-viajes-imserso-guia-planificacion",
+      "notes": "Checked official Imserso 2026–27 eligibility and limited places; commercial alternatives and commission clearly distinct."
     },
     {
       "path": "src/content/guides/es/ampliar-seguro-de-viaje-extranjero.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-caduca-extranjero",
+      "notes": "Reviewed policy expiry, extensions, post-expiry hospitalization and credit card duration; no automatic continuation guarantee."
     },
     {
       "path": "src/content/guides/es/camino-santiago-despues-60-anos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/camino-santiago-despues-60-anos-guia",
+      "notes": "Reviewed Camino route suggestions, medical readiness, accessibility and insurance limits; no confirmed itinerary."
     },
     {
       "path": "src/content/guides/es/cancelar-viaje-por-miedo.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cancelacion-viaje-por-miedo",
+      "notes": "EU package travel rights checked; fear vs documented insured event, optional CFAR availability and Viator commission qualified."
     },
     {
       "path": "src/content/guides/es/circuito-egipto-8-dias.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/planificar-circuito-egipto-8-dias",
+      "notes": "Reviewed suggested eight-day Egypt route, travel advice, accessibility, visa caveat and cruise policy/commission."
     },
     {
       "path": "src/content/guides/es/como-comparar-seguros-de-viaje.md",
@@ -59,15 +73,21 @@
     },
     {
       "path": "src/content/guides/es/cuanto-cuesta-un-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cuanto-cuesta-seguro-de-viaje-factores-precio",
+      "notes": "Verified Spain historical 10 Dec fixture with 35-year-old 1–14 March 2027 without cancellation; corrected quote framing, disclosure obligations and ranking."
     },
     {
       "path": "src/content/guides/es/desastres-naturales-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-desastres-naturales",
+      "notes": "EU passenger/package rights, Spanish Exteriores and known-event exclusions; no automatic medical/repatriation guarantee, FAQ corrected."
     },
     {
       "path": "src/content/guides/es/donde-viajar-otono-sin-aglomeraciones.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/viajes-otono-sin-aglomeraciones-2027",
+      "notes": "Reviewed seasonal planning and costs; no guaranteed crowds/prices, MAEC and contract qualifiers."
     },
     {
       "path": "src/content/guides/es/donde-viajar-semana-santa-2027.md",
@@ -95,27 +115,39 @@
     },
     {
       "path": "src/content/guides/es/escapadas-europa-3-dias.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/planificar-escapada-europa-3-dias",
+      "notes": "Reviewed London/Rome/Lisbon 3-day planning, accessibility and cancellation; no promised bookings."
     },
     {
       "path": "src/content/guides/es/esta-seguro-de-viaje-estados-unidos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/esta-y-seguro-de-viaje-eeuu-guia-2027",
+      "notes": "CBP confirmed 40.62 USD, general validity/90 days and exceptions; checked ES-US fixture; qualified medical bills and insurance."
     },
     {
       "path": "src/content/guides/es/huelgas-disturbios-guerra-terrorismo-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-huelgas-disturbios-guerra",
+      "notes": "Verified C-28/20, EU 2026/2202 and cited strike calendar; Paris 17–20 Dec called off on 15 Dec. Removed obsolete unverified dated table from public draft while retaining historical source; no blanket compensation or medical cover."
     },
     {
       "path": "src/content/guides/es/mejores-cruceros-jubilados.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-mejores-cruceros-jubilados",
+      "notes": "Reviewed cruise itinerary, accessibility, onboard healthcare, insurance restrictions and Viator commission; planning only, no confirmed bookings."
     },
     {
       "path": "src/content/guides/es/mejores-destinos-jubilados-2027.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/planificacion-viajes-jubilados-2027",
+      "notes": "Reviewed 2027 planning suggestions, costs, accessibility, insurer/HelloSafe distinction and MAEC travel advice; no promised availability."
     },
     {
       "path": "src/content/guides/es/merece-la-pena-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/merece-la-pena-seguro-de-viaje-guia",
+      "notes": "Reviewed public healthcare and EHIC, Schengen visa scope, motor RC and bank coverage."
     },
     {
       "path": "src/content/guides/es/nuevas-normas-ue-retrasos-vuelo-2027.md",
@@ -131,7 +163,9 @@
     },
     {
       "path": "src/content/guides/es/que-cubre-un-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/que-cubre-un-seguro-de-viaje-guia-completa",
+      "notes": "Reviewed IPID, medical assistance, repatriation, cancellation and FAQ; removed guaranteed benefits."
     },
     {
       "path": "src/content/guides/es/repatriacion-evacuacion-medica.md",
@@ -145,7 +179,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-motivos-tasados-o-justificados.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-tipos-seguro-cancelacion-viaje",
+      "notes": "Reviewed named perils vs justified causes and US CFAR examples against prior NAIC/IPID evidence; pricing, franchise, availability, comparator/document claims qualified."
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-por-cualquier-motivo.md",
@@ -167,19 +203,27 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-cancelacion-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-seguro-cancelacion-viaje-funcionamiento",
+      "notes": "Reviewed EU IPID, package rights and contract-dependent cancellation terms; date of effect, carence, covered expenditure, limits, FAQ qualified."
     },
     {
       "path": "src/content/guides/es/seguro-de-esqui-deportes-de-invierno.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-esqui-deportes-de-invierno-2027",
+      "notes": "Reviewed Italy ski rules and French rescue costs, catalogue picks and conditions; removed categorical ski acceptance and relative accident claim."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-alcohol.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-y-alcohol-exclusiones",
+      "notes": "Reviewed alcohol exclusion, contract and BOE; removed universal rejection and unsupported frequency claim."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-andorra.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-andorra-guia-cobertura",
+      "notes": "MAEC Andorra bilateral agreement verified, TSE not applicable; corrected certificate/costs and Viator commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-anual-mayores-65.md",
@@ -195,63 +239,93 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-argentina.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-argentina-guia-coberturas",
+      "notes": "Checked Argentina DNU 366/2025 article 34 and qualified implementation; no guaranteed private payment, Viator disclosure."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-australia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-australia-guia-coberturas",
+      "notes": "Services Australia reciprocal country list confirmed; clarified eligibility, medical transfer billing and Working Holiday contract."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-bali.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-bali-guia-cobertura",
+      "notes": "Official Bali levy 150,000 IDR confirmed; corrected evacuation, upfront payment, scooter eligibility and rabies advice."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-barato-o-mejor.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-barato-o-mejor-guia",
+      "notes": "Reviewed policy comparison and IPID; price not coverage guarantee, qualified presentation."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-brasil.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-brasil-guia-cobertura",
+      "notes": "Reviewed MAEC Brazil travel advice, SUS vs private, visa distinction and yellow-fever referral; qualified medical deposits."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-camboya.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-camboya-guia-2026",
+      "notes": "Reviewed official Cambodia entry, border advice and historical ES-KH fixture; corrected dengue, evacuation and medical payment guarantees."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-camino-de-santiago.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-camino-santiago-guia",
+      "notes": "Reviewed route across ES/PT/FR, EHIC limitations and hiking exclusions; no further change required."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-canada.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-canada-guia-coberturas",
+      "notes": "IRCC Super Visa requirements checked including eligible foreign insurers, 100,000 CAD and duration; qualified provincial healthcare."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-canarias-desde-peninsula.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-canarias-peninsula",
+      "notes": "Reviewed domestic Canary travel, distance, ferry and insurance conditions; corrected healthcare entitlement."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-china.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-china-guia-coberturas",
+      "notes": "Reviewed China travel advice, EHIC exception, medical payment procedures and Viator commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-colombia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-colombia-guia-coberturas",
+      "notes": "Reviewed MAEC Colombia guidance, remote evacuation and medical payment; corrected intermediary/Viator disclosure."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-costa-rica.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-costa-rica-guia-coberturas",
+      "notes": "Reviewed Costa Rica itinerary, EHIC nonapplicability, activity coverage and cancellation; added commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-covid.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-covid-19",
+      "notes": "Reviewed COVID medical/cancellation distinctions; corrected coverage table and arbitrary exclusion count."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-crucero.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-cruceros-guia-cobertura",
+      "notes": "Reviewed cruise medical costs, EHIC and optional missed embarkation, cabin and ports; qualified guarantees."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-cuba.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-cuba-guia-cobertura",
+      "notes": "MAEC Cuba confirms medical insurance, visa, QR and return ticket; added clear requirements and commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-desde-espana-2027.md",
@@ -261,11 +335,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-dubai-emiratos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-dubai-emiratos-guia",
+      "notes": "ICP five-year visa medical insurance issued in UAE/180 days verified; corrected healthcare and payment claims."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-egipto.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-egipto-2027-guia",
+      "notes": "Reviewed Egypt official travel advice, risks, medical deposits and catalogue; qualified dengue, age and insurance terms."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-embarazo.md",
@@ -281,15 +359,21 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-escapadas-fin-de-semana.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-escapadas-fin-de-semana-guia",
+      "notes": "Reviewed UK ETA and EHIC, domestic/EU travel, insurance limits and cancellation."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-espana.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-seguro-viaje-espana-cobertura-riesgos",
+      "notes": "EU EHIC and visa code checked; corrected access, wildfire coverage, police reporting and uniform visa requirement."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-estados-unidos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-estados-unidos-cobertura-medica",
+      "notes": "Verified CMS EMTALA and ES-US historical quote, limits and motor RC; clarified eligibility, no payment guarantee."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-filipinas.md",
@@ -507,7 +591,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-medico-viajar-europa.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-medico-viajes-europa",
+      "notes": "Checked EU Commission EHIC territory, eligibility, public treatment, copays, private care and repatriation; corrected intro and SEO."
     },
     {
       "path": "src/content/guides/es/seguro-schengen-30000-o-50000.md",
@@ -523,7 +609,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-solo-cancelacion-o-completo.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-solo-cancelacion-o-completo-guia",
+      "notes": "Reviewed cancellation vs interruption, medical and repatriation distinctions; product availability and policy conditions clarified, EU package rights."
     },
     {
       "path": "src/content/guides/es/seguro-viajes-imserso-cobertura.md",
@@ -567,7 +655,9 @@
     },
     {
       "path": "src/content/guides/es/vacaciones-caribe-mayores.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/planificar-vacaciones-caribe-mayores",
+      "notes": "Reviewed Caribbean travel planning, weather exclusions and assistance, accessibility and Viator disclosure; corrected known-weather language."
     },
     {
       "path": "src/content/guides/es/viajar-japon-15-dias.md",
@@ -583,15 +673,21 @@
     },
     {
       "path": "src/content/guides/es/viajes-baratos-jubilados.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/consejos-viajes-economicos-jubilados",
+      "notes": "Reviewed retired travel budgeting, transport and insurance contract scope; removed absolute safety wording."
     },
     {
       "path": "src/content/guides/es/viajes-mayores-solos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-viajes-solitario-mayores",
+      "notes": "Reviewed solo senior trip planning, optional companion assistance and accessibility; Viator disclosure and MAEC advice retained."
     },
     {
       "path": "src/content/guides/es/viajes-organizados-mayores-60.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-viajes-organizados-mayores-60",
+      "notes": "Reviewed organized itineraries, accessibility, costs, cancellation conditions and Viator disclosure; no package availability promise."
     },
     {
       "path": "src/content/guides/es/visado-schengen-denegado-seguro-de-viaje.md",
@@ -648,5 +744,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 81
+  "remaining": 33
 }
