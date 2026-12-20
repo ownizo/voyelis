@@ -2,5 +2,5 @@
   "locale": "es",
   "limit": 1,
   "batches": 1,
-  "request": "Integrate 100 individual Spanish reviews; zero Gemini candidates"
+  "request": "Final ES 133 individually reviewed; integrate corrections, zero Gemini candidates; validate complete migration and homepages."
 }
