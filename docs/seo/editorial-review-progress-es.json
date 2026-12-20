@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "85_individually_reviewed_remaining_guides_pending",
+  "status": "100_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -269,43 +269,63 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-camboya.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-camboya-guia-2026",
+      "notes": "Reviewed official Cambodia entry, border advice and historical ES-KH fixture; corrected dengue, evacuation and medical payment guarantees."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-camino-de-santiago.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-camino-santiago-guia",
+      "notes": "Reviewed route across ES/PT/FR, EHIC limitations and hiking exclusions; no further change required."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-canada.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-canada-guia-coberturas",
+      "notes": "IRCC Super Visa requirements checked including eligible foreign insurers, 100,000 CAD and duration; qualified provincial healthcare."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-canarias-desde-peninsula.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-canarias-peninsula",
+      "notes": "Reviewed domestic Canary travel, distance, ferry and insurance conditions; corrected healthcare entitlement."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-china.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-china-guia-coberturas",
+      "notes": "Reviewed China travel advice, EHIC exception, medical payment procedures and Viator commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-colombia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-colombia-guia-coberturas",
+      "notes": "Reviewed MAEC Colombia guidance, remote evacuation and medical payment; corrected intermediary/Viator disclosure."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-costa-rica.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-costa-rica-guia-coberturas",
+      "notes": "Reviewed Costa Rica itinerary, EHIC nonapplicability, activity coverage and cancellation; added commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-covid.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-covid-19",
+      "notes": "Reviewed COVID medical/cancellation distinctions; corrected coverage table and arbitrary exclusion count."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-crucero.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-cruceros-guia-cobertura",
+      "notes": "Reviewed cruise medical costs, EHIC and optional missed embarkation, cabin and ports; qualified guarantees."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-cuba.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-cuba-guia-cobertura",
+      "notes": "MAEC Cuba confirms medical insurance, visa, QR and return ticket; added clear requirements and commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-desde-espana-2027.md",
@@ -315,11 +335,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-dubai-emiratos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-dubai-emiratos-guia",
+      "notes": "ICP five-year visa medical insurance issued in UAE/180 days verified; corrected healthcare and payment claims."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-egipto.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-egipto-2027-guia",
+      "notes": "Reviewed Egypt official travel advice, risks, medical deposits and catalogue; qualified dengue, age and insurance terms."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-embarazo.md",
@@ -335,15 +359,21 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-escapadas-fin-de-semana.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-escapadas-fin-de-semana-guia",
+      "notes": "Reviewed UK ETA and EHIC, domestic/EU travel, insurance limits and cancellation."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-espana.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-seguro-viaje-espana-cobertura-riesgos",
+      "notes": "EU EHIC and visa code checked; corrected access, wildfire coverage, police reporting and uniform visa requirement."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-estados-unidos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-estados-unidos-cobertura-medica",
+      "notes": "Verified CMS EMTALA and ES-US historical quote, limits and motor RC; clarified eligibility, no payment guarantee."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-filipinas.md",
@@ -714,5 +744,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 48
+  "remaining": 33
 }
