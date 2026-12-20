@@ -4278,5 +4278,2241 @@
         "value": "      note: \"Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage.\""
       }
     ]
+  },
+  {
+    "from": "/guides/travel-insurance-over-75",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance over 75: prices, eligibility and medical cover",
+        "expected": "Travel Insurance for Travellers Aged 75 and Over"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Travel Insurance Over 75: Quotes and Age Limits",
+        "expected": "Travel Insurance Over 75: Costs and Policy Limits"
+      },
+      {
+        "field": "description",
+        "value": "Compare example prices at age 75 from the UK and France. Check medical exclusions, excesses, trip duration, repatriation and eligibility before choosing a policy.",
+        "expected": "Planning a trip at 75? Discover how age impacts your travel insurance options, pricing, and the essential medical coverage details you need to check before you book."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While you can still secure comprehensive cover, the market becomes more selective, and premiums often reflect the increased risk insurers associate with older age groups.",
+        "value": "Some insurers continue to offer single-trip cover, while others set age limits or apply different premiums and conditions."
+      },
+      {
+        "expected": "based on data from 15 December 2026.",
+        "value": "using live comparison results from 19 December 2026, for one hypothetical traveller per quote."
+      },
+      {
+        "expected": "| UK resident, aged 35 | 6 | £29 (MGEN WorldSecure Basic) | €300,000 |",
+        "value": "| UK resident, aged 35 | 6 | £28.96 (MGEN WorldSecure Basic) | €300,000 |"
+      },
+      {
+        "expected": "| UK resident, aged 75 | 3 | £53 (Mutuaide World Travel) | €300,000, excess €50 |",
+        "value": "| UK resident, aged 75 | 3 | £53.01 (Mutuaide World Travel) | €300,000, excess €50 |"
+      },
+      {
+        "expected": "| French resident, aged 75 | 6 | €33 (Mutuaide Go Protect) | €300,000, excess €30 |",
+        "value": "| French resident, aged 75 | 6 | €33.45 (Mutuaide Go Protect) | €300,000, excess €30 |"
+      },
+      {
+        "expected": "For instance, in France, providers like AIG SafeTrip Tourism and MGEN Go Explore+ offer higher medical expense limits of €500,000 for premiums between €90 and €101.",
+        "value": "In the French quote, AIG SafeTrip Tourism (€90.40) and MGEN Go Explore + (€100.57) listed €500,000 in medical expenses. That higher limit does not establish that a particular existing illness is covered."
+      },
+      {
+        "expected": "Your age on the day you travel is what determines eligibility, not your age at the time of booking.",
+        "value": "Check whether the policy uses age at departure or another date, particularly for annual renewals."
+      },
+      {
+        "expected": "Ensure this is covered at actual cost and includes a medical escort if required;",
+        "value": "Check the limits, authorisation process and whether a medical escort is included if medically necessary;"
+      },
+      {
+        "expected": "You must declare these accurately. Check if they are accepted or excluded;",
+        "value": "Answer the insurer's questions accurately. Ask which conditions and complications are covered or excluded;"
+      },
+      {
+        "expected": "Verify that the policy covers the illness of family members, such as a spouse, child, or grandchild.",
+        "value": "If cancellation matters, check whether illness of a spouse, child or grandchild qualifies and whether pre-existing conditions are excluded."
+      },
+      {
+        "expected": "Be aware that many policies for this age group include a small excess, typically between €30 and €50, for medical claims.",
+        "value": "In these quotes, the cheapest options for age 75 had medical excesses of €30 or €50. Other policies can differ."
+      },
+      {
+        "expected": "single-trip policies remain a reliable and accessible alternative.",
+        "value": "compare single-trip policies, which may have different eligibility rules."
+      },
+      {
+        "expected": "the quotes provided here were accurate as of 15 December 2026. Voyelis does not sell insurance; all policies are provided by HelloSafe.",
+        "value": "the illustrative quotes were obtained on 19 December 2026 and are not binding. Voyelis provides a comparison tool; insurance is distributed by HelloSafe or authorised partners where required and issued by the insurer. Check the contract before purchasing."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Each policy sets its own maximum age at departure. Some stop at 70 or 75, others accept travellers into their 90s. The comparison only shows the policies that accept the exact age you enter.\"",
+        "value": "    a: \"Age criteria vary by insurer, product, trip duration and residence. Enter your actual age and review the insurer’s eligibility rules; a displayed offer is not confirmation of acceptance.\""
+      },
+      {
+        "expected": "    a: \"Medical claims abroad are more frequent and hospital stays longer with age, so insurers price the risk higher. The gap also depends on where you live: in our quotes, the cheapest offer at 75 was the same price as at 35 for a French resident, but almost double for a UK resident.\"",
+        "value": "    a: \"Premiums can reflect age and the products available. In our 19 December 2026 UK-to-Spain example, the cheapest offer at 75 was £53.01 compared with £28.96 at 35. Prices vary across trips and residence countries.\""
+      },
+      {
+        "expected": "    a: \"Sometimes, but many annual multi-trip policies stop accepting new travellers at 74 or 79. If you are close to the limit, compare single-trip policies too.\"",
+        "value": "    a: \"Some annual policies set different age and duration limits from single-trip plans. Check the policy’s enrolment and renewal rules and compare both options.\""
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "**Yes, you can still buy travel insurance at 75**, but fewer policies accept you and the price is higher. In our comparison on 15 December 2026, a UK resident aged 75 going to Spain for 14 days had **3 offers from £53**, against 6 offers from £29 at 35. A French resident aged 75 on the same trip still had **6 offers from €33**.",
+      "value": "In hypothetical quotes on 19 December 2026 for one traveller to Spain (1–14 April 2027, no cancellation option), a UK resident aged 75 had 3 offers from £53.01; age 35 had 6 from £28.96. A French resident aged 75 had 6 from €33.45. Eligibility, price, medical exclusions and repatriation depend on the policy and details entered."
+    }
+  },
+  {
+    "from": "/fr/guides/assurance-croisiere-seniors-plus-75-ans",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Croisière après 75 ans : vérifier son assurance voyage avant de réserver",
+        "expected": "Assurance croisière pour les seniors de 75 ans et plus"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance croisière après 75 ans : les garanties à vérifier",
+        "expected": "Assurance croisière seniors 75 ans et plus : Guide"
+      },
+      {
+        "field": "description",
+        "value": "Préparez votre croisière après 75 ans : soins à bord, évacuation en mer, escales, annulation, âge limite et exclusions médicales à examiner.",
+        "expected": "Vous avez 75 ans ou plus et prévoyez une croisière ? Découvrez comment choisir une assurance voyage adaptée aux spécificités maritimes et aux limites d'âge des assureurs."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Avant de valider votre réservation, assurez-vous que votre contrat d'assurance voyage couvre explicitement les croisières.",
+        "value": "Avant de réserver, vérifiez que le contrat envisagé accepte le type de croisière et votre âge."
+      },
+      {
+        "expected": "Il est crucial de comprendre les modalités d'organisation des soins médicaux à bord, les conditions de débarquement médicalisé et les procédures d'évacuation sanitaire, souvent complexes en mer.",
+        "value": "Demandez à l’assureur comment sont organisés les soins à bord, le débarquement médicalisé et l’évacuation en mer. Ces prestations peuvent relever de garanties et de plafonds distincts. La CEAM ne couvre pas le sauvetage ni le rapatriement."
+      },
+      {
+        "expected": "Si votre voyage inclut un vol d'approche, une nuit d'hôtel avant l'embarquement et votre cabine, votre assurance doit couvrir l'ensemble de ces prestations.",
+        "value": "Si vous réservez un vol d’approche, une nuit d’hôtel et une cabine, vérifiez quelles prestations sont assurables et si elles entrent toutes dans la base de calcul de l’annulation ou de l’interruption."
+      },
+      {
+        "expected": "En cas de retard de vol entraînant une correspondance manquée, vérifiez que votre contrat prend en charge les nuits d'hôtel perdues et le remboursement des frais non récupérables liés à votre croisière.",
+        "value": "Un retard de vol qui vous fait manquer l’embarquement ne déclenche pas automatiquement un remboursement des nuits perdues ou de la croisière. Lisez les motifs garantis, les seuils et les justificatifs et vérifiez aussi les obligations de l’organisateur."
+      },
+      {
+        "expected": "Le comparateur HelloSafe vous présente les solutions disponibles en fonction des informations que vous avez saisies.",
+        "value": "Le comparateur Voyelis présente des offres distribuées par HelloSafe selon le profil saisi. Une offre affichée ne confirme pas à elle seule l'acceptation d'un état de santé ou d'un sinistre."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-apres-80-ans",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage après 80 ans : comparer à 85 et 90 ans",
+        "expected": "Assurance voyage après 80 ans : les solutions disponibles"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage Après 80 Ans : Offres à 85 et 90 Ans",
+        "expected": "Assurance voyage après 80, 85 et 90 ans : guide pratique"
+      },
+      {
+        "field": "description",
+        "value": "Exemples de devis à 85 et 90 ans pour un voyage en Espagne : âge limite, franchises, rapatriement et exclusions liées aux maladies préexistantes.",
+        "expected": "Voyager après 80 ans est possible. Découvrez les contrats qui acceptent les seniors, comment gérer les maladies préexistantes et comparer les offres selon votre âge exact."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En tant que comparateur, Voyelis vous accompagne pour identifier les offres distribuées par HelloSafe adaptées à votre profil.",
+        "value": "Voyelis est un outil de comparaison ; les offres sont distribuées par HelloSafe. La disponibilité dépend de la résidence, de l’âge et du séjour."
+      },
+      {
+        "expected": "Il est impératif de retenir que l'âge pris en compte par les assureurs est celui que vous aurez le jour de votre départ, et non celui au moment de la réservation.",
+        "value": "Vérifiez la date à laquelle le contrat apprécie votre âge, notamment pour le renouvellement des assurances annuelles."
+      },
+      {
+        "expected": "Les offres ci-dessous sont accessibles via notre comparateur pour les résidents de l'UE, de l'EEE et de Suisse. Les limites d'âge et les garanties peuvent évoluer ; veuillez consulter l'IPID de chaque contrat pour plus de précisions.",
+        "value": "Le 19 décembre 2026, deux devis hypothétiques pour un résident français, âgé de 85 puis de 90 ans, en Espagne du 1er au 14 avril 2027, sans option annulation, ont affiché les mêmes deux offres : Go Protect à 48,93 € et SafeTrip Tourism à 90,40 €. Les limites du catalogue ne sont pas une promesse d’acceptation pour chaque pays ou état de santé. Consultez les conditions du contrat."
+      },
+      {
+        "expected": "| Go Protect | Mutuaide | Jusqu’à 99 ans | Maladies préexistantes couvertes (sous conditions), annulation jusqu’à 12 000 €, frais médicaux jusqu’à 300 000 € |",
+        "value": "| Go Protect | Mutuaide | Catalogue : 99 ans | Frais médicaux en Europe jusqu’à 300 000 €, franchise 30 €. Certaines affections préexistantes sont exclues, notamment non stabilisées ou récemment hospitalisées. Annulation selon option et conditions. |"
+      },
+      {
+        "expected": "| SafeTrip Tourism | AIG | Jusqu’à 98 ans | Maladies préexistantes couvertes (sous conditions), frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels |",
+        "value": "| SafeTrip Tourism | AIG | Catalogue : 98 ans | Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels selon conditions. Les affections préexistantes non consolidées sont exclues ; la prise en charge d’une pathologie précise n’est pas confirmée. |"
+      },
+      {
+        "expected": "Pour les résidents hors UE/EEE et Suisse, le contrat World Travel (Mutuaide) accepte les voyageurs jusqu’à 84 ans. Actuellement, notre comparateur ne propose pas d'offres pour les résidents de ces zones âgés de 85 ans ou plus.",
+        "value": "Pour les résidents d’autres pays, vérifiez la disponibilité selon votre pays. La limite d’âge de World Travel est indiquée à 84 ans dans le catalogue. L’absence d’une offre dans un devis ne signifie pas qu’aucun assureur du marché ne peut couvrir votre voyage."
+      },
+      {
+        "expected": "Questionnaire médical : Il devient souvent plus détaillé. Soyez parfaitement sincère lors de vos déclarations, car une pathologie non déclarée peut entraîner un refus de prise en charge.",
+        "value": "Questionnaire et exclusions médicales : répondez exactement aux questions éventuelles et vérifiez les exclusions, même lorsqu’aucun questionnaire n’est demandé."
+      },
+      {
+        "expected": "Les hospitalisations peuvent être plus longues pour les seniors. Visez un plafond élevé pour éviter tout reste à charge important.",
+        "value": "Comparez les frais de soins dans le pays visité, les plafonds, les franchises et les exclusions ; un plafond élevé n’écarte pas tout reste à charge."
+      },
+      {
+        "expected": "Les offres affichées seront celles réellement disponibles pour votre âge et votre pays de résidence.",
+        "value": "Les offres affichées correspondent à la simulation ; les conditions d’éligibilité et la couverture de chaque pathologie restent à vérifier."
+      },
+      {
+        "expected": "*Note : Voyelis ne vend pas d'assurance ; les contrats sont vendus par HelloSafe. Synthèse établie à partir des données du comparateur en décembre 2026.*",
+        "value": "*Voyelis ne distribue pas d’assurance ; HelloSafe intervient comme intermédiaire et les assureurs fournissent la couverture. Exemples datés du 19 décembre 2026, tarifs variables et non contractuels.*"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Oui, si vous résidez dans l’UE, l’EEE ou en Suisse : dans notre comparateur, Go Protect (Mutuaide) accepte les voyageurs jusqu’à 99 ans et SafeTrip Tourism (AIG) jusqu’à 98 ans.\"",
+        "value": "    a: \"Certaines offres restent accessibles. Nos simulations du 19 décembre 2026 pour un résident français à 85 et 90 ans, allant en Espagne, ont affiché Go Protect et SafeTrip Tourism. Vérifiez votre propre profil et les exclusions.\""
+      },
+      {
+        "expected": "    a: \"En général oui : le prix augmente avec l’âge. Comparez avec l’âge exact de chaque voyageur, car les prix et le nombre d’offres changent à certains âges.\"",
+        "value": "    a: \"Le prix et le nombre d’offres peuvent évoluer avec l’âge, mais pas systématiquement à chaque anniversaire. Comparez le profil exact de chaque voyageur.\""
+      },
+      {
+        "expected": "    a: \"En général non, mais il faut répondre sincèrement au questionnaire médical. Une maladie non déclarée peut entraîner un refus de prise en charge.\"",
+        "value": "    a: \"Les formalités varient. Répondez sincèrement aux questions éventuelles et vérifiez les exclusions même sans examen ni questionnaire.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "          badge: \"Jusqu’à 99 ans\"",
+        "value": "          badge: \"Limite catalogue : 99 ans\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 99 ans\"",
+        "value": "            - \"Limite catalogue : 99 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Annulation pour tout motif justifié, jusqu’à 12 000 €\"",
+        "value": "            - \"Affections non stabilisées ou récemment hospitalisées exclues ; vérifier ses antécédents\"\n            - \"Annulation sur motif garanti, selon option et conditions\""
+      },
+      {
+        "expected": "            - \"Frais médicaux jusqu’à 300 000 €, rapatriement aux frais réels\"",
+        "value": "            - \"Dans le devis Espagne : 300 000 € de frais médicaux, franchise 30 €, rapatriement aux frais réels selon conditions\""
+      },
+      {
+        "expected": "          badge: \"Jusqu’à 98 ans\"",
+        "value": "          badge: \"Limite catalogue : 98 ans\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 98 ans\"",
+        "value": "            - \"Limite catalogue : 98 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels\"",
+        "value": "            - \"Affections préexistantes non consolidées exclues ; couverture précise à confirmer\"\n            - \"Dans le devis Espagne : frais médicaux jusqu’à 500 000 €, rapatriement aux frais réels selon conditions\""
+      },
+      {
+        "expected": "            - \"Annulation jusqu’à 12 000 € et interruption de séjour\"",
+        "value": "            - \"Annulation et interruption selon garanties souscrites et conditions\""
+      },
+      {
+        "expected": "          badge: \"Jusqu’à 84 ans\"",
+        "value": "          badge: \"Limite catalogue : 84 ans\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 84 ans\"",
+        "value": "            - \"Limite catalogue : 84 ans, selon profil\""
+      },
+      {
+        "expected": "            - \"Garantie annulation incluse\"",
+        "value": "            - \"Vérifier la garantie annulation et ses motifs\""
+      },
+      {
+        "expected": "      note: \"Résidents hors UE/EEE et Suisse âgés de 85 ans ou plus : le comparateur n’affiche actuellement aucun contrat.\"",
+        "value": "      note: \"Si aucun résultat ne s’affiche pour votre résidence et votre âge, cherchez une solution spécialisée ; ce n’est pas une preuve d’absence d’assurance sur le marché.\""
+      }
+    ]
+  },
+  {
+    "from": "/travel-insurance/seniors",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance for seniors: compare cover over 65, 70 and 80",
+        "expected": "Travel Insurance for Seniors: A Guide to Over 65s and 70s"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Senior Travel Insurance Over 65, 70 and 80",
+        "expected": "Travel Insurance for Over 65s & 70s: Costs & Age Limits"
+      },
+      {
+        "field": "description",
+        "value": "Compare real example quotes for older travellers and check eligibility, medical exclusions, repatriation, cancellation and annual trip limits.",
+        "expected": "Compare senior travel insurance options. See real quotes for travellers aged 65 to 99, including guidance on pre-existing conditions, repatriation, and age-related policy limits."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Medical limit | Prefer high limits; hospital stays tend to last longer with age |",
+        "value": "| Medical limit | Check the cost of medical care at the destination, limits, exclusions and excess |"
+      },
+      {
+        "expected": "| Repatriation | At actual cost, including a medical escort if needed |",
+        "value": "| Repatriation | Check limits, prior approval and the conditions for any medical escort |"
+      },
+      {
+        "expected": "| Cancellation | Illness of a spouse, child or grandchild among the covered reasons |",
+        "value": "| Cancellation | Check whether illness of a spouse, child or grandchild qualifies and any exclusions |"
+      },
+      {
+        "expected": "Premiums do rise with age, but the most significant change is often the narrowing of available policy choices as age limits are reached.",
+        "value": "Premiums and available policies can change with age. The same price can apply at different ages, while the choice of plans narrows."
+      },
+      {
+        "expected": "| --- | --- | --- | --- | --- |\n| 35 (for reference) | 6 | £28.92 | 6 | £41.17 |\n| 65 | 5 | £39.22 | 5 | £84.32 |",
+        "value": "| --- | --- | --- | --- | --- |\n| 65 | 5 | £39.22 | 5 | £84.32 |"
+      },
+      {
+        "expected": "At 65, the cheapest basic policy available to a 35-year-old is no longer offered. The Mutuaide Safe Start policy becomes the entry-level option at £39.22 for Spain, which lists pre-existing conditions as covered. This price point remained consistent for ages 66, 67, 68 and 69.",
+        "value": "In the recorded age-65 Spain quote, Mutuaide Safe Start was the lowest-priced offer at £39.22. The catalogue indicated pre-existing condition cover, but individual conditions and exclusions must be checked. The cited file does not establish prices for each age between 65 and 70."
+      },
+      {
+        "expected": "From 70 onwards, the Safe Start policy is no longer available. For Spain, travellers can choose between",
+        "value": "At the quoted ages 70, 75 and 80, Safe Start was not returned. The Spain quotes listed"
+      },
+      {
+        "expected": "For the USA, the choice is limited to Mutuaide World Travel at £105.89.",
+        "value": "For the USA, these same age profiles returned one offer, Mutuaide World Travel at £105.89."
+      },
+      {
+        "expected": "This demonstrates that once you pass the 70-year threshold, you are not necessarily paying more than a 70-year-old.",
+        "value": "These examples show that the premium does not necessarily rise at each birthday; other trips and profiles may differ."
+      },
+      {
+        "expected": "The table below summarises the availability observed in our comparison as of December 2026, segmented by your country of residence:",
+        "value": "The historical product limits below are indications from the catalogue, not promises of eligibility across every country. For reference, our additional hypothetical France-to-Spain quotes on 19 December 2026 for 1–14 April 2027, with no cancellation option selected, returned six offers at age 75 and two at ages 85 and 90. The two higher-age offers were Mutuaide Go Protect (€48.93) and AIG SafeTrip Tourism (€90.40)."
+      },
+      {
+        "expected": "| 70–74 | Most policies, including IMA Secure Gold (to 74) | World Travel, Go Explore, Go Explore + |",
+        "value": "| 70–74 | Check residence and product age limits | UK example: World Travel, Go Explore, Go Explore + |"
+      },
+      {
+        "expected": "| 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (to 79); Safe World annual for UK residents (to 79) |",
+        "value": "| 75–79 | French age-75 example included Go Protect, SafeTrip Tourism, World Travel and Go Explore + | UK age-75 example: World Travel, Go Explore and Go Explore +; check annual eligibility separately |"
+      },
+      {
+        "expected": "| 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (to 84) |",
+        "value": "| 80–84 | Go Protect and SafeTrip Tourism list higher catalogue age limits; availability depends on residence | UK age-80 Spain example: World Travel, Go Explore and Go Explore + |"
+      },
+      {
+        "expected": "| 85 and over | Go Protect (to 99), AIG SafeTrip Tourism (to 98) | No policy currently shown |",
+        "value": "| 85 and over | French examples at 85 and 90: Go Protect (catalogue 99), SafeTrip Tourism (catalogue 98) | Check exact residence and age; seek a specialist if no offer is returned |"
+      },
+      {
+        "expected": "Failing to declare a pre-existing medical condition is the most frequent cause of rejected claims.",
+        "value": "Missing or incorrect medical information can affect cover or a claim. Even without a medical questionnaire, exclusions may apply."
+      },
+      {
+        "expected": "In our current comparison, the Mutuaide Go Protect and AIG SafeTrip Tourism policies offer pre-existing condition coverage for residents of the EU, EEA and Switzerland. UK residents up to age 69 can access the Mutuaide Safe Start single-trip policy, while those up to 79 may consider the annual Safe World policy, both of which list pre-existing condition cover. For residents of the US and Australia, none of the policies currently listed in our comparison includes this coverage.",
+        "value": "In the French quote, Go Protect listed pre-existing conditions as included subject to exclusions, including unstable or recently hospitalised conditions. SafeTrip Tourism excluded non-consolidated pre-existing conditions; its catalogue did not confirm an individual condition as covered. The UK age-65 Safe Start and Safe World examples listed pre-existing cover under conditions. Do not assume the same eligibility for another age, residence or medical history; seek written confirmation if necessary."
+      },
+      {
+        "expected": "always carry your prescriptions in their original packaging and obtain a doctor's letter if you are travelling with injectables or controlled medications.",
+        "value": "check the destination’s rules for medicines and whether the prescription, packaging or a doctor’s letter is required."
+      },
+      {
+        "expected": "the annual policy becomes more cost-effective if you take approximately nine European trips a year, or fewer if your travels include long-haul destinations. Safe World is available to travellers up to age 79.",
+        "value": "nine identical single-trip premiums would exceed the annual premium. Compare equivalent benefits, duration and exclusions before drawing a conclusion. Safe World's catalogue age limit is 79; confirm current eligibility and renewal terms."
+      },
+      {
+        "expected": "which should include provisions for a medical escort or specialised transport if required.",
+        "value": "and ask how the insurer authorises a medical escort or specialised transport when necessary."
+      },
+      {
+        "expected": "Cruises present unique risks, as onboard medical centres are private facilities and emergency evacuations at sea are exceptionally expensive.",
+        "value": "Cruises can involve separate onboard medical charges and costly evacuation at sea. Check that the contract covers the cruise itinerary and relevant assistance."
+      },
+      {
+        "expected": "If you select cancellation cover and no results appear, try searching without it; some policies, such as Mutuaide World Travel, include cancellation as a standard feature.",
+        "value": "If a search with cancellation selected returns no results, check the selection and available alternatives. Do not buy an offer without confirming whether it includes the cancellation protection you require."
+      },
+      {
+        "expected": "Please note that Voyelis does not sell insurance; all policies are provided by HelloSafe.",
+        "value": "Voyelis is a comparison and marketing tool, not an insurance intermediary. Insurance is distributed by HelloSafe or authorised partners where required and issued by the insurer."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Not necessarily. Many standard policies still accept you, but the price rises with age and some limit the trip length or ask more medical questions. We cover over-65 and over-70 travellers on this single page because the checks are the same.\"",
+        "value": "    a: \"Not necessarily. Some standard policies remain available, but eligibility, price, medical exclusions and trip duration vary. Compare your exact profile.\""
+      },
+      {
+        "expected": "    a: \"Yes, when the insurer asks. An undeclared condition can lead to a refused claim, even for an unrelated emergency. Answer the medical questions honestly and keep a copy.\"",
+        "value": "    a: \"Answer every medical question accurately and retain a copy. A condition may be excluded even without a questionnaire; the effect of inaccurate information depends on the contract and applicable law.\""
+      },
+      {
+        "expected": "    a: \"Yes, but fewer policies accept you. In our comparison, residents of the EU, EEA or Switzerland can still choose Go Protect (to 99) or AIG SafeTrip Tourism (to 98); UK residents can choose World Travel up to 84. Enter each traveller's exact age to see what is available.\"",
+        "value": "    a: \"Some policies remain available. French examples at ages 85 and 90 returned Go Protect and SafeTrip Tourism. A UK age-80 quote returned World Travel. Check your actual residence, age, duration and contract exclusions.\""
+      },
+      {
+        "expected": "    a: \"In our live quotes of 10 December 2026 for a UK resident (14 days, 1–14 March 2027, no cancellation cover), the cheapest policy cost £39.22 for Spain and £84.32 for the USA at age 65, against £28.92 and £41.17 at age 35. Prices depend on destination, length, cover and your medical answers.\"",
+        "value": "    a: \"In the recorded quotes of 10 December 2026 for a UK resident (1–14 March 2027, no cancellation option), the cheapest age-65 offer cost £39.22 for Spain and £84.32 for the USA. These are historical examples; actual prices and benefits vary.\""
+      },
+      {
+        "expected": "    a: \"Yes. In our comparison, UK residents up to 69 can choose Mutuaide Safe Start (single trip) and up to 79 the annual Safe World policy, both listing pre-existing conditions as covered under conditions. EU, EEA and Swiss residents have Go Protect (to 99) and AIG SafeTrip Tourism (to 98).\"",
+        "value": "    a: \"Some products list limited cover for pre-existing conditions. For example, Go Protect excludes unstable and recently hospitalised conditions, and SafeTrip Tourism excludes non-consolidated conditions. UK age-65 quotes listed Safe Start and Safe World under conditions. Confirm your condition with the insurer.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Availability depends on your country of residence and on each traveller's age. These are the policies the comparison currently lists for senior travellers.\"",
+        "value": "  intro: \"Examples from December 2026 quotes and catalogue data; availability, medical cover and options depend on the exact traveller and trip.\""
+      },
+      {
+        "expected": "            - Single-trip policy shown to UK residents up to age 69",
+        "value": "            - \"Single-trip policy in the UK age-65 example; catalogue limit 69, eligibility varies\""
+      },
+      {
+        "expected": "            - Pre-existing conditions listed as covered (conditions apply)\n            - Medical expenses up to €500,000, €30 excess",
+        "value": "            - \"Pre-existing conditions listed under conditions; verify individual exclusions\"\n            - \"In the UK age-65 example, €500,000 medical limit, €30 excess\""
+      },
+      {
+        "expected": "            - Accepts travellers up to age 84",
+        "value": "            - \"Catalogue age limit 84, subject to eligibility\""
+      },
+      {
+        "expected": "            - Trip cancellation cover included",
+        "value": "            - \"Check cancellation cover, covered reasons and exclusions\""
+      },
+      {
+        "expected": "            - Repatriation at actual cost and 24/7 assistance",
+        "value": "            - \"Repatriation at actual cost and 24/7 assistance, according to the policy\""
+      },
+      {
+        "expected": "            - Annual multi-trip policy, trips up to 90 days each",
+        "value": "            - \"Annual multi-trip example; verify the maximum trip duration and eligibility\""
+      },
+      {
+        "expected": "            - Pre-existing conditions listed as covered (conditions apply)\n            - Accepts travellers up to age 79\n            - Cancellation for any justified reason",
+        "value": "            - \"Pre-existing conditions listed under conditions; verify individual exclusions\"\n            - \"Catalogue age limit 79; confirm renewal rules\"\n            - \"Check whether cancellation and your reasons are covered\""
+      },
+      {
+        "expected": "      note: \"Tip: if no offer appears when you add cancellation cover, try without it, because World Travel already includes cancellation. For single trips, UK residents up to 69 can choose Safe Start, which lists pre-existing conditions as covered; from 70, the annual Safe World policy (to 79) is the UK option that lists it. None of the policies shown to residents of the US and Australia lists that cover. Declare your conditions when asked and check the exclusions in the IPID before buying.\"",
+        "value": "      note: \"If no offer matches your profile, consider specialist options. Do not remove cancellation from the search and assume it is included. Check the insurer’s medical and cancellation conditions before purchase.\""
+      },
+      {
+        "expected": "            - Accepts travellers up to age 99\n            - Pre-existing conditions listed as covered (conditions apply)\n            - Cancellation for any justified reason, up to €12,000\n            - Medical expenses up to €300,000, repatriation at actual cost",
+        "value": "            - \"Catalogue age limit 99, subject to eligibility\"\n            - \"Unstable and recently hospitalised pre-existing conditions excluded\"\n            - \"Cancellation subject to purchased option and covered reasons\"\n            - \"Spain example: €300,000 medical cover, €30 excess; repatriation according to policy\""
+      },
+      {
+        "expected": "            - Accepts travellers up to age 98\n            - Pre-existing conditions listed as covered (conditions apply)\n            - Medical expenses up to €500,000, repatriation at actual cost\n            - Cancellation up to €12,000 and trip interruption cover",
+        "value": "            - \"Catalogue age limit 98, subject to eligibility\"\n            - \"Non-consolidated pre-existing conditions excluded; individual cover not confirmed\"\n            - \"Spain example: €500,000 medical cover; repatriation according to policy\"\n            - \"Cancellation and trip interruption subject to selected cover and terms\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Yes, you can get travel insurance over 65 and over 70, and it need not cost much: on 10 Dec 2026, 14 days in Spain for a UK resident started at £39.22 at 65 and £52.94 at 70 to 80. But age limits, medical questions and prices vary by insurer and by product; annual and long-stay policies often have stricter age limits than single-trip cover. Choose high medical limits and repatriation at actual cost, declare your conditions exactly as asked, and compare only the offers available for each traveller’s exact age, as the comparison below does.",
+      "value": "Some policies accommodate older travellers. In historical UK-to-Spain quotes of 10 December 2026 (1–14 March 2027, no cancellation option), prices started at £39.22 at 65 and £52.94 at 70, 75 and 80. Check current eligibility, medical exclusions, maximum trip length, repatriation and cancellation terms. The comparison is not confirmation that a specific condition is insured."
+    }
+  },
+  {
+    "from": "/guides/buy-travel-insurance-after-leaving-home",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Buying travel insurance after departure: eligibility and waiting periods",
+        "expected": "Can you buy travel insurance after you have already left home?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Travel Insurance After Departure: What Is Covered?",
+        "expected": "Buying Travel Insurance After Departure: Is It Possible?"
+      },
+      {
+        "field": "description",
+        "value": "Already abroad? Check which policies allow late purchase, when benefits start, how waiting periods work and what happens to events before purchase.",
+        "expected": "Discover if you can purchase travel insurance while already abroad. Learn about waiting periods, coverage limitations, and how to find policies for your current trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Most insurers impose a waiting period—typically between 1 and 7 days—before your cover becomes active.",
+        "value": "Policies sold after departure may impose a waiting period. The original 1–7 day range is illustrative, not a market-wide rule. For example, [World Nomads' EU guidance](https://www.worldnomads.com/eu/travel-insurance/whats-covered/buy-away-from-home) describes a possible 72-hour wait; that is an external example, not a guarantee of availability through Voyelis."
+      },
+      {
+        "expected": "| Start of cover | After a waiting period (often 1–7 days; accidents sometimes sooner) |",
+        "value": "| Start of cover | Check the specific waiting period and any limited accident exception |"
+      },
+      {
+        "expected": "| Day 14 (after the waiting period) | Covered | Covered, if it did not start before |",
+        "value": "| Day 14 (after the waiting period) | Potentially covered, subject to the terms | Potentially covered if new and otherwise eligible |"
+      },
+      {
+        "expected": "| Day 11 (within the waiting period) | Covered if the policy covers accidents from the start | Not covered |",
+        "value": "| Day 11 (within the waiting period) | Only if the policy's accident exception applies | Not covered in this hypothetical example |"
+      },
+      {
+        "expected": "When buying insurance mid-trip, your coverage is limited to new, unforeseen events that occur after the waiting period has elapsed.",
+        "value": "When buying mid-trip, benefits usually apply only to eligible new events after their respective start times. Some policies have limited accident exceptions or separate exclusions."
+      },
+      {
+        "expected": "* **Usually not covered:** Pre-existing conditions or any event that started before purchase, cancellation of the trip you are already on, events already announced (such as strikes or storms), and any medical treatment you travelled specifically to obtain.",
+        "value": "* **Check exclusions:** A new policy is not retroactive. Pre-existing conditions, announced events and travel for planned treatment may be excluded; cancellation of a trip already underway is generally unavailable."
+      },
+      {
+        "expected": "If your departure date is in the past, the system will filter for insurers that accept travellers already abroad.",
+        "value": "Do not change your departure date to obtain a quote. If a result appears, confirm explicitly with HelloSafe or the insurer that it permits purchase after departure for your profile. If none fits, look for a specialist policy."
+      },
+      {
+        "expected": "This ensures you have cancellation cover from day one and avoids the inconvenience of waiting periods.",
+        "value": "If you choose cancellation cover, an early purchase may protect eligible future events once that benefit takes effect. Check its own purchase deadline, waiting period and exclusions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, with some insurers. Most apply a waiting period (often a few days) before cover starts, and none cover illnesses, injuries or events that began before you bought the policy.",
+        "value": "    a: Some policies allow purchase after departure, sometimes with a waiting period. Verify the start time, eligibility and pre-existing-event exclusions."
+      },
+      {
+        "expected": "    a: Enter your real dates. If your departure date is today or in the past, only offers that accept travellers already abroad can be shown, if any are available for your residence and destination.",
+        "value": "    a: Enter your actual departure and return dates. Ask HelloSafe or the insurer to confirm that any displayed policy allows a trip already in progress."
+      },
+      {
+        "expected": "    a: \"You can buy it, but the illness or injury will not be covered, because it started before the policy. Only new, unrelated events after the waiting period are covered.\"",
+        "value": "    a: \"Seek medical help if needed; a new insurance policy is not a way to fund an event already underway. Eligibility and subsequent cover depend on the terms.\""
+      },
+      {
+        "expected": "    a: \"The price depends mainly on destination, trip length, age and cover. In our 10 December 2026 quotes for a UK resident booked in advance, 14 days started at £28.92 for Spain or Thailand and £41.17 for the USA. Policies that accept travellers already abroad are fewer, so the cheapest one may not be available.\"",
+        "value": "    a: \"Premiums depend on the profile and policy. A price for a future trip cannot be used as evidence of the rate or eligibility for a trip already underway.\""
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "yes, sometimes. You can buy travel insurance after departure or while already abroad with a number of insurers, but expect a **waiting period** before cover starts and **no cover** for anything that had already happened or started. Cancellation of the trip you are on is not available.",
+      "value": "Sometimes, if the policy explicitly allows purchase after departure. Waiting periods and accident exceptions vary; insurance is not retroactive. Cancellation of an already-started trip is generally unavailable. Use real dates and confirm eligibility and benefit start times before paying."
+    }
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-deja-parti",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Souscrire une assurance voyage après le départ : conditions et carence",
+        "expected": "Souscrire une assurance voyage après son départ : est-ce possible ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage Après le Départ : Conditions et Carence",
+        "expected": "Assurance voyage : souscrire une fois déjà à l'étranger"
+      },
+      {
+        "field": "description",
+        "value": "Déjà à l’étranger ? Vérifiez l’éligibilité, le délai de carence, les événements antérieurs et la date d’effet avant de souscrire une assurance.",
+        "expected": "Est-il possible de s'assurer après son départ ? Découvrez les conditions, les délais de carence et les limites de couverture pour les voyageurs déjà en séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Prise d’effet | Après un délai de carence (souvent 1 à 7 jours ; parfois plus tôt pour les accidents) |",
+        "value": "| Prise d’effet | Selon le contrat : délai de carence et éventuelle exception accident |"
+      },
+      {
+        "expected": "Un contrat souscrit tardivement ne prend pas en charge les événements déjà survenus. Vérifiez la date exacte de prise d’effet et les éventuelles exceptions pour les accidents.",
+        "value": "Une nouvelle assurance ne permet pas de financer rétroactivement un événement déjà survenu. Certains contrats prévoient une carence de quelques jours ; à titre d’exemple externe, [World Nomads](https://www.worldnomads.com/eu/travel-insurance/whats-covered/buy-away-from-home) mentionne un délai possible de 72 heures en Europe. Ce n’est ni une règle générale ni une offre garantie sur Voyelis. Vérifiez la date exacte d’effet et les éventuelles exceptions pour les accidents."
+      },
+      {
+        "expected": "saisissez vos dates réelles, vérifiez que le contrat accepte les départs antérieurs et lisez la carence avant de payer.",
+        "value": "saisissez vos dates réelles, sans les décaler pour obtenir un devis. Demandez à HelloSafe ou à l’assureur de confirmer que le contrat accepte un séjour déjà commencé, puis vérifiez la carence avant de payer."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, chez certains assureurs. Un délai de carence (souvent quelques jours) s’applique en général avant le début de la couverture, et rien de ce qui a commencé avant la souscription n’est couvert.",
+        "value": "    a: Certains contrats l’autorisent, avec une éventuelle carence. Vérifiez les conditions d’éligibilité, la date d’effet et les exclusions des événements antérieurs."
+      },
+      {
+        "expected": "    a: Indiquez vos vraies dates. Si le départ est aujourd’hui ou passé, seules les offres acceptant les voyageurs déjà à l’étranger peuvent s’afficher, s’il en existe pour votre pays de résidence et votre destination.",
+        "value": "    a: Indiquez les dates réelles et faites confirmer l’éligibilité au séjour déjà commencé par HelloSafe ou l’assureur avant de souscrire."
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "oui, parfois. Certains assureurs acceptent les voyageurs déjà à l’étranger, avec un **délai de carence** avant la prise d’effet et **aucune couverture** pour ce qui a déjà commencé. L’annulation du voyage en cours n’est pas possible.",
+      "value": "Certains contrats acceptent une souscription après le départ, parfois avec carence. Aucun nouveau contrat ne couvre rétroactivement un événement déjà survenu. L’annulation d’un voyage commencé est généralement indisponible. Vérifiez l’éligibilité et la date d’effet auprès du distributeur ou de l’assureur."
+    }
+  },
+  {
+    "from": "/fr/guides/prolonger-assurance-voyage-etranger",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Prolonger une assurance voyage à l’étranger avant son échéance",
+        "expected": "Assurance voyage expirant à l'étranger : que faire ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage Expirant à l’Étranger : Que Faire ?",
+        "expected": "Assurance voyage expirée à l'étranger : solutions pratiques"
+      },
+      {
+        "field": "description",
+        "value": "Votre assurance arrive à échéance pendant le séjour ? Demandez une extension, vérifiez les soins en cours, les retards de retour et les conditions du nouveau contrat.",
+        "expected": "Votre assurance voyage arrive à échéance alors que vous êtes encore à l'étranger ? Découvrez comment gérer la prolongation et éviter les risques d'un trou de couverture."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Une fois la date d'échéance passée, aucun nouvel événement n'est pris en charge par votre assureur.",
+        "value": "Après l’échéance, ne supposez pas que les nouveaux événements restent couverts. Seule une extension valable ou une clause applicable peut prolonger les droits."
+      },
+      {
+        "expected": "Si votre assureur refuse la prolongation, vous devrez souscrire un nouveau contrat spécifique.",
+        "value": "Si la prolongation est refusée, recherchez un nouveau contrat acceptant une souscription après le départ ; il peut ne pas y avoir d’offre éligible."
+      },
+      {
+        "expected": "La plupart des contrats prévoient la prise en charge des soins en cours pour un accident ou une maladie survenu pendant la période de validité initiale. Cette couverture se poursuit généralement jusqu'à ce que votre état de santé permette votre rapatriement ou votre transport, conformément aux conditions générales de votre police.",
+        "value": "Certains contrats prolongent une prise en charge déjà autorisée, parfois jusqu’au transport médicalement possible. Ce droit dépend des plafonds, délais et clauses : contactez immédiatement l’assistance et demandez une confirmation écrite avant l’échéance."
+      },
+      {
+        "expected": "| Hospitalisation à l'échéance | Les soins en cours sont généralement couverts jusqu'au retour possible |",
+        "value": "| Hospitalisation à l'échéance | Faire confirmer par l’assistance la durée, la limite et la prise en charge des soins en cours |"
+      },
+      {
+        "expected": "| Prolongation refusée | Souscrire un nouveau contrat adapté aux voyageurs déjà partis |",
+        "value": "| Prolongation refusée | Chercher un contrat acceptant le séjour commencé et vérifier sa date d’effet |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Beaucoup de contrats continuent de payer les soins en cours jusqu’à ce que vous soyez transportable, même après l’échéance, si la maladie ou l’accident a commencé pendant la couverture. Vérifiez la rédaction.",
+        "value": "    a: Certains contrats prévoient une prolongation des soins déjà autorisés, sous conditions. Contactez l’assistance pour confirmer la durée, les plafonds et le rapatriement."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-expires-abroad",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Travel insurance expiring abroad: extensions, delays and ongoing treatment",
+        "expected": "What to do if your travel insurance expires while you are abroad"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Travel Insurance Expiring Abroad: What to Check",
+        "expected": "Extending Travel Insurance While Abroad: A Guide"
+      },
+      {
+        "field": "description",
+        "value": "Extend your policy before it ends if eligible. Check how a delayed return, ongoing hospital treatment or a new policy affects your cover while abroad.",
+        "expected": "Discover how to manage travel insurance expiration while abroad, including extension options, handling hospital stays, and avoiding coverage gaps on extended trips."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "any new incidents, medical issues, or travel disruptions occurring after the expiry date will not be covered.",
+        "value": "do not assume new events after expiry are insured unless an applicable extension is confirmed."
+      },
+      {
+        "expected": "If your current provider does not allow extensions, you will need to purchase a new policy.",
+        "value": "If your provider cannot extend the contract, look for a new policy that permits purchase after departure; availability is not guaranteed."
+      },
+      {
+        "expected": "Many insurers will extend cover for a limited period in these specific circumstances. If you are currently hospitalised when your policy reaches its end date, rest assured that many policies will continue to cover ongoing treatment until you are medically fit to travel home, provided the illness or injury began during the active cover period. Always verify this specific condition in your policy document.",
+        "value": "Some policies provide a limited extension for a qualifying delay. If you are hospitalised at expiry, continued payment for authorised treatment depends on the contract, limits and insurer approval. Contact the assistance service immediately and obtain written confirmation before the end date."
+      },
+      {
+        "expected": "| Extension is not possible | Purchase a new policy specifically for travellers already abroad |",
+        "value": "| Extension is not possible | Look for a new policy that accepts your actual departure date and confirm when it starts |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Many policies continue to pay for an ongoing treatment until you are fit to travel home, even after the end date, if the illness or accident started during the cover period. Check the wording.",
+        "value": "    a: Some policies extend authorised treatment subject to limits and medical transport rules. Ask the assistance provider to confirm the applicable clause and end date."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/quand-souscrire-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Quand souscrire une assurance voyage : réservation, annulation et départ",
+        "expected": "Quand souscrire une assurance voyage : le timing idéal"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Quand Souscrire son Assurance Voyage et Annulation ?",
+        "expected": "Quand souscrire une assurance voyage ? Guide pratique"
+      },
+      {
+        "field": "description",
+        "value": "Découvrez quand souscrire selon vos frais non remboursables, le délai d’achat, la date d’effet de l’annulation et les garanties médicales.",
+        "expected": "Pour bénéficier de la garantie annulation, souscrivez dès la réservation. Découvrez pourquoi anticiper est crucial pour votre protection."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "cette anticipation est la seule façon de garantir une protection efficace contre les imprévus qui pourraient survenir entre la réservation et le jour du départ.",
+        "value": "cette anticipation permet de vérifier rapidement les délais de souscription et de réduire la période sans garantie annulation, si vous choisissez cette option."
+      },
+      {
+        "expected": "Souscrire dès la réservation active immédiatement la garantie annulation. Si une maladie, un accident ou une urgence familiale survient dans les mois précédant votre voyage, vous êtes couvert.",
+        "value": "L’annulation peut prendre effet dès la souscription, mais certains contrats prévoient une carence ou des délais spécifiques. Une maladie, un accident ou une urgence familiale ne donne droit à remboursement que si le motif et les conditions de garantie sont remplis."
+      },
+      {
+        "expected": "En souscrivant tôt, vous vous protégez contre ces aléas avant qu'ils ne deviennent des faits avérés.",
+        "value": "Une souscription anticipée réduit ce risque sans supprimer les exclusions, franchises ou obligations de preuve."
+      },
+      {
+        "expected": "Si vous n'avez engagé aucun frais remboursable et que vous cherchez uniquement une couverture pour les frais médicaux, vous pouvez attendre. Si vous possédez déjà un [contrat annuel](key:annual), vous êtes généralement couvert pour vos déplacements tout au long de l'année sans avoir à souscrire à chaque fois.",
+        "value": "Si vous n’avez pas de frais non remboursables et cherchez seulement une garantie médicale, vérifiez la date limite de souscription et le début des garanties. Si vous possédez un [contrat annuel](key:annual), vérifiez chaque destination, la durée maximale par voyage, les exclusions et la validité."
+      },
+      {
+        "expected": "- **Dès la réservation :** Indispensable pour la garantie annulation.\n- **Avant le départ :** Suffisant pour la couverture médicale si rien n'est payé.",
+        "value": "- **Dès la réservation :** Comparez l’annulation, son délai de souscription et son point de départ.\n- **Avant le départ :** Vérifiez le délai d’achat et la date d’effet de la couverture médicale."
+      },
+      {
+        "expected": "Le meilleur jour pour souscrire reste invariablement le jour où vous validez votre réservation.",
+        "value": "La première réservation non remboursable est un bon moment pour examiner vos besoins et les conditions, sans présumer que toute annulation sera remboursée."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non pour les frais médicaux. Pour l’annulation, seuls les événements inconnus à la souscription sont couverts.",
+        "value": "    a: Cela dépend des délais de souscription du contrat et de sa date d’effet. Pour l’annulation, un événement nouveau doit aussi correspondre à un motif garanti."
+      },
+      {
+        "expected": "    a: La prime dépend surtout de la destination, de la durée, de l’âge et du prix du voyage, pas de la date de souscription. Souscrire tôt apporte en plus la protection annulation pendant les mois d’attente.",
+        "value": "    a: Le tarif dépend du profil, des dates, des garanties et de la tarification de l’assureur. Souscrire tôt peut offrir une période d’annulation plus longue si elle est incluse et a pris effet."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/when-to-buy-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "When to buy travel insurance: booking deadlines and when cover starts",
+        "expected": "When to Purchase Travel Insurance: Essential Timing Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "When to Buy Travel Insurance: Cancellation Deadlines",
+        "expected": "When to Buy Travel Insurance: Timing & Deadlines Guide"
+      },
+      {
+        "field": "description",
+        "value": "Check the best time to buy before departure, when cancellation cover takes effect, exclusions for known events and rules for late purchase.",
+        "expected": "Learn the optimal time to buy travel insurance to maximise cancellation protection. Discover why booking early matters and how it impacts your coverage."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "To ensure you are fully protected, the timing of your purchase is just as important as the policy you select.",
+        "value": "The timing matters as well as policy selection, because benefits can have different start dates, purchase deadlines and exclusions."
+      },
+      {
+        "expected": "**Immediate Cancellation Protection:** By purchasing your policy at the point of booking, you gain coverage for unforeseen events—such as sudden illness, injury, or family emergencies—that may occur in the months leading up to your departure.",
+        "value": "**Cancellation timing:** Buying at booking can protect eligible costs once cancellation cover takes effect, if you selected it. Illness, injury or family emergencies must meet the specified terms and exclusions."
+      },
+      {
+        "expected": "Buying early ensures you are protected before these events become 'known'.",
+        "value": "Buying before an event becomes known avoids some exclusions, but an event is only covered if it meets the policy terms."
+      },
+      {
+        "expected": "| The day you book | Covers events from that day until departure | Starts on departure |\n| Weeks or months later | Events between booking and purchase are not covered | Starts on departure |\n| After a strike, storm or illness is known | That event is excluded | Starts on departure |\n| The day before departure | Only new, unknown events | Starts on departure |",
+        "value": "| The day you book | From the specified cancellation start date if included | Check policy start date |\n| Weeks or months later | Earlier events excluded; check purchase deadlines | Check policy start date |\n| After a strike, storm or illness is known | Known-event exclusions may apply | Check policy start date and exclusions |\n| The day before departure | Only eligible events after cover starts; purchase deadline may have passed | Check eligibility and start date |"
+      },
+      {
+        "expected": "For medical coverage, it is rarely too late.",
+        "value": "For medical coverage, do not assume there will be an eligible late-purchase policy."
+      },
+      {
+        "expected": "though these often include a mandatory waiting period and will not cover pre-existing conditions.",
+        "value": "though waiting periods and exclusions for prior events or conditions vary."
+      },
+      {
+        "expected": "Contrary to popular belief, purchasing your policy well in advance does not typically increase the premium.",
+        "value": "Buying well in advance can affect the duration of cancellation protection; premiums and terms may change over time."
+      },
+      {
+        "expected": "For context, in our live quotes from 10 December 2026 for a trip occurring from 1 March 2027 to 14 March 2027, a UK resident aged 35 could secure medical-only cover starting from £28.92 for Spain and £41.17 for the USA.",
+        "value": "For context, a hypothetical live quote on 19 December 2026 for a UK resident aged 35 travelling to Spain from 1–14 April 2027, without the cancellation option selected, returned six offers from £28.96. This is a dated example, not proof that buying earlier or later changes the premium."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No for medical cover. For cancellation, cover only applies to events that were not known when you bought, so anything already happening is excluded.",
+        "value": "    a: Check the last permitted purchase date and the benefit start date. For cancellation, an event that is new must also meet a covered reason and the other conditions."
+      },
+      {
+        "expected": "    a: The premium for a single trip depends mainly on destination, duration, age and trip cost, not on how early you buy. Buying early adds cancellation protection for the waiting months.",
+        "value": "    a: Premiums depend on the profile, dates and terms offered. Early purchase may allow a longer period of cancellation protection if included and effective."
+      },
+      {
+        "expected": "    a: \"Yes. Medical cover, repatriation and baggage start on your departure date. Cancellation cover only applies to events that were not known when you bought it.\"",
+        "value": "    a: \"Some insurers allow it. Check the purchase deadline and actual start date of each benefit. Cancellation must meet the insured reasons, conditions and exclusions.\""
+      },
+      {
+        "expected": "    a: \"For cancellation cover, it is too late once the event that would make you cancel is known: a diagnosed illness, an announced strike or a named storm. For medical cover, it is never strictly too late, since some insurers sell policies to travellers already abroad, with a waiting period.\"",
+        "value": "    a: \"Cancellation cover is not retroactive; known-event exclusions and deadlines apply. Medical cover after departure may be available only under specific eligibility and waiting-period rules.\""
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "buy travel insurance as soon as you have booked anything non-refundable: cancellation cover then protects you from that day, before an illness, a strike or a storm becomes a known event. If you only need medical cover and nothing is prepaid, any time before departure works, and some insurers even sell cover after departure, with a waiting period.",
+      "value": "Compare travel insurance when you first commit to non-refundable costs. Cancellation protection requires that benefit to be included and effective, and the reason must be covered. Check insurer purchase deadlines, exclusions and medical benefit start dates; late purchase after departure is not guaranteed."
+    }
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-annuelle-senior",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage annuelle après 65 ans : limites d’âge et conditions",
+        "expected": "Assurance voyage annuelle pour seniors : guide des limites et garanties"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage Annuelle Senior : 65, 74 et 79 Ans",
+        "expected": "Assurance voyage annuelle senior : 65, 74 et 79 ans"
+      },
+      {
+        "field": "description",
+        "value": "Comparez des exemples de contrats annuels pour seniors : 74 ou 79 ans, 90 jours par voyage, exclusions médicales et plafonds d’annulation.",
+        "expected": "Assurance voyage annuelle après 65 ans : découvrez les limites d'âge, les durées de séjour, la couverture des maladies préexistantes et les options disponibles pour les voyageurs seniors."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Dans notre comparateur, les contrats annuels acceptent les voyageurs jusqu'à 74 ou 79 ans au moment de la souscription.",
+        "value": "Les exemples du catalogue indiquent des limites de 74 ou 79 ans ; vérifiez la date à laquelle l’âge est apprécié et l’éligibilité de votre profil."
+      },
+      {
+        "expected": "Le comparatif d’origine indique trois contrats pour les résidents de l’UE, de l’EEE et de Suisse, et aucune offre annuelle pour les résidents des États-Unis ou d’Australie. Il faut relancer une comparaison pour vérifier les offres disponibles.",
+        "value": "Les simulations du 19 décembre 2026 pour un résident français, destination Espagne, départ le 1er mars 2027, sans option annulation sélectionnée, ont retourné trois offres à 70 ans (Go Annual 318,66 €, Secure Annual 338,95 €, Safe World 389,85 €) et deux à 79 ans (Go Annual et Safe World, aux mêmes tarifs). Des simulations britanniques à 70 et 79 ans ont chacune retourné Safe World à 338,67 £. Ce ne sont pas des garanties d’acceptation pour d’autres résidences ou dates."
+      },
+      {
+        "expected": "| Safe World (Mutuaide) | Royaume-Uni, UE/EEE, Suisse | 79 ans | 90 | Indiquées comme couvertes |\n| Go Annual (Mutuaide) | UE/EEE, Suisse | 79 ans | 90 | Indiquées comme couvertes |\n| Secure Annual (IMA Assurances) | UE/EEE, Suisse | 74 ans | 90 | Indiquées comme couvertes |",
+        "value": "| Safe World (Mutuaide) | Exemples FR et UK | 79 ans | 90 | Catalogue FR : exclusion après hospitalisation dans les six mois avant départ |\n| Go Annual (Mutuaide) | Exemple FR | 79 ans | 90 | Affections non stabilisées exclues |\n| Secure Annual (IMA Assurances) | Exemple FR | 74 ans | 90 | Affections préexistantes exclues en cas de rechute dans les six mois avant achat |"
+      },
+      {
+        "expected": "L'assurance annuelle devient souvent plus rentable si vous effectuez au moins deux ou trois voyages par an, même s'il s'agit de courts séjours.",
+        "value": "Comparez la prime annuelle avec la somme de vos contrats ponctuels à garanties équivalentes. Deux ou trois voyages ne suffisent pas systématiquement à amortir le coût."
+      },
+      {
+        "expected": "Les contrats indiquent souvent une couverture sous conditions. Il est impératif de répondre honnêtement au questionnaire médical pour éviter tout refus de prise en charge.",
+        "value": "Répondez exactement aux questions éventuelles et vérifiez les exclusions, même en l’absence de questionnaire. Une indication de couverture au catalogue ne garantit pas la prise en charge d’une pathologie."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Cela dépend du contrat. Dans notre comparateur, les contrats annuels acceptent les voyageurs jusqu’à 74 ou 79 ans au début de la couverture. Les contrats au voyage vont plus loin : jusqu’à 98 ou 99 ans pour les résidents de l’UE.\"",
+        "value": "    a: \"Le catalogue des trois offres annuelles citées indique 74 ou 79 ans. Des contrats ponctuels affichent des limites différentes. Vérifiez l’âge applicable au début et au renouvellement, et votre résidence.\""
+      },
+      {
+        "expected": "    a: \"Oui, jusqu’à 79 ans dans notre comparateur : Safe World et Go Annual indiquent les maladies préexistantes comme couvertes, sous conditions. Déclarez tout ce que demande le questionnaire.\"",
+        "value": "    a: \"Des offres peuvent exister. Go Annual exclut notamment les affections non stabilisées ; Safe World en France exclut les affections préexistantes après hospitalisation dans les six mois avant le départ. Faites confirmer votre situation.\""
+      },
+      {
+        "expected": "    a: \"Souvent dès deux ou trois voyages par an, mais vérifiez la durée maximale par voyage (90 jours pour les contrats annuels de notre comparateur) et l’âge limite au renouvellement.\"",
+        "value": "    a: \"Cela dépend des tarifs, des destinations et des garanties. Comparez les coûts à garanties équivalentes et vérifiez durée, âge et renouvellement.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 79 ans\"\n            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Voyages jusqu’à 90 jours chacun\"\n            - \"Frais médicaux jusqu’à 500 000 €\"",
+        "value": "            - \"Limite catalogue 79 ans ; vérifier éligibilité et renouvellement\"\n            - \"Affections non stabilisées exclues ; vérifier ses antécédents\"\n            - \"90 jours consécutifs par voyage au catalogue\"\n            - \"Frais médicaux : 500 000 € monde, 300 000 € Europe/Méditerranée, franchise 30 €\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 74 ans\"\n            - \"Frais médicaux jusqu’à 1 000 000 €\"\n            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Voyages jusqu’à 90 jours chacun\"",
+        "value": "            - \"Limite catalogue 74 ans ; vérifier éligibilité et renouvellement\"\n            - \"Frais médicaux 1 000 000 €, franchise 30 €\"\n            - \"Affections préexistantes exclues en cas de rechute dans les six mois précédant l’achat\"\n            - \"90 jours par voyage au catalogue\""
+      },
+      {
+        "expected": "            - \"Accepte les voyageurs jusqu’à 79 ans\"\n            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Voyages jusqu’à 90 jours chacun\"\n            - \"Annulation pour tout motif justifié\"",
+        "value": "            - \"Limite catalogue 79 ans ; vérifier éligibilité et renouvellement\"\n            - \"Affections préexistantes exclues après hospitalisation dans les six mois précédant le départ (catalogue FR)\"\n            - \"90 jours par voyage au catalogue\"\n            - \"Annulation 6 000 € par voyage et 12 000 € par assuré et par an, selon conditions\""
+      },
+      {
+        "expected": "      note: \"Résidents des États-Unis, d’Australie et de la plupart des pays hors UE : le comparateur n’affiche actuellement aucun contrat annuel ; comparez chaque voyage séparément.\"",
+        "value": "      note: \"La disponibilité dépend de la résidence et du profil. En l’absence d’offre annuelle, comparez les contrats ponctuels ou spécialisés.\""
+      },
+      {
+        "expected": "  intro: \"Les contrats annuels ne sont pas proposés dans tous les pays, et ils cessent d’accepter les voyageurs plus tôt que les contrats au voyage.\"",
+        "value": "  intro: \"Exemples issus de devis du 19 décembre 2026 et du catalogue. Éligibilité, garanties et options varient selon le profil et le séjour.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/annual-travel-insurance-over-65",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Annual travel insurance over 65: quotes, age limits and medical exclusions",
+        "expected": "Annual Travel Insurance for Over 65s: Age Limits and Coverage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Annual Travel Insurance Over 65: Age Limits & Quotes",
+        "expected": "Over 65 Annual Travel Insurance: Check Eligibility"
+      },
+      {
+        "field": "description",
+        "value": "Check annual travel insurance examples at 70 and 79, maximum trip lengths, pre-existing medical conditions and cancellation limits.",
+        "expected": "Annual multi-trip travel insurance for over 65s: age limits, trip duration caps, and guidance on pre-existing medical conditions."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "In our current comparison, annual policies accept travellers up to 74 or 79 years of age at the start of the policy period.",
+        "value": "The catalogue for the examples below lists age limits of 74 or 79. Verify the date the insurer uses to assess age."
+      },
+      {
+        "expected": "| Safe World (Mutuaide) | UK, EU/EEA, Switzerland | 79 | 90 | Listed as covered (check terms) |\n| Go Annual (Mutuaide) | EU/EEA, Switzerland | 79 | 90 | Listed as covered |\n| Secure Annual (IMA Assurances) | EU/EEA, Switzerland | 74 | 90 | Listed as covered |",
+        "value": "| Safe World (Mutuaide) | FR and UK examples | 79 | 90 | French catalogue excludes prior conditions following hospitalisation within six months before departure |\n| Go Annual (Mutuaide) | FR example | 79 | 90 | Unstable conditions excluded |\n| Secure Annual (IMA Assurances) | FR example | 74 | 90 | Pre-existing conditions excluded after relapse within six months before purchase |"
+      },
+      {
+        "expected": "Note: The original comparison did not show annual options for residents of the US or Australia, so it is recommended to compare each trip individually.",
+        "value": "Hypothetical quotes on 19 December 2026 for Spain, starting 1 March 2027, with no cancellation option selected: a UK resident at 70 and at 79 received one offer each, Safe World at £338.67. French residents aged 70 received three offers (Go Annual €318.66, Secure Annual €338.95, Safe World €389.85); at 79, the first and last were returned at the same prices. This does not establish availability across other markets or trips."
+      },
+      {
+        "expected": "Choosing an annual policy is often more cost-effective if you plan to take two or three trips in a year, including short weekend breaks.",
+        "value": "An annual plan may be economical, but the break-even point depends on prices and equivalent benefits. Compare actual quotes for your planned trips."
+      },
+      {
+        "expected": "Failure to disclose relevant health information can invalidate your cover.",
+        "value": "Answer the insurer's questions accurately and check exclusions even where there is no medical questionnaire. Whether missing information affects cover depends on the terms and applicable law."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"It depends on the policy. In our comparison, annual policies accept travellers up to 74 or 79 at the start of the cover. Single-trip policies go higher: up to 84 for UK residents and up to 98–99 for EU residents.\"",
+        "value": "    a: \"The three examples list catalogue limits of 74 or 79. Single-trip policies may have different limits. Check your residence, the age assessment date and renewal conditions.\""
+      },
+      {
+        "expected": "    a: \"Yes, up to 79 in our comparison: Safe World (UK and EU residents) and Go Annual (EU residents) list pre-existing conditions as covered, under conditions. Declare everything the questionnaire asks about.\"",
+        "value": "    a: \"Some policies may be available. The French Go Annual catalogue excludes unstable conditions; Safe World in France excludes prior conditions following hospitalisation within six months before departure. Check each local contract and obtain confirmation.\""
+      },
+      {
+        "expected": "    a: \"From two or three trips a year it often is, but check the maximum days per trip (90 days on the annual policies in our comparison) and the age limit at renewal.\"",
+        "value": "    a: \"It depends on the prices and equivalent benefits for your planned trips. Check the maximum days per trip and age limit at renewal.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "            - \"Accepts travellers up to age 79\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Trips up to 90 days each\"\n            - \"Medical expenses up to €500,000\"",
+        "value": "            - \"Catalogue limit 79; confirm eligibility and renewal\"\n            - \"Unstable conditions excluded; check your medical history\"\n            - \"90 consecutive days per trip in the catalogue\"\n            - \"Medical limit €500,000 worldwide; €300,000 Europe/Mediterranean; €30 excess\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to age 74\"\n            - \"Medical expenses up to €1,000,000\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Trips up to 90 days each\"",
+        "value": "            - \"Catalogue limit 74; confirm eligibility and renewal\"\n            - \"Medical limit €1,000,000; €30 excess\"\n            - \"Pre-existing conditions excluded after a relapse within six months before purchase\"\n            - \"90 days per trip in the catalogue\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to age 79\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Trips up to 90 days each\"\n            - \"Cancellation for any justified reason\"",
+        "value": "            - \"Catalogue limit 79; confirm eligibility and renewal\"\n            - \"Pre-existing conditions excluded following hospitalisation within six months before departure (FR catalogue)\"\n            - \"90 days per trip in the catalogue\"\n            - \"Cancellation €6,000 per trip and €12,000 per insured per year; check conditions\""
+      },
+      {
+        "expected": "      note: \"Residents of the US, Australia and most other non-EU countries: the comparison currently shows no annual policy, so compare each trip separately.\"",
+        "value": "      note: \"Availability depends on the residence and profile entered. If no annual offer is returned, compare single trips or specialist policies.\""
+      },
+      {
+        "expected": "  intro: \"Annual policies are not offered in every country, and they stop accepting new travellers earlier than single-trip policies.\"",
+        "value": "  intro: \"Examples from 19 December 2026 quotes and the catalogue. Exact eligibility, terms and options depend on each traveller and trip.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-annuelle",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage annuelle ou ponctuelle : comparer les coûts et les garanties",
+        "expected": "Assurance voyage annuelle : est-ce une solution rentable ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage Annuelle : Coût, Durée et Garanties",
+        "expected": "Assurance voyage annuelle : rentable ou non ?"
+      },
+      {
+        "field": "description",
+        "value": "Comparez assurance annuelle et ponctuelle selon le coût, le nombre de voyages, les plafonds, la durée maximale et les exclusions médicales.",
+        "expected": "Vous voyagez souvent ? Découvrez si l'assurance voyage annuelle est plus économique qu'un contrat ponctuel et comment choisir la bonne couverture pour vos besoins."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "souscrire une assurance à chaque départ est non seulement coûteux, mais aussi risqué en cas d'oubli.",
+        "value": "souscrire une assurance à chaque départ peut être moins pratique et parfois plus coûteux."
+      },
+      {
+        "expected": "en couvrant l'ensemble de vos séjours pendant douze mois avec un contrat unique.",
+        "value": "en regroupant les séjours admissibles pendant douze mois dans un contrat unique."
+      },
+      {
+        "expected": "Ce type de contrat vous offre une protection continue pour un nombre illimité de voyages durant l'année.",
+        "value": "Un contrat multivoyages peut assurer des séjours répétés durant l’année si chacun satisfait aux conditions."
+      },
+      {
+        "expected": "Le contrat annuel devient généralement rentable à partir de deux ou trois voyages par an, selon les garanties et le coût des contrats ponctuels.",
+        "value": "Le seuil de rentabilité dépend des destinations, des primes ponctuelles et des garanties équivalentes. Par exemple, les simulations France–Espagne du 19 décembre 2026 pour un résident de 70 ans, départ le 1er mars 2027, sans option annulation sélectionnée, indiquaient trois primes annuelles de 318,66 €, 338,95 € et 389,85 €. Comparez ces montants au cumul de vos devis ponctuels ; ils ne sont pas des tarifs universels."
+      },
+      {
+        "expected": "| Fréquence | Un ou deux voyages par an | Trois voyages ou plus par an |",
+        "value": "| Fréquence | Comparer pour quelques voyages | Comparer pour des voyages répétés ; seuil selon devis |"
+      },
+      {
+        "expected": "| Durée par séjour | Couvre la totalité du voyage | Plafonné (souvent 30 à 90 jours) |",
+        "value": "| Durée par séjour | Vérifier que toute la durée est admissible | Plafonné selon contrat, parfois 30 à 90 jours |"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "            - \"Frais médicaux jusqu’à 500 000 €\"\n            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"90 jours maximum par voyage\"\n            - \"Annulation pour tout motif justifié, jusqu’à 7 000 €\"",
+        "value": "            - \"Frais médicaux : 500 000 € monde, 300 000 € Europe/Méditerranée, franchise 30 €\"\n            - \"Affections non stabilisées exclues ; vérifier ses antécédents\"\n            - \"90 jours consécutifs par voyage au catalogue\"\n            - \"Annulation jusqu’à 7 000 € par personne et 32 000 € par dossier, selon motifs et franchises\""
+      },
+      {
+        "expected": "            - \"Frais médicaux jusqu’à 1 000 000 €\"\n            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Voyageurs jusqu’à 74 ans, 90 jours par voyage\"\n            - \"Annulation jusqu’à 6 000 €\"",
+        "value": "            - \"Frais médicaux 1 000 000 €, franchise 30 €\"\n            - \"Affections préexistantes exclues en cas de rechute dans les six mois précédant l’achat\"\n            - \"Limite catalogue 74 ans, 90 jours par voyage\"\n            - \"Annulation plafond 6 000 € ; vérifier les motifs et conditions\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Voyageurs jusqu’à 79 ans\"\n            - \"90 jours maximum par voyage\"\n            - \"Annulation pour tout motif justifié\"",
+        "value": "            - \"Affections préexistantes exclues après hospitalisation dans les six mois précédant le départ (catalogue FR)\"\n            - \"Limite catalogue 79 ans ; vérifier éligibilité\"\n            - \"90 jours par voyage au catalogue\"\n            - \"Annulation 6 000 € par voyage et 12 000 € par assuré et par an, selon conditions\""
+      },
+      {
+        "expected": "      note: \"Résidents des États-Unis, d’Australie et de la plupart des pays hors UE : le comparateur n’affiche actuellement aucun contrat annuel ; comparez chaque voyage séparément.\"",
+        "value": "      note: \"La disponibilité dépend de la résidence et du profil. En l’absence d’offre annuelle, comparez les contrats ponctuels ou spécialisés.\""
+      },
+      {
+        "expected": "  intro: \"Les contrats annuels multivoyages ne sont pas proposés dans tous les pays. Voici ceux que le comparateur affiche actuellement.\"",
+        "value": "  intro: \"Exemples issus de devis du 19 décembre 2026 et du catalogue. Éligibilité, garanties et options varient selon le profil et le séjour.\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/annual-multi-trip-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Annual multi-trip travel insurance: compare cost, limits and exclusions",
+        "expected": "Is Annual Multi-Trip Travel Insurance Worth the Cost?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Annual Multi-Trip Travel Insurance: Cost & Limits",
+        "expected": "Annual Multi-Trip Travel Insurance: Is It Worth It?"
+      },
+      {
+        "field": "description",
+        "value": "Compare annual and single-trip insurance with dated example quotes, trip duration limits, medical exclusions and cancellation conditions.",
+        "expected": "Understand how annual travel insurance works, trip duration limits, and when it becomes more cost-effective than buying individual single-trip policies for your travels."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "provides continuous protection for all your journeys over a twelve-month period",
+        "value": "can cover eligible repeat journeys over a twelve-month period"
+      },
+      {
+        "expected": "An annual policy acts as a blanket cover for your travel throughout the year.",
+        "value": "An annual policy can cover repeated eligible trips throughout the insured year."
+      },
+      {
+        "expected": "| Cheapest single trip (14 days, Spain) | £28.92 | £39.22 |\n| Cheapest single trip (14 days, USA) | £41.17 | £84.32 |",
+        "value": "| Cheapest single trip (14 days, Spain) | Not in cited fixture | £39.22 |\n| Cheapest single trip (14 days, USA) | Not in cited fixture | £84.32 |"
+      },
+      {
+        "expected": "At these rates, an annual policy for a 35-year-old is comparable to the cost of eight two-week trips to Spain. For a 65-year-old, it covers the equivalent of nine such trips. Beyond pure price, consider the quality of cover; for instance, Safe World lists pre-existing conditions as covered, unlike the cheapest single-trip alternatives in this example; check the actual scope and eligibility in the policy.",
+        "value": "For the 65-year-old example, nine identical Spain single-trip premiums exceed the recorded annual premium. The cited file does not establish the age-35 single-trip comparison, so no age-35 break-even is asserted here. Compare equivalent benefits: both the age-65 annual Safe World and single-trip Safe Start quotes listed pre-existing conditions under conditions; confirm actual exclusions. On 19 December 2026, separate hypothetical annual UK quotes at 70 and 79 for Spain starting 1 March 2027 returned Safe World at £338.67 each, without the cancellation option selected."
+      },
+      {
+        "expected": "Ensure the policy provides high medical expense limits and covers repatriation at actual cost.",
+        "value": "Check medical expense limits, excesses, repatriation terms and approval requirements."
+      },
+      {
+        "expected": "An annual travel insurance policy typically provides more comprehensive protection regardless of your payment method.",
+        "value": "A separate annual contract need not depend on a particular card, but it does not automatically provide broader protection than a card benefit."
+      },
+      {
+        "expected": "| Best for | One or two trips per year, or one long trip | Three or more trips per year |",
+        "value": "| Best for | Compare for fewer trips or a long eligible trip | Compare for repeat travel; break-even varies |"
+      },
+      {
+        "expected": "| Trip duration | Covers the entire trip duration | Capped at a specific number of days per trip (often 30 to 90) |",
+        "value": "| Trip duration | Check the entire duration is eligible | Capped at a specified duration per trip (often 30 to 90 days) |"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "            - \"Medical expenses up to €500,000\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Trips up to 90 days each\"\n            - \"Cancellation for any justified reason, up to €7,000\"",
+        "value": "            - \"Medical limit €500,000 worldwide; €300,000 Europe/Mediterranean; €30 excess\"\n            - \"Unstable conditions excluded; check medical eligibility\"\n            - \"90 consecutive days per trip in the catalogue\"\n            - \"Cancellation up to €7,000 per person; €32,000 per file; covered reasons and excesses apply\""
+      },
+      {
+        "expected": "            - \"Medical expenses up to €1,000,000\"\n            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Travellers up to age 74, trips up to 90 days\"\n            - \"Cancellation up to €6,000\"",
+        "value": "            - \"Medical limit €1,000,000; €30 excess\"\n            - \"Pre-existing conditions excluded after relapse within six months before purchase\"\n            - \"Catalogue age limit 74, 90 days per trip\"\n            - \"Cancellation limit €6,000; check covered reasons and conditions\""
+      },
+      {
+        "expected": "            - \"Pre-existing conditions listed as covered (conditions apply)\"\n            - \"Travellers up to age 79\"\n            - \"Trips up to 90 days each\"\n            - \"Cancellation for any justified reason\"",
+        "value": "            - \"Pre-existing conditions excluded following hospitalisation within six months before departure (FR catalogue)\"\n            - \"Catalogue age limit 79; confirm eligibility\"\n            - \"90 days per trip in the catalogue\"\n            - \"Cancellation €6,000 per trip and €12,000 per insured per year; check conditions\""
+      },
+      {
+        "expected": "      note: \"Residents of the US, Australia and most other non-EU countries: the comparison currently shows no annual policy, so compare each trip separately.\"",
+        "value": "      note: \"Availability depends on the residence and profile entered. If no annual offer is returned, compare single trips or specialist policies.\""
+      },
+      {
+        "expected": "  intro: \"Annual multi-trip policies are not offered in every country. These are the ones the comparison currently shows.\"",
+        "value": "  intro: \"Examples from 19 December 2026 quotes and the catalogue. Exact eligibility, terms and options depend on each traveller and trip.\""
+      }
+    ]
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-maladies-preexistantes",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Maladies préexistantes et assurance voyage : exclusions et conditions",
+        "expected": "Assurance voyage et maladies préexistantes : guide de couverture"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage et Maladies Préexistantes : Conditions",
+        "expected": "Assurance voyage et maladies préexistantes : bien choisir"
+      },
+      {
+        "field": "description",
+        "value": "Comparez les conditions des assurances voyage avec antécédents médicaux : stabilité, hospitalisation, exclusions, déclaration et confirmation écrite.",
+        "expected": "Découvrez comment les assureurs traitent les maladies préexistantes, l'importance de la déclaration et nos conseils pour voyager sereinement avec une pathologie."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Les clauses contractuelles scrutent souvent les deux à cinq années précédant la date d'achat.",
+        "value": "La période de référence dépend du contrat ; elle peut être différente pour chaque pathologie. Ne déduisez pas une règle générale de durée."
+      },
+      {
+        "expected": "La notion de **stabilité** est déterminante : de nombreux assureurs exigent qu'aucun changement de traitement ni aucune nouvelle hospitalisation n'ait eu lieu durant une période de référence, souvent comprise entre 3 et 12 mois avant le départ.",
+        "value": "La notion de **stabilité** peut être déterminante. Les événements pris en compte (hospitalisation, changement de traitement, rechute ou examens) et leur période de référence varient selon le produit."
+      },
+      {
+        "expected": "| Couverture si stabilisée | Prise en charge si la condition de stabilité est respectée |",
+        "value": "| Couverture si stabilisée | Vérifier les critères de stabilité et toutes les autres exclusions |"
+      },
+      {
+        "expected": "Si la mention « Non inclus » apparaît, cela signifie que la garantie correspondante n’est pas incluse ; vérifiez la portée exacte des exclusions dans la notice.",
+        "value": "Une mention « inclus » ne garantit pas la couverture d’une pathologie précise ; une mention absente ou « non inclus » ne doit pas être interprétée comme une acceptation. Les conditions générales et particulières sont déterminantes. Dans les devis français du 19 décembre 2026, Go Protect excluait notamment les affections non stabilisées ou récemment hospitalisées. SafeTrip Tourism excluait les affections non consolidées et le catalogue ne confirmait pas une garantie individuelle. Go Annual excluait les affections non stabilisées et Safe World les affections préexistantes après hospitalisation dans les six mois précédant le départ."
+      },
+      {
+        "expected": "Une pathologie non déclarée peut entraîner un refus total de prise en charge.",
+        "value": "Une omission peut avoir des conséquences sur le contrat ou l’indemnité selon les questions posées, les circonstances et le droit applicable. Pour les contrats relevant du droit français, [l’article L113-8 du Code des assurances](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006792058/2026-06-09) prévoit la nullité pour certaines réticences ou fausses déclarations intentionnelles."
+      },
+      {
+        "expected": "1. Emportez vos médicaments pour toute la durée du séjour, avec une marge de sécurité, dans leurs emballages d'origine accompagnés de l'ordonnance.",
+        "value": "1. Demandez à votre médecin ou pharmacien comment préparer les médicaments nécessaires et vérifiez les règles de transport et d’importation, notamment pour l’ordonnance et les emballages."
+      },
+      {
+        "expected": "3. Munissez-vous d'un résumé médical traduit en anglais.",
+        "value": "3. Si utile, préparez un résumé médical avec les professionnels qui vous suivent et gardez-le en sécurité."
+      },
+      {
+        "expected": "Un contrat d'assurance bon marché qui exclut votre pathologie risque de vous laisser sans protection face au risque le plus probable.",
+        "value": "Un contrat qui exclut votre pathologie peut laisser les frais qui y sont liés à votre charge, même si d’autres événements sont assurés."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Les définitions varient, mais il s’agit généralement de toute maladie, blessure ou symptôme ayant donné lieu à un traitement, des examens ou un avis médical dans une période donnée avant la souscription (souvent deux à cinq ans), ou en cours d’investigation.",
+        "value": "    a: La définition dépend du contrat. Elle peut inclure des symptômes, traitements, examens, hospitalisations ou affections connus avant la souscription, selon une période de référence propre au produit."
+      },
+      {
+        "expected": "    a: Certains assureurs acceptent avec surprime ou exclusion, d’autres refusent. Voyager contre avis médical est exclu par presque tous les contrats.",
+        "value": "    a: Certains assureurs peuvent accepter des conditions particulières, exclure l’affection ou refuser le risque. Demandez une confirmation et discutez de votre aptitude au voyage avec votre médecin."
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Les contrats accessibles dépendent de votre pays de résidence. Voici ceux que le comparateur affiche actuellement avec les maladies préexistantes indiquées comme couvertes.\"",
+        "value": "  intro: \"Exemples du catalogue et des simulations de décembre 2026. Vérifiez la couverture précise de votre pathologie, sans présumer une acceptation.\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Voyageurs jusqu’à 99 ans\"\n            - \"Annulation pour tout motif justifié, jusqu’à 12 000 €\"\n            - \"Frais médicaux jusqu’à 300 000 €\"",
+        "value": "            - \"Affections non stabilisées ou récemment hospitalisées exclues\"\n            - \"Limite catalogue 99 ans, selon profil\"\n            - \"Annulation selon option, motifs et franchises\"\n            - \"Frais médicaux en Europe 300 000 €, franchise 30 € dans le devis\""
+      },
+      {
+        "expected": "            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Voyageurs jusqu’à 98 ans\"\n            - \"Frais médicaux jusqu’à 500 000 €\"\n            - \"Annulation jusqu’à 12 000 €\"",
+        "value": "            - \"Affections non consolidées exclues ; couverture précise à confirmer\"\n            - \"Limite catalogue 98 ans, selon profil\"\n            - \"Frais médicaux 500 000 € dans le devis, franchise selon conditions\"\n            - \"Annulation selon garanties souscrites et conditions\""
+      },
+      {
+        "expected": "      note: \"Plusieurs voyages par an ? Les contrats annuels Go Annual (Mutuaide) et Safe World couvrent aussi les maladies préexistantes, jusqu’à 79 ans.\"",
+        "value": "      note: \"Go Annual et Safe World sont des exemples annuels avec des exclusions médicales propres ; vérifiez stabilité, hospitalisation et limite d’âge.\""
+      },
+      {
+        "expected": "            - \"Proposé aux résidents du Royaume-Uni\"\n            - \"Maladies préexistantes indiquées comme couvertes (sous conditions)\"\n            - \"Voyageurs jusqu’à 79 ans, 90 jours maximum par voyage\"\n            - \"Annulation pour tout motif justifié\"",
+        "value": "            - \"Exemple annuel pour résidence britannique ; disponibilité selon profil\"\n            - \"Antécédents soumis aux conditions et exclusions du contrat local\"\n            - \"Limites catalogue 79 ans et 90 jours par voyage\"\n            - \"Annulation selon motifs, plafonds et franchises\""
+      },
+      {
+        "expected": "      note: \"En voyage unique, le comparateur n’affiche actuellement aucun contrat couvrant les maladies préexistantes pour une résidence au Royaume-Uni, aux États-Unis ou en Australie ; aucun contrat annuel n’est proposé aux résidents des États-Unis et d’Australie.\"",
+        "value": "      note: \"Une simulation britannique à 65 ans avait affiché Safe Start avec une indication de couverture des antécédents sous conditions. Ne généralisez pas à d’autres pays, âges ou états de santé.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "beaucoup d’assurances voyage excluent les maladies préexistantes par défaut, ne les couvrent que si elles sont stabilisées, ou les acceptent après déclaration, parfois avec surprime. Règle d’or : déclarez tout ce que le questionnaire demande et vérifiez la ligne « maladies préexistantes » avant de souscrire. Beaucoup de contrats français couvrent la **rechute ou l’aggravation imprévisible** d’une maladie connue, mais pas les soins programmés.",
+      "value": "Les clauses relatives aux antécédents varient : exclusion, garanties sous conditions ou acceptation spécifique. Répondez précisément aux questions éventuelles, vérifiez les critères de stabilité et les exclusions même sans questionnaire, puis faites confirmer la couverture de votre situation. Les soins programmés ne sont généralement pas couverts par une assurance voyage."
+    }
+  },
+  {
+    "from": "/fr/guides/quel-plafond-frais-medicaux-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Choisir le plafond médical de son assurance voyage selon sa destination",
+        "expected": "Quel plafond de frais médicaux choisir pour votre assurance voyage ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage : Quel Plafond de Frais Médicaux ?",
+        "expected": "Plafond frais médicaux assurance voyage : comment choisir ?"
+      },
+      {
+        "field": "description",
+        "value": "Comparez les plafonds de frais médicaux, franchises, exclusions et rapatriement. Le minimum Schengen n’est pas un seuil de protection universel.",
+        "expected": "30 000 € est le minimum pour un visa, pas une recommandation. Découvrez comment choisir votre plafond de 100 000 €, 500 000 € ou frais réels selon votre destination et profil."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Si les 30 000 € exigés pour un visa Schengen constituent un plancher légal, ce montant est rarement suffisant pour couvrir une hospitalisation complexe à l'étranger. HelloSafe, en tant qu'intermédiaire, vous aide à naviguer parmi les offres pour protéger votre budget.",
+        "value": "Le minimum de 30 000 € prévu pour les demandes de visa Schengen soumises à l’obligation d’assurance n’est pas une recommandation de couverture universelle. Voyelis est un outil de comparaison ; HelloSafe distribue les contrats, dont les limites et exclusions varient."
+      },
+      {
+        "expected": "| Plafond | Convient en général à |",
+        "value": "| Plafond | Repère indicatif, non garantie de suffisance |"
+      },
+      {
+        "expected": "| 100 000 € | Courts séjours en Europe, en complément de la carte européenne |",
+        "value": "| 100 000 € | À comparer pour des séjours en Europe avec accès aux soins publics, selon le profil |"
+      },
+      {
+        "expected": "| 300 000–500 000 € | La plupart des destinations long-courriers hors Amérique du Nord |",
+        "value": "| 300 000–500 000 € | Exemples de plafonds pour des voyages long-courriers ; vérifier les soins et l’évacuation |"
+      },
+      {
+        "expected": "| 1 000 000 € et plus | États-Unis, Canada, longs séjours, [seniors](product:senior) |",
+        "value": "| 1 000 000 € et plus | Plafonds à comparer pour les destinations coûteuses et les séjours longs, notamment [seniors](product:senior) |"
+      },
+      {
+        "expected": "| Frais réels / illimité | Protection maximale, indispensable pour les [États-Unis](key:usa) |",
+        "value": "| Frais réels / illimité | À examiner notamment pour les [États-Unis](key:usa) ; limites et exclusions peuvent subsister |"
+      },
+      {
+        "expected": "La probabilité de recours aux soins médicaux augmente avec l'âge, rendant les plafonds élevés plus pertinents.",
+        "value": "L’âge, les besoins de santé et les conditions du contrat peuvent influencer l’éligibilité et le risque financier."
+      },
+      {
+        "expected": "Le **paiement direct** à l’hôpital est essentiel pour éviter d'avancer des sommes parfois colossales.",
+        "value": "Le **paiement direct** à l’hôpital peut éviter certaines avances ; vérifiez s’il exige un accord préalable et s’il s’applique à votre établissement."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Pour un court séjour en Europe, souvent oui, surtout avec la carte européenne. Pour les États-Unis, le Canada ou une destination isolée avec risque d’évacuation, il peut être vite épuisé : mieux vaut un plafond élevé ou les frais réels.\"",
+        "value": "    a: \"Aucun montant ne garantit de couvrir toutes les dépenses. Comparez les coûts du pays, l’accès aux soins publics, le plafond, les franchises et les limites d’évacuation.\""
+      },
+      {
+        "expected": "    a: En général moins qu’on ne le pense, car les très gros sinistres sont rares. L’écart reste faible face au coût d’une nuit en réanimation.",
+        "value": "    a: L’écart dépend du profil et des autres garanties. Comparez des devis avec les mêmes dates, destinations et conditions."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/rapatriement-evacuation-sanitaire",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Évacuation sanitaire et rapatriement : organisation, plafonds et exclusions",
+        "expected": "Rapatriement et évacuation sanitaire : guide de votre assurance voyage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Rapatriement et Évacuation Sanitaire : Conditions",
+        "expected": "Rapatriement et évacuation sanitaire : guide complet"
+      },
+      {
+        "field": "description",
+        "value": "Distinguez le transport vers un hôpital adapté du retour au pays, puis vérifiez l’accord de l’assistance, les plafonds et les exclusions.",
+        "expected": "Comprenez la différence entre évacuation et rapatriement, le rôle de l'assisteur et l'importance des frais réels pour votre sécurité à l'étranger."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "L'Assurance maladie ne prend jamais en charge ces coûts, qui peuvent atteindre des sommes très élevées, équivalentes au prix d'un véhicule pour un vol sanitaire intercontinental.",
+        "value": "La [carte européenne d’assurance maladie](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) ne couvre ni les services de sauvetage ni le rapatriement. Une évacuation ou un transport médicalisé peut être coûteux ; les droits à remboursement dépendent du dispositif applicable et des garanties souscrites."
+      },
+      {
+        "expected": "La décision d'organiser un transport n'appartient jamais au voyageur. Elle est prise exclusivement par l'équipe médicale de l'assisteur, en concertation avec les médecins traitants sur place.",
+        "value": "Pour une évacuation organisée au titre du contrat, l’assisteur doit normalement donner son accord médical et coordonner le transport avec les soignants. En urgence, contactez les services locaux sans attendre l’accord de l’assureur, puis prévenez l’assistance dès que possible."
+      },
+      {
+        "expected": "Les prestations incluses varient selon les assureurs, mais couvrent généralement :",
+        "value": "Les prestations à vérifier dans chaque contrat, avec leurs conditions et sous-plafonds, sont notamment :"
+      },
+      {
+        "expected": "l'évacuation vers un centre hospitalier de référence est souvent nécessaire avant toute réflexion sur un rapatriement.",
+        "value": "un transfert vers un centre hospitalier de référence peut être nécessaire avant un éventuel rapatriement."
+      },
+      {
+        "expected": "L'accompagnement médical durant le transport.",
+        "value": "L’accompagnement médical durant le transport, lorsqu’il est prévu et médicalement nécessaire."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: L’équipe médicale de l’assisteur, en lien avec les médecins sur place. La décision dépend de votre état, pas de votre souhait.",
+        "value": "    a: Pour le transport pris en charge par le contrat, l’assisteur coordonne généralement la décision avec les médecins sur place. Les soins urgents locaux ne doivent pas être retardés."
+      },
+      {
+        "expected": "    a: La plupart des contrats couvrent le rapatriement du corps ou les obsèques sur place jusqu’à un plafond. Vérifiez le montant dans l’IPID.",
+        "value": "    a: Certains contrats prévoient le transport du corps et des frais funéraires distincts. Vérifiez les plafonds, exclusions et formalités dans les conditions complètes."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/carte-europeenne-assurance-maladie-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "CEAM et assurance voyage : accès aux soins et limites de la carte européenne",
+        "expected": "CEAM ou assurance voyage : les différences essentielles"
+      },
+      {
+        "field": "seoTitle",
+        "value": "CEAM et Assurance Voyage : Soins et Limites",
+        "expected": "CEAM ou assurance voyage : laquelle choisir ?"
+      },
+      {
+        "field": "description",
+        "value": "La CEAM facilite les soins nécessaires en Europe et au Royaume-Uni. Vérifiez les restes à charge, soins privés, secours et rapatriement.",
+        "expected": "La CEAM facilite l'accès aux soins publics européens, mais exclut le rapatriement et le secteur privé. Découvrez pourquoi une assurance voyage reste indispensable pour une protection complète."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "lors d’un séjour temporaire dans l’UE, en Islande, au Liechtenstein, en Norvège ou en Suisse.",
+        "value": "lors d’un séjour temporaire dans les pays de l’UE, de l’EEE, en Suisse et au Royaume-Uni, selon vos droits. Consultez la [fiche officielle CEAM](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441)."
+      },
+      {
+        "expected": "Les cliniques et médecins privés : Très fréquents dans les zones touristiques, ils ne sont généralement pas couverts par la CEAM.",
+        "value": "Les soins privés hors du régime public local ne sont pas pris en charge par la CEAM ; vérifiez si le prestataire participe au système public."
+      },
+      {
+        "expected": "Les secours en montagne : L’intervention d’hélicoptères ou les recherches en zone isolée ne sont pas incluses dans de nombreux pays.",
+        "value": "Les services de sauvetage, dont les secours en montagne, ne sont pas couverts par la carte."
+      },
+      {
+        "expected": "La couverture hors zone : La CEAM est strictement limitée à l’Europe. Pour des destinations comme les États-Unis, la Turquie, le Maroc ou l’Asie, seule une assurance voyage dédiée est efficace.",
+        "value": "La couverture hors dispositif : la CEAM ne s’applique pas dans les autres pays. Des conventions bilatérales ou d’autres droits peuvent exister ; vérifiez-les avec votre caisse et prévoyez une assurance adaptée."
+      },
+      {
+        "expected": "tandis que l’assurance voyage prend en charge les frais privés, les restes à charge et surtout l’organisation et le financement du rapatriement.",
+        "value": "tandis qu’un contrat d’assurance voyage peut couvrir certains frais complémentaires et le rapatriement, selon les garanties, exclusions et accords requis."
+      },
+      {
+        "expected": "Obtenez votre CEAM uniquement via votre compte ameli, elle est gratuite.",
+        "value": "Demandez gratuitement votre CEAM auprès de votre caisse d’affiliation, notamment via ameli si vous relevez du régime concerné."
+      },
+      {
+        "expected": "En cas d’urgence, contactez votre assistance avant de vous rendre dans un établissement : ils vous orienteront vers un hôpital public (où la CEAM est valable) ou une clinique privée (où seule l’assurance voyage vous protège).",
+        "value": "En cas d’urgence, contactez d’abord les secours locaux. Prévenez ensuite l’assistance dès que possible ; elle peut orienter vers un établissement approprié et confirmer les conditions de remboursement."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. Elle ne couvre ni les cliniques privées, ni le rapatriement, ni l’annulation ou les bagages. Utilisez-la en complément d’une assurance voyage.",
+        "value": "    a: La CEAM ne couvre pas les soins hors régime public, le sauvetage, le rapatriement ni les garanties d’annulation et de bagages. Comparez une assurance voyage complémentaire."
+      },
+      {
+        "expected": "    a: Non. Hors des pays concernés, seule une assurance voyage prend réellement en charge les frais médicaux.",
+        "value": "    a: La CEAM n’est utilisable que dans les pays du dispositif. Des conventions ou droits spécifiques peuvent exister ailleurs ; vérifiez auprès de votre caisse et de votre assureur."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/ghic-ehic-vs-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "GHIC, EHIC and travel insurance: public healthcare and what is not covered",
+        "expected": "GHIC and EHIC vs Travel Insurance: Why You Need Both"
+      },
+      {
+        "field": "seoTitle",
+        "value": "GHIC vs EHIC and Travel Insurance: Cover & Limits",
+        "expected": "GHIC vs EHIC vs Travel Insurance: What You Need to Know"
+      },
+      {
+        "field": "description",
+        "value": "Check where GHIC and EHIC apply, how state healthcare works and why travel insurance may be needed for private care, rescue and repatriation.",
+        "expected": "GHIC and EHIC cards provide access to state healthcare in Europe, but they do not replace travel insurance. Learn why you need both for complete protection."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "It allows access to medically necessary state healthcare within the EU. Note that some UK residents may still be eligible to use a valid UK-issued EHIC.",
+        "value": "It provides access to eligible state healthcare under applicable arrangements in the EEA and other locations, including Australia and certain UK territories; Switzerland has additional eligibility conditions. Check the [NHS country and eligibility guidance](https://www.nhs.uk/using-the-nhs/healthcare-abroad/apply-for-a-free-uk-global-health-insurance-card-ghic/) before travel. Certain UK EHIC holders remain eligible under separate criteria."
+      },
+      {
+        "expected": "| Medical Repatriation | No | Yes |\n| Mountain Rescue | No (in many cases) | Yes |\n| Trip Cancellation | No | Yes |\n| Lost or Stolen Luggage | No | Yes |\n| Personal Liability | No | Yes |",
+        "value": "| Medical Repatriation | No | If insured and authorised |\n| Mountain Rescue | No for UK GHIC/EHIC | Only if the activity and rescue benefit are covered |\n| Trip Cancellation | No | If included and a covered reason applies |\n| Lost or Stolen Luggage | No | If included, subject to limits |\n| Personal Liability | No | If included, subject to exclusions |"
+      },
+      {
+        "expected": "Your travel insurance then covers the remaining costs, including the significant expenses associated with medical repatriation—the process of bringing you home if you are too ill to travel on your own. Many insurers will even waive your policy excess if you have used your health card for public treatment.",
+        "value": "A travel insurance contract may cover some remaining costs and medically authorised repatriation, according to its benefits and exclusions. Some contracts waive an excess when the card is used; check the wording rather than assuming this."
+      },
+      {
+        "expected": "In a medical emergency, contact your insurer’s assistance team immediately. They can advise whether you should attend a public hospital (where your card is valid) or a private facility (where your insurance coverage will apply).",
+        "value": "In a medical emergency, contact local emergency services first and obtain needed care. Notify your insurer’s assistance team as soon as possible to confirm an appropriate provider and any required authorisation."
+      },
+      {
+        "expected": "Issued by national health systems of EU countries, as well as Iceland, Liechtenstein, Norway, and Switzerland, this card grants access to medically necessary, state-provided healthcare during temporary stays in these countries.",
+        "value": "Issued by the competent public health system, it gives eligible holders access to medically necessary state healthcare during temporary stays in participating countries. Check the rules of the issuing country and the destination, including UK arrangements."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes. The card does not cover private hospitals, medical repatriation, mountain rescue in many cases, cancellation or baggage. Use both together.",
+        "value": "    a: The cards do not replace travel insurance or cover private care outside the state scheme, repatriation, rescue or non-medical travel benefits. Choose insurance appropriate to your trip."
+      },
+      {
+        "expected": "    a: No. Outside the countries covered by the scheme, only travel insurance pays for medical treatment.",
+        "value": "    a: The UK GHIC also applies in certain places outside Europe, including Australia under local arrangements. EHIC and GHIC country lists differ, and other healthcare agreements may apply. Check the official country guidance."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/vol-rate-correspondance-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Vol ou correspondance manqués : recours et garanties à vérifier",
+        "expected": "Vol manqué ou correspondance ratée : que couvre l'assurance ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Vol Raté ou Correspondance Manquée : Assurance Voyage",
+        "expected": "Vol raté ou correspondance manquée : êtes-vous couvert ?"
+      },
+      {
+        "field": "description",
+        "value": "Comparez les recours selon la réservation, la cause du départ manqué, les justificatifs et les plafonds de réacheminement ou d’hébergement.",
+        "expected": "Rater un vol par négligence n'est pas couvert. Découvrez quand votre assurance voyage intervient en cas de correspondance manquée due à des imprévus garantis."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Dans ce cas, seule une assurance voyage incluant une garantie « correspondance manquée » peut couvrir les frais de rachat d'un nouveau billet.",
+        "value": "Une assurance incluant la garantie correspondance manquée peut financer des frais justifiés, sous conditions. Vérifiez aussi les engagements de l’agence ou de l’organisateur si les vols ont été vendus ensemble."
+      },
+      {
+        "expected": "| Cause garantie | Défaillance des transports publics, accident, panne, intempéries |",
+        "value": "| Cause garantie | Exemples selon contrat : panne de transport public, accident ou intempéries |"
+      },
+      {
+        "expected": "La garantie « correspondance manquée » est particulièrement recommandée si vous voyagez avec des billets séparés ou si votre itinéraire comporte 3 étapes ou plus, augmentant ainsi statistiquement les risques d'aléa.",
+        "value": "Si vous voyagez avec des billets séparés ou de multiples étapes, vérifiez que la garantie couvre le type de transfert et la cause du retard. Un nombre d’étapes ne suffit pas à définir le risque ou le droit à remboursement."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Sur une réservation unique, la compagnie doit vous réacheminer et peut vous devoir une indemnisation selon les règles européennes. Avec des billets séparés, la seconde compagnie ne vous doit rien : une garantie correspondance manquée devient importante.\"",
+        "value": "    a: \"Sur une réservation unique, le transporteur peut avoir des obligations de prise en charge et de réacheminement selon les droits applicables. Avec des billets séparés, le second transporteur n’est généralement pas responsable du premier retard. Vérifiez les conditions de vente et la garantie.\""
+      },
+      {
+        "expected": "    a: En général les frais supplémentaires raisonnables de transport et d’hébergement pour rejoindre votre destination, dans la limite d’un plafond.",
+        "value": "    a: Si la garantie est souscrite et que les circonstances sont couvertes, elle peut rembourser des frais supplémentaires raisonnables, dans les limites et selon les justificatifs exigés."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/vol-retarde-annule-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Vol retardé ou annulé : droits des passagers et recours à l’assurance",
+        "expected": "Vol retardé ou annulé : recours et assurance voyage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Vol Retardé ou Annulé : Droits et Assurance Voyage",
+        "expected": "Vol retardé ou annulé : vos droits et l'assurance voyage"
+      },
+      {
+        "field": "description",
+        "value": "Vérifiez les droits actuels des passagers, la réforme applicable en octobre 2027 et les garanties d’assurance pour les pertes non remboursées.",
+        "expected": "Face à un vol retardé ou annulé, comprenez vos droits selon le règlement 261/2004 et le rôle complémentaire de votre assurance voyage pour vos frais non remboursables."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "tandis que l'assurance voyage intervient en complément pour couvrir les pertes financières annexes.",
+        "value": "tandis que l’assurance voyage peut intervenir en complément si les frais et la cause sont garantis."
+      },
+      {
+        "expected": "Pour les vols au départ de l'UE ou vers l'UE avec une compagnie européenne, vous pouvez prétendre à :",
+        "value": "Pour les vols entrant dans le champ du règlement, notamment les départs de l’UE et certaines arrivées vers l’UE opérées par un transporteur européen, les droits peuvent inclure :"
+      },
+      {
+        "expected": "Une prise en charge immédiate : repas, boissons et hébergement en cas de retard important.",
+        "value": "Une prise en charge : repas, boissons et hébergement si nécessaire, selon les seuils et conditions applicables."
+      },
+      {
+        "expected": "Une indemnisation forfaitaire si votre vol arrive avec au moins 3 heures de retard ou est annulé, sauf en cas de circonstances extraordinaires (météo, par exemple).",
+        "value": "Une indemnisation forfaitaire si l’arrivée est retardée d’au moins 3 heures ou en cas d’annulation sans préavis suffisant, sous réserve des exceptions et circonstances extraordinaires. La compagnie doit justifier l’exception invoquée."
+      },
+      {
+        "expected": "Le règlement (UE) 2026/2202 entrera en vigueur le 23 octobre 2027.",
+        "value": "Le règlement (UE) 2026/2202 est entré en vigueur en octobre 2026 et s’appliquera à partir du 23 octobre 2027."
+      },
+      {
+        "expected": "un remboursement sous 7 jours, une capacité d'auto-réacheminement remboursable jusqu'à 400 % du prix du billet si la compagnie est défaillante après 3 heures, un délai de 9 mois pour réclamer et une limitation de l'hébergement à 3 nuits en cas de circonstances exceptionnelles.",
+        "value": "un remboursement dans les 7 jours après le choix du passager, le droit de rechercher un réacheminement dans certaines situations faute d’offre comparable sous 3 heures (frais nécessaires et raisonnables plafonnés à 400 % du prix des billets et frais d’intermédiation applicables), un délai de 9 mois pour réclamer l’indemnisation et une limite possible de 3 nuits d’hôtel si les conditions extraordinaires et les mesures raisonnables sont établies."
+      },
+      {
+        "expected": "des grèves externes (contrôle aérien, aéroport), considérées comme extraordinaires.",
+        "value": "des grèves externes qui peuvent constituer des circonstances extraordinaires, notamment celles du contrôle aérien. L’exonération d’indemnisation dépend des faits et des mesures raisonnables prises."
+      },
+      {
+        "expected": "L'assurance intervient là où la compagnie s'arrête, notamment pour les frais induits ou les forfaits de retard.",
+        "value": "L’assurance peut compléter les droits de la compagnie pour des frais induits ou forfaits de retard effectivement prévus au contrat."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: En général oui. L’assureur déduit ce que la compagnie doit au titre des droits des passagers ; certains demandent la preuve de votre réclamation.",
+        "value": "    a: Réclamez les sommes dues à la compagnie et respectez aussi les délais de notification de votre assureur. Les frais déjà remboursés ne sont généralement pas indemnisés deux fois ; les forfaits peuvent obéir à des règles différentes."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/new-eu-flight-delay-rules-2027",
+    "edits": [
+      {
+        "field": "title",
+        "value": "EU air passenger rights from 23 October 2027: compensation, refunds and insurance",
+        "expected": "New EU Flight Delay Rules from October 2027: What Changes"
+      },
+      {
+        "field": "seoTitle",
+        "value": "EU Flight Rights From 23 October 2027: What Changes",
+        "expected": "EU Air Passenger Rights Update: Effective 23 October 2027"
+      },
+      {
+        "field": "description",
+        "value": "Review Regulation 2026/2202: application date, compensation, refund and rerouting rules, claim deadlines and possible travel insurance gaps.",
+        "expected": "Regulation (EU) 2026/2202 updates air passenger rights from 23 October 2027. Understand new refund timelines, self-rerouting rights, and how travel insurance fills the remaining gaps."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "The compensation tiers remain tied to flight distance:",
+        "value": "Subject to the Regulation’s eligibility and reduction rules, compensation is based on the journey distance:"
+      },
+      {
+        "expected": "- €600 for longer journeys.",
+        "value": "- €600 for longer journeys; for qualifying long-haul rerouting or delays of up to four hours, the amount may be reduced by half."
+      },
+      {
+        "expected": "Airlines are still required to provide care, including meals, refreshments, and hotel accommodation, during long waits. These rules apply to all flights departing from the EU and flights arriving in the EU operated by an EU-based carrier.",
+        "value": "Care can include meals, refreshments and hotel accommodation according to the circumstances. The rules have defined territorial and carrier scope, including EU departures and qualifying arrivals on EU carriers."
+      },
+      {
+        "expected": "| Refund Timeline | Within 7 calendar days via bank transfer |",
+        "value": "| Refund Timeline | Within 7 calendar days of the passenger’s choice; intermediary fees where applicable; bank transfer unless agreed otherwise |"
+      },
+      {
+        "expected": "| Self-Rerouting | If no comparable flight is offered within 3 hours, you may book your own; costs reimbursed up to 400% of the ticket price |",
+        "value": "| Self-Rerouting | In qualifying cases with no comparable option within 3 hours; necessary, reasonable costs capped at 400% of full ticket price and applicable intermediary fees; reimbursement within 14 calendar days of request |"
+      },
+      {
+        "expected": "| Notification | Airlines must provide claim instructions within 96 hours of the disruption |",
+        "value": "| Notification | Where compensation may be due, claim instructions within 96 hours of journey end |"
+      },
+      {
+        "expected": "| Hotel Cap | May be limited to 3 nights during extraordinary circumstances |",
+        "value": "| Hotel Cap | May be limited to 3 nights if extraordinary circumstances could not have been avoided despite reasonable measures |"
+      },
+      {
+        "expected": "| Vouchers | Only if you explicitly accept; valid up to 12 months; unused value refunded automatically |",
+        "value": "| Vouchers | Explicit acceptance; up to 12 months, extendable once by mutual agreement; unused balance refunded according to the Regulation |"
+      },
+      {
+        "expected": "Travel insurance acts as a vital safety net for scenarios where the airline is not liable or where costs exceed the new caps.",
+        "value": "Travel insurance may cover some costs beyond the carrier’s liability if the specific benefit, trigger and expense qualify."
+      },
+      {
+        "expected": "Note that some policies may include a 12 or 22 day window for specific claims depending on the provider.",
+        "value": "Check the notification and claim deadlines of your specific insurer; the statutory airline deadline is not the insurance deadline."
+      },
+      {
+        "expected": "please note that all insurance policies are provided by HelloSafe, not Voyelis.",
+        "value": "insurance is distributed by HelloSafe or authorised partners where required and issued by the insurer; Voyelis is a comparison tool."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"No. Compensation stays at €250, €400 or €600 depending on distance, and the right to compensation for arriving more than three hours late is written into the Regulation.\"",
+        "value": "    a: \"The €250, €400 and €600 tiers remain, with eligibility and potential reductions. The right for a qualifying arrival delay over three hours is incorporated into the amended Regulation.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/nouvelles-regles-ue-retard-vol-2027",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Droits des passagers aériens au 23 octobre 2027 : indemnisation et recours",
+        "expected": "Droits des passagers aériens : les évolutions du règlement européen prévues pour octobre 2027 et le rôle de l'assurance"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Droits Aériens au 23 Octobre 2027 : Ce Qui Change",
+        "expected": "Droits aériens : les changements au 23 octobre 2027"
+      },
+      {
+        "field": "description",
+        "value": "Règlement 2026/2202 : date d’application, remboursements, réacheminement, délai de réclamation et garanties d’assurance complémentaires.",
+        "expected": "Dès le 23/10/2027, le règlement 2026/2202 ajuste le 261/2004 : remboursements sous 7 jours, réacheminement autonome et délais de 9 mois. Découvrez comment l'assurance voyage complète ces droits."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ces nouvelles dispositions entreront en vigueur le 23 octobre 2027.",
+        "value": "Le règlement est entré en vigueur en octobre 2026 ; les nouvelles dispositions s’appliqueront le 23 octobre 2027."
+      },
+      {
+        "expected": "les fondements de la protection des passagers sont préservés pour garantir une équité minimale :",
+        "value": "les règles d’indemnisation et de prise en charge restent soumises à des critères et exceptions :"
+      },
+      {
+        "expected": "et 600 € pour les distances supérieures.",
+        "value": "et 600 € pour les autres trajets. Le montant des longs trajets peut être réduit de moitié dans certaines situations de retard ou de réacheminement jusqu’à quatre heures."
+      },
+      {
+        "expected": "| Remboursement | Sous 7 jours calendaires après votre choix, par virement |",
+        "value": "| Remboursement | Sous 7 jours calendaires après votre choix, frais d’intermédiation applicables inclus, par virement sauf accord contraire |"
+      },
+      {
+        "expected": "| Réacheminement | Sans solution sous 3 heures, vous pouvez réserver vous-même ; remboursement jusqu'à 400 % du prix du billet |",
+        "value": "| Réacheminement | Dans les cas prévus, faute d’offre comparable sous 3 heures ; frais nécessaires et raisonnables, plafonnés à 400 % des billets et frais d’intermédiation applicables ; remboursement sous 14 jours calendaires après demande |"
+      },
+      {
+        "expected": "| Information | Notification de la marche à suivre sous 96 heures après le voyage |",
+        "value": "| Information | Si une indemnisation est susceptible d’être due, instructions sous 96 heures après la fin du voyage |"
+      },
+      {
+        "expected": "| Hôtel | Limitation possible à 3 nuits en cas de circonstances extraordinaires |",
+        "value": "| Hôtel | Limitation possible à 3 nuits si les circonstances extraordinaires étaient inévitables malgré des mesures raisonnables |"
+      },
+      {
+        "expected": "| Bons d'achat | Uniquement sur accord explicite ; validité 12 mois ; solde remboursable |",
+        "value": "| Bons d'achat | Accord explicite ; jusqu’à 12 mois, prolongeable une fois d’un commun accord ; remboursement du solde selon le règlement |"
+      },
+      {
+        "expected": "l'assurance voyage reste indispensable pour couvrir les zones grises ou les frais annexes non pris en charge par la compagnie aérienne.",
+        "value": "l’assurance voyage peut intervenir pour certains frais annexes non pris en charge, selon les garanties et conditions."
+      },
+      {
+        "expected": "Prestations prépayées perdus",
+        "value": "Prestations prépayées perdues"
+      },
+      {
+        "expected": "L'assurance voyage intervient en complément pour les frais non couverts, comme les longues attentes excédant les limites légales ou les prestations touristiques perdues.",
+        "value": "L’assurance peut intervenir pour certains frais non couverts si la cause, la dépense et le délai sont garantis."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Non. L'indemnisation reste de 250, 400 ou 600 € selon la distance, et le droit à indemnisation au-delà de trois heures de retard à l'arrivée est inscrit dans le règlement.\"",
+        "value": "    a: \"Les montants de 250, 400 et 600 € restent prévus selon la distance, sous réserve des conditions et réductions éventuelles. Le droit pour un retard admissible de plus de trois heures est intégré au règlement.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/ees-etias-vol-rate-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "EES, ETIAS et vol manqué : contrôler ses droits et son assurance",
+        "expected": "Vol raté aux frontières : EES, ETIAS et garanties en 2027"
+      },
+      {
+        "field": "seoTitle",
+        "value": "EES, ETIAS et Vol Raté : Droits et Assurance Voyage",
+        "expected": "EES, ETIAS 2027 et vol raté : êtes-vous couvert ?"
+      },
+      {
+        "field": "description",
+        "value": "L’EES est opérationnel depuis avril 2026 ; ETIAS est prévu en 2027. Vérifiez les règles officielles, les risques de retard et les garanties de départ manqué.",
+        "expected": "Le système EES cause des files depuis 2026, et ETIAS est prévu au 2e trimestre 2027. Découvrez si votre assurance voyage couvre un vol raté à cause des contrôles aux frontières."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "les voyageurs non européens font face à des files d'attente prolongées aux frontières extérieures de 29 pays.",
+        "value": "certains voyageurs soumis à l’EES ont signalé des attentes aux frontières extérieures des 29 pays concernés."
+      },
+      {
+        "expected": "la plupart des contrats d'assurance voyage ne couvrent pas cet incident.",
+        "value": "il n’existe pas de garantie générale de prise en charge de cet incident."
+      },
+      {
+        "expected": "L'EES enregistre les données biométriques (empreintes digitales et image faciale) des ressortissants non européens lors de chaque passage de frontière.",
+        "value": "L’EES enregistre les franchissements de la frontière extérieure des voyageurs non européens en court séjour concernés, ainsi que les données requises, dont les données biométriques. Les citoyens de l’UE et certains titulaires de titres de séjour ou de visas de long séjour ne sont pas soumis à cette procédure : consultez les [règles officielles EES](https://travel-europe.europa.eu/ees/faq)."
+      },
+      {
+        "expected": "Ce processus, opérationnel depuis le 10 avril 2026, allonge considérablement le temps de traitement au départ et à l'arrivée.",
+        "value": "Le système est pleinement opérationnel depuis le 10 avril 2026 ; les durées d’attente varient selon le lieu, le moment et le profil."
+      },
+      {
+        "expected": "Les frais s'élèveront à 20 € pour une validité de 3 ans.",
+        "value": "Les frais annoncés sont de 20 € ; la validité sera de 3 ans maximum ou jusqu’à l’expiration du passeport si elle survient avant."
+      },
+      {
+        "expected": "Les voyageurs de moins de 18 ans et de plus de 70 ans sont exonérés de frais.",
+        "value": "Les moins de 18 ans, les plus de 70 ans et certains membres de famille répondant aux critères sont exonérés de frais. Voir les [FAQ officielles ETIAS](https://travel-europe.europa.eu/etias/faq)."
+      },
+      {
+        "expected": "| Correspondance ratée (même billet) | Réacheminement obligatoire par la compagnie | Inutile pour la partie aérienne |",
+        "value": "| Correspondance ratée (même billet) | Réacheminement selon les droits applicables et le motif | Vérifier les autres frais admissibles |"
+      },
+      {
+        "expected": "| Correspondance ratée (billets séparés) | Aucune obligation | Garantie [vol ou correspondance manqués](key:missed-flight) si souscrite |",
+        "value": "| Correspondance ratée (billets séparés) | Le second transporteur n’est généralement pas responsable du premier retard | Garantie [vol ou correspondance manqués](key:missed-flight) si incluse et motif garanti |"
+      },
+      {
+        "expected": "Souscrivez votre assurance voyage dès la réservation de votre séjour pour éviter que les nouveaux délais ne soient considérés comme des « événements connus ».",
+        "value": "Souscrivez suffisamment tôt pour respecter les délais d’achat. Cela ne transforme pas les files d’attente en motif garanti si elles sont exclues par le contrat."
+      },
+      {
+        "expected": "Voyelis compare les offres, mais les contrats sont émis par HelloSafe, qui agit en tant qu'intermédiaire.",
+        "value": "Voyelis compare les offres ; HelloSafe distribue les contrats, émis par les assureurs."
+      },
+      {
+        "expected": "Prévoyez toujours 1 marge de sécurité, 4 heures pour les vols internationaux, et 8 ou 10 minutes supplémentaires pour vos transferts, tout en gardant à l'esprit que les conditions générales de votre police prévalent sur toute autre considération.",
+        "value": "Suivez les recommandations actualisées de votre aéroport et transporteur concernant l’arrivée, les contrôles et les correspondances. Les marges varient ; aucun délai fixe ne garantit l’embarquement ou l’indemnisation."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"20 € selon le site officiel de l'UE. Les demandeurs de moins de 18 ans ou de plus de 70 ans sont exonérés. Une autorisation accordée sera valable trois ans.\"",
+        "value": "    a: \"20 € selon le site officiel de l’UE, avec exonérations notamment avant 18 ans, après 70 ans et pour certaines familles éligibles. Validité maximale de trois ans ou jusqu’à expiration du document de voyage.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/ees-etias-missed-flight-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "EES, ETIAS and missed flights: border checks and insurance conditions",
+        "expected": "EES Delays and ETIAS 2027: Will Your Insurance Cover a Missed Flight?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "EES, ETIAS and Missed Flights: Insurance and Rights",
+        "expected": "EES Queues, ETIAS 2027 and Missed Flight Insurance"
+      },
+      {
+        "field": "description",
+        "value": "Check the EU border system, planned ETIAS launch, missed departure conditions, passenger rights and evidence you may need if airport queues disrupt travel.",
+        "expected": "Since the 2026 EES launch, airport queues have caused missed flights. Learn if travel insurance covers these delays and how ETIAS in 2027 affects your travel plans."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "most standard travel insurance policies will not cover the resulting costs.",
+        "value": "travel insurance does not automatically cover the resulting costs."
+      },
+      {
+        "expected": "EU citizens and those with valid residence permits are exempt from this registration.",
+        "value": "EU citizens and certain residence permit and long-stay visa holders are exempt; check the [official EES rules](https://travel-europe.europa.eu/ees/faq) for your profile."
+      },
+      {
+        "expected": "Authorisations will be valid for three years.",
+        "value": "Authorisations will be valid for up to three years or until the associated passport expires, whichever is earlier. Some qualifying family members are also exempt from the fee; see the [official ETIAS FAQ](https://travel-europe.europa.eu/etias/faq)."
+      },
+      {
+        "expected": "| You miss a connection on separate tickets | No obligation | Possible cover under missed connection clauses; see [missed-flight](key:missed-flight) |",
+        "value": "| You miss a connection on separate tickets | The second carrier is generally not responsible for the first delay | Possible cover under missed connection clauses if the trigger is insured; see [missed-flight](key:missed-flight) |"
+      },
+      {
+        "expected": "This helps ensure that any subsequent travel disruption is not classified as a 'known event' by your insurer.",
+        "value": "This can help meet purchase deadlines, but does not make an excluded queue or known event an insured reason."
+      },
+      {
+        "expected": "Insurance remains a distinct necessity, particularly for those applying for a Schengen visa.",
+        "value": "Insurance remains separate; it is required for Schengen visa applicants subject to the Visa Code insurance obligation, with applicable exceptions."
+      },
+      {
+        "expected": "policies are sold by HelloSafe, not by us.",
+        "value": "policies are distributed by HelloSafe or authorised partners where required and issued by insurers, not by Voyelis."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"€20, according to the official EU site. Applicants under 18 or over 70 do not pay the fee. An approved authorisation will be valid for three years.\"",
+        "value": "    a: \"€20 according to the official EU site, with exemptions under 18, over 70 and for qualifying family members. Maximum validity is three years or passport expiry, whichever is sooner.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-annulation-maladie-proche",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Annuler un voyage pour maladie d’un proche : conditions et justificatifs",
+        "expected": "Assurance annulation : maladie d'un proche"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Annulation Voyage : Maladie d’un Proche",
+        "expected": "Assurance annulation voyage : maladie d'un proche"
+      },
+      {
+        "field": "description",
+        "value": "Vérifiez les proches reconnus, les critères médicaux, les exclusions antérieures, les frais non remboursables et les preuves requises.",
+        "expected": "Vous craignez d'annuler votre voyage pour la santé d'un proche ? Découvrez comment fonctionne la garantie annulation et les points de vigilance contractuels indispensables."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Le degré de parenté exigé par l'assureur.",
+        "value": "Le lien de parenté ou la définition exacte du proche exigés ; un petit-enfant ou un autre aidant n’est pas automatiquement inclus."
+      },
+      {
+        "expected": "Il est essentiel de noter qu'un diagnostic médical connu avant la souscription de votre contrat ne constitue généralement pas un événement imprévu et peut entraîner un refus de prise en charge.",
+        "value": "Un diagnostic antérieur n’est pas automatiquement un motif couvert. Selon les conditions, une aggravation imprévisible peut être traitée différemment d’un événement déjà connu. Demandez une confirmation écrite pour la situation précise."
+      },
+      {
+        "expected": "Le comparateur HelloSafe vous permet d'accéder aux offres disponibles selon les informations saisies.",
+        "value": "Voyelis compare les offres distribuées par HelloSafe selon le profil saisi. Le seul affichage d’un prix ne confirme pas la prise en charge d’une annulation."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "  - q: \"Ce contrat est-il garanti à mon âge ?\"",
+        "value": "  - q: \"Une maladie de mon petit-enfant permet-elle d’annuler ?\""
+      },
+      {
+        "expected": "    a: \"La disponibilité dépend de la résidence, des dates et du produit ; saisissez votre âge réel et vérifiez les critères.\"",
+        "value": "    a: \"Seulement si le contrat inclut ce lien familial et que la gravité, la date de survenance et les autres conditions sont remplies.\""
+      },
+      {
+        "expected": "  - q: \"Puis-je me fier au seul tarif affiché ?\"",
+        "value": "  - q: \"Quels justificatifs faut-il conserver ?\""
+      },
+      {
+        "expected": "    a: \"Non. Vérifiez les exclusions, franchises et documents applicables, et demandez une confirmation lorsque votre situation l’exige.\"",
+        "value": "    a: \"Vérifiez les certificats médicaux requis, les factures, la preuve du lien familial et les frais de résiliation. Transmettez les informations médicales via le canal sécurisé de l’assureur.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/trip-cancellation-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Trip cancellation insurance: eligible reasons, deadlines and refunds",
+        "expected": "Trip Cancellation Insurance: A Practical Guide to Protection"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Trip Cancellation Insurance: Reasons, Costs and Claims",
+        "expected": "Trip Cancellation Insurance: How It Works and What It Covers"
+      },
+      {
+        "field": "description",
+        "value": "Check how cancellation cover works, eligible non-refundable costs, named and justified reasons, purchase deadlines and the documents to keep.",
+        "expected": "Understand how trip cancellation insurance works, what costs are covered, and why buying early is essential for your travel protection."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "As an intermediary, HelloSafe facilitates these policies, ensuring that travellers have a safety net when plans change unexpectedly.",
+        "value": "Voyelis compares offers distributed by HelloSafe; cover is provided by insurers according to the policy terms."
+      },
+      {
+        "expected": "These policies offer broader protection, covering any unforeseeable event beyond your control that can be substantiated with documentation.",
+        "value": "These policies may cover a broader range of unexpected events beyond your control, if the policy definition, documentation and exclusions are satisfied."
+      },
+      {
+        "expected": "Important: Insurance never covers events that were foreseeable or already known at the time of purchase, nor does it cover a simple change of mind.",
+        "value": "Standard cancellation does not cover a simple change of mind or known events excluded by the contract. CFAR, where available, has separate eligibility, refund limits and deadlines."
+      },
+      {
+        "expected": "Coverage typically begins the day the policy is issued, meaning any delay leaves you exposed.",
+        "value": "Cancellation cover may start at issue or after a specified waiting period. The start of other benefits can be different."
+      },
+      {
+        "expected": "you must declare the total non-refundable cost of the trip for the entire group, including any outstanding balances. Under-insuring your trip can result in only a proportional refund, leaving you out of pocket.",
+        "value": "check how the policy calculates the insured amount, including non-refundable balances and all insured travellers. An insufficient sum or failure to meet full-cost requirements may restrict payment."
+      },
+      {
+        "expected": "Insurers typically only cover the fees applicable on the date the event occurred.",
+        "value": "Check when cancellation must be notified and whether avoidable increases in fees are excluded."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, but buy it as early as possible. Many insurers require purchase within a set number of days after booking for full cover, and a reason that already existed when you bought the policy is never covered.",
+        "value": "    a: Often possible, subject to the deadline and effective date of cover. Check the treatment of known circumstances, exclusions and the eligible cancellation reasons."
+      },
+      {
+        "expected": "    a: No. A change of plans without a covered reason is not refunded. Only \"cancel for any reason\" products, which are rare and more expensive, offer that, usually with a partial refund.",
+        "value": "    a: Standard cancellation requires a covered reason. CFAR, where available, may allow cancellation without a named reason, subject to separate conditions and a partial benefit."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/annulation-motifs-garantis-ou-toutes-causes-justifiees",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance annulation : motifs listés, toutes causes justifiées ou sans motif",
+        "expected": "Assurance annulation : motifs garantis, toutes causes ou sans motif ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Annulation : Motifs Listés, Justifiés ou CFAR",
+        "expected": "Assurance annulation : motifs garantis vs toutes causes"
+      },
+      {
+        "field": "description",
+        "value": "Distinguez les garanties annulation sur motifs listés, toutes causes justifiées et sans motif. Vérifiez les preuves, plafonds, franchises et délais.",
+        "expected": "Comprenez les différences entre les garanties annulation : motifs listés, toutes causes justifiées et sans motif. Guide pratique pour choisir la protection adaptée à vos besoins."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "HelloSafe, en tant qu'intermédiaire, vous aide à décrypter ces nuances pour éviter les mauvaises surprises.",
+        "value": "Voyelis présente des offres distribuées par HelloSafe ; les garanties et exclusions relèvent des conditions de chaque assureur."
+      },
+      {
+        "expected": "**Points forts :** La prime est généralement plus basse et la franchise est souvent faible, voire nulle, pour les motifs médicaux.",
+        "value": "**À comparer :** La prime et la franchise peuvent être différentes selon le motif médical ou autre ; une garantie sur liste n’est pas nécessairement moins chère."
+      },
+      {
+        "expected": "Au lieu d'une liste fermée, cette garantie couvre **tout événement** répondant à quatre critères cumulatifs :",
+        "value": "Au lieu d’une liste fermée, cette garantie peut couvrir davantage d’événements. Vérifiez les critères cumulatifs définis dans votre notice, notamment :"
+      },
+      {
+        "expected": "Cette formule, souvent appelée CFAR, ne demande ni motif ni justificatif. En contrepartie, le remboursement est **partiel** — généralement compris entre 50 % et 75 % du montant — et soumis à des délais de souscription très stricts.",
+        "value": "Le CFAR peut permettre une annulation sans motif nommé, mais vous devrez prouver les frais et l’annulation dans les délais. Le remboursement est partiel : par exemple, une [offre externe de Travel Insured International](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) prévoit jusqu’à 75 % sous conditions. La disponibilité locale et sur Voyelis n’est pas établie."
+      },
+      {
+        "expected": "| Motif demandé | Oui, dans la liste | Oui, tout événement imprévisible | Non |\n| Justificatif | Oui | Oui | Non |\n| Remboursement habituel | Jusqu’à 100 % moins franchise | Jusqu’à 100 % moins franchise | 50 à 75 % |\n| Franchise | Faible | Souvent en pourcentage | Comprise dans le remboursement partiel |\n| Prix | Le plus bas | Plus élevé | Le plus élevé |",
+        "value": "| Motif demandé | Oui, dans la liste | Oui, selon la définition du contrat | Pas de motif nommé |\n| Justificatif | Motif et frais | Motif et frais | Annulation et frais, selon contrat |\n| Remboursement | Frais admissibles selon plafond et franchise | Frais admissibles selon plafond et franchise | Fraction définie au contrat |\n| Franchise | Selon motif | Selon motif, parfois en pourcentage | Selon conditions |\n| Prix | Comparer | Comparer | Vérifier le surcoût |"
+      },
+      {
+        "expected": "Si vous redoutez une maladie ou une urgence familiale classique, les motifs garantis offrent un excellent rapport qualité-prix.",
+        "value": "Si vous redoutez une maladie ou urgence familiale, vérifiez la définition du proche, la gravité requise et les exclusions médicales."
+      },
+      {
+        "expected": "Sur Voyelis, chaque offre précise si elle propose des **« Motifs listés »** ou **« Tout motif justifié »**.",
+        "value": "Lorsque l’information est disponible, comparez le type de garantie indiqué, puis vérifiez-le dans les conditions complètes. Ne confondez pas toutes causes justifiées et CFAR."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Tout événement extérieur, soudain, imprévisible, indépendant de votre volonté et prouvé par des justificatifs. Bien plus large qu’une liste, mais ce n’est pas une annulation libre.\"",
+        "value": "    a: \"Un événement répondant aux critères précis du contrat, généralement imprévisible, indépendant de votre volonté et justifié. Les exclusions restent applicables.\""
+      },
+      {
+        "expected": "    a: \"En général, plus la garantie est large, plus la franchise est élevée. « Toutes causes justifiées » comporte souvent une franchise en pourcentage, et l’annulation sans justificatif davantage encore.\"",
+        "value": "    a: \"Cela varie selon la garantie et le motif. Comparez les franchises en euros ou en pourcentage et le remboursement partiel éventuel.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/named-reasons-vs-any-justified-reason-cancellation",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Trip cancellation cover: named, justified and any-reason options explained",
+        "expected": "Choosing Between Named Reasons, Any Justified Reason and CFAR Cancellation Cover"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Trip Cancellation Cover: Named, Justified and CFAR",
+        "expected": "Trip Cancellation: Named vs Justified vs CFAR Explained"
+      },
+      {
+        "field": "description",
+        "value": "Compare cancellation definitions, claim evidence, deductibles, partial refunds and deadlines without confusing justified reasons with true CFAR.",
+        "expected": "Compare the three main types of travel cancellation cover. Learn what triggers a refund, the proof required, and how to select the right policy for your trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Strengths: These policies typically carry the lowest premiums and often feature low or zero excess for medical-related claims.",
+        "value": "Strengths: A named-reason policy can suit specific concerns. Premiums and excesses depend on the product and reason."
+      },
+      {
+        "expected": "Coverage depth varies significantly between providers; some policies list only 1 or 2 events, while others include several dozen.",
+        "value": "Coverage varies significantly between providers. Check the complete list, definitions and exclusions."
+      },
+      {
+        "expected": "these policies provide cover for any event that meets specific criteria.",
+        "value": "these policies may cover more events if they meet the defined criteria and exclusions."
+      },
+      {
+        "expected": "This is the most flexible option, requiring no specific reason or proof for cancellation. However, refunds are partial, typically ranging from 50% to 75% of the non-refundable costs.",
+        "value": "True CFAR may allow cancellation without a named reason, but proof of cancellation and costs is still required. A partial reimbursement percentage applies; for example, [Travel Insured International](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) advertises up to 75% subject to conditions. This is an external example, not confirmed availability through Voyelis."
+      },
+      {
+        "expected": "| Reason needed | Yes, from the list | Yes, any unforeseeable event | No |\n| Proof needed | Yes | Yes | No |\n| Typical refund | Up to 100% minus excess | Up to 100% minus excess | 50%–75% |\n| Excess | Low | Often a percentage | Built into the partial refund |\n| Price | Lowest | Higher | Highest |",
+        "value": "| Reason needed | Yes, from the list | Yes, as defined in the contract | No named reason |\n| Proof needed | Event and expenses | Event and expenses | Cancellation and expenses, according to terms |\n| Refund | Eligible costs subject to limits and excess | Eligible costs subject to limits and excess | Contractual fraction |\n| Excess | Depends on reason | Depends on reason, sometimes a percentage | Check conditions |\n| Price | Compare quotes | Compare quotes | Check added cost |"
+      },
+      {
+        "expected": "named reasons policies are often sufficient and more cost-effective.",
+        "value": "check whether the named reasons include that person, illness and severity, and compare the price."
+      },
+      {
+        "expected": "On Voyelis, every offer is clearly marked as \"Listed reasons\" or \"Any justified reason.\"",
+        "value": "Where a cancellation type is provided in the comparison, use it as a starting point. Verify the wording and do not assume broad justified-reason cover is CFAR."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Any event that is external, sudden, unforeseeable and outside your control, which you can prove with documents. It is much broader than a list, but it is not a free cancellation.\"",
+        "value": "    a: \"Events meeting the specific contract definition, often unforeseen and outside your control, supported by evidence. Exclusions and limits still apply.\""
+      },
+      {
+        "expected": "    a: \"Usually the broader the cover, the higher the excess. \\\"Any justified reason\\\" often carries a percentage excess, and cancellation without proof even more.\"",
+        "value": "    a: \"It varies by insurer and reason. Compare fixed and percentage excesses, benefit limits and partial repayment conditions.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/cancel-for-any-reason-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Cancel for any reason travel insurance: conditions, refund limits and eligibility",
+        "expected": "Cancel for Any Reason (CFAR) Travel Insurance: A Practical Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Cancel for Any Reason (CFAR): Refunds and Deadlines",
+        "expected": "Cancel for Any Reason (CFAR) Insurance: A Guide"
+      },
+      {
+        "field": "description",
+        "value": "Understand true CFAR, how it differs from justified-reason cover, partial reimbursements, purchase deadlines and eligibility by market.",
+        "expected": "Understand how CFAR travel insurance works, including strict purchase deadlines, refund percentages, and when this optional upgrade is a sensible investment for your trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "While it offers unparalleled flexibility, it is essential to understand the specific conditions and limitations before relying on it for your travel plans.",
+        "value": "It can increase flexibility where available, but eligibility and refund terms vary by jurisdiction and policy."
+      },
+      {
+        "expected": "CFAR allows you to cancel for any reason at all—whether it is a change in work commitments, personal preference, or general uncertainty about your destination—and still recover a portion of your prepaid costs.",
+        "value": "CFAR may allow an eligible traveller to cancel without a named reason and recover a defined portion of prepaid non-refundable costs, provided the purchase, cancellation and evidence conditions are met."
+      },
+      {
+        "expected": "| Cancel for any reason | No reason required | Usually 50% to 75% of insured cost |",
+        "value": "| Cancel for any reason | No named reason; proof of expenses and cancellation required | Contractual fraction, e.g. up to 75% in an external US product |"
+      },
+      {
+        "expected": "You must purchase CFAR within a specific timeframe after your first trip payment, typically between 10 and 21 days. If you miss this window, the option is usually unavailable for that trip.",
+        "value": "A purchase deadline usually applies. For example, [Travel Insured International](https://www.travelinsured.com/benefits/trip-cancellation-interruption) describes 14- or 21-day windows depending on the plan. This is a market example, not a confirmed Voyelis offer."
+      },
+      {
+        "expected": "Most policies mandate that you cancel at least 48 to 72 hours before your scheduled departure. If you cancel later than this, you will not be eligible for a refund.",
+        "value": "Check the cancellation deadline. The [external example](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) requires cancellation at least 48 hours before departure; other policies can differ."
+      },
+      {
+        "expected": "standard cancellation cover already provides up to 100% reimbursement for these specific, documented events.",
+        "value": "standard cancellation may reimburse eligible expenses for specified and documented events, subject to limits and excess."
+      },
+      {
+        "expected": "CFAR is most prevalent in the North American market. In Europe, insurers are more likely to offer \"any justified reason\" cover, which still requires proof of an event but covers a broader range of circumstances. Some European providers have begun offering cancellation without proof, though this often comes with a significantly higher excess.",
+        "value": "CFAR availability varies by country and product. The example above comes from a US provider; European justified-reason cover is not the same thing. Do not assume true CFAR is sold by HelloSafe or available for your residence without confirming the actual product."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"No. CFAR usually refunds between 50% and 75% of the prepaid, non-refundable costs you insured. Only standard cancellation cover, for a covered reason, can refund up to 100%.\"",
+        "value": "    a: \"The refund is normally partial; the contract defines the percentage, expenses and limits. Standard cancellation may pay eligible costs up to the insured limit for a covered reason, less any excess.\""
+      },
+      {
+        "expected": "    a: \"Usually within a short window after your first trip payment — commonly between 10 and 21 days, depending on the insurer. After that window it is no longer available for that trip.\"",
+        "value": "    a: \"Check the specific purchase window. An external US example uses 14 or 21 days after first payment depending on the plan, not a universal rule.\""
+      },
+      {
+        "expected": "    a: \"Generally not. Most CFAR policies require you to cancel at least 48 to 72 hours before departure. Cancelling later means no CFAR refund.\"",
+        "value": "    a: \"Check your policy’s cancellation deadline. An external example requires at least 48 hours; later cancellation would not qualify for that benefit.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/early-booking-summer-2027-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Summer 2027 holiday travel insurance: deposits and cancellation deadlines",
+        "expected": "Booking a summer 2027 holiday? Insure it the day you pay your deposit"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Summer 2027 Travel Insurance: Cancellation and Deposits",
+        "expected": "Summer 2027 Travel Insurance: Booking Protection Tips"
+      },
+      {
+        "field": "description",
+        "value": "Booking summer 2027 early? Check the cancellation benefit start date, insured costs, package rights and purchase deadlines before paying.",
+        "expected": "Planning a summer 2027 getaway? Discover why purchasing travel insurance the day you pay your deposit is essential to protect your early-booking investment."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "the most important step is to purchase travel insurance with cancellation cover on the very same day you pay your initial deposit.",
+        "value": "consider cancellation cover as early as the first non-refundable payment and check the purchase deadline and actual start date."
+      },
+      {
+        "expected": "Travel insurance only protects you against events that occur after the policy is purchased, making timing essential.",
+        "value": "Cancellation is not retroactive and a new event must meet a covered reason and the other terms after that benefit takes effect."
+      },
+      {
+        "expected": "By purchasing cover in January rather than waiting until June, you ensure that more potential future events are included under your policy protection.",
+        "value": "An earlier purchase may extend the period during which eligible future events are insured, but does not remove exclusions or waiting periods."
+      },
+      {
+        "expected": "This fee is only waived in cases of unavoidable and extraordinary circumstances at the destination that significantly impact the trip.",
+        "value": "A traveller has a right under the Directive to cancel without a termination fee in qualifying unavoidable and extraordinary circumstances at or near the destination that significantly affect performance or transport there. Other fee-free rights may apply, for example if the organiser proposes significant changes, or under more flexible contractual terms."
+      },
+      {
+        "expected": "which is why [trip cancellation insurance](key:cancellation) is necessary.",
+        "value": "[Trip cancellation insurance](key:cancellation) may cover these fees if the reason and other conditions qualify."
+      },
+      {
+        "expected": "While useful for travellers with uncertain plans, these policies are more expensive and come with strict conditions.",
+        "value": "These options can cost more and have strict conditions; availability varies by market."
+      },
+      {
+        "expected": "an [annual policy](key:annual) is often more convenient and cost-effective than purchasing individual policies for every trip.",
+        "value": "an [annual policy](key:annual) may be convenient; compare prices and equivalent benefits against individual cover."
+      },
+      {
+        "expected": "Early booking is an excellent way to reduce travel costs, but it only makes financial sense if you protect that investment from the moment you pay your deposit.",
+        "value": "Early booking can save money but may involve cancellation fees. Review refundable alternatives, cancellation cover and the benefit start date before committing."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: On the day you book, or as soon as possible after. Cancellation cover only protects you from events that happen after you buy it, and some insurers set a deadline for cancellation cover counted from the booking date.",
+        "value": "    a: Compare at booking or as soon as possible afterwards. Check the deadline, benefit start date, insured reasons and waiting periods."
+      },
+      {
+        "expected": "    a: No. EU package rules let you cancel without a fee only when unavoidable and extraordinary circumstances at the destination significantly affect the trip. If you cancel for a personal reason, such as illness, the organiser can charge a cancellation fee — which is what cancellation insurance can refund.",
+        "value": "    a: EU package rights allow fee-free termination in qualifying extraordinary circumstances at or near the destination, among other rights. Personal illness may involve cancellation fees; insurance may reimburse them if the contract covers the reason."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/reservation-anticipee-ete-2027-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Vacances été 2027 : assurance annulation, acompte et conditions de réservation",
+        "expected": "Vacances été 2027 : sécurisez vos réservations dès le premier acompte"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance Voyage Été 2027 : Acompte et Annulation",
+        "expected": "Assurance voyage été 2027 : bien réserver et s'assurer"
+      },
+      {
+        "field": "description",
+        "value": "Réservez l’été 2027 en vérifiant les frais non remboursables, les délais de souscription, la prise d’effet et les droits des voyages à forfait.",
+        "expected": "Préparez votre été 2027 dès janvier. Découvrez pourquoi souscrire une assurance annulation le jour de votre acompte est essentiel pour protéger votre budget vacances contre les imprévus."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La règle est simple : souscrivez une assurance voyage avec garantie annulation le jour même du versement de votre acompte.",
+        "value": "Avant le premier paiement non remboursable, comparez les garanties annulation et vérifiez leur délai d’achat, leur date d’effet et leurs exclusions."
+      },
+      {
+        "expected": "les risques de maladie, de changement professionnel ou d'imprévus familiaux augmentent mécaniquement.",
+        "value": "une période plus longue s’écoule avant le départ, durant laquelle un événement peut modifier vos projets."
+      },
+      {
+        "expected": "Une assurance annulation ne couvre que les événements survenus après la souscription. Si vous attendez, tout problème médical ou professionnel déclaré avant la signature du contrat sera considéré comme un événement préexistant et sera exclu de toute indemnisation.",
+        "value": "Une assurance annulation ne couvre pas rétroactivement les événements antérieurs. Un événement nouveau doit encore être garanti et survenir après la prise d’effet, en tenant compte des exclusions médicales et des délais éventuels."
+      },
+      {
+        "expected": "L'[assurance annulation](key:cancellation) intervient précisément pour couvrir ces frais que la loi ne prend pas en charge.",
+        "value": "L’organisateur doit renoncer aux frais dans certains cas de circonstances exceptionnelles et inévitables affectant significativement le voyage ou son transport ; d’autres droits ou conditions plus souples peuvent exister. L'[assurance annulation](key:cancellation) peut rembourser les frais admissibles si le motif est garanti."
+      },
+      {
+        "expected": "Annulation toutes causes (CFAR) : Cette option permet d'être remboursé même sans motif spécifique. Bien que plus coûteuse, elle offre une flexibilité totale, idéale si vos projets sont incertains.",
+        "value": "Annulation sans motif (CFAR) : distincte des toutes causes justifiées, qui exigent un événement admissible et des preuves. Le CFAR, s’il est disponible pour votre résidence, rembourse généralement une fraction des frais selon des conditions et délais stricts."
+      },
+      {
+        "expected": "Si vous complétez vos réservations ultérieurement, veillez à mettre à jour votre contrat pour que le plafond de garantie corresponde toujours au montant total engagé.",
+        "value": "Si vous complétez vos réservations, demandez si le contrat permet ou exige de déclarer les nouveaux frais et de relever le montant garanti."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Le jour de la réservation, ou le plus tôt possible ensuite. La garantie annulation ne couvre que les événements survenus après la souscription, et certains assureurs imposent un délai de souscription compté à partir de la réservation.",
+        "value": "    a: Comparez dès la réservation et vérifiez le délai d’achat et la date d’effet de la garantie, les motifs et les exclusions."
+      },
+      {
+        "expected": "    a: Non. Selon les règles européennes, l’annulation sans frais n’est possible qu’en cas de circonstances exceptionnelles et inévitables à destination qui affectent considérablement le voyage. Pour un motif personnel, comme une maladie, l’organisateur peut facturer des frais de résiliation — que l’assurance annulation peut rembourser.",
+        "value": "    a: Les droits européens prévoient notamment l’annulation sans frais dans certaines circonstances exceptionnelles et inévitables ; d’autres droits et tarifs souples sont possibles. L’assurance peut rembourser des frais de résiliation personnels si le motif est couvert."
+      },
+      {
+        "expected": "  - q: L’annulation « toutes causes / sans motif » vaut-elle le coup pour une réservation anticipée ?",
+        "value": "  - q: Quelle différence entre toutes causes justifiées et annulation sans motif ?"
+      },
+      {
+        "expected": "    a: Elle peut l’être, car plus l’écart entre réservation et départ est long, plus les choses peuvent changer. Ces formules coûtent plus cher, ne remboursent qu’une partie du voyage et ont des conditions strictes ; comparez-les d’abord avec la garantie annulation classique.",
+        "value": "    a: Toutes causes justifiées exige un événement répondant aux critères du contrat et des justificatifs. Le CFAR sans motif nommé, s’il est disponible, est généralement partiel et soumis à des délais particuliers."
+      }
+    ],
+    "pickReplacements": []
   }
 ]
