@@ -7498,5 +7498,324 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/guides/is-travel-insurance-worth-it",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Is travel insurance worth it? Weighing costs and existing protection",
+        "expected": "Is Travel Insurance Worth the Cost? A Practical Guide"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Is travel insurance worth it for your trip?",
+        "expected": "Is Travel Insurance Worth It? A Practical Guide"
+      },
+      {
+        "field": "description",
+        "value": "Assess the financial risk of medical emergencies and cancellations, check existing card and health cover, and decide which travel insurance benefits matter.",
+        "expected": "Discover when travel insurance is a financial necessity and when you might skip certain add-ons. Learn how to evaluate your specific trip risks and coverage needs."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Even if you hold a European Health Insurance Card (EHIC) or a Global Health Insurance Card (GHIC), remember that these only grant access to state-provided healthcare within Europe.",
+        "value": "An EHIC or UK GHIC can provide access to medically necessary public healthcare in eligible destinations under local conditions. UK GHIC also applies in some non-European destinations; see [NHSBSA's country list](https://www.nhsbsa.nhs.uk/get-healthcare-cover-travelling-abroad/where-you-can-use-your-card)."
+      },
+      {
+        "expected": "| Personal liability | You drive, ski, cycle or rent equipment |",
+        "value": "| Personal liability | You may cause accidental injury or damage; check skiing, rented property and vehicle exclusions separately |"
+      },
+      {
+        "expected": "Certain countries require proof of insurance for visa applications, such as for Schengen visas, or for participation in specific international programmes.",
+        "value": "Some destinations or visa categories require proof of insurance, including many Schengen short-stay visa applicants. Check the rules that apply to your nationality, residence and visa type."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-utile",
+    "edits": [
+      {
+        "field": "title",
+        "value": "L’assurance voyage est-elle utile ? Évaluer les risques et les garanties existantes",
+        "expected": "L’assurance voyage est-elle vraiment utile ? Guide pratique"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage : est-elle vraiment utile ?",
+        "expected": "L’assurance voyage est-elle vraiment utile ? Guide pratique"
+      },
+      {
+        "field": "description",
+        "value": "Évaluez les frais médicaux et d'annulation que vous devriez assumer, votre CEAM et votre carte bancaire avant de choisir vos garanties.",
+        "expected": "L’assurance voyage est essentielle pour couvrir les risques financiers majeurs. Découvrez quand elle est indispensable et quand vous pouvez vous en passer."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En dehors de l’Europe, votre Assurance maladie française ne prend en charge les soins d’urgence qu’à hauteur des tarifs pratiqués en France, ce qui laisse souvent un reste à charge colossal. De plus, le rapatriement sanitaire n’est jamais couvert par la Sécurité sociale.",
+        "value": "Hors UE/EEE, Suisse et Royaume-Uni, la caisse française peut éventuellement rembourser des soins urgents et imprévus à votre retour, selon les conditions applicables et dans la limite des tarifs français. Des conventions peuvent modifier ces règles. Consultez [ameli](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/vacances-etranger). Ne comptez pas sur la Sécurité sociale pour organiser un rapatriement sanitaire."
+      },
+      {
+        "expected": "En Europe, la [carte européenne ou assurance voyage](key:ehic) vous donne accès au système public local, mais elle ne couvre ni les soins privés, ni le rapatriement, ni les frais d’annulation.",
+        "value": "Dans les pays éligibles, la [carte européenne ou assurance voyage](key:ehic) permet d'accéder aux soins nécessaires du système public ou conventionné selon les règles locales ; elle ne remplace pas l'assurance voyage pour le rapatriement, le privé hors système conventionné et l'annulation."
+      },
+      {
+        "expected": "| Responsabilité civile | Vous pratiquez des activités à risque ou louez du matériel |",
+        "value": "| Responsabilité civile | Vous pourriez causer un dommage à un tiers ; vérifier les exclusions sports, biens loués et véhicules |"
+      },
+      {
+        "expected": "Elle est [l’assurance voyage est-elle obligatoire ?](key:mandatory) pour obtenir certains visas, notamment pour l’espace Schengen ou pour des programmes d’expatriation spécifiques.",
+        "value": "Consultez notre guide [l’assurance voyage est-elle obligatoire ?](key:mandatory) : certains visas Schengen et d'autres catégories de séjour exigent une attestation répondant à des critères précis."
+      },
+      {
+        "expected": "Pour les voyageurs seniors ou ceux ayant des conditions médicales préexistantes, l’assurance est une sécurité de base.",
+        "value": "Pour les seniors et les personnes ayant des maladies préexistantes, vérifiez l'âge admissible, les exclusions et les conditions médicales acceptées avant de compter sur le contrat."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-pas-chere-ou-meilleure",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage pas chère : comment comparer le prix et la protection",
+        "expected": "Assurance voyage : choisir entre prix bas et protection réelle"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage pas chère ou mieux couverte ?",
+        "expected": "Assurance voyage : pas chère ou meilleure protection ?"
+      },
+      {
+        "field": "description",
+        "value": "Comparez primes, plafonds médicaux, franchises et exclusions. Repérez les garanties utiles au lieu de choisir uniquement le contrat le moins cher.",
+        "expected": "Les contrats bon marché réduisent souvent les plafonds et augmentent les franchises. Apprenez à distinguer une vraie économie d'un risque financier majeur pour votre prochain voyage."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Les contrats les moins chers réalisent leurs économies sur des points critiques : les plafonds de frais médicaux, le montant des franchises, les exclusions liées aux sports ou les conditions d'annulation.",
+        "value": "Une prime basse peut refléter des garanties plus limitées, mais le prix seul ne prouve ni le niveau de couverture ni sa qualité : comparez les plafonds, franchises, activités et conditions d'annulation."
+      },
+      {
+        "expected": "| Assistance | Moins d'avance de frais, remboursement a posteriori |",
+        "value": "| Assistance | Vérifier conditions de règlement direct et remboursement |"
+      },
+      {
+        "expected": "Vous partez pour un court week-end en Europe, disposez de votre carte européenne d'assurance maladie et n'avez engagé aucun frais de réservation important.",
+        "value": "Pour un court séjour dans un pays où votre CEAM est valide, vous disposez d'une protection publique partielle sans couvrir le rapatriement. Vérifiez ce risque même lorsque les frais de réservation sont faibles."
+      },
+      {
+        "expected": "une [assurance voyage senior](product:senior) adaptée est souvent nécessaire pour couvrir les spécificités liées à l'âge.",
+        "value": "une [assurance voyage senior](product:senior) doit d'abord être vérifiée pour l'âge, les plafonds et les exclusions médicales."
+      },
+      {
+        "expected": "Destinations isolées où une évacuation sanitaire est une probabilité réelle.",
+        "value": "Destinations isolées où une évacuation médicale pourrait être complexe et coûteuse."
+      },
+      {
+        "expected": "privilégiez un [contrat annuel](key:annual) qui s'avère souvent plus économique sur le long terme.",
+        "value": "comparez un [contrat annuel](key:annual) avec des contrats ponctuels en tenant compte des durées maximales par voyage et des départs couverts."
+      },
+      {
+        "expected": "Sur Voyelis, utilisez nos outils pour trier les offres par garanties et identifier immédiatement le contrat qui offre le meilleur compromis pour votre situation.",
+        "value": "Sur Voyelis, comparez les offres disponibles via HelloSafe et examinez les documents de chaque contrat ; les résultats ne couvrent pas la totalité du marché et ne garantissent pas une acceptation individuelle."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Parfois, pour un court séjour dans un pays peu cher, sans activité ni frais payés d’avance. Pour un long-courrier, un pays cher ou un voyageur âgé, les contrats bon marché laissent souvent des trous importants.",
+        "value": "    a: Le prix ne suffit pas pour décider. Même un court séjour nécessite d'évaluer les soins et le rapatriement ; vérifiez l'éligibilité, les activités, les franchises et les exclusions."
+      },
+      {
+        "expected": "    a: Plafonds, franchises, garantie annulation, limites d’âge, sports et qualité de l’assistance diffèrent. L’écart de prix reflète presque toujours un écart de garanties.",
+        "value": "    a: Tarification, plafonds, franchises, annulation, âge, activités et assistance peuvent différer. Un prix supérieur n'implique pas systématiquement de meilleures garanties."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/comment-comparer-assurance-voyage",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Comparer une assurance voyage : cinq étapes pour vérifier les garanties",
+        "expected": "Comment comparer efficacement votre assurance voyage"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Comment comparer les assurances voyage ?",
+        "expected": "Comment comparer les assurances voyage : guide pratique"
+      },
+      {
+        "field": "description",
+        "value": "Identifiez votre profil, contrôlez les frais médicaux et le rapatriement, puis comparez franchises, exclusions et prix des contrats disponibles.",
+        "expected": "Apprenez à comparer les contrats d'assurance voyage en analysant les garanties essentielles, les plafonds et les exclusions pour choisir la protection adaptée à votre séjour."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "destination (incluant les escales), dates exactes, âges des voyageurs, activités prévues, antécédents médicaux et montant total des frais non remboursables. Ces 5 points sont déterminants pour obtenir des devis valides.",
+        "value": "destination et escales, pays de résidence, dates exactes, âge des voyageurs, activités prévues, antécédents médicaux et frais non remboursables. Renseignez les informations demandées pour le devis et vérifiez séparément les conditions médicales."
+      },
+      {
+        "expected": "| Rapatriement | Prise en charge aux frais réels |",
+        "value": "| Rapatriement | Plafond ou frais réels, organisation et nécessité médicale |"
+      },
+      {
+        "expected": "| Paiement direct | L'assureur règle l'hôpital sans avance de fonds |",
+        "value": "| Paiement direct | Conditions de garantie de paiement et établissements acceptés |"
+      },
+      {
+        "expected": "| Responsabilité civile | Plafond élevé, indispensable en cas de dommages corporels |",
+        "value": "| Responsabilité civile | Plafond et exclusions, notamment activités, véhicules et biens loués |"
+      },
+      {
+        "expected": "obtenez toujours l'accord préalable de l'assistance avant d'engager des frais importants.",
+        "value": "demandez l'accord préalable de l'assistance lorsque le contrat l'exige, sans retarder les soins d'urgence."
+      },
+      {
+        "expected": "Si vous avez engagé des dépenses importantes, [l'annulation](key:cancellation) est essentielle.",
+        "value": "Si vous avez engagé des dépenses non remboursables importantes, évaluez la garantie [l'annulation](key:cancellation) et ses motifs."
+      },
+      {
+        "expected": "Gardez en tête que le coût d'une hospitalisation imprévue dépasse largement l'économie réalisée sur une prime d'assurance.",
+        "value": "Une hospitalisation peut coûter bien plus que l'écart de prime ; vérifiez le plafond et la couverture effective."
+      },
+      {
+        "expected": "Le comparateur HelloSafe intégré sur Voyelis vous permet de trier les offres par garanties plutôt que par simple prix. Consultez systématiquement l'IPID (document d'information sur le produit d'assurance) de chaque contrat pour valider les détails avant toute souscription.",
+        "value": "Voyelis permet de comparer les offres disponibles via HelloSafe, intermédiaire d'assurance. Examinez les garanties et le prix, ainsi que l'IPID lorsqu'il est applicable et les conditions générales. Le panel ne représente pas tout le marché."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Le comparateur est fourni par HelloSafe. Par défaut, les offres sont affichées par prix et vous pouvez les trier par garanties à tout moment. Voyelis n’influence pas l’ordre ; les offres affichées sont celles disponibles via HelloSafe, pas tout le marché.",
+        "value": "    a: Voyelis présente les offres disponibles via HelloSafe, qui distribue les contrats. Comparez les garanties et prix affichés ; le panel ne couvre pas l'ensemble du marché."
+      },
+      {
+        "expected": "    a: Dans l’IPID (document d’information sur le produit d’assurance) et les conditions générales, liés à chaque offre.",
+        "value": "    a: Dans les conditions générales et, pour les produits concernés, l'IPID. Demandez les documents manquants à l'intermédiaire ou à l'assureur avant la souscription."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-carte-bancaire",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Assurance voyage par carte bancaire : assistance, limites et compléments",
+        "expected": "Assurance voyage par carte bancaire : est-ce vraiment suffisant ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Assurance voyage carte bancaire : assistance et limites",
+        "expected": "Assurance voyage carte bancaire : limites et conseils"
+      },
+      {
+        "field": "description",
+        "value": "Visa Premier, Gold Mastercard, Infinite : distinguez assistance médicale et assurances liées au paiement. Vérifiez la durée, les bénéficiaires et l'attestation.",
+        "expected": "Visa Premier, Gold Mastercard : découvrez les garanties réelles de votre carte bancaire, leurs conditions strictes et les situations où une assurance dédiée est indispensable."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "**Paiement avec la carte :** La majorité des garanties ne s'activent que si le voyage, ou au moins une partie significative, a été réglé avec la carte bancaire.",
+        "value": "**Paiement avec la carte :** Distinguez assurance et assistance. Les assurances annulation ou bagages exigent souvent un paiement avec la carte ; l'[assistance médicale Visa France](https://www.visa.fr/services-en-ligne/faq/assistance-medicale.html) peut intervenir pour les porteurs éligibles sans paiement du voyage avec la carte. La notice de l'émetteur fait foi."
+      },
+      {
+        "expected": "**Durée du voyage :** La couverture est limitée dans le temps, s'arrêtant généralement après les premières semaines à l'étranger, souvent fixées à 90 jours maximum.",
+        "value": "**Durée du voyage :** Visa France indique 90 jours pour l'assistance médicale de la carte valide ; la durée et les conditions varient selon le produit, le pays d'émission et la garantie."
+      },
+      {
+        "expected": "**Gestion des frais :** Il est fréquent que vous deviez avancer les frais médicaux avant d'obtenir un remboursement ultérieur, ce qui peut peser lourd sur un budget vacances.",
+        "value": "**Gestion des frais :** Vérifiez si l'assistance peut délivrer une garantie de paiement pour une hospitalisation et quels frais doivent être avancés. Appelez-la dès que possible sans retarder les soins d'urgence."
+      },
+      {
+        "expected": "**Absence d'attestation :** Les cartes bancaires ne fournissent généralement pas l'attestation nominative exigée pour l'obtention de certains visas.",
+        "value": "**Attestation :** Visa France propose une attestation d'assistance médicale et rapatriement. Son existence ne garantit pas sa conformité au visa demandé ; contrôlez le territoire, la durée, le bénéficiaire et les garanties."
+      },
+      {
+        "expected": "Séjours dont la durée dépasse la limite de 90 jours de votre carte",
+        "value": "Séjours dont la durée dépasse la limite contractuelle de votre carte"
+      },
+      {
+        "expected": "Voyages à budget élevé nécessitant une couverture annulation totale",
+        "value": "Voyages à budget élevé dont les frais non remboursables dépassent le plafond d'annulation ou les motifs prévus"
+      },
+      {
+        "expected": "Voyageurs présentant des antécédents médicaux ou pratiquant des activités à risque",
+        "value": "Voyageurs présentant des antécédents médicaux ou pratiquant des activités à risque, si un contrat complémentaire accepte ces risques"
+      },
+      {
+        "expected": "Dans le cas contraire, un contrat d'assurance voyage complet reste la solution la plus sécurisée pour voyager sereinement.",
+        "value": "Si la couverture médicale ou l'assistance ne suffit pas, comparez un contrat dédié et vérifiez sa coordination avec la carte et ses propres exclusions."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Dans la plupart des cas, oui — au moins une partie du voyage, souvent les billets ou le séjour. La condition exacte figure dans la notice d’assurance de votre carte.",
+        "value": "    a: Cela dépend de la garantie. L'assurance annulation ou bagages exige souvent le paiement par carte ; l'assistance médicale Visa France peut être accessible sans paiement du voyage. Vérifiez la notice de l'émetteur."
+      },
+      {
+        "expected": "    a: Rarement. Les consulats demandent une attestation nominative d’au moins 30 000 € valable dans tout l’espace Schengen, ce que les cartes fournissent rarement.",
+        "value": "    a: Une attestation de carte peut être acceptée si elle satisfait aux critères du visa, notamment 30 000 € minimum de couverture médicale et rapatriement, territoire Schengen et durée requise. Vérifiez auprès du consulat."
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "L’assurance de la carte bancaire peut servir de base, mais elle ne suffit souvent pas pour un long-courrier ou un voyage cher : elle ne joue en général que si le voyage a été payé avec la carte, couvre souvent seulement les premières semaines à l’étranger (couramment autour de 90 jours) et comporte des plafonds, franchises et exclusions fixés par le contrat de la banque. Lisez la notice de votre carte avant de compter dessus.",
+      "value": "L'assistance médicale et les assurances liées à une carte bancaire ont des conditions différentes. Certaines assurances exigent le paiement du voyage avec la carte, tandis que l'assistance médicale Visa France peut fonctionner sans paiement, dans les limites prévues (souvent 90 jours). Vérifiez la notice de votre émetteur, les plafonds, exclusions et bénéficiaires avant de comparer un contrat complémentaire."
+    }
+  },
+  {
+    "from": "/fr/guides/comparatif-assurance-voyage-cartes-bancaires",
+    "edits": [
+      {
+        "field": "title",
+        "value": "Carte bancaire ou assurance voyage dédiée : comparer les garanties",
+        "expected": "Assurance voyage : carte bancaire ou contrat dédié ?"
+      },
+      {
+        "field": "seoTitle",
+        "value": "Comparer assurance voyage et carte bancaire",
+        "expected": "Assurance voyage : choisir entre carte bancaire ou contrat"
+      },
+      {
+        "field": "description",
+        "value": "Comparez les notices d'assistance et d'assurance de votre carte avec un contrat dédié : plafonds médicaux, durée, bénéficiaires, paiement et exclusions.",
+        "expected": "Ne vous fiez pas uniquement aux plafonds de votre carte bancaire. Découvrez comment comparer efficacement les garanties pour protéger vos voyages en famille."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La validité de votre couverture dépend de conditions strictes : la condition de paiement, le type de carte et la durée de votre séjour.",
+        "value": "La validité de chaque garantie dépend du contrat de l'émetteur, du type de carte et de la durée du séjour. Les exigences de paiement peuvent différer entre assurance et assistance."
+      },
+      {
+        "expected": "les garanties d'interruption, d'évacuation et les plafonds d'annulation.",
+        "value": "les garanties d'interruption, d'évacuation et les plafonds d'annulation, ainsi que l'âge admissible et les définitions de maladies préexistantes."
+      },
+      {
+        "expected": "Chaque carte possède ses propres spécificités en termes d'assistance et d'assurance.",
+        "value": "Chaque émetteur fixe les garanties contractuelles. Visa France précise que son [assistance médicale](https://www.visa.fr/services-en-ligne/faq/assistance-medicale.html) peut être accessible sans paiement du voyage ; les assurances liées au voyage peuvent, elles, exiger ce paiement."
+      },
+      {
+        "expected": "Les conditions de paiement (souvent le règlement du voyage avec la carte est obligatoire).",
+        "value": "Les conditions de paiement propres à chaque garantie, indépendamment de la validité de la carte."
+      },
+      {
+        "expected": "En cas de sinistre, n'oubliez pas de signaler l'existence d'un autre contrat à votre assureur, conformément aux obligations de déclaration.",
+        "value": "Pour des garanties indemnitaires couvrant le même risque et intérêt, informez vos assureurs conformément au [régime français du cumul](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006795272/) lorsqu'il s'applique ; renseignez-vous sur la coordination avant de souscrire."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
   }
 ]
