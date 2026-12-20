@@ -2,5 +2,5 @@
   "locale": "both",
   "limit": 1,
   "batches": 1,
-  "request": "Apply all 228 targeted EN/FR editorial checkpoints and validate draft build, including evergreen Schengen URL; zero pending generation; no publication"
+  "request": "Apply six second-pass editorial refinements and verify reciprocal hreflang, homepages, anchors, all 228 redirects and sitemap; no generation or publication"
 }
