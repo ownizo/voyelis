@@ -11956,5 +11956,212 @@
       "value": "Travel insurance is recommended for the Philippines, particularly medical care and evacuation between islands. Register on eTravel within 72 hours before arrival. On 10 December 2026 a hypothetical 35-year-old visiting 1–14 March 2027 had offers from £28.93 (UK) and $48.17 (US). Verify diving and other activity terms before travelling."
     },
     "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-thailand",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Thailand travel insurance: plan for medical care, scooters and remote islands",
+        "value": "Thailand travel insurance: medical care, scooters and islands"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Thailand Travel Insurance: Medical and Activity Cover",
+        "value": "Thailand Travel Insurance: Medical Care and Activities"
+      },
+      {
+        "field": "description",
+        "expected": "Thailand does not require travel insurance for tourists, but private hospitals demand payment guarantees. Learn about scooter cover, island evacuations and entry rules.",
+        "value": "Compare Thailand travel insurance for hospital bills, island evacuation, scooter and sports exclusions. Check TDAC, visa rules and dated quotes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "These facilities will typically demand a deposit or a formal payment guarantee from your insurer before admitting you for anything beyond basic first aid.",
+        "value": "Private facilities may request payment or a guarantee; contact medical assistance promptly, but do not delay emergency care."
+      },
+      {
+        "expected": "An insurer with a 24/7 assistance line and existing agreements with local hospitals makes the admission process significantly faster.",
+        "value": "A 24/7 assistance line may help arrange eligible hospital treatment and payment guarantees."
+      },
+      {
+        "expected": "The Thailand Digital Arrival Card (TDAC) is mandatory for all foreign arrivals and must be submitted online at https://tdac.immigration.go.th/ within 3 days of your arrival.",
+        "value": "Foreign nationals entering Thailand generally need the free Thailand Digital Arrival Card (TDAC) at https://tdac.immigration.go.th/ within three days before arrival; transit without clearing immigration is exempt."
+      },
+      {
+        "expected": "| Visa exemption | Since 15 September 2026, UK, US and EU passport holders can stay 30 days visa-free for tourism (previously 60 days); visa-free land-border entries are normally limited to two per calendar year |",
+        "value": "| Visa exemption | From 15 September 2026, UK, US, French and other eligible passport holders can generally stay 30 days visa-free for tourism; land entries under this exemption normally limited to two per calendar year, with nationality-specific exceptions |"
+      },
+      {
+        "expected": "| TDAC | Mandatory digital arrival card, submitted within 3 days of arrival |",
+        "value": "| TDAC | Free digital arrival card within 3 days before entry; transit without immigration clearance exempt |"
+      },
+      {
+        "expected": "meaning your premium remains consistent if you visit neighbouring countries.",
+        "value": "but a multi-country itinerary can change price and eligibility."
+      },
+      {
+        "expected": "Evacuation and repatriation at actual cost, which is crucial if you are visiting remote locations like Koh Tao or the Andaman islands.",
+        "value": "Evacuation and repatriation terms and limits, including assistance approval and transfers from remote locations."
+      },
+      {
+        "expected": "Diving activities are only covered if you remain within your certified depth limits and adhere to safety regulations.",
+        "value": "For diving, check the exact activity, certification, depth, supervision and policy conditions."
+      },
+      {
+        "expected": "| Diving deeper than your certification | Excluded |",
+        "value": "| Diving beyond permitted depth or certification | May be excluded; check policy terms |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Since 15 September 2026, UK, US and EU passport holders can stay up to 30 days visa-free for tourism, down from 60 days (Tourism Authority of Thailand). Visa-free entries over land are limited to two per calendar year.\"",
+        "value": "    a: \"From 15 September 2026, eligible passports including the UK, US and many EU countries qualify for up to 30 days visa-free for tourism. Land entries under the exemption are normally limited to two per year, with nationality-specific exceptions.\""
+      },
+      {
+        "expected": "    a: Only if you hold a licence valid for that vehicle in Thailand (usually an international driving permit with the motorcycle category), wear a helmet and are not over the alcohol limit. Many claims are refused on these points.",
+        "value": "    a: \"Check that scooter riding is insured, including licence validity, engine capacity, helmet and alcohol conditions. Compliance with local law alone does not guarantee cover.\""
+      },
+      {
+        "expected": "    a: Recreational diving within your certification depth is often covered or available as an option. Check the depth limit and whether you must dive with a certified instructor.",
+        "value": "    a: \"Verify whether the policy includes your type of dive, depth, qualification and required supervision; an additional option may be needed.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Travel insurance is not an entry requirement for tourists in Thailand, but foreigners mostly use private hospitals, which ask for a deposit or payment guarantee. Since 15 September 2026, visa-free stays are limited to 30 days, and the free TDAC arrival card is mandatory. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US. The main claim risks are scooters, water sports and island evacuations.",
+      "value": "Travel insurance is recommended for Thailand. Eligible nationalities can visit for up to 30 days visa-free from 15 September 2026; check your status and complete TDAC if entering Thailand. On 10 December 2026 a hypothetical 35-year-old visiting 1–14 March 2027 had displayed premiums from £28.93 (UK) and $48.17 (US). Check scooter, sports and evacuation terms."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-thailande",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Thaïlande : hôpitaux, scooters et évacuations",
+        "value": "Assurance voyage Thaïlande : soins, scooter et évacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Thaïlande : garanties, santé et prix 2027",
+        "value": "Assurance voyage Thaïlande : garanties et prix"
+      },
+      {
+        "field": "description",
+        "expected": "L'assurance n'est pas obligatoire en Thaïlande, mais indispensable face aux frais médicaux privés. Conseils sur les risques, le scooter et le coût réel pour votre séjour.",
+        "value": "Comparez les assurances pour la Thaïlande : frais médicaux, évacuation, scooter, formalités TDAC et exemples de prix pour les résidents français."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Depuis le 15 septembre 2026, les ressortissants européens bénéficient de 30 jours sans visa pour le tourisme (contre 60 jours auparavant). Les entrées terrestres sont limitées à deux par année civile (Tourism Authority of Thailand).",
+        "value": "Depuis le 15 septembre 2026, les passeports éligibles, dont le passeport français, permettent généralement 30 jours sans visa pour le tourisme. Les entrées terrestres sous cette exemption sont en principe limitées à deux par année, avec exceptions selon la nationalité (Tourism Authority of Thailand)."
+      },
+      {
+        "expected": "La carte d’arrivée numérique (TDAC) est obligatoire pour tout étranger. Elle doit être enregistrée sur le portail officiel dans les 3 jours précédant votre arrivée.",
+        "value": "La carte gratuite TDAC est généralement obligatoire pour les étrangers qui entrent dans le pays, dans les trois jours avant l’arrivée. Le transit sans passage de l’immigration est exempté ([FAQ officielle](https://tdac.immigration.go.th/manual/en/faq.html))."
+      },
+      {
+        "expected": "Ces tarifs sont indicatifs et basés sur une tarification régionale incluant le Vietnam, le Cambodge, les Philippines, le Sri Lanka, le Laos, la Malaisie et l’Indonésie.",
+        "value": "Ces tarifs historiques correspondent uniquement à cette simulation pour la Thaïlande. Un itinéraire avec plusieurs pays peut modifier les offres et le prix."
+      },
+      {
+        "expected": "Frais médicaux : privilégiez un plafond élevé avec une garantie de paiement direct à l’hôpital.",
+        "value": "Frais médicaux : comparez les plafonds et les conditions de paiement direct ou de remboursement."
+      },
+      {
+        "expected": "Rapatriement et évacuation : indispensables pour les zones reculées (Koh Tao, Koh Lipe, mer d’Andaman), ces frais doivent être couverts aux frais réels.",
+        "value": "Rapatriement et évacuation : vérifiez les modalités d’accord préalable et les plafonds, notamment depuis les îles reculées."
+      },
+      {
+        "expected": "Activités sportives : souscrivez une option dédiée pour la plongée, le kitesurf, l’escalade à Krabi ou le trek dans le Nord.",
+        "value": "Activités sportives : vérifiez l’éligibilité de la plongée, du kitesurf, de l’escalade ou du trek et si une option est nécessaire."
+      },
+      {
+        "expected": "| Plongée hors niveau | Exclu |",
+        "value": "| Plongée hors niveau autorisé | Exclusion possible selon le contrat |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Depuis le 15 septembre 2026, jusqu’à 30 jours pour le tourisme, contre 60 auparavant (Tourism Authority of Thailand). Les entrées sans visa par voie terrestre sont limitées à deux par année civile.\"",
+        "value": "    a: \"Depuis le 15 septembre 2026, le passeport français et d’autres nationalités éligibles permettent généralement 30 jours de tourisme sans visa. Les entrées terrestres sont en principe limitées à deux par an, avec exceptions.\""
+      },
+      {
+        "expected": "    a: Seulement avec un permis valable en Thaïlande pour ce véhicule (en général permis international avec la catégorie moto), un casque et sans alcool au-delà du seuil légal. Beaucoup de refus de prise en charge viennent de là.",
+        "value": "    a: \"Le contrat doit couvrir l’usage du scooter ; vérifiez la catégorie de permis reconnue, casque, restrictions de cylindrée et exclusions liées à l’alcool. Respecter la loi ne garantit pas la couverture.\""
+      },
+      {
+        "expected": "    a: La plongée loisir dans la limite de votre niveau est souvent incluse ou proposée en option. Vérifiez la profondeur maximale et l’obligation d’encadrement.",
+        "value": "    a: \"Vérifiez l’activité précise, le niveau de qualification, la profondeur maximale, l’encadrement requis et l’éventuelle option nécessaire.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "L’assurance n’est pas une condition d’entrée pour les touristes en Thaïlande, mais les étrangers sont surtout soignés dans des hôpitaux privés qui demandent un acompte ou une prise en charge. Depuis le 15 septembre 2026, le séjour sans visa est limité à 30 jours et la carte TDAC gratuite est obligatoire. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France). Principaux risques : scooter, sports nautiques, évacuations depuis les îles.",
+      "value": "L’assurance est recommandée pour la Thaïlande. Depuis le 15 septembre 2026, les passeports éligibles, dont le français, permettent généralement 30 jours sans visa ; vérifiez la carte TDAC avant l’entrée. Le 10 décembre 2026, une simulation pour une personne de 35 ans résidant en France, du 1er au 14 mars 2027, affichait des offres à partir de 33,34 €. Vérifiez les conditions de scooter, sports et évacuation."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-vietnam",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Vietnam : guide santé, scooter et visas",
+        "value": "Assurance voyage Vietnam : formalités, santé et deux-roues"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Vietnam : garanties, santé et prix 2026",
+        "value": "Assurance voyage Vietnam : santé, visas et prix"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour au Vietnam avec nos conseils sur les visas, les soins, la conduite en scooter et les tarifs d'assurance relevés le 10 décembre 2026.",
+        "value": "Préparez votre voyage au Vietnam : exemptions de visa, soins, évacuation, scooter et tarifs d’assurance datés pour un résident français."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| France, Allemagne, Espagne, Italie, Royaume-Uni, pays nordiques | Pas de visa jusqu’à 45 jours (résolution 44/NQ-CP, valable jusqu’au 14 mars 2028) |\n| Belgique, Suisse, Luxembourg, Pays-Bas, Pologne et autres pays européens | Pas de visa jusqu’à 45 jours pour le tourisme (résolution 229/NQ-CP, jusqu’au 14 août 2028) |",
+        "value": "| France, Allemagne, Espagne, Italie, Royaume-Uni, Danemark, Suède, Norvège, Finlande, Russie, Japon, Corée du Sud | Exemption jusqu’à 45 jours sous conditions (résolution 44/NQ-CP, jusqu’au 14 mars 2028) |\n| Belgique, Bulgarie, Croatie, Tchéquie, Hongrie, Luxembourg, Pays-Bas, Pologne, Roumanie, Slovaquie, Slovénie, Suisse | Exemption jusqu’à 45 jours pour tourisme sous conditions (résolution 229/NQ-CP, jusqu’au 14 août 2028) |"
+      },
+      {
+        "expected": "Pour tout séjour dépassant 45 jours, ou si vous prévoyez des allers-retours vers le [Cambodge](key:cambodia) ou le Laos, vous devez solliciter un e-visa de 90 jours sur le portail officiel.",
+        "value": "Vérifiez les [règles officielles de visa](https://vietnam.travel/plan-your-trip/visa-requirements/) selon votre passeport et votre séjour. Pour un séjour au-delà de l’exemption, ou des allers-retours vers le [Cambodge](key:cambodia) ou le Laos, vérifiez l’éligibilité à chaque entrée et si un e-visa à entrées multiples est nécessaire."
+      },
+      {
+        "expected": "Assurez-vous que votre contrat inclut un plafond de frais médicaux élevé et une clause de rapatriement aux frais réels.",
+        "value": "Comparez les plafonds médicaux et d’évacuation, ainsi que l’accord préalable de l’assistance."
+      },
+      {
+        "expected": "Les accidents de scooter sont la cause principale de refus de remboursement.",
+        "value": "Les accidents de scooter peuvent donner lieu à des refus lorsque les exigences du contrat ne sont pas remplies."
+      },
+      {
+        "expected": "Pour être couvert, vous devez impérativement posséder un permis national accompagné d'un permis international conforme à la convention de 1968.",
+        "value": "Vérifiez les permis reconnus au Vietnam pour le véhicule utilisé (notamment le permis international conforme à la convention de 1968 avec le permis national valable), et les conditions spécifiques du contrat."
+      },
+      {
+        "expected": "la garantie annulation ne s'applique qu'aux événements imprévisibles au moment de la souscription.",
+        "value": "vérifiez les événements couverts par l’annulation ou le retard et les exclusions liées aux événements déjà connus."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Seulement si vous respectez les règles de permis et si le contrat couvre les deux-roues : en général permis international (convention de 1968) plus permis national, casque et pas d’alcool. Sinon, les remboursements sont souvent refusés.\"",
+        "value": "    a: \"Le contrat doit accepter l’usage du deux-roues et les conditions de conduite. Vérifiez les permis reconnus, la catégorie, le casque, les exclusions alcool et les restrictions propres au véhicule.\""
+      },
+      {
+        "expected": "    a: \"Les Français, Belges, Suisses et Luxembourgeois peuvent rester 45 jours sans visa. Les Canadiens et les autres nationalités demandent un e-visa sur evisa.gov.vn, valable jusqu’à 90 jours.\"",
+        "value": "    a: \"Les Français bénéficient d’une exemption de 45 jours sous conditions ; les Belges, Suisses et Luxembourgeois bénéficient d’une exemption touristique jusqu’à 45 jours selon la résolution 229/NQ-CP. D’autres nationalités peuvent être exemptées ou nécessiter un visa, dont l’e-visa jusqu’à 90 jours. Vérifiez le passeport et le motif.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "L’assurance voyage n’est pas exigée pour entrer au Vietnam, mais mieux vaut ne pas partir sans : les étrangers sont surtout soignés dans des cliniques privées internationales qui demandent un paiement ou une prise en charge, et les cas graves sont souvent évacués vers Bangkok ou Singapour. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France). Vérifiez la garantie scooter : il faut le bon permis.",
+      "value": "L’assurance voyage est recommandée au Vietnam, notamment pour le traitement médical et l’évacuation. Le 10 décembre 2026, une simulation pour un résident français de 35 ans du 1er au 14 mars 2027 affichait des offres à partir de 33,34 €. Vérifiez les conditions d’entrée, de conduite à scooter et les garanties d’assistance."
+    },
+    "pickReplacements": []
   }
 ]
