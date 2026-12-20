@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "100_individually_reviewed_remaining_guides_pending",
+  "status": "115_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -377,39 +377,57 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-filipinas.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-filipinas-guia-coberturas",
+      "notes": "Reviewed eTravel and 30-day entry, historical ES-PH fixture, PAGASA cyclone counts and RA10932 emergency deposits; corrected typhoon/dengue coverage."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-francia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-francia-guia-cobertura",
+      "notes": "EU France EHIC reimbursement and 112/15 reviewed; qualified visa and senior product claims."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-grecia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-grecia-guia-coberturas",
+      "notes": "Reviewed EHIC eligibility, ferry disruption, island evacuation, scooter and Viator commission."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-hungria.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-hungria-guia-coberturas",
+      "notes": "Reviewed Hungary public EHIC limitations, cruises and thermal treatment exclusions; commission clarified."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-india.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-india-guia-coberturas",
+      "notes": "Reviewed official India e-visa, altitude and medical access; removed coverage/payment guarantee."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-indonesia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-indonesia-guia-coberturas",
+      "notes": "Reviewed Indonesia evacuation, scuba, volcano activity and policy limits; qualified disaster medical benefits."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-islandia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-islandia-guia-coberturas",
+      "notes": "Reviewed Iceland EHIC eligibility, glacier and vehicle conditions; commission clarified."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-italia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-italia-guia-coberturas",
+      "notes": "Reviewed Italy EHIC, ski liability requirements and rescue, Schengen scope; qualified medical guarantees."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-japon.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-japon-guia-coberturas",
+      "notes": "MHLW medicines restrictions checked; clarified pseudoephedrine and codeine, payment, disaster insurance and EHIC."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-jubilados-solos.md",
@@ -425,19 +443,27 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-laponia.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-laponia-2027",
+      "notes": "Reviewed Traficom snowmobile requirements, operator-specific deductible example, EHIC and optional cold injury cover."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-maldivas.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-maldivas-guia-coberturas",
+      "notes": "Reviewed MAEC Maldives advice, possible transfers and scuba, nonrefundable cancellation limit."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-malta.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-malta-guia-coberturas",
+      "notes": "Reviewed Malta EHIC necessity (not emergency-only), scuba and ferries; added Viator disclosure."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-marruecos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-marruecos-guia-coberturas",
+      "notes": "Reviewed Morocco MAEC advice, TSE not applicable, Atlas activities and ferry itinerary; payment and commission corrected."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-de-80.md",
@@ -471,11 +497,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mexico.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-mexico-guia-coberturas",
+      "notes": "Reviewed Mexico MAEC advice, storm known-event exclusions, altitude, motor insurance and deposits."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mochileros.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-mochileros-guia-cobertura",
+      "notes": "Reviewed backpacker duration, extension from abroad, unattended belongings, adventure and eligibility; no universal availability."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-obligatorio.md",
@@ -744,5 +774,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 33
+  "remaining": 18
 }
