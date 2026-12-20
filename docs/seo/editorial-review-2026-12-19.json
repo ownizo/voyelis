@@ -10684,5 +10684,353 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-laponie",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage en Laponie 2027 : guide pratique",
+        "value": "Assurance voyage Laponie 2027 : motoneige, CEAM et secours"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Laponie 2027 : bien se protéger",
+        "value": "Assurance Laponie 2027 : motoneige et secours"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre voyage en Laponie pour 2027 : couverture médicale, motoneige, chiens de traîneau et conseils pour choisir votre assurance.",
+        "value": "Préparez la Laponie : accès aux soins publics, motoneige et franchise du prestataire, secours, traîneau et activités de neige."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| Clinique ou médecin privé en station | Non | Oui, dans la limite du plafond |",
+        "value": "| Clinique ou médecin privé en station | Hors régime public : non | Selon garanties, limites et exclusions |"
+      },
+      {
+        "expected": "Les autorités finlandaises appliquent une tolérance zéro concernant l'alcool sur les pistes.",
+        "value": "Ne conduisez pas après avoir bu de l’alcool. En Finlande, Traficom indique que la réglementation de conduite sous alcool s’applique aussi aux motoneiges, avec un seuil légal de 0,5 ‰ ([règles officielles](https://www.traficom.fi/en/drivers-and-vehicles/tips-traffic/snowmobiler-do-you-know-rules))."
+      },
+      {
+        "expected": "Les safaris en traîneaux à chiens ou à rennes sont généralement considérés comme des activités touristiques standards par les assureurs.",
+        "value": "Vérifiez les conditions de garantie pour les traîneaux à chiens ou à rennes, selon que vous êtes conducteur ou passager."
+      },
+      {
+        "expected": "Tout accident survenu sous l'emprise de l'alcool est quasi systématiquement exclu des garanties d'assurance",
+        "value": "Les accidents liés à l’alcool peuvent faire l’objet d’exclusions selon le contrat"
+      },
+      {
+        "expected": "Cochez les options pour les sports à risque si vous pratiquez la motoneige ou le ski.",
+        "value": "Vérifiez la liste des activités et les options requises ; cocher une option ne suffit pas à confirmer la couverture de la motoneige ou du ski."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"En safari, le conducteur doit en général avoir 18 ans et un permis voiture (catégorie B) valide ; les enfants prennent place dans le traîneau tiré par le guide. Gardez votre permis ou une copie sur vous.\"",
+        "value": "    a: \"Les prestataires exigent généralement 18 ans et un permis voiture valide. Les modalités de transport des enfants varient selon le programme et la météo ; vérifiez-les et emportez votre permis original.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-lapland",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Lapland 2027: Essential Winter Planning",
+        "value": "Lapland travel insurance 2027: snowmobiles, GHIC and winter rescue"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Lapland Travel Insurance 2027: Essential Guide",
+        "value": "Lapland travel insurance 2027: snowmobile and rescue"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Lapland in 2027? Learn how the EHIC/GHIC works, how to handle snowmobile excesses, and why specific winter sports cover is vital for your safety.",
+        "value": "Check EHIC/GHIC in Finland, Sweden and Norway, snowmobile operator excess, cold-weather activities, rescue and winter sports policy terms."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "provides access to public healthcare in Finland and Sweden on the same terms as local residents.",
+        "value": "can provide access to medically necessary public healthcare in Finland, Sweden and Norway for eligible holders on local terms ([NHSBSA card rules](https://www.nhsbsa.nhs.uk/get-healthcare-cover-travelling-abroad/where-you-can-use-your-card))."
+      },
+      {
+        "expected": "| Private clinic or doctor in a resort | No | Yes, within the limit |",
+        "value": "| Private clinic or doctor in a resort | No, outside the public system | Subject to limits and exclusions |"
+      },
+      {
+        "expected": "your standard personal liability insurance typically excludes motor vehicles, meaning it will not cover damage to a rented snowmobile.",
+        "value": "personal liability or medical cover should not be assumed to include damage to a rented motor vehicle."
+      },
+      {
+        "expected": "ensure your travel insurance includes an adventure sports extension to cover your own medical treatment following an accident.",
+        "value": "check that the specific snowmobile activity, licence and medical expenses are covered under the extension."
+      },
+      {
+        "expected": "which are generally covered under medical emergency clauses.",
+        "value": "which may require emergency treatment, subject to the insurance terms."
+      },
+      {
+        "expected": "You must add a [ski and winter sports travel insurance](key:ski) extension to your policy to ensure you are covered for emergency rescue, equipment loss and the specific excesses associated with winter sports.",
+        "value": "Check the [ski and winter sports travel insurance](key:ski) terms for the actual activity, rescue, equipment loss and excess; an extension alone does not guarantee every benefit."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"The EHIC works in the public healthcare systems of Finland, Sweden and Norway, and the UK GHIC in Finland and Sweden, on the same terms as for residents and with local patient fees. Neither covers private clinics, rescue or the trip home.\"",
+        "value": "    a: \"For eligible holders, EHIC and UK GHIC can be used in Finland, Sweden and Norway for medically necessary state care on local terms. They do not replace cover for private care, mountain rescue or repatriation.\""
+      },
+      {
+        "expected": "    a: \"On safaris the driver usually must be 18 and hold a valid car driving licence (category B); children ride in a sledge pulled by the guide. Carry your licence or a copy.\"",
+        "value": "    a: \"Operators generally require drivers to be 18 and hold a valid driving licence. Transport arrangements for children vary by programme and conditions. Check local licence rules and bring the original licence.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-tunisie",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Tunisie : guide pratique pour votre séjour",
+        "value": "Assurance voyage Tunisie : soins, convention et circuit dans le Sud"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Tunisie : garanties et conseils utiles",
+        "value": "Assurance voyage Tunisie : soins et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre voyage en Tunisie avec nos conseils sur l'assurance, les soins médicaux et les garanties indispensables pour votre itinéraire.",
+        "value": "Préparez Tunis, Djerba et Tozeur : CEAM non applicable, exception conventionnelle, frais médicaux, activités et évacuation depuis les zones éloignées."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Avant votre départ, vérifiez auprès de votre caisse d'assurance maladie si des accords de sécurité sociale spécifiques s'appliquent à votre situation.",
+        "value": "La convention franco-tunisienne peut toutefois s’appliquer à certains ressortissants tunisiens assurés en France au titre de leur activité ou du chômage indemnisé, en congé. Vérifiez le formulaire SE 351-04 et les conditions auprès du [Cleiss](https://www.cleiss.fr/particuliers/partir/vacances/tunisie.html) et de votre caisse."
+      },
+      {
+        "expected": "via Viator.",
+        "value": "via Viator, qui gère la réservation et le paiement."
+      },
+      {
+        "expected": "pour bénéficier de garanties spécifiques à votre profil.",
+        "value": "pour vérifier l’âge d’admission, les exclusions médicales et la durée."
+      },
+      {
+        "expected": "HelloSafe, en tant qu'intermédiaire, propose divers contrats",
+        "value": "HelloSafe, courtier en assurances, propose divers contrats"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-turquie",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Turquie : guide pratique pour vos soins et activités",
+        "value": "Assurance voyage Turquie : soins, convention et tourisme médical"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Turquie : guide et conseils santé",
+        "value": "Assurance voyage Turquie : soins et exclusions"
+      },
+      {
+        "field": "description",
+        "expected": "La carte européenne d’assurance maladie est inutile en Turquie. Découvrez comment couvrir vos frais médicaux, vos activités comme la montgolfière et les risques liés au tourisme médical.",
+        "value": "Vérifiez les droits aux soins en Turquie hors CEAM, les hôpitaux privés, la montgolfière et les exclusions liées au tourisme médical."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "L'Assurance maladie française ne prend en charge les soins d'urgence qu'à hauteur des tarifs français, ce qui laisse un reste à charge souvent très élevé dans les établissements privés locaux.",
+        "value": "Pour les assurés français en séjour temporaire, la caisse peut rembourser certains soins inopinés sur justificatifs ; ce n’est pas automatique. Vérifiez aussi l’éventuelle application de la convention franco-turque auprès du [Cleiss](https://www.cleiss.fr/particuliers/partir/vacances/turquie.html)."
+      },
+      {
+        "expected": "Cela permet à votre assureur de régler les frais d'hospitalisation directement auprès de l'établissement, vous évitant ainsi d'avancer des sommes importantes.",
+        "value": "L’assistance peut organiser une garantie de paiement pour une hospitalisation couverte ; le paiement direct n’est pas systématique."
+      },
+      {
+        "expected": "excluent systématiquement les soins programmés à l'étranger. Par conséquent, les complications post-opératoires ou les réhospitalisations liées à ces interventions ne seront pas couvertes.",
+        "value": "excluent généralement les soins programmés à l’étranger et leurs complications. Vérifiez la rédaction exacte de l’exclusion, sans supposer qu’une complication est couverte."
+      },
+      {
+        "expected": "| Séismes | Les soins médicaux sont couverts, mais vérifiez les clauses d'interruption de séjour liées aux [catastrophes naturelles](key:natural-disasters) |",
+        "value": "| Séismes | Vérifiez les frais médicaux et l’interruption de séjour liés aux [catastrophes naturelles](key:natural-disasters) |"
+      },
+      {
+        "expected": "| Problèmes digestifs | Les frais liés à une gastro-entérite ou une insolation sont couverts comme maladie classique |",
+        "value": "| Problèmes digestifs | Vérifiez les soins d’urgence, exclusions et franchise |"
+      },
+      {
+        "expected": "il est impératif de déclarer vos [maladies préexistantes](key:pre-existing) lors de la souscription pour éviter tout refus de garantie.",
+        "value": "répondez aux questions de l’assureur sur vos [maladies préexistantes](key:pre-existing) et obtenez confirmation si nécessaire."
+      },
+      {
+        "expected": "afin de bénéficier de plafonds de frais médicaux adaptés et d'une assistance rapatriement robuste.",
+        "value": "afin de comparer les plafonds, l’assistance et les exclusions, sans présumer l’admission."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Non, la Turquie n’est ni dans l’UE ni dans l’EEE. Hors d’Europe, l’Assurance maladie ne rembourse les soins urgents qu’au tarif français et jamais le rapatriement : l’assurance voyage reste la solution fiable.\"",
+        "value": "    a: \"Non, la CEAM ne s’applique pas. Un remboursement de soins inopinés est parfois possible auprès de la caisse française ; une convention peut s’appliquer à certains assurés. Vérifiez séparément le rapatriement.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-turkey",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Turkey: Medical Care, Activities and Costs",
+        "value": "Turkey travel insurance: medical care, activity exclusions and real UK quotes"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Turkey: Medical Cover & Costs Guide",
+        "value": "Turkey travel insurance: medical cover and UK prices"
+      },
+      {
+        "field": "description",
+        "expected": "Learn why your EHIC/GHIC is invalid in Turkey, how to access private medical care, and guidance on insuring activities like Cappadocia balloon flights and pre-existing conditions.",
+        "value": "Check healthcare outside EHIC/GHIC, planned treatment exclusions, Cappadocia balloon flights and six historical UK quote examples for Turkey."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Tourists are typically treated in private hospitals, which charge full market rates for medical care. Having comprehensive travel insurance is essential to ensure your insurer can arrange direct payment to these facilities.",
+        "value": "Private hospitals may charge significant fees. Check whether emergency assistance can arrange a payment guarantee for covered treatment; do not assume direct payment."
+      },
+      {
+        "expected": "a assistance line",
+        "value": "an assistance line"
+      },
+      {
+        "expected": "These figures illustrate the range of available cover:",
+        "value": "These historical HelloSafe quotes, without cancellation cover, show the displayed limits, not confirmed individual eligibility:"
+      },
+      {
+        "expected": "strictly exclude planned medical treatments and any subsequent complications.",
+        "value": "generally exclude planned procedures abroad and related complications; check the precise wording."
+      },
+      {
+        "expected": "Usually covered if you are a passenger with a licensed operator, but check your specific policy.",
+        "value": "Check whether the activity as a passenger with a licensed operator is listed or excluded."
+      },
+      {
+        "expected": "Medical costs arising from [natural disasters](key:natural-disasters) are generally covered, though trip disruption benefits vary by provider.",
+        "value": "Check injury treatment and trip disruption provisions for [natural disasters](key:natural-disasters)."
+      },
+      {
+        "expected": "Common issues like heatstroke or gastroenteritis are treated as standard illnesses.",
+        "value": "Heat-related or gastrointestinal illness may require emergency medical care; check terms and excess."
+      },
+      {
+        "expected": "ensure you declare them during the quote process to avoid claim denials.",
+        "value": "answer the insurer’s questions accurately and verify whether they are covered."
+      },
+      {
+        "expected": "We have reviewed these requirements for 12 months of travel planning, ensuring that travellers aged 65 and above have access to the necessary 30 days or more of coverage for their 2027 trips.",
+        "value": "Check eligibility for your actual age and trip duration, including any medical exclusions. The historical example for a 35-year-old does not confirm availability for older travellers."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Turkey is not in the EU or the EEA, so the European card and the UK GHIC are not accepted. Travel insurance is the only way to cover medical costs.",
+        "value": "    a: No, EHIC/GHIC do not apply in Turkey. Check any other health entitlement or private cover separately, especially for emergency treatment and evacuation."
+      },
+      {
+        "expected": "    a: \"In our live quotes of 10 December 2026 for a UK resident aged 35 travelling from 1 to 14 March 2027, six policies were offered, from £28.93 (MGEN WorldSecure Basic) to £63.73 (MGEN Go Explore +). Mutuaide Safe Start, which lists pre-existing conditions as covered, cost £60.79.\"",
+        "value": "    a: \"Six HelloSafe offers for a UK resident aged 35, 1–14 March 2027 without cancellation, were displayed on 10 December 2026: £28.93 to £63.73. Safe Start was £60.79; its pre-existing-condition indicator does not establish cover for a particular condition.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Turkey is outside the EHIC and GHIC area, so a European health card is useless there, and tourists are usually treated in private hospitals at private prices. Travel insurance for Turkey is not required for most visitors but is strongly advisable. On 10 Dec 2026, 14 days for a UK resident started at £28.93.",
+      "value": "EHIC/GHIC do not apply in Turkey. Check medical and evacuation benefits, planned treatment exclusions and visa-specific requirements. A historical HelloSafe quote for a UK resident aged 35 from 1–14 March 2027 without cancellation started at £28.93 on 10 December 2026; this is not a guaranteed price or cover."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-madagascar",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Madagascar : garanties et points de vigilance",
+        "value": "Assurance voyage Madagascar : soins, parcs éloignés et cyclones"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Madagascar : guide et conseils pratiques",
+        "value": "Assurance voyage Madagascar : soins et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour à Madagascar : soins, rapatriement, risques liés aux déplacements et conseils pour choisir votre assurance voyage avec Voyelis.",
+        "value": "Préparez Antananarivo, Nosy Be et les parcs : frais médicaux, secours depuis les zones isolées, transports, météo et conditions de rapatriement."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Il n'existe pas de [CEAM](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) pour Madagascar ; évaluez surtout le coût d’une évacuation depuis une zone isolée et la garantie de paiement auprès d’un hôpital adapté.",
+        "value": "La [CEAM](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) ne s’applique pas à Madagascar ; demandez à votre caisse si un remboursement de soins inopinés est possible. Vérifiez aussi les conditions de transfert depuis les zones isolées et de paiement hospitalier."
+      },
+      {
+        "expected": "Si vous avez un âge élevé",
+        "value": "Si vous voyagez après 65 ans"
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats",
+        "value": "Voyelis présente les offres du courtier HelloSafe, qui commercialise les contrats"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-senegal",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Sénégal : bien choisir ses garanties",
+        "value": "Assurance voyage Sénégal : Dakar, Petite-Côte et évacuation sanitaire"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Sénégal : guide et comparatif",
+        "value": "Assurance voyage Sénégal : soins et assistance"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour au Sénégal : soins, assistance, risques, exclusions et conseils pour comparer les contrats d'assurance voyage adaptés à votre itinéraire.",
+        "value": "Vérifiez les frais médicaux à Dakar et les transferts depuis Saint-Louis ou le Saloum, les excursions en pirogue et les exclusions de votre contrat."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La Carte européenne d'assurance maladie (CEAM) ne s'applique pas au Sénégal ; examinez le réseau d'assistance médicale à Dakar et les modalités de transfert depuis d'autres régions.",
+        "value": "La carte européenne d’assurance maladie (CEAM) ne s’applique pas au Sénégal. Vérifiez auprès de votre caisse la possibilité de remboursement des soins inopinés, selon votre situation, et les modalités de transfert vers une structure adaptée depuis les régions éloignées."
+      },
+      {
+        "expected": "Si vous avez un âge élevé",
+        "value": "Si vous voyagez après 65 ans"
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats",
+        "value": "Voyelis présente les offres du courtier HelloSafe, qui commercialise les contrats"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
   }
 ]
