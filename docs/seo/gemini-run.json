@@ -1,6 +1,6 @@
 {
   "locale": "es",
-  "limit": 40,
-  "batches": 4,
-  "request": "Draft 133 Spanish guides and commercial pages in checkpointed batches using existing free Gemini API; separate review branch; no production publication."
+  "limit": 19,
+  "batches": 1,
+  "request": "Revalidate 19 saved Spanish drafts already repaired locally; preserve all accepted pages and use no additional Gemini calls if validation succeeds; no publication."
 }
