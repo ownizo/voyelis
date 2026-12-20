@@ -3,7 +3,7 @@ import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import { GROWTH, isGrowthLocale, toolPath } from '../i18n/travel-growth';
 import ArticleCard from '../components/ArticleCard.astro';
-import CtaBanner from '../components/CtaBanner.astro';
+import ArticleSalesCta from '../components/ArticleSalesCta.astro';
 import PageImage from '../components/PageImage.astro';
 import ProductPicks from '../components/ProductPicks.astro';
 import DirectAnswer from '../components/DirectAnswer.astro';
@@ -66,7 +66,7 @@ const crumbs = breadcrumbLd([
 ]);
 ---
 
-<Layout locale={locale} title={post.data.seoTitle ?? post.data.title} description={post.data.description} type="article" alternates={{ ...alternates, [locale]: self }} jsonLd={[articleLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]} page={{ type: 'guide', slug: post.data.translationKey, category: post.data.category }}>
+<Layout articleQuoteHref={ctaHref} locale={locale} title={post.data.seoTitle ?? post.data.title} description={post.data.description} type="article" alternates={{ ...alternates, [locale]: self }} jsonLd={[articleLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]} page={{ type: 'guide', slug: post.data.translationKey, category: post.data.category }}>
     <article>
         <header class="horizon">
             <div class="container-vy pb-10 pt-10 sm:pb-12 sm:pt-20">
@@ -85,6 +85,7 @@ const crumbs = breadcrumbLd([
                 </p>
             </div>
         </header>
+        <div class="container-vy mb-8"><ArticleSalesCta locale={locale} href={ctaHref} position="top" /></div>
 
         {post.data.answer && <DirectAnswer text={post.data.answer} locale={locale} />}
         {post.data.quoteWidget && <GuideQuote locale={locale} defaults={compare} />}
@@ -95,6 +96,7 @@ const crumbs = breadcrumbLd([
             <div class="min-w-0 max-w-[720px]">
                 {image && <PageImage image={image} locale={locale} class="mb-10" />}
                 <div class="prose-vy"><Content /></div>
+                <div class="mt-10"><ArticleSalesCta locale={locale} href={ctaHref} position="body" /></div>
                 {isGrowthLocale(locale) && <aside class="mt-8 rounded-3xl border border-ink/10 bg-mist p-5">
                     <p class="font-bold">{GROWTH[locale].toolsTitle}</p>
                     <div class="mt-3 flex flex-wrap gap-3">
@@ -151,7 +153,7 @@ const crumbs = breadcrumbLd([
                 </aside>
             </div>
             <aside class="hidden lg:block">
-                <div class="sticky top-28 space-y-6">
+                <div class="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto space-y-6 p-1"><ArticleSalesCta locale={locale} href={ctaHref} position="aside" />
                     {
                         toc.length > 0 && (
                             <nav aria-label={g.inThisGuide}>
@@ -168,20 +170,16 @@ const crumbs = breadcrumbLd([
                             </nav>
                         )
                     }
-                    <div class="rounded-3xl bg-ink p-6 text-paper">
-                        <p class="font-bold">{ui.cta.asideTitle}</p>
-                        <p class="mt-2 text-sm text-paper/70">{ui.cta.asideText}</p>
-                        <a href={ctaHref} data-cta="aside" class="btn-cta mt-5 w-full">{ui.cta.button}</a>
-                    </div>
+
                 </div>
             </aside>
         </div>
     </article>
 
-    <section class="container-vy mt-24">
+    <div class="container-vy mt-16"><ArticleSalesCta locale={locale} href={ctaHref} position="final" /></div>
+    <section class="container-vy mt-12">
         <h2 class="text-2xl">{g.keepReading}</h2>
         <div class="mt-8 grid gap-5 md:grid-cols-3">{related.map((p) => <ArticleCard post={p} />)}</div>
     </section>
 
-    <CtaBanner locale={locale} />
 </Layout>
