@@ -39,7 +39,7 @@ No existe un precio único para un seguro de viaje; el coste varía significativ
 Las aseguradoras clasifican los países por zonas de riesgo médico. Europa suele ser la opción más económica, mientras que la cobertura mundial tiene un coste superior. Estados Unidos y Canadá cuentan con tarifas diferenciadas debido al elevado coste de la asistencia sanitaria privada en Norteamérica, lo que obliga a las aseguradoras a ajustar sus primas al alza.
 
 ### Duración y frecuencia
-La duración del viaje es un factor determinante en la prima. Si realizas múltiples desplazamientos al año, una [póliza anual multiviaje](/es/guias/seguro-de-viaje-anual) suele ser más rentable que contratar seguros individuales para cada escapada.
+La duración del viaje es un factor determinante en la prima. Si realizas múltiples desplazamientos al año, una [póliza anual multiviaje](/es/guias/seguro-de-viaje-anual-multiviaje-guia-practica) suele ser más rentable que contratar seguros individuales para cada escapada.
 
 ### Edad del viajero
 El riesgo estadístico aumenta con la edad, lo que provoca que las primas suban a partir de ciertos umbrales. Por el contrario, los menores de edad suelen tener tarifas reducidas o incluso pueden ser incluidos sin coste adicional en las pólizas de sus padres.

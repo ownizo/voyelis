@@ -55,7 +55,7 @@ Las pólizas distinguen principalmente entre dos tipos de cobertura:
 
 **Cualquier motivo justificado.** Algunas pólizas ofrecen una cobertura más amplia, incluyendo cualquier imprevisto ajeno a tu voluntad que puedas acreditar documentalmente. Estas suelen incluir una franquicia mayor.
 
-Si buscas mayor flexibilidad, puedes consultar nuestra guía sobre el [seguro de cancelación por cualquier motivo (CFAR)](/es/guias/seguro-cancelacion-por-cualquier-motivo) y nuestra comparativa detallada sobre [motivos tasados, causa justificada o cualquier motivo](/es/guias/guia-tipos-seguro-cancelacion-viaje).
+Si buscas mayor flexibilidad, puedes consultar nuestra guía sobre el [seguro de cancelación por cualquier motivo (CFAR)](/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica) y nuestra comparativa detallada sobre [motivos tasados, causa justificada o cualquier motivo](/es/guias/guia-tipos-seguro-cancelacion-viaje).
 
 Nota: Un motivo que ya existía al momento de contratar la póliza o que era previsible nunca estará cubierto. Tampoco se reembolsan cancelaciones por simple cambio de opinión.
 
@@ -72,7 +72,7 @@ Debes declarar el **coste total del viaje para todo el grupo**, incluyendo lo qu
 - **Solo cancelación:** Útil si ya cuentas con cobertura médica (por ejemplo, a través de una póliza anual).
 - **Seguro de viaje completo con cancelación:** La opción más práctica para la mayoría de los viajeros, ya que centraliza la asistencia médica y la cancelación en una sola póliza.
 
-Antes de decidir, revisa si tu [seguro de viaje de tarjeta de crédito](/es/guias/seguro-de-viaje-tarjeta-de-credito) ya incluye esta protección y cuáles son sus límites.
+Antes de decidir, revisa si tu [seguro de viaje de tarjeta de crédito](/es/guias/seguro-de-viaje-tarjeta-de-credito-analisis-cobertura) ya incluye esta protección y cuáles son sus límites.
 
 ## Pasos para realizar una reclamación
 

@@ -59,7 +59,7 @@ En nuestro comparador, puedes añadir **Estados Unidos** como destino para filtr
 
 ## La realidad de las tarjetas de crédito
 
-Aunque muchas tarjetas premium incluyen seguros, sus límites suelen ser insuficientes para los costes médicos estadounidenses. Es vital que leas nuestra [guía del seguro de la tarjeta](/es/guias/seguro-de-viaje-tarjeta-de-credito) antes de asumir que estás protegido.
+Aunque muchas tarjetas premium incluyen seguros, sus límites suelen ser insuficientes para los costes médicos estadounidenses. Es vital que leas nuestra [guía del seguro de la tarjeta](/es/guias/seguro-de-viaje-tarjeta-de-credito-analisis-cobertura) antes de asumir que estás protegido.
 
 ## Protocolo ante una emergencia
 

@@ -55,7 +55,7 @@ Aunque es más amplia, no es una cancelación libre: el hecho debe ser real y es
 
 ## 3. Cancelación por cualquier motivo (CFAR)
 
-Esta modalidad, conocida como *Cancel for Any Reason* (CFAR), no requiere justificación ni presentación de pruebas médicas o legales. A cambio de esta libertad, el reembolso es parcial, oscilando habitualmente entre el 50 % y el 75 % del importe. Los plazos para contratar esta cobertura son muy estrictos. Puedes profundizar en nuestra [guía del CFAR](/es/guias/seguro-cancelacion-por-cualquier-motivo).
+Esta modalidad, conocida como *Cancel for Any Reason* (CFAR), no requiere justificación ni presentación de pruebas médicas o legales. A cambio de esta libertad, el reembolso es parcial, oscilando habitualmente entre el 50 % y el 75 % del importe. Los plazos para contratar esta cobertura son muy estrictos. Puedes profundizar en nuestra [guía del CFAR](/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica).
 
 ## Comparativa de coberturas
 
