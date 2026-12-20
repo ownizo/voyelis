@@ -65,7 +65,12 @@
             vyTrack('homepage_quote_cta_click', { cta_position: a.dataset.cta ?? 'link', destinations: url.searchParams.get('destinations') ?? '', purpose: url.searchParams.get('purpose') ?? '' });
             return;
         }
-        if (ctx.page_type !== 'guide' && ctx.page_type !== 'product') return;
+        if (ctx.page_type !== 'guide' && ctx.page_type !== 'product') {
+            if (document.querySelector('[data-article-sales="listing"]') && url.origin === location.origin && comparePaths.has(url.pathname)) {
+                vyTrack('guide_listing_quote_cta_click', { cta_position: a.dataset.cta ?? 'link' });
+            }
+            return;
+        }
         const toCompare = url.origin === location.origin && (comparePaths.has(url.pathname) || (url.pathname === location.pathname && url.hash === '#compare-form'));
         if (!toCompare) return;
         vyTrack('article_to_comparator_click', { cta_position: a.dataset.cta ?? a.closest('[data-cta]')?.getAttribute('data-cta') ?? 'link', destinations: url.searchParams.get('destinations') ?? '', purpose: url.searchParams.get('purpose') ?? '' });
