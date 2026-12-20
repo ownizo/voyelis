@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "six_commercial_pages_reviewed_remaining_guides_pending",
+  "status": "12_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -49,7 +49,9 @@
     },
     {
       "path": "src/content/guides/es/cuanta-cobertura-medica-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cobertura-medica-seguro-de-viaje-recomendada",
+      "notes": "Reviewed limits and cost categories, Schengen Visa Code Article 15 and EU TSE; distinguished guidance from guarantee, corrected FAQ and direct payment/sorting claims."
     },
     {
       "path": "src/content/guides/es/cuanto-cuesta-un-seguro-de-viaje.md",
@@ -117,7 +119,9 @@
     },
     {
       "path": "src/content/guides/es/repatriacion-evacuacion-medica.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-repatriacion-evacuacion-medica-seguro-viaje",
+      "notes": "Reviewed medical transfer, prior authorisation and emergency priority, limitations of TSE and contract-specific costs; EU TSE official source checked."
     },
     {
       "path": "src/content/guides/es/reserva-anticipada-verano-2027-seguro-de-viaje.md",
@@ -237,7 +241,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-embarazo.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-y-embarazo-guia-cobertura",
+      "notes": "Reviewed entire page and FAQ/medical advice; NHS travel-in-pregnancy guidance checked; qualified pregnancy/newborn coverage and medical suitability."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-enfermedades-preexistentes.md",
@@ -321,11 +327,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-diabetes.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-mayores-diabetes-guia",
+      "notes": "Reviewed full page, SEO and FAQ, clarified diagnosis coverage and treatment decisions; CDC travel diabetes guidance checked."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-enfermedades-cronicas.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-mayores-patologias-cronicas",
+      "notes": "Reviewed diagnosis, limits and exclusions, health questionnaire, FAQ and confirmation; EU TSE and MoneyHelper pre-existing conditions guidance checked."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-estados-unidos.md",
@@ -333,7 +343,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-problemas-cardiacos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-mayores-antecedentes-cardiacos",
+      "notes": "Reviewed medical suitability, contract and exclusions, FAQ and consent/confirmation; EU TSE and pre-existing conditions guidance checked."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mexico.md",
@@ -556,5 +568,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 127
+  "remaining": 121
 }
