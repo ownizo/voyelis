@@ -2761,5 +2761,329 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-camboya",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "los viajeros españoles y latinoamericanos deben cumplir con los siguientes trámites",
+        "value": "los viajeros deben comprobar los siguientes trámites según su nacionalidad y punto de entrada"
+      },
+      {
+        "expected": "Ante patologías graves, la práctica habitual es la evacuación médica a Bangkok o Singapur.",
+        "value": "Ante patologías graves puede resultar necesario un traslado a un centro especializado, incluso fuera del país."
+      },
+      {
+        "expected": "El dengue está cubierto por las pólizas de viaje estándar.",
+        "value": "El tratamiento del dengue puede estar cubierto si cumple las condiciones de enfermedad, vigencia y exclusiones de la póliza."
+      },
+      {
+        "expected": "Las clínicas privadas suelen exigir el pago inmediato o una garantía de pago antes de iniciar el tratamiento.",
+        "value": "Las clínicas privadas pueden exigir anticipos o garantía de pago; comprueba el procedimiento con la asistencia."
+      },
+      {
+        "expected": "Verifique siempre las recomendaciones del",
+        "value": "Verifique siempre las recomendaciones vigentes del"
+      },
+      {
+        "expected": "con fechas de viaje del 1 al 14 de marzo de 2027:",
+        "value": "con fechas de viaje del 1 al 14 de marzo de 2027 y sin cancelación:"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "El seguro de viaje no es obligatorio para Camboya, pero fuera de Phnom Penh y Siem Reap la atención médica es limitada y los casos graves suelen evacuarse a Bangkok, algo que solo paga una póliza con evacuación sin límite. Necesitas visado (e-visa o a la llegada) y la tarjeta e-Arrival gratuita. El 10/12/2026, 14 días costaban desde 33,34 € con cobertura médica de 300.000 € (residencia en España).",
+      "value": "En Camboya, la atención sanitaria puede ser limitada fuera de las ciudades principales. Revisa la evacuación autorizada y el límite de repatriación. Consulta el visado, e-Arrival y accesos fronterizos según tu nacionalidad. El 10/12/2026, una consulta para residente en España de 35 años, del 1 al 14 de marzo de 2027, sin cancelación, mostraba ofertas desde 33,34 € con 300.000 € de gastos médicos."
+    }
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-canada",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Los planes provinciales de salud no cubren a los extranjeros y la Seguridad Social española no tiene convenios de asistencia sanitaria recíproca en este país, por lo que cualquier percance médico debe ser abonado directamente por el viajero.",
+        "value": "Los visitantes sin derecho a los planes provinciales pueden recibir facturas por atención médica; la TSE no se aplica en Canadá."
+      },
+      {
+        "expected": "siempre que cumplan los requisitos de solvencia.",
+        "value": "siempre que estén admitidas conforme a los requisitos específicos del IRCC, incluida la autorización pertinente y la emisión de la póliza para actividad aseguradora en Canadá."
+      },
+      {
+        "expected": "contar con él es la única forma de evitar una deuda médica inasumible.",
+        "value": "conviene comparar la asistencia médica y repatriación según el riesgo financiero."
+      },
+      {
+        "expected": "Los padres y abuelos de ciudadanos o residentes permanentes canadienses",
+        "value": "Los padres y abuelos de anfitriones que cumplen los requisitos del IRCC"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-canarias-desde-peninsula",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Al ser residente en España, dispones de acceso a la sanidad pública nacional.",
+        "value": "Si tienes derecho a la asistencia sanitaria pública española, puedes utilizarla también en Canarias."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-china",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "que garantice el pago directo a los centros hospitalarios para evitar desembolsos elevados.",
+        "value": "cómo coordina la garantía de pago con los centros hospitalarios y cuándo debes adelantar gastos."
+      },
+      {
+        "expected": "a través de Viator, quienes gestionan las reservas de forma independiente.",
+        "value": "a través de Viator, que gestiona las reservas y el pago de forma independiente; Voyelis puede recibir una comisión."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-colombia",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "La asistencia sanitaria en Colombia para extranjeros se gestiona principalmente a través de centros privados.",
+        "value": "La TSE no se aplica en Colombia; comprueba el acceso y los costes de los centros sanitarios públicos o privados."
+      },
+      {
+        "expected": "Asegúrate de que la aseguradora gestione el pago directo a los centros médicos.",
+        "value": "Consulta cuándo puede coordinar una garantía de pago y cuándo procede el reembolso."
+      },
+      {
+        "expected": "a través de Viator. Para viajeros",
+        "value": "a través de Viator, que gestiona las reservas y el pago; Voyelis puede recibir una comisión. Para viajeros"
+      },
+      {
+        "expected": "Voyelis facilita la comparación de pólizas comercializadas por HelloSafe, actuando como intermediario.",
+        "value": "Voyelis facilita una comparación informativa de pólizas comercializadas a través de HelloSafe, que actúa como intermediario."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-costa-rica",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "entidad que gestiona las reservas y pagos de forma independiente.",
+        "value": "entidad que gestiona las reservas y pagos de forma independiente; Voyelis puede recibir una comisión."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-covid",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "la mayoría de las pólizas tratan la COVID-19 como cualquier otra enfermedad.",
+        "value": "algunas pólizas tratan la COVID-19 como otras enfermedades, mientras que otras prevén condiciones o exclusiones específicas."
+      },
+      {
+        "expected": "| Tratamiento médico en el extranjero | Cubierto como enfermedad |",
+        "value": "| Tratamiento médico en el extranjero | Puede cubrirse como enfermedad, dentro del contrato |"
+      },
+      {
+        "expected": "| Repatriación médica | Cubierta |",
+        "value": "| Repatriación médica | Si está contratada, indicada y autorizada |"
+      },
+      {
+        "expected": "| Cancelación por enfermedad propia | Cubierta si hay certificado médico |",
+        "value": "| Cancelación por enfermedad propia | Si el motivo está cubierto y se cumplen los requisitos documentales |"
+      },
+      {
+        "expected": "prestando especial atención a los 19 puntos clave de exclusión que suelen aparecer en la letra pequeña de los contratos.",
+        "value": "prestando especial atención a las exclusiones y condiciones de cada garantía."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-crucero",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "| Pérdida de la salida | Cubre los gastos para incorporarte al barco en el siguiente puerto si pierdes el embarque por una causa justificada |",
+        "value": "| Pérdida de la salida | Posible reembolso para incorporarte al barco si el motivo y el gasto están cubiertos |"
+      },
+      {
+        "expected": "| Confinamiento en camarote | Indemnización diaria si el médico de a bordo ordena tu aislamiento en el camarote |",
+        "value": "| Confinamiento en camarote | Posible indemnización diaria si la garantía contempla el aislamiento ordenado médicamente |"
+      },
+      {
+        "expected": "| Escala cancelada | Compensación económica si se suprime una parada programada en tu itinerario |",
+        "value": "| Escala cancelada | Posible compensación si la garantía cubre la causa |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. El centro médico del barco es privado y la tarjeta no se acepta a bordo, ni siquiera en aguas europeas. Solo un seguro de viaje cubre la atención a bordo.",
+        "value": "    a: \"La TSE no cubre asistencia privada a bordo. Comprueba otras coberturas disponibles y si tu seguro admite cruceros, asistencia a bordo y evacuación.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-cuba",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Es importante recordar que la Tarjeta Sanitaria Europea (TSE) no tiene validez en Cuba.",
+        "value": "La TSE no tiene validez en Cuba. El Ministerio de Exteriores indica que los viajeros españoles deben llevar seguro médico aceptado en el país, además de pasaporte, visado, código QR y billete de ida y vuelta; verifica las condiciones de tu nacionalidad."
+      },
+      {
+        "expected": "quien gestiona directamente las reservas y pagos.",
+        "value": "que gestiona directamente las reservas y pagos; Voyelis puede recibir una comisión."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-dubai-emiratos",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "se basa exclusivamente en un sistema de hospitales privados con costes elevados para los extranjeros.",
+        "value": "incluye centros públicos y privados, con posibles facturas elevadas para visitantes sin cobertura."
+      },
+      {
+        "expected": "Es vital que tu póliza incluya el pago directo a centros médicos para evitar adelantar grandes sumas de dinero.",
+        "value": "Comprueba si la asistencia puede gestionar una garantía de pago con el centro y qué gastos deberías adelantar."
+      },
+      {
+        "expected": "Este visado de entradas múltiples tiene requisitos específicos que suelen exigir un seguro médico emitido directamente en Emiratos.",
+        "value": "Para este visado de entradas múltiples, la ICP especifica un seguro médico emitido en Emiratos con vigencia de 180 días; verifica los requisitos al solicitarlo."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-egipto",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "| Gastroenteritis, calor | Cubiertos como enfermedad; es vital el pago directo por la asistencia |",
+        "value": "| Gastroenteritis, calor | Comprueba si la enfermedad está cubierta y si puede coordinarse el pago |"
+      },
+      {
+        "expected": "| Dengue en el mar Rojo | Cubierto como enfermedad; tome medidas preventivas contra mosquitos |",
+        "value": "| Dengue en el mar Rojo | Comprueba las condiciones de enfermedad y exclusiones; toma medidas preventivas contra mosquitos |"
+      },
+      {
+        "expected": "las pólizas son comercializadas por HelloSafe.",
+        "value": "HelloSafe actúa como intermediario; las aseguradoras proporcionan las coberturas según las condiciones."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "            - \"Acepta viajeros de hasta 99 años\"",
+        "value": "            - \"Edad máxima del catálogo: 99 años; sujeta a elegibilidad\""
+      },
+      {
+        "expected": "            - \"Acepta viajeros de hasta 98 años\"",
+        "value": "            - \"Edad máxima del catálogo: 98 años; sujeta a elegibilidad\""
+      },
+      {
+        "expected": "            - \"Enfermedades preexistentes indicadas como cubiertas (con condiciones)\"\n            - \"Cancelación por cualquier motivo justificado, hasta 12.000 €\"",
+        "value": "            - \"Consulta estabilidad y exclusiones de enfermedades preexistentes\"\n            - \"Cancelación hasta 12.000 € si el motivo cumple las condiciones\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-escapadas-fin-de-semana",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Si tu destino es Londres, debes consultar las condiciones actuales de acceso y el sistema ETA.",
+        "value": "Si tu destino es Londres, consulta los requisitos ETA según nacionalidad; la TSE también puede dar acceso a asistencia necesaria del NHS si tienes derecho a ella, con las reglas locales."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-espana",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "tienes derecho a solicitar ser trasladado a un centro público, aunque lo más recomendable es contactar con tu aseguradora de viaje antes de recibir atención.",
+        "value": "pregunta por la posibilidad de acudir o ser trasladado a un centro público cuando sea clínicamente seguro; en una urgencia no demores la atención."
+      },
+      {
+        "expected": "| Incendios forestales | Gastos médicos cubiertos; revisa si la interrupción del viaje está incluida",
+        "value": "| Incendios forestales | Comprueba gastos médicos e interrupción del viaje"
+      },
+      {
+        "expected": "obligación de denuncia en 24 horas",
+        "value": "plazo de denuncia que indique el contrato"
+      },
+      {
+        "expected": "Si tu nacionalidad requiere un visado para entrar en España, el consulado exigirá obligatoriamente una póliza",
+        "value": "Si solicitas un visado uniforme Schengen, se exige en general una póliza"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Sí, para los europeos, en los centros de salud y hospitales públicos, en las mismas condiciones que los residentes. No la aceptan las clínicas privadas y no cubre repatriación ni cancelación.",
+        "value": "    a: \"Sí, si tienes derecho a la TSE, para asistencia médicamente necesaria en el sistema público según las condiciones y copagos locales. No cubre asistencia privada ni repatriación.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-estados-unidos",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Los centros médicos pueden exigir una garantía de pago o depósito antes de iniciar cualquier tratamiento que no sea una emergencia vital.",
+        "value": "Los centros médicos pueden solicitar pago o garantía. En urgencias, EMTALA exige a los hospitales sujetos a la ley evaluación y estabilización, o traslado apropiado, independientemente de la capacidad de pago; esto no implica gratuidad."
+      },
+      {
+        "expected": "Debe cubrir el traslado sanitario a coste real.",
+        "value": "Compara los límites y la autorización del traslado sanitario."
+      },
+      {
+        "expected": "especialmente si planeas conducir o realizar actividades deportivas.",
+        "value": "especialmente para actividades cubiertas; la responsabilidad civil del automóvil es independiente."
+      },
+      {
+        "expected": "para un viaje de dos semanas (para un viajero de 35 años residente en España).",
+        "value": "para un viajero de 35 años residente en España, del 1 al 14 de marzo de 2027, sin cobertura de cancelación."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. Ni la ESTA ni el visado de turista lo exigen. Pero los hospitales estadounidenses cobran el coste completo a los no residentes, así que viajar sin un límite médico alto es un gran riesgo económico.",
+        "value": "    a: \"No se exige generalmente para ESTA ni el visado turístico. La asistencia médica puede generar facturas elevadas; el derecho a asistencia de urgencia no significa gratuidad.\""
+      },
+      {
+        "expected": "    a: No. La TSE solo cubre la sanidad pública en Europa. Fuera de Europa, solo un seguro de viaje te protege.",
+        "value": "    a: \"No. La TSE no se aplica en Estados Unidos; comprueba otras coberturas médicas y repatriación válidas para tu viaje.\""
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "Para Estados Unidos elige un límite de gastos médicos alto, pago directo al hospital y repatriación a coste real: la Tarjeta Sanitaria Europea no sirve allí. En nuestro comparador, el 10 de diciembre de 2026, las pólizas con al menos 300.000 € de gastos médicos costaban **desde 44,30 € para dos semanas** (viajero de 35 años residente en España).",
+      "value": "En EE. UU. compara un límite médico adecuado, el procedimiento de pago y repatriación; la TSE no se aplica. El 10 de diciembre de 2026, una consulta para un residente en España de 35 años, del 1 al 14 de marzo de 2027 sin cancelación, mostraba ofertas con al menos 300.000 € de gastos médicos desde **44,30 €**."
+    }
   }
 ]
