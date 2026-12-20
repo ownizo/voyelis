@@ -11125,5 +11125,173 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/croisiere-nil-apres-60-ans",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Croisière sur le Nil après 60 ans : conseils pour organiser votre voyage sereinement",
+        "value": "Croisière sur le Nil après 60 ans : préparer le séjour"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Croisière sur le Nil après 60 ans : guide de préparation",
+        "value": "Croisière sur le Nil après 60 ans : itinéraire et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre croisière sur le Nil après 60 ans : itinéraire, rythme, budget et assurance voyage pour un séjour serein entre Louxor et Assouan.",
+        "value": "Préparez votre croisière entre Louxor et Assouan : rythme des visites, accès au navire, budget, assistance médicale et conditions d’assurance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En matière de couverture, consultez",
+        "value": "Vérifiez aussi les zones déconseillées dans les [conseils de sécurité pour l’Égypte](https://www.diplomatie.gouv.fr/fr/information-par-pays/egypte/conseils-aux-voyageurs-securite), ainsi que les moyens de rejoindre un établissement médical depuis le bateau. En matière de couverture, consultez"
+      },
+      {
+        "expected": "Exigez des garanties adaptées à vos dates, à votre résidence et à votre âge.",
+        "value": "Vérifiez l’éligibilité à votre âge, votre résidence, la durée et les escales, ainsi que l’inclusion effective de la croisière."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/visiter-japon-apres-65-ans",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyage au Japon après 65 ans : conseils pour un itinéraire serein",
+        "value": "Visiter le Japon après 65 ans : itinéraire et préparation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Visiter le Japon après 65 ans : conseils et itinéraire",
+        "value": "Visiter le Japon après 65 ans : itinéraire et conseils"
+      },
+      {
+        "field": "description",
+        "expected": "Découvrez nos conseils pour organiser un voyage au Japon après 65 ans. Itinéraire, logistique, budget et assurance : préparez votre séjour en toute sérénité.",
+        "value": "Organisez un voyage au Japon après 65 ans : Tokyo, Kyoto, Osaka, transports accessibles, médicaments, budget et assurance adaptée."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Santé : Préparez les formalités nécessaires pour vos traitements habituels et assurez-vous de disposer de vos ordonnances.",
+        "value": "Santé : Vérifiez les règles japonaises d’importation de médicaments auprès du [ministère de la Santé](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) ; une ordonnance ne dispense pas de certaines autorisations."
+      },
+      {
+        "expected": "La souscription à une assurance voyage adaptée est indispensable pour tout séjour au Japon.",
+        "value": "Une assurance voyage adaptée est recommandée, notamment pour les frais médicaux et l’assistance au Japon."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/ou-partir-soleil-janvier",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Où partir au soleil en janvier : guide de planification",
+        "value": "Où partir au soleil en janvier ? Destinations et budget"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Où partir au soleil en janvier ? Guide et conseils",
+        "value": "Soleil en janvier : destinations, budget et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Organisez votre voyage au soleil en janvier avec nos conseils sur le choix des destinations, la gestion du budget, l'accessibilité et les garanties d'assurance voyage indispensables.",
+        "value": "Comparez Marrakech, les Canaries et les Caraïbes pour partir en janvier : météo, durée du trajet, budget, accessibilité et assurance voyage."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La réussite de votre séjour repose sur une analyse rigoureuse des contraintes logistiques et climatiques.",
+        "value": "Comparez les conditions saisonnières de la destination et le temps de trajet avant de choisir ; aucun séjour ne garantit le soleil."
+      },
+      {
+        "expected": "Vérifiez l’annulation avant les premiers acomptes.",
+        "value": "Avant de verser les premiers acomptes, vérifiez les motifs assurés, le délai de souscription et les frais non récupérables."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/meilleures-croisieres-seniors",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Croisières pour seniors : choisir entre mer et fleuve",
+        "value": "Croisières pour seniors : choisir entre mer et fleuve"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Croisières seniors : guide comparatif mer et fleuve",
+        "value": "Croisières seniors : mer ou fleuve, budget et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Vous planifiez une croisière ? Découvrez comment choisir entre mer et fleuve, évaluer l'accessibilité et sécuriser votre voyage avec une assurance adaptée.",
+        "value": "Comparez croisières maritimes et fluviales selon les escales, l'accessibilité du navire, les coûts annexes et les garanties d'assistance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La Méditerranée est idéale pour des escales urbaines riches en culture, tandis que le Rhône ou le Danube offrent un rythme fluvial plus apaisé, propice à la contemplation.",
+        "value": "La Méditerranée permet des escales urbaines ; sur le Rhône ou le Danube, comparez le nombre et le rythme des visites plutôt que de présumer d’un trajet plus reposant."
+      },
+      {
+        "expected": "La disponibilité d'une assistance médicale à bord.",
+        "value": "La présence, les horaires et le coût des soins à bord ; ne présumez pas qu’un navire dispose d’une clinique."
+      },
+      {
+        "expected": "Exigez des garanties qui prennent en compte vos dates de voyage, votre pays de résidence et votre âge.",
+        "value": "Vérifiez l’éligibilité selon vos dates, votre âge et votre résidence, l’inclusion des croisières et les modalités d’évacuation depuis le navire."
+      },
+      {
+        "expected": "## Conseils pratiques pour les voyageurs\n\nLe programme est-il disponible à ces dates ? Il s’agit d’idées d’itinéraire. Confirmez transports, horaires, visites et tarifs auprès des prestataires. Que vérifier pour voyager après 65 ans ? Demandez les conditions d’accès des activités et vérifiez l’âge, la durée, les exclusions et les plafonds de l’assurance.",
+        "value": "## Avant de choisir\n\nDemandez une confirmation écrite de l’accessibilité de la cabine et de l’embarquement, puis comparez le tarif final et les conditions du contrat d’assurance."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-circuit-organise",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour circuit organisé : les points de vigilance",
+        "value": "Assurance voyage pour un circuit organisé : que vérifier ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage circuit organisé : guide et conseils",
+        "value": "Assurance circuit organisé : garanties et exclusions"
+      },
+      {
+        "field": "description",
+        "expected": "Vous partez en circuit organisé ? Apprenez à vérifier les garanties incluses, éviter les doublons et sécuriser vos prestations avec nos conseils pratiques.",
+        "value": "Comparez l’assurance proposée par le voyagiste et les autres offres : garanties, exclusions, annulation, évacuation et doublons."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Par ailleurs, le remboursement d'un service non fourni relève des obligations contractuelles du voyagiste, tandis que l'assurance voyage intervient principalement pour les imprévus de santé ou d'annulation.",
+        "value": "Pour un voyage à forfait, les obligations de l’organisateur en cas d’inexécution des prestations sont distinctes de l’assurance voyage. Vérifiez le contrat et les droits applicables ; une indemnisation n’est pas automatique."
+      },
+      {
+        "expected": "Rappelons que Voyelis est un comparateur et ne décide ni de l'acceptation d'un risque ni de la gestion d'un sinistre.",
+        "value": "Voyelis présente les offres du comparateur HelloSafe, intermédiaire en assurance ; Voyelis ne souscrit pas les risques et ne gère pas les sinistres."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
   }
 ]
