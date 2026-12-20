@@ -2,16 +2,21 @@
 // Bottom bar on phones with the main call to action. Hidden while the HelloSafe comparator is on screen,
 // once the visitor has used it, and on the compare page itself. Respects the iPhone home-indicator area.
 import { t } from '../i18n/ui';
+import { EXPERIENCES } from '../i18n/experiences';
 import { pagePath, type Locale } from '../i18n/routes';
 
 interface Props {
     locale: Locale;
 }
 const { locale } = Astro.props;
+const experiencePage = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') === pagePath('experiences', locale).replace(/\/$/, '');
+const experience = EXPERIENCES[locale];
 ---
 
-<div id="mobile-cta" inert class="fixed inset-x-0 bottom-0 z-30 translate-y-full border-t border-ink/10 bg-paper/95 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur-md transition-transform duration-300 motion-reduce:transition-none md:hidden">
-    <a href={pagePath("compare", locale)} data-cta="mobile-bar" class="btn-cta w-full whitespace-nowrap px-4 py-3.5 text-[clamp(0.8rem,4.1vw,1rem)]">{t(locale).mobileCta}</a>
+<div id="mobile-cta" data-experience-page={experiencePage ? "true" : "false"} inert class="fixed inset-x-0 bottom-0 z-30 translate-y-full border-t border-ink/10 bg-white/95 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur-md transition-transform duration-300 motion-reduce:transition-none md:hidden">
+    {experiencePage
+        ? <a href="#experience-search" data-experience-cta="mobile" data-search-label={experience.home.cta} data-booking-label={experience.booking.title} class="btn-experience w-full px-4 py-3.5">{experience.home.cta}</a>
+        : <a href={pagePath("compare", locale)} data-cta="mobile-bar" class="btn-cta w-full px-4 py-3.5 text-base">{t(locale).mobileCta}</a>}
 </div>
 
 <script>
@@ -20,6 +25,26 @@ const { locale } = Astro.props;
     // the bar stays hidden: it would cover the widget's own buttons and, if tapped, reload the comparator empty.
     const form = document.getElementById('quote-widget');
     const cookie = document.getElementById('cookie-banner');
+    if (bar?.dataset.experiencePage === "true") {
+        const link = bar.querySelector<HTMLAnchorElement>('a')!;
+        const refresh = () => {
+            const product = new URLSearchParams(location.search).has('p');
+            const booking = !document.querySelector<HTMLElement>('[data-exp-detail]')?.hidden && document.getElementById('experience-booking');
+            const visible = booking && booking.getBoundingClientRect().top < innerHeight - 80 && booking.getBoundingClientRect().bottom > 80;
+            const on = scrollY > 320 && (!product || !!booking) && !visible && !(cookie && !cookie.classList.contains('hidden'));
+            const href = product && booking ? '#experience-booking' : '#experience-search';
+            const label = product && booking ? link.dataset.bookingLabel : link.dataset.searchLabel;
+            if (link.getAttribute('href') !== href) link.setAttribute('href', href);
+            if (label && link.textContent !== label) link.textContent = label;
+            bar.classList.toggle('translate-y-full', !on); bar.inert = !on;
+            document.body.classList.toggle('has-mobile-cta', Boolean(on));
+        };
+        addEventListener('scroll', refresh, {passive:true});
+        addEventListener('vy:experience-navigation', refresh);
+        addEventListener('vy:consent', refresh);
+        addEventListener('popstate', refresh);
+        refresh();
+    } else {
     const article = document.querySelector<HTMLAnchorElement>('main a[data-cta="article-top"], main a[data-cta="article-listing"]');
     if (bar && article) {
         const link = bar.querySelector('a')!;
@@ -67,5 +92,6 @@ const { locale } = Astro.props;
         addEventListener('scroll', () => ((scrolled = scrollY > 320), update()), { passive: true });
         addEventListener('vy:consent', update);
         update();
+    }
     }
 </script>

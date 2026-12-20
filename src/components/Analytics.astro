@@ -54,11 +54,18 @@
 
     if (ctx.page_type === 'guide' || ctx.page_type === 'product') vyTrack('article_view');
 
+    document.addEventListener('submit', (e) => {
+        if ((e.target as Element | null)?.matches('form[data-experience-search], form[data-exp-form]')) vyTrack('experience_search_submit', { cta_position: (e.target as Element).hasAttribute('data-experience-search') ? 'home' : 'catalogue' });
+    });
     // Clicks from an article or commercial page to the comparator.
     const comparePaths = new Set(['/compare', '/de/vergleich', '/fr/comparer', '/es/comparar', '/nl/vergelijken', '/pl/porownaj', '/sv/jamfor', '/da/sammenlign']);
     document.addEventListener('click', (e) => {
         const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
         if (!a) return;
+        if (a.dataset.experienceCta) {
+            vyTrack(a.dataset.experienceCta === 'viator-booking' ? 'viator_booking_click' : 'experience_cta_click', { cta_position: a.dataset.experienceCta });
+            return;
+        }
         const url = new URL(a.href, location.href);
         const isHome = ['/', '/de', '/fr', '/es', '/nl', '/pl', '/sv', '/da'].includes(location.pathname.replace(/\/$/, '') || '/');
         if (isHome && url.origin === location.origin && (comparePaths.has(url.pathname) || (url.pathname === location.pathname && ['#compare', '#compare-form', '#quote-widget'].includes(url.hash)))) {
