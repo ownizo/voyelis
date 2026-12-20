@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20T05:00:00Z",
+  "asOf": "2026-12-20T05:02:30Z",
   "scope": "EN/FR 228 migrated Markdown pages plus 2 unchanged homepage URLs",
   "status": "all_targeted_corrections_recorded_final_factual_and_technical_review_pending",
   "definition": "targeted_correction_recorded means a staged patch exists; it does not certify every factual claim or the final rendered page. pending_specific_review means no targeted patch recorded; review needed even if no change ultimately required.",
@@ -29,11 +29,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 3,
-        "body": 0,
+        "body": 1,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
     },
     {
       "locale": "fr",
@@ -353,11 +354,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 1,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
     },
     {
       "locale": "fr",
@@ -551,11 +553,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 1,
         "faq": 0,
-        "answer": 0,
+        "answer": 1,
         "picks": 0
-      }
+      },
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
     },
     {
       "locale": "fr",
@@ -565,11 +568,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 1,
-        "body": 0,
+        "body": 1,
         "faq": 0,
         "answer": 0,
         "picks": 0
-      }
+      },
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
     },
     {
       "locale": "fr",
@@ -993,9 +997,10 @@
         "metadata": 3,
         "body": 6,
         "faq": 0,
-        "answer": 0,
+        "answer": 1,
         "picks": 0
-      }
+      },
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
     },
     {
       "locale": "en",
@@ -2465,11 +2470,12 @@
       "status": "targeted_correction_recorded",
       "patchCounts": {
         "metadata": 3,
-        "body": 3,
+        "body": 4,
         "faq": 0,
         "answer": 0,
         "picks": 8
-      }
+      },
+      "note": "Second pass: qualified overly broad acceptance, eligibility or cover language."
     },
     {
       "locale": "en",
@@ -3311,5 +3317,16 @@
       "status": "targeted_correction_recorded",
       "note": "Homepage staging review; URL retained; final render and language links pending final approval."
     }
-  ]
+  ],
+  "secondPass": {
+    "scope": "228 draft file text screening for placeholders, bare link labels, stray numeric lists and strong guarantee wording. Targeted human review of flagged high-risk claims. Not a complete factual certification or rendered-site sign-off.",
+    "modifiedPages": [
+      "/travel-insurance/long-stay",
+      "/guides/travel-insurance-over-80",
+      "/fr/guides/assurance-voyage-italie",
+      "/fr/guides/assurance-voyage-cambodge",
+      "/guides/credit-card-travel-insurance",
+      "/fr/guides/assurance-visa-schengen-ressortissants-indiens"
+    ]
+  }
 }

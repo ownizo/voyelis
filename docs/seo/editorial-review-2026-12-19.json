@@ -29,7 +29,12 @@
         "value": "Compare cover for long holidays, sabbaticals or winters abroad. Check maximum trip duration, return-home rules and whether cover can be extended."
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "Voyelis is a comparison site; all policies are provided and sold by HelloSafe.",
+        "value": "Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or an authorised partner where required, and the insurer issues the policy."
+      }
+    ]
   },
   {
     "from": "/fr/guides/ancv-seniors-en-vacances-assurance",
@@ -225,7 +230,12 @@
         "value": "Travel Insurance Over 80: Age Limits & Medical Cover"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "The results will be filtered to show only those policies available for your specific age and country of residence. Please note that Voyelis does not sell insurance products directly; all policies are provided and sold by HelloSafe.",
+        "value": "The results display offers for the information entered, subject to eligibility and terms. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or authorised partners where required; the insurer issues the policy."
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-american-express-gold",
@@ -307,7 +317,12 @@
         "value": "Assurance voyage Italie : CEAM, ski et imprévus"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "- Le rapatriement sanitaire n’est jamais pris en charge par le système public.",
+        "value": "- La CEAM ne couvre pas le rapatriement sanitaire. Vérifiez séparément les prestations d’assistance applicables au voyage."
+      }
+    ]
   },
   {
     "from": "/fr/guides/assurance-voyage-cambodge",
@@ -318,7 +333,16 @@
         "value": "Assurance voyage Cambodge : formalités, soins et scooter"
       }
     ],
-    "replacements": []
+    "replacements": [
+      {
+        "expected": "La dengue est couverte par votre assurance comme toute maladie soudaine.",
+        "value": "Les soins liés à la dengue peuvent être couverts en cas de maladie soudaine éligible, selon le contrat et ses exclusions."
+      }
+    ],
+    "answerReplacement": {
+      "expected": "L’assurance voyage n’est pas exigée pour le Cambodge, mais hors de Phnom Penh et Siem Reap les soins sont limités et les cas graves sont souvent évacués vers Bangkok, ce que seul un contrat avec évacuation aux frais réels prend en charge. Il faut un visa (e-visa ou à l’arrivée) et la carte e-Arrival gratuite. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France).",
+      "value": "L’assurance est recommandée au Cambodge, notamment pour les frais médicaux et l’évacuation. Vérifiez les conditions d’assistance, d’entrée et de visa selon votre profil. Le 10 décembre 2026, une simulation pour un résident français de 35 ans du 1er au 14 mars 2027 affichait des offres à partir de 33,34 €."
+    }
   },
   {
     "from": "/fr/guides/assurance-voyage-kenya-tanzanie-safari",
@@ -751,7 +775,11 @@
         "expected": "| Visa certificate | Rarely issued | Schengen policies issue a named certificate |",
         "value": "| Visa certificate | Ask the card insurer for the required document | Confirm the policy supplies a named certificate meeting the visa requirements |"
       }
-    ]
+    ],
+    "answerReplacement": {
+      "expected": "credit card travel insurance can be a useful base, but it is often not enough on its own for a long-haul or expensive trip. It usually applies only if you paid for the trip with the card, often covers only the first weeks abroad, and comes with medical limits, excesses and exclusions set by the bank's contract. Read your card's insurance notice before you rely on it.",
+      "value": "A card may include insurance and assistance benefits, but their activation conditions differ. Some require payment using the card, while assistance may have different eligibility rules. Check duration, medical limits, excesses and exclusions in the notice rather than assuming cover."
+    }
   },
   {
     "from": "/guides/cruise-travel-insurance",
@@ -3381,6 +3409,10 @@
       {
         "expected": "Vérifiez cette clause dans l’IPID avant de souscrire.",
         "value": "Vérifiez dans les conditions complètes la date d’effet, la durée minimale, les justificatifs et les déductions éventuelles avant de souscrire."
+      },
+      {
+        "expected": "Un plafond supérieur, tel que 50 000 €, est toujours accepté par les autorités.",
+        "value": "Un plafond supérieur, tel que 50 000 €, satisfait le seuil minimal de 30 000 € mais ne garantit pas l’acceptation du dossier : les autres exigences du visa et du contrat restent applicables."
       }
     ],
     "faqReplacements": [],
