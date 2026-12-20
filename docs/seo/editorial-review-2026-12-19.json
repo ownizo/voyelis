@@ -11553,5 +11553,197 @@
       "value": "One policy may cover the group if eligible. On 20 December 2026, a hypothetical quote for UK grandparents aged 68 and 70 with grandchildren aged 8 and 10 visiting France from 20 to 30 July 2027 showed three offers from £171.79 for all four, without optional cancellation cover. Displayed medical limits were €250,000 to €500,000, subject to policy terms."
     },
     "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-sri-lanka",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Sri Lanka: Essential Coverage Guide",
+        "value": "Sri Lanka travel insurance: ETA, medical care and activities"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Sri Lanka Travel Insurance: ETA Rules & Quote Guide",
+        "value": "Sri Lanka Travel Insurance: ETA, Costs and Cover"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Sri Lanka? Learn about the free 30-day ETA for 40 countries, medical care, road safety, and travel insurance costs as of 10 December 2026.",
+        "value": "Check Sri Lanka's tourist ETA, medical care, road and activity exclusions, and dated insurance quotes for UK, US and German residents."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "For transit through Sri Lanka, no visa is required if your connection is within 24 hours.",
+        "value": "Transit requirements depend on whether you enter Sri Lanka and your itinerary; check the official ETA rules and your airline before travel."
+      },
+      {
+        "expected": "Ensure your policy includes at least 300,000 in medical coverage and provides for medical evacuation at actual cost.",
+        "value": "The €300,000 column is a comparison filter, not an entry requirement or guarantee of adequate cover. Choose medical and evacuation limits suited to the trip."
+      },
+      {
+        "expected": "| United Kingdom | 6 | £28.93 | £28.93 | £50.56 |\n| United States | 5 | $48.17 | $48.17 | $68.45 |\n| Germany (EU) | 11 | €33.34 | €33.34 | €70.06 |",
+        "value": "| United Kingdom | 6 | £28.93 (MGEN WorldSecure Basic) | £28.93 | £50.56 |\n| United States | 5 | $48.17 (MGEN WorldSecure Basic) | $48.17 | $68.45 |\n| Germany | 11 | €33.34 (MGEN WorldSecure Basic) | €33.34 | €70.06 |"
+      },
+      {
+        "expected": "In an emergency, dial 1990 for the Suwa Seriya ambulance service.",
+        "value": "In a medical emergency, call 1990 for an ambulance ([GOV.UK health advice](https://www.gov.uk/foreign-travel-advice/sri-lanka/health))."
+      },
+      {
+        "expected": "Popular activities like surfing at Arugam Bay or Weligama, whale watching in Mirissa, and hiking Adam's Peak are generally covered by standard policies. However, always verify that your specific activity is listed in your policy wording.",
+        "value": "Check whether surfing at Arugam Bay or Weligama, whale watching in Mirissa, and hiking Adam's Peak meet the activity list, altitude limits and other requirements of your policy."
+      },
+      {
+        "expected": "an [product:adventure](product:adventure) sports add-on",
+        "value": "an [adventure sports](product:adventure) option"
+      },
+      {
+        "expected": "Dengue is treated as a standard sudden illness under most travel insurance policies.",
+        "value": "For dengue or other sudden illness, check medical eligibility, exclusions and assistance procedures."
+      },
+      {
+        "expected": "[key:natural-disasters](key:natural-disasters)",
+        "value": "[natural disasters and travel insurance](key:natural-disasters)"
+      },
+      {
+        "expected": "[key:backpackers](key:backpackers)",
+        "value": "[backpacker insurance](key:backpackers)"
+      },
+      {
+        "expected": "[key:southeast-asia](key:southeast-asia)",
+        "value": "[Southeast Asia](key:southeast-asia)"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"For nationals of 40 countries, yes: since 25 May 2026 the Department of Immigration and Emigration issues a free 30-day tourist ETA to citizens of the UK, US, Germany, France, Spain, the Netherlands and others. Everyone still needs to obtain the ETA before arrival.\"",
+        "value": "    a: \"The scheme from 25 May 2026 grants a free 30-day tourist ETA to nationals of 40 listed countries, including the UK, US, Germany, France, Spain and the Netherlands. Check passport eligibility and apply before arrival; separate reciprocal arrangements also exist.\""
+      },
+      {
+        "expected": "    a: \"Recreational surfing is often included as a standard activity, but not by every policy. Check the activity list before you buy.\"",
+        "value": "    a: \"Check whether recreational surfing is covered, including conditions about location, supervision, competition and equipment. An adventure option may be needed.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Travel insurance is not an entry requirement for Sri Lanka, but private hospitals in Colombo expect payment and serious cases outside the capital need transfer. Apply for the ETA before you fly: since 25 May 2026 it is free for 30 days for 40 countries including the UK, US, Germany, France, Spain and the Netherlands. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US.",
+      "value": "Travel insurance is recommended for Sri Lanka, particularly for medical treatment and evacuation. The free 30-day tourist ETA scheme covers 40 listed nationalities since 25 May 2026; check eligibility and apply before arrival. On 10 December 2026 a hypothetical 35-year-old visiting 1–14 March 2027 had displayed premiums from £28.93 (UK) and $48.17 (US)."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-singapour",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Singapour : protéger son budget face aux frais médicaux élevés et aux réglementations locales",
+        "value": "Assurance voyage Singapour : soins, médicaments et escales"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Singapour : conseils et protection",
+        "value": "Assurance voyage Singapour : soins et formalités"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour à Singapour : anticipez les frais médicaux élevés, respectez les règles strictes sur les médicaments et assurez vos escales. Conseils pour les voyageurs, incluant les plus de 65.",
+        "value": "Préparez votre séjour à Singapour : frais médicaux, SG Arrival Card, médicaments personnels, escales et garanties pour les seniors."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "les frais de santé pour les visiteurs non-résidents y sont parmi les plus élevés d'Asie.",
+        "value": "les visiteurs peuvent devoir régler des frais médicaux importants."
+      },
+      {
+        "expected": "Le système de santé singapourien est de classe mondiale, avec des infrastructures publiques et privées à la pointe de la technologie. Cependant, en tant que visiteur, vous ne bénéficiez d'aucune subvention étatique. Une hospitalisation, même de courte durée, peut engendrer des coûts comparables, voire supérieurs, à ceux pratiqués en Europe de l'Ouest.",
+        "value": "Singapour dispose d’établissements publics et privés. Les visiteurs ne doivent pas présumer qu’ils bénéficient de tarifs subventionnés ; demandez une estimation et contactez l’assistance en cas d’hospitalisation."
+      },
+      {
+        "expected": "vous devez impérativement remplir la **SG Arrival Card** en ligne dans les trois jours précédant votre arrivée.",
+        "value": "les voyageurs passant le contrôle d’immigration doivent en règle générale soumettre la **SG Arrival Card** dans les trois jours incluant le jour d’arrivée. Le transit sans passage de l’immigration est exempté ; consultez l’[ICA](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card)."
+      },
+      {
+        "expected": "Notez également que les assurances voyage ne couvrent jamais les frais liés à des problèmes judiciaires résultant d'une infraction aux lois locales, lesquelles sont particulièrement sévères en matière de stupéfiants.",
+        "value": "Vérifiez les exclusions en cas d’infraction aux lois locales et les limites d’une éventuelle assistance juridique ; aucune garantie ne rend licite l’importation d’un produit interdit."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. En novembre 2026, aucune assurance n’est demandée à l’arrivée, mais la SG Arrival Card doit être remplie en ligne avant d’arriver.",
+        "value": "    a: \"L’assurance n’est pas une formalité générale d’entrée pour les visiteurs en décembre 2026. Vérifiez la SG Arrival Card (en principe dans les trois jours incluant l’arrivée), sauf transit sans passage de l’immigration ou autre exemption.\""
+      },
+      {
+        "expected": "    a: Seulement si Singapour fait partie de la zone couverte et que les dates sont incluses. La plupart des contrats monde ou Asie l’incluent.",
+        "value": "    a: \"Vérifiez que Singapour, les dates de l’escale et le type de voyage sont inclus dans le contrat. Les frais liés à une correspondance manquée dépendent des motifs et conditions assurés.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-egypt",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Egypt 2027: A Practical Guide",
+        "value": "Travel insurance for Egypt: medical cover, diving and cruises"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Egypt Travel Insurance 2027: Key Coverage Guide",
+        "value": "Egypt Travel Insurance: Medical Cover and Activities"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Egypt in 2027? Learn why EHIC/GHIC cards are invalid, how to manage medical costs, and why repatriation cover is vital for your itinerary.",
+        "value": "Compare Egypt travel insurance for medical expenses, repatriation, Nile cruises and Red Sea diving. Check entry requirements, exclusions and dated offers."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Always ensure your policy covers repatriation at actual cost rather than a capped limit, as the expense of returning home from remote areas can be substantial.",
+        "value": "Compare the repatriation limit and the assistance provider’s approval procedure; evacuation is subject to medical necessity and the contract, even when actual costs are listed."
+      },
+      {
+        "expected": "If you plan to dive, you must select an adventure sports option.",
+        "value": "If you plan to dive, check whether it is covered by the standard policy or an adventure sports option."
+      },
+      {
+        "expected": "These are typically treated as sudden illnesses, but direct payment through your insurer’s assistance line is the most effective way to manage these incidents.",
+        "value": "Sudden illness may be insured subject to exclusions; contact assistance promptly, but do not delay emergency medical care."
+      },
+      {
+        "expected": "| Policy Name | Insurer | Key Benefit | Medical Limit | Cancellation |\n| --- | --- | --- | --- | --- |\n| Go Protect | Mutuaide | Up to age 99 | €300,000 | €12,000 |\n| SafeTrip Tourism | AIG | Higher medical limit | €500,000 | €12,000 |",
+        "value": "| Policy Name | Insurer | Quoted premium | Displayed medical limit | Displayed cancellation ceiling |\n| --- | --- | --- | --- | --- |\n| Go Protect | Mutuaide | €75.62 | €300,000 | €12,000 |\n| SafeTrip Tourism | AIG | €146.90 | €500,000 | €12,000 |"
+      },
+      {
+        "expected": "Summary based on data from December 2026. Always review the specific IPID for your chosen policy. Voyelis is a comparison site; insurance policies are provided by HelloSafe. Age limits and cover can change by 2027.",
+        "value": "Example obtained 20 December 2026 for a French resident aged 35 visiting Egypt 1–14 March 2027 with €2,000 prepaid trip cost and cancellation selected (seven offers). The quoted trip cost, insured reasons, excesses and exclusions determine actual cancellation benefits; no cover is guaranteed. Go Protect excludes unstable and recently hospitalised pre-existing conditions; the SafeTrip Tourism entry does not establish pre-existing condition cover. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or authorised partners where required; the insurer issues the policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Often only with an adventure sports option and down to a maximum depth linked to your diving qualification. Also check that hyperbaric chamber treatment and repatriation after a diving accident are included.\"",
+        "value": "    a: \"Check the diving activity, depth, qualification, equipment and supervision conditions of the policy, including whether an adventure option is needed. Verify hyperbaric treatment and repatriation eligibility.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Egypt is outside the EU: choose a policy with high medical limits, repatriation and, if you dive, the adventure sports option.\"",
+        "value": "  intro: \"Example offers for a French resident aged 35 with cancellation selected. Check medical and repatriation limits and whether planned activities are insured.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026, for residents of the EU/EEA and Switzerland. Age limits and cover can change: the offers in the comparison and each policy's IPID prevail. Excesses vary by policy and by guarantee: check them in each offer before you buy. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Catalogue example on 20 December 2026, not a guarantee of availability or cover. Check your eligibility, policy terms, IPID, excesses and insured events. Voyelis is a marketing and comparison platform; HelloSafe or an authorised partner handles distribution and the insurer issues the policy.\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to 99\"\n            - \"Pre-existing conditions listed as covered (with conditions)\"\n            - \"Cancellation for any justified reason, up to €12,000\"\n            - \"Medical costs up to €300,000, repatriation at actual cost\"",
+        "value": "            - \"Catalogue age limit 99; verify eligibility\"\n            - \"Unstable or recently hospitalised conditions excluded\"\n            - \"Cancellation ceiling €12,000; insured reasons and excesses apply\"\n            - \"Displayed medical limit €300,000; eligible repatriation subject to terms\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to 98\"\n            - \"Medical costs up to €500,000, repatriation at actual cost\"\n            - \"Pre-existing conditions listed as covered (with conditions)\"\n            - \"Cancellation up to €12,000 and trip interruption\"",
+        "value": "            - \"Catalogue age limit 98; verify eligibility\"\n            - \"Displayed medical limit €500,000; eligible repatriation subject to terms\"\n            - \"Do not assume existing illnesses are covered\"\n            - \"Cancellation ceiling €12,000; interruption subject to insured events\""
+      }
+    ]
   }
 ]
