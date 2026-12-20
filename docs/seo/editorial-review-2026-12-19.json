@@ -11032,5 +11032,98 @@
     ],
     "faqReplacements": [],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/voyager-avec-petits-enfants",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyager avec ses petits-enfants : conseils pour un séjour réussi",
+        "value": "Voyager avec ses petits-enfants : organiser le séjour"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Voyager avec ses petits-enfants : guide pratique",
+        "value": "Voyages avec petits-enfants : documents et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Organisez un voyage intergénérationnel serein. Rythme adapté, choix de la destination et points de vigilance pour les grands-parents voyageurs.",
+        "value": "Préparez vos vacances avec vos petits-enfants : autorisations, rythme, accessibilité et assurance adaptée à tous les voyageurs."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Les réservations sont effectuées via Viator, qui assure la gestion du paiement et le service client.",
+        "value": "Réservez auprès de Viator, qui gère le paiement et le service client ; Voyelis peut percevoir une commission."
+      },
+      {
+        "expected": "Vérifiez les exigences en matière d'autorisation de sortie du territoire selon les pays et les responsables légaux. Rassemblez les copies des pièces d'identité, les coordonnées complètes des parents et les billets de transport.",
+        "value": "Pour un mineur résidant habituellement en France qui quitte le pays sans titulaire de l’autorité parentale, prévoyez l’autorisation de sortie du territoire, sa pièce d’identité valide et la copie du justificatif d’identité du signataire ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1359)). Vérifiez aussi les formalités du pays de destination, les billets et les coordonnées des parents."
+      },
+      {
+        "expected": "Vérifiez que votre contrat d'assurance couvre chaque participant, quel que soit son âge ou son lien de parenté, et non uniquement le titulaire de la réservation.",
+        "value": "Vérifiez que tous les participants sont assurés nominativement ou répondent aux conditions d’éligibilité du contrat ; le lien familial ne suffit pas à garantir la couverture."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-solo-travellers",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Solo Travellers: Essential Protection",
+        "value": "Travel insurance for solo travellers: what to check"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Solo Travellers: Essential Protection",
+        "value": "Solo Travel Insurance: Cover and Assistance Checklist"
+      },
+      {
+        "field": "description",
+        "expected": "Solo travel requires specific insurance focus. Ensure your policy includes 24/7 support, relative-to-bedside benefits, and robust cover for single supplements and personal belongings.",
+        "value": "Compare solo travel insurance for emergency assistance, medical expenses, hospital visits, cancellation and belongings. Check exclusions before booking."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "your policy must act as your primary support system. Prioritise providers offering reliable 24/7 assistance, comprehensive medical coverage, and specific benefits that address the risks of solo travel.",
+        "value": "your insurer’s assistance service may be an important point of contact. Look for appropriate medical and repatriation benefits, and check how to reach assistance around the clock."
+      },
+      {
+        "expected": "Ensure your [cancellation](key:cancellation) cover includes these non-refundable single supplements should you need to abandon your trip.",
+        "value": "Check whether your [cancellation](key:cancellation) or curtailment cover includes non-refundable single supplements for a listed insured event; voluntary changes may not qualify."
+      },
+      {
+        "expected": "Travel and hotel costs covered; verify the required hospital stay duration",
+        "value": "Check eligibility, hospital stay threshold and travel/accommodation limits"
+      },
+      {
+        "expected": "Includes protection for single supplements and solo-booked tours",
+        "value": "Check insured events and whether single supplements and solo-booked tours are eligible"
+      },
+      {
+        "expected": "Remember that premiums are typically calculated per person, so you do not pay a penalty for travelling alone; however, the financial impact of a cancelled solo trip can be higher due to single supplements, making comprehensive cancellation cover a prudent investment.",
+        "value": "Premiums vary by insurer and profile; compare total costs and eligibility rather than assuming a solo traveller will pay the same per person. Review cancellation limits, covered events and non-recoverable charges."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Premiums are usually priced per person, so a solo traveller does not pay a penalty. What can cost more is a single supplement on tours or cabins, which is worth protecting with cancellation cover.",
+        "value": "    a: \"Premiums depend on the insurer, traveller profile and trip; a single supplement may be eligible under cancellation cover if the terms and insured event permit.\""
+      },
+      {
+        "expected": "    a: Many policies pay travel and accommodation for a relative or friend to join you if you are hospitalised for more than a few days or are a minor. Check the minimum number of days and the limit.",
+        "value": "    a: \"Some policies include a relative-to-bedside benefit. Check eligibility, the minimum hospital stay, limits and prior approval requirements.\""
+      },
+      {
+        "expected": "    a: Only within the baggage or personal possessions section, often with a low single-item limit and an excess. Expensive phones and laptops may be better covered by a gadget policy.",
+        "value": "    a: \"Check whether phones are eligible under personal possessions cover, including theft exclusions, single-item limits, excess and evidence requirements. Separate gadget cover may be an option.\""
+      }
+    ],
+    "pickReplacements": []
   }
 ]
