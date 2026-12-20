@@ -11745,5 +11745,216 @@
         "value": "            - \"Catalogue age limit 98; verify eligibility\"\n            - \"Displayed medical limit €500,000; eligible repatriation subject to terms\"\n            - \"Do not assume existing illnesses are covered\"\n            - \"Cancellation ceiling €12,000; interruption subject to insured events\""
       }
     ]
+  },
+  {
+    "from": "/guides/southeast-asia-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Southeast Asia Travel Insurance: Multi-Country Guide",
+        "value": "Southeast Asia travel insurance for multi-country trips"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Insuring a Multi-Country Trip in Southeast Asia",
+        "value": "Southeast Asia Travel Insurance: Multi-Country Trips"
+      },
+      {
+        "field": "description",
+        "expected": "Essential guidance for Southeast Asia travel insurance. Compare entry rules, cover requirements, and real 90-day pricing for your multi-country trip.",
+        "value": "Compare insurance for Thailand, Vietnam, Cambodia and Laos: entry rules, activity exclusions, evacuation and dated 90-day quote examples."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "a single policy can cover your entire journey, provided you list every destination and the full duration of your trip. HelloSafe acts as an intermediary to help you compare options, but remember that insurers provide the actual coverage.",
+        "value": "one policy may cover the itinerary if every destination, transit and date is eligible. Voyelis presents offers via HelloSafe, an insurance intermediary; insurers issue the policies."
+      },
+      {
+        "expected": "45 days for most; e-visa for some (e.g. Austria) | Nothing else mandatory",
+        "value": "45 days for eligible nationalities; otherwise check visa rules | Check passport, entry and health requirements"
+      },
+      {
+        "expected": "30 days visa-free (since 15 Sep 2026) | 30 days visa-free | 30 days visa-free",
+        "value": "30 days visa-free (since 15 Sep 2026) | 30 days visa-free | Check nationality (30-day or other category)"
+      },
+      {
+        "expected": "Visa-free, normally 90 days | Visa-free | Visa-free | Online arrival card (MDAC) before travel",
+        "value": "Visa-free, normally 90 days | Check nationality and duration | Check nationality and duration | MDAC if required before arrival"
+      },
+      {
+        "expected": "If you are travelling for 6 months or more, you must look into [long-stay](product:long-stay) policies.",
+        "value": "For trips beyond the maximum duration of a standard policy, compare [long-stay](product:long-stay) policies."
+      },
+      {
+        "expected": "Ensure cover is at actual cost.",
+        "value": "Check the medical necessity, authorisation process and the evacuation limit, including any actual-cost provision."
+      },
+      {
+        "expected": "Scooter accidents are a leading cause of claim rejection.",
+        "value": "Scooter accidents may be excluded when the policy or applicable legal requirements are not met."
+      },
+      {
+        "expected": "Ensure your policy covers sudden illnesses like dengue fever, including direct billing options with local hospitals.",
+        "value": "Check whether sudden illness such as dengue is eligible and how direct billing is authorised."
+      },
+      {
+        "expected": "Claims in these areas are typically excluded.",
+        "value": "Travel against official advice may affect claims; check the current country guidance and wording."
+      },
+      {
+        "expected": "Furthermore, weather patterns like monsoons (June to November in Vietnam and the Philippines) can disrupt travel;",
+        "value": "Furthermore, monsoon and storm seasons vary by destination and can disrupt travel;"
+      },
+      {
+        "expected": "Ensure you have checked all 10, 30, 15, 3, 45, 90, 7, 72, 60, 25, 1, 29, 2027, 6, 114.71, 215.97, 5, 171.12, 328.29, 9, 58.99, 211.31, 14, 35, 28.93, 48.17, 33.34, 12, 20 variables relevant to your specific journey.",
+        "value": "Before booking an itinerary, verify every border crossing and whether the applicable policy covers the full journey."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Yes. Enter all the countries you plan to visit when you get a quote, and make sure the trip length covers your whole journey. Some policies cap a single trip at 90 days or more; long journeys may need a long-stay policy.\"",
+        "value": "    a: \"A single policy may cover multiple countries if all destinations, transit and dates meet the terms. Check maximum trip length and eligibility.\""
+      },
+      {
+        "expected": "    a: \"Rules differ: UK, US and most EU visitors get 30 days visa-free in Thailand and the Philippines and 90 days in Malaysia; Vietnam is visa-free for 45 days for many Europeans; Cambodia and Laos require a visa; Sri Lanka requires a free ETA for many nationalities. Check each country before you go.\"",
+        "value": "    a: \"Entry rules vary by nationality, purpose and route. Consult each country's current immigration guidance; some require a visa, ETA or electronic arrival card even on a short trip.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "One policy can cover a multi-country trip through Southeast Asia: enter every country you plan to visit and the full dates. On 10 Dec 2026, a 90-day trip through Thailand, Vietnam, Cambodia and Laos for a 25-year-old started at £114.71 from the UK and $171.12 from the US. Check motorbike and diving cover, evacuation at actual cost and the maximum trip length, and note each country’s entry rules: they differ.",
+      "value": "A single policy may cover a multi-country trip if all countries, transit and dates are eligible. On 10 December 2026, a hypothetical 25-year-old visiting Thailand, Vietnam, Cambodia and Laos from 1 March to 29 May 2027 had displayed premiums from £114.71 (UK) and $171.12 (US). Check maximum trip duration, activity exclusions, evacuation terms and current entry rules."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-cambodia",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Cambodia: Essential Guide for 2027",
+        "value": "Cambodia travel insurance: visa, e-Arrival and medical care"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cambodia Travel Insurance: Medical Care & Visa Checklist",
+        "value": "Cambodia Travel Insurance: Entry, Costs and Cover"
+      },
+      {
+        "field": "description",
+        "expected": "Essential travel insurance guide for Cambodia, covering e-visa requirements, e-Arrival cards, medical evacuation, and live price data from 10 December 2026.",
+        "value": "Check Cambodia visa and e-Arrival requirements, medical evacuation, scooter exclusions, border advice and dated insurance quotes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ensure your policy includes medical evacuation and repatriation at actual cost, as these expenses can be significant.",
+        "value": "Check medical evacuation and repatriation limits and how the assistance provider authorises transport."
+      },
+      {
+        "expected": "Required for UK, EU and US visitors: tourist e-visa on the official site evisa.gov.kh (apply at least 4 days ahead, says GOV.UK) or visa on arrival paid in US dollars; 30 days",
+        "value": "UK, US and many EU visitors require a tourist visa. Check nationality and point of entry; e-visa or visa on arrival may permit 30 days. GOV.UK advises UK visitors to apply online at least 4 days ahead."
+      },
+      {
+        "expected": "Only the .gov.kh sites are official; lookalike sites charge extra.",
+        "value": "Use the Cambodian government portals at [evisa.gov.kh](https://www.evisa.gov.kh/) and [arrival.gov.kh](https://arrival.gov.kh/); avoid lookalike sites."
+      },
+      {
+        "expected": "meaning multi-country itineraries do not necessarily increase your premium.",
+        "value": "but price and eligibility depend on the exact multi-country itinerary."
+      },
+      {
+        "expected": "failure to do so will likely invalidate your insurance claim.",
+        "value": "check the policy wording; failure to meet riding or licence requirements may exclude the claim."
+      },
+      {
+        "expected": "While temple visits in Angkor are generally safe, stay hydrated and avoid strenuous activity during the heat of the day.",
+        "value": "When visiting Angkor, consider heat, dehydration, mobility requirements and current local advice."
+      },
+      {
+        "expected": "Most insurance policies exclude claims arising from travel to areas where official government advice warns against entry.",
+        "value": "Travel against government advice may invalidate cover for affected claims; check the applicable wording and current official advice."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Not at the moment: GOV.UK says land borders and crossings between Cambodia and Thailand remain suspended, and the FCDO advises against all but essential travel within 20 km of the border. Fly, or enter via Vietnam or Laos.\"",
+        "value": "    a: \"As of December 2026, GOV.UK reports suspended land crossings and advises against all but essential travel within 20 km of the border. Confirm any route with your carrier and authorities before arranging travel.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Travel insurance is not an entry requirement for Cambodia, but medical care outside Phnom Penh and Siem Reap is limited and serious cases are often evacuated to Bangkok, which only a policy with evacuation at actual cost pays for. You need a visa (e-visa or on arrival) and the free e-Arrival card. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US.",
+      "value": "Travel insurance is recommended for Cambodia, particularly for treatment and evacuation; coverage depends on medical necessity, approval and limits. Check visa eligibility and the free e-Arrival card for air arrivals. On 10 December 2026, a hypothetical 35-year-old visiting 1–14 March 2027 had premiums from £28.93 (UK) and $48.17 (US)."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-philippines",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for the Philippines: Medical, Diving and Island Safety",
+        "value": "Philippines travel insurance: islands, diving and medical cover"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Philippines Travel Insurance: Islands and Medical Care",
+        "value": "Philippines Travel Insurance: Islands and Medical Care"
+      },
+      {
+        "field": "description",
+        "expected": "Essential travel insurance guidance for the Philippines: eTravel registration, medical evacuation from remote islands, diving cover, and typhoon risks with 2026 pricing data.",
+        "value": "Check Philippines eTravel, entry rules, medical evacuation, diving and storm exclusions. Compare dated quotes for a two-week trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "meaning a trip covering multiple destinations in Southeast Asia typically does not incur additional costs for the same dates.",
+        "value": "but the cost of a multi-country itinerary depends on the destinations, trip duration and policy."
+      },
+      {
+        "expected": "Private hospitals in major cities provide a good standard of care, but they will almost always require a deposit or a formal guarantee of payment from your insurer before admitting you. Contact your insurer’s assistance line immediately if you are hospitalised to ensure the necessary financial guarantees are arranged.",
+        "value": "Private hospitals may charge for treatment and request financial arrangements for non-emergency care. Philippine law prohibits requiring advance payment before appropriate initial treatment in emergency or serious cases ([Republic Act 10932](https://www.lawphil.net/statutes/repacts/ra2017/ra_10932_2017.html)). Contact assistance as soon as possible; do not delay emergency care."
+      },
+      {
+        "expected": "Many policies will void your medical cover if you are involved in an accident while riding without a helmet or the appropriate licence.",
+        "value": "Claims may be excluded if riding conditions, licences or other policy requirements are not met."
+      },
+      {
+        "expected": "recreational diving within your certified depth is often covered as standard.",
+        "value": "check whether recreational diving within your certified depth is included in your policy."
+      },
+      {
+        "expected": "The Philippines experiences approximately 20 typhoons a year, with the highest frequency between June and November.",
+        "value": "[PAGASA](https://pagasa.dost.gov.ph/climate/tropical-cyclone-information) reports around 20 tropical cyclones entering the Philippine Area of Responsibility per year, with around eight or nine crossing the country; peak season is July–October."
+      },
+      {
+        "expected": "Travel insurance generally covers medical costs resulting from accidents or illnesses during a storm, but trip cancellation or delay coverage only applies if the weather event was not a known or named storm at the time you purchased your policy.",
+        "value": "Medical expenses during a storm may be eligible, subject to insured events and exclusions; cancellation or delay requires the relevant benefit, and known events may be excluded."
+      },
+      {
+        "expected": "This is treated as a sudden illness under standard medical policies.",
+        "value": "Check eligibility for sudden illness, including dengue, and contact assistance if treatment is needed."
+      },
+      {
+        "expected": "travelling against official government advice will almost certainly invalidate your insurance policy.",
+        "value": "travelling against official government advice may affect coverage; verify the specific exclusions and current advice."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Often, within the depth of your certification and with a certified operator. Deeper, wreck or technical dives may need an adventure option. Check that hyperbaric chamber treatment and evacuation are included.\"",
+        "value": "    a: \"Check permitted dive depth, qualifications, supervision and type of diving. Confirm eligibility for hyperbaric treatment and evacuation, and whether an adventure extension is required.\""
+      },
+      {
+        "expected": "    a: \"Medical costs from an accident or illness during a typhoon are covered. Trip cancellation or delay is only covered if the storm was not yet named or forecast when you bought the policy, and if your policy includes that cover.\"",
+        "value": "    a: \"Eligible medical expenses, cancellation or delay may be covered depending on insured events, the benefit selected and exclusions for known events or government warnings.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Travel insurance is not an entry requirement for the Philippines, but island-hopping makes it essential: good hospitals are mostly in Manila and Cebu, and evacuation from a small island is expensive. Register on eTravel within 72 hours before arrival. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US. Add diving if you plan to dive.",
+      "value": "Travel insurance is recommended for the Philippines, particularly medical care and evacuation between islands. Register on eTravel within 72 hours before arrival. On 10 December 2026 a hypothetical 35-year-old visiting 1–14 March 2027 had offers from £28.93 (UK) and $48.17 (US). Verify diving and other activity terms before travelling."
+    },
+    "pickReplacements": []
   }
 ]
