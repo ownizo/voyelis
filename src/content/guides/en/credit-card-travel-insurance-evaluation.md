@@ -30,7 +30,7 @@ faqs:
     a: "Usually it is the insurance package attached to the card: medical, assistance and sometimes cancellation, with limits set by the card level and a payment condition. Read the card's insurance notice to see the limits and exclusions."
 compare:
   purpose: leisure
-answer: "credit card travel insurance can be a useful base, but it is often not enough on its own for a long-haul or expensive trip. It usually applies only if you paid for the trip with the card, often covers only the first weeks abroad, and comes with medical limits, excesses and exclusions set by the bank's contract. Read your card's insurance notice before you rely on it."
+answer: "A card may include insurance and assistance benefits, but their activation conditions differ. Some require payment using the card, while assistance may have different eligibility rules. Check duration, medical limits, excesses and exclusions in the notice rather than assuming cover."
 quoteWidget: true
 priceTable: true
 ---

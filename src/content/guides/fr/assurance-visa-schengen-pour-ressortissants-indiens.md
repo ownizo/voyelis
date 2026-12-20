@@ -70,7 +70,7 @@ Pour que votre attestation soit acceptée par les autorités consulaires, elle d
 - Prestations obligatoires : Soins d’urgence, hospitalisation et rapatriement sanitaire (incluant le décès).
 - Durée : Couverture couvrant la totalité de vos dates de séjour, en adéquation avec vos réservations de transport.
 
-Un plafond supérieur, tel que 50 000 €, est toujours accepté par les autorités. Pour plus d’informations sur les plafonds, consultez notre guide sur les [30 000 € ou 50 000 €](key:schengen-30k-50k).
+Un plafond supérieur, tel que 50 000 €, satisfait le seuil minimal de 30 000 € mais ne garantit pas l’acceptation du dossier : les autres exigences du visa et du contrat restent applicables. Pour plus d’informations sur les plafonds, consultez notre guide sur les [30 000 € ou 50 000 €](key:schengen-30k-50k).
 
 ## La règle de la « cascade » depuis 2024
 

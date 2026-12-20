@@ -37,7 +37,7 @@ Cependant, gardez ces points en tête :
 
 - Les urgences fonctionnent par tri de gravité. Pour les cas jugés bénins, l’attente peut être très longue et un forfait peut vous être facturé.
 - Les cliniques privées ne sont pas liées par la CEAM et facturent la totalité des frais.
-- Le rapatriement sanitaire n’est jamais pris en charge par le système public.
+- La CEAM ne couvre pas le rapatriement sanitaire. Vérifiez séparément les prestations d’assistance applicables au voyage.
 
 Votre assurance voyage intervient ici comme un filet de sécurité pour couvrir les frais en clinique privée et organiser un rapatriement si nécessaire. Pour plus de détails, consultez notre guide sur la [CEAM ou assurance voyage](key:ehic).
 

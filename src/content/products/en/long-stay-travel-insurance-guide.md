@@ -56,4 +56,4 @@ If you have already departed without securing coverage, please read our advice o
 
 ## How to compare
 
-The comparison tool provided is configured for 'Digital nomad / long stay', the category used by HelloSafe for extended durations. Enter your full travel dates and primary destination, then carefully review the Insurance Product Information Document (IPID) and policy conditions for each offer. Voyelis is a comparison site; all policies are provided and sold by HelloSafe.
+The comparison tool provided is configured for 'Digital nomad / long stay', the category used by HelloSafe for extended durations. Enter your full travel dates and primary destination, then carefully review the Insurance Product Information Document (IPID) and policy conditions for each offer. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or an authorised partner where required, and the insurer issues the policy.

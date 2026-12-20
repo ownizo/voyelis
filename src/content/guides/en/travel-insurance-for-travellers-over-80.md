@@ -90,4 +90,4 @@ While annual multi-trip policies are popular, many providers stop accepting new 
 
 ## How to Compare Policies
 
-To find the most relevant coverage, enter the exact age of each traveller into our comparison tool. The results will be filtered to show only those policies available for your specific age and country of residence. Please note that Voyelis does not sell insurance products directly; all policies are provided and sold by HelloSafe. Always read the individual policy documents to understand the specific exclusions and requirements that apply to your situation.
+To find the most relevant coverage, enter the exact age of each traveller into our comparison tool. The results display offers for the information entered, subject to eligibility and terms. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or authorised partners where required; the insurer issues the policy. Always read the individual policy documents to understand the specific exclusions and requirements that apply to your situation.

@@ -33,7 +33,7 @@ faqs:
     a: "Pas actuellement : selon le gouvernement britannique, les frontières terrestres entre les deux pays sont fermées. Prenez l’avion ou entrez par le Vietnam ou le Laos."
   - q: "Combien coûte une assurance voyage pour le Cambodge ?"
     a: "Dans nos devis en direct du 10 décembre 2026 pour 14 jours (1er–14 mars 2027, 35 ans), le contrat le moins cher coûtait 33,34 € (France). Le prix dépend de l’âge, des dates et des garanties."
-answer: "L’assurance voyage n’est pas exigée pour le Cambodge, mais hors de Phnom Penh et Siem Reap les soins sont limités et les cas graves sont souvent évacués vers Bangkok, ce que seul un contrat avec évacuation aux frais réels prend en charge. Il faut un visa (e-visa ou à l’arrivée) et la carte e-Arrival gratuite. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France)."
+answer: "L’assurance est recommandée au Cambodge, notamment pour les frais médicaux et l’évacuation. Vérifiez les conditions d’assistance, d’entrée et de visa selon votre profil. Le 10 décembre 2026, une simulation pour un résident français de 35 ans du 1er au 14 mars 2027 affichait des offres à partir de 33,34 €."
 quoteWidget: true
 ---
 
@@ -71,7 +71,7 @@ La visite des temples d'Angkor comporte peu de risques, mais attention aux coups
 
 ## Risques sanitaires et zones déconseillées
 
-Le Cambodge présente des risques sanitaires comme le **paludisme, la dengue**, le Zika et la bilharziose. La dengue est couverte par votre assurance comme toute maladie soudaine. Par ailleurs, suite aux violents combats de 2025, le gouvernement britannique déconseille tout déplacement, sauf raison impérative, dans la **bande de 20 km le long de la frontière terrestre avec la Thaïlande**. Bien qu'un cessez-le-feu ait été signé le 27 décembre 2025, la situation demeure instable. Vérifiez toujours les exclusions de votre contrat, car beaucoup d'assureurs excluent les sinistres survenus dans des zones déconseillées. Consultez également les dernières recommandations sur Conseils aux voyageurs (diplomatie.gouv.fr).
+Le Cambodge présente des risques sanitaires comme le **paludisme, la dengue**, le Zika et la bilharziose. Les soins liés à la dengue peuvent être couverts en cas de maladie soudaine éligible, selon le contrat et ses exclusions. Par ailleurs, suite aux violents combats de 2025, le gouvernement britannique déconseille tout déplacement, sauf raison impérative, dans la **bande de 20 km le long de la frontière terrestre avec la Thaïlande**. Bien qu'un cessez-le-feu ait été signé le 27 décembre 2025, la situation demeure instable. Vérifiez toujours les exclusions de votre contrat, car beaucoup d'assureurs excluent les sinistres survenus dans des zones déconseillées. Consultez également les dernières recommandations sur Conseils aux voyageurs (diplomatie.gouv.fr).
 
 ## Vous prévoyez un voyage plus long ?
 
