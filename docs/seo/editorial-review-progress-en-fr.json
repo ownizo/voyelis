@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-20T04:04:40Z",
+  "asOf": "2026-12-20T05:00:00Z",
   "scope": "EN/FR 228 migrated Markdown pages plus 2 unchanged homepage URLs",
-  "status": "partial editorial checkpoint — not approval to publish",
+  "status": "all_targeted_corrections_recorded_final_factual_and_technical_review_pending",
   "definition": "targeted_correction_recorded means a staged patch exists; it does not certify every factual claim or the final rendered page. pending_specific_review means no targeted patch recorded; review needed even if no change ultimately required.",
   "patchFile": "docs/seo/editorial-review-2026-12-19.json",
-  "stagePatchCount": 210,
-  "remainingWithoutSpecificPatch": 18,
+  "stagePatchCount": 228,
+  "remainingWithoutSpecificPatch": 0,
   "pages": [
     {
       "locale": "en",
@@ -2288,21 +2288,45 @@
       "from": "/guides/travel-insurance-sri-lanka",
       "to": "/guides/travel-insurance-sri-lanka-guide",
       "translationKey": "sri-lanka",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 10,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/croisiere-nil-apres-60-ans",
       "to": "/fr/guides/croisiere-nil-apres-60-ans-preparation",
       "translationKey": "plan-nile-cruise-seniors",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 2,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
     },
     {
       "locale": "fr",
       "from": "/fr/guides/visiter-japon-apres-65-ans",
       "to": "/fr/guides/visiter-japon-apres-65-ans-conseils-itineraire",
       "translationKey": "plan-japan-after-65",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 2,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
     },
     {
       "locale": "en",
@@ -2352,7 +2376,15 @@
       "from": "/guides/winter-sun-travel-insurance-retirees",
       "to": "/guides/winter-sun-travel-insurance-for-retirees",
       "translationKey": "winter-sun-seniors",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 3,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions."
     },
     {
       "locale": "fr",
@@ -2401,7 +2433,15 @@
       "from": "/guides/backpacker-travel-insurance",
       "to": "/guides/backpacker-travel-insurance-essentials",
       "translationKey": "backpackers",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions."
     },
     {
       "locale": "en",
@@ -2462,7 +2502,7 @@
     {
       "locale": "fr",
       "from": "/fr/guides/assurance-visa-schengen-ressortissants-russes",
-      "to": "/fr/guides/assurance-visa-schengen-ressortissants-russes-2025",
+      "to": "/fr/guides/assurance-visa-schengen-ressortissants-russes-guide",
       "translationKey": "schengen-russia",
       "status": "targeted_correction_recorded",
       "patchCounts": {
@@ -2507,14 +2547,30 @@
       "from": "/fr/guides/assurance-voyage-backpacker",
       "to": "/fr/guides/assurance-voyage-backpacker-guide-pratique",
       "translationKey": "backpackers",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions."
     },
     {
       "locale": "en",
       "from": "/guides/grandparents-travelling-with-grandchildren",
       "to": "/guides/grandparents-travelling-with-grandchildren-guide",
       "translationKey": "grandparents-grandchildren",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 12,
+        "faq": 4,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Winter stay, backpacker and grandparent insurance: checked hypothetical quote examples, UK parental permission, GHIC eligibility and exclusions."
     },
     {
       "locale": "fr",
@@ -2593,7 +2649,15 @@
       "from": "/fr/guides/assurance-voyage-singapour",
       "to": "/fr/guides/assurance-voyage-singapour-guide-pratique",
       "translationKey": "singapore",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 2,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples."
     },
     {
       "locale": "en",
@@ -2699,14 +2763,30 @@
       "from": "/fr/guides/ou-partir-soleil-janvier",
       "to": "/fr/guides/planifier-voyage-soleil-janvier",
       "translationKey": "plan-january-sun",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 2,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
     },
     {
       "locale": "en",
       "from": "/guides/travel-insurance-egypt",
       "to": "/guides/travel-insurance-egypt-2027",
       "translationKey": "egypt",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 1,
+        "answer": 0,
+        "picks": 4
+      },
+      "note": "Sri Lanka ETA, Singapore entry/HSA, Egypt offers: verified official rules and historical or current catalogue examples."
     },
     {
       "locale": "fr",
@@ -2828,7 +2908,15 @@
       "from": "/fr/guides/meilleures-croisieres-seniors",
       "to": "/fr/guides/choisir-croisiere-senior-mer-fleuve",
       "translationKey": "plan-senior-best-cruises",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 4,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
     },
     {
       "locale": "fr",
@@ -2849,7 +2937,15 @@
       "from": "/guides/southeast-asia-travel-insurance",
       "to": "/guides/southeast-asia-travel-insurance-multi-country-guide",
       "translationKey": "southeast-asia",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 11,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers."
     },
     {
       "locale": "fr",
@@ -2870,7 +2966,15 @@
       "from": "/guides/travel-insurance-cambodia",
       "to": "/guides/travel-insurance-cambodia-essential-guide",
       "translationKey": "cambodia",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 1,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers."
     },
     {
       "locale": "fr",
@@ -2949,7 +3053,15 @@
       "from": "/guides/travel-insurance-philippines",
       "to": "/guides/philippines-travel-insurance-guide",
       "translationKey": "philippines",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 8,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Multi-country itinerary, Cambodia, Philippines: checked entry, climate, emergency deposit law; removed stray numbers."
     },
     {
       "locale": "fr",
@@ -2985,14 +3097,30 @@
       "from": "/fr/guides/assurance-voyage-circuit-organise",
       "to": "/fr/guides/assurance-voyage-circuit-organise-guide",
       "translationKey": "organized-tour",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 2,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Senior itinerary, accessibility, Japan medicines, cruises and organised tour; verified official travel advice and qualified contract claims."
     },
     {
       "locale": "en",
       "from": "/guides/travel-insurance-thailand",
       "to": "/guides/travel-insurance-thailand-guide",
       "translationKey": "thailand",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 9,
+        "faq": 3,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims."
     },
     {
       "locale": "fr",
@@ -3058,7 +3186,15 @@
       "from": "/fr/guides/assurance-voyage-thailande",
       "to": "/fr/guides/assurance-voyage-thailande-conseils-pratiques",
       "translationKey": "thailand",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 7,
+        "faq": 3,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims."
     },
     {
       "locale": "en",
@@ -3080,7 +3216,15 @@
       "from": "/fr/guides/assurance-voyage-vietnam",
       "to": "/fr/guides/assurance-voyage-vietnam-guide-pratique",
       "translationKey": "vietnam",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 6,
+        "faq": 2,
+        "answer": 1,
+        "picks": 0
+      },
+      "note": "Thailand and Vietnam: checked official visa and arrival rules and exact historical quote figures; qualified activity and evacuation claims."
     },
     {
       "locale": "en",
