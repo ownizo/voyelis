@@ -2,5 +2,5 @@
   "locale": "es",
   "limit": 1,
   "batches": 1,
-  "request": "Integrate 31 individual Spanish editorial reviews and homepage; all 133 drafts already migrated, zero candidates and no Gemini calls; verify build without publication."
+  "request": "Integrate 43 individual editorial reviews; Spanish draft generation already complete, zero candidates and no Gemini requests. Validate only, no publication."
 }
