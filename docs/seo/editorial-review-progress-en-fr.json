@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-20T04:03:00Z",
+  "asOf": "2026-12-20T04:04:40Z",
   "scope": "EN/FR 228 migrated Markdown pages plus 2 unchanged homepage URLs",
   "status": "partial editorial checkpoint — not approval to publish",
   "definition": "targeted_correction_recorded means a staged patch exists; it does not certify every factual claim or the final rendered page. pending_specific_review means no targeted patch recorded; review needed even if no change ultimately required.",
   "patchFile": "docs/seo/editorial-review-2026-12-19.json",
-  "stagePatchCount": 208,
-  "remainingWithoutSpecificPatch": 20,
+  "stagePatchCount": 210,
+  "remainingWithoutSpecificPatch": 18,
   "pages": [
     {
       "locale": "en",
@@ -1636,7 +1636,15 @@
       "from": "/fr/guides/voyager-avec-petits-enfants",
       "to": "/fr/guides/voyager-avec-ses-petits-enfants-guide-pratique",
       "translationKey": "plan-grandchildren-travel",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 3,
+        "faq": 0,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "French AST requirements confirmed (Service Public), restored Viator commission disclosure and clarified eligibility."
     },
     {
       "locale": "en",
@@ -1657,7 +1665,15 @@
       "from": "/guides/travel-insurance-solo-travellers",
       "to": "/guides/travel-insurance-for-solo-travellers-guide",
       "translationKey": "solo",
-      "status": "pending_specific_review"
+      "status": "targeted_correction_recorded",
+      "patchCounts": {
+        "metadata": 3,
+        "body": 5,
+        "faq": 3,
+        "answer": 0,
+        "picks": 0
+      },
+      "note": "Solo traveller contract limitations, cancellation/curtailment and possession limits qualified against MoneyHelper."
     },
     {
       "locale": "fr",
