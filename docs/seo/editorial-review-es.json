@@ -1,0 +1,286 @@
+[
+  {
+    "from": "/es/seguro-de-viaje/deportes-aventura",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "es fundamental añadir una cobertura específica de deportes de aventura o deportes de invierno",
+        "value": "comprueba si el producto admite la actividad y si requiere una cobertura adicional de aventura o invierno"
+      },
+      {
+        "expected": "El coste de un accidente deportivo suele derivar más de la evacuación que del tratamiento médico en sí.",
+        "value": "La evacuación de un accidente deportivo puede representar un coste importante, además del tratamiento médico."
+      },
+      {
+        "expected": "la entidad Stiftung Warentest estima costes entre 60 y 90 € por minuto de vuelo",
+        "value": "la referencia de Stiftung Warentest cita costes de 60 a 90 € por minuto de vuelo; no es una tarifa universal ni una cotización actual"
+      },
+      {
+        "expected": "las pólizas son comercializadas por HelloSafe y los servicios de experiencias son gestionados por Viator.",
+        "value": "HelloSafe intermedia en la contratación y los aseguradores ofrecen las garantías. Las experiencias se reservan por separado a través de Viator. Voyelis puede recibir comisión por contrataciones o reservas realizadas mediante sus enlaces."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"A menudo solo con el permiso adecuado, casco y dentro de un límite de cilindrada. Conducir sin el permiso exigido en tu país y en destino es una causa frecuente de rechazo.\"",
+        "value": "    a: \"Depende del contrato, del permiso exigido en el destino, del casco y de los posibles límites de cilindrada o exclusiones. Confirma la cobertura de conductor y pasajero; el seguro del vehículo es independiente.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/seguro-de-viaje/estudiantes",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "necesitas una póliza diseñada específicamente para estancias de larga duración. Un seguro de vacaciones convencional no suele ser suficiente.",
+        "value": "comprueba si la protección existente es suficiente y si necesitas una póliza que admita la duración y el propósito de tu estancia. Un seguro de vacaciones puede tener límites incompatibles con un curso completo."
+      },
+      {
+        "expected": "la [Tarjeta Sanitaria Europea](key:ehic) es tu primer recurso para acceder a la sanidad pública en igualdad de condiciones que los residentes locales.",
+        "value": "si tienes derecho a la [Tarjeta Sanitaria Europea](key:ehic), puede facilitar acceso a la asistencia pública médicamente necesaria durante una estancia temporal, con las mismas condiciones y costes que para las personas aseguradas en destino."
+      },
+      {
+        "expected": "un seguro privado que garantice [cuánta cobertura médica necesitas](key:medical-cover) según tus riesgos personales.",
+        "value": "un seguro complementario; revisa [cuánta cobertura médica necesitas](key:medical-cover) según tus circunstancias."
+      },
+      {
+        "expected": "Australia requiere la Overseas Student Health Cover, y los programas de intercambio en EE. UU. suelen imponer límites mínimos de cobertura obligatorios.",
+        "value": "el visado de estudiante australiano exige normalmente Overseas Student Health Cover (OSHC) de un proveedor autorizado, salvo excepciones; determinados programas de intercambio en EE. UU. tienen requisitos propios."
+      },
+      {
+        "expected": "y no a través de nuestra web.",
+        "value": "y la cobertura corresponde a la aseguradora. Voyelis puede recibir una comisión por la contratación."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Da acceso a la sanidad pública del país de acogida en las mismas condiciones que a los residentes, una buena base. No paga sanidad privada, repatriación, responsabilidad civil ni equipaje; por eso muchos estudiantes añaden una póliza para toda la estancia.\"",
+        "value": "    a: \"Si tienes derecho a la TSE y tu estancia es temporal, facilita la atención pública médicamente necesaria según las condiciones y costes del sistema local. No incluye asistencia privada, repatriación, responsabilidad civil ni equipaje; verifica las condiciones del programa de estudios.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/seguro-de-viaje/familias",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Una póliza familiar agrupa a padres e hijos bajo un mismo contrato, lo que suele ser más económico que contratar seguros individuales.",
+        "value": "Una póliza familiar puede agrupar a padres e hijos según la definición del contrato; compara su precio y condiciones con las alternativas individuales."
+      },
+      {
+        "expected": "que responda si un menor o un progenitor enferma antes de la salida.",
+        "value": "que contemple las causas de anulación relevantes si un menor o un progenitor enferma antes de la salida."
+      },
+      {
+        "expected": "Los accidentes e infecciones infantiles son los siniestros más comunes",
+        "value": "Comprueba los límites para accidentes, enfermedades y traslados"
+      },
+      {
+        "expected": "Cubre el alojamiento y transporte del progenitor que cuida al menor",
+        "value": "Comprueba si incluye el alojamiento y transporte del acompañante y sus límites"
+      },
+      {
+        "expected": "Protege artículos esenciales como carritos, sillas de coche y medicación",
+        "value": "Comprueba si cubre carritos, sillas, medicación y sus exclusiones"
+      },
+      {
+        "expected": "Recuerda que, si viajas por Europa, la Tarjeta Sanitaria Europea es útil, pero no cubre la repatriación ni la asistencia en centros privados.",
+        "value": "La Tarjeta Sanitaria Europea, si tienes derecho a ella, permite acceder a asistencia pública médicamente necesaria durante estancias temporales según las condiciones y costes locales. No incluye repatriación ni asistencia privada."
+      },
+      {
+        "expected": "Las ofertas se presentan priorizando la cobertura médica;",
+        "value": "Compara precio, límites y exclusiones de las ofertas disponibles;"
+      },
+      {
+        "expected": "las pólizas son comercializadas por HelloSafe y los servicios de experiencias son gestionados por Viator.",
+        "value": "HelloSafe intermedia y las aseguradoras proporcionan las garantías; Viator facilita reservas de experiencias por separado. Voyelis puede recibir comisión por contrataciones y reservas realizadas mediante sus enlaces."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Normalmente sí, si la enfermedad de un asegurado o de un familiar cercano es una causa cubierta y la certifica un médico. Las enfermedades preexistentes y la franquicia siguen aplicándose.\"",
+        "value": "    a: \"Puede estar cubierta si la causa, el parentesco, la documentación médica y el momento cumplen el contrato. Comprueba exclusiones, franquicia y si todos los viajeros están asegurados para cancelar.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/seguro-de-viaje/larga-estancia",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Viaje de 3+ meses | Diseñado específicamente para este fin | Supera los límites habituales por viaje",
+        "value": "Viaje de 3+ meses | Comprueba si admite la duración completa | Puede superar el límite por viaje"
+      },
+      {
+        "expected": "es obligatorio declarar cualquier condición de salud previa",
+        "value": "responde con exactitud al cuestionario de riesgo que te presente la aseguradora"
+      },
+      {
+        "expected": "existen opciones para [contratar estando ya en el extranjero](key:buy-abroad), aunque las condiciones pueden variar significativamente.",
+        "value": "puede haber opciones para [contratar estando ya en el extranjero](key:buy-abroad) si el perfil y las fechas son elegibles; comprueba carencias y exclusiones de sucesos anteriores."
+      },
+      {
+        "expected": "las coberturas son proporcionadas por las aseguradoras.",
+        "value": "las coberturas son proporcionadas por las aseguradoras. Voyelis puede recibir una comisión por la contratación."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"A veces, si lo pides antes de la fecha de fin y sin siniestros. No todas las aseguradoras lo permiten; si no, necesitas una nueva póliza contratada desde el extranjero, a menudo con periodo de carencia.\"",
+        "value": "    a: \"Depende de la póliza. Solicita la ampliación antes del vencimiento y obtén confirmación. Si no es posible, puede haber productos que admitan contratación desde el extranjero, sujetos a elegibilidad, carencia y exclusiones.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/seguro-de-viaje/nomadas-digitales",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "debes declarar cualquier [enfermedad preexistente](key:pre-existing) según las instrucciones de la aseguradora.",
+        "value": "responde con precisión a las preguntas de la aseguradora sobre [enfermedades preexistentes](key:pre-existing)."
+      },
+      {
+        "expected": "Los requisitos suelen especificar importes mínimos de cobertura, hospitalización o repatriación.",
+        "value": "Los requisitos pueden exigir cobertura sanitaria equivalente a un sistema local, hospitalización u otras condiciones: un seguro de viaje no necesariamente satisface el permiso."
+      },
+      {
+        "expected": "Nuestro comparador está optimizado para el perfil de nómada digital y larga estancia.",
+        "value": "En el comparador puedes seleccionar el propósito de larga estancia o nómada digital y revisar las opciones que aparecen para tu perfil."
+      },
+      {
+        "expected": "Viator ofrece servicios de experiencias por separado.",
+        "value": "Viator ofrece reservas de experiencias por separado. Voyelis puede recibir comisiones por contrataciones o reservas mediante sus enlaces."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/seguro-de-viaje/mayores",
+    "edits": [
+      {
+        "field": "description",
+        "expected": "Guía para viajeros mayores: cómo comparar seguros, declarar enfermedades y elegir coberturas de repatriación y gastos médicos hasta los 99 años. Compara opciones según tu edad y residencia.",
+        "value": "Compara seguros de viaje para mayores de 65, 70 y 80 años. Revisa edad máxima, antelación, exclusiones médicas, cancelación y repatriación."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Aunque las opciones siguen siendo amplias, las condiciones de las pólizas se vuelven más específicas: los límites de edad varían según el producto, los cuestionarios médicos son más detallados y las primas pueden ajustarse.",
+        "value": "La disponibilidad depende de residencia, fechas, edad exacta y producto. Los límites de edad, preguntas de salud y primas varían."
+      },
+      {
+        "expected": "Declaración obligatoria de enfermedades, estado de estabilidad y hospitalizaciones recientes",
+        "value": "Responde al cuestionario, revisa las definiciones de estabilidad y las exclusiones"
+      },
+      {
+        "expected": "Basado en datos de diciembre de 2026, estas son las opciones según tu perfil:",
+        "value": "A título orientativo, la tabla utiliza límites de edad del catálogo de diciembre de 2026; no confirma que una oferta esté disponible para cada residencia o viajero:"
+      },
+      {
+        "expected": "La mayoría de pólizas, incluida IMA Secure Gold (hasta 74)",
+        "value": "Entre los ejemplos del catálogo figura IMA Secure Gold (hasta 74)"
+      },
+      {
+        "expected": "Go Protect (hasta 99), AIG SafeTrip Tourism (hasta 98) | Ninguna póliza actualmente",
+        "value": "Go Protect (hasta 99), AIG SafeTrip Tourism (hasta 98), sujeto a perfil | Confirmar opciones disponibles para tu residencia"
+      },
+      {
+        "expected": "Las enfermedades preexistentes son la causa principal de rechazo en siniestros.",
+        "value": "Las enfermedades preexistentes pueden estar sujetas a exclusiones, condiciones de estabilidad o límites específicos."
+      },
+      {
+        "expected": "Recuerda que, para viajeros mayores de 50 años, la transparencia en el historial médico es fundamental para evitar problemas en caso de reclamación.",
+        "value": "Contesta con precisión a las preguntas del asegurador y conserva su respuesta."
+      },
+      {
+        "expected": "Asegúrate de que tu póliza incluya [repatriación y evacuación](key:evacuation-repatriation) a coste real.",
+        "value": "Comprueba límites, autorización y condiciones de [repatriación y evacuación](key:evacuation-repatriation) antes de contratar."
+      },
+      {
+        "expected": "las pólizas son comercializadas por HelloSafe.",
+        "value": "HelloSafe intermedia y las aseguradoras ofrecen las garantías contractuales. Voyelis puede recibir comisión por la contratación."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Sí, cuando la aseguradora lo pregunta. Una enfermedad no declarada puede llevar a rechazar un siniestro, incluso por una urgencia sin relación. Responde con sinceridad y guarda una copia.\"",
+        "value": "    a: \"Responde completa y verazmente al cuestionario de la aseguradora. Los efectos de una declaración inexacta dependen del contrato y de la legislación aplicable. Comprueba exclusiones y conserva una copia.\""
+      },
+      {
+        "expected": "    a: \"Sí, pero te aceptan menos pólizas. En nuestro comparador, los residentes en la UE, el EEE o Suiza pueden elegir Go Protect (hasta 99) o AIG SafeTrip Tourism (hasta 98). Indica la edad exacta de cada viajero.\"",
+        "value": "    a: \"Puede haber menos opciones. El catálogo de diciembre de 2026 indicaba límites de hasta 99 años para Go Protect y 98 para SafeTrip Tourism; no garantizan la elegibilidad ni las coberturas de cada viajero. Indica edad, residencia y fechas.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Las ofertas disponibles dependen del país de residencia y de la edad de cada viajero. Estas son las pólizas que el comparador muestra actualmente para mayores.\"",
+        "value": "  intro: \"Ejemplos de catálogo de diciembre de 2026; confirma disponibilidad, exclusiones y elegibilidad para tus fechas, destino y residencia.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Ejemplos de catálogo y cotizaciones de diciembre de 2026, sujetos a perfil y condiciones contractuales. Lee IPID, condiciones, franquicias y exclusiones. Voyelis facilita la comparación; HelloSafe intermedia y las aseguradoras proporcionan las garantías.\""
+      },
+      {
+        "expected": "            - Acepta viajeros hasta 99 años\n            - Enfermedades previas indicadas como cubiertas (con condiciones)",
+        "value": "            - \"Límite de catálogo: 99 años, sujeto a elegibilidad\"\n            - \"Afecciones inestables o con ingreso reciente excluidas; verifica el contrato\""
+      },
+      {
+        "expected": "            - Cancelación por cualquier motivo justificado, hasta 12.000 €",
+        "value": "            - \"Cancelación según opción, motivos y condiciones; verifica límite\""
+      },
+      {
+        "expected": "            - Gastos médicos hasta 300.000 €, repatriación a coste real",
+        "value": "            - \"Límite médico de referencia 300.000 €; verifica franquicia, destino y repatriación\""
+      },
+      {
+        "expected": "            - Acepta viajeros hasta 98 años\n            - Enfermedades previas indicadas como cubiertas (con condiciones)",
+        "value": "            - \"Límite de catálogo: 98 años, sujeto a elegibilidad\"\n            - \"Afecciones preexistentes no consolidadas excluidas; cobertura individual por confirmar\""
+      },
+      {
+        "expected": "            - Gastos médicos hasta 500.000 €, repatriación a coste real",
+        "value": "            - \"Límite médico de referencia 500.000 €; repatriación según póliza\""
+      },
+      {
+        "expected": "            - Cancelación hasta 12.000 € e interrupción del viaje",
+        "value": "            - \"Cancelación e interrupción según garantías contratadas y condiciones\""
+      },
+      {
+        "expected": "            - Acepta viajeros hasta 84 años",
+        "value": "            - \"Límite de catálogo: 84 años, sujeto a elegibilidad\""
+      },
+      {
+        "expected": "            - Cancelación incluida",
+        "value": "            - \"Verifica motivos, límites y condiciones de cancelación\""
+      },
+      {
+        "expected": "            - Repatriación a coste real, asistencia 24 h",
+        "value": "            - \"Repatriación y asistencia según condiciones de la póliza\""
+      },
+      {
+        "expected": "            - Acepta viajeros hasta 79 años",
+        "value": "            - \"Límite de catálogo: 79 años, sujeto a elegibilidad\""
+      },
+      {
+        "expected": "            - El límite de gastos médicos más alto de estas pólizas",
+        "value": "            - \"Compara el límite médico de la oferta para tu destino\""
+      },
+      {
+        "expected": "            - Sin cancelación; enfermedades previas no indicadas como cubiertas",
+        "value": "            - \"Comprueba si hay cancelación y las exclusiones médicas\""
+      },
+      {
+        "expected": "      note: \"El comparador también muestra pólizas más baratas, como Gold Plan de Vyv International Assistance, pero solo aceptan hasta 75 años, con gastos médicos más bajos y sin cancelación.\"",
+        "value": "      note: \"El catálogo incluye otros productos con límites de edad y garantías diferentes; comprueba los resultados de tu perfil.\""
+      },
+      {
+        "expected": "      note: \"Con residencia fuera de la UE/EEE y Suiza, el comparador no muestra actualmente ninguna póliza de viaje único que cubra enfermedades previas; con residencia en el Reino Unido, la póliza anual Safe World sí las cubre (hasta 79 años). Si no aparece ninguna oferta con cancelación, prueba sin ella: World Travel ya la incluye.\"",
+        "value": "      note: \"Revisa las exclusiones de Safe World y las de cada póliza de viaje único según tu residencia. Si ninguna oferta se ajusta, consulta un especialista; al retirar la cancelación del filtro no presupongas que está incluida.\""
+      }
+    ]
+  }
+]
