@@ -9367,5 +9367,649 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/guides/kenya-tanzania-safari-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Kenya and Tanzania Safari 2027: Mandatory Local Insurance and Essential Supplementary Cover",
+        "value": "Kenya and Tanzania safari insurance 2027: entry policies and private cover"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Kenya & Tanzania 2027: Mandatory Safari Insurance Guide",
+        "value": "Kenya and Tanzania safari: mandatory insurance 2027"
+      },
+      {
+        "field": "description",
+        "expected": "Since late 2026, Kenya and Tanzania require local travel insurance. Learn how these mandatory policies work alongside your private cover for a safari.",
+        "value": "Check the separate Kenyan and Tanzanian entry insurance rules, policy limits, Zanzibar arrangements and additional cover for safaris and trekking."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Most non-Kenyan visitors on short stays, including children. Exemptions apply to Kenyan citizens, residents, diplomatic passport holders, and transit passengers who do not pass through immigration.",
+        "value": "The Kenyan foreign ministry notice of 22 October 2026 specifies eligible visitors staying less than 12 months, including children, with exemptions including Kenyan citizens and residents, EAC nationals, specified passport holders and transit passengers not clearing immigration. The portal FAQ describes stays under three months; confirm longer stays directly with the authorities."
+      },
+      {
+        "expected": "The policy provides a cumulative benefit limit of up to USD 50,000.",
+        "value": "The eCitizen portal lists a cumulative USD 50,000 limit, with separate USD 25,000 emergency transport and USD 20,000 medical expense limits; do not treat the cumulative amount as the evacuation limit."
+      },
+      {
+        "expected": "Residents of EAC and SADC countries are exempt.",
+        "value": "Qualifying travellers from EAC and SADC countries are exempt from the mainland requirement; this does not automatically exempt them from Zanzibar’s requirements."
+      },
+      {
+        "expected": "If your itinerary includes both the mainland and Zanzibar, you do not need to purchase separate policies. One valid policy covers travel between both regions.",
+        "value": "For visitors covered under the mainland/Zanzibar scheme, the first point of entry determines whether to buy NIC or ZIC coverage, and the same provider handles covered incidents across Tanzania. Confirm your eligibility and the certificate for your itinerary with the [Tanzanian Ministry of Finance notice](https://www.it.tzembassy.go.tz/resources/view/implementation-of-inbound-travel-insurance-for-foreign-visitors-entering-mainland-tanzania)."
+      },
+      {
+        "expected": "The NIC policy provides emergency medical treatment and [evacuation and repatriation](key:evacuation-repatriation) up to USD 50,000, with no excess.",
+        "value": "The NIC policy lists emergency medical treatment and [evacuation and repatriation](key:evacuation-repatriation); check the individual limits and excess on the certificate rather than assuming a USD 50,000 limit for each benefit."
+      },
+      {
+        "expected": "| Medical flight home | Limited to USD 50,000 | Repatriation at actual cost or high limit |",
+        "value": "| Medical flight home | Kenya transport limit USD 25,000; check the relevant NIC/ZIC limit | Check separate medical transport and repatriation terms |"
+      },
+      {
+        "expected": "| Pre-existing conditions | Limited or excluded | Covered under specific conditions |",
+        "value": "| Pre-existing conditions | Limited or excluded | May be excluded or covered under specific conditions |"
+      },
+      {
+        "expected": "You must add a specific adventure or winter sports option to ensure you are covered for high-altitude trekking.",
+        "value": "Check that your exact altitude, trekking route and evacuation are expressly covered; an adventure option alone is not confirmation."
+      },
+      {
+        "expected": "While hot-air balloon safaris are often covered as a passenger with licensed operators, always verify this in your policy wording.",
+        "value": "Check whether hot-air balloon safaris as a passenger with a licensed operator are included or excluded by your policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Yes. Since 1 October 2026, foreign visitors entering mainland Tanzania need the inbound travel insurance issued by NIC (USD 44, up to 92 days). Zanzibar has required its own ZIC policy since October 2024. One policy covers both if you travel between the mainland and Zanzibar. Residents of EAC and SADC countries are exempt on the mainland.\"",
+        "value": "    a: \"Yes, subject to exemptions. From 1 October 2026 eligible visitors entering mainland Tanzania need NIC cover (USD 44, up to 92 days). Zanzibar has required ZIC cover since October 2024. The first point of entry determines the provider; check certificate scope and local exemptions.\""
+      },
+      {
+        "expected": "    a: \"Usually not on its own. It covers emergencies in the country up to set limits (up to USD 50,000 according to NIC and the Kenyan portal), but not cancellation before you leave, and its limits may be low for a long-haul air ambulance. Keep your own travel insurance as well.\"",
+        "value": "    a: \"Local policies have individual limits. Kenya lists USD 50,000 cumulative, but USD 25,000 for emergency transport and USD 20,000 for medical expenses. Check NIC/ZIC terms separately, and consider private cover for cancellation, onward travel and any gaps.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-bali",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Bali: Essential Safety and Coverage Advice",
+        "value": "Bali travel insurance: scooters, surfing, medical evacuation and the levy"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Bali: Scooter, Surf and Medical Guide",
+        "value": "Bali travel insurance: scooter, surf and evacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Bali? Learn why medical evacuation is critical, how to handle the tourist levy, and the strict requirements for scooter insurance coverage.",
+        "value": "Check Bali’s tourist levy, valid motorcycle licence, activity exclusions, hospital payment arrangements and emergency evacuation before buying cover."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "patients are frequently evacuated to Jakarta, Singapore, or Australia. Because medical evacuation is often the most expensive component of a claim, ensuring your policy covers this at actual cost is vital.",
+        "value": "a transfer to a suitable facility in Jakarta or elsewhere may be needed. Check evacuation limits and who decides the destination and transfer. See [FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/indonesia/health)."
+      },
+      {
+        "expected": "all foreign visitors must pay a one-off tourist levy of IDR 150,000 per person.",
+        "value": "foreign tourists generally pay a one-off tourist levy of IDR 150,000 per person, subject to visa-based exemptions."
+      },
+      {
+        "expected": "Must be covered at actual cost to avoid significant out-of-pocket expenses.",
+        "value": "Check limits, remote-area restrictions and medical authorisation."
+      },
+      {
+        "expected": "Any alcohol consumption invalidates your cover.",
+        "value": "Never ride after drinking alcohol. Insurance exclusions and their application depend on the wording and circumstances."
+      },
+      {
+        "expected": "Minor ailments like 'Bali belly', coral cuts, or animal bites (which require immediate rabies protocols) are common. These are typically processed as standard medical expenses.",
+        "value": "Gastrointestinal illness, coral cuts and animal bites may require medical attention. Seek immediate medical advice after animal bites or scratches because of rabies risk; check treatment benefits and exclusions rather than assuming reimbursement."
+      },
+      {
+        "expected": "ensure you select a policy tailored to your needs",
+        "value": "check eligibility and exclusions before selecting a policy"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Only if you have a licence valid for motorcycles in Indonesia (typically an international driving permit with the motorcycle category), wear a helmet and are sober. Without these, most policies refuse the claim.",
+        "value": "    a: A valid motorcycle licence and required international permit, helmet and lawful riding are important. Check the policy’s engine-size, alcohol, rider and passenger exclusions as well; these conditions alone do not guarantee cover."
+      },
+      {
+        "expected": "    a: No. Indonesia does not require travel insurance for tourist entry as of November 2026. Visitors to Bali must pay a one-off foreign tourist levy of IDR 150,000 per person, which is a tax, not insurance.",
+        "value": "    a: No general tourist entry insurance requirement was identified in December 2026. The foreign tourist levy is IDR 150,000 per person, subject to exemptions; it is a tax, not insurance."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-indonesia",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Indonesia: Beyond Bali and Remote Islands",
+        "value": "Indonesia travel insurance: remote islands, diving and evacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Indonesia: Beyond Bali Guide",
+        "value": "Indonesia travel insurance: diving and remote islands"
+      },
+      {
+        "field": "description",
+        "expected": "Planning an Indonesian adventure? Learn why medical evacuation and specialist activity cover are essential for remote islands like Komodo, Raja Ampat, and Java.",
+        "value": "Prepare for Indonesian island travel with medical evacuation limits, diving depth and activity terms, volcano disruption and multi-country coverage."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "a serious medical emergency will almost certainly require a transfer to a facility in Bali, Jakarta, or even abroad.",
+        "value": "a serious emergency may require transfer to a facility in Bali, Jakarta or elsewhere, depending on local resources."
+      },
+      {
+        "expected": "ensure it provides cover for medical evacuation to the nearest suitable hospital at actual cost, rather than just repatriation to your home country.",
+        "value": "check cover for medical evacuation to a suitable hospital, its limits and authorisation requirements, distinct from repatriation to your home country. See [FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/indonesia/health)."
+      },
+      {
+        "expected": "require specific coverage extensions to be valid.",
+        "value": "may require specific extensions, licences and compliance with safety requirements."
+      },
+      {
+        "expected": "While medical expenses resulting from injuries are typically covered, the costs associated with extended hotel stays or rebooking flights depend entirely on your policy's specific clauses",
+        "value": "Medical expenses and extra costs associated with extended hotel stays or rebooking flights depend on the insured events and exclusions in your policy, including clauses"
+      },
+      {
+        "expected": "| Evacuation | To the nearest suitable hospital, at actual cost |",
+        "value": "| Evacuation | Suitable facility, transport authorisation and limits |"
+      },
+      {
+        "expected": "| Assistance | 24/7 support, ideally reachable via satellite or messaging apps |",
+        "value": "| Assistance | 24/7 support; confirm contact options and local connectivity |"
+      },
+      {
+        "expected": "it is vital to disclose this information to your insurer to ensure your [senior](product:senior) coverage remains valid.",
+        "value": "answer the insurer’s medical questions accurately and check the [senior](product:senior) policy criteria; disclosure alone does not establish cover."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Injuries are covered as medical expenses. Extra costs from closed airports or cancelled flights depend on the policy's travel disruption and natural disaster clauses.",
+        "value": "    a: Check medical cover for injuries and the specific travel disruption and natural disaster clauses. Neither treatment nor additional travel costs are automatically insured."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-bali",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Bali : scooter, surf et évacuation sanitaire",
+        "value": "Assurance voyage Bali : scooter, taxe touristique et évacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Bali : les garanties indispensables",
+        "value": "Assurance voyage Bali : scooter et évacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Pas d'assurance obligatoire pour Bali, mais les cas graves nécessitent souvent une évacuation. Conseils sur le scooter, le surf, le mont Batur et la taxe touristique.",
+        "value": "Vérifiez la taxe touristique, le permis moto valable, les activités, les soins privés et l’évacuation sanitaire avant de comparer votre assurance Bali."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Les cliniques privées du sud, notamment à Denpasar, Kuta, Seminyak et Nusa Dua, prennent en charge la majorité des touristes.",
+        "value": "Le sud de Bali dispose notamment de cliniques privées à Denpasar, Kuta, Seminyak et Nusa Dua."
+      },
+      {
+        "expected": "une évacuation hors de l'île est souvent nécessaire. C'est le poste le plus coûteux d'un sinistre.",
+        "value": "une évacuation hors de l’île peut être nécessaire selon l’état du patient et les capacités locales ; vérifiez ses limites et modalités."
+      },
+      {
+        "expected": "Bali perçoit une taxe touristique unique de 150 000 IDR par personne",
+        "value": "Bali perçoit une taxe touristique unique de 150 000 IDR par touriste étranger, sous réserve d’exemptions"
+      },
+      {
+        "expected": "Une garantie d'évacuation et de rapatriement aux frais réels.",
+        "value": "Une garantie d’évacuation et de rapatriement avec plafonds et procédure vérifiés."
+      },
+      {
+        "expected": "Une option « sports » pour les activités comme le surf",
+        "value": "Une couverture explicite, éventuellement avec option « sports », pour les activités comme le surf"
+      },
+      {
+        "expected": "Le scooter est la première cause de blessures chez les visiteurs.",
+        "value": "Les accidents de deux-roues sont un risque important pour les visiteurs."
+      },
+      {
+        "expected": "Si l'une de ces conditions manque, la prise en charge sera refusée. Notez que le scooter lui-même n'est pas couvert",
+        "value": "Vérifiez les exclusions précises, notamment la cylindrée et les conditions du conducteur. Ne conduisez pas après avoir consommé de l’alcool. Les dommages au scooter relèvent généralement d’une assurance distincte"
+      },
+      {
+        "expected": "Ces soins relèvent des frais médicaux, souvent avec une petite franchise.",
+        "value": "Vérifiez les frais médicaux, leur franchise et exclusions. Après une morsure ou griffure animale, consultez immédiatement un professionnel de santé en raison du risque rabique ([conseils sanitaires](https://www.gov.uk/foreign-travel-advice/indonesia/health))."
+      },
+      {
+        "expected": "Pour Bali, le bon contrat est celui qui paie une évacuation et n'exclut pas vos activités réelles.",
+        "value": "Pour Bali, examinez les conditions et plafonds d’évacuation ainsi que la liste des activités couvertes."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Uniquement avec un permis valable pour les deux-roues en Indonésie (en général le permis international avec la catégorie moto), un casque et sans alcool. Sinon, la plupart des contrats refusent.",
+        "value": "    a: Il faut respecter les règles locales, notamment le permis moto valable et le casque. Vérifiez aussi l’alcool, la cylindrée, les conditions de conducteur et de passager dans la notice ; ces critères ne suffisent pas à confirmer la garantie."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-inde",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Inde : guide pratique pour vos soins et treks",
+        "value": "Assurance voyage Inde : hôpitaux, trekking en altitude et mousson"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Inde : conseils et garanties essentielles",
+        "value": "Assurance voyage Inde : santé et trekking en altitude"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour en Inde avec nos conseils sur l'assurance voyage, les soins médicaux, les risques liés aux treks et les spécificités pour les seniors.",
+        "value": "Comparez les garanties pour l’Inde : soins privés, évacuation en Himalaya, limites d’altitude, mousson, e-visa et antécédents médicaux."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "ces établissements privés exigent le paiement immédiat ou un dépôt de garantie avant toute admission. Une assurance voyage solide permet à votre assistance de garantir ce paiement directement auprès de l'hôpital, vous évitant de devoir avancer des sommes importantes.",
+        "value": "ces établissements privés peuvent demander un dépôt ou une preuve de financement. Contactez l’assistance pour vérifier si une garantie de paiement peut être organisée sans retarder les soins urgents."
+      },
+      {
+        "expected": "La plupart des assurances couvrent le trekking jusqu'à une certaine hauteur (souvent entre 3 000 et 6 000 m). Une évacuation par hélicoptère depuis l'Himalaya représente un coût extrêmement élevé qui doit être couvert aux frais réels.",
+        "value": "Les limites de trekking varient selon le contrat, parfois de 3 000 à 6 000 m. Vérifiez si l’itinéraire, le guide et une éventuelle évacuation par hélicoptère sont couverts, avec quels plafonds."
+      },
+      {
+        "expected": "nécessitent une couverture pour frais médicaux courants",
+        "value": "peuvent nécessiter des soins imprévus, soumis aux critères de la garantie médicale"
+      },
+      {
+        "expected": "il est crucial de déclarer vos [maladies préexistantes](key:pre-existing) lors de la souscription pour éviter tout refus de prise en charge.",
+        "value": "répondez précisément aux questions sur vos [maladies préexistantes](key:pre-existing) et obtenez une confirmation si nécessaire ; une déclaration ne garantit pas la prise en charge."
+      },
+      {
+        "expected": "qui prend en compte les besoins médicaux accrus et les risques liés à l'âge.",
+        "value": "en vérifiant limites d’âge et exclusions. Pour les urgences médicales, le 112 est indiqué par les [conseils sanitaires officiels](https://www.gov.uk/foreign-travel-advice/india/health)."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Oui, comme frais médicaux, souvent après une petite franchise. Gardez le compte rendu du médecin et les factures.",
+        "value": "    a: Une maladie digestive survenant pendant le séjour peut relever des frais médicaux couverts, sous réserve des exclusions et de la franchise. Gardez les justificatifs médicaux."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-india",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for India: Medical, Mountain and Monsoon Cover",
+        "value": "India travel insurance: medical care, altitude limits and monsoon disruption"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for India: Essential Coverage Guide",
+        "value": "India travel insurance: medical and trekking cover"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to India? Understand why medical evacuation, altitude limits and hospital cover are vital for your travel insurance policy in this guide.",
+        "value": "Check India travel insurance for hospital deposits, high-altitude trekking, medical evacuation, monsoon disruption and the official tourist e-Visa."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "you will find private hospitals that meet international standards. While these facilities are often more affordable than those in Europe or North America, they still operate on a private-pay basis.",
+        "value": "private hospitals are available, but facilities, standards and charges vary."
+      },
+      {
+        "expected": "they can often provide a guarantee of payment to the hospital, saving you from significant out-of-pocket expenses.",
+        "value": "ask whether they can arrange a payment guarantee for covered treatment; do not delay urgent treatment."
+      },
+      {
+        "expected": "standard travel insurance does not cover you if you are driving a vehicle yourself",
+        "value": "travel insurance can cover some medical costs from road accidents subject to licensing and exclusions, but vehicle damage and motor liability are separate"
+      },
+      {
+        "expected": "These are typically covered as medical expenses, provided you keep all doctor reports and receipts.",
+        "value": "These may be covered emergency medical expenses subject to the policy terms. Keep medical reports and receipts."
+      },
+      {
+        "expected": "it is vital to disclose this during the application process to ensure you are fully protected",
+        "value": "answer the insurer’s medical questions accurately and check whether your condition is covered"
+      },
+      {
+        "expected": "as these often provide more appropriate medical coverage limits",
+        "value": "checking age limits, health exclusions and medical limits rather than relying on a senior label"
+      },
+      {
+        "expected": "Always check the latest [GOV.UK India travel advice](https://www.gov.uk/foreign-travel-advice/india) before your departure.",
+        "value": "Check the latest [GOV.UK India travel advice](https://www.gov.uk/foreign-travel-advice/india) before departure. For medical emergencies, call 112 ([FCDO health guidance](https://www.gov.uk/foreign-travel-advice/india/health))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Yes, gastrointestinal illness is covered as medical expenses, usually after a small excess. Keep the doctor's report and receipts.",
+        "value": "    a: Sudden gastrointestinal illness may be covered under emergency medical expenses, subject to exclusions and excess. Keep the medical report and receipts."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-georgia",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Georgia Travel Insurance 2027: The 30,000 GEL Requirement",
+        "value": "Georgia travel insurance 2027: 30,000 GEL entry rule and certificate"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Georgia Travel Insurance: 30,000 GEL Entry Mandate 2027",
+        "value": "Georgia travel insurance: 30,000 GEL entry requirement"
+      },
+      {
+        "field": "description",
+        "expected": "Since 1 January 2026, all tourists entering Georgia must hold health and accident insurance of at least 30,000 GEL. Learn what your policy must include and how to ensure compliance.",
+        "value": "Georgia requires eligible tourists to show health and accident insurance worth at least 30,000 GEL. Check dates, certificate language and exemptions."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "applies to every visitor staying at least one night, regardless of their visa-free status.",
+        "value": "applies to tourists subject to the requirement, including visa-free visitors; exemptions apply to specified categories."
+      },
+      {
+        "expected": "Because Georgia is not part of the EU, your GHIC or EHIC card provides no coverage.",
+        "value": "Georgia is not a destination covered by the UK GHIC or the EU EHIC scheme; check any separate entitlement with your health authority."
+      },
+      {
+        "expected": "| Risks | Clearly defined health and accident coverage |",
+        "value": "| Risks | Subject matter and insured health and accident risks |"
+      },
+      {
+        "expected": "| Payment | Details of the premium paid |",
+        "value": "| Payment | Premium amount, place and terms of payment |"
+      },
+      {
+        "expected": "ensure your policy includes an adventure or winter sports extension.",
+        "value": "check that your specific activities and rescue arrangements are covered, with an extension where required."
+      },
+      {
+        "expected": "holders of diplomatic or special passports",
+        "value": "holders of diplomatic or special visas and diplomatic, official, service or special passports"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Yes. Since 1 January 2026, under Georgia's Law on Tourism, every tourist entering Georgia must hold valid health and accident insurance covering the whole stay, with a sum insured of at least 30,000 GEL. Visa-free entry does not exempt you.\"",
+        "value": "    a: \"Yes, subject to statutory exemptions. Since 1 January 2026 tourists must hold health and accident insurance covering the full stay, including arrival and departure, of at least 30,000 GEL. Visa-free entry alone does not exempt you.\""
+      },
+      {
+        "expected": "    a: \"About €10,700 or USD 11,600 at the official rate of early December 2026 (1 EUR = 2.81 GEL; 1 USD = 2.59 GEL). Most European travel policies, with medical limits of €100,000 or more, are well above this.\"",
+        "value": "    a: \"About €10,700 or USD 11,600 using the historical rates quoted for early December 2026 (1 EUR = 2.81 GEL; 1 USD = 2.59 GEL). Check the current exchange rate and the certificate, since a medical limit alone does not establish compliance.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-maldives",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for the Maldives: Essential Coverage Guide",
+        "value": "Maldives travel insurance: island evacuation, diving and prepaid resorts"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Maldives Travel Insurance: Diving & Evacuation Advice",
+        "value": "Maldives travel insurance: diving and evacuation"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to the Maldives? Discover why medical evacuation, diving cover, and trip cancellation are vital for your island holiday.",
+        "value": "Check medical evacuation from your resort, diving and decompression cover, transfer disruption, prepaid cancellation and senior eligibility in the Maldives."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "For any serious injury or illness, you will likely require a transfer to Malé by speedboat or seaplane. Given that seaplanes do not operate at night and transfers are subject to weather conditions, robust medical protection is essential.",
+        "value": "For a serious injury or illness, a transfer may be necessary. Fully equipped hospitals are located in Malé and Hulhumalé; transfers depend on weather, availability and medical needs ([FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/maldives/health))."
+      },
+      {
+        "expected": "Always verify that your policy covers these costs at their actual expense rather than a capped limit that may be insufficient for private air ambulance services.",
+        "value": "Check the transport limits and authorisation procedure, including whether the selected facility and mode of transport are medically appropriate."
+      },
+      {
+        "expected": "While standard policies cover illness or injury, be aware that monsoon weather or general travel disruption due to climate is typically not a valid reason for a cancellation claim.",
+        "value": "Illness or injury may qualify if the contract’s criteria are met; monsoon weather or disruption does not automatically trigger cancellation cover."
+      },
+      {
+        "expected": "it is vital to disclose this during the quote process",
+        "value": "answer any medical questions accurately and confirm whether your condition is covered"
+      },
+      {
+        "expected": "for guidance on how to ensure you are fully covered.",
+        "value": "for guidance on checking exclusions and admission conditions."
+      },
+      {
+        "expected": "a policy that provides comprehensive medical support without age-related exclusions",
+        "value": "the actual age limits, exclusions and medical benefits rather than a senior label"
+      },
+      {
+        "expected": "| Evacuation | Speedboat, seaplane and international transfer at actual cost |",
+        "value": "| Evacuation | Speedboat, seaplane and international transfer terms and limits |"
+      },
+      {
+        "expected": "| Cancellation | Up to the full prepaid amount |",
+        "value": "| Cancellation | Non-refundable insured amounts and covered reasons |"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-mexico",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Essential Travel Insurance Guide for Mexico",
+        "value": "Mexico travel insurance: hospital costs, hurricanes and cenote diving"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Mexico: Medical & Trip Coverage",
+        "value": "Mexico travel insurance: medical and hurricane cover"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Mexico? Learn why private medical cover is vital, how to handle hurricane risks, and what to check for diving and rental cars.",
+        "value": "Check Mexico healthcare, hospital payment arrangements, hurricane exclusions, cenote diving, rental-car liability and US stopovers before buying cover."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "you will almost certainly be directed to private clinics. These facilities provide high-quality care but operate on a commercial basis, often requiring a credit card guarantee or full payment upfront before treatment begins.",
+        "value": "private clinics are available and may request a deposit or proof of funding. Facilities and charges vary; outside major centres emergency services can be limited."
+      },
+      {
+        "expected": "once a storm is named or forecast, it is considered a known event and is generally excluded from coverage.",
+        "value": "a storm already named or forecast may be treated as a known event under your insurer’s definitions; buying early does not guarantee cancellation cover."
+      },
+      {
+        "expected": "While standard policies typically cover altitude sickness as an illness",
+        "value": "While illness arising at altitude may be covered subject to exclusions"
+      },
+      {
+        "expected": "it is essential to disclose this during the application process to ensure your cover remains valid",
+        "value": "answer medical questions accurately and verify whether your condition is covered"
+      },
+      {
+        "expected": "Always prioritise robust medical cover, and if you are travelling during the hurricane season, ensure your cancellation protection is in place early.",
+        "value": "Check medical benefits, evacuation and cancellation terms early. For a medical emergency, call 911 ([FCDO healthcare advice](https://www.gov.uk/foreign-travel-advice/mexico/health))."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Medical costs from injuries are covered. Cancellation or extra costs caused by a hurricane depend on the policy and on when you bought it; once a storm is named and forecast, it is usually no longer insurable.",
+        "value": "    a: Injury treatment, cancellation and extra costs depend on the insured events and exclusions. A named or forecast storm may already fall within a known-event exclusion; check the contract and purchase date."
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-albanie",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Albanie : guide et conseils pratiques",
+        "value": "Assurance voyage Albanie : soins à Tirana, randonnée et circuit Balkan"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Albanie : guide et conseils pratiques",
+        "value": "Assurance voyage Albanie : soins et randonnée"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour en Albanie. Soins, assistance, risques liés à l’itinéraire, exclusions et comparateur Voyelis pour votre protection.",
+        "value": "Préparez Tirana, Berat et les Alpes albanaises : absence de CEAM, soins, secours, location de voiture et couverture d’un circuit dans les Balkans."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ce guide vous aide à comparer les documents contractuels avec discernement, sans jamais présumer qu'une garantie est acquise d'office.",
+        "value": "Identifiez les zones éloignées, l’accès aux soins et les activités avant de comparer les contrats."
+      },
+      {
+        "expected": "Vous devez donc anticiper les modalités de paiement et de transfert médical.",
+        "value": "Vérifiez auprès de votre caisse si un remboursement de soins inopinés est possible, sans le présumer. France Diplomatie recommande une couverture médicale et de rapatriement ([conseils sanitaires](https://www.diplomatie.gouv.fr/fr/information-par-pays/albanie/conseils-aux-voyageurs-sante))."
+      },
+      {
+        "expected": "L'assurance voyage personnelle est complémentaire aux garanties obligatoires de votre transporteur ou de votre tour-opérateur.",
+        "value": "L’assurance personnelle est distincte des droits et obligations de votre transporteur ou organisateur."
+      },
+      {
+        "expected": "pour bénéficier de garanties spécifiques.",
+        "value": "et vérifiez les limites d’âge et exclusions médicales."
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles commercialisées par HelloSafe, notre partenaire intermédiaire.",
+        "value": "Voyelis présente les offres disponibles via HelloSafe, courtier en assurances."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-chine",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Chine : bien choisir ses garanties",
+        "value": "Assurance voyage Chine : soins, transferts et formalités pour les Français"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Chine : conseils et garanties essentielles",
+        "value": "Assurance voyage Chine : soins et formalités"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour en Chine : soins, assistance, risques liés à votre itinéraire et comparatif des garanties indispensables pour voyager sereinement.",
+        "value": "Préparez Pékin, Xi’an et Shanghai : séjour sans visa selon conditions, absence de CEAM, assistance multilingue et transferts médicaux."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Il n’existe pas de convention de type CEAM pour la Chine ; les conditions de prise en charge des soins et les formalités varient selon votre itinéraire et votre nationalité.",
+        "value": "La CEAM ne s’applique pas en Chine. Pour les titulaires de passeports ordinaires français, France Diplomatie indique au 8 décembre 2026 une exemption de visa jusqu’au 31 décembre 2028 pour les séjours de 30 jours maximum répondant aux motifs admis, dont le tourisme. Vérifiez les [conditions d’entrée officielles](https://www.diplomatie.gouv.fr/fr/information-par-pays/chine/conseils-aux-voyageurs-entree-sejour)."
+      },
+      {
+        "expected": "Pour plus d'informations sur les soins à l'étranger, consultez le site [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441).",
+        "value": "Pour les droits liés à la CEAM, consultez [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441). France Diplomatie recommande une assurance couvrant les soins et le rapatriement ([santé en Chine](https://www.diplomatie.gouv.fr/fr/information-par-pays/chine/conseils-aux-voyageurs-sante))."
+      },
+      {
+        "expected": "Si vous avez un âge élevé",
+        "value": "Si vous voyagez après 65 ans"
+      },
+      {
+        "expected": "Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats",
+        "value": "Voyelis présente les offres du courtier HelloSafe, qui commercialise les contrats"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-montenegro",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Monténégro : garanties et points de vigilance",
+        "value": "Assurance voyage Monténégro : soins, convention et secours en montagne"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Monténégro : guide des garanties",
+        "value": "Assurance voyage Monténégro : soins et secours"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour au Monténégro avec nos conseils sur l'assurance voyage, les soins médicaux, le rapatriement et les points de vigilance pour vos activités.",
+        "value": "Vérifiez la couverture santé au Monténégro, l’exception de la convention franco-monténégrine, les secours dans le Durmitor et les trajets transfrontaliers."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Il est crucial de noter que la Carte européenne d’assurance maladie (CEAM) n’est pas valable au Monténégro.",
+        "value": "La CEAM ne s’applique pas au Monténégro. Une exception conventionnelle existe pour certains ressortissants monténégrins affiliés en France, en congés payés, avec le formulaire SE 21-04 A ; vérifiez les conditions précises auprès du [Cleiss](https://www.cleiss.fr/particuliers/partir/vacances/montenegro.html)."
+      },
+      {
+        "expected": "pour garantir une couverture continue pendant le transit.",
+        "value": "puis vérifiez dans le contrat que la couverture s’applique aussi durant les transits."
+      },
+      {
+        "expected": "un événement déjà connu au moment de la réservation",
+        "value": "un événement déjà connu au moment de la souscription"
+      },
+      {
+        "expected": "pour bénéficier de garanties plus spécifiques.",
+        "value": "et vérifiez les conditions d’âge, de santé et de durée."
+      },
+      {
+        "expected": "Les tarifs et les conditions des contrats HelloSafe varient selon ces critères.",
+        "value": "Les tarifs et conditions des contrats commercialisés par le courtier HelloSafe varient selon ces critères."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
   }
 ]
