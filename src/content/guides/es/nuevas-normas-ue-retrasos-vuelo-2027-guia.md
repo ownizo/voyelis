@@ -37,7 +37,7 @@ El Reglamento (UE) 2026/2202 introduce cambios significativos en los derechos de
 A pesar de la actualización, los pilares fundamentales de la protección al pasajero se mantienen:
 
 - Las compensaciones económicas siguen siendo de 250 € para vuelos de hasta 1.500 km, 400 € para trayectos intracomunitarios superiores a 1.500 km o vuelos de 1.500 a 3.500 km, y 600 € para el resto de distancias.
-- Se mantiene el derecho a compensación si llegas a tu destino final con más de 3 horas de retraso, salvo que la aerolínea demuestre una circunstancia extraordinaria.
+- Se mantiene el derecho a compensación si llegas a tu destino final con más de 3 horas de retraso, salvo cuando se cumplan los requisitos de una exención: relación causal directa con circunstancias extraordinarias y adopción de todas las medidas razonables, entre otros.
 - La aerolínea debe proporcionar asistencia (comida, bebida y alojamiento si es necesario) durante la espera.
 - Estas normas se aplican a vuelos que salen de la UE y a vuelos con destino a la UE operados por aerolíneas europeas.
 
@@ -45,16 +45,16 @@ A pesar de la actualización, los pilares fundamentales de la protección al pas
 
 | Tema | Nueva norma |
 | --- | --- |
-| Reembolso | En 7 días naturales desde la solicitud, incluyendo gastos de gestión |
-| Transporte alternativo | Si en 3 horas no hay alternativa, puedes reservar por tu cuenta y reclamar hasta el 400 % del precio del billete |
+| Reembolso | En 7 días naturales desde la elección del reembolso, incluidas las comisiones de intermediación aplicadas; puede ampliarse a 30 días en caso de activación del plan de contingencia del aeropuerto |
+| Transporte alternativo | Si, tras comunicar que deseas continuar, no se ofrece transporte comparable en 3 horas, podrás organizar una alternativa razonable y necesaria; reembolso hasta 400 % del precio del billete y comisiones aplicadas |
 | Plazo de reclamación | 9 meses desde la fecha de salida; respuesta de la aerolínea en 30 días |
-| Notificación | Información sobre cómo reclamar enviada en las 96 horas posteriores al viaje |
-| Hotel | Limitado a 3 noches en caso de circunstancias extraordinarias |
-| Bonos | Solo bajo aceptación expresa, con validez de 12 meses y reembolso del saldo no usado |
-| Equipaje de mano | Un bulto de hasta 40 × 30 × 15 cm permitido gratis |
-| Corrección de nombre | Gratuita si se solicita con 48 horas de antelación |
-| Vuelo de vuelta | No se puede denegar el embarque por no haber usado el trayecto de ida |
-| Menores | Un niño menor de 14 años debe sentarse junto al adulto acompañante sin coste adicional |
+| Notificación | Si puede existir derecho a compensación por los supuestos previstos, información electrónica en las 96 horas posteriores al viaje |
+| Hotel | Puede limitarse a 3 noches en circunstancias extraordinarias inevitables; excepciones para pasajeros con necesidades específicas |
+| Bonos | Solo con aceptación expresa; validez máxima de 12 meses, prorrogable una vez por acuerdo, y reembolso del saldo no usado |
+| Equipaje de mano | Un artículo personal gratuito: hasta 40 × 30 × 15 cm o que quepa bajo el asiento delantero, sujeto a seguridad |
+| Corrección de nombre | Corrección de errores de escritura o actualización administrativa gratuita al menos una vez si se solicita con 48 horas de antelación |
+| Vuelo de vuelta | No se puede denegar el regreso ni cobrar por no haber utilizado la ida bajo el mismo contrato |
+| Menores | Menores de 14 años: asiento junto al acompañante conforme a las condiciones de la norma, sin coste adicional |
 
 ## Gestión de huelgas y circunstancias extraordinarias
 
@@ -74,4 +74,4 @@ Aunque la normativa de la UE protege al pasajero, existen límites donde el segu
 
 Es importante verificar si tu póliza aplica una franquicia. Ten en cuenta que los seguros suelen descontar las compensaciones que ya haya abonado la aerolínea. Si viajas con pasaporte no europeo, recuerda considerar los tiempos de espera adicionales en fronteras: consulta [colas del EES y ETIAS](key:ees-etias).
 
-*Aviso: Voyelis es una plataforma de comparación y marketing. La contratación de seguros se realiza a través de HelloSafe. Los servicios de experiencias son gestionados por Viator.*
+*Aviso: Voyelis es una plataforma de comparación y marketing. La contratación de seguros se realiza a través de HelloSafe. Las experiencias se reservan por separado a través de Viator. Voyelis puede recibir comisión por las reservas o contrataciones realizadas mediante sus enlaces.*

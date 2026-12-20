@@ -2,7 +2,7 @@
 lang: es
 translationKey: senior-usa
 title: "Seguro de viaje a Estados Unidos para mayores: Guía práctica"
-description: "Planifica tu viaje a Estados Unidos con seguridad. Descubre cómo elegir la mejor cobertura médica para viajeros de edad avanzada y evitar costes inesperados."
+description: "Compara seguros de viaje a EE. UU. para mayores: gastos médicos, franquicias, asistencia hospitalaria, edad y condiciones de enfermedades preexistentes."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 3
@@ -29,7 +29,7 @@ Viajar a Estados Unidos durante la jubilación, ya sea para recorrer la costa oe
 
 ## Consideraciones clave antes de reservar
 
-El mercado de seguros de viaje presenta límites de edad específicos. Al comparar opciones, no te centres únicamente en el precio. Es fundamental contrastar el límite máximo de gastos médicos, la existencia de franquicias, la garantía de pago directo a hospitales y las condiciones específicas para enfermedades preexistentes. Al realizar la comparativa, introduce siempre la edad real de cada viajero; no utilices promedios, ya que las primas y la elegibilidad pueden variar drásticamente según el tramo de edad. Ten en cuenta que existen condiciones específicas para mayores de 80 años.
+El mercado de seguros de viaje presenta límites de edad específicos. Al comparar opciones, no te centres únicamente en el precio. Es fundamental contrastar el límite máximo de gastos médicos, la existencia de franquicias, las condiciones y autorizaciones para gestionar el pago directo a hospitales y las condiciones específicas para enfermedades preexistentes. Al realizar la comparativa, introduce siempre la edad real de cada viajero; no utilices promedios, ya que las primas y la elegibilidad pueden variar drásticamente según el tramo de edad. Ten en cuenta que existen condiciones específicas para mayores de 80 años.
 
 ## Planificación de tu estancia
 
@@ -48,4 +48,4 @@ Para profundizar en las particularidades de este destino, revisa [la guía de es
 
 ## Gestión de documentación y asistencia
 
-Una vez contratado tu seguro, guarda toda la documentación en un lugar accesible. Obtén confirmación escrita de la aseguradora y ten siempre a mano el número de teléfono de asistencia internacional. Es vital que solo facilites tu historial clínico cuando la aseguradora lo solicite a través de sus canales oficiales y seguros. Recuerda que Voyelis es una plataforma de comparación y marketing; no intervenimos en la admisión de riesgos ni en la gestión de siniestros, procesos que dependen exclusivamente de la aseguradora elegida. Para información general sobre asistencia sanitaria en el extranjero, puedes consultar [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm).
+Una vez contratado tu seguro, guarda toda la documentación en un lugar accesible. Obtén confirmación escrita de la aseguradora y ten siempre a mano el número de teléfono de asistencia internacional. Es vital que solo facilites tu historial clínico cuando la aseguradora lo solicite a través de sus canales oficiales y seguros. Recuerda que Voyelis es una plataforma de comparación y marketing; no intervenimos en la admisión de riesgos ni en la gestión de siniestros, procesos que dependen exclusivamente de la aseguradora elegida. La ley federal EMTALA exige en los centros de urgencias sujetos a ella una evaluación y, cuando corresponda, estabilización o traslado sin discriminar por capacidad de pago, pero no convierte la atención en gratuita. Consulta [CMS](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights). La información de [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) se refiere a estancias en Europa, no a cobertura sanitaria en EE. UU.

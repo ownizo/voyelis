@@ -18,7 +18,7 @@ faqs:
   - q: ¿Y si no hay consulado español donde estoy?
     a: Los ciudadanos de la UE pueden acudir a la embajada o consulado de cualquier otro Estado miembro y obtener, si se cumplen las condiciones, un documento provisional de viaje de la UE.
   - q: ¿Necesito denuncia?
-    a: Sí. Consulados y aseguradoras suelen pedir la denuncia del robo o la pérdida ante la policía local, idealmente en 24 horas.
+    a: "Denuncia cuanto antes ante la policía local y pide una copia; consulta los requisitos del consulado y el plazo de comunicación de tu póliza."
 updatedDate: 2026-12-20
 ---
 
@@ -26,9 +26,9 @@ Perder el pasaporte o sufrir su robo en el extranjero es una situación estresan
 
 ## Pasos inmediatos tras el robo
 
-1. **Denuncia ante la policía local:** Es el primer paso indispensable. Acude a la comisaría más cercana lo antes posible, idealmente en las primeras 24 horas tras el incidente. Solicita siempre una copia escrita de la denuncia, ya que será el documento que te exijan tanto el consulado para emitir un nuevo documento de viaje como tu aseguradora para tramitar cualquier reembolso.
+1. **Denuncia ante la policía local:** Es el primer paso indispensable. Acude a la comisaría más cercana lo antes posible, idealmente en las primeras 24 horas tras el incidente. Solicita siempre una copia escrita de la denuncia, ya que puede ser necesaria para el consulado y para reclamar gastos a la aseguradora.
 
-2. **Contacta con el consulado o embajada:** Si te encuentras en una situación de emergencia, acude a la representación diplomática de tu país. Si España no cuenta con representación en el lugar, los ciudadanos de la UE tienen derecho a solicitar asistencia en la embajada o consulado de cualquier otro Estado miembro de la Unión Europea. En casos específicos, podrás obtener un [documento provisional de viaje de la UE](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_es.htm).
+2. **Contacta con el consulado o embajada:** Si te encuentras en una situación de emergencia, acude a la representación diplomática de tu país. Si España no cuenta con representación en el lugar, los ciudadanos de la UE tienen derecho a solicitar asistencia en la embajada o consulado de cualquier otro Estado miembro de la Unión Europea. Si reúnes los requisitos, especialmente si estás en un tercer país sin representación propia accesible, podrás solicitar un [documento provisional de viaje de la UE](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_es.htm).
 
 3. **Gestión de logística:** Informa a tu aerolínea y a los hoteles donde tengas reservas si el trámite del nuevo documento te obliga a retrasar tu salida. Muchas empresas de transporte requieren el pasaporte para el embarque y podrían necesitar actualizar tus datos de reserva.
 
@@ -46,7 +46,7 @@ La cobertura varía según la póliza contratada. Es vital revisar el apartado d
 | El pasaporte en sí | No es un objeto de valor indemnizable |
 | Efectivo robado | Límites bajos, con denuncia |
 
-Ten en cuenta que el pasaporte en sí no se considera un objeto de valor indemnizable. La aseguradora, a través de HelloSafe, puede ofrecerte asistencia, pero el reembolso de gastos siempre estará sujeto a los límites y condiciones de tu contrato.
+Ten en cuenta que el pasaporte en sí no se considera un objeto de valor indemnizable. La aseguradora puede ofrecerte asistencia según el contrato; HelloSafe intermedia en la contratación, pero el reembolso de gastos siempre estará sujeto a los límites y condiciones de tu contrato.
 
 ## Prevención y seguridad
 
@@ -57,4 +57,4 @@ La mejor forma de gestionar este imprevisto es la preparación previa:
 - **Registro:** Inscríbete en el Registro de Viajeros del Ministerio de Asuntos Exteriores de tu país antes de salir.
 - **Viajeros solitarios:** Si viajas sin acompañantes, la gestión puede ser más compleja; consulta nuestra guía sobre [seguro para viajar solo](key:solo) para entender cómo la asistencia puede apoyarte en estas circunstancias.
 
-Recuerda: la denuncia es el documento maestro. Sin ella, el consulado tendrá dificultades para emitir un salvoconducto y la aseguradora difícilmente aceptará cualquier reclamación por gastos extra.
+Consulta cuanto antes con la representación consular, que indicará la documentación necesaria y si procede un pasaporte nuevo o un salvoconducto para regresar a España. Véanse las [preguntas frecuentes del Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/paginas/faqs.aspx). Los gastos asegurados y sus pruebas dependen del contrato.

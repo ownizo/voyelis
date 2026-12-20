@@ -2,7 +2,7 @@
 lang: es
 translationKey: senior-cancel
 title: "Seguro de cancelación para viajeros mayores: guía práctica"
-description: "Planifica tu viaje con seguridad. Aprende a elegir un seguro de cancelación adecuado para personas mayores y evita penalizaciones inesperadas al reservar."
+description: "Revisa los límites de edad, causas cubiertas, plazos y gastos no recuperables al comparar seguros de cancelación para viajeros mayores."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 2
@@ -28,7 +28,7 @@ Planificar un viaje con meses de antelación es ilusionante, pero conlleva el ri
 
 ## Antes de formalizar la reserva
 
-No todas las pólizas son iguales. Antes de contratar, es vital verificar los límites de edad, la cobertura de enfermedades preexistentes y qué familiares están incluidos en la protección. Asimismo, es fundamental conocer el plazo máximo tras la reserva para contratar el seguro. Consulta las recomendaciones oficiales del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) para estar bien informado.
+No todas las pólizas son iguales. Antes de contratar, es vital verificar los límites de edad, la cobertura de enfermedades preexistentes y qué familiares contempla cada motivo de cancelación y si se exigen condiciones sobre afecciones previas. Asimismo, es fundamental conocer el plazo máximo tras la reserva para contratar el seguro. Consulta las recomendaciones oficiales del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) para estar bien informado.
 
 ## Consideraciones sobre el importe a asegurar
 
@@ -47,4 +47,4 @@ Para perfiles específicos, es importante revisar las condiciones de los [contra
 
 ## Gestión de documentación y asistencia
 
-Una vez contratada la póliza, guarda toda la documentación y el número de teléfono de asistencia en un lugar accesible. Recuerda que Voyelis es una plataforma de comparación y no interviene en la admisión de riesgos ni en la tramitación de siniestros; esta labor corresponde a HelloSafe como intermediario. Proporciona tus datos de salud únicamente cuando la aseguradora lo solicite a través de sus canales oficiales y seguros. Para estancias temporales en Europa, recuerda también la utilidad de la [Tarjeta Sanitaria Europea](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm), aunque esta no sustituye a un seguro de viaje privado.
+Una vez contratada la póliza, guarda toda la documentación y el número de teléfono de asistencia en un lugar accesible. Recuerda que Voyelis es una plataforma de comparación y no interviene en la admisión de riesgos ni en la tramitación de siniestros; HelloSafe intermedia en la contratación y la aseguradora decide la cobertura y gestiona los siniestros conforme al contrato. Proporciona tus datos de salud únicamente cuando la aseguradora lo solicite a través de sus canales oficiales y seguros. Para estancias temporales en Europa, recuerda también la utilidad de la [Tarjeta Sanitaria Europea](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm), aunque esta no sustituye a un seguro de viaje privado.

@@ -32,7 +32,7 @@ Al buscar una opción, es indispensable introducir tu fecha de nacimiento o edad
 
 ## Enfermedades preexistentes y suscripción
 
-No confundas la ausencia de un límite de edad con la inexistencia de exclusiones por enfermedades previas. Debes leer detenidamente el contrato para verificar qué patologías admite la aseguradora y si el proceso exige una declaración de salud formal. La admisión depende estrictamente de los criterios de suscripción de cada compañía, por lo que no existen ofertas garantizadas para todas las edades y estados de salud.
+No confundas la ausencia de un límite de edad con la inexistencia de exclusiones por enfermedades previas. Debes leer detenidamente el contrato para verificar qué patologías admite la aseguradora y si el proceso exige una declaración de salud formal. La admisión depende estrictamente de los criterios de suscripción de cada compañía, por lo que la publicidad no demuestra que exista una oferta válida para cualquier edad o estado de salud.
 
 ## Cuatro comprobaciones esenciales del contrato
 
@@ -43,7 +43,7 @@ Antes de confirmar la compra, verifica estos puntos clave:
 - Límite de gastos médicos, aplicación de franquicias, exclusiones específicas y condiciones necesarias para obtener autorización de gastos.
 - Importe no recuperable en caso de cancelación, junto con los motivos admitidos y los plazos de notificación.
 
-Para profundizar en las particularidades de tu perfil, puedes consultar [la guía de este tipo de viaje](key:over-80), revisar [los contratos después de los 80](key:over-80) o explorar [el seguro para mayores](product:senior). El comparador de Voyelis muestra las ofertas disponibles a través de HelloSafe según las fechas y edades que indiques.
+Para profundizar en las particularidades de tu perfil, puedes consultar [la guía de este tipo de viaje](key:over-80), revisar [los contratos después de los 80](key:over-80) o explorar [el seguro para mayores](product:senior). El comparador de Voyelis permite consultar las ofertas de HelloSafe según residencia, edad y fechas; las condiciones de aceptación se confirman con la aseguradora.
 
 ## Gestión de documentación y asistencia
 

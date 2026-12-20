@@ -3,7 +3,7 @@ lang: es
 translationKey: luggage
 title: "Equipaje perdido, retrasado o robado: guía de cobertura y reclamación"
 seoTitle: "Equipaje perdido o robado: qué cubre el seguro de viaje"
-description: "Descubre cómo reclamar si tu maleta se pierde o retrasa. La aerolínea es la primera responsable; el seguro complementa con compras de necesidad y protección ante robos. Guía paso a paso."
+description: "Descubre cómo reclamar por equipaje perdido, retrasado o dañado, los plazos del transportista y qué puede añadir una póliza de viaje."
 category: claims
 pubDate: 2026-11-29
 readingTime: 3
@@ -18,15 +18,15 @@ faqs:
   - q: ¿Qué plazos tengo para reclamar a la aerolínea?
     a: Según el Convenio de Montreal, debes reclamar por escrito en 7 días si el equipaje está dañado y en 21 días desde que recibes un equipaje retrasado. Las aseguradoras tienen sus propios plazos.
   - q: ¿Cubre el robo del móvil?
-    a: A menudo dentro del equipaje y efectos personales, con límite por objeto y franquicia, siempre que no estuviera desatendido. Suele exigirse denuncia rápida.
+    a: "Puede estar cubierto si el contrato incluye el móvil, con límites por objeto, franquicia y exclusiones de determinadas circunstancias. Comprueba el plazo de denuncia."
 updatedDate: 2026-12-20
 ---
 
-Ante la pérdida, retraso o daño de tu equipaje, el primer paso es siempre reclamar a la aerolínea, ya que esta asume la responsabilidad legal básica. El seguro de viaje contratado a través de HelloSafe actúa como un complemento esencial, cubriendo gastos de primera necesidad, robos fuera del ámbito aeroportuario y ofreciendo límites de indemnización superiores. La clave para obtener una compensación reside en la correcta gestión de los plazos y la documentación.
+Ante la pérdida, retraso o daño de tu equipaje, el primer paso es siempre reclamar a la aerolínea, cuando sea responsable de la incidencia. Un seguro contratado a través de HelloSafe puede complementar la indemnización por gastos de primera necesidad o robos si incluye esas garantías y se cumplen sus condiciones. La clave para obtener una compensación reside en la correcta gestión de los plazos y la documentación.
 
 ## La responsabilidad de la aerolínea
 
-En vuelos internacionales, el Convenio de Montreal establece que la aerolínea es responsable del equipaje facturado. Es fundamental actuar en el mismo aeropuerto: antes de abandonar la zona de llegadas, debes acudir al mostrador de equipajes para cumplimentar el parte de irregularidad (PIR). Este documento es imprescindible para cualquier reclamación posterior. Según la normativa europea, consulta los detalles en [Your Europe](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm).
+Cuando se aplica el Convenio de Montreal, la responsabilidad por equipaje facturado está sujeta a excepciones y límites. Desde el 28 de diciembre de 2024, el límite general es de 1.519 DEG por pasajero, no por maleta ni una indemnización automática; consulta [la revisión publicada por la OACI](https://www.icao.int/sites/default/files/inline-files/mtl99_en.pdf). Es fundamental actuar en el mismo aeropuerto: antes de abandonar la zona de llegadas, debes acudir al mostrador de equipajes para cumplimentar el parte de irregularidad (PIR). Conserva el PIR como prueba y presenta además la reclamación escrita dentro del plazo aplicable. Según la normativa europea, consulta los detalles en [Your Europe](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm).
 
 ## Plazos legales para reclamar
 

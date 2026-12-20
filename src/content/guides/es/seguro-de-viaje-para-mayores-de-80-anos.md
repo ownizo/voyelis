@@ -13,9 +13,9 @@ compare:
   purpose: leisure
 picks:
   title: "Pólizas de nuestro comparador que aceptan a mayores de 80"
-  intro: "Las pólizas disponibles dependen de tu país de residencia y de tu edad exacta."
+  intro: "Ejemplos del catálogo en diciembre de 2026: edad máxima, residencia y fechas no garantizan la aceptación ni la cobertura individual."
   button: "Ver qué pólizas aceptan mi edad"
-  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  disclaimer: "Datos del catálogo de diciembre de 2026: prevalecen la oferta, el IPID y las condiciones completas. Voyelis facilita comparar y HelloSafe intermedia; el asegurador decide la admisión y cobertura."
   groups:
     - market: eea
       items:
@@ -23,17 +23,17 @@ picks:
           insurer: "Mutuaide"
           badge: "Hasta 99 años"
           points:
-            - "Acepta viajeros hasta los 99 años"
-            - "Enfermedades preexistentes indicadas como cubiertas (con condiciones)"
-            - "Cancelación por cualquier motivo justificado, hasta 12.000 €"
-            - "Gastos médicos hasta 300.000 €, repatriación a coste real"
+            - "Edad máxima de catálogo: 99 años"
+            - "Afecciones inestables o recientemente hospitalizadas pueden estar excluidas"
+            - "Cancelación hasta 12.000 € si se contrata y se cumplen las condiciones"
+            - "Límite médico de catálogo 300.000 €; repatriación según necesidad y autorización"
         - name: "SafeTrip Tourism"
           insurer: "AIG"
           badge: "Hasta 98 años"
           points:
-            - "Acepta viajeros hasta los 98 años"
-            - "Enfermedades preexistentes indicadas como cubiertas (con condiciones)"
-            - "Gastos médicos hasta 500.000 €, repatriación a coste real"
+            - "Edad máxima de catálogo: 98 años"
+            - "Afecciones preexistentes no consolidadas pueden quedar excluidas"
+            - "Límite médico de catálogo 500.000 €; repatriación según necesidad y autorización"
             - "Cancelación hasta 12.000 € e interrupción del viaje"
     - market: intl
       items:
@@ -41,23 +41,23 @@ picks:
           insurer: "Mutuaide"
           badge: "Hasta 84 años"
           points:
-            - "Acepta viajeros hasta los 84 años"
-            - "Cancelación incluida"
+            - "Edad máxima de catálogo: 84 años"
+            - "Comprobar si la oferta incluye cancelación y con qué condiciones"
             - "Repatriación a coste real y asistencia 24 horas"
             - "Enfermedades preexistentes no indicadas como cubiertas"
-      note: "Residentes fuera de la UE, el EEE y Suiza con 85 años o más: el comparador no muestra actualmente ninguna póliza."
+      note: "La disponibilidad fuera de la UE, EEE y Suiza varía por país de residencia y edad; consulta tu perfil sin presuponer ausencia de opciones en todo el mercado."
 related: [pre-existing, medical-cover, evacuation-repatriation, annual-over-65]
 faqs:
   - q: "¿Se puede contratar un seguro de viaje con 85 o 90 años?"
-    a: "Sí, si resides en la UE, el EEE o Suiza: en nuestro comparador, Mutuaide Go Protect acepta viajeros hasta los 99 años y AIG SafeTrip Tourism hasta los 98. Para residentes de otros países, el comparador no muestra actualmente ninguna póliza por encima de los 84."
+    a: "Puede haber opciones: el catálogo de diciembre de 2026 indicaba edades máximas de 99 y 98 años para Go Protect y SafeTrip Tourism en determinados perfiles europeos. Comprueba residencia, edad y condiciones vigentes; no hay aceptación garantizada."
   - q: "¿El seguro de viaje es más caro después de los 80?"
-    a: "En general sí: el precio sube con la edad porque los siniestros médicos son más frecuentes y las hospitalizaciones más largas. Compara con la edad exacta de cada viajero, porque los precios y el número de ofertas cambian en ciertas edades."
+    a: "Puede aumentar según las tarifas, el destino, la duración y la edad. Compara con la edad exacta de cada viajero; las primas y la disponibilidad no son uniformes."
   - q: "¿Hace falta un reconocimiento médico antes de contratar?"
     a: "Normalmente no, pero hay que responder con sinceridad al cuestionario médico de la aseguradora. Una enfermedad no declarada puede llevar al rechazo de un siniestro."
 updatedDate: 2026-12-20
 ---
 
-Encontrar un seguro de viaje siendo mayor de 80 años es posible, aunque la disponibilidad de pólizas se vuelve más selectiva y depende directamente de tu país de residencia. Si resides en la Unión Europea, el Espacio Económico Europeo (EEE) o Suiza, existen opciones que aceptan viajeros de edades avanzadas, incluso hasta los 98 o 99 años. Para residentes fuera de estas regiones, como en el Reino Unido, Estados Unidos o Australia, las opciones son más limitadas, encontrando disponibilidad generalmente hasta los 84 años.
+Encontrar un seguro de viaje siendo mayor de 80 años es posible, aunque la disponibilidad de pólizas se vuelve más selectiva y depende directamente de tu país de residencia. Si resides en la Unión Europea, el Espacio Económico Europeo (EEE) o Suiza, el catálogo consultado en diciembre de 2026 indicaba edades máximas de 98 o 99 años en algunos productos. Para otros mercados figuraban opciones con límite de 84 años; confirma la disponibilidad real según el país de residencia.
 
 ## Factores clave tras cumplir los 80 años
 
@@ -65,19 +65,19 @@ Al planificar un viaje a esta edad, es fundamental prestar atención a los sigui
 
 | Punto | Qué revisar |
 | --- | --- |
-| Límite de edad | Se considera la edad el día de salida, no la fecha de reserva |
-| Cuestionario médico | Más riguroso; las enfermedades deben estar estables desde hace meses |
-| Gastos médicos | Las hospitalizaciones suelen ser más largas; prioriza límites altos |
-| Repatriación | Debe cubrirse a coste real, incluyendo escolta médica si fuera necesario |
+| Límite de edad | Confirma si se aplica la edad en la reserva, contratación, salida o renovación |
+| Cuestionario médico | Revisa las preguntas médicas y condiciones específicas de estabilidad |
+| Gastos médicos | Prioriza los límites acordes al destino y tus necesidades |
+| Repatriación | Verifica límites, autorización y posible escolta médica |
 | Duración del viaje | Algunas pólizas limitan la duración máxima por viaje según la edad del asegurado |
 
 ## La importancia de las enfermedades preexistentes
 
-Es habitual que los viajeros mayores de 80 años tengan alguna patología previa que deba ser declarada. Las pólizas disponibles para residentes en la UE, el EEE y Suiza suelen indicar las enfermedades preexistentes como cubiertas, siempre bajo las condiciones específicas detalladas en su IPID. Antes de completar cualquier cuestionario médico, te recomendamos consultar nuestra guía detallada sobre el [seguro de viaje con enfermedades preexistentes](key:pre-existing). Recuerda que una declaración inexacta puede derivar en el rechazo de una reclamación.
+Es habitual que los viajeros mayores de 80 años tengan alguna patología previa que deba ser declarada. Algunos productos indican protección para afecciones previas con condiciones, pero Go Protect puede excluir las inestables y SafeTrip Tourism las no consolidadas; verifica la póliza completa, no solo el resumen IPID. Antes de completar cualquier cuestionario médico, te recomendamos consultar nuestra guía detallada sobre el [seguro de viaje con enfermedades preexistentes](key:pre-existing). Recuerda que una declaración inexacta puede derivar en el rechazo de una reclamación.
 
 ## Cobertura médica y repatriación
 
-Un incidente médico, como una fractura o una complicación cardiaca, puede requerir un traslado complejo, incluyendo el uso de camillas o escolta médica especializada. Es vital verificar que la [repatriación y evacuación médica](key:evacuation-repatriation) esté garantizada a coste real. Asimismo, te sugerimos revisar nuestra guía sobre [cuánta cobertura médica necesitas](key:medical-cover) para asegurar que los límites contratados sean suficientes para el destino elegido.
+Un incidente médico, como una fractura o una complicación cardiaca, puede requerir un traslado complejo, incluyendo el uso de camillas o escolta médica especializada. Es vital verificar que la [repatriación y evacuación médica](key:evacuation-repatriation) contemple los costes autorizados y los traslados necesarios según el contrato. Asimismo, te sugerimos revisar nuestra guía sobre [cuánta cobertura médica necesitas](key:medical-cover) para asegurar que los límites contratados sean suficientes para el destino elegido.
 
 ## Viajes frecuentes y pólizas anuales
 

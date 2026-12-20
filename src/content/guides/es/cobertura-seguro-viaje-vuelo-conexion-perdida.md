@@ -16,9 +16,9 @@ faqs:
   - q: ¿Estoy cubierto si me dormí o llegué tarde al aeropuerto?
     a: "No. La cobertura por salida perdida exige una causa cubierta ajena a ti: fallo del transporte público, accidente o avería de camino, o un vuelo anterior retrasado."
   - q: ¿Y si mi primer vuelo se retrasa y pierdo la conexión?
-    a: Con una sola reserva, la aerolínea debe llevarte a destino y puede deberte compensación según las normas europeas. Con billetes separados, la segunda aerolínea no te debe nada y la cobertura de conexión perdida se vuelve importante.
+    a: "Si ambos vuelos están en una sola reserva y te afecta la normativa europea, puedes tener derecho a transporte alternativo y, según la causa y demora final, compensación. Los billetes separados no tienen automáticamente la misma protección de conexión; revisa cada contrato."
   - q: ¿Paga un vuelo nuevo?
-    a: Normalmente los gastos extra razonables de transporte y alojamiento para llegar a destino o retomar el viaje, hasta un límite.
+    a: "Solo si la póliza cubre la causa y ese gasto. Comprueba límites, autorización, franquicia y justificantes de transporte y alojamiento."
 updatedDate: 2026-12-20
 ---
 
@@ -28,8 +28,8 @@ La cobertura de un seguro de viaje ante la pérdida de un vuelo no es universal.
 
 La forma en que compras tus billetes determina quién es responsable de los gastos derivados de una conexión perdida:
 
-* **Reserva única:** Si todos tus vuelos están bajo un mismo localizador, la aerolínea tiene la obligación legal de reubicarte en el siguiente vuelo disponible. Según las normas europeas, podrías tener derecho a una compensación si llegas a tu destino con más de 3 horas de retraso. Consulta los detalles en [Your Europe](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm).
-* **Billetes separados:** Si compras los trayectos por separado, la segunda aerolínea no tiene responsabilidad alguna si pierdes el vuelo debido al retraso del primero; te considerarán como pasajero no presentado. En este escenario, contar con un seguro de viaje que incluya cobertura específica de conexión perdida es fundamental para sufragar el coste del nuevo billete.
+* **Reserva única:** Si todos tus vuelos están bajo un mismo localizador, si se cumplen las condiciones de la normativa o del contrato, puedes tener derecho a transporte alternativo al destino final. Según las normas europeas, podrías tener derecho a una compensación si llegas a tu destino con más de 3 horas de retraso. Consulta los detalles en [Your Europe](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm).
+* **Billetes separados:** Si compras los trayectos por separado, la segunda aerolínea no responde automáticamente por la pérdida de conexión debida al primer vuelo; consulta los derechos de cada trayecto y las condiciones de cambio. En este escenario, contar con un seguro de viaje que incluya cobertura específica de conexión perdida es fundamental para sufragar el coste del nuevo billete.
 
 ## Condiciones habituales de la cobertura
 
@@ -48,4 +48,4 @@ Perder el embarque de un [seguro para cruceros](key:cruise) o el inicio de un ci
 
 ## Recomendaciones finales
 
-Siempre que tengas la opción, prioriza la reserva de conexiones en un solo billete para que la aerolínea asuma la responsabilidad. Si decides viajar con billetes separados o realizar traslados largos, como los que a menudo ocurren al hacer escala en [Singapur](key:singapore), asegúrate de contratar una póliza que incluya explícitamente la cobertura por pérdida de conexión. Recuerda que HelloSafe actúa como intermediario en la compra de seguros y que las condiciones específicas dependen de la póliza contratada.
+Siempre que tengas la opción, prioriza las conexiones en una sola reserva para poder ejercer los derechos que correspondan a ese itinerario. Si decides viajar con billetes separados o realizar traslados largos, como los que a menudo ocurren al hacer escala en [Singapur](key:singapore), asegúrate de contratar una póliza que incluya explícitamente la cobertura por pérdida de conexión. Recuerda que HelloSafe actúa como intermediario en la compra de seguros y que las condiciones específicas dependen de la póliza contratada.
