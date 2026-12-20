@@ -129,6 +129,16 @@ test('picks editorial corrections cannot modify product identity or comparison c
     assert.throws(()=>applyEditorialReview(raw,{...review,pickReplacements:[{expected:'        - name: "Plan"',value:'        - name: "Other"'}]}),/Invalid picks/);
 });
 
+test('picks plain scalar copy may be quoted safely without changing config',()=>{
+    const raw=migratedMarkdown({...original,front:original.front+'\npicks:\n  intro: Example\n  groups:\n    - market: all\n      items:\n        - name: Plan\n          badge: Available\n          points:\n            - Guaranteed'},result,'guides','2026-12-19');
+    const review={from:'/guides/old',edits:[],pickReplacements:[{expected:'            - Guaranteed',value:'            - "Subject to terms"'}]};
+    const updated=applyEditorialReview(raw,review);
+    assert.match(updated,/Subject to terms/);assert.match(updated,/name: Plan/);
+    assert.equal(applyEditorialReview(updated,review),updated);
+    assert.throws(()=>applyEditorialReview(raw,{...review,pickReplacements:[{expected:'    - market: all',value:'    - "another"'}]}),/Invalid picks/);
+    assert.throws(()=>applyEditorialReview(raw,{...review,pickReplacements:[{expected:'            - Guaranteed',value:'            - new: config'}]}),/Invalid picks/);
+});
+ 
 test('permits exact source figures from visible FAQ and product/answer/citation text, not operational metadata',()=>{
     const source={...original,body:original.body+' Read the terms carefully and check which assistance and eligibility rules apply.',front:original.front+'\norder: 42\nfaqs:\n  - q: Is help available?\n    a: 24/7 assistance is listed.\npicks:\n  note: "Maximum age 75; check terms."\nanswer: "Check cover for 90 days."\nsources:\n  - title: "Directive 2015/2302"\n    url: https://eur-lex.europa.eu/eli/dir/2015/2302/oj'};
     const draft={...result,body:result.body+' Check the listed 24/7 assistance, age 75, 90 days and Directive 2015/2302.'};

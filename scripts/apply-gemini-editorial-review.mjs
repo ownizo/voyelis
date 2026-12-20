@@ -46,12 +46,19 @@ export function applyEditorialReview(raw,review) {
     // comparison settings and transactional configuration must not be changed.
     for(const {expected,value} of review.pickReplacements??[]){
         const block=front.match(/^picks:[^\n]*(?:\n[ \t]+[^\n]*)*/m);
-        const permitted=/^(\s+(?:(?:intro|disclaimer|note|badge): |- ))"[^\n]+"$/;
+        const prefix=/^( {2}(?:intro|disclaimer): | {6}note: | {10}badge: | {12}- )(.+)$/;
+        const quoted=scalar=>{
+            if(!scalar.startsWith('"'))return false;
+            try{return typeof JSON.parse(scalar)==='string'&&JSON.parse(scalar).trim().length>0&&!/[\r\n]/.test(JSON.parse(scalar));}catch{return false;}
+        };
+        // Old copy can be a plain YAML scalar. Require an unambiguously
+        // quoted replacement, and restrict to the exact editorial nesting.
+        const oldScalar=scalar=>quoted(scalar)||(/^[^"'!&*{}\[\]#>|%@`-][^\r\n]*$/.test(scalar)&&!/:\s|\s#/.test(scalar));
         const before=typeof expected==='string'?expected.split('\n'):[];
         const after=typeof value==='string'?value.split('\n'):[];
         if(!block||!before.length||before.length!==after.length||before.some((line,i)=>{
-            const a=line.match(permitted), b=after[i].match(permitted);
-            return !a||!b||a[1]!==b[1];
+            const a=line.match(prefix), b=after[i].match(prefix);
+            return !a||!b||a[1]!==b[1]||!oldScalar(a[2])||!quoted(b[2]);
         }))throw Error('Invalid picks editorial patch in '+review.from);
         if(block[0].includes(value))continue;
         if(block[0].split(expected).length!==2)throw Error('Picks checkpoint drift in '+review.from);
@@ -80,3 +87,4 @@ async function main(){
     console.log('Applied partial editorial review: '+changed+' draft pages updated; '+review.length+' addressed by this checkpoint. Full editorial review still required.');
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href)main().catch(e=>{console.error(e.message);process.exitCode=1;});
+
