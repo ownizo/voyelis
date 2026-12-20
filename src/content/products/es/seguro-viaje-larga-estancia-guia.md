@@ -20,7 +20,7 @@ faqs:
   - q: ¿Qué seguro elegir para un viaje de 3 meses?
     a: "Una póliza por viaje o de larga estancia que cubra los 3 meses seguidos. Las anuales multiviaje suelen limitar cada viaje a 30-90 días, así que un viaje de 3 meses puede superar su límite."
   - q: ¿Puedo ampliar la póliza si me quedo más tiempo?
-    a: "A veces, si lo pides antes de la fecha de fin y sin siniestros. No todas las aseguradoras lo permiten; si no, necesitas una nueva póliza contratada desde el extranjero, a menudo con periodo de carencia."
+    a: "Depende de la póliza. Solicita la ampliación antes del vencimiento y obtén confirmación. Si no es posible, puede haber productos que admitan contratación desde el extranjero, sujetos a elegibilidad, carencia y exclusiones."
   - q: ¿Qué pasa si vuelvo a casa a mitad del viaje?
     a: "Depende: algunas pólizas de larga estancia permiten regresos cortos y otras terminan. Lee la cláusula de viajes a casa antes de contratar."
 updatedDate: 2026-12-20
@@ -40,7 +40,7 @@ Para viajes de tres meses o más, es fundamental seleccionar una póliza diseña
 
 | Tipo de seguro | Larga estancia / Por viaje | Anual multiviaje |
 | --- | --- | --- |
-| Viaje de 3+ meses | Diseñado específicamente para este fin | Supera los límites habituales por viaje |
+| Viaje de 3+ meses | Comprueba si admite la duración completa | Puede superar el límite por viaje |
 | Varios viajes cortos | Menos eficiente | Ideal para viajeros frecuentes |
 | Cancelación | Cobertura fijada para el viaje largo | Límite establecido por cada viaje |
 
@@ -48,10 +48,10 @@ Para entender mejor las diferencias, puedes consultar nuestra guía sobre el [se
 
 ## Consideraciones para años sabáticos y estancias prolongadas
 
-Si estás organizando una ruta de larga duración, revisa nuestra [guía para mochileros](key:backpackers) para consejos específicos. Aquellos que pasan temporadas largas en segundas residencias deben prestar especial atención a las normas de residencia del país de destino. Asimismo, es obligatorio declarar cualquier condición de salud previa; consulta cómo gestionar las [enfermedades preexistentes](key:pre-existing) al contratar tu póliza.
+Si estás organizando una ruta de larga duración, revisa nuestra [guía para mochileros](key:backpackers) para consejos específicos. Aquellos que pasan temporadas largas en segundas residencias deben prestar especial atención a las normas de residencia del país de destino. Asimismo, responde con exactitud al cuestionario de riesgo que te presente la aseguradora; consulta cómo gestionar las [enfermedades preexistentes](key:pre-existing) al contratar tu póliza.
 
 ## ¿Qué hacer si ya has iniciado tu viaje?
 
-Si te encuentras fuera de tu país de origen y no dispones de una póliza activa, existen opciones para [contratar estando ya en el extranjero](key:buy-abroad), aunque las condiciones pueden variar significativamente.
+Si te encuentras fuera de tu país de origen y no dispones de una póliza activa, puede haber opciones para [contratar estando ya en el extranjero](key:buy-abroad) si el perfil y las fechas son elegibles; comprueba carencias y exclusiones de sucesos anteriores.
 
-*Nota: Voyelis es una plataforma de comparación y marketing. HelloSafe actúa como el intermediario encargado de la comercialización de los seguros, mientras que las coberturas son proporcionadas por las aseguradoras. Te recomendamos leer siempre el Documento de Información del Producto de Seguros (IPID) y las condiciones particulares antes de finalizar tu compra. Para más información sobre seguridad en el extranjero, puedes consultar las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) o los consejos de la [OCU sobre seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+*Nota: Voyelis es una plataforma de comparación y marketing. HelloSafe actúa como el intermediario encargado de la comercialización de los seguros, mientras que las coberturas son proporcionadas por las aseguradoras. Voyelis puede recibir una comisión por la contratación. Te recomendamos leer siempre el Documento de Información del Producto de Seguros (IPID) y las condiciones particulares antes de finalizar tu compra. Para más información sobre seguridad en el extranjero, puedes consultar las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) o los consejos de la [OCU sobre seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).

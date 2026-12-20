@@ -40,7 +40,7 @@ Compara siempre estos límites con tus necesidades reales, especialmente si viaj
 
 ## Gestión de cancelaciones y reembolsos
 
-La garantía de cancelación es uno de los aspectos más complejos en los viajes organizados. Si la agencia cancela el circuito, tu primera vía de reclamación es el reembolso directo por parte del organizador según la normativa vigente. Si eres tú quien no puede realizar el viaje, la póliza de cancelación solo entrará en juego si el motivo está expresamente incluido en las condiciones generales.
+La garantía de cancelación es uno de los aspectos más complejos en los viajes organizados. Si la agencia cancela el circuito, tu primera vía de reclamación es el reembolso directo por parte del organizador según la normativa vigente. Si cancelas tú, comprueba primero los derechos legales del viaje combinado: en ciertas circunstancias inevitables y extraordinarias puede corresponder un reembolso sin penalización. Para las pérdidas no recuperables, la póliza de cancelación solo opera cuando se cumplen sus condiciones. Consulta [los derechos de los viajeros de la UE](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm).
 
 Revisa cuidadosamente los plazos de contratación de la garantía de cancelación, ya que suelen estar vinculados a la fecha de la primera reserva. Consulta [la guía relacionada](key:cancellation) para conocer los motivos tasados o justificados que suelen aceptarse.
 
@@ -54,6 +54,6 @@ En el comparador de Voyelis puedes revisar las ofertas de HelloSafe según tus d
 * Procedimiento de asistencia: ¿la aseguradora paga directamente al proveedor médico o debes adelantar el dinero para luego solicitar un reembolso?
 * Cálculo de la cobertura de cancelación: debe basarse en los gastos reales no recuperables, nunca sobre un importe estimado.
 
-HelloSafe intermedia; la aseguradora proporciona las garantías contractuales. Revisa el IPID y la póliza.
+Voyelis facilita la comparación y puede recibir una comisión; HelloSafe intermedia y la aseguradora proporciona las garantías contractuales. Revisa el IPID y la póliza.
 
 Para obtener información oficial sobre recomendaciones de viaje, puedes visitar el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) o consultar la información sobre [asistencia sanitaria durante una estancia temporal](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) en el portal Tu Europa.

@@ -18,14 +18,14 @@ sources:
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Tengo que pagar el viaje con la tarjeta para estar cubierto?
-    a: En la mayoría de los casos, sí — al menos una parte del viaje, a menudo los vuelos o el paquete. La condición exacta está en el condicionado del seguro de tu tarjeta.
+    a: "Depende del seguro y de la asistencia de tu tarjeta. Algunas garantías exigen pagar todo o parte del viaje; otras pueden depender de la titularidad. Consulta las condiciones específicas."
   - q: ¿Mi familia está cubierta?
     a: Con frecuencia lo están el cónyuge y los hijos del titular, a veces solo cuando viajan con él. Las definiciones cambian de una tarjeta a otra.
   - q: ¿Sirve el seguro de la tarjeta para el visado Schengen?
-    a: Rara vez. Los consulados piden un certificado nominativo de al menos 30.000 € válido en todo el espacio Schengen, algo que las tarjetas casi nunca emiten.
+    a: "Puede servir si cumple todos los requisitos aplicables y puedes aportar un certificado aceptable: mínimo 30.000 €, territorio Schengen, estancia prevista, atención médica urgente y repatriación. Confirma los documentos con el consulado."
 compare:
   purpose: leisure
-answer: "El seguro de la tarjeta de crédito puede servir de base, pero a menudo no basta para un viaje largo o caro: suele aplicarse solo si pagaste el viaje con la tarjeta, cubre normalmente las primeras semanas en el extranjero (a menudo unos 90 días) y tiene límites médicos, franquicias y exclusiones fijados por la póliza del banco. Lee las condiciones de tu tarjeta antes de confiar en ella."
+answer: "Una tarjeta puede ofrecer asistencia y seguros de viaje, con requisitos distintos: algunas garantías requieren pagar con ella, otras dependen de la titularidad. Revisa duración, límites, franquicias, beneficiarios, exclusiones y condiciones de activación en los documentos del emisor."
 quoteWidget: true
 priceTable: true
 seoTitle: "Seguro de viaje de tarjeta de crédito: ¿es suficiente?"
@@ -48,7 +48,7 @@ El alcance de la protección depende del tipo de tarjeta y su categoría. Por lo
 
 No asumas que estás protegido automáticamente. Debes verificar estas condiciones en el condicionado de tu tarjeta:
 
-- **Pago del viaje:** La mayoría de las pólizas exigen que el importe total o una parte sustancial del viaje se haya abonado con la tarjeta.
+- **Pago del viaje:** Algunas garantías de seguro exigen pagar todo o parte del viaje con la tarjeta, mientras que las prestaciones de asistencia pueden tener otras condiciones.
 - **Duración máxima:** La cobertura suele limitarse a las primeras semanas en el extranjero, siendo habitual un límite de 90 días.
 - **Beneficiarios:** La protección suele extenderse al titular y, en ocasiones, a su familia directa, aunque las definiciones cambian según la entidad.
 - **Gestión de gastos:** Es posible que debas adelantar el pago de los gastos médicos y solicitar el reembolso posteriormente, lo cual puede suponer un impacto financiero importante.
@@ -59,7 +59,7 @@ No asumas que estás protegido automáticamente. Debes verificar estas condicion
 2. **Franquicias:** Muchas pólizas incluyen franquicias que te obligan a pagar una parte de cada siniestro de tu propio bolsillo.
 3. **Límites de cancelación:** El importe máximo cubierto por cancelación puede ser inferior al coste total de un viaje complejo o de larga duración.
 4. **Exclusiones específicas:** Es habitual que no cubran deportes de aventura, enfermedades preexistentes o que impongan restricciones de edad para viajeros mayores.
-5. **Ausencia de certificado:** Las tarjetas rara vez emiten el certificado nominativo necesario para trámites de visado, que a menudo exigen una cobertura mínima de 30.000 €.
+5. **Ausencia de certificado:** Si necesitas visado Schengen, comprueba si el emisor puede facilitar un certificado que cumpla el [artículo 15 del Código de visados](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02009R0810-20200202), incluido el mínimo de 30.000 €.
 
 ## Cómo evaluar si tu tarjeta es suficiente
 
@@ -81,7 +81,7 @@ Es recomendable considerar un seguro de viaje específico si:
 - Tienes condiciones médicas preexistentes o planeas realizar actividades de riesgo.
 - Necesitas un certificado oficial para solicitar un visado.
 
-Si la cobertura médica de tu tarjeta es adecuada, podrías optar por un seguro **solo de cancelación**. Si no es así, una póliza completa es la opción más segura y sencilla. Puedes [comparar seguros para tu viaje](/es/comparar) para encontrar la mejor opción.
+Si la cobertura médica de tu tarjeta es adecuada, podrías optar por un seguro **solo de cancelación**. Si no es así, valora una póliza completa que cubra los riesgos que faltan. Puedes [comparar seguros para tu viaje](/es/comparar) para encontrar la mejor opción.
 
 ## Recursos adicionales
 

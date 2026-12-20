@@ -14,9 +14,9 @@ compare:
   purpose: annual
 picks:
   title: "Pólizas anuales de nuestro comparador"
-  intro: "Las pólizas anuales multiviaje no se ofrecen en todos los países. Estas son las que muestra actualmente el comparador."
+  intro: "Ejemplos del catálogo en diciembre de 2026, no una confirmación de disponibilidad para tu residencia, fechas o salud."
   button: "Comparar pólizas anuales"
-  disclaimer: "Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe."
+  disclaimer: "Resumen del catálogo de diciembre de 2026. Las garantías, edad, destinos y suplementos dependen de la oferta y del contrato; consulta IPID y condiciones completas. Voyelis facilita la comparación; HelloSafe intermedia."
   groups:
     - market: eea
       items:
@@ -24,16 +24,16 @@ picks:
           insurer: "Mutuaide"
           badge: "Hasta 79 años"
           points:
-            - "Gastos médicos hasta 500.000 €"
-            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Límite de catálogo hasta 500.000 € mundial; comprobar territorio y franquicia"
+            - "Las condiciones excluyen afecciones inestables o recientemente hospitalizadas según el contrato"
             - "Hasta 90 días por viaje"
             - "Cancelación por cualquier motivo justificado, hasta 7.000 €"
         - name: "Secure Annual"
           insurer: "IMA Assurances"
           badge: "Más gastos médicos"
           points:
-            - "Gastos médicos hasta 1.000.000 €"
-            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
+            - "Límite de catálogo hasta 1.000.000 €, sujeto a franquicia y territorio"
+            - "Recaídas de afecciones preexistentes en el periodo contractual anterior pueden estar excluidas"
             - "Viajeros hasta 74 años, hasta 90 días por viaje"
             - "Cancelación hasta 6.000 €"
       note: "También se muestra Safe World (Mutuaide), hasta 79 años."
@@ -43,11 +43,11 @@ picks:
           insurer: "Mutuaide"
           badge: "Residentes en el Reino Unido"
           points:
-            - "Enfermedades previas indicadas como cubiertas (con condiciones)"
-            - "Viajeros hasta 79 años"
+            - "La cobertura de enfermedades previas depende de sus exclusiones; confirmar expresamente"
+            - "Edad máxima de catálogo: 79 años"
             - "Hasta 90 días por viaje"
             - "Cancelación por cualquier motivo justificado"
-      note: "Residentes en EE. UU., Australia y la mayoría de países fuera de la UE: el comparador no muestra actualmente ninguna póliza anual; compara cada viaje por separado."
+      note: "La disponibilidad de anuales varía por residencia; si no aparecen ofertas, compara pólizas por viaje y comprueba las condiciones."
 related: [credit-card, cost, how-to-compare, extend-abroad]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
@@ -56,7 +56,7 @@ sources:
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Cuántos viajes cubre una póliza anual?
-    a: Normalmente un número ilimitado de viajes durante el año, siempre que cada uno no supere la duración máxima de la póliza.
+    a: "Algunos contratos permiten un número ilimitado de viajes; consulta el número y duración máximos, el ámbito territorial y el periodo de vigencia."
   - q: ¿El seguro anual incluye cancelación?
     a: Algunas pólizas anuales la incluyen hasta un límite anual; otras como opción o no la incluyen. Revisa el límite por viaje si reservas viajes caros.
   - q: ¿Cubre los viajes dentro de mi país?
@@ -68,11 +68,11 @@ Si eres un viajero frecuente, contratar una póliza individual para cada escapad
 
 ## Funcionamiento del seguro multiviaje
 
-Al contratar una póliza anual, obtienes cobertura para un número ilimitado de viajes dentro del año de vigencia. Sin embargo, es fundamental entender las restricciones operativas:
+Al contratar una póliza anual, puedes cubrir varios viajes dentro del año de vigencia, en las condiciones y con los límites de número de viajes y duración previstos por el contrato. Sin embargo, es fundamental entender las restricciones operativas:
 
-- Duración por viaje: Cada salida tiene un límite de días, generalmente situado entre 30 y 90 días. Si tu viaje excede este límite, la cobertura dejará de estar activa.
+- Duración por viaje: Cada salida tiene un límite de días, generalmente situado entre 30 y 90 días. Si tu viaje excede ese máximo, comprueba si queda excluido desde el inicio o si puede contratarse una ampliación.
 - Ámbito geográfico: Debes seleccionar el área de cobertura al contratar (por ejemplo, Europa o cobertura mundial). Es vital verificar si tu póliza incluye Estados Unidos y Canadá, ya que suelen requerir una extensión específica debido a los altos costes médicos.
-- Renovación automática: A diferencia de las pólizas puntuales, esta se mantiene activa independientemente de cuándo reserves tus vuelos o estancias.
+- Vigencia y renovación: comprueba las fechas de efecto y vencimiento, si se renueva y si la cancelación exige condiciones específicas de reserva.
 
 ## ¿Cuándo es rentable contratar una póliza anual?
 
@@ -106,7 +106,7 @@ Antes de formalizar la contratación, verifica los siguientes puntos clave:
 
 ## ¿Seguro anual o tarjeta de crédito?
 
-Es común confundir las coberturas de las tarjetas premium con un seguro de viaje completo. Las tarjetas suelen exigir que abones el viaje con ellas para activar la protección y, a menudo, ofrecen límites inferiores. Una póliza anual independiente te protege independientemente del método de pago utilizado. Consulta nuestra [guía de seguros de tarjeta de crédito](/es/guias/seguro-de-viaje-tarjeta-de-credito-analisis-cobertura) para entender las diferencias.
+Es común confundir las coberturas de las tarjetas premium con un seguro de viaje completo. Las tarjetas suelen exigir que abones el viaje con ellas para activar la protección y, a menudo, ofrecen límites inferiores. Una póliza anual independiente no suele depender del pago con una tarjeta específica, pero debe cumplir sus condiciones de cobertura. Consulta nuestra [guía de seguros de tarjeta de crédito](/es/guias/seguro-de-viaje-tarjeta-de-credito-analisis-cobertura) para entender las diferencias.
 
 Para profundizar en tu elección, te recomendamos revisar nuestro método sobre [cómo comparar pólizas](key:how-to-compare), entender [de qué depende el precio](key:cost) y evaluar si tu perfil encaja con las opciones de [seguro de tarjeta de crédito](key:credit-card). Recuerda que, según el Reglamento (UE) 2017/1469, siempre debes consultar el documento de información (IPID) antes de la contratación.
 

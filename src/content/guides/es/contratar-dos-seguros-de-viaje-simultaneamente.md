@@ -3,7 +3,7 @@ lang: es
 translationKey: two-policies
 title: "¿Es posible contratar dos seguros de viaje a la vez?"
 seoTitle: "¿Se pueden tener dos seguros de viaje a la vez?"
-description: "Tener dos seguros de viaje es legal, pero el daño real solo se paga una vez. Aprende cuándo combinar pólizas aporta valor y cuándo es un gasto innecesario."
+description: "Descubre cómo funcionan los seguros de viaje concurrentes, cómo comunicar otros contratos y cuándo una segunda póliza puede complementar la primera."
 category: buying
 pubDate: 2026-11-29
 readingTime: 2
@@ -14,21 +14,21 @@ sources:
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Pagan las dos aseguradoras si reclamo a ambas?
-    a: No dos veces. Solo se indemniza el daño real; las aseguradoras se reparten el coste o una paga y repite contra la otra. Debes declarar la otra póliza (concurrencia de seguros).
+    a: "En España, para el mismo riesgo, interés y periodo, las indemnizaciones no superan el daño y debes comunicar los demás contratos salvo pacto en contrario. Las prestaciones de suma fija pueden funcionar de otra manera."
   - q: ¿Cuándo tiene sentido una segunda póliza?
     a: "Cuando añade lo que falta en la primera: límites más altos que los de la tarjeta, cancelación junto a un seguro anual médico o cobertura deportiva para un viaje concreto."
   - q: ¿Es fraude tener dos pólizas?
-    a: No, es legal. Ocultar una al reclamar o cobrar dos veces el mismo daño sí lo es.
+    a: "Tener varias pólizas es legal. Ocultar deliberadamente otros seguros o intentar cobrar más del daño puede tener consecuencias legales y contractuales."
 updatedDate: 2026-12-20
 ---
 
 Es perfectamente legal y, en ocasiones, una estrategia común contar con dos pólizas de seguro de viaje al mismo tiempo. Por ejemplo, es frecuente que un viajero disponga de la cobertura básica vinculada a su [seguro de la tarjeta de crédito](key:credit-card) y, además, decida contratar un seguro de viaje específico para ampliar sus garantías.
 
-En España, cuando coinciden el mismo riesgo, interés y periodo en varios seguros indemnizatorios, la Ley de Contrato de Seguro prevé comunicar los demás contratos a cada asegurador, salvo pacto en contrario. La indemnización total no puede superar el daño. Las prestaciones de suma fija pueden funcionar de manera diferente.
+En España, cuando coinciden el mismo riesgo, interés y periodo en varios seguros indemnizatorios, la Ley de Contrato de Seguro prevé comunicar los demás contratos a cada asegurador, salvo pacto en contrario. Según el [artículo 32 de la Ley de Contrato de Seguro](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#a32), la indemnización total no puede superar el daño. Las prestaciones de suma fija pueden funcionar de manera diferente.
 
 ## ¿Cuándo es útil combinar dos seguros?
 
-La contratación de una segunda póliza solo tiene sentido si esta aporta coberturas complementarias que la primera no ofrece. Aquí tienes algunos escenarios prácticos:
+Una segunda póliza puede ser útil si aporta garantías complementarias o límites adicionales que sus condiciones permiten utilizar. Aquí tienes algunos escenarios prácticos:
 
 | Primera cobertura | Segunda cobertura | Por qué resulta útil |
 | --- | --- | --- |

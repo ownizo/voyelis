@@ -20,18 +20,18 @@ sources:
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx
 faqs:
   - q: "¿Hace falta un seguro para una escapada europea?"
-    a: "La Tarjeta Sanitaria Europea ayuda con la asistencia pública donde es válida. Comprueba por separado la asistencia privada, la repatriación, las reservas perdidas y la cancelación."
+    a: "Si tienes derecho a la TSE, permite acceder a la asistencia pública médicamente necesaria durante una estancia temporal donde sea válida, con las reglas locales. Comprueba por separado la atención privada, repatriación y cancelación."
   - q: "¿Qué calendario de festivos debo consultar?"
     a: "Consulta el calendario laboral oficial de tu comunidad autónoma y municipio: los festivos y las vacaciones escolares no son idénticos en toda España."
   - q: "¿Cómo asegurar varios viajes durante 2027?"
     a: "Compara una póliza anual con varias pólizas temporales; comprueba el límite de edad, la duración de cada desplazamiento y la zona geográfica."
 ---
 
-Planificar tus vacaciones desde España requiere considerar tanto el destino como el calendario. Según datos del INE, Francia, Portugal e Italia lideraron las visitas de residentes en España durante 2025, mientras que las tendencias de 2026 confirmaron el interés por escapadas cortas. Para 2027, es esencial diferenciar entre viajes de proximidad, desplazamientos nacionales y aventuras de largo recorrido.
+Planificar tus vacaciones desde España requiere considerar tanto el destino como el calendario. El INE publica estadísticas de viajes de residentes y Francia, Portugal e Italia son ejemplos de destinos de proximidad; consulta sus cifras y las fechas reales antes de planificar. Para 2027, es esencial diferenciar entre viajes de proximidad, desplazamientos nacionales y aventuras de largo recorrido.
 
 ## Planificación hasta Semana Santa
 
-Durante los meses de invierno, las escapadas urbanas a destinos como París, Londres o Roma permiten una reserva flexible. Si planeas practicar esquí, verifica que tu póliza incluya rescate en pistas, actividades deportivas específicas y límites médicos adecuados. La Semana Santa de 2027 finaliza el 28 de marzo; te recomendamos consultar el calendario laboral de tu comunidad autónoma antes de confirmar vuelos. Si optas por circuitos organizados a destinos como Egipto o Marruecos, revisa detalladamente las cláusulas de cancelación y los importes no reembolsables.
+Durante los meses de invierno, las escapadas urbanas a destinos como París, Londres o Roma permiten una reserva flexible. Si planeas practicar esquí, verifica que tu póliza incluya rescate en pistas, actividades deportivas específicas y límites médicos adecuados. La Semana Santa de 2027 finaliza el 28 de marzo; consulta las [fiestas laborales de 2027 publicadas en el BOE](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21254) y el calendario autonómico y municipal antes de confirmar vuelos. Si optas por circuitos organizados a destinos como Egipto o Marruecos, revisa detalladamente las cláusulas de cancelación y los importes no reembolsables.
 
 ## Gestión de verano y puentes
 
@@ -51,7 +51,7 @@ Infórmate sobre [cuánta cobertura médica necesitas](key:medical-cover) y el a
 
 ## Viajes para mayores de 50 años
 
-Si tienes flexibilidad, considera viajar fuera de los periodos de vacaciones escolares. Es fundamental declarar cualquier condición médica preexistente al contratar y confirmar la edad máxima permitida al inicio del viaje. Si realizas varios desplazamientos, evalúa la conveniencia de una póliza anual, verificando siempre el límite de días por viaje. Consulta opciones de [seguro anual para mayores](key:annual-over-65) y [productos específicos según tu edad](product:senior). Para viajeros mayores de 50 años, la planificación anticipada es clave para garantizar la cobertura adecuada.
+Si tienes flexibilidad, considera viajar fuera de los periodos de vacaciones escolares. Responde con precisión a las preguntas médicas de la aseguradora al contratar y confirmar la edad máxima permitida al inicio del viaje. Si realizas varios desplazamientos, evalúa la conveniencia de una póliza anual, verificando siempre el límite de días por viaje. Consulta opciones de [seguro anual para mayores](key:annual-over-65) y [productos específicos según tu edad](product:senior). Para viajeros mayores de 50 años, la planificación anticipada permite revisar la elegibilidad y las condiciones antes de reservar.
 
 ## Consideraciones previas a la reserva
 

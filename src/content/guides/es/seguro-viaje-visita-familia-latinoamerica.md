@@ -2,7 +2,7 @@
 lang: es
 translationKey: family-latin-america
 title: "Seguro de viaje para visitar a tu familia en Latinoamérica"
-description: "Viajar a Latinoamérica para ver a tu familia requiere la misma protección que un viaje turístico. Aprende a elegir la cobertura adecuada para tu estancia."
+description: "Prepara una visita familiar a Latinoamérica: revisa cobertura médica, fechas, residencia, cancelación y las condiciones específicas del país y de la póliza."
 category: markets
 pubDate: 2026-12-17
 readingTime: 2
@@ -24,11 +24,11 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-Visitar a tus seres queridos en países como Argentina, Colombia, Perú o México suele implicar una dinámica distinta a la de un viaje turístico convencional. Sin embargo, desde el punto de vista de la protección ante imprevistos, las necesidades de cobertura médica y de duración del viaje son idénticas a las de cualquier otra estancia en el extranjero.
+Visitar a tus seres queridos en países como Argentina, Colombia, Perú o México suele implicar una dinámica distinta a la de un viaje turístico convencional. Sin embargo, desde el punto de vista de la protección ante imprevistos, debes revisar las necesidades de asistencia, la duración y las actividades, igual que al preparar otras estancias, pero con las condiciones de tu itinerario.
 
 ## Cómo preparar tu protección
 
-Al configurar tu póliza, es fundamental que introduzcas tu país de residencia real en España, así como todos los destinos que visitarás y la edad exacta de cada viajero. Aunque te alojes en casa de familiares y ahorres en gastos de hotel, no olvides incluir en el cálculo de la cobertura de cancelación el importe de los vuelos y cualquier transporte interno que no sea reembolsable en caso de anulación.
+Al configurar tu póliza, es fundamental que indiques tu país de residencia habitual (España si realmente resides allí), así como todos los destinos que visitarás y la edad exacta de cada viajero. Aunque te alojes en casa de familiares y ahorres en gastos de hotel, no olvides incluir en el cálculo de la cobertura de cancelación el importe de los vuelos y cualquier transporte interno que no sea reembolsable en caso de anulación.
 
 ## Consideraciones para estancias prolongadas
 
@@ -46,4 +46,4 @@ Al comparar opciones, presta atención a los siguientes elementos:
 
 Antes de tomar una decisión, te recomendamos consultar [la guía sobre enfermedades preexistentes](key:pre-existing) y revisar [qué cubre un seguro de viaje](key:what-it-covers) para entender mejor el alcance de las pólizas.
 
-El comparador Voyelis te permite revisar ofertas de HelloSafe basadas en tus datos reales. Es imprescindible que leas el documento IPID y las condiciones generales antes de contratar; recuerda que HelloSafe comercializa las pólizas y gestiona la contratación, mientras que las aseguradoras son las encargadas de proporcionar la cobertura. Para más información sobre recomendaciones generales, puedes consultar el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) o el portal [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) sobre asistencia sanitaria.
+El comparador Voyelis te permite revisar ofertas de HelloSafe basadas en tus datos reales. Es imprescindible que leas el documento IPID y las condiciones generales antes de contratar; recuerda que HelloSafe comercializa las pólizas y gestiona la contratación, mientras que las aseguradoras son las encargadas de proporcionar la cobertura. Para más información sobre recomendaciones generales, puedes consultar el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) o el portal [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) sobre asistencia sanitaria durante estancias temporales en Europa; la TSE no es una cobertura para Latinoamérica.

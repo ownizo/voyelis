@@ -2,7 +2,7 @@
 lang: es
 translationKey: plan-holy-week-destinations
 title: "Planificación de viajes para Semana Santa 2027"
-description: "El domingo de Pascua es el 28 de marzo de 2027. Organiza tus días festivos y asegura tu viaje con nuestra guía de planificación experta."
+description: "Planifica la Semana Santa 2027: el domingo de Pascua es el 28 de marzo. Ideas de destinos, accesibilidad, reservas y seguro de viaje."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 2
@@ -59,4 +59,4 @@ Para organizar tus itinerarios, puedes [buscar visitas, entradas y traslados en 
 
 ## Seguridad y asistencia en viaje
 
-La tranquilidad es un elemento clave en cualquier desplazamiento. Antes de partir, revisa [la guía de seguro vinculada a este viaje](key:holy-week-insurance) para entender las coberturas necesarias. Si viajas con familiares de mayor edad, evalúa [las pólizas disponibles para mayores](product:senior), prestando especial atención a los límites de gastos médicos, la repatriación, las exclusiones por enfermedades preexistentes y los requisitos de residencia. Consulta el calendario de festivos del BOE y de tu comunidad autónoma antes de reservar.
+La tranquilidad es un elemento clave en cualquier desplazamiento. Antes de partir, revisa [la guía de seguro vinculada a este viaje](key:holy-week-insurance) para entender las coberturas necesarias. Si viajas con familiares de mayor edad, evalúa [las pólizas disponibles para mayores](product:senior), prestando especial atención a los límites de gastos médicos, la repatriación, las exclusiones por enfermedades preexistentes y los requisitos de residencia. Consulta la [resolución del BOE sobre fiestas laborales 2027](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21254) y el calendario autonómico y municipal antes de reservar.

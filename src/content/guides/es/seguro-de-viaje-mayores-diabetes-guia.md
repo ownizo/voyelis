@@ -5,9 +5,9 @@ title: "Seguro de viaje para mayores con diabetes: Guía de cobertura"
 description: "Si tienes diabetes, descubre cómo asegurar tu viaje. Aprende a verificar la cobertura de complicaciones imprevistas y qué considerar antes de contratar tu póliza."
 category: medical
 pubDate: 2026-12-17
-readingTime: 2
+readingTime: 3
 order: 49
-seoTitle: "Seguro de viaje para mayores con diabetes: Guía de cobertura"
+seoTitle: "Diabetes y seguro de viaje para mayores: qué comprobar"
 compare:
   ages: [65]
 related: ["pre-existing", "over-80", "annual-over-65"]
@@ -24,11 +24,11 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-Viajar con un diagnóstico de diabetes requiere una planificación cuidadosa, especialmente en lo que respecta a la protección sanitaria. La clave no es solo contratar una póliza, sino asegurarse de que las complicaciones imprevistas derivadas de tu condición estén efectivamente cubiertas por el contrato.
+Viajar con un diagnóstico de diabetes requiere una planificación cuidadosa, especialmente en lo que respecta a la protección sanitaria. La clave no es solo contratar una póliza, sino confirmar si las complicaciones imprevistas relacionadas con tu diagnóstico están cubiertas, bajo qué condiciones y con qué límites.
 
 ## Pasos previos a la reserva
 
-Antes de formalizar cualquier contrato, es fundamental responder con total veracidad a los cuestionarios médicos del asegurador. Consulta siempre por escrito cómo se gestionan las urgencias relacionadas con tu diagnóstico, el importe de las franquicias y los requisitos específicos de estabilidad médica. Es vital que no modifiques tu tratamiento habitual para intentar ajustarte a las condiciones de una póliza, ya que esto podría invalidar tu cobertura.
+Antes de formalizar cualquier contrato, es fundamental responder con total veracidad a los cuestionarios médicos del asegurador. Consulta siempre por escrito cómo se gestionan las urgencias relacionadas con tu diagnóstico, el importe de las franquicias y los requisitos específicos de estabilidad médica. No modifiques el tratamiento para ajustarte a una póliza: cualquier cambio debe decidirse con el profesional que te atiende. Comprueba sus indicaciones para viajar con insulina y material médico.
 
 ## Consideraciones sobre equipamiento médico
 

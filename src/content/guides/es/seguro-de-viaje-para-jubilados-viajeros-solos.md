@@ -5,7 +5,7 @@ title: "Seguro de viaje para jubilados que viajan solos: guía de protección"
 description: "Viajar solo tras la jubilación exige prever posibles imprevistos. Revisa asistencia, repatriación, desplazamiento de acompañantes y cancelación."
 category: trip-types
 pubDate: 2026-12-17
-readingTime: 2
+readingTime: 3
 order: 49
 seoTitle: "Jubilados que viajan solos: cómo elegir el seguro"
 compare:
@@ -32,7 +32,7 @@ Al planificar tu viaje, es vital priorizar coberturas que respondan a las necesi
 
 - Gastos de desplazamiento de un acompañante: Comprueba si el contrato contempla el viaje y la estancia de una persona de confianza en caso de hospitalización.
 - Regreso anticipado: Garantía esencial si debes volver antes de lo previsto por causas médicas o familiares.
-- Alojamiento tras el alta: Cobertura para los días adicionales de hotel si tu estado de salud te impide retomar el viaje inmediatamente.
+- Alojamiento tras el alta: revisa si se contempla una prolongación de estancia prescrita o autorizada, con sus límites.
 - Asistencia en tu idioma: Verifica que el teléfono de asistencia sea accesible y ofrezca soporte en español.
 
 ## Gestión de gastos y suplementos
@@ -43,12 +43,12 @@ Si viajas con una reserva de habitación individual, es importante consultar si 
 
 Antes de contratar, revisa detenidamente estos puntos:
 
-1. Edad exacta en la fecha de salida y país de residencia: Las primas y la elegibilidad dependen estrictamente de estos datos.
+1. Edad exacta en la fecha de salida y país de residencia: La prima y la elegibilidad dependen entre otros factores de edad, residencia, fechas, destino y condiciones del producto.
 2. Duración máxima del viaje, países de destino y número de asistencia: Asegúrate de que el ámbito geográfico sea correcto.
 3. Límite de gastos médicos, franquicias, exclusiones y condiciones de autorización: No asumas que todo está cubierto; revisa los límites de capital.
 4. Importe no recuperable, motivos y plazos de cancelación: Entiende qué causas están cubiertas para recuperar tu dinero.
 
-Para profundizar en tu planificación, puedes consultar [la guía de este tipo de viaje](key:solo), revisar las condiciones para [contratos después de los 80](key:over-80) años, o explorar las opciones de [seguro para mayores](product:senior). El comparador de Voyelis muestra las ofertas de HelloSafe adaptadas a tus fechas y edad.
+Para profundizar en tu planificación, puedes consultar [la guía de este tipo de viaje](key:solo), revisar las condiciones para [contratos después de los 80](key:over-80) años, o explorar las opciones de [seguro para mayores](product:senior). Voyelis facilita la comparación de ofertas de HelloSafe si existen para las fechas, edad, residencia y destino indicados.
 
 ## Documentación y asistencia
 

@@ -16,9 +16,9 @@ faqs:
   - q: ¿Cuál es el mejor seguro de viaje?
     a: El que se ajusta a tu destino, actividades, salud y coste del viaje, a un precio que aceptas. Una póliza perfecta para un fin de semana en Lisboa puede no servir para un mes en Estados Unidos.
   - q: ¿Cómo ordena Voyelis las pólizas?
-    a: El comparador lo ofrece HelloSafe. Por defecto, las ofertas se muestran por precio y puedes ordenarlas por coberturas en cualquier momento. Voyelis no influye en el orden; las ofertas son las disponibles a través de HelloSafe, no todo el mercado.
+    a: "Las ofertas proceden de HelloSafe. Utiliza las opciones de ordenación disponibles y compara límites y exclusiones; el catálogo no abarca necesariamente todo el mercado."
   - q: ¿Dónde están las exclusiones?
-    a: En el IPID (documento de información del producto) y en las condiciones generales, enlazados en cada oferta.
+    a: "En el IPID y las condiciones generales y particulares. Si no encuentras los documentos, solicítalos antes de contratar."
 updatedDate: 2026-12-20
 ---
 
@@ -26,7 +26,7 @@ No existe un seguro de viaje ideal en términos absolutos, sino la póliza que m
 
 ## 1. Define tu perfil de viaje con precisión
 
-El primer paso consiste en introducir datos veraces en el comparador. Factores como el destino (incluyendo escalas), las fechas exactas, la edad de los viajeros, las actividades previstas, cualquier enfermedad preexistente y el coste total no reembolsable del viaje determinarán qué productos son elegibles. Estos datos son los únicos que requiere Voyelis para filtrar las opciones disponibles a través de HelloSafe.
+El primer paso consiste en introducir datos veraces en el comparador. Factores como el destino (incluyendo escalas), las fechas exactas, la edad de los viajeros, las actividades previstas, cualquier enfermedad preexistente y el coste total no reembolsable del viaje determinarán qué productos son elegibles. Introduce los datos solicitados por el comparador; si necesitas declarar antecedentes médicos, responde a las preguntas de la aseguradora por el canal habilitado para ello.
 
 ## 2. Prioriza las coberturas de alto impacto financiero
 
@@ -36,7 +36,7 @@ Al analizar las pólizas, enfócate primero en los riesgos que podrían comprome
 | --- | --- |
 | Gastos médicos | Límite elevado adecuado al coste sanitario del país de destino |
 | Repatriación | Cobertura por el coste real del traslado |
-| Pago directo | Garantía de que la aseguradora abona los gastos al centro médico |
+| Pago directo | Si la entidad puede gestionar el pago al centro, bajo qué condiciones y qué autorización exige |
 | Responsabilidad civil | Límite suficiente, especialmente si realizas actividades de riesgo |
 
 ## 3. Identifica los factores que limitan la indemnización
@@ -58,4 +58,4 @@ Una vez que hayas filtrado las opciones que cumplen con tus requisitos de seguri
 
 ## Transparencia en el comparador
 
-Las ofertas que visualizas provienen en tiempo real de HelloSafe. Por defecto, el sistema ordena los resultados por precio, pero puedes ajustar el filtro para priorizar las coberturas. Voyelis recibe una comisión por cada póliza contratada a través de HelloSafe, lo cual no altera el orden de los resultados ni la calidad de las opciones presentadas. Te recomendamos consultar siempre el IPID (documento de información del producto) y las condiciones generales enlazadas en cada oferta antes de formalizar la compra.
+Las ofertas que visualizas provienen en tiempo real de HelloSafe. Compara los precios y las garantías disponibles. Voyelis puede recibir una comisión por las pólizas contratadas a través de HelloSafe; el catálogo no representa necesariamente todo el mercado. Te recomendamos consultar siempre el IPID (documento de información del producto) y las condiciones generales enlazadas en cada oferta antes de formalizar la compra.

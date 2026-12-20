@@ -17,19 +17,19 @@ sources:
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sudafrica
 faqs:
   - q: ¿Es obligatorio el seguro de viaje para Sudáfrica?
-    a: No para la entrada turística, a noviembre de 2026. Se exige certificado de vacunación de fiebre amarilla si llegas de un país de riesgo o has hecho escala en él.
+    a: "El Ministerio de Asuntos Exteriores recomienda un seguro amplio con asistencia y evacuación. Consulta los requisitos de entrada según nacionalidad e itinerario, incluido el certificado de fiebre amarilla cuando procedas de zonas afectadas."
   - q: ¿Me atenderá un hospital privado sin seguro?
-    a: Los hospitales privados suelen pedir justificante de seguro o un depósito antes del ingreso, salvo riesgo vital. Una garantía de pago de tu aseguradora evita retrasos.
+    a: "Pueden pedir un justificante de pago o depósito. Contacta con la asistencia para saber si puede emitir una garantía de pago y qué autorizaciones exige."
   - q: ¿Cubre el seguro un safari?
     a: Los safaris en vehículo con operadores autorizados suelen ser turismo normal. Los safaris a pie, los vuelos en avioneta y los lodges remotos hacen imprescindible la evacuación; revisa exclusiones.
 updatedDate: 2026-12-20
 ---
 
-Sudáfrica ofrece experiencias únicas, desde safaris en el Kruger hasta la vida urbana de Ciudad del Cabo. Sin embargo, la infraestructura sanitaria y los riesgos específicos del destino exigen una planificación cuidadosa. Aunque no es obligatorio para entrar como turista a fecha de noviembre de 2026, contar con una póliza robusta es la única forma de evitar costes prohibitivos ante imprevistos.
+Sudáfrica ofrece experiencias únicas, desde safaris en el Kruger hasta la vida urbana de Ciudad del Cabo. Sin embargo, la infraestructura sanitaria y los riesgos específicos del destino exigen una planificación cuidadosa. El Ministerio de Asuntos Exteriores recomienda un seguro completo durante toda la estancia, con asistencia médica y eventual evacuación. Consulta los requisitos de entrada actualizados según tu itinerario.
 
 ## Sanidad privada y garantía de pago
 
-La sanidad pública en Sudáfrica está saturada y no es la opción recomendada para viajeros. Los hospitales privados, que ofrecen estándares internacionales en ciudades como Johannesburgo, Ciudad del Cabo o Durban, exigen una garantía de pago antes de proceder con cualquier ingreso o tratamiento, salvo en situaciones de riesgo vital inmediato. Es fundamental que tu seguro incluya:
+La sanidad pública en Sudáfrica está saturada y no es la opción recomendada para viajeros. La atención privada puede ser costosa, incluso en ciudades como Johannesburgo, Ciudad del Cabo o Durban. El centro puede pedir una garantía o un depósito; confirma cómo actuará tu asistencia. Es fundamental que tu seguro incluya:
 
 - Gastos médicos elevados: Los costes en clínicas privadas pueden escalar rápidamente.
 - Garantía de pago: Asegúrate de que tu compañía pueda gestionar el pago directo al hospital para evitar que debas adelantar grandes sumas de dinero.
@@ -45,10 +45,10 @@ Los robos de objetos personales, como cámaras, móviles y equipaje, son siniest
 
 ## Itinerarios en coche y deportes de aventura
 
-Recorrer el país en coche es una práctica habitual, pero recuerda que el seguro de viaje no cubre los daños del vehículo. Debes contratar el seguro de daños y responsabilidad civil directamente con la empresa de alquiler; revisa los detalles en nuestra guía sobre [accidente con coche de alquiler](key:rental-car). Si planeas realizar actividades como buceo en jaula con tiburones, surf o senderismo en el Drakensberg, verifica si se consideran deportes de riesgo en tu póliza y asegúrate de marcar la cobertura adicional si es necesario.
+Recorrer el país en coche es una práctica habitual, pero recuerda que el seguro de viaje no sustituye al seguro del vehículo. Algunas pólizas reembolsan franquicias de alquiler bajo condiciones; comprueba el seguro de daños y responsabilidad civil del contrato de alquiler; revisa los detalles en nuestra guía sobre [accidente con coche de alquiler](key:rental-car). Si planeas realizar actividades como buceo en jaula con tiburones, surf o senderismo en el Drakensberg, verifica si se consideran deportes de riesgo en tu póliza y asegúrate de marcar la cobertura adicional si es necesario.
 
 ## Consideraciones para perfiles específicos
 
-Si viajas con alguna patología previa, es indispensable declarar tu historial médico para no perder la cobertura; consulta los detalles en [enfermedades preexistentes](key:pre-existing). Asimismo, si tienes 65 años o más, es fundamental revisar las condiciones específicas de edad de tu póliza, ya que algunas compañías aplican límites o suplementos; puedes comparar opciones en [seguro de viaje para mayores](product:senior).
+Si viajas con alguna patología previa, responde con precisión a las preguntas de la aseguradora y verifica las exclusiones aplicables; consulta los detalles en [enfermedades preexistentes](key:pre-existing). Asimismo, si tienes 65 años o más, es fundamental revisar las condiciones específicas de edad de tu póliza, ya que algunas compañías aplican límites o suplementos; puedes comparar opciones en [seguro de viaje para mayores](product:senior).
 
 Para más información oficial, puedes consultar las [Recomendaciones de viaje del Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sudafrica).

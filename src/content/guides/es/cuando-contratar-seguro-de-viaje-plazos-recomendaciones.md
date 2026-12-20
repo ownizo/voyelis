@@ -15,11 +15,11 @@ sources:
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Puedo contratar después de reservar los vuelos?
-    a: Sí, y es el mejor momento. Algunas coberturas de cancelación deben contratarse en un plazo tras la reserva; revisa las condiciones.
+    a: "Puede ser posible. Algunas garantías de cancelación deben contratarse dentro de un plazo tras la primera reserva; comprueba el requisito antes de pagar."
   - q: ¿Es tarde la semana antes de salir?
-    a: No para los gastos médicos. Para la cancelación solo se cubren hechos desconocidos al contratar.
+    a: "Depende del plazo de contratación y de cuándo comienza la cobertura. Los hechos ya conocidos suelen quedar excluidos, y la cancelación solo cubre los motivos previstos."
   - q: ¿Cambia el precio si contrato pronto?
-    a: La prima depende sobre todo del destino, la duración, la edad y el coste del viaje, no de cuándo contratas. Contratar pronto añade la protección de cancelación durante los meses de espera.
+    a: "La prima depende de la tarifa vigente y del perfil. Contratar pronto puede permitir activar la garantía de cancelación durante la espera, si se cumplen los requisitos del contrato."
 updatedDate: 2026-12-20
 ---
 

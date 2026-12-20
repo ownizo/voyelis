@@ -43,11 +43,11 @@ Al comparar opciones, presta atención a las condiciones específicas que difere
 
 ## Cobertura sanitaria internacional
 
-El coste de la atención médica privada varía drásticamente según el destino. Es fundamental evaluar [cuánta cobertura médica necesitas](key:medical-cover) según la calidad asistencial del país. Recuerda que, al contratar, debes declarar cualquier [enfermedad preexistente](key:pre-existing) según las instrucciones de la aseguradora. Ten presente que un seguro de viaje de larga estancia está diseñado para cubrir urgencias e imprevistos, no para sustituir un seguro de salud internacional que cubra revisiones rutinarias o tratamientos crónicos.
+El coste de la atención médica privada varía drásticamente según el destino. Es fundamental evaluar [cuánta cobertura médica necesitas](key:medical-cover) según la calidad asistencial del país. Recuerda que, al contratar, responde con precisión a las preguntas de la aseguradora sobre [enfermedades preexistentes](key:pre-existing). Ten presente que un seguro de viaje de larga estancia está diseñado para cubrir urgencias e imprevistos, no para sustituir un seguro de salud internacional que cubra revisiones rutinarias o tratamientos crónicos.
 
 ## Requisitos de visados de nómada digital
 
-Muchos países que ofrecen visados para teletrabajadores exigen un seguro médico obligatorio por toda la duración de la estancia. Los requisitos suelen especificar importes mínimos de cobertura, hospitalización o repatriación. Consulta siempre la web oficial del consulado correspondiente, ya que Voyelis no puede garantizar que un certificado específico sea aceptado por las autoridades migratorias. Puedes consultar recomendaciones generales en el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx).
+Muchos países que ofrecen visados para teletrabajadores exigen un seguro médico obligatorio por toda la duración de la estancia. Los requisitos pueden exigir cobertura sanitaria equivalente a un sistema local, hospitalización u otras condiciones: un seguro de viaje no necesariamente satisface el permiso. Consulta siempre la web oficial del consulado correspondiente, ya que Voyelis no puede garantizar que un certificado específico sea aceptado por las autoridades migratorias. Puedes consultar recomendaciones generales en el [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx).
 
 ## Gestión del seguro durante el viaje
 
@@ -55,4 +55,4 @@ Si ya has iniciado tu viaje, revisa nuestras guías sobre [contratar estando ya 
 
 ## Cómo comparar tu póliza
 
-Nuestro comparador está optimizado para el perfil de nómada digital y larga estancia. Al configurar tu búsqueda, indica tu país de residencia, el destino principal y el periodo completo de tu itinerario. Antes de finalizar, lee detenidamente el IPID y las condiciones generales. Recuerda que Voyelis es una plataforma de comparación; la contratación final se realiza a través de HelloSafe, el intermediario de seguros. Viator ofrece servicios de experiencias por separado.
+En el comparador puedes seleccionar el propósito de larga estancia o nómada digital y revisar las opciones que aparecen para tu perfil. Al configurar tu búsqueda, indica tu país de residencia, el destino principal y el periodo completo de tu itinerario. Antes de finalizar, lee detenidamente el IPID y las condiciones generales. Recuerda que Voyelis es una plataforma de comparación; la contratación final se realiza a través de HelloSafe, el intermediario de seguros. Viator ofrece reservas de experiencias por separado. Voyelis puede recibir comisiones por contrataciones o reservas mediante sus enlaces.

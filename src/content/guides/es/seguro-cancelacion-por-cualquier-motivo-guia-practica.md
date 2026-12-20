@@ -21,11 +21,11 @@ sources:
     url: https://content.naic.org/insurance-topics/travel-insurance
 faqs:
   - q: "¿La cancelación por cualquier motivo devuelve el 100 % del viaje?"
-    a: "No. El CFAR suele reembolsar entre el 50 % y el 75 % de los gastos prepagados no reembolsables asegurados. Solo la cobertura de cancelación clásica, por un motivo cubierto, puede llegar al 100 %."
+    a: "En determinados productos de Estados Unidos se reembolsa habitualmente entre el 50 % y el 75 % del importe asegurado. Los porcentajes y la disponibilidad dependen del producto; la cancelación convencional también está sujeta a límites y franquicias."
   - q: "¿Cuándo tengo que contratarlo?"
-    a: "Normalmente en un plazo corto tras el primer pago del viaje: con frecuencia entre 10 y 21 días, según la aseguradora. Pasado ese plazo, ya no está disponible para ese viaje."
+    a: "En algunos productos estadounidenses el plazo tras el primer pago es de 10 a 21 días. Consulta el plazo aplicable a tu residencia y póliza."
   - q: "¿Puedo cancelar el día antes de salir?"
-    a: "Por lo general, no. La mayoría de las pólizas exigen cancelar al menos entre 48 y 72 horas antes de la salida."
+    a: "Puede que no: algunos productos estadounidenses requieren avisar entre 48 y 72 horas antes de salir. Comprueba el preaviso contractual."
   - q: "¿Es lo mismo que «cualquier causa justificada»?"
     a: "No. La causa justificada sigue exigiendo un hecho imprevisible, ajeno a tu voluntad y demostrable. El CFAR no pide motivo, pero solo reembolsa una parte."
 ---
@@ -50,7 +50,7 @@ Para entender las diferencias entre las dos primeras opciones, consulta nuestra 
 
 ## Reglas operativas y plazos
 
-Esta cobertura es generosa en cuanto a la libertad que ofrece, pero extremadamente estricta en sus plazos y requisitos:
+Estos son ejemplos de requisitos de productos estadounidenses; no son condiciones universales ni implican que estén disponibles en España:
 
 1. **Contratación inmediata:** Debes adquirir esta cobertura poco después de realizar el primer pago de tu viaje. Generalmente, el plazo se sitúa entre los 10 y 21 días posteriores a esa primera transacción.
 2. **Aseguramiento total:** La mayoría de las aseguradoras exigen que asegures el 100 % de los gastos prepagados que no sean reembolsables por el proveedor.
@@ -62,11 +62,11 @@ Esta cobertura es generosa en cuanto a la libertad que ofrece, pero extremadamen
 El coste de esta ampliación incrementa la prima total de tu seguro. Su utilidad depende de tu perfil de riesgo y del tipo de viaje:
 
 * **Es recomendable para:** Viajes de alto coste y sin posibilidad de reembolso, como cruceros, safaris, lunas de miel o circuitos organizados reservados con mucha antelación.
-* **No es necesaria si:** Tu viaje es económico, las reservas son flexibles o tu principal preocupación es una enfermedad o accidente, ya que la cobertura clásica suele reembolsar hasta el 100 % en esos casos.
+* **Puede ser menos interesante si:** Tu viaje es económico, las reservas son flexibles o tu principal preocupación es una enfermedad o accidente, ya que la cobertura clásica suele reembolsar hasta el 100 % en esos casos.
 * **Reservas de última hora:** Si ha pasado el plazo de contratación del producto (por ejemplo, 10 a 21 días), puede que esta opción ya no esté disponible.
 
 ## Disponibilidad en el mercado
 
 El CFAR es un producto muy común en el mercado norteamericano y menos frecuente en Europa, donde predomina la cancelación por «causa justificada». Algunas aseguradoras europeas están empezando a ofrecer modalidades sin justificante, pero suelen aplicar franquicias elevadas. Es fundamental consultar el IPID (documento de información normalizado, conforme al [Reglamento (UE) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj)) y las condiciones generales de cada póliza para verificar el porcentaje exacto de reembolso y las exclusiones aplicables.
 
-En Voyelis, puedes [comparar pólizas con cobertura de cancelación](/es/comparar?purpose=cancellation) para identificar qué opciones se ajustan a tus necesidades. Si tu preocupación es un evento específico, te recomendamos revisar nuestra información sobre [cancelar un viaje por miedo](key:fear-of-travelling) y las diferencias con los [motivos tasados](key:cancellation-reasons). Recuerda que estas condiciones son orientativas y varían según la aseguradora y tu residencia.
+En Voyelis, puedes [comparar pólizas con cobertura de cancelación](/es/comparar?purpose=cancellation) para revisar las opciones de cancelación disponibles; no implica que exista una oferta CFAR para tu perfil. Si tu preocupación es un evento específico, te recomendamos revisar nuestra información sobre [cancelar un viaje por miedo](key:fear-of-travelling) y las diferencias con los [motivos tasados](key:cancellation-reasons). Recuerda que estas condiciones son orientativas y varían según la aseguradora y tu residencia.

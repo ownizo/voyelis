@@ -26,7 +26,7 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-El calendario laboral 2027 incluye fiestas nacionales, autonómicas y locales. Antes de solicitar días libres o realizar reservas, es fundamental consultar el BOE y el calendario oficial de tu municipio para asegurar la viabilidad de tus fechas.
+El calendario laboral 2027 incluye fiestas nacionales, autonómicas y locales. Antes de solicitar días libres o realizar reservas, es fundamental consultar las [fiestas laborales publicadas en el BOE](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21254) y el calendario oficial de tu municipio para asegurar la viabilidad de tus fechas.
 
 ## Optimiza tu protección en escapadas cortas
 

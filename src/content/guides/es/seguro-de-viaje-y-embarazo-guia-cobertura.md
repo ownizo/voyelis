@@ -15,19 +15,19 @@ sources:
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Cubre el seguro de viaje el embarazo?
-    a: "El embarazo no es una enfermedad: las revisiones y un parto normal no se cubren. Muchas pólizas cubren, en cambio, las complicaciones imprevistas hasta una semana de gestación concreta, que varía según la aseguradora."
+    a: "Los controles rutinarios y el parto pueden estar excluidos; algunas pólizas cubren complicaciones imprevistas hasta una semana concreta. Confirma la cobertura en el contrato."
   - q: ¿Puedo cancelar si me quedo embarazada?
     a: El embarazo en sí no suele ser causa cubierta. Una complicación certificada por un médico, o la contraindicación de una vacuna obligatoria, puede estarlo según la póliza.
   - q: ¿Está cubierto el recién nacido si doy a luz fuera?
-    a: Normalmente no. Un bebé nacido durante el viaje no es asegurado de la póliza de los padres, por eso conviene no viajar al final del embarazo.
+    a: "No asumas que el recién nacido esté cubierto. Comprueba expresamente la atención neonatal, parto prematuro y posibles gastos de regreso, y consulta al profesional sanitario antes de viajar."
 updatedDate: 2026-12-20
 ---
 
-Viajar durante el embarazo requiere una planificación cuidadosa, especialmente en lo que respecta a la protección médica. Es fundamental entender que, para las aseguradoras, el embarazo no se considera una enfermedad. Por ello, la cobertura de un seguro de viaje estándar se limita exclusivamente a complicaciones imprevistas y urgentes, siempre que ocurran antes de una semana de gestación específica definida en cada póliza.
+Viajar durante el embarazo requiere una planificación cuidadosa, especialmente en lo que respecta a la protección médica. El alcance de la protección depende de la póliza. Algunos contratos contemplan complicaciones imprevistas durante el embarazo, con límites de semanas de gestación, condiciones y exclusiones; no deben confundirse con un seguro de maternidad.
 
 ## Cobertura médica y complicaciones
 
-La mayoría de las pólizas de asistencia en viaje ofrecen cobertura para situaciones de emergencia, tales como:
+Revisa si la póliza contempla estas situaciones, en qué condiciones y con qué límites:
 
 - Complicaciones agudas: episodios como sangrados, preeclampsia o riesgo inminente de parto prematuro.
 - Repatriación sanitaria: si el equipo médico de la aseguradora determina que es necesario el traslado de regreso a tu país de residencia por motivos de salud.
@@ -41,7 +41,7 @@ Es un error común pensar que el seguro cubre cualquier necesidad médica durant
 
 - Seguimiento rutinario: ecografías, revisiones y controles prenatales.
 - Parto normal: el alumbramiento programado o natural no es una urgencia imprevista.
-- Atención al recién nacido: el bebé no está cubierto por la póliza de la madre. Los gastos de una unidad de cuidados intensivos neonatales en el extranjero pueden ser extremadamente elevados.
+- Atención al recién nacido: un recién nacido no queda asegurado automáticamente por la póliza de la madre; confirma si existe cobertura específica para el parto prematuro y la atención neonatal. Los gastos de una unidad de cuidados intensivos neonatales en el extranjero pueden ser extremadamente elevados.
 - Embarazos de riesgo o por reproducción asistida: a menudo requieren una evaluación especial o pueden tener exclusiones específicas.
 
 ## Factores críticos para tu decisión
@@ -53,10 +53,10 @@ Antes de contratar, revisa detenidamente los siguientes puntos en el condicionad
 | Límite de semanas | Define hasta qué momento exacto tienes cobertura médica. |
 | Gastos médicos | Asegúrate de que el límite sea suficiente para cubrir una hospitalización prolongada. |
 | Causas de cancelación | Verifica si las complicaciones del embarazo son una causa justificada. |
-| Antecedentes | Si tienes diabetes gestacional o complicaciones previas, debes declararlas como [enfermedades preexistentes](key:pre-existing). |
+| Antecedentes | Si el asegurador pregunta por diabetes gestacional o complicaciones previas, responde con precisión y revisa cómo se tratan como [enfermedades preexistentes](key:pre-existing). |
 
 ## Recomendaciones prácticas
 
-El segundo trimestre suele considerarse el periodo más estable para viajar. No obstante, antes de reservar, ten en cuenta que las aerolíneas imponen sus propias restricciones, exigiendo certificados médicos a partir de ciertas semanas, especialmente en embarazos múltiples. Asimismo, evita destinos con riesgos sanitarios, como zonas con alta incidencia de enfermedades transmitidas por mosquitos, que pueden ser peligrosas durante la gestación.
+La conveniencia de viajar depende de tu situación y del criterio de tu profesional sanitario. Antes de reservar, comprueba los requisitos de la aerolínea sobre semanas de gestación, certificados y embarazos múltiples. Asimismo, evita destinos con riesgos sanitarios, como zonas con alta incidencia de enfermedades transmitidas por mosquitos, que pueden ser peligrosas durante la gestación.
 
-Recuerda que HelloSafe facilita la comparación de opciones, pero la cobertura final depende exclusivamente de la aseguradora elegida. Consulta siempre con tu matrona o médico de cabecera antes de confirmar cualquier itinerario.
+Voyelis facilita la comparación, HelloSafe intermedia y la aseguradora determina las coberturas y condiciones aplicables. Consulta siempre con tu matrona o médico de cabecera antes de confirmar cualquier itinerario.

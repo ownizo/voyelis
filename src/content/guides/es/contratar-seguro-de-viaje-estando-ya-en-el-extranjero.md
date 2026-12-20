@@ -16,14 +16,14 @@ sources:
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Puedo contratar si ya he salido?
-    a: Sí, con algunas aseguradoras. La mayoría aplica un periodo de carencia (a menudo de pocos días) antes de cubrir, y nunca cubren enfermedades, lesiones o sucesos iniciados antes de contratar.
+    a: "Algunas aseguradoras lo permiten. Pueden aplicar carencias y excluir sucesos anteriores o conocidos; verifica los requisitos y el momento de efecto."
   - q: ¿Por qué hay carencia?
     a: Para evitar que alguien contrate solo cuando ya sabe que lo necesita. Según la póliza, los accidentes pueden cubrirse antes que las enfermedades.
   - q: ¿Muestra Voyelis ofertas para quien ya está de viaje?
-    a: Indica tus fechas reales. Si la salida es hoy o ya pasó, solo pueden aparecer ofertas que acepten a viajeros en el extranjero, si existen para tu residencia y destino.
+    a: "Indica tus fechas reales y comprueba si existen ofertas para tu perfil. Antes de pagar, confirma expresamente que el producto acepta viajes ya iniciados."
 compare:
   purpose: leisure
-answer: "sí, a veces. Algunas aseguradoras aceptan a viajeros que ya están fuera, con un **periodo de carencia** antes de empezar la cobertura y **sin cubrir** lo que ya había ocurrido o empezado. La cancelación del viaje en curso no es posible."
+answer: "Algunas pólizas aceptan viajes ya iniciados, según residencia, destino y fechas. Puede haber carencia y exclusión de hechos previos; no presupongas cobertura retroactiva ni cancelación del viaje en curso. Confirma por escrito la elegibilidad y el momento de efecto antes de pagar."
 quoteWidget: true
 priceTable: true
 ---

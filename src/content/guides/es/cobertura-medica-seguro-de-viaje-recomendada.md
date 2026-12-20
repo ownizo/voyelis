@@ -16,29 +16,29 @@ sources:
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
 faqs:
   - q: ¿Bastan 100.000 € de cobertura médica?
-    a: Para viajes cortos por Europa suele bastar, sobre todo con la Tarjeta Sanitaria Europea. Para Estados Unidos, Canadá o destinos remotos con posible evacuación se agota rápido; conviene un límite alto o el gasto real.
+    a: "No existe una cifra que garantice suficiencia. Considera los costes en destino, duración, exclusiones y la posible evacuación. La TSE, si tienes derecho, solo facilita asistencia pública médicamente necesaria en estancias temporales según las condiciones locales."
   - q: ¿Qué significa «ilimitado» o «gasto real»?
     a: Que la aseguradora paga los costes razonables y habituales del tratamiento necesario sin un tope fijo, dentro de las condiciones y exclusiones. No es una promesa de pagarlo todo.
   - q: ¿Cuesta mucho más un límite alto?
-    a: Normalmente menos de lo que se cree, porque los siniestros muy grandes son poco frecuentes. La diferencia es pequeña frente a una noche en la UCI.
+    a: "Depende del perfil, destino y póliza. Compara cotizaciones reales para revisar la diferencia de prima, las franquicias y las exclusiones."
 updatedDate: 2026-12-20
 ---
 
-La cifra de 30.000 € que suele aparecer como requisito para el visado Schengen es un mínimo legal estricto, no una recomendación de cobertura para tu salud. En la práctica, un incidente médico grave puede superar fácilmente esta cantidad. Para orientarte, considera al menos 100.000 € para viajes dentro de Europa, mientras que para destinos de largo radio se recomiendan varios cientos de miles de euros. Si viajas a países como Estados Unidos o Canadá, donde los costes sanitarios son extremadamente elevados, lo ideal es optar por límites millonarios o pólizas de gasto real. Puedes usar nuestro [simulador de cobertura médica](page:simulator) para obtener una orientación personalizada.
+La cifra de 30.000 € que suele aparecer como requisito para el visado Schengen es el mínimo exigido por el Código de visados para las solicitudes sujetas a este requisito, no una recomendación médica universal. En la práctica, un incidente médico grave puede superar fácilmente esta cantidad. Para orientarte, considera al menos 100.000 € para viajes dentro de Europa, mientras que para destinos de largo radio se recomiendan varios cientos de miles de euros. Si viajas a países como Estados Unidos o Canadá, donde los costes sanitarios son extremadamente elevados, lo ideal es optar por límites millonarios o pólizas de gasto real. Puedes usar nuestro [simulador de cobertura médica](page:simulator) para obtener una orientación personalizada.
 
 ## Por qué el límite médico es vital
 
-El límite de cobertura es la cantidad máxima que la aseguradora abonará por gastos de hospitalización, tratamiento médico y, frecuentemente, traslados sanitarios. Si los gastos superan este tope, la diferencia corre por tu cuenta. Factores como una estancia en la UCI, una intervención quirúrgica o la necesidad de un avión medicalizado pueden elevar la factura de forma drástica. Ten en cuenta que los costes hospitalarios varían según el país y el centro médico, por lo que un límite bajo puede resultar insuficiente ante un imprevisto serio.
+El límite de cobertura es la cantidad máxima que la aseguradora abonará por gastos de hospitalización, tratamiento médico y, frecuentemente, traslados sanitarios. Si los gastos cubiertos superan ese límite, tendrás que considerar cómo afrontar la diferencia; también pueden existir franquicias, exclusiones o coberturas complementarias. Factores como una estancia en la UCI, una intervención quirúrgica o la necesidad de un avión medicalizado pueden elevar la factura de forma drástica. Ten en cuenta que los costes hospitalarios varían según el país y el centro médico, por lo que un límite bajo puede resultar insuficiente ante un imprevisto serio.
 
-## Escala de coberturas recomendadas
+## Ejemplos orientativos de límites a comparar
 
-| Límite | Perfil de viaje recomendado |
+| Límite | Perfil de viaje orientativo |
 | --- | --- |
 | 30.000 € | Mínimo legal para visado Schengen — consulta [30.000 € o 50.000 €](key:schengen-30k-50k) |
 | 100.000 € | Viajes cortos por Europa, complementando la Tarjeta Sanitaria Europea |
 | 300.000–500.000 € | Viajes largos fuera de Norteamérica |
 | 1.000.000 € o más | EE. UU., Canadá, viajes de larga duración o viajeros mayores |
-| Ilimitado / gasto real | Máxima protección, especialmente en [EE. UU.](key:usa) |
+| Ilimitado / gasto real | Sin un límite fijo para determinados gastos cubiertos; comprobar condiciones, especialmente en [EE. UU.](key:usa) |
 
 ## Factores que determinan tu elección
 
@@ -54,7 +54,7 @@ Tu necesidad de cobertura no es fija y depende de varios elementos clave:
 Un límite elevado solo es efectivo si la póliza incluye condiciones clave. Asegúrate de verificar:
 
 - La cobertura de repatriación por su coste real (a veces sujeta a un límite específico).
-- La garantía de pago directo al hospital para evitar adelantar grandes sumas de dinero.
+- Si existe la posibilidad de pago directo al hospital y con qué autorización; en ocasiones deberás adelantar gastos.
 - La existencia de franquicias o exclusiones que puedan limitar la eficacia de la cobertura contratada.
 
-En Voyelis, las ofertas se ordenan por defecto según el límite médico. Esto te permite evaluar rápidamente el equilibrio entre el nivel de protección y el precio. Recuerda que HelloSafe actúa como intermediario en la contratación de seguros y Viator ofrece servicios de experiencias; elige siempre pensando en tu peor escenario posible, no en el promedio de tu viaje. Nota: el contenido es informativo y no constituye una garantía de cobertura.
+En Voyelis puedes comparar precios y límites de las ofertas disponibles, prestando atención a las condiciones. Recuerda que HelloSafe actúa como intermediario en la contratación de seguros y Viator ofrece servicios de experiencias; elige siempre pensando en tu peor escenario posible, no en el promedio de tu viaje. Nota: el contenido es informativo y no constituye una garantía de cobertura.

@@ -24,7 +24,7 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-La cobertura de una enfermedad crónica en un seguro de viaje no es automática y depende estrictamente de las condiciones particulares de la póliza y de la naturaleza del episodio médico. Es fundamental distinguir entre una consulta médica rutinaria, que suele estar excluida, y una complicación urgente o descompensación imprevista, que es lo que realmente protege un seguro de viaje.
+La cobertura de una enfermedad crónica en un seguro de viaje no es automática y depende estrictamente de las condiciones particulares de la póliza y de la naturaleza del episodio médico. Es fundamental distinguir entre una consulta médica rutinaria, que suele estar excluida, y una complicación urgente o descompensación imprevista, que puede estar cubierta solo cuando cumple las condiciones y exclusiones de la póliza.
 
 ## Consideraciones previas a la reserva
 
@@ -32,7 +32,7 @@ Antes de contratar, es vital preguntar específicamente si la póliza cubre la d
 
 ## Análisis de coberturas y exclusiones
 
-No te dejes llevar únicamente por un límite de capital médico elevado. Una póliza puede ofrecer una cifra alta pero excluir específicamente tu diagnóstico concreto. Solicita siempre una confirmación por escrito de que tu condición está contemplada. No confíes exclusivamente en el resumen de coberturas; revisa las condiciones generales y particulares.
+No te dejes llevar únicamente por un límite de capital médico elevado. Una póliza puede ofrecer una cifra alta pero excluir específicamente tu diagnóstico concreto. Solicita confirmación escrita del alcance de la cobertura y de las exclusiones relacionadas con tu condición. No confíes exclusivamente en el resumen de coberturas; revisa las condiciones generales y particulares.
 
 ## Puntos clave para revisar en tu contrato
 
