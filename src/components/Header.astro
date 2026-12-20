@@ -14,7 +14,7 @@ interface Props {
 const { locale, alternates } = Astro.props;
 const ui = t(locale);
 const path = Astro.url.pathname.replace(/\.html$/, '');
-const isHome = path.replace(/\/$/, '') === pagePath('home', locale).replace(/\/$/, '');
+const isHome = (alternates[locale] ?? path).replace(/\/$/, '') === pagePath('home', locale).replace(/\/$/, '');
 const quoteHref = isHome ? '#compare' : pagePath('compare', locale);
 const quoteLabel = isHome ? HOME_SALES[locale].button : ui.nav.cta;
 const nav = [
