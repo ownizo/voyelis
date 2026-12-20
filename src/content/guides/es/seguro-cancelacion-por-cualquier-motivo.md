@@ -44,7 +44,7 @@ Existen tres tipos de cobertura de cancelación:
 | **Cualquier causa justificada** | Cualquier hecho imprevisible, ajeno a tu voluntad y demostrable | Hasta el 100 %, a menudo con franquicia más alta |
 | **Cualquier motivo (CFAR)** | No hace falta motivo | Normalmente **del 50 % al 75 %** del importe asegurado |
 
-Las dos primeras se explican en nuestra guía [motivos tasados o causa justificada](/es/guias/seguro-cancelacion-motivos-tasados-o-justificados).
+Las dos primeras se explican en nuestra guía [motivos tasados o causa justificada](/es/guias/guia-tipos-seguro-cancelacion-viaje).
 
 ## Las reglas casi universales
 
