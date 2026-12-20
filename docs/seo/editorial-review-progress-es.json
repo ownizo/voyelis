@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "31_individually_reviewed_remaining_guides_pending",
+  "status": "38_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -149,11 +149,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-viaje-personas-mayores.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-cancelacion-viaje-mayores-guia",
+      "notes": "Reviewed cancellation terms, age, prior conditions, insurer vs intermediary and FAQ; official TSE scope."
     },
     {
       "path": "src/content/guides/es/seguro-crucero-mayores-de-75.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-crucero-mayores-75",
+      "notes": "Reviewed cruise evacuation, provider cancellation, age and TSE exclusions; no availability guarantee."
     },
     {
       "path": "src/content/guides/es/seguro-de-cancelacion-de-viaje.md",
@@ -173,7 +177,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-anual-mayores-65.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-anual-mayores-65-limites",
+      "notes": "Reviewed annual senior catalogue examples against prior EN/FR evidence; medical, duration, cancellation scope, FAQ and historical, non-guaranteed age limits."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-anual.md",
@@ -323,7 +329,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-jubilados.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-jubilados-guia-cobertura",
+      "notes": "Reviewed residence vs nationality, short and long stays, TSE applicability in Europe and Latin America; official EU TSE."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-laponia.md",
@@ -343,7 +351,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-de-80.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-mayores-de-80-anos",
+      "notes": "Reviewed 80+ age eligibility and product picks against previous verified EN/FR catalogue and exclusion evidence; qualified FAQ, claims and historical age limits."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-diabetes.md",
@@ -359,7 +369,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-estados-unidos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-mayores-estados-unidos-guia",
+      "notes": "Reviewed US healthcare access, CMS EMTALA and Spanish consular guidance, TSE nonapplicability, direct payment and medical exclusions."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-mayores-problemas-cardiacos.md",
@@ -425,7 +437,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-sin-limite-de-edad.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-sin-limite-de-edad-guia-practica",
+      "notes": "Reviewed no-age-limit advertising, eligibility, residence, policy and FAQ; no blanket coverage."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-singapur.md",
@@ -606,5 +620,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 102
+  "remaining": 95
 }
