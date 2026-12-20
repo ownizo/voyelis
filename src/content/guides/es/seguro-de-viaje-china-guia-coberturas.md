@@ -37,7 +37,7 @@ Es importante recordar que la Tarjeta Sanitaria Europea (TSE) no tiene validez e
 Al organizar tu viaje, ten en cuenta estos tres factores críticos:
 
 - Transporte interno: Los desplazamientos en trenes y vuelos internos son comunes. Asegúrate de que tu póliza cubra la pérdida de conexiones y la documentación necesaria.
-- Asistencia lingüística: Confirma que la compañía ofrezca atención en español y, sobre todo, que garantice el pago directo a los centros hospitalarios para evitar desembolsos elevados.
+- Asistencia lingüística: Confirma que la compañía ofrezca atención en español y, sobre todo, cómo coordina la garantía de pago con los centros hospitalarios y cuándo debes adelantar gastos.
 - Zonas remotas: Si tu ruta incluye áreas menos transitadas, declara todos tus destinos. Consulta los límites de cobertura para zonas geográficas específicas y actividades de riesgo.
 
 Aunque no hayas adquirido todos los servicios con el mismo proveedor, incluye cada traslado y conexión en tu calendario de viaje. Si tu ruta combina China con otros países, verifica que el ámbito territorial de la póliza incluya todos los destinos.
@@ -46,7 +46,7 @@ Aunque no hayas adquirido todos los servicios con el mismo proveedor, incluye ca
 
 Al contrastar opciones, presta especial atención a los gastos médicos, la existencia de franquicias, la garantía de pago a hospitales y la [repatriación](key:evacuation-repatriation). Guarda siempre los números de asistencia y consulta el procedimiento de autorización antes de acudir a un centro médico si la situación no es una urgencia vital. Si decides contratar un [seguro de cancelación](key:cancellation), evalúa cuidadosamente los importes que podrías perder y revisa los motivos cubiertos, los plazos de contratación y las exclusiones. Ten presente que los servicios cancelados por el propio organizador suelen regirse por sus propias políticas de reembolso.
 
-Para enriquecer tu viaje, puedes explorar [visitas y traslados](page:experiences?q=China) a través de Viator, quienes gestionan las reservas de forma independiente. Si viajas con personas mayores, te recomendamos consultar las opciones de [seguros por edad](product:senior) para garantizar una protección adecuada.
+Para enriquecer tu viaje, puedes explorar [visitas y traslados](page:experiences?q=China) a través de Viator, que gestiona las reservas y el pago de forma independiente; Voyelis puede recibir una comisión. Si viajas con personas mayores, te recomendamos consultar las opciones de [seguros por edad](product:senior) para garantizar una protección adecuada.
 
 ## Obtén ofertas para tu viaje
 

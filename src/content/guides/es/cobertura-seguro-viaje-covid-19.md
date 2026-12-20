@@ -22,7 +22,7 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-La situación actual respecto a la COVID-19 en los seguros de viaje ha evolucionado significativamente. En la actualidad, la mayoría de las pólizas tratan la COVID-19 como cualquier otra enfermedad. Esto significa que, siempre que la póliza incluya asistencia médica, los gastos derivados de un contagio durante tu estancia en el extranjero suelen estar cubiertos dentro de los límites económicos establecidos en el contrato.
+La situación actual respecto a la COVID-19 en los seguros de viaje ha evolucionado significativamente. En la actualidad, algunas pólizas tratan la COVID-19 como otras enfermedades, mientras que otras prevén condiciones o exclusiones específicas. Esto significa que, siempre que la póliza incluya asistencia médica, los gastos derivados de un contagio durante tu estancia en el extranjero suelen estar cubiertos dentro de los límites económicos establecidos en el contrato.
 
 Sin embargo, es fundamental distinguir entre la atención médica y las decisiones gubernamentales. Como norma general, los seguros no cubren las restricciones impuestas por las autoridades, tales como cierres de fronteras, cuarentenas obligatorias para toda la población o cambios repentinos en las normas de entrada al país de destino.
 
@@ -30,9 +30,9 @@ Sin embargo, es fundamental distinguir entre la atención médica y las decision
 
 | Situación | Cobertura habitual |
 | --- | --- |
-| Tratamiento médico en el extranjero | Cubierto como enfermedad |
-| Repatriación médica | Cubierta |
-| Cancelación por enfermedad propia | Cubierta si hay certificado médico |
+| Tratamiento médico en el extranjero | Puede cubrirse como enfermedad, dentro del contrato |
+| Repatriación médica | Si está contratada, indicada y autorizada |
+| Cancelación por enfermedad propia | Si el motivo está cubierto y se cumplen los requisitos documentales |
 | Gastos por prolongación de estancia | A veces, por interrupción de viaje |
 
 ## Lo que generalmente queda excluido
@@ -49,4 +49,4 @@ Al comparar opciones, no te centres únicamente en la COVID-19. Trata esta enfer
 
 Recuerda que, para solicitar la cancelación por positivo, es imprescindible contar con un certificado médico que acredite la imposibilidad de viajar. Un simple test positivo sin validación profesional puede no ser suficiente para activar la cobertura.
 
-Para más información sobre cómo funcionan las asistencias, puedes consultar los consejos de la [OCU — Seguros de asistencia en viaje](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes). Recuerda que Voyelis es un comparador y que la contratación final se realiza a través de la entidad intermediaria. Asegúrate de leer siempre el condicionado particular de tu póliza antes de la compra, prestando especial atención a los 19 puntos clave de exclusión que suelen aparecer en la letra pequeña de los contratos.
+Para más información sobre cómo funcionan las asistencias, puedes consultar los consejos de la [OCU — Seguros de asistencia en viaje](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes). Recuerda que Voyelis es un comparador y que la contratación final se realiza a través de la entidad intermediaria. Asegúrate de leer siempre el condicionado particular de tu póliza antes de la compra, prestando especial atención a las exclusiones y condiciones de cada garantía.

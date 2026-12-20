@@ -21,12 +21,12 @@ sources:
     url: https://esta.cbp.dhs.gov/
 faqs:
   - q: ¿Es obligatorio el seguro de viaje para Estados Unidos?
-    a: No. Ni la ESTA ni el visado de turista lo exigen. Pero los hospitales estadounidenses cobran el coste completo a los no residentes, así que viajar sin un límite médico alto es un gran riesgo económico.
+    a: "No se exige generalmente para ESTA ni el visado turístico. La asistencia médica puede generar facturas elevadas; el derecho a asistencia de urgencia no significa gratuidad."
   - q: ¿Cuánta cobertura médica necesito para Estados Unidos?
     a: Límites muy altos — de millones — o cobertura a coste real. Un límite bajo puede agotarse en pocos días de cuidados intensivos.
   - q: ¿Me sirve la Tarjeta Sanitaria Europea en Estados Unidos?
-    a: No. La TSE solo cubre la sanidad pública en Europa. Fuera de Europa, solo un seguro de viaje te protege.
-answer: "Para Estados Unidos elige un límite de gastos médicos alto, pago directo al hospital y repatriación a coste real: la Tarjeta Sanitaria Europea no sirve allí. En nuestro comparador, el 10 de diciembre de 2026, las pólizas con al menos 300.000 € de gastos médicos costaban **desde 44,30 € para dos semanas** (viajero de 35 años residente en España)."
+    a: "No. La TSE no se aplica en Estados Unidos; comprueba otras coberturas médicas y repatriación válidas para tu viaje."
+answer: "En EE. UU. compara un límite médico adecuado, el procedimiento de pago y repatriación; la TSE no se aplica. El 10 de diciembre de 2026, una consulta para un residente en España de 35 años, del 1 al 14 de marzo de 2027 sin cancelación, mostraba ofertas con al menos 300.000 € de gastos médicos desde **44,30 €**."
 quoteWidget: true
 priceTable: true
 ---
@@ -36,7 +36,7 @@ Estados Unidos es uno de los destinos más visitados del mundo, pero también un
 ## Por qué el sistema sanitario estadounidense es diferente
 
 - **Precios variables:** Cada hospital establece sus tarifas. Sin un seguro estadounidense, los costes para los no residentes son extremadamente elevados.
-- **Garantía de pago:** Los centros médicos pueden exigir una garantía de pago o depósito antes de iniciar cualquier tratamiento que no sea una emergencia vital.
+- **Garantía de pago:** Los centros médicos pueden solicitar pago o garantía. En urgencias, EMTALA exige a los hospitales sujetos a la ley evaluación y estabilización, o traslado apropiado, independientemente de la capacidad de pago; esto no implica gratuidad.
 - **Costes de repatriación:** El traslado en avión medicalizado desde Norteamérica es uno de los servicios más caros del sector asegurador.
 
 Por estas razones, la mayoría de las pólizas aplican una tarifa específica cuando Estados Unidos o Canadá están incluidos en el itinerario. Asegúrate siempre de seleccionar el ámbito geográfico correcto al contratar, ya que las pólizas «mundo» a menudo excluyen estos países si no se marcan explícitamente.
@@ -44,11 +44,11 @@ Por estas razones, la mayoría de las pólizas aplican una tarifa específica cu
 ## Criterios para elegir tu póliza
 
 - **Gastos médicos:** Busca límites muy altos, preferiblemente de millones de euros, o coberturas a coste real.
-- **Repatriación:** Debe cubrir el traslado sanitario a coste real.
+- **Repatriación:** Compara los límites y la autorización del traslado sanitario.
 - **Pago directo:** Prioriza aseguradoras que gestionen el pago directo al hospital para evitar adelantar grandes sumas de dinero.
-- **Responsabilidad civil:** Es fundamental en un país con altas indemnizaciones, especialmente si planeas conducir o realizar actividades deportivas.
+- **Responsabilidad civil:** Es fundamental en un país con altas indemnizaciones, especialmente para actividades cubiertas; la responsabilidad civil del automóvil es independiente.
 
-En nuestro comparador, puedes añadir **Estados Unidos** como destino para filtrar las ofertas según su límite médico. A fecha de 10 de diciembre de 2026, las pólizas con al menos 300.000 € de gastos médicos estaban disponibles desde 44,30 € para un viaje de dos semanas (para un viajero de 35 años residente en España).
+En nuestro comparador, puedes añadir **Estados Unidos** como destino para filtrar las ofertas según su límite médico. A fecha de 10 de diciembre de 2026, las pólizas con al menos 300.000 € de gastos médicos estaban disponibles desde 44,30 € para un viajero de 35 años residente en España, del 1 al 14 de marzo de 2027, sin cobertura de cancelación.
 
 ## Aspectos clave en las condiciones de tu póliza
 

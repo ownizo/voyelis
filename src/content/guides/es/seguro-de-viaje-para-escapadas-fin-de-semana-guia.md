@@ -28,7 +28,7 @@ No todas las escapadas de dos o tres días requieren la misma protección. La pl
 
 ## Cómo preparar la protección según el destino
 
-Si viajas a ciudades como París o Roma, es fundamental revisar la validez de tu Tarjeta Sanitaria Europea (TSE) a través de la web oficial de [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm). Sin embargo, recuerda que la TSE no cubre gastos de repatriación ni rescate. Si tu destino es Londres, debes consultar las condiciones actuales de acceso y el sistema ETA. Antes de salir, suma el coste total de tus reservas no reembolsables —entradas, noches de hotel y transporte— para evaluar si necesitas una cobertura de cancelación que proteja tu inversión ante una enfermedad imprevista.
+Si viajas a ciudades como París o Roma, es fundamental revisar la validez de tu Tarjeta Sanitaria Europea (TSE) a través de la web oficial de [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm). Sin embargo, recuerda que la TSE no cubre gastos de repatriación ni rescate. Si tu destino es Londres, consulta los requisitos ETA según nacionalidad; la TSE también puede dar acceso a asistencia necesaria del NHS si tienes derecho a ella, con las reglas locales. Antes de salir, suma el coste total de tus reservas no reembolsables —entradas, noches de hotel y transporte— para evaluar si necesitas una cobertura de cancelación que proteja tu inversión ante una enfermedad imprevista.
 
 ## ¿Seguro puntual o anual?
 

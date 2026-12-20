@@ -19,17 +19,17 @@ faqs:
   - q: ¿Es obligatorio el seguro de viaje para Brasil?
     a: No para la entrada turística. Los españoles suelen entrar sin visado para estancias cortas; aun así, el seguro es muy recomendable.
   - q: ¿Puede un turista usar la sanidad pública?
-    a: Sí, el SUS atiende urgencias gratis a cualquier persona, también extranjeros. Pero las esperas y los medios varían mucho, por eso la mayoría de viajeros asegurados va a la privada, que cobra íntegro.
+    a: "El SUS presta atención pública de salud, incluida urgencia, a extranjeros. La disponibilidad varía según el centro; la atención privada puede generar facturas."
   - q: ¿Hace falta la vacuna de la fiebre amarilla?
     a: Se recomienda para muchas zonas de Brasil y otros países pueden exigirla si continúas viaje desde allí. Consulta un centro de vacunación internacional; el seguro no sustituye a la vacuna.
 updatedDate: 2026-12-20
 ---
 
-Aunque el sistema público de salud de Brasil (SUS) ofrece atención de urgencia gratuita a cualquier persona, la realidad para el viajero es distinta. Los hospitales públicos suelen presentar saturación y barreras idiomáticas, lo que hace que la mayoría de los turistas opten por la sanidad privada, la cual es de alta calidad pero requiere un pago íntegro por adelantado o una garantía de pago de tu aseguradora. El seguro de viaje no es un requisito obligatorio para entrar al país como turista, pero es una herramienta esencial para evitar costes elevados y gestionar emergencias.
+Aunque el sistema público de salud de Brasil (SUS) ofrece atención de urgencia gratuita a cualquier persona, la realidad para el viajero es distinta. Los hospitales públicos suelen presentar saturación y barreras idiomáticas, por lo que conviene comprobar las opciones de atención. Los centros privados pueden solicitar pago o garantía de pago. El seguro de viaje no es un requisito obligatorio para entrar al país como turista, pero es una herramienta esencial para evitar costes elevados y gestionar emergencias.
 
 ## Sanidad pública frente a privada
 
-El SUS garantiza cobertura en urgencias, pero los centros privados en ciudades como São Paulo, Río de Janeiro o Salvador son la opción preferente para los viajeros. Estos centros exigen el pago de los servicios médicos de forma inmediata. Contar con un seguro de viaje permite que la aseguradora gestione la garantía de pago directamente con el hospital, evitando que debas desembolsar grandes sumas de dinero durante tu estancia.
+El SUS garantiza cobertura en urgencias, pero los centros privados en ciudades como São Paulo, Río de Janeiro o Salvador son la opción preferente para los viajeros. Estos centros pueden solicitar un pago anticipado. La asistencia puede intentar coordinar una garantía de pago si el contrato y el centro lo permiten; consulta también el procedimiento de reembolso.
 
 ## Requisitos de entrada y visados
 

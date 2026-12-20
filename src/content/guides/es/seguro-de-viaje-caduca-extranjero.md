@@ -17,7 +17,7 @@ faqs:
   - q: ¿Puedo ampliar el seguro desde el extranjero?
     a: Algunas aseguradoras lo permiten antes del vencimiento, a veces con declaración de salud. Otras exigen una póliza nueva, a menudo con carencia.
   - q: ¿Y si estoy hospitalizado cuando termina la póliza?
-    a: Muchas pólizas siguen pagando el tratamiento en curso hasta que puedas volver, incluso después del vencimiento, si la enfermedad o el accidente empezaron durante la cobertura. Revisa la redacción.
+    a: "Puede existir una extensión por un siniestro cubierto anterior al vencimiento, según el contrato. Solicita confirmación de duración, límites y autorización."
   - q: Me cancelan el vuelo de vuelta y la póliza acaba mañana, ¿estoy cubierto?
     a: Algunas pólizas amplían automáticamente la cobertura unos días si el regreso se retrasa por una causa cubierta. Si no, contacta con la aseguradora antes del vencimiento.
 updatedDate: 2026-12-20
@@ -32,11 +32,11 @@ Cuando la fecha de finalización de tu póliza de seguro de viaje llega a su té
 | Decides prolongar tu estancia | Solicita una ampliación a tu aseguradora antes del vencimiento |
 | La ampliación no es posible | Contrata una póliza específica para quienes ya están fuera: [contratar ya de viaje](key:buy-abroad) |
 | Retraso en el regreso por causa cubierta | Verifica si tu póliza incluye extensión automática y contacta con la aseguradora |
-| Hospitalización al vencer la póliza | El tratamiento en curso suele estar cubierto hasta que sea posible el traslado |
+| Hospitalización al vencer la póliza | Solicita confirmación escrita de la continuidad y sus límites |
 
 ## Tratamientos médicos en curso
 
-Si te encuentras hospitalizado o recibiendo tratamiento médico por un suceso que comenzó durante el periodo de vigencia de tu póliza, la mayoría de los contratos mantienen la cobertura para ese tratamiento específico hasta que tu estado permita el regreso a tu lugar de residencia. Es vital revisar las condiciones particulares de tu póliza para confirmar este punto, ya que la redacción exacta puede variar entre compañías.
+Si te encuentras hospitalizado o recibiendo tratamiento médico por un suceso que comenzó durante el periodo de vigencia de tu póliza, algunos contratos prevén la continuidad de determinados gastos o una extensión por causa cubierta, con límites y condiciones particulares. Es vital revisar las condiciones particulares de tu póliza para confirmar este punto, ya que la redacción exacta puede variar entre compañías.
 
 ## Consideraciones sobre tarjetas de crédito y viajes largos
 

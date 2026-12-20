@@ -1,7 +1,7 @@
 ---
 lang: es
 translationKey: plan-cheap-retired-travel
-title: "Estrategias para viajar barato siendo jubilado con total seguridad"
+title: "Cómo viajar barato siendo jubilado sin renunciar a una buena planificación"
 description: "Aprende a planificar viajes económicos siendo jubilado sin sacrificar tu protección. Consejos prácticos sobre presupuestos, accesibilidad y seguros de viaje."
 category: trip-types
 pubDate: 2026-12-17
@@ -38,7 +38,7 @@ Al organizar tu itinerario, pregunta explícitamente por gastos ocultos como sup
 
 ## Gestión del presupuesto integral
 
-Calcula el coste total incluyendo transporte, noches de hotel, comidas y visitas culturales. Nunca recortes el presupuesto destinado a la asistencia médica o la repatriación para intentar reducir la prima de tu seguro; estos servicios son esenciales para tu tranquilidad. 
+Calcula el coste total incluyendo transporte, noches de hotel, comidas y visitas culturales. Compara los límites y exclusiones de asistencia médica y repatriación antes de reducir la prima; el precio por sí solo no indica qué gastos quedarán cubiertos. 
 
 Lleva un registro detallado de las señales, saldos pendientes, gastos no recuperables y las condiciones de devolución de cada reserva. Al comparar opciones, analiza siempre el importe final total y no te dejes guiar únicamente por la oferta inicial.
 

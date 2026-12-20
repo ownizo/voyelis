@@ -23,11 +23,11 @@ faqs:
   - q: ¿Qué países tienen convenio con Australia?
     a: Entre otros, Reino Unido, Irlanda, Nueva Zelanda, Países Bajos, Bélgica, Suecia, Finlandia, Noruega, Italia, Malta y Eslovenia. Cubren la atención necesaria en hospitales públicos, no la ambulancia ni la repatriación.
   - q: ¿Basta un seguro normal para la Working Holiday?
-    a: Casi nunca. Los seguros de vacaciones limitan la duración a pocas semanas y excluyen el trabajo. Elige una póliza para Working Holiday o larga estancia.
+    a: "Depende del contrato: revisa la duración, actividad laboral, exclusiones y condiciones de entrada de tu visado Working Holiday."
 updatedDate: 2026-12-20
 ---
 
-Para los residentes en España, viajar a Australia implica una realidad financiera clara: no existe cobertura pública de salud. Todos los servicios, desde una consulta médica básica hasta una hospitalización o el uso de una ambulancia, deben ser abonados íntegramente por el paciente. Dada la inmensidad del territorio, los costes de traslado sanitario pueden ser extremadamente elevados, por lo que contar con una póliza robusta es la única forma de evitar gastos imprevistos que podrían arruinar tu presupuesto.
+Para los residentes en España, viajar a Australia implica una realidad financiera clara: no existe cobertura pública de salud. Los visitantes sin derecho a Medicare u otra cobertura pueden recibir facturas por consultas, hospitalización y ambulancia. Dada la inmensidad del territorio, los costes de traslado sanitario pueden ser extremadamente elevados, por lo que contar con una póliza robusta es la única forma de evitar gastos imprevistos que podrían arruinar tu presupuesto.
 
 ## La realidad de los convenios sanitarios
 
@@ -39,17 +39,17 @@ Es un error común pensar que existe una reciprocidad sanitaria universal. Austr
 
 ## El coste oculto de las distancias
 
-Australia es un continente de grandes distancias. Si te encuentras en regiones como el Kimberley, el Centro Rojo o realizando actividades de buceo en la Gran Barrera de Coral, un hospital de referencia puede estar a horas de distancia. Los traslados aéreos, gestionados frecuentemente por el Royal Flying Doctor Service, se facturan a los no residentes. Al comparar opciones, asegúrate de que tu póliza incluya la evacuación al hospital adecuado más cercano por el coste real, sin límites que te dejen desprotegido en caso de emergencia.
+Australia es un continente de grandes distancias. Si te encuentras en regiones como el Kimberley, el Centro Rojo o realizando actividades de buceo en la Gran Barrera de Coral, un hospital de referencia puede estar a horas de distancia. Confirma las condiciones y el coste de los servicios de traslado, que dependen del proveedor y del derecho a cobertura. Al comparar opciones, asegúrate de que tu póliza incluya la evacuación al hospital adecuado más cercano por el coste real, sin límites que te dejen desprotegido en caso de emergencia.
 
 ## Puntos clave para tu póliza
 
 | Punto | Por qué es vital |
 | --- | --- |
-| Gastos médicos | Todo se factura a precio privado, sin subsidios públicos |
+| Gastos médicos | Comprueba tu derecho a Medicare y las tarifas de los centros |
 | Ambulancia y evacuación | Servicios extremadamente costosos y sin cobertura estatal |
 | Buceo y snorkel | Verifica que la póliza cubra la profundidad y requiera la certificación necesaria en el arrecife |
 | Conducción | Muchos seguros excluyen autocaravanas y 4x4 por pistas; revisa las condiciones de [accidente con coche de alquiler](key:rental-car) |
-| Duración | Los viajes largos o el visado Working Holiday requieren una póliza específica de [seguro de larga estancia](product:long-stay) |
+| Duración | Comprueba si la póliza admite toda la estancia y la actividad laboral; consulta [seguro de larga estancia](product:long-stay) |
 
 ## Working Holiday y estancias prolongadas
 

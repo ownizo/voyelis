@@ -21,7 +21,7 @@ faqs:
   - q: ¿Es obligatorio el seguro de viaje para entrar en España?
     a: No para turistas de la UE, Suiza, Reino Unido, Estados Unidos, Canadá ni de los países latinoamericanos exentos de visado en estancias cortas. Quien necesita visado Schengen debe presentar un seguro médico de al menos 30.000 € válido en todo el espacio Schengen.
   - q: ¿Sirve la Tarjeta Sanitaria Europea en España?
-    a: Sí, para los europeos, en los centros de salud y hospitales públicos, en las mismas condiciones que los residentes. No la aceptan las clínicas privadas y no cubre repatriación ni cancelación.
+    a: "Sí, si tienes derecho a la TSE, para asistencia médicamente necesaria en el sistema público según las condiciones y copagos locales. No cubre asistencia privada ni repatriación."
   - q: ¿Cuál es el número de emergencias en España?
     a: El 112, gratuito desde cualquier teléfono.
 updatedDate: 2026-12-20
@@ -31,7 +31,7 @@ Viajar a España requiere una planificación adecuada, especialmente en lo que r
 
 ## Atención sanitaria y la realidad de las clínicas privadas
 
-El Sistema Nacional de Salud español ofrece asistencia a los titulares de la Tarjeta Sanitaria Europea (TSE) en centros de salud y hospitales públicos, bajo las mismas condiciones que los residentes. Sin embargo, en zonas de alta afluencia turística como la Costa del Sol, la Costa Blanca, las Islas Baleares o las Islas Canarias, es muy frecuente que los hoteles y servicios de asistencia deriven a los turistas a clínicas privadas. Estas instalaciones no aceptan la TSE y pueden facturar servicios médicos a precios elevados. Si te encuentras en esta situación, tienes derecho a solicitar ser trasladado a un centro público, aunque lo más recomendable es contactar con tu aseguradora de viaje antes de recibir atención. Consulta más detalles en nuestra guía sobre [Tarjeta Sanitaria Europea o seguro de viaje](key:ehic).
+El Sistema Nacional de Salud español ofrece asistencia a los titulares de la Tarjeta Sanitaria Europea (TSE) en centros de salud y hospitales públicos, bajo las mismas condiciones que los residentes. Sin embargo, en zonas de alta afluencia turística como la Costa del Sol, la Costa Blanca, las Islas Baleares o las Islas Canarias, es muy frecuente que los hoteles y servicios de asistencia deriven a los turistas a clínicas privadas. Estas instalaciones no aceptan la TSE y pueden facturar servicios médicos a precios elevados. Si te encuentras en esta situación, pregunta por la posibilidad de acudir o ser trasladado a un centro público cuando sea clínicamente seguro; en una urgencia no demores la atención. Consulta más detalles en nuestra guía sobre [Tarjeta Sanitaria Europea o seguro de viaje](key:ehic).
 
 ## Consideraciones para Baleares y Canarias
 
@@ -42,15 +42,15 @@ El archipiélago balear y el canario presentan desafíos logísticos únicos. En
 | Riesgo | Qué revisar en tu póliza |
 | --- | --- |
 | Olas de calor en julio y agosto | El golpe de calor y la deshidratación deben estar cubiertos como enfermedad |
-| Incendios forestales | Gastos médicos cubiertos; revisa si la interrupción del viaje está incluida en [catástrofes naturales](key:natural-disasters) |
+| Incendios forestales | Comprueba gastos médicos e interrupción del viaje en [catástrofes naturales](key:natural-disasters) |
 | Coche de alquiler | La franquicia no suele estar incluida en el seguro de viaje; ver [accidente con coche de alquiler](key:rental-car) |
-| Carteristas en grandes ciudades | Límites para objetos de valor y obligación de denuncia en 24 horas; ver [equipaje perdido o robado](key:luggage) |
+| Carteristas en grandes ciudades | Límites para objetos de valor y plazo de denuncia que indique el contrato; ver [equipaje perdido o robado](key:luggage) |
 | Deportes de invierno | El rescate en montaña en Sierra Nevada o el Pirineo requiere cobertura adicional |
 | Huelgas y control aéreo | Verifica la cobertura por [retrasos y cancelaciones de vuelos](key:flight-delay-cancellation) |
 
 ## Requisitos para el visado Schengen
 
-Si tu nacionalidad requiere un visado para entrar en España, el consulado exigirá obligatoriamente una póliza con una cobertura mínima de 30.000 € para gastos médicos y repatriación. Este seguro debe ser válido en todo el espacio Schengen durante la totalidad de tu estancia. Puedes encontrar más información en nuestra sección sobre [seguro para el visado Schengen](key:schengen).
+Si solicitas un visado uniforme Schengen, se exige en general una póliza con una cobertura mínima de 30.000 € para gastos médicos y repatriación. Este seguro debe ser válido en todo el espacio Schengen durante la totalidad de tu estancia. Puedes encontrar más información en nuestra sección sobre [seguro para el visado Schengen](key:schengen).
 
 ## Recomendaciones finales
 

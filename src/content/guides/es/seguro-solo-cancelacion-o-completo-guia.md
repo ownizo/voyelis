@@ -6,7 +6,7 @@ seoTitle: "Seguro de cancelación vs. seguro de viaje: qué elegir"
 description: "Descubre cuándo es suficiente un seguro de cancelación y cuándo necesitas la protección integral de un seguro de viaje completo para tus desplazamientos."
 category: cancellation
 pubDate: 2026-11-29
-readingTime: 2
+readingTime: 3
 order: 15
 ctaLabel: Comparar cancelación y seguro completo
 compare:
@@ -17,11 +17,11 @@ sources:
     url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm
 faqs:
   - q: ¿Qué cubre un seguro solo de cancelación?
-    a: "El reembolso de los gastos no reembolsables si tienes que cancelar antes de salir —y a menudo interrumpir el viaje— por una causa prevista en la póliza: enfermedad, accidente, fallecimiento de un familiar, etc."
+    a: "Puede reembolsar gastos no recuperables si cancelas por una causa prevista. La interrupción durante el viaje es otra garantía que debe estar incluida expresamente."
   - q: ¿Basta la cancelación para viajar al extranjero?
     a: Solo si ya tienes buena cobertura médica y de repatriación por otra vía, como un seguro anual o una tarjeta premium. Si no, estás protegido antes de salir pero no durante el viaje.
   - q: ¿Puedo comparar solo cancelación en Voyelis?
-    a: "Sí, elige el tipo de viaje «Solo cancelación»: el comparador muestra ofertas pensadas para proteger el coste del viaje."
+    a: "Consulta la modalidad de cancelación en el comparador. La disponibilidad de pólizas solo cancelación depende de residencia y perfil; confirma que no se trate de una garantía incluida en otra modalidad."
 updatedDate: 2026-12-20
 ---
 
@@ -31,10 +31,10 @@ La elección entre un seguro de cancelación y un seguro de viaje completo depen
 
 | Característica | Solo cancelación | Seguro completo |
 | --- | --- | --- |
-| Reembolso si no viajas | Sí | A menudo (si incluye cancelación) |
+| Reembolso si no viajas | Solo por causas y gastos previstos | Si se contrata la garantía y se cumplen sus requisitos |
 | Interrupción del viaje | A veces | A menudo |
-| Gastos médicos en el extranjero | No | Sí |
-| Repatriación y asistencia | No | Sí |
+| Gastos médicos en el extranjero | Normalmente no | Según cobertura y límites |
+| Repatriación y asistencia | Normalmente no | Según cobertura y condiciones |
 | Equipaje, retrasos, RC | No | Normalmente |
 
 ## ¿Cuándo optar solo por la cobertura de cancelación?
@@ -47,7 +47,7 @@ Esta modalidad está diseñada para proteger el desembolso económico realizado 
 
 ## ¿Cuándo es imprescindible el seguro de viaje completo?
 
-El seguro completo es la opción recomendada para la mayoría de los desplazamientos internacionales, ya que la sanidad pública española o europea no siempre es válida o suficiente en el extranjero. Es indispensable si:
+El seguro completo es la opción recomendada para la mayoría de los desplazamientos internacionales, ya que la sanidad pública española o europea no siempre es válida o suficiente en el extranjero. Conviene valorar especialmente una póliza con las garantías adecuadas si:
 
 * Viajas fuera de Europa, donde los costes médicos pueden ser extremadamente elevados.
 * Eres una persona mayor o padeces enfermedades previas que requieren atención especializada.
@@ -59,4 +59,4 @@ No todas las pólizas de cancelación ofrecen la misma protección. Es vital dis
 
 Para más información sobre tus derechos en viajes combinados, puedes consultar la fuente oficial de [Your Europe](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm).
 
-En resumen, mientras que la cancelación protege tu bolsillo antes de iniciar el viaje, el seguro completo es tu red de seguridad durante el mismo. Evalúa siempre si tu cobertura actual es suficiente antes de decidir.
+En resumen, la cancelación se refiere principalmente a los gastos previos, mientras que una póliza completa puede añadir asistencia durante el viaje si se cumplen sus condiciones. Evalúa siempre si tu cobertura actual es suficiente antes de decidir.

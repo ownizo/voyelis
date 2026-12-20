@@ -30,7 +30,7 @@ Viajar a Argentina desde España o cualquier otro país requiere una planificaci
 
 ## Asistencia sanitaria y requisitos de entrada
 
-Antes de partir, es imprescindible consultar las recomendaciones oficiales del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y verificar los requisitos de entrada según tu nacionalidad. En Argentina, la calidad de la atención médica privada es buena, pero los costes pueden ser elevados. Al comparar seguros, prioriza aquellos que ofrezcan garantía de pago directo a hospitales, evitando así tener que adelantar grandes sumas de dinero. Si padeces alguna enfermedad preexistente o requieres medicación crónica, solicita por escrito la confirmación de cobertura; recuerda que la atención programada suele estar excluida y solo se cubre la urgencia médica inesperada.
+Antes de partir, es imprescindible consultar las recomendaciones oficiales del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y verificar los requisitos de entrada según tu nacionalidad. La normativa migratoria argentina modificada por el [Decreto 366/2025](https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto) prevé una declaración sobre seguro de salud al solicitar admisión; verifica su aplicación y los documentos exigidos con Migraciones y el consulado. La atención privada puede generar gastos importantes; consulta si es posible una garantía de pago en el centro elegido. Si padeces alguna enfermedad preexistente o requieres medicación crónica, solicita por escrito la confirmación de cobertura; recuerda que la atención programada suele estar excluida y una urgencia inesperada solo estará cubierta si cumple las condiciones.
 
 ## Consideraciones clave según tu itinerario
 
@@ -46,7 +46,7 @@ Es recomendable incluir todos los traslados y conexiones en tu calendario de via
 
 Al analizar las opciones, no te fijes solo en el precio. Contrasta los límites de gastos médicos, la existencia de franquicias y el procedimiento de autorización para recibir asistencia. Es vital tener a mano los teléfonos de asistencia. Si decides contratar un [seguro de cancelación](key:cancellation), evalúa con precisión los importes no reembolsables de tus reservas y comprueba los motivos cubiertos, así como los plazos de contratación. Ten en cuenta que los servicios cancelados directamente por el organizador suelen tener sus propias políticas de devolución.
 
-Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Argentina) a través de Viator. Asimismo, si viajas con personas mayores, te recomendamos consultar las opciones específicas de [seguros por edad](product:senior) para garantizar una protección adecuada.
+Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Argentina) a través de Viator, que gestiona las reservas y el pago; Voyelis puede recibir una comisión. Asimismo, si viajas con personas mayores, te recomendamos consultar las opciones específicas de [seguros por edad](product:senior) para garantizar una protección adecuada.
 
 ## Obtención de ofertas
 

@@ -22,14 +22,14 @@ faqs:
   - q: "¿El seguro de viaje cubre la COVID-19?"
     a: "Muchas pólizas tratan hoy la COVID-19 como cualquier otra enfermedad para los gastos médicos en el extranjero, y algunas la incluyen como motivo de cancelación. No es universal: revisa el IPID y los motivos de cancelación de cada oferta."
   - q: "¿Cuándo debo contratar el seguro de viaje?"
-    a: "Lo ideal es en cuanto reserves. La cobertura médica empieza con el viaje, pero la de cancelación te protege desde el día de la contratación; un seguro contratado tarde deja sin protección las semanas previas."
+    a: "Comprueba las fechas de efecto y el plazo para contratar cancelación a partir de la reserva. La cancelación solo cubre los sucesos previstos ocurridos durante su vigencia."
 seoTitle: "Qué cubre un seguro de viaje: Guía completa de coberturas"
 ---
 
 Un seguro de viaje es un conjunto de coberturas diseñadas para proteger tu economía ante imprevistos. Dado que dos pólizas pueden tener el mismo nombre pero condiciones radicalmente distintas, es fundamental entender qué protege cada cláusula antes de contratar a través de un intermediario como HelloSafe.
 
 ## Asistencia médica en el extranjero
-Es el pilar fundamental. Cubre la atención necesaria por enfermedad o accidente: consultas, hospitalización, cirugía y medicamentos. 
+Es el pilar fundamental. Puede cubrir la atención necesaria por enfermedad o accidente, incluidas consultas, hospitalización, cirugía y medicamentos, según el contrato. 
 
 Aspectos críticos a valorar:
 - **Límites de capital:** En Europa, un límite moderado puede ser suficiente, pero para destinos como Estados Unidos, Canadá o Japón, busca coberturas elevadas o a coste real. Una póliza económica puede agotarse en pocos días de hospitalización.
@@ -37,7 +37,7 @@ Aspectos críticos a valorar:
 - **Franquicias:** Verifica si la póliza aplica un importe fijo a tu cargo por cada siniestro.
 
 ## Repatriación y evacuación sanitaria
-Si sufres una lesión grave, la aseguradora organiza tu traslado al hospital más adecuado o tu regreso a casa, incluso mediante avión medicalizado. Este suele ser el gasto más elevado, por lo que se recomienda contratar coberturas a coste real. La mayoría incluye el retorno de un acompañante y, en casos extremos, la repatriación de restos mortales.
+Si sufres una lesión grave, la asistencia puede organizar un traslado o repatriación cuando proceda médicamente y conforme al contrato. Revisa límites y autorización, así como las posibles prestaciones de acompañante y repatriación de restos mortales.
 
 ## Cancelación del viaje
 Esta cobertura reembolsa los gastos no recuperables, como vuelos o alojamientos, si debes cancelar antes de la salida por motivos cubiertos. Existen dos modalidades:
@@ -45,7 +45,7 @@ Esta cobertura reembolsa los gastos no recuperables, como vuelos o alojamientos,
 - **Cualquier motivo justificado:** Una protección más amplia ante imprevistos demostrables. Consulta nuestra [guía del seguro de cancelación](/es/guias/guia-seguro-cancelacion-viaje-funcionamiento) para más detalles.
 
 ## Interrupción y regreso anticipado
-Si debes acortar tu estancia por una emergencia familiar, esta cobertura costea el billete de vuelta y, en ocasiones, la parte del viaje no disfrutada.
+Si debes acortar tu estancia por una emergencia familiar, si se ha contratado y el motivo está cubierto, esta garantía puede sufragar el regreso y, cuando se prevea, la parte no disfrutada.
 
 ## Equipaje y responsabilidad civil
 - **Equipaje:** Cubre pérdida, robo o daño hasta un límite. Si llevas equipo electrónico caro, revisa los sublímites por objeto, ya que suelen ser restrictivos.
@@ -68,4 +68,4 @@ Es vital leer el IPID (Documento de Información Normalizado), conforme al Regla
 3. Declara correctamente la edad de los viajeros y las actividades previstas.
 4. Compara las ofertas disponibles en [nuestro comparador](/es/comparar) siguiendo nuestro método para [comparar pólizas](key:how-to-compare).
 
-Recuerda que la contratación debe realizarse preferiblemente al reservar el viaje para protegerte desde el primer día. Para más información, consulta la [OCU sobre seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+Recuerda que conviene revisar al reservar los plazos, fechas de efecto, riesgos cubiertos y exclusiones de cada garantía. Para más información, consulta la [OCU sobre seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).

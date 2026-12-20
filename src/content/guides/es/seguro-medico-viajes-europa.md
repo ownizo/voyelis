@@ -2,7 +2,7 @@
 lang: es
 translationKey: europe-medical
 title: "Seguro médico para viajar por Europa: guía esencial"
-description: "Descubre cómo proteger tu salud en Europa. Entiende el papel de la Tarjeta Sanitaria Europea y por qué un seguro privado es clave para una cobertura completa."
+description: "Conoce el alcance y los límites de la Tarjeta Sanitaria Europea, los copagos y cómo comparar asistencia médica y repatriación para tu viaje."
 category: buying
 pubDate: 2026-12-17
 readingTime: 2
@@ -24,7 +24,7 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-Para un residente en España, la Tarjeta Sanitaria Europea (TSE) es una herramienta fundamental para acceder a la asistencia médicamente necesaria dentro del sistema público de los países de la UE, el EEE y Suiza, siempre bajo las normas locales de cada país. Sin embargo, es importante recordar que la TSE no es un seguro de viaje completo y no cubre todos los escenarios posibles.
+Si tienes derecho a la Tarjeta Sanitaria Europea (TSE), puedes utilizarla para recibir atención médicamente necesaria durante una estancia temporal en la UE, Islandia, Liechtenstein, Noruega, Suiza o el Reino Unido, según las normas y posibles copagos del sistema público local. No incluye asistencia privada ni repatriación.
 
 ## Cómo preparar la protección médica
 

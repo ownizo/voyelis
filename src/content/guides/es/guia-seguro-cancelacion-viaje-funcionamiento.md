@@ -20,11 +20,11 @@ sources:
     url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm
 faqs:
   - q: ¿Puedo contratar el seguro de cancelación después de reservar?
-    a: Sí, pero cuanto antes mejor. Muchas aseguradoras exigen contratarlo en un plazo determinado tras la reserva, y un motivo que ya existía al contratar nunca está cubierto.
+    a: "Puede ser posible dentro del plazo que establece el contrato, a menudo desde la primera reserva. Las causas conocidas o anteriores suelen estar excluidas."
   - q: ¿Cubre el seguro de cancelación un simple cambio de planes?
-    a: No. Cambiar de idea sin un motivo cubierto no se reembolsa. Solo las pólizas de «cancelación por cualquier causa», poco habituales y más caras, lo contemplan, normalmente con un reembolso parcial.
+    a: "Una cobertura convencional exige un motivo cubierto. La cancelación por cualquier motivo (CFAR), cuando está disponible, puede reembolsar una parte, con plazos y restricciones; no equivale a causa justificada."
   - q: ¿Qué importe debo asegurar?
-    a: El coste total no reembolsable del viaje para todo el grupo — vuelos, alojamiento, excursiones y señales —, no solo lo que ya has pagado.
+    a: "El importe asegurable según el contrato, normalmente los gastos no recuperables de las personas aseguradas; comprueba el tratamiento de pagos pendientes y límites por persona."
 seoTitle: "Seguro de cancelación de viaje: guía, motivos y reembolsos"
 ---
 
@@ -32,7 +32,7 @@ Planificar un viaje con antelación implica realizar pagos, reservar vuelos y as
 
 ## Qué gastos cubre el reembolso
 
-El seguro cubre los costes no reembolsables de tu viaje, siempre dentro del límite del importe asegurado. Esto incluye:
+El seguro cubre los costes no reembolsables de tu viaje, siempre dentro del límite del importe asegurado. Según las partidas admitidas por tu póliza, puede incluir:
 
 - Billetes de transporte (avión, tren, autobús).
 - Reservas de alojamiento (hoteles, apartamentos vacacionales).
@@ -53,19 +53,19 @@ Las pólizas distinguen principalmente entre dos tipos de cobertura:
 - Citación judicial inesperada.
 - Robo de documentación necesaria para viajar poco antes de la fecha de salida.
 
-**Cualquier motivo justificado.** Algunas pólizas ofrecen una cobertura más amplia, incluyendo cualquier imprevisto ajeno a tu voluntad que puedas acreditar documentalmente. Estas suelen incluir una franquicia mayor.
+**Cualquier motivo justificado.** Algunas pólizas ofrecen una cobertura más amplia, incluyendo determinados imprevistos justificados conforme a las condiciones y exclusiones. Estas suelen incluir una franquicia mayor.
 
 Si buscas mayor flexibilidad, puedes consultar nuestra guía sobre el [seguro de cancelación por cualquier motivo (CFAR)](/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica) y nuestra comparativa detallada sobre [motivos tasados, causa justificada o cualquier motivo](/es/guias/guia-tipos-seguro-cancelacion-viaje).
 
-Nota: Un motivo que ya existía al momento de contratar la póliza o que era previsible nunca estará cubierto. Tampoco se reembolsan cancelaciones por simple cambio de opinión.
+Nota: Los hechos anteriores, previsibles o conocidos al contratar pueden estar excluidos según la póliza. Tampoco se reembolsan cancelaciones por simple cambio de opinión.
 
 ## El momento ideal para contratar
 
-La recomendación es contratar el seguro **en cuanto reserves el viaje**. La cobertura comienza el día de la contratación; cada día que pasa sin seguro es un periodo de riesgo. Además, muchas aseguradoras exigen que la contratación se realice en un plazo breve tras el primer pago para que todos los motivos de cancelación queden cubiertos.
+La recomendación es contratar el seguro **en cuanto reserves el viaje**. La cobertura comienza en la fecha de efecto y, si existe, tras la carencia prevista por el contrato. Además, muchas aseguradoras exigen que la contratación se realice en un plazo breve tras el primer pago para poder activar las garantías contratadas, que siempre están limitadas por causas y exclusiones.
 
 ## Cómo calcular el importe a asegurar
 
-Debes declarar el **coste total del viaje para todo el grupo**, incluyendo lo que queda por pagar. En Voyelis, al utilizar nuestro comparador, marca la opción «Quiero cobertura de cancelación» e introduce el importe total. Si aseguras una cantidad inferior al coste real, el reembolso será proporcional. Para más información, consulta el Reglamento de Ejecución (UE) 2017/1469 sobre el documento de información normalizado (IPID).
+Calcula los **gastos no recuperables de las personas aseguradas** y confirma si deben declararse compromisos de pago pendientes. En Voyelis, al utilizar nuestro comparador, marca la opción «Quiero cobertura de cancelación» e introduce el importe total. Si el capital asegurado es inferior al gasto real, pueden aplicarse límites o reglas de proporcionalidad según la póliza. Para más información, consulta el Reglamento de Ejecución (UE) 2017/1469 sobre el documento de información normalizado (IPID).
 
 ## ¿Seguro de cancelación o seguro completo?
 
@@ -76,7 +76,7 @@ Antes de decidir, revisa si tu [seguro de viaje de tarjeta de crédito](/es/guia
 
 ## Pasos para realizar una reclamación
 
-1. **Cancela inmediatamente:** Notifica a la aerolínea, hotel o agencia en cuanto surja el motivo. Los gastos de cancelación suelen aumentar conforme se acerca la fecha de salida, y la aseguradora solo cubrirá los costes que correspondían al día del suceso.
+1. **Cancela inmediatamente:** Notifica a la aerolínea, hotel o agencia en cuanto surja el motivo. Los gastos de cancelación suelen aumentar conforme se acerca la fecha de salida, y algunas pólizas limitan los gastos que se habrían podido evitar cancelando a tiempo.
 2. **Reúne la documentación:** Prepara informes médicos, certificados de defunción, cartas de despido o denuncias policiales.
 3. **Presenta la reclamación:** Envía las facturas, los justificantes de gastos y la documentación acreditativa a la aseguradora dentro del plazo estipulado en tus condiciones.
 

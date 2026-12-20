@@ -17,7 +17,7 @@ sources:
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
   - q: ¿Sirve la Tarjeta Sanitaria Europea a bordo?
-    a: No. El centro médico del barco es privado y la tarjeta no se acepta a bordo, ni siquiera en aguas europeas. Solo un seguro de viaje cubre la atención a bordo.
+    a: "La TSE no cubre asistencia privada a bordo. Comprueba otras coberturas disponibles y si tu seguro admite cruceros, asistencia a bordo y evacuación."
   - q: ¿Y si pierdo la salida del barco?
     a: Algunas pólizas pagan el viaje para incorporarte en el siguiente puerto si pierdes la salida por una causa cubierta, como un vuelo retrasado. Llega el día antes si puedes.
   - q: ¿Cubre el confinamiento en el camarote?
@@ -39,9 +39,9 @@ Al comparar opciones, asegúrate de que la póliza contemple estas situaciones e
 
 | Cobertura | Utilidad práctica |
 | --- | --- |
-| Pérdida de la salida | Cubre los gastos para incorporarte al barco en el siguiente puerto si pierdes el embarque por una causa justificada |
-| Confinamiento en camarote | Indemnización diaria si el médico de a bordo ordena tu aislamiento en el camarote |
-| Escala cancelada | Compensación económica si se suprime una parada programada en tu itinerario |
+| Pérdida de la salida | Posible reembolso para incorporarte al barco si el motivo y el gasto están cubiertos |
+| Confinamiento en camarote | Posible indemnización diaria si la garantía contempla el aislamiento ordenado médicamente |
+| Escala cancelada | Posible compensación si la garantía cubre la causa |
 | Excursiones | Reembolso de los costes de excursiones contratadas que no pudiste realizar por causas cubiertas |
 
 No todas las pólizas incluyen estas protecciones de forma automática. Es recomendable llegar al puerto de salida el día anterior al embarque para minimizar riesgos ante cualquier [vuelo perdido o conexión perdida](key:missed-flight).

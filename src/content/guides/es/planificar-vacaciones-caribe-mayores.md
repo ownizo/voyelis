@@ -36,7 +36,7 @@ Antes de reservar, evalúe la accesibilidad real del alojamiento: pregunte por l
 
 ## Gestión del presupuesto y reservas
 
-No se limite a comparar la oferta inicial; el presupuesto debe incluir vuelos, tasas aeroportuarias, extras del hotel, traslados privados y el coste de las excursiones. Al realizar reservas, documente claramente la señal entregada, el saldo pendiente, los gastos no recuperables y las condiciones de cancelación de cada proveedor. Es vital considerar la cobertura de repatriación y atención médica privada, especialmente ante eventos meteorológicos conocidos.
+No se limite a comparar la oferta inicial; el presupuesto debe incluir vuelos, tasas aeroportuarias, extras del hotel, traslados privados y el coste de las excursiones. Al realizar reservas, documente claramente la señal entregada, el saldo pendiente, los gastos no recuperables y las condiciones de cancelación de cada proveedor. Comprueba las condiciones de asistencia médica y repatriación, las exclusiones por fenómenos meteorológicos conocidos y las prestaciones de cancelación o interrupción, si están contratadas.
 
 ## Actividades y excursiones locales
 

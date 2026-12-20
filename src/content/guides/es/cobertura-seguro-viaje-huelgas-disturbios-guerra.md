@@ -28,21 +28,21 @@ faqs:
     a: Muchas pólizas excluyen las zonas a las que se desaconseja viajar. Algunas cubren la cancelación si la recomendación se publica después de contratar.
 ---
 
-La cobertura de un seguro de viaje ante situaciones de inestabilidad social, conflictos armados o alteraciones del transporte público varía significativamente según la naturaleza del suceso y el momento en que se contrató la póliza. En términos generales, las huelgas pueden estar cubiertas si no fueron anunciadas previamente, mientras que los actos de terrorismo tienen una cobertura médica frecuente pero una protección por cancelación limitada. La guerra y los viajes a zonas desaconsejadas por autoridades suelen estar excluidos de forma sistemática.
+La cobertura de un seguro de viaje ante situaciones de inestabilidad social, conflictos armados o alteraciones del transporte público varía significativamente según la naturaleza del suceso y el momento en que se contrató la póliza. En términos generales, algunas pólizas incluyen huelgas o determinados gastos médicos por incidentes de violencia; la guerra, el terrorismo o las advertencias oficiales pueden estar sujetos a exclusiones, incluso de asistencia médica. Comprueba el contrato.
 
 ## Análisis de cobertura por tipo de suceso
 
 | Suceso | Cobertura habitual |
 | --- | --- |
-| Huelga de transporte | Retraso o pérdida de conexión cubiertos si no estaba anunciada |
-| Disturbios | Gastos médicos a menudo cubiertos; interrupción sujeta a condiciones |
-| Terrorismo | Gastos médicos frecuentes; cancelación limitada; algunas pólizas excluyen |
-| Guerra, invasión, riesgo nuclear | Excluido |
-| Viajar contra recomendación oficial | Excluido, incluyendo gastos médicos |
+| Huelga de transporte | Posible cobertura de retraso o conexión según causas, avisos previos y contrato |
+| Disturbios | Comprobar si están incluidos gastos médicos e interrupción |
+| Terrorismo | Gastos médicos y cancelación sujetos a condiciones y posibles exclusiones |
+| Guerra, invasión, riesgo nuclear | Frecuentemente excluido; verificar excepciones y contrato |
+| Viajar contra recomendación oficial | Puede estar excluido, incluidos gastos médicos, según autoridad y condiciones aplicables |
 
 ## El impacto de las recomendaciones oficiales
 
-El Ministerio de Asuntos Exteriores publica [recomendaciones de viaje](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) por país. Si una zona es desaconsejada antes de tu partida, muchas pólizas anulan su cobertura, incluso en el ámbito sanitario. Si la recomendación se publica después de haber contratado el seguro, algunas pólizas permiten reclamar la cancelación o interrupción del viaje.
+El Ministerio de Asuntos Exteriores publica [recomendaciones de viaje](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) por país. Si una zona se desaconseja antes de partir, algunas exclusiones pueden limitar la cobertura, incluso sanitaria; consulta qué autoridad reconoce el contrato y el alcance de la cláusula. Si la recomendación se publica después de haber contratado el seguro, algunas pólizas permiten reclamar la cancelación o interrupción del viaje.
 
 ## Huelgas y derechos ante aerolíneas
 
@@ -50,19 +50,11 @@ Es fundamental distinguir entre la huelga del personal propio de la aerolínea y
 
 ## Calendario de huelgas en aeropuertos europeos (Navidad 2026)
 
-Situación a 8 de diciembre de 2026, según datos de [Flight-Delayed.com](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights). Los planes pueden variar; verifica siempre con tu aerolínea.
+Como referencia histórica, [Flight-Delayed.com](https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights) publicó un calendario el 8 de diciembre de 2026. Varias convocatorias han cambiado o se han cancelado desde entonces; por ejemplo, la [huelga aeroportuaria prevista en París se desconvocó](https://www.flight-delayed.com/en/news/2026/12/15/paris-airport-strike-17-20-december-2026). No utilices el listado inicial para planificar ni asumir una compensación; consulta los avisos actualizados de tu aerolínea.
 
-| Fechas | Ubicación | Personal | ¿Compensación aerolínea? |
-| --- | --- | --- | --- |
-| 21 dic - 7 ene | Barcelona El Prat | Seguridad | No |
-| 9 dic - 9 ene | Aeropuertos belgas | Controladores (skeyes) | No |
-| 14 de diciembre | Roma Fiumicino/Ciampino | Handling/Seguridad | Normalmente no |
-| 15 de diciembre | Bolonia | Controladores | No |
-| 17 - 20 diciembre | París CDG y Orly | Personal ADP | Normalmente no |
-| 18 dic - 7 ene | Italia | Transporte aéreo | No aplica |
-| 19 - 23 diciembre | easyJet Portugal | Tripulantes | Sí (personal propio) |
+La compensación depende de la incidencia real, la normativa aplicable y de si el transportista acredita las condiciones de una circunstancia extraordinaria; no se determina solamente por el nombre del sindicato o del aeropuerto.
 
-Independientemente de la huelga, la aerolínea tiene la obligación de ofrecer asistencia y transporte alternativo. Un seguro de viaje puede complementar esto con indemnizaciones por retraso o gastos prepagados si la huelga no era un "suceso conocido" al contratar. Nota: Se registraron paros previos el 4, 5 y 8 de diciembre.
+En las incidencias cubiertas por el régimen europeo, existen derechos de asistencia y, cuando corresponda, de elección entre reembolso o transporte alternativo. Un seguro de viaje puede complementar esto con indemnizaciones por retraso o gastos prepagados cuando la causa figura en la póliza y se cumplen los requisitos sobre avisos previos y fechas. Nota: Se registraron paros previos el 4, 5 y 8 de diciembre.
 
 ## Jurisprudencia y normativa europea
 

@@ -33,13 +33,13 @@ faqs:
     a: "Ahora no: según el Gobierno británico, las fronteras terrestres entre ambos países están cerradas. Vuela o entra por Vietnam o Laos."
   - q: "¿Cuánto cuesta un seguro de viaje para Camboya?"
     a: "En nuestros presupuestos en directo del 10 de diciembre de 2026 para 14 días (1–14 de marzo de 2027, 35 años), la póliza más barata con 300.000 € de gastos médicos costaba 33,34 € (España). El precio depende de la edad, las fechas y las coberturas."
-answer: "El seguro de viaje no es obligatorio para Camboya, pero fuera de Phnom Penh y Siem Reap la atención médica es limitada y los casos graves suelen evacuarse a Bangkok, algo que solo paga una póliza con evacuación sin límite. Necesitas visado (e-visa o a la llegada) y la tarjeta e-Arrival gratuita. El 10/12/2026, 14 días costaban desde 33,34 € con cobertura médica de 300.000 € (residencia en España)."
+answer: "En Camboya, la atención sanitaria puede ser limitada fuera de las ciudades principales. Revisa la evacuación autorizada y el límite de repatriación. Consulta el visado, e-Arrival y accesos fronterizos según tu nacionalidad. El 10/12/2026, una consulta para residente en España de 35 años, del 1 al 14 de marzo de 2027, sin cancelación, mostraba ofertas desde 33,34 € con 300.000 € de gastos médicos."
 quoteWidget: true
 ---
 
 ## Requisitos de entrada y documentación en Camboya
 
-A fecha de 10 de diciembre de 2026, los viajeros españoles y latinoamericanos deben cumplir con los siguientes trámites para ingresar al país:
+A fecha de 10 de diciembre de 2026, los viajeros deben comprobar los siguientes trámites según su nacionalidad y punto de entrada para ingresar al país:
 
 | Requisito | Detalle (a 10 de diciembre de 2026) |
 | --- | --- |
@@ -51,7 +51,7 @@ Es fundamental utilizar únicamente los portales oficiales terminados en .gov.kh
 
 ## Costes del seguro de viaje: análisis de mercado
 
-Los precios presentados corresponden a presupuestos obtenidos en nuestro comparador (pólizas gestionadas por HelloSafe) el 10 de diciembre de 2026 para un viajero de 35 años, con fechas de viaje del 1 al 14 de marzo de 2027:
+Los precios presentados corresponden a presupuestos obtenidos en nuestro comparador (pólizas gestionadas por HelloSafe) el 10 de diciembre de 2026 para un viajero de 35 años, con fechas de viaje del 1 al 14 de marzo de 2027 y sin cancelación:
 
 | Residencia | Ofertas | Más barata | Más barata con ≥ 300.000 € de gastos médicos | Mediana |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ Las aseguradoras suelen agrupar a Camboya, Tailandia, Vietnam, Filipinas, Sri La
 
 ## Asistencia médica y evacuación
 
-La infraestructura sanitaria fuera de Phnom Penh y Siem Reap es limitada. Ante patologías graves, la práctica habitual es la evacuación médica a Bangkok o Singapur. Por ello, es vital priorizar pólizas con cobertura de evacuación y repatriación sin límite. En caso de emergencia, marque el 119. Las clínicas privadas suelen exigir el pago inmediato o una garantía de pago antes de iniciar el tratamiento.
+La infraestructura sanitaria fuera de Phnom Penh y Siem Reap es limitada. Ante patologías graves puede resultar necesario un traslado a un centro especializado, incluso fuera del país. Por ello, es vital priorizar pólizas con cobertura de evacuación y repatriación sin límite. En caso de emergencia, marque el 119. Las clínicas privadas pueden exigir anticipos o garantía de pago; comprueba el procedimiento con la asistencia.
 
 ## Actividades de riesgo y seguridad
 
@@ -74,7 +74,7 @@ En cuanto a actividades al aire libre:
 
 ## Riesgos sanitarios y zonas restringidas
 
-El dengue, la malaria, el zika y la esquistosomiasis son riesgos presentes. El dengue está cubierto por las pólizas de viaje estándar. Tras los eventos de 2025, se desaconseja viajar a la franja de 20 km junto a la frontera terrestre con Tailandia, salvo necesidad imperativa, debido a la tensión persistente tras el alto el fuego del 27 de diciembre de 2025. Verifique siempre las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx).
+El dengue, la malaria, el zika y la esquistosomiasis son riesgos presentes. El tratamiento del dengue puede estar cubierto si cumple las condiciones de enfermedad, vigencia y exclusiones de la póliza. Tras los eventos de 2025, se desaconseja viajar a la franja de 20 km junto a la frontera terrestre con Tailandia, salvo necesidad imperativa, debido a la tensión persistente tras el alto el fuego del 27 de diciembre de 2025. Verifique siempre las recomendaciones vigentes del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx).
 
 ## Planificación para rutas largas
 

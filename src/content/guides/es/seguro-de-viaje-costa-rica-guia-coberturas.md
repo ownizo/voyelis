@@ -44,7 +44,7 @@ Incluye en tu calendario de viaje todos los traslados y conexiones, incluso si n
 
 Al contrastar opciones, presta atención a los límites de gastos médicos, la existencia de franquicias, la garantía de pago directo a hospitales y la cobertura de [repatriación](key:evacuation-repatriation). Guarda siempre los teléfonos de asistencia y consulta el procedimiento de autorización previa antes de recibir cualquier atención que no sea de emergencia inmediata. Si decides contratar un [seguro de cancelación](key:cancellation), calcula con precisión los importes que perderías en caso de anulación, revisa los motivos cubiertos, el plazo máximo de contratación y las causas excluidas. Recuerda que un servicio cancelado directamente por el organizador suele regirse por sus propias políticas de reembolso.
 
-Puedes explorar [visitas y traslados](page:experiences?q=Costa%20Rica) a través de Viator, entidad que gestiona las reservas y pagos de forma independiente. Para viajeros de mayor edad, es recomendable consultar las opciones específicas de [seguros por edad](product:senior).
+Puedes explorar [visitas y traslados](page:experiences?q=Costa%20Rica) a través de Viator, entidad que gestiona las reservas y pagos de forma independiente; Voyelis puede recibir una comisión. Para viajeros de mayor edad, es recomendable consultar las opciones específicas de [seguros por edad](product:senior).
 
 ## Obtén ofertas para tu viaje
 

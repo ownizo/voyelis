@@ -18,7 +18,7 @@ faqs:
   - q: ¿Paga la aseguradora directamente al hospital?
     a: A menudo, en un ingreso, si la asistencia emite una garantía de pago. Las facturas pequeñas (médico, farmacia) suelen pagarse y reembolsarse después.
   - q: ¿Cubre el viaje de un familiar para acompañarme?
-    a: Muchas pólizas pagan el viaje y el alojamiento de una persona si la hospitalización supera cierto número de días, o si eres menor y viajas solo.
+    a: "Algunas pólizas contemplan el desplazamiento o alojamiento de un acompañante, sujeto a duración del ingreso, límites y autorización; comprueba el contrato."
 updatedDate: 2026-12-20
 ---
 
@@ -26,9 +26,9 @@ Sufrir un accidente o requerir hospitalización durante un viaje es una situaci�
 
 ## Pasos a seguir en las primeras horas
 
-1. **Prioriza la emergencia:** Si tu vida corre peligro, marca inmediatamente el número de emergencias local. En la Unión Europea y muchos otros países, el 112 es el número universal de ayuda.
+1. **Prioriza la emergencia:** Si tu vida corre peligro, marca inmediatamente el número de emergencias local. En la Unión Europea puedes llamar al 112; fuera de ella, comprueba los números de emergencia locales.
 2. **Contacta con la asistencia 24 horas:** Tan pronto como sea posible, llama al número de asistencia de tu seguro. Ten a mano tu número de póliza, el nombre del hospital donde te encuentras y un teléfono de contacto directo. Este servicio está disponible 24 horas al día para coordinar tu atención.
-3. **Gestión de la garantía de pago:** Solicita que tu aseguradora emita una garantía de pago al centro hospitalario. Esto es fundamental para evitar que tengas que desembolsar grandes sumas de dinero por adelantado.
+3. **Gestión de la garantía de pago:** Solicita que tu aseguradora emita una garantía de pago al centro hospitalario. Si la asistencia y el hospital la aceptan, puede reducir los anticipos; no está garantizada en todos los centros.
 4. **Precaución con la documentación:** No firmes ningún documento que implique un compromiso de pago ilimitado sin haber consultado previamente con el equipo de asistencia de tu seguro.
 
 ## Coberturas habituales en caso de hospitalización
@@ -39,7 +39,7 @@ Las pólizas suelen estructurarse para cubrir los gastos médicos y logísticos 
 | --- | --- |
 | Hospital y cirugía | Hasta el límite de gastos médicos contratado |
 | Médicos, medicamentos, pruebas | Reembolsados, a menudo sujetos a franquicia |
-| Noches extra | Estancia cubierta si no puedes regresar según lo previsto |
+| Noches extra | Posible prestación si está contratada y el regreso se retrasa por una causa cubierta |
 | Desplazamiento de un familiar | Viaje y hotel de un acompañante tras un mínimo de días |
 | Traslado o repatriación | Cubierto si está justificado médicamente — consulta [repatriación y evacuación](key:evacuation-repatriation) |
 
@@ -47,7 +47,7 @@ Las pólizas suelen estructurarse para cubrir los gastos médicos y logísticos 
 
 Si el incidente involucra a terceros o vehículos, la gestión cambia ligeramente:
 
-* **Accidentes de tráfico:** Es obligatorio avisar a la policía local, tomar fotografías de los daños y recopilar los datos de los implicados. Ten en cuenta que los daños al vehículo suelen estar cubiertos por el contrato de alquiler, no por el seguro de viaje; infórmate sobre el [accidente con coche de alquiler](key:rental-car).
+* **Accidentes de tráfico:** Sigue las obligaciones locales de aviso a la policía, tomar fotografías de los daños y recopilar los datos de los implicados. Ten en cuenta que los daños al vehículo suelen estar cubiertos por el contrato de alquiler, no por el seguro de viaje; infórmate sobre el [accidente con coche de alquiler](key:rental-car).
 * **Daños a terceros:** Si se reclama responsabilidad civil, evita reconocer tu culpa por escrito o verbalmente ante terceros antes de hablar con tu aseguradora, ya que esto podría afectar a la cobertura.
 
 ## Documentación esencial para reclamaciones

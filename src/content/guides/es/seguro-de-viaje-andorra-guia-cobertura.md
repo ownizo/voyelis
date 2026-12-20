@@ -30,7 +30,7 @@ Si planeas un viaje a Andorra, ya sea para visitar Andorra la Vella o para disfr
 
 ## Sanidad y requisitos de entrada
 
-No asumas que la Tarjeta Sanitaria Europea (TSE) es suficiente. Consulta siempre con la Seguridad Social española sobre el convenio aplicable y el formulario necesario antes de iniciar tu viaje. Es vital revisar las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y del consulado según tu nacionalidad y las fechas específicas de tu estancia. Si padeces alguna enfermedad previa o sigues un tratamiento médico, solicita por escrito la confirmación de si una posible complicación estaría cubierta, ya que la atención programada y la urgencia médica inesperada se tratan de forma distinta en los contratos de seguro. Para más información sobre asistencia sanitaria en estancias temporales, puedes consultar el portal [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm).
+La TSE no se aplica en Andorra. Existe un convenio bilateral de Seguridad Social con España para determinados supuestos; si eres beneficiario, confirma el certificado requerido, centros concertados y copagos antes del viaje. Es vital revisar las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) y del consulado según tu nacionalidad y las fechas específicas de tu estancia. Si padeces alguna enfermedad previa o sigues un tratamiento médico, solicita por escrito la confirmación de si una posible complicación estaría cubierta, ya que la atención programada y la urgencia médica inesperada se tratan de forma distinta en los contratos de seguro. Para más información sobre asistencia sanitaria en estancias temporales, puedes consultar el portal [Tu Europa](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm).
 
 ## Tres aspectos clave para tu itinerario
 
@@ -46,7 +46,7 @@ Es recomendable incluir todos los traslados y conexiones en tu calendario de via
 
 Al comparar opciones, contrasta los límites de gastos médicos, la existencia de franquicias, la garantía de pago directo a hospitales y la cobertura de [repatriación](key:evacuation-repatriation). Guarda siempre los números de teléfono de asistencia y consulta el procedimiento de autorización antes de recibir cualquier atención que no sea de urgencia vital. Si decides contratar un [seguro de cancelación](key:cancellation), calcula con precisión los importes que perderías en caso de anulación y revisa los motivos cubiertos, el plazo de contratación y las causas excluidas. Recuerda que si un servicio es cancelado por el propio organizador, este suele tener sus propias normas de devolución.
 
-Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Andorra) a través de Viator, quienes gestionan las reservas y pagos directamente. Si viajas con personas mayores, te recomendamos consultar opciones específicas de [seguros por edad](product:senior).
+Para organizar tus actividades, puedes explorar [visitas y traslados](page:experiences?q=Andorra) a través de Viator, que gestiona las reservas y los pagos. Voyelis puede recibir una comisión. Si viajas con personas mayores, te recomendamos consultar opciones específicas de [seguros por edad](product:senior).
 
 ## Obtén ofertas para tu viaje
 

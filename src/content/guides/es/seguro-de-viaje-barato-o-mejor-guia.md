@@ -16,7 +16,7 @@ faqs:
   - q: ¿Basta con el seguro de viaje más barato?
     a: A veces, para un viaje corto a un país barato, sin actividades ni pagos por adelantado. En viajes largos, países caros o viajeros mayores, las pólizas baratas suelen dejar huecos importantes.
   - q: ¿Por qué dos pólizas para el mismo viaje cuestan tan distinto?
-    a: Por diferencias en límites médicos, franquicias, cancelación, límites de edad, deportes y calidad de la asistencia. La diferencia de precio casi siempre refleja una diferencia de coberturas.
+    a: "Pueden influir los límites médicos, franquicias, cancelación, edad, actividades y criterios tarifarios. El precio no garantiza una cobertura mejor."
   - q: ¿Puedo bajar el precio sin perder lo importante?
     a: "Sí: quita lo que no necesitas (la cancelación si no has pagado nada), acepta una franquicia moderada o elige un seguro anual si viajas a menudo."
 updatedDate: 2026-12-20
@@ -60,4 +60,4 @@ Para optimizar tu presupuesto sin descuidar tu seguridad, sigue estos pasos:
 3. Si realizas varios viajes a lo largo del año, considera contratar un [seguro anual](key:annual), que suele ofrecer un coste más eficiente que las pólizas individuales.
 4. Consulta siempre el IPID (Documento de Información del Producto de Seguro) de las opciones que estás considerando para comparar las condiciones reales.
 
-En Voyelis, presentamos las ofertas priorizando la cobertura médica para que puedas identificar rápidamente el equilibrio entre coste y protección. Recuerda que HelloSafe actúa como intermediario en la contratación y que las condiciones de cada póliza prevalecen sobre cualquier estimación general. Puedes consultar más información sobre la asistencia en viaje en la [OCU](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+En Voyelis puedes comparar las ofertas facilitadas a través de HelloSafe según los límites, franquicias, exclusiones y precio. Recuerda que HelloSafe actúa como intermediario en la contratación y que las condiciones de cada póliza prevalecen sobre cualquier estimación general. Puedes consultar más información sobre la asistencia en viaje en la [OCU](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).

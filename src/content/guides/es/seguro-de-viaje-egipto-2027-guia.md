@@ -24,15 +24,15 @@ picks:
           insurer: "Mutuaide"
           badge: "Hasta 99 años"
           points:
-            - "Acepta viajeros de hasta 99 años"
-            - "Enfermedades preexistentes indicadas como cubiertas (con condiciones)"
-            - "Cancelación por cualquier motivo justificado, hasta 12.000 €"
+            - "Edad máxima del catálogo: 99 años; sujeta a elegibilidad"
+            - "Consulta estabilidad y exclusiones de enfermedades preexistentes"
+            - "Cancelación hasta 12.000 € si el motivo cumple las condiciones"
             - "Gastos médicos hasta 300.000 €, repatriación a coste real"
         - name: "SafeTrip Tourism"
           insurer: "AIG"
           badge: "Límite médico más alto"
           points:
-            - "Acepta viajeros de hasta 98 años"
+            - "Edad máxima del catálogo: 98 años; sujeta a elegibilidad"
             - "Gastos médicos hasta 500.000 €, repatriación a coste real"
             - "Enfermedades preexistentes indicadas como cubiertas (con condiciones)"
             - "Cancelación hasta 12.000 € e interrupción del viaje"
@@ -69,11 +69,11 @@ El Ministerio Federal de Asuntos Exteriores de Alemania (Auswärtiges Amt) ofrec
 
 | Situación | Qué revisar |
 | --- | --- |
-| Gastroenteritis, calor | Cubiertos como enfermedad; es vital el pago directo por la asistencia |
+| Gastroenteritis, calor | Comprueba si la enfermedad está cubierta y si puede coordinarse el pago |
 | Buceo y esnórquel | Requiere a menudo una opción de deportes de riesgo y límites de profundidad |
 | Quads, globo, barcos | El aviso alemán alerta sobre accidentes técnicos; revise la lista de actividades cubiertas |
 | Crucero por el Nilo | Al estar lejos de hospitales, priorice el traslado y la repatriación |
-| Dengue en el mar Rojo | Cubierto como enfermedad; tome medidas preventivas contra mosquitos |
+| Dengue en el mar Rojo | Comprueba las condiciones de enfermedad y exclusiones; toma medidas preventivas contra mosquitos |
 
 ## Repatriación y evacuación
 
@@ -85,4 +85,4 @@ Los paquetes turísticos a destinos como Hurghada o Marsa Alam suelen reservarse
 
 ## Cómo comparar su seguro
 
-Al utilizar nuestro comparador, indique Egipto como destino. Si planea realizar actividades acuáticas, marque la opción de deportes de riesgo y compare los límites de gastos médicos, la repatriación y las franquicias. Si viaja con menores, consulte nuestra información sobre [seguro de viaje para familias](product:family). Recuerde que Voyelis es una plataforma de comparación; las pólizas son comercializadas por HelloSafe.
+Al utilizar nuestro comparador, indique Egipto como destino. Si planea realizar actividades acuáticas, marque la opción de deportes de riesgo y compare los límites de gastos médicos, la repatriación y las franquicias. Si viaja con menores, consulte nuestra información sobre [seguro de viaje para familias](product:family). Recuerde que Voyelis es una plataforma de comparación; HelloSafe actúa como intermediario; las aseguradoras proporcionan las coberturas según las condiciones.

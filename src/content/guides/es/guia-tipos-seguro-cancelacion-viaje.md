@@ -21,9 +21,9 @@ sources:
     url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm
 faqs:
   - q: "¿Qué son los «motivos tasados»?"
-    a: "Motivos enumerados uno a uno en la póliza: enfermedad grave, accidente, fallecimiento de un familiar cercano, daños en la vivienda, despido… Si tu motivo no está en la lista, se rechaza."
+    a: "Son causas enumeradas en la póliza, como ciertos supuestos de enfermedad, accidente o daños. Verifica la definición, exclusiones y la documentación necesaria."
   - q: "¿Qué significa «cualquier causa justificada»?"
-    a: "Cualquier hecho externo, repentino, imprevisible, ajeno a tu voluntad y que puedas demostrar con documentos. Mucho más amplio que una lista, pero no es una cancelación libre."
+    a: "Es una denominación que puede abarcar hechos justificados además de listas cerradas, pero la definición, requisitos y exclusiones dependen del contrato. No equivale a cancelación libre."
   - q: "¿Qué modalidad tiene la franquicia más alta?"
     a: "Por lo general, cuanto más amplia la cobertura, más alta la franquicia. La causa justificada suele llevar una franquicia porcentual, y la cancelación sin justificante, todavía más."
 ---
@@ -40,11 +40,11 @@ Esta modalidad se basa en una lista cerrada de eventos cubiertos. Si el motivo d
 - Citaciones judiciales o despido laboral notificado tras la contratación.
 
 **Ventajas:** Suele ofrecer la prima más económica y, frecuentemente, una franquicia reducida o inexistente en casos de salud.
-**Inconveniente:** Es una cobertura rígida. Si surge una urgencia laboral, un atasco imprevisto o una enfermedad leve que no requiere hospitalización pero impide viajar, no tendrás cobertura. Las listas varían significativamente entre proveedores, por lo que es vital revisar el documento de información normalizado (IPID) según el [Reglamento de Ejecución (UE) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj).
+**Inconveniente:** Es una cobertura rígida. Una urgencia laboral, un atasco o una enfermedad leve pueden no estar cubiertos si no encajan en las causas y requisitos del producto. Las listas varían significativamente entre proveedores, por lo que es vital revisar el documento de información normalizado (IPID) según el [Reglamento de Ejecución (UE) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj).
 
 ## 2. Cualquier causa justificada
 
-Esta opción es más flexible al no depender de una lista cerrada. La cobertura se activa ante cualquier evento que cumpla estas condiciones:
+Esta opción es más flexible al no depender de una lista cerrada. Algunos contratos utilizan condiciones como estas, sin perjuicio de sus definiciones y exclusiones:
 
 - Ser un hecho externo, repentino e imprevisible al momento de contratar.
 - Ser ajeno a la voluntad del asegurado.
@@ -55,7 +55,7 @@ Aunque es más amplia, no es una cancelación libre: el hecho debe ser real y es
 
 ## 3. Cancelación por cualquier motivo (CFAR)
 
-Esta modalidad, conocida como *Cancel for Any Reason* (CFAR), no requiere justificación ni presentación de pruebas médicas o legales. A cambio de esta libertad, el reembolso es parcial, oscilando habitualmente entre el 50 % y el 75 % del importe. Los plazos para contratar esta cobertura son muy estrictos. Puedes profundizar en nuestra [guía del CFAR](/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica).
+Esta modalidad, conocida como *Cancel for Any Reason* (CFAR), no requiere justificación ni presentación de pruebas médicas o legales. En ejemplos de productos de EE. UU., el reembolso parcial suele estar entre el 50 % y el 75 % del importe asegurado. Los porcentajes y la disponibilidad en España y otros países dependen del producto. Los plazos para contratar esta cobertura son muy estrictos. Puedes profundizar en nuestra [guía del CFAR](/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica).
 
 ## Comparativa de coberturas
 
@@ -64,8 +64,8 @@ Esta modalidad, conocida como *Cancel for Any Reason* (CFAR), no requiere justif
 | Motivo necesario | Sí, de la lista | Sí, hecho imprevisible | No |
 | Justificante | Sí | Sí | No |
 | Reembolso habitual | Hasta el 100 % menos franquicia | Hasta el 100 % menos franquicia | 50–75 % |
-| Franquicia | Baja | A menudo porcentual | Incluida en el reembolso parcial |
-| Precio | El más bajo | Más alto | El más alto |
+| Franquicia | Según contrato | Puede ser porcentual | Reembolso parcial según contrato |
+| Precio | Variable | Variable | Puede tener un suplemento |
 
 ## Cómo elegir la mejor opción
 
@@ -76,7 +76,7 @@ Para tomar una decisión informada, considera los siguientes factores:
 3. **Inversión en el viaje:** Si has realizado pagos anticipados elevados, prioriza una cobertura amplia para minimizar pérdidas.
 4. **Análisis de la franquicia:** No todas las pólizas son iguales. Revisa siempre las condiciones particulares para entender cuánto dinero podrías perder en caso de siniestro.
 
-En Voyelis, facilitamos el acceso a la información de cada oferta, indicando si se trata de «Motivos tasados» o «Cualquier motivo justificado», con enlaces directos al IPID y a las condiciones generales de cada aseguradora. Recuerda que HelloSafe actúa como intermediario en la compra del seguro.
+En Voyelis, facilitamos el acceso a la información de cada oferta, según las características que se muestran en el catálogo de HelloSafe. Consulta el IPID y las condiciones; si no aparecen en la oferta, solicítalos antes de contratar. Recuerda que HelloSafe actúa como intermediario en la compra del seguro.
 
 [Compara coberturas de cancelación](/es/comparar?purpose=cancellation).
 

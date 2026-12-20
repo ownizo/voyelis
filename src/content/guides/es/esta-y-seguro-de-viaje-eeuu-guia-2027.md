@@ -23,12 +23,12 @@ sources:
     url: https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-217/section-217.5
 faqs:
   - q: ¿Necesito seguro de viaje para obtener el ESTA?
-    a: No. La solicitud del ESTA no pide ninguna prueba de seguro. El seguro te protege de las facturas médicas de EE. UU., que se cobran íntegras a los visitantes.
+    a: "No. La solicitud del ESTA no exige prueba de seguro. Una póliza puede cubrir gastos médicos elegibles; la atención urgente no implica gratuidad."
   - q: ¿Cuánto cuesta el ESTA?
     a: Según la CBP, 40,62 USD por cada nueva solicitud (artículo de ayuda publicado el 1 de diciembre de 2026). Solicítalo solo en la web oficial esta.cbp.dhs.gov.
   - q: ¿Cuánto tiempo es válido el ESTA?
-    a: Dos años desde la aprobación, o hasta que caduque el pasaporte si es antes, para varios viajes. Cada estancia con el Visa Waiver Program está limitada a 90 días.
-answer: "No, el ESTA no exige seguro de viaje: cuesta **40,62 USD**, es válido **dos años** (o hasta que caduque el pasaporte) y permite estancias de hasta 90 días (CBP, 1 de diciembre de 2026). Pero los hospitales de EE. UU. cobran todo a los visitantes, así que elige una cobertura médica alta. En nuestra comparativa del 10 de diciembre de 2026, dos semanas en EE. UU. para una persona de 35 años residente en España, con al menos 300.000 € de gastos médicos, costaban desde **44,30 €**."
+    a: "Generalmente dos años o hasta el vencimiento del pasaporte, con excepciones por nacionalidad. Cada estancia admitida con el Visa Waiver Program se limita a 90 días."
+answer: "El ESTA no exige seguro de viaje. La CBP indica una tasa de **40,62 USD**, validez generalmente de dos años o hasta el vencimiento del pasaporte y estancias de hasta 90 días, con excepciones y sin garantía de admisión. La atención médica en EE. UU. puede generar facturas elevadas. El 10 de diciembre de 2026 una consulta para una persona de 35 años residente en España, del 1 al 14 de marzo de 2027, sin cancelación y con al menos 300.000 € para gastos médicos, partía de **44,30 €**."
 quoteWidget: true
 priceTable: true
 ---
@@ -40,7 +40,7 @@ El ESTA (Electronic System for Travel Authorization) es el permiso digital neces
 | Punto | Información de la U.S. Customs and Border Protection |
 | --- | --- |
 | Tasa | 40,62 USD por cada nueva solicitud |
-| Validez | Dos años desde la aprobación, o hasta que caduque el pasaporte si es antes |
+| Validez | Generalmente dos años o hasta que caduque el pasaporte, con excepciones por nacionalidad |
 | Duración de cada estancia | Máximo 90 días con el Visa Waiver Program |
 | Cuándo solicitarlo | La CBP recomienda hacerlo al reservar el viaje |
 | Dónde solicitarlo | Solo en la web oficial esta.cbp.dhs.gov |
@@ -56,7 +56,7 @@ No existe una obligación legal de presentar un seguro de viaje para obtener el 
 Al comparar opciones, asegúrate de que tu póliza contemple los siguientes aspectos críticos:
 
 - Gastos médicos: Busca límites muy altos, preferiblemente de millones o sin límite, dado el coste de la sanidad privada en EE. UU.
-- Repatriación: Debe incluir el traslado sanitario sin límites de coste.
+- Repatriación: Compara el límite y quién autoriza u organiza el traslado sanitario.
 - Inclusión geográfica: Verifica que la póliza cubra explícitamente Estados Unidos y Canadá, ya que algunas coberturas «mundiales» los excluyen si no se seleccionan específicamente.
 - Franquicia: Considera cuánto deberás abonar tú en caso de siniestro.
 - Enfermedades preexistentes: Es vital declararlas correctamente. Consulta nuestra información sobre [seguro de viaje con enfermedades preexistentes](key:pre-existing).

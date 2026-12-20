@@ -32,7 +32,7 @@ Viajar a Cuba requiere una planificación detallada, especialmente en lo que res
 
 ## Requisitos sanitarios y cobertura médica
 
-Es importante recordar que la Tarjeta Sanitaria Europea (TSE) no tiene validez en Cuba. El Ministerio de Asuntos Exteriores advierte sobre las posibles limitaciones en los suministros médicos locales, por lo que es vital contratar una póliza con una cobertura de gastos médicos amplia. Antes de formalizar tu seguro, consulta las recomendaciones oficiales en la web del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) para conocer la situación actualizada del país.
+La TSE no tiene validez en Cuba. El Ministerio de Exteriores indica que los viajeros españoles deben llevar seguro médico aceptado en el país, además de pasaporte, visado, código QR y billete de ida y vuelta; verifica las condiciones de tu nacionalidad. El Ministerio de Asuntos Exteriores advierte sobre las posibles limitaciones en los suministros médicos locales, por lo que es vital contratar una póliza con una cobertura de gastos médicos amplia. Antes de formalizar tu seguro, consulta las recomendaciones oficiales en la web del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) para conocer la situación actualizada del país.
 
 Si padeces alguna patología previa o sigues un tratamiento médico, es indispensable que consultes por escrito a la aseguradora si las complicaciones derivadas de estas condiciones están cubiertas. Existe una diferencia clara entre una urgencia médica inesperada y la atención programada, siendo esta última generalmente excluida de las pólizas de viaje.
 
@@ -52,7 +52,7 @@ Al comparar opciones, presta atención a los límites de gastos médicos, la exi
 
 Si decides contratar un [seguro de cancelación](key:cancellation), evalúa con precisión qué importes podrías perder en caso de anulación. Revisa cuidadosamente los motivos cubiertos, el plazo máximo para contratar la póliza y las causas excluidas. Recuerda que, si un servicio es cancelado por el propio organizador, este suele regirse por sus propias políticas de devolución.
 
-Para enriquecer tu estancia, puedes explorar diversas [visitas y traslados](page:experiences?q=Cuba) a través de Viator, quien gestiona directamente las reservas y pagos. Asimismo, si viajas en una etapa de jubilación, te recomendamos consultar opciones específicas de [seguros por edad](product:senior) para obtener una protección más adaptada.
+Para enriquecer tu estancia, puedes explorar diversas [visitas y traslados](page:experiences?q=Cuba) a través de Viator, que gestiona directamente las reservas y pagos; Voyelis puede recibir una comisión. Asimismo, si viajas en una etapa de jubilación, te recomendamos consultar opciones específicas de [seguros por edad](product:senior) para obtener una protección más adaptada.
 
 ## Cómo comparar tu seguro
 

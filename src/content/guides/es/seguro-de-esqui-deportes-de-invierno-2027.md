@@ -23,28 +23,28 @@ picks:
       items:
         - name: "Go Protect"
           insurer: "Mutuaide"
-          badge: "Esquí incluido"
+          badge: "Actividad por confirmar"
           points:
             - "Deportes de riesgo indicados como cubiertos"
             - "Gastos médicos hasta 300.000 €, búsqueda y rescate hasta 10.000 €"
             - "Cancelación por cualquier motivo justificado, hasta 12.000 €"
-            - "Para viajeros de hasta 99 años"
+            - "Edad máxima del catálogo: 99 años; sujeta a elegibilidad"
         - name: "SafeTrip Tourism"
           insurer: "AIG"
-          badge: "Límite médico más alto"
+          badge: "Límite médico del catálogo"
           points:
-            - "Acepta viajeros de hasta 98 años"
+            - "Edad máxima del catálogo: 98 años; sujeta a elegibilidad"
             - "Gastos médicos hasta 500.000 €, repatriación a coste real"
             - "Enfermedades preexistentes indicadas como cubiertas (con condiciones)"
             - "Cancelación hasta 12.000 € e interrupción del viaje"
         - name: "WorldSecure Platinum"
           insurer: "MGEN"
-          badge: "Cobertura amplia"
+          badge: "Consultar actividades"
           points:
             - "Deportes de riesgo indicados como cubiertos"
             - "Cancelación hasta el precio del viaje, máx. 9.000 €"
             - "Gastos médicos hasta 300.000 €"
-            - "Para viajeros de hasta 65 años"
+            - "Edad máxima del catálogo: 65 años; sujeta a elegibilidad"
 related: [evacuation-repatriation, cancellation, ehic, annual]
 sources:
   - title: "Italia — Decreto legislativo 40/2021 sobre seguridad en los deportes de invierno (italiano)"
@@ -62,11 +62,11 @@ faqs:
     a: "Sí. Según el decreto legislativo italiano 40/2021, quien esquía en pistas de esquí alpino debe tener un seguro de responsabilidad civil, y la estación debe ofrecer uno al comprar el forfait. Un seguro de viaje con responsabilidad civil puede servir si cubre el esquí."
   - q: ¿Pagaré una franquicia si tengo un accidente esquiando?
     a: "A menudo sí. Muchas pólizas aplican una franquicia a los gastos médicos, al equipaje o al material. El importe depende de la póliza y de cada garantía: consúltalo en la oferta antes de contratar."
-answer: "en la nieve el riesgo de accidente es mayor que en la playa, y lo caro suele ser el rescate, no el tratamiento. Elige una póliza que cite el esquí como cubierto, con gastos médicos altos, un límite propio de **búsqueda y rescate**, repatriación y responsabilidad civil. Revisa las reglas del fuera de pista y la **franquicia** de cada garantía."
+answer: "El rescate y la repatriación tras un accidente de esquí pueden ser costosos. Verifica que la actividad concreta esté incluida, con límites propios de **búsqueda y rescate**, gastos médicos, repatriación y responsabilidad civil. Revisa las condiciones del fuera de pista y la franquicia."
 quoteWidget: true
 ---
 
-Planificar una escapada a la nieve requiere más que elegir el destino y el equipo. La realidad de los deportes de invierno es que el riesgo de sufrir un accidente es significativamente mayor que en otros entornos vacacionales, y los costes asociados, especialmente el rescate y la repatriación, pueden ser muy elevados. Un seguro de viaje estándar a menudo no es suficiente; necesitas una póliza que contemple específicamente los deportes de invierno.
+Planificar una escapada a la nieve requiere más que elegir el destino y el equipo. En deportes de invierno, el rescate y la repatriación tras un accidente pueden generar gastos importantes. Un seguro de viaje estándar a menudo no es suficiente; necesitas una póliza que contemple específicamente los deportes de invierno.
 
 ## Lo que realmente importa en la nieve
 
@@ -110,4 +110,4 @@ Las vacaciones de esquí suelen reservarse con mucha antelación. Un [seguro de 
 
 ## Cómo comparar tu seguro
 
-Al utilizar nuestro comparador, asegúrate de marcar la opción de deportes de riesgo. Analiza los límites de gastos médicos, la partida específica para búsqueda y rescate, y la responsabilidad civil. Revisa siempre la franquicia aplicada a cada garantía. Recuerda que Voyelis es una plataforma de comparación; las pólizas son vendidas y gestionadas por HelloSafe.
+Al utilizar nuestro comparador, asegúrate de marcar la opción de deportes de riesgo. Analiza los límites de gastos médicos, la partida específica para búsqueda y rescate, y la responsabilidad civil. Revisa siempre la franquicia aplicada a cada garantía. Recuerda que Voyelis es una plataforma de comparación; HelloSafe actúa como intermediario y la aseguradora proporciona las garantías conforme al contrato.

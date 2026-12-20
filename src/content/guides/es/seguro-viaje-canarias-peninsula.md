@@ -29,7 +29,7 @@ Aunque las Islas Canarias forman parte de España, planificar un viaje desde la 
 
 ## Planificación de la cobertura
 
-Al ser residente en España, dispones de acceso a la sanidad pública nacional. Sin embargo, un seguro de viaje privado puede ofrecer ventajas adicionales, como la repatriación sanitaria, el traslado en condiciones especiales o la cobertura de gastos de cancelación. Al comparar pólizas, asegúrate de que el contrato sea válido para residentes en España viajando dentro del territorio nacional. Verifica siempre la distancia mínima requerida desde tu domicilio habitual para que las coberturas sean efectivas y revisa si el seguro incluye los traslados frecuentes entre islas.
+Si tienes derecho a la asistencia sanitaria pública española, puedes utilizarla también en Canarias. Sin embargo, un seguro de viaje privado puede ofrecer ventajas adicionales, como la repatriación sanitaria, el traslado en condiciones especiales o la cobertura de gastos de cancelación. Al comparar pólizas, asegúrate de que el contrato sea válido para residentes en España viajando dentro del territorio nacional. Verifica siempre la distancia mínima requerida desde tu domicilio habitual para que las coberturas sean efectivas y revisa si el seguro incluye los traslados frecuentes entre islas.
 
 ## Consideraciones para traslados y actividades
 

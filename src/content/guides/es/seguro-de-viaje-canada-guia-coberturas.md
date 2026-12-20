@@ -27,7 +27,7 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-La sanidad en Canadá es de alta calidad para sus residentes, pero resulta extremadamente costosa para los visitantes internacionales. Los planes provinciales de salud no cubren a los extranjeros y la Seguridad Social española no tiene convenios de asistencia sanitaria recíproca en este país, por lo que cualquier percance médico debe ser abonado directamente por el viajero. Aunque el seguro no es un requisito legal para una visita turística estándar, es una medida de prudencia financiera esencial. Recuerda que, si bien puedes comparar opciones, la compra final se realiza a través de un intermediario como HelloSafe.
+La sanidad en Canadá es de alta calidad para sus residentes, pero resulta extremadamente costosa para los visitantes internacionales. Los visitantes sin derecho a los planes provinciales pueden recibir facturas por atención médica; la TSE no se aplica en Canadá. Aunque el seguro no es un requisito legal para una visita turística estándar, es una medida de prudencia financiera esencial. Recuerda que, si bien puedes comparar opciones, la compra final se realiza a través de un intermediario como HelloSafe.
 
 ## La realidad de los costes médicos
 
@@ -35,12 +35,12 @@ En Canadá, los hospitales aplican tarifas de no residente que pueden ascender a
 
 ## Requisitos para el súper visado
 
-Los padres y abuelos de ciudadanos o residentes permanentes canadienses pueden optar al "súper visado" para estancias prolongadas. En este caso, el seguro médico no es opcional, sino un requisito estricto impuesto por el IRCC. Según la normativa vigente, el seguro debe cumplir estas condiciones:
+Los padres y abuelos de anfitriones que cumplen los requisitos del IRCC pueden optar al "súper visado" para estancias prolongadas. En este caso, el seguro médico no es opcional, sino un requisito estricto impuesto por el IRCC. Según la normativa vigente, el seguro debe cumplir estas condiciones:
 
 - Una cobertura mínima de 100.000 CAD para gastos de urgencia.
 - Una validez mínima de un año desde la fecha de entrada al país.
 - Cobertura integral que incluya atención médica, hospitalización y repatriación.
-- Desde enero de 2025, es posible contratar pólizas con aseguradoras fuera de Canadá, siempre que cumplan los requisitos de solvencia.
+- Desde enero de 2025, es posible contratar pólizas con aseguradoras fuera de Canadá, siempre que estén admitidas conforme a los requisitos específicos del IRCC, incluida la autorización pertinente y la emisión de la póliza para actividad aseguradora en Canadá.
 
 Es fundamental revisar la cláusula de estabilidad para enfermedades preexistentes, ya que muchas pólizas excluyen dolencias no estables. Si buscas opciones adaptadas, revisa el [seguro de viaje para mayores](product:senior) para encontrar coberturas específicas.
 
@@ -56,4 +56,4 @@ Es fundamental revisar la cláusula de estabilidad para enfermedades preexistent
 
 ## Consejos prácticos de planificación
 
-Antes de salir, recuerda que la mayoría de viajeros exentos de visado que llegan en avión deben tramitar la eTA (autorización electrónica de viaje). Aunque en las visitas turísticas estándar no se solicita el seguro en la frontera, contar con él es la única forma de evitar una deuda médica inasumible. Si vas a practicar deportes de invierno en lugares como Whistler o Banff, asegúrate de que tu póliza cubra específicamente el esquí en pista o actividades de mayor riesgo como el heliesquí, que suelen requerir una extensión adicional. Para más información oficial, puedes consultar las [recomendaciones de viaje del Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Canada) y los detalles sobre el [súper visado en el portal del IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/parent-grandparent-super-visa/get-documents.html).
+Antes de salir, recuerda que la mayoría de viajeros exentos de visado que llegan en avión deben tramitar la eTA (autorización electrónica de viaje). Aunque en las visitas turísticas estándar no se solicita el seguro en la frontera, conviene comparar la asistencia médica y repatriación según el riesgo financiero. Si vas a practicar deportes de invierno en lugares como Whistler o Banff, asegúrate de que tu póliza cubra específicamente el esquí en pista o actividades de mayor riesgo como el heliesquí, que suelen requerir una extensión adicional. Para más información oficial, puedes consultar las [recomendaciones de viaje del Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Canada) y los detalles sobre el [súper visado en el portal del IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/parent-grandparent-super-visa/get-documents.html).

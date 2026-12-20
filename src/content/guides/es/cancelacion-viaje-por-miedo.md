@@ -19,13 +19,13 @@ faqs:
   - q: ¿Me reembolsará el seguro si cancelo por miedo?
     a: No con una cobertura de cancelación estándar. El miedo, la preocupación por el destino o cambiar de opinión no son causas cubiertas. La cancelación por cualquier motivo, si está disponible, puede reembolsar un porcentaje.
   - q: ¿Y si Exteriores desaconseja viajar después de reservar?
-    a: Algunas pólizas cubren la cancelación si la recomendación se publica después de contratar. En un viaje combinado, la ley permite resolver sin penalización ante circunstancias inevitables y extraordinarias.
+    a: "Algunas pólizas incluyen este motivo con condiciones. En viajes combinados, pueden existir derechos de resolución sin penalización si hay circunstancias inevitables y extraordinarias en el destino que afectan significativamente a la ejecución o al transporte hasta allí."
   - q: ¿Es causa cubierta un trastorno de ansiedad?
     a: Una enfermedad diagnosticada que, según un médico, te impide viajar puede cubrirse en algunas pólizas, según las reglas de preexistentes. El miedo general a un destino, no.
 updatedDate: 2026-12-20
 ---
 
-La respuesta corta es negativa: una póliza de cancelación de viaje estándar no contempla el miedo a viajar como un motivo válido para el reembolso. Sentimientos como la preocupación ante posibles atentados, brotes de enfermedades o la inestabilidad política en el destino se consideran decisiones personales y no sucesos imprevistos o comprobables. Para que un seguro de cancelación sea efectivo, debe existir un hecho objetivo, documentado y ajeno a tu voluntad, como una enfermedad, un accidente o el fallecimiento de un familiar.
+La respuesta corta es negativa: una póliza de cancelación de viaje estándar no contempla el miedo a viajar como un motivo válido para el reembolso. Sentimientos como la preocupación ante posibles atentados, brotes de enfermedades o la inestabilidad política en el destino se consideran decisiones personales y no sucesos imprevistos o comprobables. En la cancelación convencional, debe concurrir un motivo amparado por el contrato, normalmente documentado, como una enfermedad, accidente o fallecimiento en las circunstancias previstas.
 
 ## Por qué el miedo no es una causa cubierta
 
@@ -54,4 +54,4 @@ Si tu intención es desistir del viaje, no tomes una decisión precipitada. Sigu
 
 ## Recomendación final
 
-Si para ti la flexibilidad es un factor determinante al organizar tus vacaciones, la mejor estrategia es contratar una póliza con cobertura de [cancelación por cualquier motivo](key:cfar) o priorizar reservas que permitan la cancelación gratuita. Recuerda que el seguro de cancelación estándar no está diseñado para cubrir las dudas o el cambio de opinión del viajero. HelloSafe actúa como intermediario en la compra de seguros, mientras que los servicios de experiencias y traslados son gestionados por Viator.
+Si para ti la flexibilidad es un factor determinante al organizar tus vacaciones, valora reservas flexibles o una cobertura de [cancelación por cualquier motivo](key:cfar) si existe para tu residencia y perfil, comprobando porcentajes, plazos y exclusiones. Recuerda que el seguro de cancelación estándar no está diseñado para cubrir las dudas o el cambio de opinión del viajero. HelloSafe actúa como intermediario en la compra de seguros, y las experiencias se reservan por separado a través de Viator. Voyelis puede recibir comisión por reservas o contrataciones mediante sus enlaces.

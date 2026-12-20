@@ -26,7 +26,7 @@ La respuesta corta es sí: merece la pena cuando un imprevisto médico, un accid
 
 ## El pilar fundamental: asistencia médica y repatriación
 
-Es un error común pensar que la sanidad pública española o europea es suficiente en el extranjero. La Seguridad Social no ofrece cobertura fuera de nuestras fronteras, salvo en países con convenios específicos. En Europa, la Tarjeta Sanitaria Europea (TSE) permite el acceso a la sanidad pública en igualdad de condiciones que los residentes, pero no cubre la sanidad privada, la repatriación ni el transporte sanitario urgente. Consulta nuestra guía sobre [Tarjeta Sanitaria Europea o seguro](key:ehic) para entender sus limitaciones. Un solo ingreso hospitalario en países con sanidad privada costosa puede superar con creces el coste de años de primas de seguro.
+Es un error común pensar que la sanidad pública española o europea es suficiente en el extranjero. Si tienes derecho a la TSE, puedes recibir atención médicamente necesaria del sistema público durante estancias temporales en los países participantes, con las reglas y copagos locales. No cubre asistencia privada ni repatriación; comprueba el transporte sanitario según el sistema local. Consulta nuestra guía sobre [Tarjeta Sanitaria Europea o seguro](key:ehic) para entender sus limitaciones. Un solo ingreso hospitalario en países con sanidad privada costosa puede superar con creces el coste de años de primas de seguro.
 
 ## Coberturas opcionales: ¿cuándo añadirlas?
 
@@ -37,7 +37,7 @@ No todos los viajes requieren las mismas garantías. Evalúa si realmente necesi
 | [Cancelación](key:cancellation) | Has realizado pagos por adelantado que no son reembolsables |
 | Equipaje | Llevas objetos de valor que no están protegidos por otras pólizas |
 | Retraso y conexión | Tu itinerario es ajustado o incluye múltiples escalas |
-| Responsabilidad civil | Vas a realizar actividades como esquiar, conducir o alquilar material |
+| Responsabilidad civil | Vas a realizar actividades como esquiar o alquilar material (la responsabilidad civil del automóvil requiere cobertura independiente) |
 
 ## ¿Cuándo es menos necesario?
 
@@ -45,7 +45,7 @@ Existen situaciones donde el seguro puede no ser prioritario, como en un viaje c
 
 ## ¿Es obligatorio contratarlo?
 
-Aunque en muchos destinos es una elección personal, en otros casos es un requisito indispensable para entrar al país. Ciertos visados, programas de entrada y el propio espacio Schengen pueden exigir una póliza con coberturas mínimas. Infórmate siempre sobre [¿es obligatorio el seguro de viaje?](key:mandatory) antes de realizar cualquier reserva.
+Aunque en muchos destinos es una elección personal, en otros casos es un requisito indispensable para entrar al país. Ciertos visados y requisitos de entrada pueden exigir una póliza con coberturas mínimas, como determinadas solicitudes de visado Schengen. Infórmate siempre sobre [¿es obligatorio el seguro de viaje?](key:mandatory) antes de realizar cualquier reserva.
 
 ## Conclusión: prioriza el riesgo financiero
 

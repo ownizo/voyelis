@@ -14,7 +14,7 @@ sources:
     url: https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_es.htm
 faqs:
   - q: ¿Cubre el seguro de viaje los daños al coche de alquiler?
-    a: Normalmente no. Los daños al vehículo los cubre el seguro de la empresa de alquiler (CDW), descontando tu franquicia. Algunas pólizas ofrecen como opción el reembolso de la franquicia.
+    a: "Normalmente no. Revisa si el contrato de alquiler incluye CDW, qué daños excluye y la franquicia aplicable. Algunas pólizas incluyen reembolso de franquicia sujeto a condiciones."
   - q: ¿Quién paga si hiero a alguien conduciendo en el extranjero?
     a: La responsabilidad civil del automóvil está excluida del seguro de viaje; la cubre el seguro obligatorio del vehículo contratado por la empresa de alquiler. Revisa el límite en el contrato.
   - q: ¿Están cubiertas mis lesiones tras un accidente en moto?
@@ -22,14 +22,14 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-Tras un accidente con un coche de alquiler en el extranjero, es fundamental entender que intervienen hasta tres tipos de seguros distintos. El seguro de viaje está diseñado para protegerte a ti y cubrir tu atención médica, siempre que se cumplan las condiciones de la póliza. Por otro lado, el seguro de la empresa de alquiler se encarga de los daños materiales del vehículo, descontando la franquicia, mientras que la responsabilidad civil del vehículo es la que cubre los daños causados a terceros.
+Tras un accidente con un coche de alquiler en el extranjero, es fundamental entender que intervienen hasta tres tipos de seguros distintos. El seguro de viaje está diseñado para protegerte a ti y cubrir tu atención médica, siempre que se cumplan las condiciones de la póliza. El contrato de alquiler puede incorporar una exención o cobertura de daños (CDW), con franquicia y exclusiones; la responsabilidad civil del automóvil responde frente a terceros dentro de los límites aplicables.
 
 ## Distribución de responsabilidades y gastos
 
 | Gasto | Responsable del pago |
 | --- | --- |
 | Tu atención médica | Seguro de viaje (gastos médicos) |
-| Daños al coche | Seguro de la empresa (CDW), menos franquicia |
+| Daños al coche | CDW si se incluye y el daño no está excluido; posible franquicia |
 | Tu franquicia | Tú, o una cobertura de reembolso de franquicia |
 | Daños a terceros | Seguro obligatorio del vehículo |
 | Grúa, coche de sustitución | Contrato de alquiler o asistencia en carretera |
@@ -42,10 +42,10 @@ Tu seguro de viaje solo cubrirá tus gastos médicos si cumples estrictamente co
 
 - Disponer de un permiso de conducir válido para la categoría del vehículo en el país de destino (fuera de la UE, es frecuente que se requiera el permiso internacional).
 - El uso obligatorio de casco en caso de accidentes en moto.
-- No haber consumido alcohol ni drogas por encima de los límites legales; para más detalles, consulta nuestra guía sobre [alcohol y seguro de viaje](key:alcohol).
+- Cumplir tanto la normativa local como las exclusiones de alcohol o drogas del contrato; para más detalles, consulta nuestra guía sobre [alcohol y seguro de viaje](key:alcohol).
 - Evitar actividades excluidas como carreras o conducción todoterreno fuera de vías autorizadas.
 
-Los accidentes en moto en destinos como [Tailandia](key:thailand) y [Bali](key:bali) representan una de las causas más frecuentes de rechazo de siniestros por incumplimiento de estas condiciones.
+En destinos como [Tailandia](key:thailand) y [Bali](key:bali), comprueba expresamente que la conducción de motos o scooters esté admitida por tu póliza y los requisitos locales.
 
 ## Pasos a seguir tras un accidente
 

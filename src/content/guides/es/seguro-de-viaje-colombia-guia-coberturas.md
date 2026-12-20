@@ -30,7 +30,7 @@ Viajar a Colombia para explorar destinos como Bogotá, Medellín, Cartagena o el
 
 ## Sanidad y requisitos de entrada
 
-La asistencia sanitaria en Colombia para extranjeros se gestiona principalmente a través de centros privados. Es vital que tu póliza incluya una cobertura amplia de gastos médicos y, preferiblemente, el pago directo al hospital para evitar desembolsos iniciales. Antes de viajar, consulta siempre las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) para conocer la situación actual. Si padeces alguna patología crónica o tomas medicación, verifica por escrito si tu póliza cubre complicaciones derivadas de enfermedades preexistentes, ya que la atención programada suele estar excluida.
+La TSE no se aplica en Colombia; comprueba el acceso y los costes de los centros sanitarios públicos o privados. Es vital que tu póliza incluya una cobertura amplia de gastos médicos y, preferiblemente, el pago directo al hospital para evitar desembolsos iniciales. Antes de viajar, consulta siempre las recomendaciones del [Ministerio de Asuntos Exteriores](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx) para conocer la situación actual. Si padeces alguna patología crónica o tomas medicación, verifica por escrito si tu póliza cubre complicaciones derivadas de enfermedades preexistentes, ya que la atención programada suele estar excluida.
 
 ## Aspectos clave para tu itinerario
 
@@ -45,12 +45,12 @@ Al organizar tu viaje, ten en cuenta las particularidades del terreno y las dist
 No todas las pólizas ofrecen las mismas garantías. Al comparar, presta atención a los siguientes puntos:
 
 1. Gastos médicos: Verifica el límite máximo de cobertura y si existe franquicia.
-2. Garantía de pago: Asegúrate de que la aseguradora gestione el pago directo a los centros médicos.
+2. Garantía de pago: Consulta cuándo puede coordinar una garantía de pago y cuándo procede el reembolso.
 3. Procedimiento de asistencia: Guarda siempre los teléfonos de contacto de la aseguradora y solicita autorización antes de recibir cualquier atención que no sea una urgencia vital.
 4. Motivos de cancelación: Si contratas un seguro de cancelación, revisa los motivos tasados que permiten recuperar tu dinero y el plazo en el que debes contratar la póliza tras realizar la primera reserva.
 
-Si buscas actividades específicas, puedes explorar [visitas y traslados](page:experiences?q=Colombia) a través de Viator. Para viajeros de mayor edad, es recomendable consultar opciones de [seguros por edad](product:senior) que se ajusten a necesidades específicas.
+Si buscas actividades específicas, puedes explorar [visitas y traslados](page:experiences?q=Colombia) a través de Viator, que gestiona las reservas y el pago; Voyelis puede recibir una comisión. Para viajeros de mayor edad, es recomendable consultar opciones de [seguros por edad](product:senior) que se ajusten a necesidades específicas.
 
 ## Obtén ofertas para tu viaje
 
-Para obtener una comparativa precisa, deberás indicar tu país de residencia, las fechas exactas de tu viaje y la edad de todos los asegurados. Recuerda que las primas y la disponibilidad pueden variar. Voyelis facilita la comparación de pólizas comercializadas por HelloSafe, actuando como intermediario. Lee siempre las condiciones generales y particulares de la póliza antes de realizar la compra para entender qué está cubierto y qué no.
+Para obtener una comparativa precisa, deberás indicar tu país de residencia, las fechas exactas de tu viaje y la edad de todos los asegurados. Recuerda que las primas y la disponibilidad pueden variar. Voyelis facilita una comparación informativa de pólizas comercializadas a través de HelloSafe, que actúa como intermediario. Lee siempre las condiciones generales y particulares de la póliza antes de realizar la compra para entender qué está cubierto y qué no.

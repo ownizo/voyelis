@@ -24,7 +24,7 @@ seoTitle: "Alternativas a viajes IMSERSO: opciones y consejos de viaje"
 updatedDate: 2026-12-20
 ---
 
-El programa del IMSERSO cuenta con requisitos específicos y un número limitado de plazas cada temporada. Si no has logrado obtener una plaza o prefieres explorar otras modalidades de viaje, es fundamental comparar las ofertas comerciales disponibles en el mercado, diferenciándolas claramente de los programas públicos.
+El programa del IMSERSO cuenta con requisitos específicos y un número limitado de plazas cada temporada; consulta los requisitos vigentes en la web oficial del Imserso antes de solicitar plaza. Si no has logrado obtener una plaza o prefieres explorar otras modalidades de viaje, es fundamental comparar las ofertas comerciales disponibles en el mercado, diferenciándolas claramente de los programas públicos.
 
 ## Estrategias para comparar itinerarios
 

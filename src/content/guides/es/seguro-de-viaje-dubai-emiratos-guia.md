@@ -27,7 +27,7 @@ faqs:
 updatedDate: 2026-12-20
 ---
 
-La asistencia sanitaria en Emiratos Árabes Unidos es de alta calidad, pero se basa exclusivamente en un sistema de hospitales privados con costes elevados para los extranjeros. Al no existir convenios de reciprocidad con la Seguridad Social española, cualquier atención médica debe ser abonada por el paciente o cubierta por una póliza privada. Antes de viajar, es fundamental entender si tu entrada requiere una cobertura específica.
+La asistencia sanitaria en Emiratos Árabes Unidos es de alta calidad, pero incluye centros públicos y privados, con posibles facturas elevadas para visitantes sin cobertura. Al no existir convenios de reciprocidad con la Seguridad Social española, cualquier atención médica debe ser abonada por el paciente o cubierta por una póliza privada. Antes de viajar, es fundamental entender si tu entrada requiere una cobertura específica.
 
 ## ¿Es obligatorio el seguro de viaje?
 
@@ -35,13 +35,13 @@ La obligatoriedad depende directamente de tu nacionalidad y del tipo de visado:
 
 - **Entrada sin visado:** Los ciudadanos españoles y de otros países europeos que acceden sin visado para estancias cortas no suelen tener que presentar un seguro en el control fronterizo. Sin embargo, viajar sin él supone asumir riesgos financieros significativos.
 - **Visados de turista o visita:** Si tramitas tu entrada a través de una aerolínea, hotel o patrocinador, es habitual que la solicitud del visado exija presentar un seguro médico válido en Emiratos.
-- **Visado de turista de cinco años:** Este visado de entradas múltiples tiene requisitos específicos que suelen exigir un seguro médico emitido directamente en Emiratos. Consulta siempre el [Portal del Gobierno de Emiratos](https://u.ae/en/information-and-services/visa-and-emirates-id) para verificar las condiciones actuales.
+- **Visado de turista de cinco años:** Para este visado de entradas múltiples, la ICP especifica un seguro médico emitido en Emiratos con vigencia de 180 días; verifica los requisitos al solicitarlo. Consulta siempre el [Portal del Gobierno de Emiratos](https://u.ae/en/information-and-services/visa-and-emirates-id) para verificar las condiciones actuales.
 
 Para obtener más información sobre los criterios generales, puedes consultar nuestra guía sobre [¿es obligatorio el seguro de viaje?](key:mandatory).
 
 ## La realidad sanitaria en Dubái y Abu Dabi
 
-Los centros médicos en Dubái y Abu Dabi son modernos y cuentan con personal que habla inglés, pero operan bajo un modelo de pago privado. En caso de hospitalización, los centros suelen solicitar una garantía de pago antes de proceder con el ingreso. Es vital que tu póliza incluya el pago directo a centros médicos para evitar adelantar grandes sumas de dinero.
+Los centros médicos en Dubái y Abu Dabi son modernos y cuentan con personal que habla inglés, pero operan bajo un modelo de pago privado. En caso de hospitalización, los centros suelen solicitar una garantía de pago antes de proceder con el ingreso. Comprueba si la asistencia puede gestionar una garantía de pago con el centro y qué gastos deberías adelantar.
 
 ## Riesgos locales y coberturas recomendadas
 

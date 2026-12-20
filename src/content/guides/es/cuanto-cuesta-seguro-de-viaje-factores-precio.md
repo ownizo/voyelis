@@ -26,12 +26,12 @@ faqs:
     a: Solo si su límite médico, su repatriación y sus exclusiones encajan con tu viaje. Compara primero coberturas y después precio.
 compare:
   purpose: leisure
-answer: "Para un viajero de 35 años residente en España, un seguro de viaje de dos semanas con al menos 300.000 € de gastos médicos costaba **desde 33,34 € (Italia, Tailandia)** y **desde 44,30 € (Estados Unidos)** en nuestro comparador el 10 de diciembre de 2026; la oferta mediana estaba entre 55 y 95 €. El precio depende sobre todo del destino, la edad, la duración del viaje y la cobertura de cancelación."
+answer: "En una consulta histórica del 10 de diciembre de 2026 para una persona de 35 años residente en España, del 1 al 14 de marzo de 2027 y sin cancelación, las ofertas con al menos 300.000 € de gastos médicos partían de **33,34 € (Italia y Tailandia)** y **44,30 € (Estados Unidos)**. Consulta las condiciones y precios actuales para tu perfil."
 quoteWidget: true
 priceTable: true
 ---
 
-No existe un precio único para un seguro de viaje; el coste varía significativamente según el perfil del viajero y el destino. Para un viajero de 35 años residente en España, un seguro de viaje de dos semanas con al menos 300.000 € de gastos médicos costaba desde 33,34 € para destinos como Italia o Tailandia, y desde 44,30 € para Estados Unidos, según datos registrados el 10 de diciembre de 2026. La oferta mediana se situaba entre 55 y 95 €.
+No existe un precio único para un seguro de viaje; el coste varía según el perfil del viajero y el destino. Para un viajero de 35 años residente en España, un seguro de viaje de dos semanas con al menos 300.000 € de gastos médicos costaba desde 33,34 € para destinos como Italia o Tailandia, y desde 44,30 € para Estados Unidos, según datos registrados el 10 de diciembre de 2026. El ejemplo corresponde a un único viajero del 1 al 14 de marzo de 2027, sin cobertura de cancelación; no son tarifas garantizadas.
 
 ## Factores que determinan el precio
 
@@ -60,8 +60,8 @@ La inclusión de coberturas adicionales como deportes de aventura, objetos de va
 
 ## Aspectos donde no deberías ahorrar
 
-Nunca sacrifiques el límite de gastos médicos en viajes de largo radio ni la repatriación a coste real. Asimismo, es obligatorio declarar cualquier actividad de riesgo o antecedente médico previo; ocultar información puede invalidar tu póliza en caso de siniestro. Como indica la OCU, la asistencia en viaje es un pilar fundamental para evitar costes imprevistos.
+Nunca sacrifiques el límite de gastos médicos en viajes de largo radio ni la repatriación a coste real. Asimismo, responde con exactitud a las preguntas de la aseguradora y comprueba la admisión de actividades y antecedentes médicos; las consecuencias de una declaración incorrecta dependen del contrato y de la legislación aplicable. Como indica la OCU, la asistencia en viaje es un pilar fundamental para evitar costes imprevistos.
 
-En Voyelis, ordenamos las ofertas priorizando la calidad de la cobertura médica. Te recomendamos identificar primero las pólizas que ofrecen una protección sólida y, una vez seleccionadas, comparar sus precios finales.
+Voyelis permite comparar las ofertas facilitadas a través de HelloSafe; revisa límites, franquicias, exclusiones y condiciones, además del precio. Te recomendamos identificar primero las pólizas que ofrecen una protección sólida y, una vez seleccionadas, comparar sus precios finales.
 
 Para profundizar en tu decisión, consulta nuestras guías sobre [¿barato o mejor?](key:cheapest-vs-best), [¿merece la pena un seguro de viaje?](key:worth-it) y las ventajas de una [póliza anual](key:annual).

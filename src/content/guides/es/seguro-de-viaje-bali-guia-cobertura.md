@@ -22,16 +22,16 @@ faqs:
   - q: ¿Es obligatorio el seguro de viaje para Bali?
     a: No. A noviembre de 2026 Indonesia no exige seguro de viaje para la entrada turística. Quien visita Bali paga, eso sí, una tasa turística única de 150.000 IDR por persona, que no es un seguro.
   - q: ¿Cubre el seguro un accidente de moto en Bali?
-    a: Solo si tienes un permiso válido para motos en Indonesia (normalmente el permiso internacional con la categoría de moto), llevas casco y no has bebido. Si falta algo, la mayoría de pólizas lo rechaza.
+    a: "Comprueba si la moto está incluida, la categoría de permiso válida, casco y exclusiones de alcohol, cilindrada o actividad. Cumplir las normas locales no garantiza cobertura."
   - q: ¿Está cubierto el surf?
     a: El surf recreativo está incluido en muchas pólizas; otras lo tratan como deporte de riesgo. Revisa la lista de deportes o elige la opción de aventura.
 ---
 
-Bali es un destino que combina aventura y relax, pero su infraestructura sanitaria presenta limitaciones importantes. Aunque Indonesia no exige un seguro de viaje obligatorio para entrar al país, la realidad es que los centros médicos locales a menudo no tienen capacidad para tratar emergencias graves. En tales situaciones, el traslado en avión medicalizado a Yakarta, Singapur o Australia es una necesidad frecuente, lo que convierte a la cobertura de evacuación y repatriación en el pilar fundamental de cualquier póliza.
+Bali es un destino que combina aventura y relax, pero su infraestructura sanitaria presenta limitaciones importantes. Aunque Indonesia no exige un seguro de viaje obligatorio para entrar al país, la realidad es que los centros médicos locales a menudo no tienen capacidad para tratar emergencias graves. En tales situaciones, puede ser necesario un traslado médico a otro centro, incluso fuera de la isla, lo que convierte a la cobertura de evacuación y repatriación en el pilar fundamental de cualquier póliza.
 
 ## Sanidad y traslados médicos
 
-Las clínicas privadas en zonas como Denpasar, Kuta, Seminyak y Nusa Dua suelen atender a los turistas, pero exigen el pago por adelantado o una garantía directa de la aseguradora antes de iniciar cualquier tratamiento. Si te desplazas a Lombok, las islas Gili o Nusa Penida, los recursos médicos son aún más limitados y dependen de traslados en barco, lo que complica la atención inmediata. Por ello, es vital contratar una póliza que garantice el pago directo de los gastos médicos y cubra el coste real de una evacuación médica de emergencia.
+Las clínicas privadas en zonas como Denpasar, Kuta, Seminyak y Nusa Dua suelen atender a los turistas, y pueden solicitar un anticipo o garantía de pago según el centro y la situación clínica. Si te desplazas a Lombok, las islas Gili o Nusa Penida, los recursos médicos son aún más limitados y dependen de traslados en barco, lo que complica la atención inmediata. Por ello, es vital contratar una póliza que prevea la coordinación de un posible pago directo y cubra el coste real de una evacuación médica de emergencia.
 
 ## Tasa turística y requisitos de entrada
 
@@ -48,11 +48,11 @@ Al comparar opciones a través de HelloSafe, asegúrate de que tu póliza incluy
 
 ## El riesgo de conducir motos
 
-Los accidentes en moto son la principal causa de lesiones entre los turistas en Bali. Las aseguradoras son muy estrictas: para que un siniestro sea cubierto, debes poseer un permiso de conducir válido para motos (permiso internacional con la categoría de moto, acompañado de tu permiso nacional), llevar casco y no haber consumido alcohol. Si no cumples con estos requisitos, la aseguradora rechazará cualquier reclamación. Recuerda que el seguro de viaje cubre tus lesiones, pero no los daños al vehículo; para ello, consulta nuestra guía sobre [accidente con vehículo de alquiler](key:rental-car).
+Conducir una moto en Bali implica riesgos que conviene evaluar antes de alquilar. Las aseguradoras son muy estrictas: para que un siniestro sea cubierto, debes poseer un permiso de conducir válido para motos (permiso internacional con la categoría de moto, acompañado de tu permiso nacional), llevar casco y no haber consumido alcohol. Si no cumples con estos requisitos, la aseguradora puede aplicar las exclusiones correspondientes. Recuerda que el seguro de viaje puede cubrir lesiones elegibles, pero normalmente no los daños al vehículo; para ello, consulta nuestra guía sobre [accidente con vehículo de alquiler](key:rental-car).
 
 ## Percances comunes: «Bali belly» y otros
 
-Las consultas por gastroenteritis (conocida localmente como «Bali belly»), infecciones por cortes con coral o mordeduras de animales (monos o perros, que requieren vacunación antirrábica) son frecuentes. Estos incidentes suelen cubrirse dentro de los gastos médicos, aunque algunas pólizas aplican una pequeña franquicia. Es fundamental conservar todas las facturas e informes médicos para gestionar el reembolso o la reclamación.
+Las consultas por gastroenteritis (conocida localmente como «Bali belly»), infecciones por cortes con coral o mordeduras de animales; ante una mordedura, busca evaluación médica urgente sobre la profilaxis antirrábica. Estos incidentes suelen cubrirse dentro de los gastos médicos, aunque algunas pólizas aplican una pequeña franquicia. Es fundamental conservar todas las facturas e informes médicos para gestionar el reembolso o la reclamación.
 
 Si viajas con alguna condición médica previa, revisa las cláusulas sobre [enfermedades preexistentes](key:pre-existing). Asimismo, si tienes más de 65 años, es recomendable buscar un [seguro de viaje para mayores](product:senior) que se adapte a tus necesidades específicas.
 
