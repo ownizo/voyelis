@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "12_individually_reviewed_remaining_guides_pending",
+  "status": "31_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -41,11 +41,15 @@
     },
     {
       "path": "src/content/guides/es/como-comparar-seguros-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-comparar-seguros-viaje-paso-a-paso",
+      "notes": "Reviewed comparison and medical disclosure scope; OCU, contract terms, payment and tool ranking qualified."
     },
     {
       "path": "src/content/guides/es/cuando-contratar-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cuando-contratar-seguro-de-viaje-plazos-recomendaciones",
+      "notes": "Reviewed timing, cancellation conditions, FAQ, and actual departure dates; OCU and contract terms."
     },
     {
       "path": "src/content/guides/es/cuanta-cobertura-medica-seguro-de-viaje.md",
@@ -67,15 +71,21 @@
     },
     {
       "path": "src/content/guides/es/donde-viajar-semana-santa-2027.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/planificacion-viajes-semana-santa-2027",
+      "notes": "BOE labour calendar and Easter date checked; clarified planning, commission and medical guarantees."
     },
     {
       "path": "src/content/guides/es/dos-seguros-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/contratar-dos-seguros-de-viaje-simultaneamente",
+      "notes": "BOE Insurance Contract Act article 32 verified; distinguished indemnity and fixed sums, clarified concurrent contracts and FAQ."
     },
     {
       "path": "src/content/guides/es/ees-etias-vuelo-perdido-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/ees-etias-vuelo-perdido-seguro-viaje-guia-2027",
+      "notes": "EU EES/ETIAS official sources checked; forecast, exemptions, expiry, delay rights and FAQ qualified."
     },
     {
       "path": "src/content/guides/es/equipaje-perdido-robado-seguro-de-viaje.md",
@@ -133,7 +143,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-por-cualquier-motivo.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica",
+      "notes": "NAIC CFAR and EU IPID checked; distinguished US examples and availability, percentage and notice conditions."
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-viaje-personas-mayores.md",
@@ -165,7 +177,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-anual.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-anual-multiviaje-guia-practica",
+      "notes": "Reviewed catalogue examples and annual coverage restrictions against prior EN/FR review and OCU; no blanket eligibility, clarified renewals/FAQ."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-argentina.md",
@@ -229,7 +243,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-desde-espana-2027.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-desde-espana-guia-2027",
+      "notes": "BOE calendar, EU TSE and Exteriores reviewed; unsupported ranking qualified, health questions and plan limits clarified."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-dubai-emiratos.md",
@@ -247,7 +263,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-enfermedades-preexistentes.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-y-enfermedades-preexistentes-guia-cobertura",
+      "notes": "Reviewed medical exclusions, health questions, FAQ and historical product picks against prior EN/FR evidence; no blanket acceptance."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-escapadas-fin-de-semana.md",
@@ -299,7 +317,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-jubilados-solos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-para-jubilados-viajeros-solos",
+      "notes": "Reviewed assistance, companion costs, residence and insurance availability for solo seniors."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-jubilados.md",
@@ -361,7 +381,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-organizado.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-viaje-organizado-guia",
+      "notes": "Your Europe package travel rights checked; organizer responsibility separate from insurer, commission disclosed."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-peru.md",
@@ -377,7 +399,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-puentes-festivos.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-puentes-festivos-guia",
+      "notes": "BOE 2027 calendar official direct reference; verified FAQ and coverage conditions."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-reino-unido.md",
@@ -413,11 +437,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-sudafrica.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-sudafrica-guia-coberturas",
+      "notes": "Spanish foreign ministry guidance for South Africa reviewed; qualified hospital deposit, entry, vaccine and vehicle insurance."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-sudeste-asiatico.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-sudeste-asiatico-guia-coberturas",
+      "notes": "Historical Asia fixture checked, official Spanish foreign ministry/Thai tourism authority entry guidance; visa, dengue, evacuation, exclusions, FAQ and answer qualified."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-tailandia.md",
@@ -425,7 +453,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-tarjeta-de-credito.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-de-viaje-tarjeta-de-credito-analisis-cobertura",
+      "notes": "Visa Code art 15 and OCU reviewed; distinguished card benefits and payment; qualified certificate, FAQ and answer."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-turquia.md",
@@ -441,11 +471,15 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-visitar-familia-latinoamerica.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viaje-visita-familia-latinoamerica",
+      "notes": "Spanish foreign ministry and EU TSE scope checked; qualified residence, duration and healthcare."
     },
     {
       "path": "src/content/guides/es/seguro-de-viaje-ya-en-el-extranjero.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/contratar-seguro-de-viaje-estando-ya-en-el-extranjero",
+      "notes": "Reviewed purchase while abroad, OCU, contract eligibility and waiting periods; FAQ and answer no unsupported automatic offer guarantees."
     },
     {
       "path": "src/content/guides/es/seguro-medico-viajar-europa.md",
@@ -465,7 +499,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-viajes-imserso-cobertura.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-viajes-imserso-cobertura-guia",
+      "notes": "IMSERSO manual and comparator separated; read entire page, no contractual guarantee."
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-chinos.md",
@@ -473,7 +509,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-indios.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-indios-guia",
+      "notes": "Visa Code and EEAS India cascade checked; evergreen metadata, exact Schengen duration and condition-specific historical product examples."
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-pakistanies.md",
@@ -568,5 +606,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 121
+  "remaining": 102
 }
