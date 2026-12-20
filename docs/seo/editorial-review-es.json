@@ -282,5 +282,172 @@
         "value": "      note: \"Revisa las exclusiones de Safe World y las de cada póliza de viaje único según tu residencia. Si ninguna oferta se ajusta, consulta un especialista; al retirar la cancelación del filtro no presupongas que está incluida.\""
       }
     ]
+  },
+  {
+    "from": "/es/guias/cuanta-cobertura-medica-seguro-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "un mínimo legal estricto, no una recomendación de cobertura para tu salud.",
+        "value": "el mínimo exigido por el Código de visados para las solicitudes sujetas a este requisito, no una recomendación médica universal."
+      },
+      {
+        "expected": "Si los gastos superan este tope, la diferencia corre por tu cuenta.",
+        "value": "Si los gastos cubiertos superan ese límite, tendrás que considerar cómo afrontar la diferencia; también pueden existir franquicias, exclusiones o coberturas complementarias."
+      },
+      {
+        "expected": "Escala de coberturas recomendadas",
+        "value": "Ejemplos orientativos de límites a comparar"
+      },
+      {
+        "expected": "Perfil de viaje recomendado",
+        "value": "Perfil de viaje orientativo"
+      },
+      {
+        "expected": "Máxima protección, especialmente en [EE. UU.](key:usa)",
+        "value": "Sin un límite fijo para determinados gastos cubiertos; comprobar condiciones, especialmente en [EE. UU.](key:usa)"
+      },
+      {
+        "expected": "La garantía de pago directo al hospital para evitar adelantar grandes sumas de dinero.",
+        "value": "Si existe la posibilidad de pago directo al hospital y con qué autorización; en ocasiones deberás adelantar gastos."
+      },
+      {
+        "expected": "En Voyelis, las ofertas se ordenan por defecto según el límite médico. Esto te permite evaluar rápidamente el equilibrio entre el nivel de protección y el precio.",
+        "value": "En Voyelis puedes comparar precios y límites de las ofertas disponibles, prestando atención a las condiciones."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Para viajes cortos por Europa suele bastar, sobre todo con la Tarjeta Sanitaria Europea. Para Estados Unidos, Canadá o destinos remotos con posible evacuación se agota rápido; conviene un límite alto o el gasto real.",
+        "value": "    a: \"No existe una cifra que garantice suficiencia. Considera los costes en destino, duración, exclusiones y la posible evacuación. La TSE, si tienes derecho, solo facilita asistencia pública médicamente necesaria en estancias temporales según las condiciones locales.\""
+      },
+      {
+        "expected": "    a: Normalmente menos de lo que se cree, porque los siniestros muy grandes son poco frecuentes. La diferencia es pequeña frente a una noche en la UCI.",
+        "value": "    a: \"Depende del perfil, destino y póliza. Compara cotizaciones reales para revisar la diferencia de prima, las franquicias y las exclusiones.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/repatriacion-evacuacion-medica",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Ambas operaciones son gestionadas exclusivamente por el equipo médico de la aseguradora, no por el asegurado, y representan uno de los gastos más elevados que puede afrontar una compañía. Un avión medicalizado intercontinental puede llegar a costar lo mismo que un coche, por lo que es vital verificar que tu póliza cubra el coste real, en lugar de establecer límites bajos que podrían dejarte desprotegido.",
+        "value": "El servicio de asistencia suele coordinar estos traslados con los médicos tratantes, según el contrato. Un traslado intercontinental puede ser costoso; revisa los límites, la autorización y qué transportes contempla la póliza."
+      },
+      {
+        "expected": "la asistencia debe ser siempre organizada y autorizada por la central de emergencias de la aseguradora.",
+        "value": "el contrato puede exigir que el traslado lo organice o autorice la asistencia. Si existe una urgencia vital, contacta con los servicios de emergencia locales y avisa al asegurador tan pronto como sea posible."
+      },
+      {
+        "expected": "o las [Indonesia](key:indonesia)",
+        "value": "o [Indonesia](key:indonesia)"
+      },
+      {
+        "expected": "la Seguridad Social no cubre la repatriación, por lo que contar con un seguro de viaje es la única garantía de no asumir estos costes personalmente.",
+        "value": "la Tarjeta Sanitaria Europea no cubre el regreso a tu país de residencia por motivos médicos. Un seguro puede cubrir costes de repatriación si el traslado cumple las condiciones y límites contratados."
+      },
+      {
+        "expected": "prioriza siempre aquellas que garanticen el coste real del servicio.",
+        "value": "compara los límites y modalidades de coste real, sin asumir que todos los traslados se indemnizarán."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: La mayoría de pólizas cubren la repatriación o el entierro local hasta un límite. Comprueba la cifra en el IPID.",
+        "value": "    a: \"Algunas pólizas contemplan repatriación de restos mortales o gastos de sepelio según condiciones. Revisa el IPID y la póliza para confirmar el límite, trámite y exclusiones.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-mayores-diabetes",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Seguro de viaje para mayores con diabetes: Guía de cobertura",
+        "value": "Diabetes y seguro de viaje para mayores: qué comprobar"
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "asegurarse de que las complicaciones imprevistas derivadas de tu condición estén efectivamente cubiertas por el contrato.",
+        "value": "confirmar si las complicaciones imprevistas relacionadas con tu diagnóstico están cubiertas, bajo qué condiciones y con qué límites."
+      },
+      {
+        "expected": "Es vital que no modifiques tu tratamiento habitual para intentar ajustarte a las condiciones de una póliza, ya que esto podría invalidar tu cobertura.",
+        "value": "No modifiques el tratamiento para ajustarte a una póliza: cualquier cambio debe decidirse con el profesional que te atiende. Comprueba sus indicaciones para viajar con insulina y material médico."
+      }
+    ],
+    "faqReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-embarazo",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Es fundamental entender que, para las aseguradoras, el embarazo no se considera una enfermedad. Por ello, la cobertura de un seguro de viaje estándar se limita exclusivamente a complicaciones imprevistas y urgentes, siempre que ocurran antes de una semana de gestación específica definida en cada póliza.",
+        "value": "El alcance de la protección depende de la póliza. Algunos contratos contemplan complicaciones imprevistas durante el embarazo, con límites de semanas de gestación, condiciones y exclusiones; no deben confundirse con un seguro de maternidad."
+      },
+      {
+        "expected": "La mayoría de las pólizas de asistencia en viaje ofrecen cobertura para situaciones de emergencia, tales como:",
+        "value": "Revisa si la póliza contempla estas situaciones, en qué condiciones y con qué límites:"
+      },
+      {
+        "expected": "el bebé no está cubierto por la póliza de la madre.",
+        "value": "un recién nacido no queda asegurado automáticamente por la póliza de la madre; confirma si existe cobertura específica para el parto prematuro y la atención neonatal."
+      },
+      {
+        "expected": "Si tienes diabetes gestacional o complicaciones previas, debes declararlas como",
+        "value": "Si el asegurador pregunta por diabetes gestacional o complicaciones previas, responde con precisión y revisa cómo se tratan como"
+      },
+      {
+        "expected": "El segundo trimestre suele considerarse el periodo más estable para viajar. No obstante, antes de reservar, ten en cuenta que las aerolíneas imponen sus propias restricciones, exigiendo certificados médicos a partir de ciertas semanas, especialmente en embarazos múltiples.",
+        "value": "La conveniencia de viajar depende de tu situación y del criterio de tu profesional sanitario. Antes de reservar, comprueba los requisitos de la aerolínea sobre semanas de gestación, certificados y embarazos múltiples."
+      },
+      {
+        "expected": "Recuerda que HelloSafe facilita la comparación de opciones, pero la cobertura final depende exclusivamente de la aseguradora elegida.",
+        "value": "Voyelis facilita la comparación, HelloSafe intermedia y la aseguradora determina las coberturas y condiciones aplicables."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"El embarazo no es una enfermedad: las revisiones y un parto normal no se cubren. Muchas pólizas cubren, en cambio, las complicaciones imprevistas hasta una semana de gestación concreta, que varía según la aseguradora.\"",
+        "value": "    a: \"Los controles rutinarios y el parto pueden estar excluidos; algunas pólizas cubren complicaciones imprevistas hasta una semana concreta. Confirma la cobertura en el contrato.\""
+      },
+      {
+        "expected": "    a: Normalmente no. Un bebé nacido durante el viaje no es asegurado de la póliza de los padres, por eso conviene no viajar al final del embarazo.",
+        "value": "    a: \"No asumas que el recién nacido esté cubierto. Comprueba expresamente la atención neonatal, parto prematuro y posibles gastos de regreso, y consulta al profesional sanitario antes de viajar.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-mayores-enfermedades-cronicas",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "que es lo que realmente protege un seguro de viaje.",
+        "value": "que puede estar cubierta solo cuando cumple las condiciones y exclusiones de la póliza."
+      },
+      {
+        "expected": "Solicita siempre una confirmación por escrito de que tu condición está contemplada.",
+        "value": "Solicita confirmación escrita del alcance de la cobertura y de las exclusiones relacionadas con tu condición."
+      }
+    ],
+    "faqReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-mayores-problemas-cardiacos",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Solicita siempre una confirmación sobre cómo se gestionan las posibles complicaciones, el traslado sanitario y la cancelación del viaje en caso de que el antecedente cardíaco provoque un siniestro.",
+        "value": "Solicita al asegurador una confirmación escrita del alcance de las garantías y exclusiones en relación con tus antecedentes, incluida la asistencia médica, el traslado y la cancelación, si está contratada."
+      },
+      {
+        "expected": "Obtén siempre la confirmación del asegurador",
+        "value": "Conserva la confirmación de las condiciones del asegurador"
+      }
+    ],
+    "faqReplacements": []
   }
 ]
