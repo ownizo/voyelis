@@ -1,32 +1,40 @@
 {
-  "generated": 34,
+  "generated": 32,
   "failed": [
     {
-      "file": "src/content/guides/es/dos-seguros-de-viaje.md",
+      "file": "src/content/guides/es/seguro-de-viaje-organizado.md",
       "error": "Body length or rewrite check failed"
     },
     {
-      "file": "src/content/guides/es/ees-etias-vuelo-perdido-seguro-de-viaje.md",
-      "error": "Unexpected new number: 5"
+      "file": "src/content/guides/es/seguro-de-viaje-puentes-festivos.md",
+      "error": "Unexpected new link: https://www.boe.es/eli/es/res/2026/10/08/(1; Unexpected new number: 3; Unexpected new number: 4"
     },
     {
-      "file": "src/content/guides/es/reserva-anticipada-verano-2027-seguro-de-viaje.md",
-      "error": "Unchanged editorial metadata: title; Unchanged editorial metadata: seoTitle; Unchanged editorial metadata: description"
+      "file": "src/content/guides/es/seguro-de-viaje-sudafrica.md",
+      "error": "Unexpected new number: 24"
     },
     {
-      "file": "src/content/guides/es/seguro-cancelacion-por-cualquier-motivo.md",
-      "error": "Markdown headings missing or flattened"
+      "file": "src/content/guides/es/seguro-de-viaje-sudeste-asiatico.md",
+      "error": "Unexpected new number: 2"
     },
     {
-      "file": "src/content/guides/es/seguro-de-viaje-anual.md",
-      "error": "Unexpected new number: 12; Unexpected new number: 1; Unexpected new number: 2; Unexpected new number: 3"
+      "file": "src/content/guides/es/seguro-de-viaje-tailandia.md",
+      "error": "Unchanged editorial metadata: seoTitle; Unchanged editorial metadata: description"
     },
     {
-      "file": "src/content/guides/es/seguro-de-viaje-desde-espana-2027.md",
-      "error": "Unexpected new number: 3; Unexpected new number: 4"
+      "file": "src/content/guides/es/seguro-de-viaje-tarjeta-de-credito.md",
+      "error": "Unexpected new number: 24"
+    },
+    {
+      "file": "src/content/guides/es/seguro-de-viaje-visitar-familia-latinoamerica.md",
+      "error": "Unchanged editorial metadata: seoTitle"
+    },
+    {
+      "file": "src/content/guides/es/seguro-de-viaje-ya-en-el-extranjero.md",
+      "error": "Body length or rewrite check failed"
     }
   ],
-  "remaining": 67,
+  "remaining": 35,
   "accessBlocked": null,
   "editorialReviewRequired": true
 }

@@ -4952,5 +4952,551 @@
     "model": "gemini-3.1-flash-lite",
     "sourceSha256": "2b81d70e48364f0fcc8dcc9d4ef686d9c637cb7e8250421f22b33c6856dd67b8",
     "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "usa",
+    "oldSlug": "seguro-de-viaje-estados-unidos",
+    "newSlug": "seguro-de-viaje-estados-unidos-cobertura-medica",
+    "from": "/es/guias/seguro-de-viaje-estados-unidos",
+    "to": "/es/guias/seguro-de-viaje-estados-unidos-cobertura-medica",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "17611768053c527a370d20eb138bdab391761cd7554504c027a1db7be8052fa7",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "philippines",
+    "oldSlug": "seguro-de-viaje-filipinas",
+    "newSlug": "seguro-de-viaje-filipinas-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-filipinas",
+    "to": "/es/guias/seguro-de-viaje-filipinas-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "da66ea88a142e375c1db35a1ccc2bd9d318d377e21264f36fe511a7d475685be",
+    "referenceChanges": [
+      {
+        "link": "https://etravel.gov.ph/frequently-asked-questions",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "france",
+    "oldSlug": "seguro-de-viaje-francia",
+    "newSlug": "seguro-de-viaje-francia-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-francia",
+    "to": "/es/guias/seguro-de-viaje-francia-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "79ac75f50b59a557bf8d959ca14129d34cda4e1feaf077b0bd1a7c4f2bb6687b",
+    "referenceChanges": [
+      {
+        "link": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/france-european-health-insurance-card_es",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17760?lang=en",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "greece",
+    "oldSlug": "seguro-de-viaje-grecia",
+    "newSlug": "seguro-de-viaje-grecia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-grecia",
+    "to": "/es/guias/seguro-de-viaje-grecia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "fa8c636dddc26c20c9e7e019b0eb980028bade3ae5ac7b172f90ecd11124e26b",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "hungary",
+    "oldSlug": "seguro-de-viaje-hungria",
+    "newSlug": "seguro-de-viaje-hungria-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-hungria",
+    "to": "/es/guias/seguro-de-viaje-hungria-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f26c1235d994fec358561b9a001058480f47a5892771540bf4095c9da78d309a",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "india",
+    "oldSlug": "seguro-de-viaje-india",
+    "newSlug": "seguro-de-viaje-india-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-india",
+    "to": "/es/guias/seguro-de-viaje-india-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2db730794c8dcf6a2a45fd1367a0f20efc6c733ff3869da0cb5f1ca1036c34f2",
+    "referenceChanges": [
+      {
+        "link": "https://indianvisaonline.gov.in/evisa/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=India",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "indonesia",
+    "oldSlug": "seguro-de-viaje-indonesia",
+    "newSlug": "seguro-de-viaje-indonesia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-indonesia",
+    "to": "/es/guias/seguro-de-viaje-indonesia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "92bc4fe6c8f7b688dc6c9e26dd0d66ad2317a421c79d0b1b1f098faf78a7f472",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "iceland",
+    "oldSlug": "seguro-de-viaje-islandia",
+    "newSlug": "seguro-de-viaje-islandia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-islandia",
+    "to": "/es/guias/seguro-de-viaje-islandia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "cf9d1164bf5b4199fe031d088561fc40bcc51cb99a9cd3e2dddcc1d856de5862",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "italy",
+    "oldSlug": "seguro-de-viaje-italia",
+    "newSlug": "seguro-de-viaje-italia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-italia",
+    "to": "/es/guias/seguro-de-viaje-italia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "be4682c220d81e67aac6a00ce55077f1e23960faacca2f15524c0ec0eb2b7364",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "japan",
+    "oldSlug": "seguro-de-viaje-japon",
+    "newSlug": "seguro-de-viaje-japon-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-japon",
+    "to": "/es/guias/seguro-de-viaje-japon-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7401a15418b44af3f326acb40c3b5e2174a12bee24b7cab538888570dcd4503f",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "lapland",
+    "oldSlug": "seguro-de-viaje-laponia",
+    "newSlug": "seguro-de-viaje-laponia-2027",
+    "from": "/es/guias/seguro-de-viaje-laponia",
+    "to": "/es/guias/seguro-de-viaje-laponia-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f5a2990a05940e89dec10727cf400df62e1913a040439916abcffd81640ec4c4",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "maldives",
+    "oldSlug": "seguro-de-viaje-maldivas",
+    "newSlug": "seguro-de-viaje-maldivas-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-maldivas",
+    "to": "/es/guias/seguro-de-viaje-maldivas-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ef3740f9722dad9e86d2635687fac3f1809524d694bd6ed8fc23dbfa1a8729e9",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Maldivas",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "malta",
+    "oldSlug": "seguro-de-viaje-malta",
+    "newSlug": "seguro-de-viaje-malta-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-malta",
+    "to": "/es/guias/seguro-de-viaje-malta-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1eb6d4e21b3bccb9aac43ad0eb6ab4610bed0a83ef697109c1d72ccc7e456a69",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "morocco",
+    "oldSlug": "seguro-de-viaje-marruecos",
+    "newSlug": "seguro-de-viaje-marruecos-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-marruecos",
+    "to": "/es/guias/seguro-de-viaje-marruecos-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5ca443b706ee8199901ddd144cd969cc9c6ab04ab7ad9f05c0a3c38ed1503f2f",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-Recomendaciones-de-viaje.aspx?trc=Marruecos",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "mexico",
+    "oldSlug": "seguro-de-viaje-mexico",
+    "newSlug": "seguro-de-viaje-mexico-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-mexico",
+    "to": "/es/guias/seguro-de-viaje-mexico-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "139a33094b30b5eae8ba44963b901f20d3081b86eeee55025cce76c6c7b26d3b",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "backpackers",
+    "oldSlug": "seguro-de-viaje-mochileros",
+    "newSlug": "seguro-de-viaje-mochileros-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-mochileros",
+    "to": "/es/guias/seguro-de-viaje-mochileros-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6add0f9d00d6d49a9fab3653175ad3c5d5571f25ac8efdd4ad0a6740ad6b9161",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "mandatory",
+    "oldSlug": "seguro-de-viaje-obligatorio",
+    "newSlug": "es-obligatorio-seguro-de-viaje-extranjero",
+    "from": "/es/guias/seguro-de-viaje-obligatorio",
+    "to": "/es/guias/es-obligatorio-seguro-de-viaje-extranjero",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2066ae7a301c5cf489b5a716f646e104a9c888a52b03c23132c14521614f3c3b",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "peru",
+    "oldSlug": "seguro-de-viaje-peru",
+    "newSlug": "seguro-de-viaje-peru-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-peru",
+    "to": "/es/guias/seguro-de-viaje-peru-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d974b6cf20b105bbc27e470aa19140f1d3de5bf330cec7eca56b7dc032bb15e0",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "poland",
+    "oldSlug": "seguro-de-viaje-polonia",
+    "newSlug": "seguro-de-viaje-polonia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-polonia",
+    "to": "/es/guias/seguro-de-viaje-polonia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f5d8930f923227d83e0ca24cd9c61d953903c8e609bcf8e9c9d5b45be5b066ce",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "portugal",
+    "oldSlug": "seguro-de-viaje-portugal",
+    "newSlug": "seguro-de-viaje-portugal-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-portugal",
+    "to": "/es/guias/seguro-de-viaje-portugal-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a0ee9408a8f76efd06d28ef5a384c88c5f45db21355db6cf5c299285887a6b6e",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "united-kingdom",
+    "oldSlug": "seguro-de-viaje-reino-unido",
+    "newSlug": "seguro-de-viaje-reino-unido-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-reino-unido",
+    "to": "/es/guias/seguro-de-viaje-reino-unido-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "495e94877abfadbf17a8ae9988b1b142b21e88270c834d4dfbbd1b5e5007976c",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=reino+unido",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "dominican-republic",
+    "oldSlug": "seguro-de-viaje-republica-dominicana",
+    "newSlug": "seguro-de-viaje-republica-dominicana-guia",
+    "from": "/es/guias/seguro-de-viaje-republica-dominicana",
+    "to": "/es/guias/seguro-de-viaje-republica-dominicana-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0cb34d5b5755968e4e41b53cfee5003d32e499162f749ab4451621e67d8750f7",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "revolut-travel-spain",
+    "oldSlug": "seguro-de-viaje-revolut-espana",
+    "newSlug": "seguro-viaje-revolut-analisis-cobertura",
+    "from": "/es/guias/seguro-de-viaje-revolut-espana",
+    "to": "/es/guias/seguro-viaje-revolut-analisis-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "75663fe2eda92b9671156ebad1f2a299f1b8d7a2824bbd7315d1bd0f2d37a463",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen",
+    "oldSlug": "seguro-de-viaje-schengen",
+    "newSlug": "seguro-de-viaje-visado-schengen-requisitos-certificado",
+    "from": "/es/guias/seguro-de-viaje-schengen",
+    "to": "/es/guias/seguro-de-viaje-visado-schengen-requisitos-certificado",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "712e7ea2b9e78324ea363f48c7a40815bc8c6b8729f958961b8ec1f285f2150f",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "holy-week-insurance",
+    "oldSlug": "seguro-de-viaje-semana-santa-2027",
+    "newSlug": "seguro-de-viaje-semana-santa-2027-guia",
+    "from": "/es/guias/seguro-de-viaje-semana-santa-2027",
+    "to": "/es/guias/seguro-de-viaje-semana-santa-2027-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0883654cf4178838535aea0ec813ad7507cb5a66546fbb8408978aedc425a0b8",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "singapore",
+    "oldSlug": "seguro-de-viaje-singapur",
+    "newSlug": "seguro-de-viaje-singapur-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-singapur",
+    "to": "/es/guias/seguro-de-viaje-singapur-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8a853824c8498b3d906fced5c760e491465ace2fcad105c5e592034b0f1fc7ac",
+    "referenceChanges": [
+      {
+        "link": "https://www.hsa.gov.sg/personal-medication",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "sri-lanka",
+    "oldSlug": "seguro-de-viaje-sri-lanka",
+    "newSlug": "seguro-de-viaje-sri-lanka-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-sri-lanka",
+    "to": "/es/guias/seguro-de-viaje-sri-lanka-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "26174ea42564420b1da10ab6f6f027d453c5b27fdb4f9488df5ce961e7651d35",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "turkey",
+    "oldSlug": "seguro-de-viaje-turquia",
+    "newSlug": "seguro-de-viaje-turquia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-turquia",
+    "to": "/es/guias/seguro-de-viaje-turquia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6ecc3fdb7d662dc1d6297b2fe06c33feb01dd8e0f8f05bcb37bb015db233fb53",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Turquia",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "solo",
+    "oldSlug": "seguro-de-viaje-viajar-solo",
+    "newSlug": "seguro-de-viaje-para-viajeros-solitarios",
+    "from": "/es/guias/seguro-de-viaje-viajar-solo",
+    "to": "/es/guias/seguro-de-viaje-para-viajeros-solitarios",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "25719168963a954f5f212409087d38f375e3697c746089da35ff7f3fb8fda6ed",
+    "referenceChanges": [
+      {
+        "link": "https://registroviajeros.exteriores.gob.es/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "vietnam",
+    "oldSlug": "seguro-de-viaje-vietnam",
+    "newSlug": "seguro-de-viaje-vietnam-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-vietnam",
+    "to": "/es/guias/seguro-de-viaje-vietnam-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "de79062553c59da0806e0e3e442f8b0c7d0e494448fd89c93def5c8bc9d29f0d",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-30k-50k",
+    "oldSlug": "seguro-schengen-30000-o-50000",
+    "newSlug": "seguro-schengen-cobertura-30000-50000",
+    "from": "/es/guias/seguro-schengen-30000-o-50000",
+    "to": "/es/guias/seguro-schengen-cobertura-30000-50000",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "9ac5ab90d862e3059ddf5f2f1be08c8b330cd8aba297309529651f8794c121f9",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-us",
+    "oldSlug": "seguro-schengen-ciudadanos-estadounidenses",
+    "newSlug": "seguro-viaje-ciudadanos-estadounidenses-europa",
+    "from": "/es/guias/seguro-schengen-ciudadanos-estadounidenses",
+    "to": "/es/guias/seguro-viaje-ciudadanos-estadounidenses-europa",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "49e986b51c8589f2f6891a7181c7b79fad4193bb2730549caa5741dcb55e23d9",
+    "referenceChanges": []
   }
 ]

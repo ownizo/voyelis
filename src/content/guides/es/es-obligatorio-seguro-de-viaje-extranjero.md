@@ -1,0 +1,77 @@
+---
+lang: es
+translationKey: mandatory
+title: "¿Es obligatorio contratar un seguro de viaje para viajar al extranjero?"
+seoTitle: "¿Es obligatorio el seguro de viaje? Guía de requisitos"
+description: "Descubre en qué países es obligatorio el seguro de viaje, qué visados lo exigen y por qué sigue siendo esencial incluso cuando no es un requisito legal de entrada."
+category: buying
+pubDate: 2026-11-29
+updatedDate: 2026-12-20
+readingTime: 4
+order: 72
+related: [schengen, uae, worth-it, ees-etias]
+sources:
+  - title: "Código de visados de la UE, artículo 15 — seguro médico de viaje"
+    url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
+  - title: "IRCC — Requisitos del seguro del súper visado (en inglés)"
+    url: https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/parent-grandparent-super-visa/get-documents.html
+  - title: "Embajada de EE. UU. en Georgia — seguro obligatorio desde el 1 de enero de 2026 (inglés)"
+    url: https://ge.usembassy.gov/georgia-to-require-insurance-for-all-tourists-starting-1-1-2026/
+  - title: "Kenia eCitizen — seguro médico obligatorio (inglés)"
+    url: https://insurance.ecitizen.go.ke/dashboard/travel/
+  - title: "NIC Insurance — seguro obligatorio en la Tanzania continental (inglés)"
+    url: https://www.nicinsurance.co.tz/news/d5c08eea-0f75-4a32-a809-56e24bd3cd0a
+  - title: "Zanzibar Insurance Corporation — seguro obligatorio (inglés)"
+    url: https://zic.co.tz/inbound-insurance
+  - title: "Gaceta Oficial de Cuba — seguro obligatorio (2010)"
+    url: https://www.gacetaoficial.gob.cu/es/acuerdo-sn-de-2010-de-consejo-de-estado-27
+  - title: "Ministerio de Asuntos Exteriores de Bielorrusia — seguro médico de extranjeros (inglés)"
+    url: https://mfa.gov.by/en/visa/useful
+  - title: "Ministerio de Salud Pública de Catar — seguro obligatorio para visitantes (inglés)"
+    url: https://www.moph.gov.qa/english/departments/ministeroffice/hfid/Pages/Health-Insurance-Scheme.aspx
+faqs:
+  - q: ¿Necesito seguro para entrar en Europa sin visado?
+    a: A los visitantes exentos de visado no se les exige seguro en la frontera Schengen según las normas comunes. ETIAS, la futura autorización de viaje, aún no funciona (está prevista para el segundo trimestre de 2027) y no es un requisito de seguro. Si vienes de un país latinoamericano que requiere visado Schengen, el seguro sí es obligatorio.
+  - q: ¿En qué casos es obligatorio?
+    a: "Ejemplos habituales: solicitudes de visado Schengen, muchas vías de visado para Emiratos, el súper visado de Canadá, algunos visados de estudiante, larga estancia y Working Holiday, y unos pocos países para todos los visitantes, como Georgia, Kenia, la Tanzania continental, Zanzíbar, Cuba y Bielorrusia. Las normas cambian: consulta la fuente oficial."
+  - q: ¿Qué debe mostrar el certificado del seguro?
+    a: Normalmente los nombres de los asegurados, el número de póliza, las fechas, el ámbito y los límites de gastos médicos y repatriación. Algunas autoridades piden un idioma concreto.
+---
+
+En términos generales, el seguro de viaje no es un requisito legal para la mayoría de los desplazamientos turísticos internacionales. Sin embargo, esta protección financiera se convierte en una obligación estricta cuando se tramitan ciertos visados o al visitar destinos específicos que han implementado normativas de salud obligatorias para todos los extranjeros.
+
+## Situaciones donde el seguro es un requisito obligatorio
+
+Para obtener la autorización de entrada en determinados países o bajo ciertas modalidades de visado, las autoridades exigen presentar un certificado de seguro que cumpla con coberturas mínimas específicas. A continuación, detallamos los casos más frecuentes:
+
+| Situación | Requisito habitual |
+| --- | --- |
+| Visado Schengen de corta estancia | Cobertura mínima de 30.000 €, válida en todo el territorio Schengen, incluyendo repatriación. Consulta nuestra guía sobre el [seguro para el visado Schengen](key:schengen) |
+| Visado de visita a Emiratos | Seguro médico válido en los Emiratos Árabes Unidos en la mayoría de las vías de solicitud. Más detalles en [Dubái y Emiratos](key:uae) |
+| Súper visado de Canadá | Cobertura mínima de 100.000 CAD, con una vigencia de un año desde la fecha de entrada. Lee más en [Canadá](key:canada) |
+| Visados de estudiante y larga estancia | Obligación de contar con cobertura médica para toda la duración de la estancia, a menudo con límites mínimos definidos |
+
+## Países con seguro médico obligatorio para todos los visitantes
+
+Existen destinos que exigen a todos los viajeros extranjeros, independientemente de su nacionalidad o motivo de viaje, la contratación de un seguro específico. En algunos casos, como en Kenia o Tanzania, se requiere adquirir el seguro público local, por lo que una póliza privada internacional no sustituye este requisito.
+
+| País | Desde | Qué se exige |
+| --- | --- | --- |
+| Georgia | 1 de enero de 2026 | Seguro de salud y accidentes de al menos 30.000 GEL para toda la estancia, aceptado en inglés o georgiano |
+| Kenia | 5 de octubre de 2026 | Seguro médico público keniano, gestionado mediante la eTA o el portal eCitizen (coste de 44 USD, hasta 90 días) |
+| Tanzania continental | 1 de octubre de 2026 | Seguro de la aseguradora pública NIC (44 USD, hasta 92 días); exentos residentes de la EAC y SADC |
+| Zanzíbar | 1 de octubre de 2024 | Seguro de ZIC (44 USD por adulto, 22 USD por niño); una póliza cubre Tanzania continental y Zanzíbar |
+| Cuba | 1 de mayo de 2010 | Seguro médico de viaje válido en Cuba para todos los visitantes extranjeros |
+| Bielorrusia | En vigor | Seguro médico de al menos 10.000 € válido en Bielorrusia, verificable en frontera o contratable al llegar |
+
+En el caso de Catar, el Ministerio de Salud Pública exige seguro médico a los visitantes que requieren visado antes de su llegada. Aquellos viajeros elegibles para obtener el visado a su llegada están exentos durante los primeros 30 días. Es fundamental verificar su situación particular en los portales oficiales según su nacionalidad.
+
+## Consideraciones sobre ETIAS y el EES
+
+Es importante aclarar que el ETIAS, la futura autorización de viaje de la Unión Europea para visitantes exentos de visado, no constituye un requisito de seguro. Su implementación está prevista para el segundo trimestre de 2027, según la comunicación de la Comisión Europea del 1 de diciembre de 2026. Del mismo modo, el Sistema de Entradas y Salidas (EES), operativo desde abril de 2026, no realiza comprobaciones sobre el seguro de viaje. Para más información, consulte [colas del EES y ETIAS](key:ees-etias).
+
+## ¿Qué ocurre si el seguro no es obligatorio?
+
+En destinos como Estados Unidos, Japón, Tailandia, Australia y gran parte de Latinoamérica, no se solicita justificante de seguro para entrar como turista. No obstante, la ausencia de una póliza puede suponer un riesgo económico elevado ante cualquier imprevisto médico, dado que los costes asistenciales en estos países pueden ser extremadamente altos. Antes de decidir, le recomendamos leer si [merece la pena el seguro de viaje](key:worth-it).
+
+Recuerde que, cuando el seguro es obligatorio, el certificado debe reflejar con exactitud los datos exigidos por las autoridades (nombres, fechas, límites de cobertura y repatriación). Verifique siempre las fuentes oficiales de los consulados antes de emprender su viaje.
