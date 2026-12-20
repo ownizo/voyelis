@@ -123,7 +123,7 @@ export async function webQuote(input: Json) {
 /** HelloSafe checkout for one offer of a quote made on the site; null when the quote has expired (6 hours). */
 export async function webCheckout(key: string, offerId: number, locale: string): Promise<{ url: string; embedUrl: string } | null> {
     const cached = await loadLink(key, offerId);
-    if (cached) return { url: cached.url, embedUrl: withEmbed(cached.url) };
+    if (cached) return { url: cached.url, embedUrl: await embedUrl(cached.url) };
     const alias = await loadAlias(key);
     if (!alias || alias.client !== 'web' || !alias.offerIds.includes(offerId)) return null;
     const creds = atlasCredentials();
@@ -143,7 +143,30 @@ export async function webCheckout(key: string, offerId: number, locale: string):
     const now = Date.now();
     const expiresAt = data.expiresAt && !Number.isNaN(Date.parse(data.expiresAt)) ? Math.min(Date.parse(data.expiresAt), now + LINK_TTL_MS) : now + LINK_TTL_MS;
     await saveLink(key, { createdAt: now, expiresAt, url: data.url, client: 'web', ref, offerId, residence: alias.trip?.countryResidence, destinations: alias.trip?.arrivalCountries });
-    return { url: data.url, embedUrl: withEmbed(data.url) };
+    return { url: data.url, embedUrl: await embedUrl(data.url) };
+}
+
+/**
+ * The Atlas link (atlas.hellosafe.com/r/…) counts the click and redirects to the HelloSafe checkout, dropping unknown parameters.
+ * Follow the redirects here (HelloSafe hosts only) so that embed=1 reaches the checkout page itself.
+ */
+async function embedUrl(url: string): Promise<string> {
+    let current = url;
+    try {
+        for (let hop = 0; hop < 4; hop++) {
+            const host = new URL(current).hostname;
+            if (host === 'hellosafe.com' || host.endsWith('.hellosafe.com') && host !== 'atlas.hellosafe.com') break;
+            if (!host.endsWith('hellosafe.com')) return withEmbed(url);
+            const res = await fetch(current, { redirect: 'manual', signal: AbortSignal.timeout(5000), headers: { 'user-agent': 'Mozilla/5.0 (Voyelis checkout)' } });
+            const next = res.headers.get('location');
+            if (!next || res.status < 300 || res.status >= 400) break;
+            current = new URL(next, current).toString();
+        }
+    } catch (e) {
+        console.error('[checkout] redirect not resolved', (e as Error).message);
+        return withEmbed(url);
+    }
+    return withEmbed(current);
 }
 
 /** embed=1 makes HelloSafe hide its own header and menu, for display inside the Voyelis window. */
