@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es",
-  "status": "52_individually_reviewed_remaining_guides_pending",
+  "status": "58_individually_reviewed_remaining_guides_pending",
   "homepages": [
     {
       "locale": "es",
@@ -33,7 +33,9 @@
     },
     {
       "path": "src/content/guides/es/cancelar-viaje-por-miedo.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cancelacion-viaje-por-miedo",
+      "notes": "EU package travel rights checked; fear vs documented insured event, optional CFAR availability and Viator commission qualified."
     },
     {
       "path": "src/content/guides/es/circuito-egipto-8-dias.md",
@@ -63,7 +65,9 @@
     },
     {
       "path": "src/content/guides/es/desastres-naturales-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-desastres-naturales",
+      "notes": "EU passenger/package rights, Spanish Exteriores and known-event exclusions; no automatic medical/repatriation guarantee, FAQ corrected."
     },
     {
       "path": "src/content/guides/es/donde-viajar-otono-sin-aglomeraciones.md",
@@ -103,7 +107,9 @@
     },
     {
       "path": "src/content/guides/es/huelgas-disturbios-guerra-terrorismo-seguro-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-huelgas-disturbios-guerra",
+      "notes": "Verified C-28/20, EU 2026/2202 and cited strike calendar; Paris 17–20 Dec called off on 15 Dec. Removed obsolete unverified dated table from public draft while retaining historical source; no blanket compensation or medical cover."
     },
     {
       "path": "src/content/guides/es/mejores-cruceros-jubilados.md",
@@ -145,7 +151,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-motivos-tasados-o-justificados.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-tipos-seguro-cancelacion-viaje",
+      "notes": "Reviewed named perils vs justified causes and US CFAR examples against prior NAIC/IPID evidence; pricing, franchise, availability, comparator/document claims qualified."
     },
     {
       "path": "src/content/guides/es/seguro-cancelacion-por-cualquier-motivo.md",
@@ -167,7 +175,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-de-cancelacion-de-viaje.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/guia-seguro-cancelacion-viaje-funcionamiento",
+      "notes": "Reviewed EU IPID, package rights and contract-dependent cancellation terms; date of effect, carence, covered expenditure, limits, FAQ qualified."
     },
     {
       "path": "src/content/guides/es/seguro-de-esqui-deportes-de-invierno.md",
@@ -523,7 +533,9 @@
     },
     {
       "path": "src/content/guides/es/seguro-solo-cancelacion-o-completo.md",
-      "status": "generation_pending"
+      "status": "editorial_review_completed_pending_integration",
+      "newUrl": "/es/guias/seguro-solo-cancelacion-o-completo-guia",
+      "notes": "Reviewed cancellation vs interruption, medical and repatriation distinctions; product availability and policy conditions clarified, EU package rights."
     },
     {
       "path": "src/content/guides/es/seguro-viajes-imserso-cobertura.md",
@@ -648,5 +660,5 @@
       "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
     }
   ],
-  "remaining": 81
+  "remaining": 75
 }
