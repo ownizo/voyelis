@@ -5498,5 +5498,288 @@
     "model": "gemini-3.1-flash-lite",
     "sourceSha256": "49e986b51c8589f2f6891a7181c7b79fad4193bb2730549caa5741dcb55e23d9",
     "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cancellation-only-vs-full",
+    "oldSlug": "seguro-solo-cancelacion-o-completo",
+    "newSlug": "seguro-solo-cancelacion-o-completo-guia",
+    "from": "/es/guias/seguro-solo-cancelacion-o-completo",
+    "to": "/es/guias/seguro-solo-cancelacion-o-completo-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a6ad456c69063882aeb13e5b7c1c0fdda6e4fc8c192f820a4f3cc183b0caca2e",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-china",
+    "oldSlug": "seguro-visado-schengen-ciudadanos-chinos",
+    "newSlug": "seguro-visado-schengen-ciudadanos-chinos-guia",
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-chinos",
+    "to": "/es/guias/seguro-visado-schengen-ciudadanos-chinos-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "57521df76a49786650e6d656b90bce6f94215abbfc8f22fc5c7a5f076d8e8bc0",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-pakistan",
+    "oldSlug": "seguro-visado-schengen-ciudadanos-pakistanies",
+    "newSlug": "seguro-visado-schengen-ciudadanos-pakistanies-guia",
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-pakistanies",
+    "to": "/es/guias/seguro-visado-schengen-ciudadanos-pakistanies-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0a338b939a5fb885dcd58b273227f175ad998821b4a8c4ca49c14c849648a714",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://mzv.gov.cz/dublin/en/visas_and_consular_information/schengen_visa/travel_medical_insurance.html",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-russia",
+    "oldSlug": "seguro-visado-schengen-ciudadanos-rusos",
+    "newSlug": "seguro-visado-schengen-ciudadanos-rusos-normas-2025",
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-rusos",
+    "to": "/es/guias/seguro-visado-schengen-ciudadanos-rusos-normas-2025",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0168fda1d36a779abfff43f793d476e55ce7b53628b0e54d711efe62fb05ca3e",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-family",
+    "oldSlug": "seguro-visado-schengen-familia",
+    "newSlug": "seguro-visado-schengen-familiar-requisitos",
+    "from": "/es/guias/seguro-visado-schengen-familia",
+    "to": "/es/guias/seguro-visado-schengen-familiar-requisitos",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8e12752d4286373b6f89b7333bcb1e0e22653644a96ee38cf71892fd03558fdc",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "ehic",
+    "oldSlug": "tarjeta-sanitaria-europea-seguro-de-viaje",
+    "newSlug": "tarjeta-sanitaria-europea-vs-seguro-de-viaje",
+    "from": "/es/guias/tarjeta-sanitaria-europea-seguro-de-viaje",
+    "to": "/es/guias/tarjeta-sanitaria-europea-vs-seguro-de-viaje",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "214183a4f072ee56fc02fa4bd0656ea28f186ad88148e9b9006a5492b63e087a",
+    "referenceChanges": [
+      {
+        "link": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-japan-15-day",
+    "oldSlug": "viajar-japon-15-dias",
+    "newSlug": "planificar-viaje-japon-15-dias",
+    "from": "/es/guias/viajar-japon-15-dias",
+    "to": "/es/guias/planificar-viaje-japon-15-dias",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1dba62c68c80e844c36323752d18eea143b49c2fb1a12d3b268b0c9a6e98d7b3",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-new-york-first-trip",
+    "oldSlug": "viajar-nueva-york-primera-vez",
+    "newSlug": "guia-planificacion-primer-viaje-nueva-york",
+    "from": "/es/guias/viajar-nueva-york-primera-vez",
+    "to": "/es/guias/guia-planificacion-primer-viaje-nueva-york",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8dced8ec76352a2e6b6487aaec878a25fb7959d9f37c0d83f964dfb97e287cfe",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-thailand-15-day",
+    "oldSlug": "viajar-tailandia-15-dias",
+    "newSlug": "guia-planificacion-viaje-tailandia-15-dias",
+    "from": "/es/guias/viajar-tailandia-15-dias",
+    "to": "/es/guias/guia-planificacion-viaje-tailandia-15-dias",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b10b19a5cb0aea6d08b97d3cba062ead61e468325a79392093654c44ee64fe30",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-refused",
+    "oldSlug": "visado-schengen-denegado-seguro-de-viaje",
+    "newSlug": "visado-schengen-denegado-seguro-de-viaje-guia",
+    "from": "/es/guias/visado-schengen-denegado-seguro-de-viaje",
+    "to": "/es/guias/visado-schengen-denegado-seguro-de-viaje-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c7b1bdbb014b648317e6f180f95821609380d161d31cbe2938c51d52e15e2dc1",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "missed-flight",
+    "oldSlug": "vuelo-perdido-conexion-seguro-de-viaje",
+    "newSlug": "cobertura-seguro-viaje-vuelo-conexion-perdida",
+    "from": "/es/guias/vuelo-perdido-conexion-seguro-de-viaje",
+    "to": "/es/guias/cobertura-seguro-viaje-vuelo-conexion-perdida",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "dcd48d9fbc8da43bf2a9961793f401fec689f8289977561f6d4389a394d500f9",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "flight-delay-cancellation",
+    "oldSlug": "vuelo-retrasado-cancelado-seguro-de-viaje",
+    "newSlug": "vuelo-retrasado-cancelado-derechos-seguro",
+    "from": "/es/guias/vuelo-retrasado-cancelado-seguro-de-viaje",
+    "to": "/es/guias/vuelo-retrasado-cancelado-derechos-seguro",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "10e14b35970db40f6d8533a306755a3988757d7a4aa940ffd3b3574ea50d2972",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-chronic",
+    "oldSlug": "seguro-de-viaje-mayores-enfermedades-cronicas",
+    "newSlug": "seguro-viaje-mayores-patologias-cronicas",
+    "from": "/es/guias/seguro-de-viaje-mayores-enfermedades-cronicas",
+    "to": "/es/guias/seguro-viaje-mayores-patologias-cronicas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "289ebf1fcbfd66e29743eab1a2a214fef0f258a57ff3aa5a410c89f358b3602c",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-heart",
+    "oldSlug": "seguro-de-viaje-mayores-problemas-cardiacos",
+    "newSlug": "seguro-viaje-mayores-antecedentes-cardiacos",
+    "from": "/es/guias/seguro-de-viaje-mayores-problemas-cardiacos",
+    "to": "/es/guias/seguro-viaje-mayores-antecedentes-cardiacos",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "bde4c6efbc30f7a22b610977a35c92e28a4cd945fe7111532f4b3df656e65cc5",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "early-booking-summer",
+    "oldSlug": "reserva-anticipada-verano-2027-seguro-de-viaje",
+    "newSlug": "reserva-anticipada-verano-2027-seguro-viaje-guia",
+    "from": "/es/guias/reserva-anticipada-verano-2027-seguro-de-viaje",
+    "to": "/es/guias/reserva-anticipada-verano-2027-seguro-viaje-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "118ca2858308f0ad7f677cbcc52c3881cf3985dc8ffa6fdc0adb5650fe7e83e3",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/dir/2015/2302/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "thailand",
+    "oldSlug": "seguro-de-viaje-tailandia",
+    "newSlug": "seguro-viaje-tailandia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-tailandia",
+    "to": "/es/guias/seguro-viaje-tailandia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6e6c32d32cc980e6c814ba28f10e81a5d53f87a5276a4592a71db1cff175b855",
+    "referenceChanges": []
   }
 ]

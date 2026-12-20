@@ -1,13 +1,13 @@
 ---
 lang: es
 translationKey: schengen-russia
-title: "Seguro para el visado Schengen de ciudadanos rusos: normas tras los cambios de 2025"
-seoTitle: "Seguro visado Schengen para ciudadanos rusos"
-description: "Los solicitantes rusos siguen necesitando un seguro de 30.000 € por visado Schengen. Desde finales de 2025 la mayoría recibe visados de una entrada: un visado y una póliza por viaje."
+title: "Seguro de viaje para visado Schengen: requisitos para ciudadanos rusos tras los cambios de 2025"
+seoTitle: "Seguro Schengen para rusos: requisitos 2025"
+description: "Conoce los requisitos de seguro médico de 30.000 € para ciudadanos rusos. Tras las normas de 2025, cada visado de una entrada requiere un nuevo certificado de cobertura para todo el espacio Schengen."
 category: visas
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
-readingTime: 5
+updatedDate: 2026-12-20
+readingTime: 3
 order: 84
 ctaLabel: Comparar seguros para el visado Schengen
 compare:
@@ -61,31 +61,33 @@ faqs:
     a: Depende de lo que acepten las aseguradoras de HelloSafe según el país de residencia. Si no hay oferta para tu caso, el comparador lo indica; no mostramos ofertas que no se puedan contratar.
 ---
 
-**Respuesta corta:** la norma del seguro no ha cambiado: los solicitantes rusos necesitan un **seguro médico de viaje de al menos 30.000 €**, válido en **todos los Estados Schengen** para **toda la estancia**. Lo que ha cambiado es el visado: desde **noviembre de 2025**, la UE expide por lo general a los ciudadanos rusos visados de **una sola entrada**, así que cada viaje supone una nueva solicitud y un nuevo certificado.
+La normativa sobre el seguro médico para obtener un visado Schengen no ha variado: los ciudadanos rusos deben contratar una póliza con una cobertura mínima de 30.000 € que sea válida en todos los Estados miembros del espacio Schengen durante la totalidad de su estancia. Lo que sí ha experimentado un cambio significativo es la política de visados: desde noviembre de 2025, la Unión Europea emite mayoritariamente visados de una sola entrada. Esto implica que cada viaje requiere una nueva solicitud y, por tanto, la presentación de un nuevo certificado de seguro.
 
-## El contexto de los visados
+## El contexto actual de los visados
 
-- El acuerdo UE-Rusia de facilitación de visados está totalmente suspendido desde septiembre de 2022 (sin tasa reducida ni trámites simplificados).
-- Desde noviembre de 2025, una decisión de la Comisión limita a los ciudadanos rusos a visados de una entrada, con excepciones limitadas, y controles reforzados.
-- Algunos Estados miembros aplican restricciones nacionales adicionales: revisa las normas del país de entrada.
+El panorama para los ciudadanos rusos ha cambiado drásticamente en los últimos años:
 
-Esta página describe las normas; no las valora.
+- El acuerdo de facilitación de visados entre la UE y Rusia está suspendido desde septiembre de 2022, lo que eliminó las tasas reducidas y los trámites simplificados.
+- Desde noviembre de 2025, la Comisión Europea ha endurecido los criterios, limitando la concesión de visados a una sola entrada, salvo excepciones muy específicas, y reforzando los controles de seguridad.
+- Es fundamental recordar que varios Estados miembros aplican restricciones nacionales adicionales. Por ello, es imperativo consultar siempre las normas específicas del país de entrada antes de iniciar cualquier trámite.
 
-## Requisitos del seguro
+## Requisitos técnicos del seguro
+
+Para que un certificado sea aceptado por el consulado, debe cumplir estrictamente con los siguientes criterios:
 
 | Requisito | Detalle |
 | --- | --- |
-| Mínimo | 30.000 €, con repatriación |
-| Ámbito | Todos los Estados Schengen, aunque visites uno |
-| Duración | Toda la estancia de ese viaje |
-| Prueba | Certificado nominativo aceptado por el consulado |
+| Cobertura mínima | 30.000 €, incluyendo gastos de repatriación |
+| Ámbito territorial | Validez en todos los Estados Schengen, independientemente del destino principal |
+| Duración | Debe cubrir toda la estancia prevista en el viaje |
+| Documentación | Certificado nominativo que cumpla con los estándares consulares |
 
-## La residencia importa
+## La importancia de la residencia legal
 
-Un ciudadano ruso que vive en otro país (Serbia, Turquía, Emiratos…) suele solicitar donde reside legalmente. La disponibilidad y el precio dependen del **país de residencia**.
+Si eres un ciudadano ruso con residencia legal en un tercer país (como Serbia, Turquía o los Emiratos Árabes Unidos), la solicitud debe realizarse generalmente en el lugar donde resides. La disponibilidad de los productos de seguro y su coste final dependen directamente de tu país de residencia. El comparador de HelloSafe mostrará únicamente las opciones disponibles según tu perfil específico; si no se muestra ninguna oferta, significa que no hay productos contratables para esa combinación de nacionalidad y residencia.
 
-## En resumen
+## Recomendaciones para tu viaje
 
-Planifica un visado y un certificado por viaje, revisa las restricciones nacionales y lleva el certificado en la frontera.
+Dado que el visado de una sola entrada es ahora la norma, debes planificar cada desplazamiento como un proceso independiente: una solicitud de visado y un certificado de seguro por cada viaje. Asegúrate de llevar siempre contigo el certificado impreso, ya que puede ser solicitado en el control fronterizo.
 
-Más información: nuestra guía principal del [seguro de viaje para el visado Schengen](key:schengen) y [30.000 € o 50.000 €](key:schengen-30k-50k).
+Para obtener información detallada sobre los requisitos generales, puedes consultar nuestra guía principal sobre el [seguro de viaje para el visado Schengen](key:schengen) o nuestra comparativa sobre los límites de cobertura de [30.000 € o 50.000 €](key:schengen-30k-50k). Recuerda que Voyelis es una plataforma de comparación y que la contratación final se realiza a través de HelloSafe.
