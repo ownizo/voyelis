@@ -552,8 +552,8 @@
     {
       "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-rusos.md",
       "status": "editorial_review_completed_pending_integration",
-      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-rusos-normas-2025",
-      "notes": "Commission November 2025 decision scope (Russian citizens residing/applying in Russia), 17 Dec 2026 updated guidance, Visa Code, qualified one-entry applications, certificate validity, historical picks. Evergreen slug still needs coordinated rename before publication."
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-rusos-guia",
+      "notes": "Commission November 2025 decision scope (Russian citizens residing/applying in Russia), 17 Dec 2026 updated guidance, Visa Code, qualified one-entry applications, certificate validity, historical picks. Evergreen slug renamed atomically with manifest and 301; checked draft contents for direct links (none)."
     },
     {
       "path": "src/content/guides/es/seguro-visado-schengen-familia.md",
