@@ -1,9 +1,9 @@
 ---
 lang: en
 translationKey: market-uk
-title: "UK Travel Insurance 2027: Planning Your Trips and Coverage"
-seoTitle: "UK Travel Insurance 2027: Planning for Peak Dates"
-description: "Essential travel insurance guidance for UK residents planning 2027 trips. Protect your bookings around key school holidays, peak travel seasons and major international events."
+title: "UK travel insurance 2027: school holidays, bank holidays and travel cover"
+seoTitle: "UK travel insurance 2027: holiday planning and cover"
+description: "Plan travel from the UK around 2027 term dates, bank holidays, football and rugby. Check GHIC, cancellation cover, medical limits and annual policies."
 category: markets
 pubDate: 2026-12-05
 readingTime: 4
@@ -23,7 +23,7 @@ faqs:
   - q: Is the GHIC enough for a holiday in Spain or Portugal?
     a: No. The GHIC gives access to state healthcare on the same terms as local residents. It does not pay for private clinics, mountain rescue, repatriation to the UK or cancelled bookings, which is what travel insurance is for.
   - q: When are the 2027 half-terms in England?
-    a: Most local authorities in England have set February half-term for 15 to 19 February 2027, May half-term for 31 May to 4 June 2027 and October half-term for 25 to 29 October 2027. Dates vary by council and school, and Scotland, Wales and Northern Ireland have their own calendars.
+    a: Example dates in England are 15–19 February, 31 May–4 June and 25–29 October 2027. Confirm your council and school; Scotland, Wales and Northern Ireland have separate calendars.
   - q: Should I buy an annual policy if we travel every half-term?
     a: If you take three or more trips a year, an annual multi-trip policy is often simpler and cheaper than separate single-trip policies. Check the maximum length per trip and the cancellation limit per trip.
   - q: Do I need more medical cover for the USA?
@@ -31,11 +31,11 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-In 2025, UK residents undertook nearly 100 million trips abroad, with Spain alone accounting for approximately one in five of these visits. Whether you are heading to a European city or embarking on a long-haul journey, securing travel insurance is a vital step that should be completed the moment you book your travel arrangements.
+The [ONS 2025 travel estimates](https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/articles/traveltrends/2025) report 99.9 million visits abroad by UK residents, including 95.5 million by Great Britain residents. Spain accounted for approximately one in five GB visits. Whether you are heading to a European city or embarking on a long-haul journey, securing travel insurance is a vital step that should be completed the moment you book your travel arrangements.
 
 ## Popular Destinations and Insurance Requirements
 
-Official ONS data for 2025 identifies the top destinations for British travellers as Spain (19.1 million visits), France (9.1 million) and Italy (5.7 million). The USA also remains a primary choice for UK holidaymakers, alongside Greece, Portugal and Turkey.
+ONS estimates (official statistics in development) for 2025 identify the top destinations for Great Britain residents as Spain (19.1 million visits), France (9.1 million) and Italy (5.7 million). The USA also remains a primary choice for UK holidaymakers, alongside Greece, Portugal and Turkey.
 
 Your insurance needs vary significantly by destination:
 
@@ -49,7 +49,7 @@ Your insurance needs vary significantly by destination:
 
 The first family escape of the year: skiing in the Alps, sun in the Canaries or a city break. Ski trips need winter sports cover and mountain rescue; check that the policy includes them before you book.
 
-### Easter holidays — 26 March to 9 April 2027 (England, most councils)
+### Easter holidays — around 26 March to 9 April 2027 (example England dates)
 
 Good Friday falls on 26 March and Easter Monday on 29 March 2027, so the school break starts early. Early sun in southern Spain, Portugal and the Canaries is the classic choice.
 
@@ -59,11 +59,11 @@ Long weekends for short European breaks. The spring bank holiday opens the **May
 
 ### Champions League final — Madrid, 5 June 2027
 
-UEFA has confirmed the Estadio Metropolitano in Madrid as the venue for the 2027 final. If a British club reaches it, expect a surge of last-minute flights and hotels in Madrid. Buy travel insurance with your match ticket and accommodation; strikes, delays and cancelled flights around a single date are exactly what the policy is for.
+UEFA has confirmed the Estadio Metropolitano in Madrid as the venue for the 2027 final. If a British club reaches it, expect a surge of last-minute flights and hotels in Madrid. Check cancellation and disruption terms when you book your accommodation and ticket. A match cancellation or change of date is not automatically an insured event.
 
 ### Summer holidays — from about 22 July 2027
 
-The peak season. Early-booking offers open in January — see our [early-booking guide for summer 2027](key:early-booking-summer).
+The peak season. Early-booking offers may be available before or during January — see our [early-booking guide for summer 2027](key:early-booking-summer).
 
 ### Rugby World Cup — Australia, 1 October to 13 November 2027
 
@@ -73,7 +73,7 @@ Long-haul fans heading to Australia need high medical limits and cover for the w
 
 Autumn sun in the Canaries, Cyprus, Turkey or further afield.
 
-**Note:** term dates are set by each local authority or academy trust. Scotland, Wales and Northern Ireland follow different calendars. Check your child's school before you book.
+**Note:** term dates are set by each local authority or academy trust. Scotland, Wales and Northern Ireland follow different calendars. Check your child’s school before booking using the [local term dates service](https://www.gov.uk/school-term-holiday-dates). Public holidays also vary by nation; see [GOV.UK bank holidays](https://www.gov.uk/bank-holidays).
 
 ## Essential Policy Checks
 
@@ -81,8 +81,8 @@ Before finalising your purchase, ensure your policy addresses these core areas:
 
 - Cancellation Cover: Ensure your limit reflects the full, non-refundable cost of your trip. This is particularly important for peak-season bookings. See our guide on [trip cancellation insurance](key:cancellation).
 - Medical Limits: Match your coverage to your destination. The requirements for a trip to the USA differ significantly from a trip within Europe. See our advice on [how much medical cover you need](key:medical-cover).
-- Pre-existing Conditions: You must declare all relevant health conditions. Failure to do so is a leading cause of rejected claims. See our guide on [pre-existing medical conditions](key:pre-existing).
-- Policy Type: If you plan several trips in a year, an [annual multi-trip policy](key:annual) is often more cost-effective than purchasing separate single-trip policies.
+- Pre-existing Conditions: Answer medical questions accurately and check whether your circumstances are covered. An omission may affect cover. See our guide on [pre-existing medical conditions](key:pre-existing).
+- Policy Type: If you plan several trips in a year, compare an [annual multi-trip policy](key:annual) with individual policies on like-for-like duration, destinations and benefits.
 - Family Coverage: If travelling as a group, verify that all family members are included under your [family travel insurance](product:family) policy.
 
 By aligning your insurance with your specific itinerary and health needs, you can travel with greater peace of mind throughout 2027.

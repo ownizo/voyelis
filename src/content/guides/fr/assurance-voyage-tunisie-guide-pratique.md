@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: tunisia
-title: "Assurance voyage Tunisie : guide pratique pour votre séjour"
-description: "Préparez votre voyage en Tunisie avec nos conseils sur l'assurance, les soins médicaux et les garanties indispensables pour votre itinéraire."
+title: "Assurance voyage Tunisie : soins, convention et circuit dans le Sud"
+description: "Préparez Tunis, Djerba et Tozeur : CEAM non applicable, exception conventionnelle, frais médicaux, activités et évacuation depuis les zones éloignées."
 category: destinations
 pubDate: 2026-12-17
 readingTime: 3
 order: 40
-seoTitle: "Assurance voyage Tunisie : garanties et conseils utiles"
+seoTitle: "Assurance voyage Tunisie : soins et évacuation"
 compare:
   destinations: ["TN"]
 related: ["market-france", "medical-cover", "pre-existing", "evacuation-repatriation"]
@@ -30,7 +30,7 @@ La préparation d'un voyage en Tunisie, qu'il s'agisse d'un séjour à Djerba, d
 
 ## Santé et couverture médicale
 
-Il est crucial de noter que la Carte Européenne d'Assurance Maladie (CEAM) n'est pas valable en Tunisie. Avant votre départ, vérifiez auprès de votre caisse d'assurance maladie si des accords de sécurité sociale spécifiques s'appliquent à votre situation. Pour les voyageurs âgés de 65 ans ou plus, ou pour ceux suivant un traitement médical, il est impératif de vérifier si votre contrat couvre les complications liées à des affections préexistantes. Une assurance voyage d'urgence ne se substitue jamais à un suivi médical programmé.
+Il est crucial de noter que la Carte Européenne d'Assurance Maladie (CEAM) n'est pas valable en Tunisie. La convention franco-tunisienne peut toutefois s’appliquer à certains ressortissants tunisiens assurés en France au titre de leur activité ou du chômage indemnisé, en congé. Vérifiez le formulaire SE 351-04 et les conditions auprès du [Cleiss](https://www.cleiss.fr/particuliers/partir/vacances/tunisie.html) et de votre caisse. Pour les voyageurs âgés de 65 ans ou plus, ou pour ceux suivant un traitement médical, il est impératif de vérifier si votre contrat couvre les complications liées à des affections préexistantes. Une assurance voyage d'urgence ne se substitue jamais à un suivi médical programmé.
 
 ## Analyse des risques selon votre itinéraire
 
@@ -48,8 +48,8 @@ Avant de valider votre contrat, examinez les points suivants :
 - Assistance : Vérifiez si l'appel préalable au plateau d'assistance est obligatoire avant tout soin non urgent.
 - [Garantie annulation](key:cancellation) : Vérifiez le délai de souscription après l'achat de votre voyage, ainsi que la liste des motifs admissibles. Notez que les événements déjà connus ou un simple changement d'avis ne sont généralement pas couverts.
 
-Pour organiser vos déplacements sur place, vous pouvez [rechercher des visites et transferts](page:experiences?q=Tunisie) via Viator. Si vous êtes un voyageur senior, assurez-vous de consulter les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties spécifiques à votre profil.
+Pour organiser vos déplacements sur place, vous pouvez [rechercher des visites et transferts](page:experiences?q=Tunisie) via Viator, qui gère la réservation et le paiement. Si vous êtes un voyageur senior, assurez-vous de consulter les [offres adaptées aux seniors](product:senior) pour vérifier l’âge d’admission, les exclusions médicales et la durée.
 
 ## Comparaison et souscription
 
-Pour obtenir une protection pertinente, utilisez notre comparateur en saisissant votre pays de résidence, les dates exactes de votre séjour et l'âge de chaque voyageur. HelloSafe, en tant qu'intermédiaire, propose divers contrats dont les prix et les garanties varient significativement. Le contrat le moins cher n'est pas toujours celui qui offre la meilleure couverture pour vos besoins spécifiques. Consultez régulièrement les recommandations de [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour rester informé des formalités de voyage à jour.
+Pour obtenir une protection pertinente, utilisez notre comparateur en saisissant votre pays de résidence, les dates exactes de votre séjour et l'âge de chaque voyageur. HelloSafe, courtier en assurances, propose divers contrats dont les prix et les garanties varient significativement. Le contrat le moins cher n'est pas toujours celui qui offre la meilleure couverture pour vos besoins spécifiques. Consultez régulièrement les recommandations de [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour rester informé des formalités de voyage à jour.

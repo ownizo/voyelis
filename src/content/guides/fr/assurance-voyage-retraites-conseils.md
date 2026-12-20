@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: retired-abroad
-title: "Assurance voyage pour retraités : guide pratique"
-description: "Retraité résidant en France ? Découvrez comment bien choisir votre assurance voyage pour vos séjours ponctuels ou longs séjours à l'étranger en toute sérénité."
+title: "Assurance voyage des retraités à l’étranger : âge, durée et soins"
+description: "Choisissez votre assurance voyage selon l’âge, la résidence, les antécédents et les durées. Distinguez séjour temporaire, CEAM et expatriation."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 3
 order: 49
-seoTitle: "Assurance voyage pour retraités : conseils et comparatif"
+seoTitle: "Assurance voyage retraités : âge et durée du séjour"
 compare:
   ages: [67]
 related: ["annual-over-65", "over-80", "annual-over-65"]
@@ -24,11 +24,11 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-En tant que retraité résidant en France, vos projets de voyage peuvent varier entre des escapades ponctuelles et des séjours prolongés pour profiter d'un climat plus clément. Il est essentiel de distinguer votre statut de résident de votre nationalité, car c'est votre résidence fiscale qui détermine votre éligibilité aux contrats d'assurance voyage proposés par les intermédiaires comme HelloSafe.
+En tant que retraité résidant en France, vos projets de voyage peuvent varier entre des escapades ponctuelles et des séjours prolongés pour profiter d'un climat plus clément. Il est essentiel de distinguer votre statut de résident de votre nationalité, car l’éligibilité dépend notamment du pays de résidence habituelle défini par le contrat, de l’âge et du voyage, et pas de la seule résidence fiscale.
 
 ## Les vérifications indispensables avant de réserver
 
-Avant toute souscription, analysez la nature de vos déplacements. Si vous multipliez les voyages, comparez les contrats d'assurance voyage annuelle aux formules ponctuelles. Attention : les contrats annuels imposent souvent une limite de jours consécutifs hors de votre domicile. Pour une installation durable à l'étranger, l'assurance voyage n'est pas adaptée ; tournez-vous vers une assurance santé internationale (expatriation) pour couvrir vos soins courants.
+Avant toute souscription, analysez la nature de vos déplacements. Si vous multipliez les voyages, comparez les contrats d'assurance voyage annuelle aux formules ponctuelles. Attention : les contrats annuels imposent souvent une limite de jours consécutifs hors de votre domicile. Pour une installation durable à l'étranger, l'assurance voyage n'est pas adaptée ; vérifiez d’abord vos droits dans le pays d’installation. Les retraités relevant du régime français qui s’installent dans l’UE peuvent notamment relever du formulaire S1 ; consultez [l’Assurance maladie](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/retraite-etranger). Une couverture complémentaire ou internationale peut être pertinente selon votre situation.
 
 ## Exemple concret de planification
 
@@ -51,4 +51,4 @@ Pour approfondir, consultez nos ressources dédiées : [notre guide lié à votr
 
 En cas de doute sur une pathologie préexistante ou une condition spécifique, demandez une confirmation écrite à l'assureur. Conservez précieusement la notice d'information et le numéro d'assistance. Ne transmettez jamais d'informations de santé sensibles par des canaux non sécurisés. Rappelons que Voyelis est un comparateur et ne décide ni de l'acceptation d'un risque ni du règlement d'un sinistre.
 
-Pour vos déplacements en Europe, n'oubliez pas votre Carte européenne d'assurance maladie (CEAM) comme complément, bien qu'elle ne remplace pas une assurance voyage privée pour le rapatriement ou les frais médicaux élevés. Consultez les [conseils par destination de France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) et les informations sur la [Carte européenne d'assurance maladie](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) pour préparer votre départ.
+Pour vos déplacements en Europe, n'oubliez pas votre Carte européenne d'assurance maladie (CEAM) comme complément, si vous y êtes éligible. Elle facilite l’accès aux soins médicalement nécessaires selon le régime public local mais ne finance pas le rapatriement ni tous les frais restant à votre charge. Consultez les [conseils par destination de France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) et les informations sur la [Carte européenne d'assurance maladie](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) pour préparer votre départ.

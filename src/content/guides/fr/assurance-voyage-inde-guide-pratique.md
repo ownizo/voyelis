@@ -1,9 +1,9 @@
 ---
 lang: fr
 translationKey: india
-title: "Assurance voyage Inde : guide pratique pour vos soins et treks"
-seoTitle: "Assurance voyage Inde : conseils et garanties essentielles"
-description: "Préparez votre séjour en Inde avec nos conseils sur l'assurance voyage, les soins médicaux, les risques liés aux treks et les spécificités pour les seniors."
+title: "Assurance voyage Inde : hôpitaux, trekking en altitude et mousson"
+seoTitle: "Assurance voyage Inde : santé et trekking en altitude"
+description: "Comparez les garanties pour l’Inde : soins privés, évacuation en Himalaya, limites d’altitude, mousson, e-visa et antécédents médicaux."
 category: destinations
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
@@ -24,14 +24,14 @@ faqs:
   - q: Un trek au Ladakh ou au Népal est-il couvert ?
     a: "Le trekking est souvent couvert jusqu’à une altitude maximale (en général entre 3 000 et 6 000 m selon le contrat). Les vallées du Ladakh dépassent déjà 3 000 m : vérifiez la limite et l’obligation de guide."
   - q: Les troubles digestifs sont-ils couverts ?
-    a: Oui, comme frais médicaux, souvent après une petite franchise. Gardez le compte rendu du médecin et les factures.
+    a: Une maladie digestive survenant pendant le séjour peut relever des frais médicaux couverts, sous réserve des exclusions et de la franchise. Gardez les justificatifs médicaux.
 ---
 
 L'Inde offre des contrastes saisissants, des métropoles ultra-modernes aux sommets isolés de l'Himalaya. Si les soins de santé dans les grandes villes indiennes atteignent des standards internationaux, la logistique en cas d'urgence médicale peut rapidement devenir complexe et coûteuse. Une couverture adaptée est indispensable pour sécuriser votre séjour.
 
 ## Accès aux soins et structures hospitalières
 
-Dans les grandes agglomérations comme Delhi, Mumbai, Bangalore, Chennai ou Calcutta, vous trouverez des groupes hospitaliers privés de haute qualité. Contrairement au secteur public souvent saturé, ces établissements privés exigent le paiement immédiat ou un dépôt de garantie avant toute admission. Une assurance voyage solide permet à votre assistance de garantir ce paiement directement auprès de l'hôpital, vous évitant de devoir avancer des sommes importantes. Hors de ces centres urbains, les infrastructures médicales sont limitées, rendant l'évacuation sanitaire vers une grande ville ou vers votre pays d'origine une nécessité vitale en cas de pathologie grave.
+Dans les grandes agglomérations comme Delhi, Mumbai, Bangalore, Chennai ou Calcutta, vous trouverez des groupes hospitaliers privés de haute qualité. Contrairement au secteur public souvent saturé, ces établissements privés peuvent demander un dépôt ou une preuve de financement. Contactez l’assistance pour vérifier si une garantie de paiement peut être organisée sans retarder les soins urgents. Hors de ces centres urbains, les infrastructures médicales sont limitées, rendant l'évacuation sanitaire vers une grande ville ou vers votre pays d'origine une nécessité vitale en cas de pathologie grave.
 
 ## Formalités d'entrée et e-visa
 
@@ -41,12 +41,12 @@ Pour la majorité des voyageurs, l'accès au territoire se fait via l'e-visa ind
 
 Votre contrat doit être calibré selon la nature de votre itinéraire :
 
-- Treks en haute altitude : Si vous prévoyez des randonnées au Ladakh, au Spiti ou au Sikkim, vérifiez impérativement la limite d'altitude de votre contrat. La plupart des assurances couvrent le trekking jusqu'à une certaine hauteur (souvent entre 3 000 et 6 000 m). Une évacuation par hélicoptère depuis l'Himalaya représente un coût extrêmement élevé qui doit être couvert aux frais réels.
+- Treks en haute altitude : Si vous prévoyez des randonnées au Ladakh, au Spiti ou au Sikkim, vérifiez impérativement la limite d'altitude de votre contrat. Les limites de trekking varient selon le contrat, parfois de 3 000 à 6 000 m. Vérifiez si l’itinéraire, le guide et une éventuelle évacuation par hélicoptère sont couverts, avec quels plafonds.
 - Transports routiers : Les accidents de la route sont fréquents. Notez qu'en cas de conduite, les dommages causés à un véhicule que vous louez ne sont généralement pas pris en charge par l'assurance voyage classique ; consultez notre guide sur l'[accident avec un véhicule de location](key:rental-car).
-- Climat et santé : La mousson, de juin à septembre, peut entraîner des inondations et des glissements de terrain, perturbant les transports. Consultez les conseils sur les [catastrophes naturelles](key:natural-disasters). Par ailleurs, les troubles digestifs sont courants et nécessitent une couverture pour frais médicaux courants, tandis que la dengue reste un risque durant la saison des pluies.
+- Climat et santé : La mousson, de juin à septembre, peut entraîner des inondations et des glissements de terrain, perturbant les transports. Consultez les conseils sur les [catastrophes naturelles](key:natural-disasters). Par ailleurs, les troubles digestifs sont courants et peuvent nécessiter des soins imprévus, soumis aux critères de la garantie médicale, tandis que la dengue reste un risque durant la saison des pluies.
 
 ## Conseils pour les voyageurs au long cours et seniors
 
 Pour les voyageurs prévoyant un périple prolongé incluant le Népal ou d'autres pays d'Asie, assurez-vous que la durée de votre contrat couvre l'intégralité de votre séjour. Les profils de type [assurance voyage backpacker](key:backpackers) sont souvent plus adaptés à ces itinéraires longs.
 
-Si vous voyagez avec une pathologie connue, il est crucial de déclarer vos [maladies préexistantes](key:pre-existing) lors de la souscription pour éviter tout refus de prise en charge. Pour les voyageurs âgés de 65 ans et plus, une attention particulière doit être portée aux garanties spécifiques proposées dans une [assurance voyage senior](product:senior), qui prend en compte les besoins médicaux accrus et les risques liés à l'âge.
+Si vous voyagez avec une pathologie connue, répondez précisément aux questions sur vos [maladies préexistantes](key:pre-existing) et obtenez une confirmation si nécessaire ; une déclaration ne garantit pas la prise en charge. Pour les voyageurs âgés de 65 ans et plus, une attention particulière doit être portée aux garanties spécifiques proposées dans une [assurance voyage senior](product:senior), en vérifiant limites d’âge et exclusions. Pour les urgences médicales, le 112 est indiqué par les [conseils sanitaires officiels](https://www.gov.uk/foreign-travel-advice/india/health).

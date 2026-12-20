@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: retired-winter-portugal
-title: "Assurance voyage pour retraités : passer l’hiver au Portugal"
-description: "Vous partez passer l'hiver au Portugal ? Découvrez comment bien choisir votre assurance voyage adaptée aux retraités pour un séjour en toute sérénité."
+title: "Retraités au Portugal en hiver : CEAM et assurance long séjour"
+description: "Préparez vos mois d’hiver au Portugal : CEAM, résidence, durée exacte du voyage, antécédents médicaux et assistance au retour."
 category: trip-types
 pubDate: 2026-12-17
 readingTime: 2
 order: 49
-seoTitle: "Assurance voyage pour retraités au Portugal en hiver"
+seoTitle: "Assurance voyage retraités au Portugal en hiver"
 compare:
   destinations: ["PT"]
   ages: [70]
@@ -29,7 +29,7 @@ Passer l’hiver en Algarve est une option prisée par de nombreux retraités, m
 
 ## Les vérifications indispensables avant le départ
 
-Avant de réserver votre hébergement, contactez votre caisse d’assurance maladie pour vérifier votre éligibilité à la Carte européenne d’assurance maladie (CEAM) ou à tout autre dispositif de prise en charge. La CEAM facilite l’accès aux soins publics, mais elle ne couvre pas les frais de rapatriement sanitaire ou les soins dans le secteur privé. Pour ces besoins spécifiques, il est recommandé de souscrire une assurance voyage longue durée via un intermédiaire comme HelloSafe.
+Avant de réserver votre hébergement, contactez votre caisse d’assurance maladie pour vérifier votre éligibilité à la Carte européenne d’assurance maladie (CEAM) ou à tout autre dispositif de prise en charge. Si vous êtes éligible, la CEAM donne accès aux soins médicalement nécessaires selon le régime public portugais et ses tarifs. Elle ne couvre pas le rapatriement ni les soins privés hors du régime public. Pour ces besoins, comparez les contrats de long séjour proposés via HelloSafe. Si vous transférez votre résidence, renseignez-vous auprès de votre caisse de retraite et de l’[Assurance maladie sur le formulaire S1](https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-etranger/retraite-etranger), selon les conditions d’affiliation.
 
 ## Exemple pratique pour votre séjour
 
@@ -44,7 +44,7 @@ Lors de la sélection de votre assurance, portez une attention particulière aux
 - Plafonds de remboursement, montant de la franchise, exclusions médicales et justificatifs requis.
 - Montant non récupérable, motifs d’annulation acceptés et délai limite pour souscrire l’option annulation.
 
-Ne vous focalisez pas uniquement sur la prime d’assurance. Pour une vision complète, consultez [notre guide lié à votre situation](key:portugal), [les contrats après 80 ans](key:over-80) et [les contrats pour seniors](product:senior). Le comparateur HelloSafe vous permet d’accéder aux offres disponibles selon vos critères précis.
+Ne vous focalisez pas uniquement sur la prime d’assurance. Pour une vision complète, consultez [notre guide de l’assurance voyage au Portugal](key:portugal), [les contrats après 80 ans](key:over-80) et [les contrats pour seniors](product:senior). Le comparateur HelloSafe vous permet d’accéder aux offres disponibles selon vos critères précis.
 
 ## Sécurisez vos démarches
 

@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: senegal
-title: "Assurance voyage Sénégal : bien choisir ses garanties"
-description: "Préparez votre séjour au Sénégal : soins, assistance, risques, exclusions et conseils pour comparer les contrats d'assurance voyage adaptés à votre itinéraire."
+title: "Assurance voyage Sénégal : Dakar, Petite-Côte et évacuation sanitaire"
+description: "Vérifiez les frais médicaux à Dakar et les transferts depuis Saint-Louis ou le Saloum, les excursions en pirogue et les exclusions de votre contrat."
 category: destinations
 pubDate: 2026-12-17
 readingTime: 2
 order: 40
-seoTitle: "Assurance voyage Sénégal : guide et comparatif"
+seoTitle: "Assurance voyage Sénégal : soins et assistance"
 compare:
   destinations: ["SN"]
 related: ["market-france", "medical-cover", "pre-existing", "evacuation-repatriation"]
@@ -30,7 +30,7 @@ Préparer un séjour au Sénégal, que votre itinéraire vous mène à Dakar, Sa
 
 ## Santé et formalités
 
-La Carte européenne d'assurance maladie (CEAM) ne s'applique pas au Sénégal ; examinez le réseau d'assistance médicale à Dakar et les modalités de transfert depuis d'autres régions. Consultez les conseils officiels de [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou suivez un traitement, demandez si les complications d'une affection préexistante sont couvertes, avec quelles conditions et quels plafonds. Une couverture d'urgence ne remplace pas un suivi programmé.
+La carte européenne d’assurance maladie (CEAM) ne s’applique pas au Sénégal. Vérifiez auprès de votre caisse la possibilité de remboursement des soins inopinés, selon votre situation, et les modalités de transfert vers une structure adaptée depuis les régions éloignées. Consultez les conseils officiels de [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou suivez un traitement, demandez si les complications d'une affection préexistante sont couvertes, avec quelles conditions et quels plafonds. Une couverture d'urgence ne remplace pas un suivi programmé.
 
 ## Les trois situations à examiner
 
@@ -44,8 +44,8 @@ Avant de confirmer un circuit, notez les dates exactes de chaque étape. Un voya
 
 Comparez le plafond de soins, la franchise, la prise en charge hospitalière, les modalités d'assistance et le [rapatriement](key:evacuation-repatriation). L'assistance peut exiger un appel avant les soins non urgents ; conservez les coordonnées et le numéro du contrat. Vérifiez le délai d'achat de la [garantie annulation](key:cancellation), les motifs admissibles et le capital non remboursable. Un changement d'avis ou un événement déjà connu n'est pas automatiquement couvert.
 
-Pour préparer les déplacements, [recherchez les visites et transferts](page:experiences?q=S%C3%A9n%C3%A9gal) ; Viator gère la réservation et le paiement. Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior).
+Pour préparer les déplacements, [recherchez les visites et transferts](page:experiences?q=S%C3%A9n%C3%A9gal) ; Viator gère la réservation et le paiement. Si vous voyagez après 65 ans, vérifiez les [offres adaptées aux seniors](product:senior).
 
 ## Comparer pour vos dates
 
-Saisissez votre pays de résidence, les dates complètes et l'âge exact de chaque voyageur. Les prix et les contrats varient selon ces données. Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats ; le prix le plus bas n'est pas nécessairement la protection la plus adaptée.
+Saisissez votre pays de résidence, les dates complètes et l'âge exact de chaque voyageur. Les prix et les contrats varient selon ces données. Voyelis présente les offres du courtier HelloSafe, qui commercialise les contrats ; le prix le plus bas n'est pas nécessairement la protection la plus adaptée.

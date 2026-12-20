@@ -1,13 +1,13 @@
 ---
 lang: fr
 translationKey: madagascar
-title: "Assurance voyage Madagascar : garanties et points de vigilance"
-description: "Préparez votre séjour à Madagascar : soins, rapatriement, risques liés aux déplacements et conseils pour choisir votre assurance voyage avec Voyelis."
+title: "Assurance voyage Madagascar : soins, parcs éloignés et cyclones"
+description: "Préparez Antananarivo, Nosy Be et les parcs : frais médicaux, secours depuis les zones isolées, transports, météo et conditions de rapatriement."
 category: destinations
 pubDate: 2026-12-17
 readingTime: 2
 order: 40
-seoTitle: "Assurance voyage Madagascar : guide et conseils pratiques"
+seoTitle: "Assurance voyage Madagascar : soins et évacuation"
 compare:
   destinations: ["MG"]
 related: ["market-france", "medical-cover", "pre-existing", "evacuation-repatriation"]
@@ -30,7 +30,7 @@ Vous préparez un séjour au départ de la France, avec comme étapes Antananari
 
 ## Santé et formalités locales
 
-Il n'existe pas de [CEAM](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) pour Madagascar ; évaluez surtout le coût d’une évacuation depuis une zone isolée et la garantie de paiement auprès d’un hôpital adapté. Consultez les conseils officiels sur [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou suivez un traitement, demandez si les complications d’une affection préexistante sont couvertes, avec quelles conditions et quels plafonds. Une couverture d’urgence ne remplace pas un suivi programmé.
+La [CEAM](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) ne s’applique pas à Madagascar ; demandez à votre caisse si un remboursement de soins inopinés est possible. Vérifiez aussi les conditions de transfert depuis les zones isolées et de paiement hospitalier. Consultez les conseils officiels sur [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou suivez un traitement, demandez si les complications d’une affection préexistante sont couvertes, avec quelles conditions et quels plafonds. Une couverture d’urgence ne remplace pas un suivi programmé.
 
 ## Les trois situations à examiner pour votre itinéraire
 
@@ -44,8 +44,8 @@ Avant de confirmer un circuit, notez les dates exactes de chaque étape. Un voya
 
 Comparez le plafond de soins, la franchise, la prise en charge hospitalière, les modalités d’assistance et le [rapatriement](key:evacuation-repatriation). L’assistance peut exiger un appel avant les soins non urgents ; conservez les coordonnées et le numéro du contrat. Vérifiez le délai d’achat de la [garantie annulation](key:cancellation), les motifs admissibles et le capital non remboursable. Un changement d’avis ou un événement déjà connu n’est pas automatiquement couvert.
 
-Pour préparer les déplacements, [recherchez les visites et transferts](page:experiences?q=Madagascar) ; Viator gère la réservation et le paiement. Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior).
+Pour préparer les déplacements, [recherchez les visites et transferts](page:experiences?q=Madagascar) ; Viator gère la réservation et le paiement. Si vous voyagez après 65 ans, vérifiez les [offres adaptées aux seniors](product:senior).
 
 ## Comparer pour vos dates
 
-Saisissez votre pays de résidence, les dates complètes et l’âge exact de chaque voyageur. Les prix et les contrats varient selon ces données. Voyelis compare les offres disponibles par HelloSafe, qui commercialise les contrats ; le prix le plus bas n’est pas nécessairement la protection la plus adaptée.
+Saisissez votre pays de résidence, les dates complètes et l’âge exact de chaque voyageur. Les prix et les contrats varient selon ces données. Voyelis présente les offres du courtier HelloSafe, qui commercialise les contrats ; le prix le plus bas n’est pas nécessairement la protection la plus adaptée.
