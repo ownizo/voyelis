@@ -2,5 +2,5 @@
   "locale": "es",
   "limit": 1,
   "batches": 1,
-  "request": "Integrate 43 individual editorial reviews; Spanish draft generation already complete, zero candidates and no Gemini requests. Validate only, no publication."
+  "request": "Integrate 52 individually reviewed Spanish guides including Schengen and validate the evergreen Russian Schengen URL. All 133 already migrated; zero candidates, no Gemini requests. No publication."
 }
