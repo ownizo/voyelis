@@ -11032,5 +11032,1136 @@
     ],
     "faqReplacements": [],
     "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/voyager-avec-petits-enfants",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyager avec ses petits-enfants : conseils pour un séjour réussi",
+        "value": "Voyager avec ses petits-enfants : organiser le séjour"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Voyager avec ses petits-enfants : guide pratique",
+        "value": "Voyages avec petits-enfants : documents et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Organisez un voyage intergénérationnel serein. Rythme adapté, choix de la destination et points de vigilance pour les grands-parents voyageurs.",
+        "value": "Préparez vos vacances avec vos petits-enfants : autorisations, rythme, accessibilité et assurance adaptée à tous les voyageurs."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Les réservations sont effectuées via Viator, qui assure la gestion du paiement et le service client.",
+        "value": "Réservez auprès de Viator, qui gère le paiement et le service client ; Voyelis peut percevoir une commission."
+      },
+      {
+        "expected": "Vérifiez les exigences en matière d'autorisation de sortie du territoire selon les pays et les responsables légaux. Rassemblez les copies des pièces d'identité, les coordonnées complètes des parents et les billets de transport.",
+        "value": "Pour un mineur résidant habituellement en France qui quitte le pays sans titulaire de l’autorité parentale, prévoyez l’autorisation de sortie du territoire, sa pièce d’identité valide et la copie du justificatif d’identité du signataire ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1359)). Vérifiez aussi les formalités du pays de destination, les billets et les coordonnées des parents."
+      },
+      {
+        "expected": "Vérifiez que votre contrat d'assurance couvre chaque participant, quel que soit son âge ou son lien de parenté, et non uniquement le titulaire de la réservation.",
+        "value": "Vérifiez que tous les participants sont assurés nominativement ou répondent aux conditions d’éligibilité du contrat ; le lien familial ne suffit pas à garantir la couverture."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-solo-travellers",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Solo Travellers: Essential Protection",
+        "value": "Travel insurance for solo travellers: what to check"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Solo Travellers: Essential Protection",
+        "value": "Solo Travel Insurance: Cover and Assistance Checklist"
+      },
+      {
+        "field": "description",
+        "expected": "Solo travel requires specific insurance focus. Ensure your policy includes 24/7 support, relative-to-bedside benefits, and robust cover for single supplements and personal belongings.",
+        "value": "Compare solo travel insurance for emergency assistance, medical expenses, hospital visits, cancellation and belongings. Check exclusions before booking."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "your policy must act as your primary support system. Prioritise providers offering reliable 24/7 assistance, comprehensive medical coverage, and specific benefits that address the risks of solo travel.",
+        "value": "your insurer’s assistance service may be an important point of contact. Look for appropriate medical and repatriation benefits, and check how to reach assistance around the clock."
+      },
+      {
+        "expected": "Ensure your [cancellation](key:cancellation) cover includes these non-refundable single supplements should you need to abandon your trip.",
+        "value": "Check whether your [cancellation](key:cancellation) or curtailment cover includes non-refundable single supplements for a listed insured event; voluntary changes may not qualify."
+      },
+      {
+        "expected": "Travel and hotel costs covered; verify the required hospital stay duration",
+        "value": "Check eligibility, hospital stay threshold and travel/accommodation limits"
+      },
+      {
+        "expected": "Includes protection for single supplements and solo-booked tours",
+        "value": "Check insured events and whether single supplements and solo-booked tours are eligible"
+      },
+      {
+        "expected": "Remember that premiums are typically calculated per person, so you do not pay a penalty for travelling alone; however, the financial impact of a cancelled solo trip can be higher due to single supplements, making comprehensive cancellation cover a prudent investment.",
+        "value": "Premiums vary by insurer and profile; compare total costs and eligibility rather than assuming a solo traveller will pay the same per person. Review cancellation limits, covered events and non-recoverable charges."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Premiums are usually priced per person, so a solo traveller does not pay a penalty. What can cost more is a single supplement on tours or cabins, which is worth protecting with cancellation cover.",
+        "value": "    a: \"Premiums depend on the insurer, traveller profile and trip; a single supplement may be eligible under cancellation cover if the terms and insured event permit.\""
+      },
+      {
+        "expected": "    a: Many policies pay travel and accommodation for a relative or friend to join you if you are hospitalised for more than a few days or are a minor. Check the minimum number of days and the limit.",
+        "value": "    a: \"Some policies include a relative-to-bedside benefit. Check eligibility, the minimum hospital stay, limits and prior approval requirements.\""
+      },
+      {
+        "expected": "    a: Only within the baggage or personal possessions section, often with a low single-item limit and an excess. Expensive phones and laptops may be better covered by a gadget policy.",
+        "value": "    a: \"Check whether phones are eligible under personal possessions cover, including theft exclusions, single-item limits, excess and evidence requirements. Separate gadget cover may be an option.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/croisiere-nil-apres-60-ans",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Croisière sur le Nil après 60 ans : conseils pour organiser votre voyage sereinement",
+        "value": "Croisière sur le Nil après 60 ans : préparer le séjour"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Croisière sur le Nil après 60 ans : guide de préparation",
+        "value": "Croisière sur le Nil après 60 ans : itinéraire et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre croisière sur le Nil après 60 ans : itinéraire, rythme, budget et assurance voyage pour un séjour serein entre Louxor et Assouan.",
+        "value": "Préparez votre croisière entre Louxor et Assouan : rythme des visites, accès au navire, budget, assistance médicale et conditions d’assurance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "En matière de couverture, consultez",
+        "value": "Vérifiez aussi les zones déconseillées dans les [conseils de sécurité pour l’Égypte](https://www.diplomatie.gouv.fr/fr/information-par-pays/egypte/conseils-aux-voyageurs-securite), ainsi que les moyens de rejoindre un établissement médical depuis le bateau. En matière de couverture, consultez"
+      },
+      {
+        "expected": "Exigez des garanties adaptées à vos dates, à votre résidence et à votre âge.",
+        "value": "Vérifiez l’éligibilité à votre âge, votre résidence, la durée et les escales, ainsi que l’inclusion effective de la croisière."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/visiter-japon-apres-65-ans",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Voyage au Japon après 65 ans : conseils pour un itinéraire serein",
+        "value": "Visiter le Japon après 65 ans : itinéraire et préparation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Visiter le Japon après 65 ans : conseils et itinéraire",
+        "value": "Visiter le Japon après 65 ans : itinéraire et conseils"
+      },
+      {
+        "field": "description",
+        "expected": "Découvrez nos conseils pour organiser un voyage au Japon après 65 ans. Itinéraire, logistique, budget et assurance : préparez votre séjour en toute sérénité.",
+        "value": "Organisez un voyage au Japon après 65 ans : Tokyo, Kyoto, Osaka, transports accessibles, médicaments, budget et assurance adaptée."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Santé : Préparez les formalités nécessaires pour vos traitements habituels et assurez-vous de disposer de vos ordonnances.",
+        "value": "Santé : Vérifiez les règles japonaises d’importation de médicaments auprès du [ministère de la Santé](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) ; une ordonnance ne dispense pas de certaines autorisations."
+      },
+      {
+        "expected": "La souscription à une assurance voyage adaptée est indispensable pour tout séjour au Japon.",
+        "value": "Une assurance voyage adaptée est recommandée, notamment pour les frais médicaux et l’assistance au Japon."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/ou-partir-soleil-janvier",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Où partir au soleil en janvier : guide de planification",
+        "value": "Où partir au soleil en janvier ? Destinations et budget"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Où partir au soleil en janvier ? Guide et conseils",
+        "value": "Soleil en janvier : destinations, budget et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Organisez votre voyage au soleil en janvier avec nos conseils sur le choix des destinations, la gestion du budget, l'accessibilité et les garanties d'assurance voyage indispensables.",
+        "value": "Comparez Marrakech, les Canaries et les Caraïbes pour partir en janvier : météo, durée du trajet, budget, accessibilité et assurance voyage."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La réussite de votre séjour repose sur une analyse rigoureuse des contraintes logistiques et climatiques.",
+        "value": "Comparez les conditions saisonnières de la destination et le temps de trajet avant de choisir ; aucun séjour ne garantit le soleil."
+      },
+      {
+        "expected": "Vérifiez l’annulation avant les premiers acomptes.",
+        "value": "Avant de verser les premiers acomptes, vérifiez les motifs assurés, le délai de souscription et les frais non récupérables."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/meilleures-croisieres-seniors",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Croisières pour seniors : choisir entre mer et fleuve",
+        "value": "Croisières pour seniors : choisir entre mer et fleuve"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Croisières seniors : guide comparatif mer et fleuve",
+        "value": "Croisières seniors : mer ou fleuve, budget et assurance"
+      },
+      {
+        "field": "description",
+        "expected": "Vous planifiez une croisière ? Découvrez comment choisir entre mer et fleuve, évaluer l'accessibilité et sécuriser votre voyage avec une assurance adaptée.",
+        "value": "Comparez croisières maritimes et fluviales selon les escales, l'accessibilité du navire, les coûts annexes et les garanties d'assistance."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La Méditerranée est idéale pour des escales urbaines riches en culture, tandis que le Rhône ou le Danube offrent un rythme fluvial plus apaisé, propice à la contemplation.",
+        "value": "La Méditerranée permet des escales urbaines ; sur le Rhône ou le Danube, comparez le nombre et le rythme des visites plutôt que de présumer d’un trajet plus reposant."
+      },
+      {
+        "expected": "La disponibilité d'une assistance médicale à bord.",
+        "value": "La présence, les horaires et le coût des soins à bord ; ne présumez pas qu’un navire dispose d’une clinique."
+      },
+      {
+        "expected": "Exigez des garanties qui prennent en compte vos dates de voyage, votre pays de résidence et votre âge.",
+        "value": "Vérifiez l’éligibilité selon vos dates, votre âge et votre résidence, l’inclusion des croisières et les modalités d’évacuation depuis le navire."
+      },
+      {
+        "expected": "## Conseils pratiques pour les voyageurs\n\nLe programme est-il disponible à ces dates ? Il s’agit d’idées d’itinéraire. Confirmez transports, horaires, visites et tarifs auprès des prestataires. Que vérifier pour voyager après 65 ans ? Demandez les conditions d’accès des activités et vérifiez l’âge, la durée, les exclusions et les plafonds de l’assurance.",
+        "value": "## Avant de choisir\n\nDemandez une confirmation écrite de l’accessibilité de la cabine et de l’embarquement, puis comparez le tarif final et les conditions du contrat d’assurance."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-circuit-organise",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage pour circuit organisé : les points de vigilance",
+        "value": "Assurance voyage pour un circuit organisé : que vérifier ?"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage circuit organisé : guide et conseils",
+        "value": "Assurance circuit organisé : garanties et exclusions"
+      },
+      {
+        "field": "description",
+        "expected": "Vous partez en circuit organisé ? Apprenez à vérifier les garanties incluses, éviter les doublons et sécuriser vos prestations avec nos conseils pratiques.",
+        "value": "Comparez l’assurance proposée par le voyagiste et les autres offres : garanties, exclusions, annulation, évacuation et doublons."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Par ailleurs, le remboursement d'un service non fourni relève des obligations contractuelles du voyagiste, tandis que l'assurance voyage intervient principalement pour les imprévus de santé ou d'annulation.",
+        "value": "Pour un voyage à forfait, les obligations de l’organisateur en cas d’inexécution des prestations sont distinctes de l’assurance voyage. Vérifiez le contrat et les droits applicables ; une indemnisation n’est pas automatique."
+      },
+      {
+        "expected": "Rappelons que Voyelis est un comparateur et ne décide ni de l'acceptation d'un risque ni de la gestion d'un sinistre.",
+        "value": "Voyelis présente les offres du comparateur HelloSafe, intermédiaire en assurance ; Voyelis ne souscrit pas les risques et ne gère pas les sinistres."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/winter-sun-travel-insurance-retirees",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Winter Sun Travel Insurance for Retirees: Spain and Portugal",
+        "value": "Winter sun travel insurance for retirees in Spain or Portugal"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Retirees: Winter Sun Guide",
+        "value": "Winter Sun Insurance for Retirees: Spain and Portugal"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a winter escape to Spain or Portugal? Learn how to navigate trip length limits, the 90/180-day rule, and essential medical coverage for retirees aged 70.",
+        "value": "Compare stay limits, GHIC eligibility, Schengen visitor rules and a dated example for a 70-year-old spending the winter in Spain."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "These quotes were generated on 15 December 2026 for a policy without cancellation cover:",
+        "value": "These three offers were reconfirmed on 20 December 2026 using the same profile, without optional cancellation cover:"
+      },
+      {
+        "expected": "| Mutuaide World Travel | £167 | €300,000 | €50 |\n| MGEN Go Explore | £231 | €250,000 | none listed |\n| MGEN Go Explore+ | £247 | €500,000 | none listed |",
+        "value": "| Mutuaide World Travel | £166.88 | €300,000 | €50 |\n| MGEN Go Explore | £230.69 | €250,000 | none listed |\n| MGEN Go Explore+ | £246.39 | €500,000 | none listed |"
+      },
+      {
+        "expected": "Each of these options includes repatriation at actual cost and provides direct billing arrangements with hospitals.",
+        "value": "The catalogue lists actual-cost repatriation and direct billing for eligible hospitalisation on all three. This is not a guarantee of payment: assistance approval, policy terms and exclusions apply. All three exclude known illnesses or conditions before departure."
+      },
+      {
+        "expected": "UK residents should always carry a valid UK Global Health Insurance Card (GHIC) when travelling to Spain or Portugal.",
+        "value": "Eligible UK travellers should carry a valid GHIC or EHIC when travelling to Spain or Portugal."
+      },
+      {
+        "expected": "While the GHIC provides access to state-provided healthcare on the same terms as local residents",
+        "value": "While the GHIC provides access to medically necessary state-provided healthcare during a temporary stay on the same terms as local residents"
+      },
+      {
+        "expected": "As a UK citizen, you are permitted to stay in the Schengen area—which includes both Spain and Portugal—for up to 90 days within any 180-day period without a visa.",
+        "value": "A short-stay visitor with a full British citizen passport can normally stay in the Schengen area, including Spain and Portugal, for up to 90 days in any rolling 180-day period. Count visits across the whole area; residence rights or other nationalities can change the rules."
+      },
+      {
+        "expected": "You must declare all [pre-existing medical conditions](key:pre-existing) accurately when purchasing your policy to ensure you remain covered.",
+        "value": "Answer all insurer questions accurately about [pre-existing medical conditions](key:pre-existing) and confirm whether those conditions are eligible; disclosure alone does not establish cover."
+      },
+      {
+        "expected": "The system will filter for policies that accept the full length of your intended stay. Please remember that Voyelis does not sell insurance directly; all policies are provided by the intermediary HelloSafe, and coverage is issued by the respective insurers.",
+        "value": "The comparison displays offers for the information entered, subject to eligibility and policy terms. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or an authorised partner where required, and the insurer issues the policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Usually not: annual multi-trip policies limit the length of each trip, often to 31, 45 or 60 days. For a longer stay, compare single-trip policies for the full dates.\"",
+        "value": "    a: \"It depends on the maximum duration of each trip and any age-related limit; compare annual and single-trip policies for the full dates.\""
+      },
+      {
+        "expected": "    a: \"No. The GHIC gives access to state healthcare on the same terms as residents, but it does not pay for repatriation, private clinics or the extra costs of a medical problem abroad. Travel insurance covers those.\"",
+        "value": "    a: \"An eligible card helps with medically necessary state care in a temporary stay. It does not generally cover private care, repatriation or extra accommodation costs; check whether travel insurance covers those expenses.\""
+      },
+      {
+        "expected": "    a: \"UK citizens can stay in the Schengen area for up to 90 days in any 180-day period as visitors. A longer stay needs a visa or residence permit.\"",
+        "value": "    a: \"British passport holders visiting visa-free generally have a maximum of 90 days in any 180-day period across Schengen. Check your nationality, residence status and intended stay with the relevant authorities.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "**Check the maximum trip length first**: many policies cover 31, 45 or 60 days per trip, which is shorter than a winter away. In our comparison on 15 December 2026, a UK resident aged 70 spending two months in Spain (10 January to 10 March 2027) had **3 offers from £167**, all with medical cover of €250,000 to €500,000 and repatriation at actual cost.",
+      "value": "**Check the maximum trip length first.** On 20 December 2026, a hypothetical UK resident aged 70 visiting Spain from 10 January to 10 March 2027 had three offers from £166.88 without optional cancellation cover. Displayed medical limits were €250,000 to €500,000; repatriation and other benefits depend on insured events and exclusions."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/backpacker-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Backpacker Travel Insurance: A Guide to Long-Term Coverage",
+        "value": "Backpacker travel insurance: long trips, activities and belongings"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Backpacker Travel Insurance: How to Choose the Right Cover",
+        "value": "Backpacker Travel Insurance: Long Trips and Activities"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a long-term trip? Learn how to select backpacker insurance for multi-country travel, adventure activities, and how to buy cover while already abroad.",
+        "value": "Check backpacker travel insurance for long stays, multiple countries, adventure activities, luggage and cover purchased after departure."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "you should seek a dedicated backpacker or long-stay policy designed to provide continuous cover for several months across diverse regions.",
+        "value": "compare long-stay or backpacker policies and confirm that the actual dates, locations and activities are eligible."
+      },
+      {
+        "expected": "Most insurers require you to provide a police report for stolen items and will reject claims for items left unattended in public or semi-public spaces.",
+        "value": "Check reporting deadlines, evidence of theft and exclusions for unattended possessions; a police report may be required."
+      },
+      {
+        "expected": "these usually include a mandatory waiting period before the cover becomes active.",
+        "value": "a waiting period may apply and events already known or underway may be excluded."
+      },
+      {
+        "expected": "Matches your plans, extendable",
+        "value": "Matches the entire itinerary; confirm whether extensions are allowed"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Some insurers sell policies to travellers already abroad, usually with a waiting period before cover starts. See our guide on buying after leaving home.",
+        "value": "    a: \"Some contracts permit purchase after departure; confirm eligibility, any waiting period and exclusions for existing events.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-backpacker",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage backpacker : guide pour aventuriers",
+        "value": "Assurance voyage backpacker : longs séjours et activités"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage sac à dos : bien choisir sa protection",
+        "value": "Assurance voyage backpacker : durée, pays et activités"
+      },
+      {
+        "field": "description",
+        "expected": "Le backpacking implique des défis uniques. Découvrez comment choisir votre assurance pour vos longs séjours, activités sportives et imprévus en auberge.",
+        "value": "Comparez les assurances pour un voyage sac à dos : durée, pays visités, sports, bagages et conditions de souscription après le départ."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "un retour temporaire dans votre pays de résidence peut parfois entraîner la résiliation automatique de votre contrat.",
+        "value": "un retour dans le pays de résidence peut mettre fin à la période de couverture selon le contrat."
+      },
+      {
+        "expected": "assurez-vous de souscrire une option dédiée, comme détaillé dans notre page",
+        "value": "vérifiez que l'activité précise, le niveau de pratique, le permis requis et les restrictions sont couverts par le contrat ou l’option choisie, comme détaillé dans notre page"
+      },
+      {
+        "expected": "un dépôt de plainte est systématiquement exigé par l'assureur.",
+        "value": "vérifiez les délais de déclaration et les justificatifs exigés par l'assureur, dont éventuellement un dépôt de plainte."
+      },
+      {
+        "expected": "Ces contrats incluent presque toujours un délai de carence avant que les garanties ne prennent effet.",
+        "value": "Un délai de carence peut s’appliquer ; un événement déjà connu ou en cours peut être exclu."
+      },
+      {
+        "expected": "Adaptée et prolongeable",
+        "value": "Adaptée à toutes les dates ; vérifier la possibilité de prolongation"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Certains assureurs acceptent les voyageurs déjà à l’étranger, avec en général un délai de carence. Voir notre guide sur la souscription après le départ.",
+        "value": "    a: \"Certains contrats acceptent les voyageurs déjà partis ; vérifiez l’éligibilité, le délai de carence et les exclusions des événements déjà connus.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/grandparents-travelling-with-grandchildren",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel insurance guide for grandparents taking grandchildren on holiday",
+        "value": "Travel insurance for grandparents travelling with grandchildren"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Travel Insurance for Grandparents and Grandchildren",
+        "value": "Travel Insurance for Grandparents and Grandchildren"
+      },
+      {
+        "field": "description",
+        "expected": "Taking grandchildren on holiday? Learn how to insure the whole group, manage parental consent, and why the oldest traveller's age influences your policy options.",
+        "value": "Compare insurance for grandparents and grandchildren travelling together, parental permission, eligibility, cancellation and dated family quotes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "When taking grandchildren on holiday without their parents, the most straightforward approach is to secure a single travel insurance policy covering everyone.",
+        "value": "A single policy may be convenient if it accepts both grandparents and grandchildren; compare separate policies if the group is not eligible."
+      },
+      {
+        "expected": "The system will only display policies that accept every member of your party.",
+        "value": "The comparison displays offers for the entered ages and trip details, subject to the insurer’s eligibility and terms."
+      },
+      {
+        "expected": "we conducted a search on 15 December 2026",
+        "value": "we reconfirmed the hypothetical search on 20 December 2026"
+      },
+      {
+        "expected": "The search yielded 3 distinct offers starting from £172 for the entire group, with medical coverage limits ranging from €250,000 to €500,000.",
+        "value": "Without optional cancellation cover, three offers appeared from £171.79 for the group, with displayed medical limits of €250,000 to €500,000."
+      },
+      {
+        "expected": "| MGEN Go Explore | £172 | €250,000 |\n| Mutuaide World Travel | £212 | €300,000, excess €50 |\n| MGEN Go Explore+ | £214 | €500,000 |",
+        "value": "| MGEN Go Explore | £171.79 | €250,000 |\n| Mutuaide World Travel | £212.03 | €300,000, excess €50 |\n| MGEN Go Explore+ | £214.00 | €500,000 |"
+      },
+      {
+        "expected": "All three policies listed above include repatriation at actual cost.",
+        "value": "All three catalogue entries list actual-cost repatriation for eligible events, subject to assistance approval and terms. Known illnesses or pre-existing conditions are excluded; check the relevant policy documents."
+      },
+      {
+        "expected": "Border officials and airline staff may request proof of your authority to travel with minors.",
+        "value": "For UK departures, get permission from everyone with parental responsibility or a court unless an applicable exception applies. Border officials and airlines may ask for evidence; check destination requirements."
+      },
+      {
+        "expected": "Authorises you to approve urgent medical treatment",
+        "value": "May help document parental wishes; local law governs consent"
+      },
+      {
+        "expected": "Provides access to state healthcare in the EU (for UK residents)",
+        "value": "Medically necessary state healthcare for eligible UK travellers"
+      },
+      {
+        "expected": "Essential for contacting the insurer before hospital admission",
+        "value": "Contact assistance as soon as possible; do not delay urgent treatment"
+      },
+      {
+        "expected": "While children may have lower medical risks, grandparents often require higher levels of coverage. Always select a medical limit appropriate for the oldest traveller in your group.",
+        "value": "Choose appropriate medical and assistance limits for every member; age alone does not determine individual medical risk."
+      },
+      {
+        "expected": "The comparison tool will filter policies that accept your specific group composition and provide the Insurance Product Information Document (IPID) for each. Please be aware that Voyelis is a comparison service; all insurance policies are provided and sold by HelloSafe.",
+        "value": "Review eligibility, IPID and policy terms for the group. Voyelis is a marketing and comparison platform; HelloSafe or an authorised partner where required handles distribution, and the insurer issues the policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Not necessarily. Many family policies only cover children travelling with their own parents. If the grandparents travel without the parents, insure the whole group on one policy and enter every traveller's exact age.\"",
+        "value": "    a: \"Check whether the parents’ family policy covers children travelling with grandparents. Compare group and separate policies, entering every traveller’s exact age.\""
+      },
+      {
+        "expected": "    a: \"It is strongly advised. Border officers and airlines can ask for proof that the parents agree. Take a signed consent letter with the parents' contact details and copies of the children's birth certificates.\"",
+        "value": "    a: \"Permission from everyone with parental responsibility or a court is required for UK departures unless an exception applies. A signed letter, contact details and evidence of family relationship may help demonstrate permission; verify destination rules.\""
+      },
+      {
+        "expected": "    a: \"The policy must accept every traveller in the group, so the oldest traveller's age decides which offers are available. From 65, and again from 75 and 80, the choice narrows.\"",
+        "value": "    a: \"Age limits and other eligibility criteria apply to each traveller. The number of available options may fall as travellers get older, depending on the product and trip.\""
+      },
+      {
+        "expected": "    a: \"Ask the parents for a signed letter authorising you to consent to urgent medical treatment, with the child's medical details and the GP's contact. It speeds things up at a hospital abroad.\"",
+        "value": "    a: \"Ask the parents about medical consent and emergency contacts before departure. A letter can help, but consent requirements depend on local law and circumstances; ask the relevant authorities or medical provider.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "**One policy can cover grandparents and grandchildren together**, but the offers depend on the age of the oldest traveller. In our comparison on 15 December 2026, two UK grandparents aged 68 and 70 taking two grandchildren aged 8 and 10 to France for 10 days had **3 offers from £172 for all four**, with medical cover of €250,000 to €500,000.",
+      "value": "One policy may cover the group if eligible. On 20 December 2026, a hypothetical quote for UK grandparents aged 68 and 70 with grandchildren aged 8 and 10 visiting France from 20 to 30 July 2027 showed three offers from £171.79 for all four, without optional cancellation cover. Displayed medical limits were €250,000 to €500,000, subject to policy terms."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-sri-lanka",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Sri Lanka: Essential Coverage Guide",
+        "value": "Sri Lanka travel insurance: ETA, medical care and activities"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Sri Lanka Travel Insurance: ETA Rules & Quote Guide",
+        "value": "Sri Lanka Travel Insurance: ETA, Costs and Cover"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Sri Lanka? Learn about the free 30-day ETA for 40 countries, medical care, road safety, and travel insurance costs as of 10 December 2026.",
+        "value": "Check Sri Lanka's tourist ETA, medical care, road and activity exclusions, and dated insurance quotes for UK, US and German residents."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "For transit through Sri Lanka, no visa is required if your connection is within 24 hours.",
+        "value": "Transit requirements depend on whether you enter Sri Lanka and your itinerary; check the official ETA rules and your airline before travel."
+      },
+      {
+        "expected": "Ensure your policy includes at least 300,000 in medical coverage and provides for medical evacuation at actual cost.",
+        "value": "The €300,000 column is a comparison filter, not an entry requirement or guarantee of adequate cover. Choose medical and evacuation limits suited to the trip."
+      },
+      {
+        "expected": "| United Kingdom | 6 | £28.93 | £28.93 | £50.56 |\n| United States | 5 | $48.17 | $48.17 | $68.45 |\n| Germany (EU) | 11 | €33.34 | €33.34 | €70.06 |",
+        "value": "| United Kingdom | 6 | £28.93 (MGEN WorldSecure Basic) | £28.93 | £50.56 |\n| United States | 5 | $48.17 (MGEN WorldSecure Basic) | $48.17 | $68.45 |\n| Germany | 11 | €33.34 (MGEN WorldSecure Basic) | €33.34 | €70.06 |"
+      },
+      {
+        "expected": "In an emergency, dial 1990 for the Suwa Seriya ambulance service.",
+        "value": "In a medical emergency, call 1990 for an ambulance ([GOV.UK health advice](https://www.gov.uk/foreign-travel-advice/sri-lanka/health))."
+      },
+      {
+        "expected": "Popular activities like surfing at Arugam Bay or Weligama, whale watching in Mirissa, and hiking Adam's Peak are generally covered by standard policies. However, always verify that your specific activity is listed in your policy wording.",
+        "value": "Check whether surfing at Arugam Bay or Weligama, whale watching in Mirissa, and hiking Adam's Peak meet the activity list, altitude limits and other requirements of your policy."
+      },
+      {
+        "expected": "an [product:adventure](product:adventure) sports add-on",
+        "value": "an [adventure sports](product:adventure) option"
+      },
+      {
+        "expected": "Dengue is treated as a standard sudden illness under most travel insurance policies.",
+        "value": "For dengue or other sudden illness, check medical eligibility, exclusions and assistance procedures."
+      },
+      {
+        "expected": "[key:natural-disasters](key:natural-disasters)",
+        "value": "[natural disasters and travel insurance](key:natural-disasters)"
+      },
+      {
+        "expected": "[key:backpackers](key:backpackers)",
+        "value": "[backpacker insurance](key:backpackers)"
+      },
+      {
+        "expected": "[key:southeast-asia](key:southeast-asia)",
+        "value": "[Southeast Asia](key:southeast-asia)"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"For nationals of 40 countries, yes: since 25 May 2026 the Department of Immigration and Emigration issues a free 30-day tourist ETA to citizens of the UK, US, Germany, France, Spain, the Netherlands and others. Everyone still needs to obtain the ETA before arrival.\"",
+        "value": "    a: \"The scheme from 25 May 2026 grants a free 30-day tourist ETA to nationals of 40 listed countries, including the UK, US, Germany, France, Spain and the Netherlands. Check passport eligibility and apply before arrival; separate reciprocal arrangements also exist.\""
+      },
+      {
+        "expected": "    a: \"Recreational surfing is often included as a standard activity, but not by every policy. Check the activity list before you buy.\"",
+        "value": "    a: \"Check whether recreational surfing is covered, including conditions about location, supervision, competition and equipment. An adventure option may be needed.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Travel insurance is not an entry requirement for Sri Lanka, but private hospitals in Colombo expect payment and serious cases outside the capital need transfer. Apply for the ETA before you fly: since 25 May 2026 it is free for 30 days for 40 countries including the UK, US, Germany, France, Spain and the Netherlands. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US.",
+      "value": "Travel insurance is recommended for Sri Lanka, particularly for medical treatment and evacuation. The free 30-day tourist ETA scheme covers 40 listed nationalities since 25 May 2026; check eligibility and apply before arrival. On 10 December 2026 a hypothetical 35-year-old visiting 1–14 March 2027 had displayed premiums from £28.93 (UK) and $48.17 (US)."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-singapour",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Singapour : protéger son budget face aux frais médicaux élevés et aux réglementations locales",
+        "value": "Assurance voyage Singapour : soins, médicaments et escales"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Singapour : conseils et protection",
+        "value": "Assurance voyage Singapour : soins et formalités"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour à Singapour : anticipez les frais médicaux élevés, respectez les règles strictes sur les médicaments et assurez vos escales. Conseils pour les voyageurs, incluant les plus de 65.",
+        "value": "Préparez votre séjour à Singapour : frais médicaux, SG Arrival Card, médicaments personnels, escales et garanties pour les seniors."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "les frais de santé pour les visiteurs non-résidents y sont parmi les plus élevés d'Asie.",
+        "value": "les visiteurs peuvent devoir régler des frais médicaux importants."
+      },
+      {
+        "expected": "Le système de santé singapourien est de classe mondiale, avec des infrastructures publiques et privées à la pointe de la technologie. Cependant, en tant que visiteur, vous ne bénéficiez d'aucune subvention étatique. Une hospitalisation, même de courte durée, peut engendrer des coûts comparables, voire supérieurs, à ceux pratiqués en Europe de l'Ouest.",
+        "value": "Singapour dispose d’établissements publics et privés. Les visiteurs ne doivent pas présumer qu’ils bénéficient de tarifs subventionnés ; demandez une estimation et contactez l’assistance en cas d’hospitalisation."
+      },
+      {
+        "expected": "vous devez impérativement remplir la **SG Arrival Card** en ligne dans les trois jours précédant votre arrivée.",
+        "value": "les voyageurs passant le contrôle d’immigration doivent en règle générale soumettre la **SG Arrival Card** dans les trois jours incluant le jour d’arrivée. Le transit sans passage de l’immigration est exempté ; consultez l’[ICA](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card)."
+      },
+      {
+        "expected": "Notez également que les assurances voyage ne couvrent jamais les frais liés à des problèmes judiciaires résultant d'une infraction aux lois locales, lesquelles sont particulièrement sévères en matière de stupéfiants.",
+        "value": "Vérifiez les exclusions en cas d’infraction aux lois locales et les limites d’une éventuelle assistance juridique ; aucune garantie ne rend licite l’importation d’un produit interdit."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Non. En novembre 2026, aucune assurance n’est demandée à l’arrivée, mais la SG Arrival Card doit être remplie en ligne avant d’arriver.",
+        "value": "    a: \"L’assurance n’est pas une formalité générale d’entrée pour les visiteurs en décembre 2026. Vérifiez la SG Arrival Card (en principe dans les trois jours incluant l’arrivée), sauf transit sans passage de l’immigration ou autre exemption.\""
+      },
+      {
+        "expected": "    a: Seulement si Singapour fait partie de la zone couverte et que les dates sont incluses. La plupart des contrats monde ou Asie l’incluent.",
+        "value": "    a: \"Vérifiez que Singapour, les dates de l’escale et le type de voyage sont inclus dans le contrat. Les frais liés à une correspondance manquée dépendent des motifs et conditions assurés.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-egypt",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Egypt 2027: A Practical Guide",
+        "value": "Travel insurance for Egypt: medical cover, diving and cruises"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Egypt Travel Insurance 2027: Key Coverage Guide",
+        "value": "Egypt Travel Insurance: Medical Cover and Activities"
+      },
+      {
+        "field": "description",
+        "expected": "Planning a trip to Egypt in 2027? Learn why EHIC/GHIC cards are invalid, how to manage medical costs, and why repatriation cover is vital for your itinerary.",
+        "value": "Compare Egypt travel insurance for medical expenses, repatriation, Nile cruises and Red Sea diving. Check entry requirements, exclusions and dated offers."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Always ensure your policy covers repatriation at actual cost rather than a capped limit, as the expense of returning home from remote areas can be substantial.",
+        "value": "Compare the repatriation limit and the assistance provider’s approval procedure; evacuation is subject to medical necessity and the contract, even when actual costs are listed."
+      },
+      {
+        "expected": "If you plan to dive, you must select an adventure sports option.",
+        "value": "If you plan to dive, check whether it is covered by the standard policy or an adventure sports option."
+      },
+      {
+        "expected": "These are typically treated as sudden illnesses, but direct payment through your insurer’s assistance line is the most effective way to manage these incidents.",
+        "value": "Sudden illness may be insured subject to exclusions; contact assistance promptly, but do not delay emergency medical care."
+      },
+      {
+        "expected": "| Policy Name | Insurer | Key Benefit | Medical Limit | Cancellation |\n| --- | --- | --- | --- | --- |\n| Go Protect | Mutuaide | Up to age 99 | €300,000 | €12,000 |\n| SafeTrip Tourism | AIG | Higher medical limit | €500,000 | €12,000 |",
+        "value": "| Policy Name | Insurer | Quoted premium | Displayed medical limit | Displayed cancellation ceiling |\n| --- | --- | --- | --- | --- |\n| Go Protect | Mutuaide | €75.62 | €300,000 | €12,000 |\n| SafeTrip Tourism | AIG | €146.90 | €500,000 | €12,000 |"
+      },
+      {
+        "expected": "Summary based on data from December 2026. Always review the specific IPID for your chosen policy. Voyelis is a comparison site; insurance policies are provided by HelloSafe. Age limits and cover can change by 2027.",
+        "value": "Example obtained 20 December 2026 for a French resident aged 35 visiting Egypt 1–14 March 2027 with €2,000 prepaid trip cost and cancellation selected (seven offers). The quoted trip cost, insured reasons, excesses and exclusions determine actual cancellation benefits; no cover is guaranteed. Go Protect excludes unstable and recently hospitalised pre-existing conditions; the SafeTrip Tourism entry does not establish pre-existing condition cover. Voyelis is a marketing and comparison platform; insurance distribution is via HelloSafe or authorised partners where required; the insurer issues the policy."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Often only with an adventure sports option and down to a maximum depth linked to your diving qualification. Also check that hyperbaric chamber treatment and repatriation after a diving accident are included.\"",
+        "value": "    a: \"Check the diving activity, depth, qualification, equipment and supervision conditions of the policy, including whether an adventure option is needed. Verify hyperbaric treatment and repatriation eligibility.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Egypt is outside the EU: choose a policy with high medical limits, repatriation and, if you dive, the adventure sports option.\"",
+        "value": "  intro: \"Example offers for a French resident aged 35 with cancellation selected. Check medical and repatriation limits and whether planned activities are insured.\""
+      },
+      {
+        "expected": "  disclaimer: \"Summary based on the comparison data in December 2026, for residents of the EU/EEA and Switzerland. Age limits and cover can change: the offers in the comparison and each policy's IPID prevail. Excesses vary by policy and by guarantee: check them in each offer before you buy. Voyelis does not sell insurance; policies are sold by HelloSafe.\"",
+        "value": "  disclaimer: \"Catalogue example on 20 December 2026, not a guarantee of availability or cover. Check your eligibility, policy terms, IPID, excesses and insured events. Voyelis is a marketing and comparison platform; HelloSafe or an authorised partner handles distribution and the insurer issues the policy.\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to 99\"\n            - \"Pre-existing conditions listed as covered (with conditions)\"\n            - \"Cancellation for any justified reason, up to €12,000\"\n            - \"Medical costs up to €300,000, repatriation at actual cost\"",
+        "value": "            - \"Catalogue age limit 99; verify eligibility\"\n            - \"Unstable or recently hospitalised conditions excluded\"\n            - \"Cancellation ceiling €12,000; insured reasons and excesses apply\"\n            - \"Displayed medical limit €300,000; eligible repatriation subject to terms\""
+      },
+      {
+        "expected": "            - \"Accepts travellers up to 98\"\n            - \"Medical costs up to €500,000, repatriation at actual cost\"\n            - \"Pre-existing conditions listed as covered (with conditions)\"\n            - \"Cancellation up to €12,000 and trip interruption\"",
+        "value": "            - \"Catalogue age limit 98; verify eligibility\"\n            - \"Displayed medical limit €500,000; eligible repatriation subject to terms\"\n            - \"Do not assume existing illnesses are covered\"\n            - \"Cancellation ceiling €12,000; interruption subject to insured events\""
+      }
+    ]
+  },
+  {
+    "from": "/guides/southeast-asia-travel-insurance",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Southeast Asia Travel Insurance: Multi-Country Guide",
+        "value": "Southeast Asia travel insurance for multi-country trips"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Insuring a Multi-Country Trip in Southeast Asia",
+        "value": "Southeast Asia Travel Insurance: Multi-Country Trips"
+      },
+      {
+        "field": "description",
+        "expected": "Essential guidance for Southeast Asia travel insurance. Compare entry rules, cover requirements, and real 90-day pricing for your multi-country trip.",
+        "value": "Compare insurance for Thailand, Vietnam, Cambodia and Laos: entry rules, activity exclusions, evacuation and dated 90-day quote examples."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "a single policy can cover your entire journey, provided you list every destination and the full duration of your trip. HelloSafe acts as an intermediary to help you compare options, but remember that insurers provide the actual coverage.",
+        "value": "one policy may cover the itinerary if every destination, transit and date is eligible. Voyelis presents offers via HelloSafe, an insurance intermediary; insurers issue the policies."
+      },
+      {
+        "expected": "45 days for most; e-visa for some (e.g. Austria) | Nothing else mandatory",
+        "value": "45 days for eligible nationalities; otherwise check visa rules | Check passport, entry and health requirements"
+      },
+      {
+        "expected": "30 days visa-free (since 15 Sep 2026) | 30 days visa-free | 30 days visa-free",
+        "value": "30 days visa-free (since 15 Sep 2026) | 30 days visa-free | Check nationality (30-day or other category)"
+      },
+      {
+        "expected": "Visa-free, normally 90 days | Visa-free | Visa-free | Online arrival card (MDAC) before travel",
+        "value": "Visa-free, normally 90 days | Check nationality and duration | Check nationality and duration | MDAC if required before arrival"
+      },
+      {
+        "expected": "If you are travelling for 6 months or more, you must look into [long-stay](product:long-stay) policies.",
+        "value": "For trips beyond the maximum duration of a standard policy, compare [long-stay](product:long-stay) policies."
+      },
+      {
+        "expected": "Ensure cover is at actual cost.",
+        "value": "Check the medical necessity, authorisation process and the evacuation limit, including any actual-cost provision."
+      },
+      {
+        "expected": "Scooter accidents are a leading cause of claim rejection.",
+        "value": "Scooter accidents may be excluded when the policy or applicable legal requirements are not met."
+      },
+      {
+        "expected": "Ensure your policy covers sudden illnesses like dengue fever, including direct billing options with local hospitals.",
+        "value": "Check whether sudden illness such as dengue is eligible and how direct billing is authorised."
+      },
+      {
+        "expected": "Claims in these areas are typically excluded.",
+        "value": "Travel against official advice may affect claims; check the current country guidance and wording."
+      },
+      {
+        "expected": "Furthermore, weather patterns like monsoons (June to November in Vietnam and the Philippines) can disrupt travel;",
+        "value": "Furthermore, monsoon and storm seasons vary by destination and can disrupt travel;"
+      },
+      {
+        "expected": "Ensure you have checked all 10, 30, 15, 3, 45, 90, 7, 72, 60, 25, 1, 29, 2027, 6, 114.71, 215.97, 5, 171.12, 328.29, 9, 58.99, 211.31, 14, 35, 28.93, 48.17, 33.34, 12, 20 variables relevant to your specific journey.",
+        "value": "Before booking an itinerary, verify every border crossing and whether the applicable policy covers the full journey."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Yes. Enter all the countries you plan to visit when you get a quote, and make sure the trip length covers your whole journey. Some policies cap a single trip at 90 days or more; long journeys may need a long-stay policy.\"",
+        "value": "    a: \"A single policy may cover multiple countries if all destinations, transit and dates meet the terms. Check maximum trip length and eligibility.\""
+      },
+      {
+        "expected": "    a: \"Rules differ: UK, US and most EU visitors get 30 days visa-free in Thailand and the Philippines and 90 days in Malaysia; Vietnam is visa-free for 45 days for many Europeans; Cambodia and Laos require a visa; Sri Lanka requires a free ETA for many nationalities. Check each country before you go.\"",
+        "value": "    a: \"Entry rules vary by nationality, purpose and route. Consult each country's current immigration guidance; some require a visa, ETA or electronic arrival card even on a short trip.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "One policy can cover a multi-country trip through Southeast Asia: enter every country you plan to visit and the full dates. On 10 Dec 2026, a 90-day trip through Thailand, Vietnam, Cambodia and Laos for a 25-year-old started at £114.71 from the UK and $171.12 from the US. Check motorbike and diving cover, evacuation at actual cost and the maximum trip length, and note each country’s entry rules: they differ.",
+      "value": "A single policy may cover a multi-country trip if all countries, transit and dates are eligible. On 10 December 2026, a hypothetical 25-year-old visiting Thailand, Vietnam, Cambodia and Laos from 1 March to 29 May 2027 had displayed premiums from £114.71 (UK) and $171.12 (US). Check maximum trip duration, activity exclusions, evacuation terms and current entry rules."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-cambodia",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for Cambodia: Essential Guide for 2027",
+        "value": "Cambodia travel insurance: visa, e-Arrival and medical care"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Cambodia Travel Insurance: Medical Care & Visa Checklist",
+        "value": "Cambodia Travel Insurance: Entry, Costs and Cover"
+      },
+      {
+        "field": "description",
+        "expected": "Essential travel insurance guide for Cambodia, covering e-visa requirements, e-Arrival cards, medical evacuation, and live price data from 10 December 2026.",
+        "value": "Check Cambodia visa and e-Arrival requirements, medical evacuation, scooter exclusions, border advice and dated insurance quotes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Ensure your policy includes medical evacuation and repatriation at actual cost, as these expenses can be significant.",
+        "value": "Check medical evacuation and repatriation limits and how the assistance provider authorises transport."
+      },
+      {
+        "expected": "Required for UK, EU and US visitors: tourist e-visa on the official site evisa.gov.kh (apply at least 4 days ahead, says GOV.UK) or visa on arrival paid in US dollars; 30 days",
+        "value": "UK, US and many EU visitors require a tourist visa. Check nationality and point of entry; e-visa or visa on arrival may permit 30 days. GOV.UK advises UK visitors to apply online at least 4 days ahead."
+      },
+      {
+        "expected": "Only the .gov.kh sites are official; lookalike sites charge extra.",
+        "value": "Use the Cambodian government portals at [evisa.gov.kh](https://www.evisa.gov.kh/) and [arrival.gov.kh](https://arrival.gov.kh/); avoid lookalike sites."
+      },
+      {
+        "expected": "meaning multi-country itineraries do not necessarily increase your premium.",
+        "value": "but price and eligibility depend on the exact multi-country itinerary."
+      },
+      {
+        "expected": "failure to do so will likely invalidate your insurance claim.",
+        "value": "check the policy wording; failure to meet riding or licence requirements may exclude the claim."
+      },
+      {
+        "expected": "While temple visits in Angkor are generally safe, stay hydrated and avoid strenuous activity during the heat of the day.",
+        "value": "When visiting Angkor, consider heat, dehydration, mobility requirements and current local advice."
+      },
+      {
+        "expected": "Most insurance policies exclude claims arising from travel to areas where official government advice warns against entry.",
+        "value": "Travel against government advice may invalidate cover for affected claims; check the applicable wording and current official advice."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Not at the moment: GOV.UK says land borders and crossings between Cambodia and Thailand remain suspended, and the FCDO advises against all but essential travel within 20 km of the border. Fly, or enter via Vietnam or Laos.\"",
+        "value": "    a: \"As of December 2026, GOV.UK reports suspended land crossings and advises against all but essential travel within 20 km of the border. Confirm any route with your carrier and authorities before arranging travel.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Travel insurance is not an entry requirement for Cambodia, but medical care outside Phnom Penh and Siem Reap is limited and serious cases are often evacuated to Bangkok, which only a policy with evacuation at actual cost pays for. You need a visa (e-visa or on arrival) and the free e-Arrival card. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US.",
+      "value": "Travel insurance is recommended for Cambodia, particularly for treatment and evacuation; coverage depends on medical necessity, approval and limits. Check visa eligibility and the free e-Arrival card for air arrivals. On 10 December 2026, a hypothetical 35-year-old visiting 1–14 March 2027 had premiums from £28.93 (UK) and $48.17 (US)."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-philippines",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Travel Insurance for the Philippines: Medical, Diving and Island Safety",
+        "value": "Philippines travel insurance: islands, diving and medical cover"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Philippines Travel Insurance: Islands and Medical Care",
+        "value": "Philippines Travel Insurance: Islands and Medical Care"
+      },
+      {
+        "field": "description",
+        "expected": "Essential travel insurance guidance for the Philippines: eTravel registration, medical evacuation from remote islands, diving cover, and typhoon risks with 2026 pricing data.",
+        "value": "Check Philippines eTravel, entry rules, medical evacuation, diving and storm exclusions. Compare dated quotes for a two-week trip."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "meaning a trip covering multiple destinations in Southeast Asia typically does not incur additional costs for the same dates.",
+        "value": "but the cost of a multi-country itinerary depends on the destinations, trip duration and policy."
+      },
+      {
+        "expected": "Private hospitals in major cities provide a good standard of care, but they will almost always require a deposit or a formal guarantee of payment from your insurer before admitting you. Contact your insurer’s assistance line immediately if you are hospitalised to ensure the necessary financial guarantees are arranged.",
+        "value": "Private hospitals may charge for treatment and request financial arrangements for non-emergency care. Philippine law prohibits requiring advance payment before appropriate initial treatment in emergency or serious cases ([Republic Act 10932](https://www.lawphil.net/statutes/repacts/ra2017/ra_10932_2017.html)). Contact assistance as soon as possible; do not delay emergency care."
+      },
+      {
+        "expected": "Many policies will void your medical cover if you are involved in an accident while riding without a helmet or the appropriate licence.",
+        "value": "Claims may be excluded if riding conditions, licences or other policy requirements are not met."
+      },
+      {
+        "expected": "recreational diving within your certified depth is often covered as standard.",
+        "value": "check whether recreational diving within your certified depth is included in your policy."
+      },
+      {
+        "expected": "The Philippines experiences approximately 20 typhoons a year, with the highest frequency between June and November.",
+        "value": "[PAGASA](https://pagasa.dost.gov.ph/climate/tropical-cyclone-information) reports around 20 tropical cyclones entering the Philippine Area of Responsibility per year, with around eight or nine crossing the country; peak season is July–October."
+      },
+      {
+        "expected": "Travel insurance generally covers medical costs resulting from accidents or illnesses during a storm, but trip cancellation or delay coverage only applies if the weather event was not a known or named storm at the time you purchased your policy.",
+        "value": "Medical expenses during a storm may be eligible, subject to insured events and exclusions; cancellation or delay requires the relevant benefit, and known events may be excluded."
+      },
+      {
+        "expected": "This is treated as a sudden illness under standard medical policies.",
+        "value": "Check eligibility for sudden illness, including dengue, and contact assistance if treatment is needed."
+      },
+      {
+        "expected": "travelling against official government advice will almost certainly invalidate your insurance policy.",
+        "value": "travelling against official government advice may affect coverage; verify the specific exclusions and current advice."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Often, within the depth of your certification and with a certified operator. Deeper, wreck or technical dives may need an adventure option. Check that hyperbaric chamber treatment and evacuation are included.\"",
+        "value": "    a: \"Check permitted dive depth, qualifications, supervision and type of diving. Confirm eligibility for hyperbaric treatment and evacuation, and whether an adventure extension is required.\""
+      },
+      {
+        "expected": "    a: \"Medical costs from an accident or illness during a typhoon are covered. Trip cancellation or delay is only covered if the storm was not yet named or forecast when you bought the policy, and if your policy includes that cover.\"",
+        "value": "    a: \"Eligible medical expenses, cancellation or delay may be covered depending on insured events, the benefit selected and exclusions for known events or government warnings.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Travel insurance is not an entry requirement for the Philippines, but island-hopping makes it essential: good hospitals are mostly in Manila and Cebu, and evacuation from a small island is expensive. Register on eTravel within 72 hours before arrival. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US. Add diving if you plan to dive.",
+      "value": "Travel insurance is recommended for the Philippines, particularly medical care and evacuation between islands. Register on eTravel within 72 hours before arrival. On 10 December 2026 a hypothetical 35-year-old visiting 1–14 March 2027 had offers from £28.93 (UK) and $48.17 (US). Verify diving and other activity terms before travelling."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/guides/travel-insurance-thailand",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Thailand travel insurance: plan for medical care, scooters and remote islands",
+        "value": "Thailand travel insurance: medical care, scooters and islands"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Thailand Travel Insurance: Medical and Activity Cover",
+        "value": "Thailand Travel Insurance: Medical Care and Activities"
+      },
+      {
+        "field": "description",
+        "expected": "Thailand does not require travel insurance for tourists, but private hospitals demand payment guarantees. Learn about scooter cover, island evacuations and entry rules.",
+        "value": "Compare Thailand travel insurance for hospital bills, island evacuation, scooter and sports exclusions. Check TDAC, visa rules and dated quotes."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "These facilities will typically demand a deposit or a formal payment guarantee from your insurer before admitting you for anything beyond basic first aid.",
+        "value": "Private facilities may request payment or a guarantee; contact medical assistance promptly, but do not delay emergency care."
+      },
+      {
+        "expected": "An insurer with a 24/7 assistance line and existing agreements with local hospitals makes the admission process significantly faster.",
+        "value": "A 24/7 assistance line may help arrange eligible hospital treatment and payment guarantees."
+      },
+      {
+        "expected": "The Thailand Digital Arrival Card (TDAC) is mandatory for all foreign arrivals and must be submitted online at https://tdac.immigration.go.th/ within 3 days of your arrival.",
+        "value": "Foreign nationals entering Thailand generally need the free Thailand Digital Arrival Card (TDAC) at https://tdac.immigration.go.th/ within three days before arrival; transit without clearing immigration is exempt."
+      },
+      {
+        "expected": "| Visa exemption | Since 15 September 2026, UK, US and EU passport holders can stay 30 days visa-free for tourism (previously 60 days); visa-free land-border entries are normally limited to two per calendar year |",
+        "value": "| Visa exemption | From 15 September 2026, UK, US, French and other eligible passport holders can generally stay 30 days visa-free for tourism; land entries under this exemption normally limited to two per calendar year, with nationality-specific exceptions |"
+      },
+      {
+        "expected": "| TDAC | Mandatory digital arrival card, submitted within 3 days of arrival |",
+        "value": "| TDAC | Free digital arrival card within 3 days before entry; transit without immigration clearance exempt |"
+      },
+      {
+        "expected": "meaning your premium remains consistent if you visit neighbouring countries.",
+        "value": "but a multi-country itinerary can change price and eligibility."
+      },
+      {
+        "expected": "Evacuation and repatriation at actual cost, which is crucial if you are visiting remote locations like Koh Tao or the Andaman islands.",
+        "value": "Evacuation and repatriation terms and limits, including assistance approval and transfers from remote locations."
+      },
+      {
+        "expected": "Diving activities are only covered if you remain within your certified depth limits and adhere to safety regulations.",
+        "value": "For diving, check the exact activity, certification, depth, supervision and policy conditions."
+      },
+      {
+        "expected": "| Diving deeper than your certification | Excluded |",
+        "value": "| Diving beyond permitted depth or certification | May be excluded; check policy terms |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Since 15 September 2026, UK, US and EU passport holders can stay up to 30 days visa-free for tourism, down from 60 days (Tourism Authority of Thailand). Visa-free entries over land are limited to two per calendar year.\"",
+        "value": "    a: \"From 15 September 2026, eligible passports including the UK, US and many EU countries qualify for up to 30 days visa-free for tourism. Land entries under the exemption are normally limited to two per year, with nationality-specific exceptions.\""
+      },
+      {
+        "expected": "    a: Only if you hold a licence valid for that vehicle in Thailand (usually an international driving permit with the motorcycle category), wear a helmet and are not over the alcohol limit. Many claims are refused on these points.",
+        "value": "    a: \"Check that scooter riding is insured, including licence validity, engine capacity, helmet and alcohol conditions. Compliance with local law alone does not guarantee cover.\""
+      },
+      {
+        "expected": "    a: Recreational diving within your certification depth is often covered or available as an option. Check the depth limit and whether you must dive with a certified instructor.",
+        "value": "    a: \"Verify whether the policy includes your type of dive, depth, qualification and required supervision; an additional option may be needed.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "Travel insurance is not an entry requirement for tourists in Thailand, but foreigners mostly use private hospitals, which ask for a deposit or payment guarantee. Since 15 September 2026, visa-free stays are limited to 30 days, and the free TDAC arrival card is mandatory. On 10 Dec 2026, 14 days started at £28.93 from the UK and $48.17 from the US. The main claim risks are scooters, water sports and island evacuations.",
+      "value": "Travel insurance is recommended for Thailand. Eligible nationalities can visit for up to 30 days visa-free from 15 September 2026; check your status and complete TDAC if entering Thailand. On 10 December 2026 a hypothetical 35-year-old visiting 1–14 March 2027 had displayed premiums from £28.93 (UK) and $48.17 (US). Check scooter, sports and evacuation terms."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-thailande",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Thaïlande : hôpitaux, scooters et évacuations",
+        "value": "Assurance voyage Thaïlande : soins, scooter et évacuation"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Thaïlande : garanties, santé et prix 2027",
+        "value": "Assurance voyage Thaïlande : garanties et prix"
+      },
+      {
+        "field": "description",
+        "expected": "L'assurance n'est pas obligatoire en Thaïlande, mais indispensable face aux frais médicaux privés. Conseils sur les risques, le scooter et le coût réel pour votre séjour.",
+        "value": "Comparez les assurances pour la Thaïlande : frais médicaux, évacuation, scooter, formalités TDAC et exemples de prix pour les résidents français."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Depuis le 15 septembre 2026, les ressortissants européens bénéficient de 30 jours sans visa pour le tourisme (contre 60 jours auparavant). Les entrées terrestres sont limitées à deux par année civile (Tourism Authority of Thailand).",
+        "value": "Depuis le 15 septembre 2026, les passeports éligibles, dont le passeport français, permettent généralement 30 jours sans visa pour le tourisme. Les entrées terrestres sous cette exemption sont en principe limitées à deux par année, avec exceptions selon la nationalité (Tourism Authority of Thailand)."
+      },
+      {
+        "expected": "La carte d’arrivée numérique (TDAC) est obligatoire pour tout étranger. Elle doit être enregistrée sur le portail officiel dans les 3 jours précédant votre arrivée.",
+        "value": "La carte gratuite TDAC est généralement obligatoire pour les étrangers qui entrent dans le pays, dans les trois jours avant l’arrivée. Le transit sans passage de l’immigration est exempté ([FAQ officielle](https://tdac.immigration.go.th/manual/en/faq.html))."
+      },
+      {
+        "expected": "Ces tarifs sont indicatifs et basés sur une tarification régionale incluant le Vietnam, le Cambodge, les Philippines, le Sri Lanka, le Laos, la Malaisie et l’Indonésie.",
+        "value": "Ces tarifs historiques correspondent uniquement à cette simulation pour la Thaïlande. Un itinéraire avec plusieurs pays peut modifier les offres et le prix."
+      },
+      {
+        "expected": "Frais médicaux : privilégiez un plafond élevé avec une garantie de paiement direct à l’hôpital.",
+        "value": "Frais médicaux : comparez les plafonds et les conditions de paiement direct ou de remboursement."
+      },
+      {
+        "expected": "Rapatriement et évacuation : indispensables pour les zones reculées (Koh Tao, Koh Lipe, mer d’Andaman), ces frais doivent être couverts aux frais réels.",
+        "value": "Rapatriement et évacuation : vérifiez les modalités d’accord préalable et les plafonds, notamment depuis les îles reculées."
+      },
+      {
+        "expected": "Activités sportives : souscrivez une option dédiée pour la plongée, le kitesurf, l’escalade à Krabi ou le trek dans le Nord.",
+        "value": "Activités sportives : vérifiez l’éligibilité de la plongée, du kitesurf, de l’escalade ou du trek et si une option est nécessaire."
+      },
+      {
+        "expected": "| Plongée hors niveau | Exclu |",
+        "value": "| Plongée hors niveau autorisé | Exclusion possible selon le contrat |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Depuis le 15 septembre 2026, jusqu’à 30 jours pour le tourisme, contre 60 auparavant (Tourism Authority of Thailand). Les entrées sans visa par voie terrestre sont limitées à deux par année civile.\"",
+        "value": "    a: \"Depuis le 15 septembre 2026, le passeport français et d’autres nationalités éligibles permettent généralement 30 jours de tourisme sans visa. Les entrées terrestres sont en principe limitées à deux par an, avec exceptions.\""
+      },
+      {
+        "expected": "    a: Seulement avec un permis valable en Thaïlande pour ce véhicule (en général permis international avec la catégorie moto), un casque et sans alcool au-delà du seuil légal. Beaucoup de refus de prise en charge viennent de là.",
+        "value": "    a: \"Le contrat doit couvrir l’usage du scooter ; vérifiez la catégorie de permis reconnue, casque, restrictions de cylindrée et exclusions liées à l’alcool. Respecter la loi ne garantit pas la couverture.\""
+      },
+      {
+        "expected": "    a: La plongée loisir dans la limite de votre niveau est souvent incluse ou proposée en option. Vérifiez la profondeur maximale et l’obligation d’encadrement.",
+        "value": "    a: \"Vérifiez l’activité précise, le niveau de qualification, la profondeur maximale, l’encadrement requis et l’éventuelle option nécessaire.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "L’assurance n’est pas une condition d’entrée pour les touristes en Thaïlande, mais les étrangers sont surtout soignés dans des hôpitaux privés qui demandent un acompte ou une prise en charge. Depuis le 15 septembre 2026, le séjour sans visa est limité à 30 jours et la carte TDAC gratuite est obligatoire. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France). Principaux risques : scooter, sports nautiques, évacuations depuis les îles.",
+      "value": "L’assurance est recommandée pour la Thaïlande. Depuis le 15 septembre 2026, les passeports éligibles, dont le français, permettent généralement 30 jours sans visa ; vérifiez la carte TDAC avant l’entrée. Le 10 décembre 2026, une simulation pour une personne de 35 ans résidant en France, du 1er au 14 mars 2027, affichait des offres à partir de 33,34 €. Vérifiez les conditions de scooter, sports et évacuation."
+    },
+    "pickReplacements": []
+  },
+  {
+    "from": "/fr/guides/assurance-voyage-vietnam",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Assurance voyage Vietnam : guide santé, scooter et visas",
+        "value": "Assurance voyage Vietnam : formalités, santé et deux-roues"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Assurance voyage Vietnam : garanties, santé et prix 2026",
+        "value": "Assurance voyage Vietnam : santé, visas et prix"
+      },
+      {
+        "field": "description",
+        "expected": "Préparez votre séjour au Vietnam avec nos conseils sur les visas, les soins, la conduite en scooter et les tarifs d'assurance relevés le 10 décembre 2026.",
+        "value": "Préparez votre voyage au Vietnam : exemptions de visa, soins, évacuation, scooter et tarifs d’assurance datés pour un résident français."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "| France, Allemagne, Espagne, Italie, Royaume-Uni, pays nordiques | Pas de visa jusqu’à 45 jours (résolution 44/NQ-CP, valable jusqu’au 14 mars 2028) |\n| Belgique, Suisse, Luxembourg, Pays-Bas, Pologne et autres pays européens | Pas de visa jusqu’à 45 jours pour le tourisme (résolution 229/NQ-CP, jusqu’au 14 août 2028) |",
+        "value": "| France, Allemagne, Espagne, Italie, Royaume-Uni, Danemark, Suède, Norvège, Finlande, Russie, Japon, Corée du Sud | Exemption jusqu’à 45 jours sous conditions (résolution 44/NQ-CP, jusqu’au 14 mars 2028) |\n| Belgique, Bulgarie, Croatie, Tchéquie, Hongrie, Luxembourg, Pays-Bas, Pologne, Roumanie, Slovaquie, Slovénie, Suisse | Exemption jusqu’à 45 jours pour tourisme sous conditions (résolution 229/NQ-CP, jusqu’au 14 août 2028) |"
+      },
+      {
+        "expected": "Pour tout séjour dépassant 45 jours, ou si vous prévoyez des allers-retours vers le [Cambodge](key:cambodia) ou le Laos, vous devez solliciter un e-visa de 90 jours sur le portail officiel.",
+        "value": "Vérifiez les [règles officielles de visa](https://vietnam.travel/plan-your-trip/visa-requirements/) selon votre passeport et votre séjour. Pour un séjour au-delà de l’exemption, ou des allers-retours vers le [Cambodge](key:cambodia) ou le Laos, vérifiez l’éligibilité à chaque entrée et si un e-visa à entrées multiples est nécessaire."
+      },
+      {
+        "expected": "Assurez-vous que votre contrat inclut un plafond de frais médicaux élevé et une clause de rapatriement aux frais réels.",
+        "value": "Comparez les plafonds médicaux et d’évacuation, ainsi que l’accord préalable de l’assistance."
+      },
+      {
+        "expected": "Les accidents de scooter sont la cause principale de refus de remboursement.",
+        "value": "Les accidents de scooter peuvent donner lieu à des refus lorsque les exigences du contrat ne sont pas remplies."
+      },
+      {
+        "expected": "Pour être couvert, vous devez impérativement posséder un permis national accompagné d'un permis international conforme à la convention de 1968.",
+        "value": "Vérifiez les permis reconnus au Vietnam pour le véhicule utilisé (notamment le permis international conforme à la convention de 1968 avec le permis national valable), et les conditions spécifiques du contrat."
+      },
+      {
+        "expected": "la garantie annulation ne s'applique qu'aux événements imprévisibles au moment de la souscription.",
+        "value": "vérifiez les événements couverts par l’annulation ou le retard et les exclusions liées aux événements déjà connus."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Seulement si vous respectez les règles de permis et si le contrat couvre les deux-roues : en général permis international (convention de 1968) plus permis national, casque et pas d’alcool. Sinon, les remboursements sont souvent refusés.\"",
+        "value": "    a: \"Le contrat doit accepter l’usage du deux-roues et les conditions de conduite. Vérifiez les permis reconnus, la catégorie, le casque, les exclusions alcool et les restrictions propres au véhicule.\""
+      },
+      {
+        "expected": "    a: \"Les Français, Belges, Suisses et Luxembourgeois peuvent rester 45 jours sans visa. Les Canadiens et les autres nationalités demandent un e-visa sur evisa.gov.vn, valable jusqu’à 90 jours.\"",
+        "value": "    a: \"Les Français bénéficient d’une exemption de 45 jours sous conditions ; les Belges, Suisses et Luxembourgeois bénéficient d’une exemption touristique jusqu’à 45 jours selon la résolution 229/NQ-CP. D’autres nationalités peuvent être exemptées ou nécessiter un visa, dont l’e-visa jusqu’à 90 jours. Vérifiez le passeport et le motif.\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "L’assurance voyage n’est pas exigée pour entrer au Vietnam, mais mieux vaut ne pas partir sans : les étrangers sont surtout soignés dans des cliniques privées internationales qui demandent un paiement ou une prise en charge, et les cas graves sont souvent évacués vers Bangkok ou Singapour. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France). Vérifiez la garantie scooter : il faut le bon permis.",
+      "value": "L’assurance voyage est recommandée au Vietnam, notamment pour le traitement médical et l’évacuation. Le 10 décembre 2026, une simulation pour un résident français de 35 ans du 1er au 14 mars 2027 affichait des offres à partir de 33,34 €. Vérifiez les conditions d’entrée, de conduite à scooter et les garanties d’assistance."
+    },
+    "pickReplacements": []
   }
 ]
