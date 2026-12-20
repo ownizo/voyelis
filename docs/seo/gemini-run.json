@@ -1,6 +1,6 @@
 {
   "locale": "es",
-  "limit": 19,
+  "limit": 1,
   "batches": 1,
-  "request": "Revalidate 19 saved Spanish drafts already repaired locally; preserve all accepted pages and use no additional Gemini calls if validation succeeds; no publication."
+  "request": "Integrate 31 individual Spanish editorial reviews and homepage; all 133 drafts already migrated, zero candidates and no Gemini calls; verify build without publication."
 }
