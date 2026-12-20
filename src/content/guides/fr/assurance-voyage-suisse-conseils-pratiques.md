@@ -30,7 +30,7 @@ Vous préparez un séjour au départ de la France, incluant des étapes à Genè
 
 ## Santé et formalités en Suisse
 
-La Carte européenne d’assurance maladie (CEAM) peut faciliter l’accès aux soins nécessaires selon le régime suisse. Toutefois, elle ne couvre pas systématiquement la participation aux frais, l’assistance ou le rapatriement. Consultez les conseils officiels sur [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour vérifier les formalités liées à votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou si vous suivez un traitement médical, vérifiez impérativement si les complications d’une affection préexistante sont couvertes, ainsi que les plafonds associés. Une couverture d’urgence ne remplace jamais un suivi médical programmé.
+La Carte européenne d’assurance maladie (CEAM) peut faciliter l’accès aux soins nécessaires selon le régime suisse. La CEAM concerne les soins médicalement nécessaires dans le cadre du régime local, et ne couvre pas le rapatriement ; vérifiez la participation aux frais et les garanties d’assistance. Consultez les conseils officiels sur [France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/) pour vérifier les formalités liées à votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou si vous suivez un traitement médical, vérifiez impérativement si les complications d’une affection préexistante sont couvertes, ainsi que les plafonds associés. Une couverture d’urgence ne remplace jamais un suivi médical programmé.
 
 ## Les trois situations à examiner selon votre itinéraire
 
@@ -44,7 +44,7 @@ Avant de confirmer un circuit, notez les dates exactes de chaque étape. Un voya
 
 Comparez le plafond de frais médicaux, le montant de la franchise, la prise en charge hospitalière, les modalités d’assistance et le [rapatriement](key:evacuation-repatriation). L’assistance exige souvent un appel préalable avant tout soin non urgent ; conservez précieusement les coordonnées et le numéro de votre contrat. Vérifiez également le délai d’achat de la [garantie annulation](key:cancellation), les motifs admissibles et le capital non remboursable. Un simple changement d’avis ou un événement déjà connu au moment de la souscription n’est généralement pas couvert.
 
-Pour organiser vos déplacements, [recherchez les visites et transferts](page:experiences?q=Suisse) ; Viator gère la réservation et le paiement de ces services. Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior) pour bénéficier de conditions plus souples.
+Pour organiser vos déplacements, [recherchez les visites et transferts](page:experiences?q=Suisse) ; Viator gère la réservation et le paiement de ces services ; Voyelis peut percevoir une commission. Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior) en vérifiant précisément les critères d’âge et garanties.
 
 ## Comparer pour vos dates
 

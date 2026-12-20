@@ -19,7 +19,7 @@ faqs:
   - q: L’assurance voyage est-elle obligatoire aux Maldives ?
     a: "En novembre 2026, les touristes n’ont en général pas à présenter d’assurance à l’arrivée, mais les règles peuvent évoluer : vérifiez les conditions d’entrée avant le départ."
   - q: Le caisson hyperbare est-il couvert ?
-    a: En général seulement si la plongée est incluse ou ajoutée en option et que vous avez plongé dans la limite de votre niveau.
+    a: "Vérifiez explicitement le caisson hyperbare, l’évacuation, la profondeur et le niveau de plongée autorisés ; une option plongée ne garantit pas à elle seule chaque soin."
   - q: Faut-il assurer le coût du séjour ?
     a: "Les séjours aux Maldives sont souvent payés d’avance et non remboursables : une garantie annulation à hauteur du prix total mérite réflexion."
 updatedDate: 2026-12-19
@@ -29,7 +29,7 @@ Les Maldives sont un archipel composé d'atolls isolés où la majorité des res
 
 ## Les soins médicaux : une logistique complexe
 
-La quasi-totalité des infrastructures hospitalières de pointe se concentre à Malé. Si vous séjournez sur une île-hôtel, l'accès aux soins dépendra fortement des conditions météorologiques et de la luminosité, les hydravions étant cloués au sol après le coucher du soleil. Pour des interventions lourdes ou des besoins en réanimation, votre assurance doit impérativement couvrir l'évacuation vers l'hôpital adapté le plus proche, incluant les frais de transport affrété. Les destinations de transfert courantes incluent le Sri Lanka, l'Inde, les Émirats arabes unis ou Singapour. Vérifiez que votre contrat prend en charge ces transferts aux frais réels.
+La quasi-totalité des infrastructures hospitalières de pointe se concentre à Malé. Si vous séjournez sur une île-hôtel, l'accès aux soins dépendra fortement des conditions météorologiques et de la luminosité, les horaires et possibilités de transfert pouvant être limités de nuit. Pour des interventions lourdes ou des besoins en réanimation, votre assurance doit impérativement couvrir l'évacuation vers l'hôpital adapté le plus proche, incluant les frais de transport affrété. L’établissement adapté et la destination d’évacuation dépendent de la décision médicale et de l’assistance. Vérifiez les plafonds et transports admissibles.
 
 ## Plongée sous-marine et activités nautiques
 
@@ -54,4 +54,4 @@ Un séjour aux Maldives représente un budget conséquent, souvent réglé plusi
 
 ## Conseils pour les profils spécifiques
 
-Si vous voyagez avec une pathologie connue, consultez les conditions relatives aux [maladies préexistantes](key:pre-existing). Pour les voyageurs de plus de 65 ans, il est recommandé de se tourner vers une [assurance voyage senior](product:senior) pour bénéficier de plafonds de garantie et d'une assistance adaptés. En cas de doute, comparez toujours les garanties d'évacuation, les options de plongée et les conditions d'annulation avant de vous décider sur le prix final.
+Si vous voyagez avec une pathologie connue, consultez les conditions relatives aux [maladies préexistantes](key:pre-existing). Pour les voyageurs de plus de 65 ans, il est recommandé de se tourner vers une [assurance voyage senior](product:senior) en vérifiant les limites d’âge, les plafonds et les modalités d’assistance. En cas de doute, comparez toujours les garanties d'évacuation, les options de plongée et les conditions d'annulation avant de vous décider sur le prix final.

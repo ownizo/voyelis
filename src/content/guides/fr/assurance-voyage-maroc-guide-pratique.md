@@ -30,7 +30,7 @@ Vous préparez un voyage au départ de la France, incluant des étapes à Marrak
 
 ## Santé et formalités au Maroc
 
-La Carte européenne d’assurance maladie (CEAM) n’est pas valable au Maroc. Avant votre départ, renseignez-vous auprès de votre caisse d’assurance maladie sur les modalités de remboursement des soins reçus à l'étranger. Il est impératif de prévoir une garantie de prise en charge directe pour les soins sur place afin d'éviter d'avancer des frais médicaux parfois élevés. Consultez systématiquement le site de France Diplomatie pour connaître les formalités de passeport, les exigences de visa et les recommandations sanitaires en vigueur.
+La Carte européenne d’assurance maladie (CEAM) n’est pas valable au Maroc. Avant votre départ, renseignez-vous auprès de votre caisse d’assurance maladie sur les modalités de remboursement des soins reçus à l'étranger. Vérifiez les éventuels accords de sécurité sociale applicables à votre situation, ainsi que les modalités d’avance ou de paiement direct, qui ne sont pas garanties pour tous les soins. Consultez systématiquement le site de France Diplomatie pour connaître les formalités de passeport, les exigences de visa et les recommandations sanitaires en vigueur.
 
 Si vous avez plus de 65 ans ou si vous suivez un traitement médical régulier, vérifiez précisément si les complications liées à une affection préexistante sont couvertes, ainsi que les conditions d'application et les plafonds de remboursement. Rappelez-vous qu'une couverture d'urgence ne se substitue jamais à un suivi médical programmé.
 
@@ -46,7 +46,7 @@ Avant de valider votre circuit, notez les dates exactes de chaque étape. Si vot
 
 Pour comparer efficacement, examinez le plafond des frais médicaux, le montant de la franchise, les conditions de prise en charge hospitalière, ainsi que les modalités d'assistance et de [rapatriement](key:evacuation-repatriation). La plupart des assureurs exigent un appel préalable avant tout soin non urgent ; gardez toujours les coordonnées et votre numéro de contrat à portée de main. Concernant la [garantie annulation](key:cancellation), vérifiez le délai de souscription, la liste des motifs admissibles et le montant du capital remboursable. Un simple changement d'avis ou un événement déjà connu au moment de la réservation ne sont généralement pas couverts.
 
-Pour organiser vos déplacements sur place, [recherchez les visites et transferts](page:experiences?q=Maroc) via Viator, qui gère la réservation et le paiement. Si vous êtes un voyageur senior, vérifiez les [offres adaptées aux seniors](product:senior) pour bénéficier de garanties spécifiques.
+Pour organiser vos déplacements sur place, [recherchez les visites et transferts](page:experiences?q=Maroc) via Viator, qui gère la réservation et le paiement ; Voyelis peut percevoir une commission. Si vous êtes un voyageur senior, vérifiez les [offres adaptées aux seniors](product:senior) en vérifiant les garanties et conditions réelles.
 
 ## Comparer pour vos dates
 

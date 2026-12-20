@@ -19,9 +19,9 @@ sources:
     url: https://u.ae/en/information-and-services/visa-and-emirates-id
 faqs:
   - q: Faut-il une assurance voyage pour Dubaï ?
-    a: Cela dépend du mode d’entrée. Les Français entrent sans visa pour un court séjour et l’assurance n’est en général pas contrôlée. Pour une demande de visa touristique ou de visite, une assurance santé valable aux Émirats fait le plus souvent partie du dossier.
+    a: "Les formalités dépendent de la nationalité et du statut d’entrée. Vérifiez les conditions de visa et d’assurance auprès de l’autorité compétente pour votre voyage."
   - q: Le visa touristique de cinq ans exige-t-il une assurance particulière ?
-    a: "Oui, ses conditions prévoient une assurance santé émise aux Émirats. Un contrat souscrit à l’étranger peut ne pas être accepté pour ce visa : lisez les exigences officielles."
+    a: "Pour le visa touristique de cinq ans, l’ICP prévoit une assurance santé émise aux Émirats, valable 180 jours. Vérifiez les exigences propres à votre demande."
   - q: Les safaris dans le désert sont-ils couverts ?
     a: Les excursions organisées relèvent souvent du tourisme classique ; le quad, le sandboard ou la conduite sur les dunes peuvent être des sports à risque. Vérifiez la liste.
 updatedDate: 2026-12-19
@@ -34,14 +34,14 @@ Les Émirats arabes unis, et particulièrement Dubaï, offrent des infrastructur
 La nécessité de souscrire une assurance dépend directement de votre statut d'entrée sur le territoire :
 
 - **Entrée sans visa :** Pour les ressortissants de pays comme la France, la Belgique ou la Suisse, l'entrée est généralement facilitée et le contrôle d'une assurance voyage n'est pas systématique à la frontière.
-- **Visa touristique ou de visite :** Si vous devez solliciter un visa via une compagnie aérienne, un hôtel ou un sponsor local, une attestation d'assurance santé valable aux Émirats est presque toujours exigée dans le dossier.
-- **Visa touristique de cinq ans à entrées multiples :** Ce type de visa impose des conditions spécifiques, incluant souvent l'obligation d'une assurance santé émise directement aux Émirats. Un contrat souscrit dans votre pays d'origine pourrait ne pas être reconnu.
+- **Visa touristique ou de visite :** Si vous devez solliciter un visa via une compagnie aérienne, un hôtel ou un sponsor local, l’assurance santé peut être une condition ; vérifiez les documents requis par l’autorité compétente.
+- **Visa touristique de cinq ans à entrées multiples :** Pour ce visa, l’[ICP](https://icp.gov.ae/en/services-details/?serviceid=68f5bc968c587a0011cb16cd) précise que l’assurance santé doit être émise aux Émirats et valable 180 jours. Un contrat souscrit dans votre pays d'origine pourrait ne pas être reconnu.
 
 Les réglementations peuvent évoluer selon l'émirat. Pour comprendre les principes fondamentaux, consultez notre guide sur [l'assurance voyage est-elle obligatoire ?](key:mandatory).
 
 ## Les soins sur place
 
-Le système de santé à Dubaï et Abu Dhabi repose sur des hôpitaux privés modernes. Le personnel y est majoritairement anglophone, mais le fonctionnement diffère radicalement de ce que vous connaissez en Europe. Les visiteurs sont facturés au tarif privé, et l'admission à l'hôpital nécessite souvent une preuve de prise en charge financière immédiate. Notez que l'Assurance maladie française ne rembourse les frais d'urgence qu'à hauteur des tarifs pratiqués en France, ce qui laisse un reste à charge très important.
+Le système de santé à Dubaï et Abu Dhabi repose sur des hôpitaux privés modernes. Le personnel y est majoritairement anglophone, mais le fonctionnement diffère radicalement de ce que vous connaissez en Europe. Les visiteurs sont facturés au tarif privé, et l'admission à l'hôpital nécessite souvent une preuve de prise en charge financière immédiate. Notez que pour un assuré français, certains soins urgents et imprévus peuvent éventuellement être remboursés au retour selon les conditions de l’Assurance maladie, sans garantie de prise en charge.
 
 ## Les risques locaux et activités
 
@@ -49,7 +49,7 @@ Le climat et les activités de loisirs aux Émirats présentent des risques spé
 
 | Risque | À vérifier |
 | --- | --- |
-| Coup de chaleur, déshydratation | Couvert comme maladie ; prudence l’été |
+| Coup de chaleur, déshydratation | Vérifier les garanties médicales et exclusions ; prudence l’été |
 | Activités dans le désert | Quad, conduite sur dunes : option sports |
 | Plongée, sports nautiques | Fujaïrah, côte est : profondeur et niveau |
 | Accident de la route | La responsabilité de la voiture de location est à part |

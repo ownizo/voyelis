@@ -33,7 +33,7 @@ faqs:
     a: "Le surf de loisir est souvent inclus comme activité courante, mais pas par tous les contrats. Vérifiez la liste des activités avant de souscrire."
   - q: "Combien coûte une assurance voyage pour le Sri Lanka ?"
     a: "Dans nos devis en direct du 10 décembre 2026 pour 14 jours (1er–14 mars 2027, 35 ans), le contrat le moins cher coûtait 33,34 € (France). Le prix dépend de l’âge, des dates et des garanties."
-answer: "L’assurance voyage n’est pas exigée pour le Sri Lanka, mais les hôpitaux privés de Colombo se font payer et les cas graves hors de la capitale doivent être transférés. Demandez l’ETA avant le départ : depuis le 25 mai 2026, elle est gratuite pour 30 jours pour 40 pays, dont la France, la Belgique et la Suisse. Le 10/12/2026, 14 jours coûtaient à partir de 33,34 € (résidence en France)."
+answer: "Selon les formalités vérifiées au 10 décembre 2026, l’assurance voyage n’est pas exigée pour un séjour touristique ordinaire au Sri Lanka. Une évacuation peut toutefois être nécessaire. Depuis le 25 mai 2026, l’ETA touristique de 30 jours est gratuite pour les ressortissants de 40 pays éligibles, dont la France, la Belgique et la Suisse. Exemple du 10/12/2026 : dès 33,34 € pour 14 jours, résidence France, 35 ans, sans annulation."
 quoteWidget: true
 ---
 
@@ -60,7 +60,7 @@ Ces données montrent que les assureurs considèrent souvent le Sri Lanka au sei
 
 ## Hôpitaux, évacuation et assistance
 
-Si Colombo dispose d'infrastructures hospitalières privées de qualité, la situation est différente hors de la capitale où les hôpitaux publics peuvent être saturés et l'offre privée très limitée. Les établissements privés exigent systématiquement un paiement immédiat ou une preuve de prise en charge par votre assureur. En cas d'urgence, le numéro de l'ambulance est le **1990** (Suwa Seriya). Pour les voyageurs, notamment les seniors, il est essentiel de souscrire un contrat incluant un plafond de frais médicaux élevé et un **rapatriement aux frais réels**, indispensable en cas de transfert depuis les zones reculées comme les hautes terres ou la côte est.
+Si Colombo dispose d'infrastructures hospitalières privées de qualité, la situation est différente hors de la capitale où les hôpitaux publics peuvent être saturés et l'offre privée très limitée. Les établissements privés peuvent demander une avance ou une garantie de paiement ; ne présumez pas d’un paiement direct. En cas d'urgence, le numéro de l'ambulance est le **1990** (Suwa Seriya). Pour les voyageurs, notamment les seniors, il est essentiel de souscrire un contrat incluant un plafond de frais médicaux élevé et des garanties d’évacuation et de rapatriement dont les plafonds et conditions conviennent à un éventuel transfert depuis les zones reculées comme les hautes terres ou la côte est.
 
 ## Scooters et motos : prudence et réglementation
 
@@ -68,11 +68,11 @@ La circulation au Sri Lanka est dense et la conduite peut s'avérer périlleuse.
 
 ## Plongée, trek et activités sportives
 
-Le Sri Lanka offre des activités variées : surf à Arugam Bay et Weligama, observation des baleines à Mirissa, safaris à Yala ou randonnées à l’Adam’s Peak et Ella Rock. Si le surf est généralement couvert comme activité de loisir, vérifiez bien les conditions de votre contrat. Les safaris, en tant que passager avec un opérateur agréé, sont habituellement inclus. Pour des activités plus engagées comme le rafting à Kitulgala, assurez-vous de souscrire l'[option sports à risque](product:adventure).
+Le Sri Lanka offre des activités variées : surf à Arugam Bay et Weligama, observation des baleines à Mirissa, safaris à Yala ou randonnées à l’Adam’s Peak et Ella Rock. Si le surf est généralement couvert comme activité de loisir, vérifiez bien les conditions de votre contrat. Pour les safaris en tant que passager, vérifiez l’activité autorisée et les conditions du contrat. Pour des activités plus engagées comme le rafting à Kitulgala, assurez-vous de souscrire l'[option sports à risque](product:adventure).
 
 ## Dengue, météo et risques sanitaires
 
-Les risques sanitaires incluent la dengue, le chikungunya et le virus Zika. La dengue est couverte par les assurances voyage au titre des maladies soudaines. Concernant les aléas climatiques, les moussons peuvent provoquer des inondations ou des glissements de terrain. Ces événements ne sont couverts que s'ils n'étaient pas connus ou prévisibles au moment de la souscription. Pour plus d'informations, consultez notre guide sur les [catastrophes naturelles](key:natural-disasters).
+Les risques sanitaires incluent la dengue, le chikungunya et le virus Zika. Une dengue contractée pendant le séjour peut relever des frais médicaux, selon les conditions et exclusions du contrat. Concernant les aléas climatiques, les moussons peuvent provoquer des inondations ou des glissements de terrain. Les conséquences médicales et les perturbations du voyage relèvent de garanties distinctes ; vérifiez les événements connus, les exclusions et les conditions. Pour plus d'informations, consultez notre guide sur les [catastrophes naturelles](key:natural-disasters).
 
 ## Un voyage plus long ou multi-destinations ?
 

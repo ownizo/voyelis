@@ -30,7 +30,7 @@ Vous préparez un séjour au départ de la France, avec comme étapes La Havane,
 
 ## Santé et formalités
 
-Les autorités peuvent exiger une preuve de couverture médicale : vérifiez les conditions à jour auprès du consulat. L’évacuation et les conditions de paiement doivent être examinées en détail. Consultez les conseils officiels pour votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou suivez un traitement, demandez si les complications d’une affection préexistante sont couvertes, avec quelles conditions et quels plafonds. Une couverture d’urgence ne remplace pas un suivi programmé.
+Selon [France Diplomatie](https://www.diplomatie.gouv.fr/fr/information-par-pays/cuba/conseils-aux-voyageurs-entree-sejour), une assurance voyage ou médicale valable à Cuba est exigée. Emportez l’attestation ; vérifiez auprès du consulat les formalités applicables. L’évacuation et les conditions de paiement doivent être examinées en détail. Consultez les conseils officiels pour votre passeport, les visas, la situation locale et les recommandations sanitaires. Si vous avez plus de 65 ans ou suivez un traitement, demandez si les complications d’une affection préexistante sont couvertes, avec quelles conditions et quels plafonds. Une couverture d’urgence ne remplace pas un suivi programmé.
 
 ## Les trois situations à examiner
 
@@ -44,7 +44,7 @@ Avant de confirmer un circuit, notez les dates exactes de chaque étape. Un voya
 
 Comparez le plafond de soins, la franchise, la prise en charge hospitalière, les modalités d’assistance et le [rapatriement](key:evacuation-repatriation). L’assistance peut exiger un appel avant les soins non urgents ; conservez les coordonnées et le numéro du contrat. Vérifiez le délai d’achat de la [garantie annulation](key:cancellation), les motifs admissibles et le capital non remboursable. Un changement d’avis ou un événement déjà connu n’est pas automatiquement couvert.
 
-Pour préparer les déplacements, [recherchez les visites et transferts](page:experiences?q=Cuba) ; Viator gère la réservation et le paiement. Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior).
+Pour préparer les déplacements, [recherchez les visites et transferts](page:experiences?q=Cuba) ; Viator gère la réservation et le paiement et Voyelis peut percevoir une commission. Si vous avez un âge élevé, vérifiez les [offres adaptées aux seniors](product:senior).
 
 ## Comparer pour vos dates
 

@@ -27,11 +27,11 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-Le Canada est une destination prisée, mais son système de santé est exclusivement réservé aux résidents. Pour les visiteurs, chaque acte médical est facturé au tarif non-résident, ce qui peut représenter des sommes considérables. En tant qu'intermédiaire, HelloSafe vous aide à comparer les offres pour protéger votre budget.
+Le Canada est une destination prisée, mais un visiteur touristique n’est généralement pas admissible à l’assurance maladie provinciale. Les soins peuvent lui être facturés, ce qui peut représenter des sommes considérables. En tant qu'intermédiaire, HelloSafe vous aide à comparer les offres pour protéger votre budget.
 
 ## Les soins de santé pour les visiteurs
 
-Au Canada, la gestion de la santé est provinciale. En tant que touriste, vous ne bénéficiez d'aucune gratuité. Un séjour à l'hôpital peut rapidement atteindre plusieurs milliers de dollars canadiens par jour. L'Assurance maladie française ne prend en charge que les soins urgents, et ce, uniquement sur la base des tarifs français, laissant un reste à charge massif. 
+Au Canada, la gestion de la santé est provinciale. En tant que touriste, vous ne bénéficiez d'aucune gratuité. Un séjour à l'hôpital peut rapidement atteindre plusieurs milliers de dollars canadiens par jour. Pour les assurés français, certains soins urgents et imprévus peuvent éventuellement être remboursés au retour selon les règles de l’Assurance maladie ; ce n’est ni automatique ni nécessairement au coût canadien. 
 
 Attention : de nombreux contrats d'assurance regroupent l'« Amérique du Nord ». Si votre contrat exclut les États-Unis et le Canada, vous n'êtes pas couvert. Vérifiez toujours que le Canada est explicitement inclus dans votre zone géographique. Si vous prévoyez un passage par les États-Unis, consultez notre guide sur l'[assurance voyage États-Unis](key:usa).
 
@@ -46,7 +46,7 @@ Le super visa permet aux parents et grands-parents de citoyens ou résidents per
 - Une couverture minimale de 100 000 $ CA pour les urgences médicales.
 - Une validité d'au moins un an à compter de la date d'entrée sur le territoire.
 - Une prise en charge complète incluant les soins, l'hospitalisation et le rapatriement.
-- La possibilité de souscrire auprès d'assureurs agréés hors du Canada.
+- Une assurance auprès d’un assureur canadien admissible ou d’un assureur étranger remplissant les exigences d’IRCC, notamment l’autorisation requise au Canada ; vérifiez la liste et les modalités de paiement officielles.
 
 Soyez vigilant sur la clause de stabilité concernant les affections préexistantes, souvent exclues si elles ne sont pas stables. Pour les profils plus âgés, consultez nos conseils sur l'[assurance voyage senior](product:senior).
 
@@ -62,4 +62,4 @@ Soyez vigilant sur la clause de stabilité concernant les affections préexistan
 
 ## Conseils pratiques
 
-Le Canada est une destination à coûts élevés. Ne négligez pas le plafond de vos frais médicaux et assurez-vous que le rapatriement est couvert aux frais réels. Si vous pratiquez des sports d'hiver, vérifiez que votre contrat inclut les activités spécifiques, car le hors-piste ou l'héliski nécessitent souvent des garanties optionnelles. Enfin, n'oubliez pas que l'entente de sécurité sociale France-Québec est réservée aux travailleurs et étudiants installés, et non aux touristes en séjour court.
+Le Canada est une destination à coûts élevés. Ne négligez pas le plafond de vos frais médicaux et vérifiez les plafonds et modalités médicales, d’autorisation et de prise en charge du rapatriement. Si vous pratiquez des sports d'hiver, vérifiez que votre contrat inclut les activités spécifiques, car le hors-piste ou l'héliski nécessitent souvent des garanties optionnelles. Enfin, n'oubliez pas que l'entente de sécurité sociale France-Québec est réservée aux travailleurs et étudiants installés, et non aux touristes en séjour court.

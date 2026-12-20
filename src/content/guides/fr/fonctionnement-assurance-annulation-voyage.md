@@ -21,18 +21,18 @@ sources:
     url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm
 faqs:
   - q: Peut-on souscrire une assurance annulation après la réservation ?
-    a: Oui, mais le plus tôt possible. De nombreux assureurs exigent une souscription dans un délai donné après la réservation, et un motif déjà connu au moment de la souscription n’est jamais couvert.
+    a: "Parfois. Vérifiez le délai de souscription, la prise d’effet, les exclusions relatives aux événements connus et les délais de carence."
   - q: L’assurance annulation couvre-t-elle un simple changement d’avis ?
-    a: Non. Un changement de projet sans motif couvert n’est pas remboursé. Seules les formules « annulation toutes causes », rares et plus chères, le prévoient, généralement avec un remboursement partiel.
+    a: "Un simple changement de projet n’est généralement pas un motif garanti. Ne confondez pas « toutes causes justifiées » avec une option sans motif, dont la disponibilité et le remboursement partiel dépendent du marché et du contrat."
   - q: Quel montant assurer ?
-    a: Le coût total non remboursable du voyage pour tout le groupe — vols, hébergement, excursions et acomptes — et pas seulement la part déjà payée.
+    a: "Vérifiez le montant non récupérable à déclarer, les plafonds par personne et par voyage, les soldes à payer et la procédure d’ajout de nouvelles réservations."
 ---
 
-Réserver un voyage des mois à l'avance implique souvent le versement d'acomptes ou l'achat de billets non remboursables. Lorsqu'un imprévu survient, l'assurance annulation intervient pour couvrir les frais que les prestataires (compagnies aériennes, hôtels, voyagistes) ne vous restitueront pas. En tant qu'intermédiaire, HelloSafe vous aide à comparer les options, tandis que les assureurs partenaires fournissent la couverture effective.
+Réserver un voyage des mois à l'avance implique souvent le versement d'acomptes ou l'achat de billets non remboursables. Lorsqu'un imprévu survient, l’assurance annulation peut indemniser les frais admissibles lorsque le motif et les autres conditions sont remplis que les prestataires (compagnies aériennes, hôtels, voyagistes) ne vous restitueront pas. En tant qu'intermédiaire, HelloSafe vous aide à comparer les options, tandis que les assureurs partenaires fournissent la couverture effective.
 
 ## Ce qui est remboursé par l'assurance
 
-L'assurance annulation prend en charge les frais non remboursables engagés pour votre voyage, dans la limite du plafond de garantie souscrit. Cela inclut généralement :
+Une garantie annulation peut indemniser les frais admissibles non récupérables, dans les limites du contrat et après application des franchises et exclusions. Cela inclut généralement :
 
 - Les billets d'avion, de train ou de bus.
 - Les frais d'hébergement et locations de vacances.
@@ -55,17 +55,17 @@ Les contrats se divisent généralement en deux catégories de couverture :
 
 **Les motifs justifiés :** Certains contrats plus complets couvrent tout événement imprévisible et indépendant de votre volonté, à condition de pouvoir en fournir la preuve. Ces formules peuvent toutefois appliquer une franchise plus élevée.
 
-Pour une flexibilité totale, consultez notre guide sur l'[annulation sans motif (cancel for any reason)](/fr/guides/guide-assurance-annulation-sans-motif-cfar) ainsi que notre comparatif sur les [motifs garantis ou toutes causes justifiées](/fr/guides/comparatif-garanties-annulation-voyage-guide).
+Pour examiner une option plus flexible lorsqu’elle est disponible, consultez notre guide sur l'[annulation sans motif (cancel for any reason)](/fr/guides/guide-assurance-annulation-sans-motif-cfar) ainsi que notre comparatif sur les [motifs garantis ou toutes causes justifiées](/fr/guides/comparatif-garanties-annulation-voyage-guide).
 
-Attention : un motif déjà connu ou prévisible au moment de la souscription n'est jamais couvert. De même, un simple changement d'avis n'est pas un motif valable d'indemnisation.
+Attention : vérifiez les exclusions relatives aux événements déjà connus ou prévisibles au moment de la souscription. De même, un simple changement d'avis n'est pas un motif valable d'indemnisation.
 
 ## Quand souscrire à une assurance annulation ?
 
-La règle d'or est de souscrire **dès la réservation** de votre voyage. La garantie prend effet le jour de la souscription : chaque jour d'attente est une période sans protection. De nombreux assureurs imposent un délai de carence ou une limite de temps après le premier paiement pour accepter l'ensemble des motifs d'annulation.
+La règle d'or est de souscrire **dès la réservation** de votre voyage. La date de prise d’effet dépend du contrat ; une souscription tardive peut laisser une période sans couverture. De nombreux assureurs imposent un délai de carence ou une limite de temps après le premier paiement pour accepter l'ensemble des motifs d'annulation.
 
 ## Quel montant faut-il assurer ?
 
-Vous devez assurer le **prix total du voyage pour l'ensemble du groupe**, incluant les sommes déjà versées et celles restant à payer. Sur Voyelis, lors de votre recherche, cochez l'option « Je souhaite une garantie annulation » et indiquez ce montant global. Une sous-assurance entraînerait un remboursement proportionnel en cas de sinistre.
+Vous devez assurer le **prix total du voyage pour l'ensemble du groupe**, incluant les sommes déjà versées et celles restant à payer. Sur Voyelis, lors de votre recherche, cochez l'option « Je souhaite une garantie annulation » et indiquez ce montant global. Une déclaration insuffisante peut limiter l’indemnité selon les règles de votre contrat ; vérifiez leur application et la possibilité d’ajuster le montant.
 
 ## Annulation seule ou assurance voyage complète ?
 
@@ -76,7 +76,7 @@ Avant de souscrire, vérifiez si votre carte bancaire offre une garantie annulat
 
 ## Procédure en cas de sinistre
 
-1. **Annulez immédiatement :** Informez le voyagiste ou l'hôtel dès la survenance de l'événement. Les frais d'annulation augmentent souvent à mesure que la date du départ approche ; l'assureur ne rembourse que les frais dus au jour de l'événement.
+1. **Annulez immédiatement :** Informez le voyagiste ou l'hôtel dès la survenance de l'événement. Les frais d'annulation augmentent souvent à mesure que la date du départ approche ; les frais supplémentaires résultant d’un retard d’annulation peuvent être exclus ; lisez les modalités exactes.
 2. **Constituez votre dossier :** Rassemblez tous les justificatifs (certificat médical, acte de décès, attestation employeur, dépôt de plainte).
 3. **Déclarez le sinistre :** Transmettez vos factures et justificatifs à l'assureur dans les délais impartis par votre contrat.
 

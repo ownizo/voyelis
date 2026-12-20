@@ -19,7 +19,7 @@ faqs:
   - q: Serai-je remboursé si j’annule parce que j’ai peur ?
     a: Pas avec une garantie annulation classique. La peur, l’inquiétude ou un changement d’avis ne sont pas des motifs garantis. Une garantie annulation sans motif, si elle est disponible, peut rembourser un pourcentage.
   - q: Et si France Diplomatie déconseille la destination après ma réservation ?
-    a: Certains contrats couvrent alors l’annulation si l’avis est postérieur à la souscription. Pour un voyage à forfait, le Code du tourisme permet de résoudre sans frais en cas de circonstances exceptionnelles et inévitables.
+    a: "Certains contrats prévoient un motif lié à un avis officiel, sous conditions. Pour un forfait touristique, l’article L211-14 du Code du tourisme impose notamment des conséquences importantes des circonstances exceptionnelles et inévitables sur le séjour ou le transport vers la destination."
   - q: Un trouble anxieux est-il un motif couvert ?
     a: Une affection diagnostiquée qui, selon un médecin, vous rend inapte au voyage peut être couverte par certains contrats, sous réserve des règles sur les maladies préexistantes. La peur générale d’une destination, non.
 updatedDate: 2026-12-19
@@ -36,7 +36,7 @@ L'assurance annulation est conçue pour indemniser des événements imprévus, s
 | Situation | Issue possible |
 | --- | --- |
 | Destination déconseillée après la souscription | Certains contrats couvrent l'annulation |
-| Voyage à forfait et circonstances exceptionnelles | Résolution sans frais selon le Code du tourisme |
+| Voyage à forfait et circonstances exceptionnelles | Résolution sans frais si les conditions légales sont réunies |
 | Annulation sans motif | Remboursement d'un pourcentage — voir [annulation sans motif](key:cfar) |
 | Inaptitude certifiée par un médecin | Couverte par certains contrats |
 
@@ -44,7 +44,7 @@ L'assurance annulation est conçue pour indemniser des événements imprévus, s
 
 Si vous ressentez une anxiété réelle, vérifiez d'abord si votre état de santé ne justifie pas une inaptitude au voyage certifiée par un médecin. Si un praticien atteste que votre état psychologique vous empêche de voyager, cela peut être considéré comme une maladie, sous réserve des clauses sur les antécédents médicaux. 
 
-Pour les voyages à forfait, le droit européen offre une protection spécifique. En cas de circonstances exceptionnelles et inévitables survenant sur le lieu de destination, le Code du tourisme permet parfois de résoudre le contrat sans frais. Consultez les conseils aux voyageurs de France Diplomatie pour vérifier si votre destination est formellement déconseillée.
+Pour les voyages à forfait, le droit européen offre une protection spécifique. Selon [l’article L211-14 du Code du tourisme](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006812820/), les circonstances exceptionnelles et inévitables à destination ou à proximité doivent notamment affecter de manière importante le séjour ou le transport vers ce lieu pour ouvrir ce droit. Consultez les conseils aux voyageurs de France Diplomatie pour vérifier si votre destination est formellement déconseillée.
 
 ## Avant de prendre une décision
 

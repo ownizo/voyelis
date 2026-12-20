@@ -26,7 +26,7 @@ faqs:
 updatedDate: 2026-12-19
 ---
 
-Le programme Seniors en Vacances de l'ANCV permet aux personnes âgées et à leurs aidants de bénéficier de séjours à tarifs préférentiels. Si ce dispositif facilite l'accès aux loisirs, il est crucial de noter qu'il ne constitue pas une police d'assurance. En tant qu'intermédiaire, HelloSafe vous aide à identifier les protections complémentaires nécessaires pour sécuriser votre voyage.
+Le programme Seniors en Vacances de l'ANCV propose des séjours tout compris hors transport à tarifs préférentiels ; vérifiez les conditions d’éligibilité des seniors et des aidants auprès de l’ANCV. Si ce dispositif facilite l'accès aux loisirs, il est crucial de noter qu'il ne constitue pas une police d'assurance. En tant qu'intermédiaire, HelloSafe vous aide à identifier les protections complémentaires nécessaires pour sécuriser votre voyage.
 
 ## Les vérifications indispensables avant de réserver
 

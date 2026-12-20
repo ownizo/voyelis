@@ -20,7 +20,7 @@ seoTitle: "Assurance voyage American Express Gold : guide des garanties"
 updatedDate: 2026-12-19
 ---
 
-La question n’est pas seulement de savoir si la American Express Gold inclut une assurance voyage, mais de vérifier les garanties réellement attachées à votre carte et à vos réservations. Les contrats peuvent évoluer, y compris au sein d’une même gamme.
+La question n’est pas seulement de savoir si la carte American Express Gold inclut une assurance voyage, mais de vérifier les garanties réellement attachées à votre carte et à vos réservations. Les contrats peuvent évoluer, y compris au sein d’une même gamme.
 
 ## Les documents à consulter
 
@@ -44,4 +44,4 @@ Téléchargez les notices Gold de la version française ; une carte professionne
 
 ## Faut-il une assurance complémentaire ?
 
-Comparez les garanties manquantes avec les contrats disponibles via HelloSafe. Deux contrats ne permettent pas d’être indemnisé deux fois pour la même dépense. Prenez en compte les règles de coordination et les franchises, plutôt que de cumuler automatiquement. Lisez aussi [notre guide des cartes bancaires](key:credit-card) et [les contrats pour seniors](product:senior). Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.
+Comparez les garanties manquantes avec les contrats disponibles via HelloSafe. Pour les garanties indemnitaires, les remboursements cumulés ne doivent pas dépasser le préjudice ; vérifiez séparément les prestations forfaitaires. Prenez en compte les règles de coordination et les franchises, plutôt que de cumuler automatiquement. Lisez aussi [notre guide des cartes bancaires](key:credit-card) et [les contrats pour seniors](product:senior). Voyelis ne représente pas la marque de carte et ne commercialise pas ses garanties.
