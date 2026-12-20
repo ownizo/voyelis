@@ -726,9 +726,9 @@ const fr: UI = {
 
 const es: UI = {
     meta: {
-        homeTitle: 'Comparar seguros de viaje: precios y coberturas | Voyelis',
+        homeTitle: 'Seguro de viaje: compara coberturas y precios | Voyelis',
         homeDescription:
-            'Compara seguros de viaje de varias aseguradoras: gastos médicos, repatriación, cancelación y asistencia 24 h. Gratis y sin datos personales.',
+            'Compara seguros de viaje según tu edad, destino y fechas. Revisa límites médicos, repatriación, cancelación y exclusiones. Comparación gratuita.',
         skip: 'Ir al contenido'
     },
     brand: {
@@ -738,63 +738,64 @@ const es: UI = {
     nav: { compare: 'Comparar', guides: 'Guías', about: 'Quiénes somos', insurance: 'Seguro de viaje', simulator: 'Simulador de cobertura médica', cta: 'Ver mi precio', menu: 'Abrir menú', language: 'Idioma' },
     langSuggest: { text: 'Esta página también está en español.', go: 'Cambiar', dismiss: 'Cerrar' },
     home: {
-        eyebrow: 'Comparador de seguros de viaje',
-        title: 'Compara seguros de viaje',
-        accent: 'de varias aseguradoras en minutos',
-        intro: 'Precios en tiempo real, límites médicos y exclusiones lado a lado. Gratis, sin datos personales, y el precio que ves es el que pagas.',
-        trust: ['Gratis y sin datos personales', 'Precios en tiempo real de varias aseguradoras', 'Documentación de la póliza en cada oferta'],
+        eyebrow: 'Compara antes de viajar',
+        title: 'Encuentra un seguro de viaje',
+        accent: 'que encaje con tus planes',
+        intro: 'Indica tu residencia, destino, fechas y edad de los viajeros. Compara los precios disponibles con los límites de gastos médicos, la repatriación, la cancelación y las exclusiones, en lugar de elegir solo por el precio. Consultar las ofertas es gratuito y no requiere nombre ni teléfono.',
+        trust: ['Comparación gratuita sin nombre ni teléfono', 'Ofertas disponibles de varias aseguradoras', 'Consulta las condiciones de la póliza antes de elegir'],
         formTitle: 'Ver mi precio',
-        broker: 'Las pólizas las vende HelloSafe, un corredor de seguros regulado (ORIAS n.º 21008038). Recibimos una comisión si contratas, sin coste adicional para ti.',
-        brokerMore: 'Cómo gana dinero Voyelis',
-        stepsEyebrow: 'Cómo funciona',
-        stepsTitle: 'Tres pasos,',
-        stepsAccent: 'sin papeleo',
+        broker: 'Las pólizas las vende HelloSafe, corredor de seguros inscrito en el ORIAS con el n.º 21008038. Recibimos una comisión si contratas, sin coste adicional para ti.',
+        brokerMore: 'Cómo se remunera Voyelis',
+        stepsEyebrow: 'Cómo comparar',
+        stepsTitle: 'Empieza por tu viaje',
+        stepsAccent: 'y revisa las garantías',
         steps: [
-            ['Describe tu viaje', 'Destino, fechas, edad de los viajeros y, si quieres, el coste del viaje para la cobertura de cancelación.'],
-            ['Compara las coberturas', 'Las ofertas llegan en segundos y puedes ordenarlas por coberturas. Repatriación, cancelación, equipaje y responsabilidad civil, lado a lado.'],
-            ['Contrata con HelloSafe', 'Elige una oferta y completa la contratación en HelloSafe, el corredor autorizado que vende la póliza.']
+            ['Describe tu viaje', 'Indica tu país de residencia, el destino, las fechas y la edad de cada viajero. Para explorar opciones de cancelación, incluye el coste del viaje.'],
+            ['Examina las ofertas lado a lado', 'Comprueba el límite médico, la franquicia, la repatriación, los motivos de cancelación y las exclusiones. Ordena las ofertas disponibles por precio o cobertura.'],
+            ['Contrata a través de HelloSafe', 'Si una oferta encaja con tus necesidades, consulta sus documentos y completa la contratación con HelloSafe, el corredor de seguros.']
         ],
-        whyEyebrow: 'La protección primero',
-        whyTitle: 'Un seguro de viaje vale lo que vale',
-        whyAccent: 'el día que lo necesitas',
+        whyEyebrow: 'Más allá de la prima',
+        whyTitle: 'Lo que conviene comprobar',
+        whyAccent: 'especialmente en viajes de mayores',
         why: [
-            ['Cobertura médica antes que precio', 'Una hospitalización en Estados Unidos, Canadá o Japón puede costar más que el propio viaje. Nuestro orden por defecto pone arriba los límites médicos más altos.'],
-            ['Una repatriación que funciona', 'El traslado sanitario a casa suele ser el gasto más alto. Mostramos si está cubierto a coste real o con límite.'],
-            ['Todas las exclusiones a la vista', 'Cada oferta enlaza su documento de información (IPID) y sus condiciones generales antes de que decidas.']
+            ['Gastos médicos según el destino', 'Piensa cómo afrontarías una urgencia fuera de tu país. Comprueba los límites, la franquicia y las condiciones antes de dar por cubierta cualquier asistencia.'],
+            ['Repatriación y coordinación de cuidados', 'Revisa quién organiza el transporte sanitario, qué importes contempla el contrato y cuándo debes pedir autorización a la asistencia.'],
+            ['Edad, afecciones previas y exclusiones', 'Si viajas después de jubilarte o tienes antecedentes médicos, confirma la edad admisible, la duración del viaje, las declaraciones exigidas y las exclusiones aplicables.']
         ],
-        coversEyebrow: 'En qué fijarse',
-        coversTitle: 'Las coberturas que',
-        coversAccent: 'de verdad importan',
+        coversEyebrow: 'Lee las condiciones',
+        coversTitle: 'Qué garantías revisar',
+        coversAccent: 'antes de salir',
         covers: [
-            ['Gastos médicos en el extranjero', 'Hospital, médicos, cirugía y medicamentos. Busca límites altos fuera de Europa.'],
-            ['Repatriación y evacuación', 'Traslado sanitario a casa o al hospital adecuado más cercano.'],
-            ['Cancelación del viaje', 'Reembolso de gastos no recuperables si una enfermedad, un accidente o un imprevisto familiar te impide viajar.'],
-            ['Equipaje y retrasos', 'Equipaje perdido, robado o retrasado y compras de primera necesidad.'],
-            ['Responsabilidad civil', 'Daños que causes sin querer a otras personas o a sus bienes.'],
-            ['Asistencia 24 h', 'Un teléfono que organiza la atención, paga directamente al hospital y habla tu idioma.']
+            ['Gastos médicos en el extranjero', 'Consulta qué urgencias, medicamentos, consultas y gastos hospitalarios pueden estar cubiertos, el límite y la franquicia.'],
+            ['Repatriación y evacuación', 'Comprueba los requisitos del transporte sanitario y quién decide cómo y cuándo se organiza.'],
+            ['Cancelación del viaje', 'Revisa los motivos contemplados, los límites y los gastos no recuperables que podrían ser indemnizables.'],
+            ['Equipaje y retrasos', 'Comprueba qué incidentes cubre la póliza, los límites por artículo, los plazos y los justificantes que se exigen.'],
+            ['Responsabilidad civil', 'Consulta qué daños involuntarios a terceros o sus bienes cubre el contrato y en qué condiciones.'],
+            ['Asistencia 24 h', 'Ten a mano sus datos de contacto y comprueba el procedimiento para solicitar atención, autorización o reembolso.']
         ],
-        typesEyebrow: 'Para cada viaje',
-        typesTitle: 'La póliza adecuada para',
-        typesAccent: 'tu viaje',
+        typesEyebrow: 'Según tu perfil',
+        typesTitle: 'Un punto de partida',
+        typesAccent: 'para cada tipo de viaje',
         types: [
-            ['Vacaciones', 'Viajes puntuales, escapadas y grandes viajes.', 'leisure'],
-            ['Anual multiviaje', 'Una sola póliza para todos los viajes del año.', 'annual'],
-            ['Visado Schengen', 'Certificados aceptados por los consulados Schengen.', 'schengen'],
-            ['Solo cancelación', 'Protege lo que ya has pagado.', 'cancellation'],
-            ['Estudiantes y prácticas', 'Estudios en el extranjero, Erasmus y prácticas.', 'study'],
-            ['Nómadas digitales', 'Estancias largas y teletrabajo en el extranjero.', 'nomad']
+            ['Viajeros mayores', 'Revisa la edad admisible, los antecedentes médicos y la duración de la estancia.', 'product:senior|leisure'],
+            ['Vacaciones', 'Compara opciones para escapadas, vacaciones o un viaje puntual más largo.', 'leisure'],
+            ['Anual multiviaje', 'Comprueba si se ajusta a tus destinos y a la duración máxima de cada viaje.', 'annual'],
+            ['Visado Schengen', 'Contrasta los requisitos de tu visado y las características del certificado de seguro.', 'schengen'],
+            ['Solo cancelación', 'Examina los gastos anticipados no recuperables y los motivos de cancelación cubiertos.', 'cancellation'],
+            ['Estudiantes y prácticas', 'Consulta opciones para estudios en el extranjero, Erasmus o prácticas.', 'study'],
+            ['Nómadas digitales', 'Comprueba los requisitos para estancias prolongadas y teletrabajo fuera de tu residencia habitual.', 'nomad']
         ],
-        guidesEyebrow: 'Guías',
-        guidesTitle: 'Antes de',
-        guidesAccent: 'salir',
-        guidesAll: 'Todas las guías',
-        faqTitle: 'Preguntas frecuentes',
+        guidesEyebrow: 'Información práctica',
+        guidesTitle: 'Qué debes saber',
+        guidesAccent: 'antes de reservar',
+        guidesAll: 'Explorar las guías',
+        faqTitle: 'Preguntas antes de comparar seguros de viaje',
         faqs: [
-            ['¿Quién vende las pólizas que comparo en Voyelis?', 'HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038. Comparas gratis en Voyelis y contratas online de forma segura con HelloSafe, que también gestiona el pago y la atención al cliente. Voyelis es la plataforma de marketing digital y comparación que reúne las ofertas.'],
-            ['¿La comparación es gratuita?', 'Sí. Comparar es gratis. No pedimos nombre ni teléfono. Después de ver el precio puedes dejar un email si quieres un recordatorio. El precio que ves es el que pagas.'],
-            ['¿Cómo se ordenan las ofertas?', 'El comparador lo ofrece HelloSafe. Por defecto, las ofertas se muestran por precio y puedes ordenarlas por coberturas cuando quieras. Voyelis no influye en el orden.'],
-            ['¿Puedo contratar si ya estoy de viaje?', 'Algunas aseguradoras aceptan viajeros que ya están en el extranjero, normalmente con un periodo de carencia. Indica tus fechas reales y la comparación solo mostrará las ofertas que las admiten.'],
-            ['¿A quién acudo si tengo un siniestro?', 'A tu aseguradora o a su compañía de asistencia, con los datos de contacto de la documentación de tu póliza. HelloSafe puede ayudarte con dudas sobre la contratación.']
+            ['¿Quién vende las pólizas que comparo en Voyelis?', 'HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038, gestiona la contratación, el pago y la atención al cliente. Voyelis es una plataforma de marketing digital y comparación que reúne las ofertas.'],
+            ['¿La comparación tiene algún coste?', 'No. Consultar las ofertas es gratuito y no te pedimos nombre ni teléfono. Puedes dejar tu correo electrónico después de verlas si deseas recibir un recordatorio.'],
+            ['¿Puedo ordenar las ofertas por cobertura médica?', 'El comparador lo proporciona HelloSafe. Las ofertas se ordenan por precio de forma predeterminada y puedes clasificarlas por cobertura. Voyelis no influye en el orden.'],
+            ['¿Puedo contratar si ya he comenzado mi viaje?', 'Algunas aseguradoras admiten viajeros que ya están en el extranjero, generalmente con un periodo de carencia. Indica tus fechas reales y comprueba las ofertas disponibles y sus condiciones.'],
+            ['¿Con quién contacto en caso de emergencia o siniestro?', 'Utiliza los datos de contacto de la aseguradora o la empresa de asistencia que figuren en tu póliza. HelloSafe puede ayudarte con las dudas sobre la contratación.']
         ]
     },
     cta: {

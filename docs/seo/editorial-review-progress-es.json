@@ -1,0 +1,827 @@
+{
+  "asOf": "2026-12-20",
+  "scope": "127 Spanish travel guides, 6 commercial product pages, homepage /es All 133 Spanish pages and /es homepage have received individual editorial review of text, metadata and applicable FAQs, answers and picks, with reference checks and qualifications of material claims; not a certification of all individual insurance contracts. Final integration/build required before publication.",
+  "status": "editorial_review_completed_build_validated",
+  "homepages": [
+    {
+      "locale": "es",
+      "url": "/es",
+      "editorialDisposition": "reviewed_build_validated",
+      "notes": "Revised H1, title, description, insurance comparison instructions, senior guidance, FAQs, contractual qualifiers and Viator homepage copy; preserved transaction fields, address, legal pages and homepage URL."
+    }
+  ],
+  "pages": [
+    {
+      "path": "src/content/guides/es/accidente-coche-alquiler-extranjero.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/accidente-coche-alquiler-seguro-viaje",
+      "notes": "Reviewed EU rental-car consumer rules and CDW, liability, scooter exclusions; removed unsupported claim rejection statistic."
+    },
+    {
+      "path": "src/content/guides/es/accidente-hospitalizacion-extranjero.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/accidente-hospitalizacion-extranjero-guia",
+      "notes": "Reviewed emergency call, guarantee of payment, companion and extended accommodation; qualified police and coverage obligations."
+    },
+    {
+      "path": "src/content/guides/es/alternativas-viajes-imserso.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/alternativas-viajes-imserso-guia-planificacion",
+      "notes": "Checked official Imserso 2026–27 eligibility and limited places; commercial alternatives and commission clearly distinct."
+    },
+    {
+      "path": "src/content/guides/es/ampliar-seguro-de-viaje-extranjero.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-caduca-extranjero",
+      "notes": "Reviewed policy expiry, extensions, post-expiry hospitalization and credit card duration; no automatic continuation guarantee."
+    },
+    {
+      "path": "src/content/guides/es/camino-santiago-despues-60-anos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/camino-santiago-despues-60-anos-guia",
+      "notes": "Reviewed Camino route suggestions, medical readiness, accessibility and insurance limits; no confirmed itinerary."
+    },
+    {
+      "path": "src/content/guides/es/cancelar-viaje-por-miedo.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/cancelacion-viaje-por-miedo",
+      "notes": "EU package travel rights checked; fear vs documented insured event, optional CFAR availability and Viator commission qualified."
+    },
+    {
+      "path": "src/content/guides/es/circuito-egipto-8-dias.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/planificar-circuito-egipto-8-dias",
+      "notes": "Reviewed suggested eight-day Egypt route, travel advice, accessibility, visa caveat and cruise policy/commission."
+    },
+    {
+      "path": "src/content/guides/es/como-comparar-seguros-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-comparar-seguros-viaje-paso-a-paso",
+      "notes": "Reviewed comparison and medical disclosure scope; OCU, contract terms, payment and tool ranking qualified."
+    },
+    {
+      "path": "src/content/guides/es/cuando-contratar-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/cuando-contratar-seguro-de-viaje-plazos-recomendaciones",
+      "notes": "Reviewed timing, cancellation conditions, FAQ, and actual departure dates; OCU and contract terms."
+    },
+    {
+      "path": "src/content/guides/es/cuanta-cobertura-medica-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/cobertura-medica-seguro-de-viaje-recomendada",
+      "notes": "Reviewed limits and cost categories, Schengen Visa Code Article 15 and EU TSE; distinguished guidance from guarantee, corrected FAQ and direct payment/sorting claims."
+    },
+    {
+      "path": "src/content/guides/es/cuanto-cuesta-un-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/cuanto-cuesta-seguro-de-viaje-factores-precio",
+      "notes": "Verified Spain historical 10 Dec fixture with 35-year-old 1–14 March 2027 without cancellation; corrected quote framing, disclosure obligations and ranking."
+    },
+    {
+      "path": "src/content/guides/es/desastres-naturales-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-desastres-naturales",
+      "notes": "EU passenger/package rights, Spanish Exteriores and known-event exclusions; no automatic medical/repatriation guarantee, FAQ corrected."
+    },
+    {
+      "path": "src/content/guides/es/donde-viajar-otono-sin-aglomeraciones.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/viajes-otono-sin-aglomeraciones-2027",
+      "notes": "Reviewed seasonal planning and costs; no guaranteed crowds/prices, MAEC and contract qualifiers."
+    },
+    {
+      "path": "src/content/guides/es/donde-viajar-semana-santa-2027.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/planificacion-viajes-semana-santa-2027",
+      "notes": "BOE labour calendar and Easter date checked; clarified planning, commission and medical guarantees."
+    },
+    {
+      "path": "src/content/guides/es/dos-seguros-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/contratar-dos-seguros-de-viaje-simultaneamente",
+      "notes": "BOE Insurance Contract Act article 32 verified; distinguished indemnity and fixed sums, clarified concurrent contracts and FAQ."
+    },
+    {
+      "path": "src/content/guides/es/ees-etias-vuelo-perdido-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/ees-etias-vuelo-perdido-seguro-viaje-guia-2027",
+      "notes": "EU EES/ETIAS official sources checked; forecast, exemptions, expiry, delay rights and FAQ qualified."
+    },
+    {
+      "path": "src/content/guides/es/equipaje-perdido-robado-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-reclamacion-equipaje-perdido-robado-seguro",
+      "notes": "ICAO Montreal Convention baggage liability 1,519 SDR per passenger, checked 2024 revision, EU passenger rights, deadlines and proof; insurer conditions qualified."
+    },
+    {
+      "path": "src/content/guides/es/escapadas-europa-3-dias.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/planificar-escapada-europa-3-dias",
+      "notes": "Reviewed London/Rome/Lisbon 3-day planning, accessibility and cancellation; no promised bookings."
+    },
+    {
+      "path": "src/content/guides/es/esta-seguro-de-viaje-estados-unidos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/esta-y-seguro-de-viaje-eeuu-guia-2027",
+      "notes": "CBP confirmed 40.62 USD, general validity/90 days and exceptions; checked ES-US fixture; qualified medical bills and insurance."
+    },
+    {
+      "path": "src/content/guides/es/huelgas-disturbios-guerra-terrorismo-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-huelgas-disturbios-guerra",
+      "notes": "Verified C-28/20, EU 2026/2202 and cited strike calendar; Paris 17–20 Dec called off on 15 Dec. Removed obsolete unverified dated table from public draft while retaining historical source; no blanket compensation or medical cover."
+    },
+    {
+      "path": "src/content/guides/es/mejores-cruceros-jubilados.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-mejores-cruceros-jubilados",
+      "notes": "Reviewed cruise itinerary, accessibility, onboard healthcare, insurance restrictions and Viator commission; planning only, no confirmed bookings."
+    },
+    {
+      "path": "src/content/guides/es/mejores-destinos-jubilados-2027.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/planificacion-viajes-jubilados-2027",
+      "notes": "Reviewed 2027 planning suggestions, costs, accessibility, insurer/HelloSafe distinction and MAEC travel advice; no promised availability."
+    },
+    {
+      "path": "src/content/guides/es/merece-la-pena-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/merece-la-pena-seguro-de-viaje-guia",
+      "notes": "Reviewed public healthcare and EHIC, Schengen visa scope, motor RC and bank coverage."
+    },
+    {
+      "path": "src/content/guides/es/nuevas-normas-ue-retrasos-vuelo-2027.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/nuevas-normas-ue-retrasos-vuelo-2027-guia",
+      "notes": "Read official Regulation EU 2026/2202 PDF, verified effective date, thresholds, refund, compensation, alternatives, accommodation exemptions, baggage, name correction and disclosure, distinguished future rules."
+    },
+    {
+      "path": "src/content/guides/es/pasaporte-robado-extranjero.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/pasaporte-robado-extranjero-guia-pasos",
+      "notes": "Spanish Exteriores passport FAQ and EU provisional travel document; consular eligibility, loss reporting and insurance requirements qualified."
+    },
+    {
+      "path": "src/content/guides/es/que-cubre-un-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/que-cubre-un-seguro-de-viaje-guia-completa",
+      "notes": "Reviewed IPID, medical assistance, repatriation, cancellation and FAQ; removed guaranteed benefits."
+    },
+    {
+      "path": "src/content/guides/es/repatriacion-evacuacion-medica.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-repatriacion-evacuacion-medica-seguro-viaje",
+      "notes": "Reviewed medical transfer, prior authorisation and emergency priority, limitations of TSE and contract-specific costs; EU TSE official source checked."
+    },
+    {
+      "path": "src/content/guides/es/reserva-anticipada-verano-2027-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/reserva-anticipada-verano-2027-seguro-viaje-guia",
+      "notes": "Reviewed timing, non-refundable costs, CFAR availability and EU package travel rights (Directive 2015/2302/Your Europe); qualified obligations/cancellation and known events."
+    },
+    {
+      "path": "src/content/guides/es/seguro-cancelacion-motivos-tasados-o-justificados.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-tipos-seguro-cancelacion-viaje",
+      "notes": "Reviewed named perils vs justified causes and US CFAR examples against prior NAIC/IPID evidence; pricing, franchise, availability, comparator/document claims qualified."
+    },
+    {
+      "path": "src/content/guides/es/seguro-cancelacion-por-cualquier-motivo.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica",
+      "notes": "NAIC CFAR and EU IPID checked; distinguished US examples and availability, percentage and notice conditions."
+    },
+    {
+      "path": "src/content/guides/es/seguro-cancelacion-viaje-personas-mayores.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-cancelacion-viaje-mayores-guia",
+      "notes": "Reviewed cancellation terms, age, prior conditions, insurer vs intermediary and FAQ; official TSE scope."
+    },
+    {
+      "path": "src/content/guides/es/seguro-crucero-mayores-de-75.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-crucero-mayores-75",
+      "notes": "Reviewed cruise evacuation, provider cancellation, age and TSE exclusions; no availability guarantee."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-cancelacion-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-seguro-cancelacion-viaje-funcionamiento",
+      "notes": "Reviewed EU IPID, package rights and contract-dependent cancellation terms; date of effect, carence, covered expenditure, limits, FAQ qualified."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-esqui-deportes-de-invierno.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-esqui-deportes-de-invierno-2027",
+      "notes": "Reviewed Italy ski rules and French rescue costs, catalogue picks and conditions; removed categorical ski acceptance and relative accident claim."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-alcohol.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-y-alcohol-exclusiones",
+      "notes": "Reviewed alcohol exclusion, contract and BOE; removed universal rejection and unsupported frequency claim."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-andorra.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-andorra-guia-cobertura",
+      "notes": "MAEC Andorra bilateral agreement verified, TSE not applicable; corrected certificate/costs and Viator commission."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-anual-mayores-65.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-anual-mayores-65-limites",
+      "notes": "Reviewed annual senior catalogue examples against prior EN/FR evidence; medical, duration, cancellation scope, FAQ and historical, non-guaranteed age limits."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-anual.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-anual-multiviaje-guia-practica",
+      "notes": "Reviewed catalogue examples and annual coverage restrictions against prior EN/FR review and OCU; no blanket eligibility, clarified renewals/FAQ."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-argentina.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-argentina-guia-coberturas",
+      "notes": "Checked Argentina DNU 366/2025 article 34 and qualified implementation; no guaranteed private payment, Viator disclosure."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-australia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-australia-guia-coberturas",
+      "notes": "Services Australia reciprocal country list confirmed; clarified eligibility, medical transfer billing and Working Holiday contract."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-bali.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-bali-guia-cobertura",
+      "notes": "Official Bali levy 150,000 IDR confirmed; corrected evacuation, upfront payment, scooter eligibility and rabies advice."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-barato-o-mejor.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-barato-o-mejor-guia",
+      "notes": "Reviewed policy comparison and IPID; price not coverage guarantee, qualified presentation."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-brasil.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-brasil-guia-cobertura",
+      "notes": "Reviewed MAEC Brazil travel advice, SUS vs private, visa distinction and yellow-fever referral; qualified medical deposits."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-camboya.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-camboya-guia-2026",
+      "notes": "Reviewed official Cambodia entry, border advice and historical ES-KH fixture; corrected dengue, evacuation and medical payment guarantees."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-camino-de-santiago.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-camino-santiago-guia",
+      "notes": "Reviewed route across ES/PT/FR, EHIC limitations and hiking exclusions; no further change required."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-canada.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-canada-guia-coberturas",
+      "notes": "IRCC Super Visa requirements checked including eligible foreign insurers, 100,000 CAD and duration; qualified provincial healthcare."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-canarias-desde-peninsula.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-canarias-peninsula",
+      "notes": "Reviewed domestic Canary travel, distance, ferry and insurance conditions; corrected healthcare entitlement."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-china.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-china-guia-coberturas",
+      "notes": "Reviewed China travel advice, EHIC exception, medical payment procedures and Viator commission."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-colombia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-colombia-guia-coberturas",
+      "notes": "Reviewed MAEC Colombia guidance, remote evacuation and medical payment; corrected intermediary/Viator disclosure."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-costa-rica.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-costa-rica-guia-coberturas",
+      "notes": "Reviewed Costa Rica itinerary, EHIC nonapplicability, activity coverage and cancellation; added commission."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-covid.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-covid-19",
+      "notes": "Reviewed COVID medical/cancellation distinctions; corrected coverage table and arbitrary exclusion count."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-crucero.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-para-cruceros-guia-cobertura",
+      "notes": "Reviewed cruise medical costs, EHIC and optional missed embarkation, cabin and ports; qualified guarantees."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-cuba.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-cuba-guia-cobertura",
+      "notes": "MAEC Cuba confirms medical insurance, visa, QR and return ticket; added clear requirements and commission."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-desde-espana-2027.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-desde-espana-guia-2027",
+      "notes": "BOE calendar, EU TSE and Exteriores reviewed; unsupported ranking qualified, health questions and plan limits clarified."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-dubai-emiratos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-dubai-emiratos-guia",
+      "notes": "ICP five-year visa medical insurance issued in UAE/180 days verified; corrected healthcare and payment claims."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-egipto.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-egipto-2027-guia",
+      "notes": "Reviewed Egypt official travel advice, risks, medical deposits and catalogue; qualified dengue, age and insurance terms."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-embarazo.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-y-embarazo-guia-cobertura",
+      "notes": "Reviewed entire page and FAQ/medical advice; NHS travel-in-pregnancy guidance checked; qualified pregnancy/newborn coverage and medical suitability."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-enfermedades-preexistentes.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-y-enfermedades-preexistentes-guia-cobertura",
+      "notes": "Reviewed medical exclusions, health questions, FAQ and historical product picks against prior EN/FR evidence; no blanket acceptance."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-escapadas-fin-de-semana.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-para-escapadas-fin-de-semana-guia",
+      "notes": "Reviewed UK ETA and EHIC, domestic/EU travel, insurance limits and cancellation."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-espana.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-seguro-viaje-espana-cobertura-riesgos",
+      "notes": "EU EHIC and visa code checked; corrected access, wildfire coverage, police reporting and uniform visa requirement."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-estados-unidos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-estados-unidos-cobertura-medica",
+      "notes": "Verified CMS EMTALA and ES-US historical quote, limits and motor RC; clarified eligibility, no payment guarantee."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-filipinas.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-filipinas-guia-coberturas",
+      "notes": "Reviewed eTravel and 30-day entry, historical ES-PH fixture, PAGASA cyclone counts and RA10932 emergency deposits; corrected typhoon/dengue coverage."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-francia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-francia-guia-cobertura",
+      "notes": "EU France EHIC reimbursement and 112/15 reviewed; qualified visa and senior product claims."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-grecia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-grecia-guia-coberturas",
+      "notes": "Reviewed EHIC eligibility, ferry disruption, island evacuation, scooter and Viator commission."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-hungria.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-hungria-guia-coberturas",
+      "notes": "Reviewed Hungary public EHIC limitations, cruises and thermal treatment exclusions; commission clarified."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-india.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-india-guia-coberturas",
+      "notes": "Reviewed official India e-visa, altitude and medical access; removed coverage/payment guarantee."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-indonesia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-indonesia-guia-coberturas",
+      "notes": "Reviewed Indonesia evacuation, scuba, volcano activity and policy limits; qualified disaster medical benefits."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-islandia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-islandia-guia-coberturas",
+      "notes": "Reviewed Iceland EHIC eligibility, glacier and vehicle conditions; commission clarified."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-italia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-italia-guia-coberturas",
+      "notes": "Reviewed Italy EHIC, ski liability requirements and rescue, Schengen scope; qualified medical guarantees."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-japon.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-japon-guia-coberturas",
+      "notes": "MHLW medicines restrictions checked; clarified pseudoephedrine and codeine, payment, disaster insurance and EHIC."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-jubilados-solos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-para-jubilados-viajeros-solos",
+      "notes": "Reviewed assistance, companion costs, residence and insurance availability for solo seniors."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-jubilados.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-para-jubilados-guia-cobertura",
+      "notes": "Reviewed residence vs nationality, short and long stays, TSE applicability in Europe and Latin America; official EU TSE."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-laponia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-laponia-2027",
+      "notes": "Reviewed Traficom snowmobile requirements, operator-specific deductible example, EHIC and optional cold injury cover."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-maldivas.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-maldivas-guia-coberturas",
+      "notes": "Reviewed MAEC Maldives advice, possible transfers and scuba, nonrefundable cancellation limit."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-malta.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-malta-guia-coberturas",
+      "notes": "Reviewed Malta EHIC necessity (not emergency-only), scuba and ferries; added Viator disclosure."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-marruecos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-marruecos-guia-coberturas",
+      "notes": "Reviewed Morocco MAEC advice, TSE not applicable, Atlas activities and ferry itinerary; payment and commission corrected."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-de-80.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-para-mayores-de-80-anos",
+      "notes": "Reviewed 80+ age eligibility and product picks against previous verified EN/FR catalogue and exclusion evidence; qualified FAQ, claims and historical age limits."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-diabetes.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-mayores-diabetes-guia",
+      "notes": "Reviewed full page, SEO and FAQ, clarified diagnosis coverage and treatment decisions; CDC travel diabetes guidance checked."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-enfermedades-cronicas.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-mayores-patologias-cronicas",
+      "notes": "Reviewed diagnosis, limits and exclusions, health questionnaire, FAQ and confirmation; EU TSE and MoneyHelper pre-existing conditions guidance checked."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-estados-unidos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-mayores-estados-unidos-guia",
+      "notes": "Reviewed US healthcare access, CMS EMTALA and Spanish consular guidance, TSE nonapplicability, direct payment and medical exclusions."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mayores-problemas-cardiacos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-mayores-antecedentes-cardiacos",
+      "notes": "Reviewed medical suitability, contract and exclusions, FAQ and consent/confirmation; EU TSE and pre-existing conditions guidance checked."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mexico.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-mexico-guia-coberturas",
+      "notes": "Reviewed Mexico MAEC advice, storm known-event exclusions, altitude, motor insurance and deposits."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-mochileros.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-mochileros-guia-cobertura",
+      "notes": "Reviewed backpacker duration, extension from abroad, unattended belongings, adventure and eligibility; no universal availability."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-obligatorio.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/es-obligatorio-seguro-de-viaje-extranjero",
+      "notes": "Verified mandatory destination rules against Kenya eCitizen, Tanzania NIC, Canada IRCC and EU Visa Code; qualified exceptions and tariff, point of entry; other country examples retained with official sources and profile caveats."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-organizado.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-viaje-organizado-guia",
+      "notes": "Your Europe package travel rights checked; organizer responsibility separate from insurer, commission disclosed."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-peru.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-peru-guia-cobertura",
+      "notes": "Reviewed Peru itinerary, TSE limits, medical/altitude/evacuation and cancellation, MAEC/Your Europe; clarified insurer vs intermediary/Viator and conditional coverage."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-polonia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-polonia-guia-coberturas",
+      "notes": "Reviewed Poland, TSE eligibility, local copays/private care, mountain rescue, rental vehicle and cancellation; official EU temporary healthcare."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-portugal.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-portugal-guia-cobertura",
+      "notes": "Reviewed Portugal SNS 24/112, TSE eligibility and Schengen visa scope, rescue/surf/rental car; qualified private care and pre-existing conditions."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-puentes-festivos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-puentes-festivos-guia",
+      "notes": "BOE 2027 calendar official direct reference; verified FAQ and coverage conditions."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-reino-unido.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-reino-unido-guia-coberturas",
+      "notes": "Reviewed UK ETA and NHS/TSE temporary care, with MAEC/Your Europe; conditional evacuation, payments and providers/Viator."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-republica-dominicana.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-republica-dominicana-guia",
+      "notes": "Reviewed Dominican Republic, TSE, private hospital payments, tropical storms/known events, activity eligibility, cancellation and Viator commission; MAEC."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-revolut-espana.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-revolut-analisis-cobertura",
+      "notes": "Checked Revolut Spain official XCover plan limits (30/90 days), eligibility and payment conditions; contract-specific and provider distinction."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-schengen.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-visado-schengen-requisitos-certificado",
+      "notes": "EU Visa Code Article 15 verified; individual certificate requirements and exceptions, card insurance, actual dates and historical Schengen picks qualified, no universal acceptance."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-semana-santa-2027.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-semana-santa-2027-guia",
+      "notes": "Reviewed Easter date (BOE labor holidays), terms by residence/distance, cancellation and TSE; removed absolute insurance necessity."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-sin-limite-de-edad.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-sin-limite-de-edad-guia-practica",
+      "notes": "Reviewed no-age-limit advertising, eligibility, residence, policy and FAQ; no blanket coverage."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-singapur.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-singapur-guia-cobertura",
+      "notes": "Reviewed Singapore ICA arrival card/transit exception, HSA personal medication, healthcare payments and medical exclusions; qualified coverage."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-sri-lanka.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-sri-lanka-guia-coberturas",
+      "notes": "Reviewed Sri Lanka Immigration ETA 40 countries and historical 10 Dec quote fixture, MAEC; medical payments, motorcycle, sports and dengue contract qualifiers."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-sudafrica.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-sudafrica-guia-coberturas",
+      "notes": "Spanish foreign ministry guidance for South Africa reviewed; qualified hospital deposit, entry, vaccine and vehicle insurance."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-sudeste-asiatico.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-sudeste-asiatico-guia-coberturas",
+      "notes": "Historical Asia fixture checked, official Spanish foreign ministry/Thai tourism authority entry guidance; visa, dengue, evacuation, exclusions, FAQ and answer qualified."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-tailandia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-tailandia-guia-coberturas",
+      "notes": "Reviewed TAT 30-day exemption eligibility, TDAC exemptions and quote fixture (Dec 10 historical); changed regional-pricing and motorcycle/diving absolutes."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-tarjeta-de-credito.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-tarjeta-de-credito-analisis-cobertura",
+      "notes": "Visa Code art 15 and OCU reviewed; distinguished card benefits and payment; qualified certificate, FAQ and answer."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-turquia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-turquia-guia-coberturas",
+      "notes": "Reviewed Turkey MAEC, TSE exclusion, medical tourism, balloon/earthquake and disease exclusions; avoided guarantees."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-viajar-solo.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-para-viajeros-solitarios",
+      "notes": "Reviewed solo travel assistance and family accompaniment, travel register MAEC, cancellation supplement, equipment limits; made reimbursement conditional."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-vietnam.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-de-viaje-vietnam-guia-coberturas",
+      "notes": "Reviewed Vietnam visa rules (44/229; official evisa and GOV UK), historical price profile, evacuation, scooter/permit, diseases/weather; narrowed categorical statements."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-visitar-familia-latinoamerica.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-visita-familia-latinoamerica",
+      "notes": "Spanish foreign ministry and EU TSE scope checked; qualified residence, duration and healthcare."
+    },
+    {
+      "path": "src/content/guides/es/seguro-de-viaje-ya-en-el-extranjero.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/contratar-seguro-de-viaje-estando-ya-en-el-extranjero",
+      "notes": "Reviewed purchase while abroad, OCU, contract eligibility and waiting periods; FAQ and answer no unsupported automatic offer guarantees."
+    },
+    {
+      "path": "src/content/guides/es/seguro-medico-viajar-europa.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-medico-viajes-europa",
+      "notes": "Checked EU Commission EHIC territory, eligibility, public treatment, copays, private care and repatriation; corrected intro and SEO."
+    },
+    {
+      "path": "src/content/guides/es/seguro-schengen-30000-o-50000.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-schengen-cobertura-30000-50000",
+      "notes": "EU Visa Code minimum and conditions checked; distinguished minimum from acceptance, pre-existing exclusions, FAQ and same verified historical product examples."
+    },
+    {
+      "path": "src/content/guides/es/seguro-schengen-ciudadanos-estadounidenses.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viaje-ciudadanos-estadounidenses-europa",
+      "notes": "Visa Code and EU ETIAS, Medicare official travel coverage checked; US nationality vs residence and applicable visas, scope, validity and exemptions clarified."
+    },
+    {
+      "path": "src/content/guides/es/seguro-solo-cancelacion-o-completo.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-solo-cancelacion-o-completo-guia",
+      "notes": "Reviewed cancellation vs interruption, medical and repatriation distinctions; product availability and policy conditions clarified, EU package rights."
+    },
+    {
+      "path": "src/content/guides/es/seguro-viajes-imserso-cobertura.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-viajes-imserso-cobertura-guia",
+      "notes": "IMSERSO manual and comparator separated; read entire page, no contractual guarantee."
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-chinos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-chinos-guia",
+      "notes": "EU Visa Code Article 24 standard cascade, article 15 requirements and historical picks; corrected visa acceptance, first stay and independent Viator commissions."
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-indios.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-indios-guia",
+      "notes": "Visa Code and EEAS India cascade checked; evergreen metadata, exact Schengen duration and condition-specific historical product examples."
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-pakistanies.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-pakistanies-guia",
+      "notes": "Visa Code and consular requirements checked; corrected full stay, legal residence, historical India-France quote example instead of universal availability and picks."
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-ciudadanos-rusos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-visado-schengen-ciudadanos-rusos-guia",
+      "notes": "Commission November 2025 decision scope (Russian citizens residing/applying in Russia), 17 Dec 2026 updated guidance, Visa Code, qualified one-entry applications, certificate validity, historical picks. Evergreen slug renamed atomically with manifest and 301; checked draft contents for direct links (none)."
+    },
+    {
+      "path": "src/content/guides/es/seguro-visado-schengen-familia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/seguro-visado-schengen-familiar-requisitos",
+      "notes": "EU free movement directive guidance 2023 and Visa Code; exemption, individual names, dates, sponsor contracting, historical picks, avoid blanket acceptance."
+    },
+    {
+      "path": "src/content/guides/es/tarjeta-sanitaria-europea-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/tarjeta-sanitaria-europea-vs-seguro-de-viaje",
+      "notes": "Reviewed European Commission TSE eligibility, UK coverage, necessary public healthcare and local copays; no private/return coverage, emergency care should not be delayed."
+    },
+    {
+      "path": "src/content/guides/es/vacaciones-caribe-mayores.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/planificar-vacaciones-caribe-mayores",
+      "notes": "Reviewed Caribbean travel planning, weather exclusions and assistance, accessibility and Viator disclosure; corrected known-weather language."
+    },
+    {
+      "path": "src/content/guides/es/viajar-japon-15-dias.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/planificar-viaje-japon-15-dias",
+      "notes": "Reviewed 15-day Japan itinerary, all days accounted for and malformed numbers corrected; MAEC guidance, medicines, accessibility, Viator disclosure and contractual checks."
+    },
+    {
+      "path": "src/content/guides/es/viajar-nueva-york-primera-vez.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-planificacion-primer-viaje-nueva-york",
+      "notes": "Reviewed five-day suggested NYC route, MAEC/entry checks, medical limits, conditional bookings, Viator commission and senior eligibility."
+    },
+    {
+      "path": "src/content/guides/es/viajar-tailandia-15-dias.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-planificacion-viaje-tailandia-15-dias",
+      "notes": "Reviewed 15-day Thailand suggested itinerary (Bangkok, Chiang Mai, coast, return), MAEC, scooter and remote assistance, budget, Viator disclosure and insurance conditions. No additional content change necessary."
+    },
+    {
+      "path": "src/content/guides/es/viajes-baratos-jubilados.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/consejos-viajes-economicos-jubilados",
+      "notes": "Reviewed retired travel budgeting, transport and insurance contract scope; removed absolute safety wording."
+    },
+    {
+      "path": "src/content/guides/es/viajes-mayores-solos.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-viajes-solitario-mayores",
+      "notes": "Reviewed solo senior trip planning, optional companion assistance and accessibility; Viator disclosure and MAEC advice retained."
+    },
+    {
+      "path": "src/content/guides/es/viajes-organizados-mayores-60.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/guia-viajes-organizados-mayores-60",
+      "notes": "Reviewed organized itineraries, accessibility, costs, cancellation conditions and Viator disclosure; no package availability promise."
+    },
+    {
+      "path": "src/content/guides/es/visado-schengen-denegado-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/visado-schengen-denegado-seguro-de-viaje-guia",
+      "notes": "Visa Code Art 32, refusal/appeal and historical picks refund constraints; clarified premium versus cancellation and fee nonrefundable on refusal."
+    },
+    {
+      "path": "src/content/guides/es/vuelo-perdido-conexion-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/cobertura-seguro-viaje-vuelo-conexion-perdida",
+      "notes": "EU travel passenger rights and itinerary-specific responsibility checked; clarified same-ticket vs separate booking and transport expense conditions."
+    },
+    {
+      "path": "src/content/guides/es/vuelo-retrasado-cancelado-seguro-de-viaje.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/guias/vuelo-retrasado-cancelado-derechos-seguro",
+      "notes": "EU 261/2004 and official 2026/2202 PDF checked; corrected future three-hour wording, contingency exception, hotel limit exceptions and concurrent claims."
+    },
+    {
+      "path": "src/content/products/es/deportes-aventura.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-deportes-aventura",
+      "notes": "Read complete body, SEO, FAQs, sources; clarified activity eligibility, rescue costs, permits, separate vehicle cover and Viator commission. Italy ski rule and French municipal rescue legislation checked."
+    },
+    {
+      "path": "src/content/products/es/estudiantes.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-estudiantes-extranjero",
+      "notes": "Reviewed full page and FAQ; verified EU TSE scope and Australian OSHC visa rule with official sources. Avoided guaranteeing coverage or visa acceptance."
+    },
+    {
+      "path": "src/content/products/es/familias.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-familias-guia-coberturas",
+      "notes": "Reviewed body, metadata and FAQs; corrected unverified claims about family pricing, loss frequency, child hospital accompaniment and sorting of quotes; EU TSE checked."
+    },
+    {
+      "path": "src/content/products/es/larga-estancia.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-larga-estancia-guia",
+      "notes": "Reviewed body and FAQ; qualified duration, extension, already-abroad eligibility, health declaration under Spanish insurance law. Preserved transaction configuration."
+    },
+    {
+      "path": "src/content/products/es/mayores.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-mayores-guia-coberturas",
+      "notes": "Reviewed body, title, description, FAQ and product picks against the already reviewed EN/FR catalogue examples; distinguished catalogue age caps from individual eligibility and conditions/exclusions, especially pre-existing conditions; no individual acceptance certified. Spanish insurance law checked."
+    },
+    {
+      "path": "src/content/products/es/nomadas-digitales.md",
+      "status": "editorial_review_completed",
+      "newUrl": "/es/seguro-de-viaje/seguro-viaje-nomadas-digitales-guia",
+      "notes": "Reviewed body and FAQs; qualified telework, visa requirements, health questionnaire and eligibility, separate Viator reservations."
+    }
+  ],
+  "remaining": 0,
+  "validation": {
+    "workflowRun": 50635415460,
+    "conclusion": "success",
+    "generated": 0,
+    "remaining": 0,
+    "migratedUrls": 361,
+    "spanishUrls": 133,
+    "reciprocalTranslationPairs": 263,
+    "homepages": 3,
+    "unitTests": 16,
+    "repositoryTests": 20,
+    "scopeVerified": "Only Spanish Markdown and Spanish homepage/experience editorial copy, migration manifest, redirects and SEO checkpoints changed. Portuguese, legal and transactional source files unchanged."
+  }
+}

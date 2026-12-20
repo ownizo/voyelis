@@ -3729,5 +3729,2387 @@
     "model": "gemini-3.1-flash-lite",
     "sourceSha256": "0696378100e192612da3ede5864e53b01383e0322dc40e607b20ae35f2da5520",
     "referenceChanges": []
+  },
+  {
+    "kind": "products",
+    "locale": "es",
+    "translationKey": "adventure",
+    "oldSlug": "deportes-aventura",
+    "newSlug": "seguro-viaje-deportes-aventura",
+    "from": "/es/seguro-de-viaje/deportes-aventura",
+    "to": "/es/seguro-de-viaje/seguro-viaje-deportes-aventura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "09bea66da1371569bcdbbd34a87618240ee33ecc02e9d0eee21a24291ee41ae2",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "products",
+    "locale": "es",
+    "translationKey": "student",
+    "oldSlug": "estudiantes",
+    "newSlug": "seguro-viaje-estudiantes-extranjero",
+    "from": "/es/seguro-de-viaje/estudiantes",
+    "to": "/es/seguro-de-viaje/seguro-viaje-estudiantes-extranjero",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "35444a0a5731d3a74ec4cfd8b324452cde74736262813ab5bd5a97ef791ed53a",
+    "referenceChanges": []
+  },
+  {
+    "kind": "products",
+    "locale": "es",
+    "translationKey": "family",
+    "oldSlug": "familias",
+    "newSlug": "seguro-viaje-familias-guia-coberturas",
+    "from": "/es/seguro-de-viaje/familias",
+    "to": "/es/seguro-de-viaje/seguro-viaje-familias-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d80e244cfc017e4ce1a4610ffbba926bffd59554502cc8236e14bae1f0ad6b3d",
+    "referenceChanges": [
+      {
+        "link": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "products",
+    "locale": "es",
+    "translationKey": "long-stay",
+    "oldSlug": "larga-estancia",
+    "newSlug": "seguro-viaje-larga-estancia-guia",
+    "from": "/es/seguro-de-viaje/larga-estancia",
+    "to": "/es/seguro-de-viaje/seguro-viaje-larga-estancia-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7dcd9b5b715eee37f59aec828b9ee404983d4c29594f9a933b1a8f133915badf",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "products",
+    "locale": "es",
+    "translationKey": "digital-nomad",
+    "oldSlug": "nomadas-digitales",
+    "newSlug": "seguro-viaje-nomadas-digitales-guia",
+    "from": "/es/seguro-de-viaje/nomadas-digitales",
+    "to": "/es/seguro-de-viaje/seguro-viaje-nomadas-digitales-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "490a4cf92ca53d63167e329ce505cf791f02544ac7086506213df67b29e2f439",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "medical-cover",
+    "oldSlug": "cuanta-cobertura-medica-seguro-de-viaje",
+    "newSlug": "cobertura-medica-seguro-de-viaje-recomendada",
+    "from": "/es/guias/cuanta-cobertura-medica-seguro-de-viaje",
+    "to": "/es/guias/cobertura-medica-seguro-de-viaje-recomendada",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "29da68d651998e20d5c2c913adeb91120c1a6f86302961173cbd344a114cc5ce",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-senior-best-cruises",
+    "oldSlug": "mejores-cruceros-jubilados",
+    "newSlug": "guia-mejores-cruceros-jubilados",
+    "from": "/es/guias/mejores-cruceros-jubilados",
+    "to": "/es/guias/guia-mejores-cruceros-jubilados",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ffeee42e2ba02676ccb8096cf05fc62d7d1e264d58db4482c7603abb84ee44e9",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-senior-destinations-2027",
+    "oldSlug": "mejores-destinos-jubilados-2027",
+    "newSlug": "planificacion-viajes-jubilados-2027",
+    "from": "/es/guias/mejores-destinos-jubilados-2027",
+    "to": "/es/guias/planificacion-viajes-jubilados-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d74d076dd9c4766eb27e511e6d988c23771be9da066cf1e2abf3a5b78b319b82",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "evacuation-repatriation",
+    "oldSlug": "repatriacion-evacuacion-medica",
+    "newSlug": "guia-repatriacion-evacuacion-medica-seguro-viaje",
+    "from": "/es/guias/repatriacion-evacuacion-medica",
+    "to": "/es/guias/guia-repatriacion-evacuacion-medica-seguro-viaje",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "00f09ff98f6b94bdf3f0b5736a5f56d17bcec4a25d83665914c43ae28affcb27",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-cancel",
+    "oldSlug": "seguro-cancelacion-viaje-personas-mayores",
+    "newSlug": "seguro-cancelacion-viaje-mayores-guia",
+    "from": "/es/guias/seguro-cancelacion-viaje-personas-mayores",
+    "to": "/es/guias/seguro-cancelacion-viaje-mayores-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7195894f8e3ba2cd8fc5c0d2934873d546ed36809856511d8e0bc190d9274f75",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-cruise-75",
+    "oldSlug": "seguro-crucero-mayores-de-75",
+    "newSlug": "seguro-viaje-crucero-mayores-75",
+    "from": "/es/guias/seguro-crucero-mayores-de-75",
+    "to": "/es/guias/seguro-viaje-crucero-mayores-75",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "47e81a94cd23ca6dab395610f016b49aaac9279e3dcef24c92426395995d34b1",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "annual-over-65",
+    "oldSlug": "seguro-de-viaje-anual-mayores-65",
+    "newSlug": "seguro-viaje-anual-mayores-65-limites",
+    "from": "/es/guias/seguro-de-viaje-anual-mayores-65",
+    "to": "/es/guias/seguro-viaje-anual-mayores-65-limites",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a13afffba213b600ff94a63adef2bd6810337bb2383a3d13873bf73a49e65036",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "retired-abroad",
+    "oldSlug": "seguro-de-viaje-jubilados",
+    "newSlug": "seguro-de-viaje-para-jubilados-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-jubilados",
+    "to": "/es/guias/seguro-de-viaje-para-jubilados-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ff9693a877539e666b84c78768326c5e413f41fa01b6ea61879d73e4e7a5cb29",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "over-80",
+    "oldSlug": "seguro-de-viaje-mayores-de-80",
+    "newSlug": "seguro-de-viaje-para-mayores-de-80-anos",
+    "from": "/es/guias/seguro-de-viaje-mayores-de-80",
+    "to": "/es/guias/seguro-de-viaje-para-mayores-de-80-anos",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1a9becbefe52418b53b631ef68d05ca8ee6d5ad9fefa8e82d41dfccdcef55d49",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-diabetes",
+    "oldSlug": "seguro-de-viaje-mayores-diabetes",
+    "newSlug": "seguro-de-viaje-mayores-diabetes-guia",
+    "from": "/es/guias/seguro-de-viaje-mayores-diabetes",
+    "to": "/es/guias/seguro-de-viaje-mayores-diabetes-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ebc8175b644ba25d3ba22e85506f56f23870fb2ca9baf9a6237d0184200e8eb5",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-usa",
+    "oldSlug": "seguro-de-viaje-mayores-estados-unidos",
+    "newSlug": "seguro-viaje-mayores-estados-unidos-guia",
+    "from": "/es/guias/seguro-de-viaje-mayores-estados-unidos",
+    "to": "/es/guias/seguro-viaje-mayores-estados-unidos-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c8ebaa39088dff2bc0ee24dd1d33277063a02b4830c4bef006038988575dab5f",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-no-age-limit",
+    "oldSlug": "seguro-de-viaje-sin-limite-de-edad",
+    "newSlug": "seguro-de-viaje-sin-limite-de-edad-guia-practica",
+    "from": "/es/guias/seguro-de-viaje-sin-limite-de-edad",
+    "to": "/es/guias/seguro-de-viaje-sin-limite-de-edad-guia-practica",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "70c27c5f94045c51beb063d4ea2c789b3c8605374983d09d43172822cf49bbc9",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "europe-medical",
+    "oldSlug": "seguro-medico-viajar-europa",
+    "newSlug": "seguro-medico-viajes-europa",
+    "from": "/es/guias/seguro-medico-viajar-europa",
+    "to": "/es/guias/seguro-medico-viajes-europa",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e2e2af698ecb55480485b25f5f51d43d07a859038294622684a1e65e0cde1eab",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-caribbean-senior",
+    "oldSlug": "vacaciones-caribe-mayores",
+    "newSlug": "planificar-vacaciones-caribe-mayores",
+    "from": "/es/guias/vacaciones-caribe-mayores",
+    "to": "/es/guias/planificar-vacaciones-caribe-mayores",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "9cbec84b0b71b91f688222864235d33d9fbdd3761d17a3546c71b9404a29ac59",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-cheap-retired-travel",
+    "oldSlug": "viajes-baratos-jubilados",
+    "newSlug": "consejos-viajes-economicos-jubilados",
+    "from": "/es/guias/viajes-baratos-jubilados",
+    "to": "/es/guias/consejos-viajes-economicos-jubilados",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e1a262163657ff58e71b2c8d0058913f3c982172f8b1b721a5549c0919e08ce1",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-senior-travel-solo",
+    "oldSlug": "viajes-mayores-solos",
+    "newSlug": "guia-viajes-solitario-mayores",
+    "from": "/es/guias/viajes-mayores-solos",
+    "to": "/es/guias/guia-viajes-solitario-mayores",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "920aa061e1fdbc8105ae29eb3f26286296cdc31f254dfd67f6d8f3e90ac2e477",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-senior-organized-60",
+    "oldSlug": "viajes-organizados-mayores-60",
+    "newSlug": "guia-viajes-organizados-mayores-60",
+    "from": "/es/guias/viajes-organizados-mayores-60",
+    "to": "/es/guias/guia-viajes-organizados-mayores-60",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b77ece465a0148c2187534645fab5c6fcf2b7a44f1f128aa0acae55c8eccc8a7",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "rental-car",
+    "oldSlug": "accidente-coche-alquiler-extranjero",
+    "newSlug": "accidente-coche-alquiler-seguro-viaje",
+    "from": "/es/guias/accidente-coche-alquiler-extranjero",
+    "to": "/es/guias/accidente-coche-alquiler-seguro-viaje",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "40a95719199116a466740a8b4d808723b414d2f4b73e087f1c0f1c735525fe3a",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "accident-hospital",
+    "oldSlug": "accidente-hospitalizacion-extranjero",
+    "newSlug": "accidente-hospitalizacion-extranjero-guia",
+    "from": "/es/guias/accidente-hospitalizacion-extranjero",
+    "to": "/es/guias/accidente-hospitalizacion-extranjero-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ebf96de7dddb66ca8e05a0576401593a2bc6933aed68fd26626234d6ea19e936",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-alternatives-imserso",
+    "oldSlug": "alternativas-viajes-imserso",
+    "newSlug": "alternativas-viajes-imserso-guia-planificacion",
+    "from": "/es/guias/alternativas-viajes-imserso",
+    "to": "/es/guias/alternativas-viajes-imserso-guia-planificacion",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "24be76ae65a838a138740370df4138a9c532185066a8521e277c2f83b2c15750",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "extend-abroad",
+    "oldSlug": "ampliar-seguro-de-viaje-extranjero",
+    "newSlug": "seguro-de-viaje-caduca-extranjero",
+    "from": "/es/guias/ampliar-seguro-de-viaje-extranjero",
+    "to": "/es/guias/seguro-de-viaje-caduca-extranjero",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1892647737856922edb3e50d281d080f46e80d7c80c4d03840460ede5ad3040d",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-camino-after-60",
+    "oldSlug": "camino-santiago-despues-60-anos",
+    "newSlug": "camino-santiago-despues-60-anos-guia",
+    "from": "/es/guias/camino-santiago-despues-60-anos",
+    "to": "/es/guias/camino-santiago-despues-60-anos-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "541ea3d02bb34f718b607734ca4456c66c2b9a8ad998d52b351ea3541e9e4e8c",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "fear-of-travelling",
+    "oldSlug": "cancelar-viaje-por-miedo",
+    "newSlug": "cancelacion-viaje-por-miedo",
+    "from": "/es/guias/cancelar-viaje-por-miedo",
+    "to": "/es/guias/cancelacion-viaje-por-miedo",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f13c041905213d0a41a81a2ab3b1224a2f4e71505a3c146f01b86c78c2f6042c",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-egypt-8-day",
+    "oldSlug": "circuito-egipto-8-dias",
+    "newSlug": "planificar-circuito-egipto-8-dias",
+    "from": "/es/guias/circuito-egipto-8-dias",
+    "to": "/es/guias/planificar-circuito-egipto-8-dias",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8c7a3736a7c6ce1ad15bb15e07d26b27d615e5954ba17cc1227d2263eeeb2648",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cost",
+    "oldSlug": "cuanto-cuesta-un-seguro-de-viaje",
+    "newSlug": "cuanto-cuesta-seguro-de-viaje-factores-precio",
+    "from": "/es/guias/cuanto-cuesta-un-seguro-de-viaje",
+    "to": "/es/guias/cuanto-cuesta-seguro-de-viaje-factores-precio",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5487da18048619c188fc0961ee5fce04613ee95fe943a5a8eee3ce86ce0e282d",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "natural-disasters",
+    "oldSlug": "desastres-naturales-seguro-de-viaje",
+    "newSlug": "cobertura-seguro-viaje-desastres-naturales",
+    "from": "/es/guias/desastres-naturales-seguro-de-viaje",
+    "to": "/es/guias/cobertura-seguro-viaje-desastres-naturales",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a68cdbba90c1c2e3bd8ee1782da7f5146e7f0cbf589319c9dda6246328b3cbca",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-autumn-lowcrowd",
+    "oldSlug": "donde-viajar-otono-sin-aglomeraciones",
+    "newSlug": "viajes-otono-sin-aglomeraciones-2027",
+    "from": "/es/guias/donde-viajar-otono-sin-aglomeraciones",
+    "to": "/es/guias/viajes-otono-sin-aglomeraciones-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ac02abd7ae92b1e1b3251d03f742d2e9ad56318edbf77e1891ef9ce12bcc76bc",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "products",
+    "locale": "es",
+    "translationKey": "senior",
+    "oldSlug": "mayores",
+    "newSlug": "seguro-viaje-mayores-guia-coberturas",
+    "from": "/es/seguro-de-viaje/mayores",
+    "to": "/es/seguro-de-viaje/seguro-viaje-mayores-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "486dccef2607f9656736500fc03608b3e1c7c9fc5211e9b3941fad8e560a2fc4",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "luggage",
+    "oldSlug": "equipaje-perdido-robado-seguro-de-viaje",
+    "newSlug": "guia-reclamacion-equipaje-perdido-robado-seguro",
+    "from": "/es/guias/equipaje-perdido-robado-seguro-de-viaje",
+    "to": "/es/guias/guia-reclamacion-equipaje-perdido-robado-seguro",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1b714862b3e39e1a004f78bd3daecba5dc6b6f30c2b5caa9b9c713a935e53fd4",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-europe-3-day-break",
+    "oldSlug": "escapadas-europa-3-dias",
+    "newSlug": "planificar-escapada-europa-3-dias",
+    "from": "/es/guias/escapadas-europa-3-dias",
+    "to": "/es/guias/planificar-escapada-europa-3-dias",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "01e7d96fe161ec19e7835f2065456e9147bf0eefaaabee44cda556b1f3af8196",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "esta",
+    "oldSlug": "esta-seguro-de-viaje-estados-unidos",
+    "newSlug": "esta-y-seguro-de-viaje-eeuu-guia-2027",
+    "from": "/es/guias/esta-seguro-de-viaje-estados-unidos",
+    "to": "/es/guias/esta-y-seguro-de-viaje-eeuu-guia-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a92341e03ba2fe9dfe713403cc5fbc03e666eeb09e0ef12a94b47ac74a3fa8ba",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "unrest-war",
+    "oldSlug": "huelgas-disturbios-guerra-terrorismo-seguro-de-viaje",
+    "newSlug": "cobertura-seguro-viaje-huelgas-disturbios-guerra",
+    "from": "/es/guias/huelgas-disturbios-guerra-terrorismo-seguro-de-viaje",
+    "to": "/es/guias/cobertura-seguro-viaje-huelgas-disturbios-guerra",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "fa7477b8292a3b8f6fe6748f955f476d15398e32791d266cefe129333f17f91c",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A62020CJ0028",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R2202",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "worth-it",
+    "oldSlug": "merece-la-pena-seguro-de-viaje",
+    "newSlug": "merece-la-pena-seguro-de-viaje-guia",
+    "from": "/es/guias/merece-la-pena-seguro-de-viaje",
+    "to": "/es/guias/merece-la-pena-seguro-de-viaje-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "cf0c6e5672e3701648bc92a140a3195c82289b3bbab00f67b92e53a6267fcfda",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "eu-flight-rules-2027",
+    "oldSlug": "nuevas-normas-ue-retrasos-vuelo-2027",
+    "newSlug": "nuevas-normas-ue-retrasos-vuelo-2027-guia",
+    "from": "/es/guias/nuevas-normas-ue-retrasos-vuelo-2027",
+    "to": "/es/guias/nuevas-normas-ue-retrasos-vuelo-2027-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0f50ee791f8e79bb48a719a1a48bb50a1c7ae8dd254ce2d3d15b6427b037df80",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "passport",
+    "oldSlug": "pasaporte-robado-extranjero",
+    "newSlug": "pasaporte-robado-extranjero-guia-pasos",
+    "from": "/es/guias/pasaporte-robado-extranjero",
+    "to": "/es/guias/pasaporte-robado-extranjero-guia-pasos",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "84e80d0fdfdc20449ee7ab196ce3d7c6c2e200aeb1c2863e12f27b4a08a3429f",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "what-it-covers",
+    "oldSlug": "que-cubre-un-seguro-de-viaje",
+    "newSlug": "que-cubre-un-seguro-de-viaje-guia-completa",
+    "from": "/es/guias/que-cubre-un-seguro-de-viaje",
+    "to": "/es/guias/que-cubre-un-seguro-de-viaje-guia-completa",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "22d9d2963d6a3158e2fb260153fb0c87f34f739a5debaf9006967ecba8dc5948",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cancellation-reasons",
+    "oldSlug": "seguro-cancelacion-motivos-tasados-o-justificados",
+    "newSlug": "guia-tipos-seguro-cancelacion-viaje",
+    "from": "/es/guias/seguro-cancelacion-motivos-tasados-o-justificados",
+    "to": "/es/guias/guia-tipos-seguro-cancelacion-viaje",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f7d21bb32add7a8489c1931aad8400c3a9f5b4e5dbdfcfc92cb77f0fad822a2a",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cancellation",
+    "oldSlug": "seguro-de-cancelacion-de-viaje",
+    "newSlug": "guia-seguro-cancelacion-viaje-funcionamiento",
+    "from": "/es/guias/seguro-de-cancelacion-de-viaje",
+    "to": "/es/guias/guia-seguro-cancelacion-viaje-funcionamiento",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ddfe1f94c95431fa914bcbf3a8a2e576e92df2b4096e63deab6b3859e8dcdaab",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "ski",
+    "oldSlug": "seguro-de-esqui-deportes-de-invierno",
+    "newSlug": "seguro-de-esqui-deportes-de-invierno-2027",
+    "from": "/es/guias/seguro-de-esqui-deportes-de-invierno",
+    "to": "/es/guias/seguro-de-esqui-deportes-de-invierno-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "633d20c29381e1105e8c13539506504914d33540fd70e1b97aa045f6aa743143",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "alcohol",
+    "oldSlug": "seguro-de-viaje-alcohol",
+    "newSlug": "seguro-de-viaje-y-alcohol-exclusiones",
+    "from": "/es/guias/seguro-de-viaje-alcohol",
+    "to": "/es/guias/seguro-de-viaje-y-alcohol-exclusiones",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d9436c3be4b2d1af3e78a2490ef28e6c7205d45ea2f7de4cf23433903563ca2d",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "andorra",
+    "oldSlug": "seguro-de-viaje-andorra",
+    "newSlug": "seguro-de-viaje-andorra-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-andorra",
+    "to": "/es/guias/seguro-de-viaje-andorra-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a7627342a20a386e30a839b4358c579c01fd406585b8d3cff51ad7dc0b4c3466",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "argentina",
+    "oldSlug": "seguro-de-viaje-argentina",
+    "newSlug": "seguro-de-viaje-argentina-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-argentina",
+    "to": "/es/guias/seguro-de-viaje-argentina-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "04da3c93e17a095e284811b34640a11ddeb27c547db0d3e0493bc55237abdeb9",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "australia",
+    "oldSlug": "seguro-de-viaje-australia",
+    "newSlug": "seguro-de-viaje-australia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-australia",
+    "to": "/es/guias/seguro-de-viaje-australia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7fb5bc865d88229ebb2c9d4dd595f7524cc987d1fc72ad828f2b93cc69b63fe8",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Australia",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.servicesaustralia.gov.au/reciprocal-health-care-agreements",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "bali",
+    "oldSlug": "seguro-de-viaje-bali",
+    "newSlug": "seguro-de-viaje-bali-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-bali",
+    "to": "/es/guias/seguro-de-viaje-bali-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d3feec56e9bb7bbb0a1059be69968557cb8022b14a0769bf379539c8e75c3fc3",
+    "referenceChanges": [
+      {
+        "link": "https://lovebali.baliprov.go.id/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cheapest-vs-best",
+    "oldSlug": "seguro-de-viaje-barato-o-mejor",
+    "newSlug": "seguro-de-viaje-barato-o-mejor-guia",
+    "from": "/es/guias/seguro-de-viaje-barato-o-mejor",
+    "to": "/es/guias/seguro-de-viaje-barato-o-mejor-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "9ad3ad09113b3712977d4582e5fc1aa646e09ccef5a964a1fe166261095b8b3b",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "brazil",
+    "oldSlug": "seguro-de-viaje-brasil",
+    "newSlug": "seguro-de-viaje-brasil-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-brasil",
+    "to": "/es/guias/seguro-de-viaje-brasil-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c386fcff9648b075b2599c5d62b56c942a580e0ac05001701a2154d0880554dd",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Brasil",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cambodia",
+    "oldSlug": "seguro-de-viaje-camboya",
+    "newSlug": "seguro-de-viaje-camboya-guia-2026",
+    "from": "/es/guias/seguro-de-viaje-camboya",
+    "to": "/es/guias/seguro-de-viaje-camboya-guia-2026",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d36a1e970f3c697ecfdd3863fa771591d75dc5f04fc2d466af300a8dfa869f03",
+    "referenceChanges": [
+      {
+        "link": "https://www.evisa.gov.kh/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://arrival.gov.kh/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "camino-insurance",
+    "oldSlug": "seguro-de-viaje-camino-de-santiago",
+    "newSlug": "seguro-de-viaje-camino-santiago-guia",
+    "from": "/es/guias/seguro-de-viaje-camino-de-santiago",
+    "to": "/es/guias/seguro-de-viaje-camino-santiago-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e0bf3b8b9b4ec75c040df704c6ba7f2f4d38a6276680b480dc5fcd5a4b550ea7",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "canada",
+    "oldSlug": "seguro-de-viaje-canada",
+    "newSlug": "seguro-de-viaje-canada-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-canada",
+    "to": "/es/guias/seguro-de-viaje-canada-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "db5bb3cb713c18eecd7b80e89d1d54797e1a3a14b96fed2485fc00dfa66fe4c0",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Canada",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/parent-grandparent-super-visa/get-documents.html",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "canary-domestic",
+    "oldSlug": "seguro-de-viaje-canarias-desde-peninsula",
+    "newSlug": "seguro-viaje-canarias-peninsula",
+    "from": "/es/guias/seguro-de-viaje-canarias-desde-peninsula",
+    "to": "/es/guias/seguro-viaje-canarias-peninsula",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "afdaa03f286fd009d83f970f8d1e98265a69b56abc28f8dd58d782830b6f4095",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "china",
+    "oldSlug": "seguro-de-viaje-china",
+    "newSlug": "seguro-de-viaje-china-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-china",
+    "to": "/es/guias/seguro-de-viaje-china-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "3a4c5c69240eb50e7d334db968332b91ffc0b8ec9d9968094c5d5a34934ab55c",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "colombia",
+    "oldSlug": "seguro-de-viaje-colombia",
+    "newSlug": "seguro-de-viaje-colombia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-colombia",
+    "to": "/es/guias/seguro-de-viaje-colombia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "91f338a40a5bdbd5e6945b95e7e82de64e8cc802d7363bb5879d46463fc67be0",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "costa-rica",
+    "oldSlug": "seguro-de-viaje-costa-rica",
+    "newSlug": "seguro-de-viaje-costa-rica-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-costa-rica",
+    "to": "/es/guias/seguro-de-viaje-costa-rica-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b0ebf386a84e586b0b8757985c21ba29d3d1dd7f36c9f29c6da22c34fe6ebaf6",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "covid",
+    "oldSlug": "seguro-de-viaje-covid",
+    "newSlug": "cobertura-seguro-viaje-covid-19",
+    "from": "/es/guias/seguro-de-viaje-covid",
+    "to": "/es/guias/cobertura-seguro-viaje-covid-19",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2ce620d3c8cd45e5a0340778015a1c6cd49209de1fb62b35f129c015c21dfb16",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cruise",
+    "oldSlug": "seguro-de-viaje-crucero",
+    "newSlug": "seguro-de-viaje-para-cruceros-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-crucero",
+    "to": "/es/guias/seguro-de-viaje-para-cruceros-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "9287ba070e628a66f65e040fb88534225830fa4a39f093ab1d214498ff4bf389",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cuba",
+    "oldSlug": "seguro-de-viaje-cuba",
+    "newSlug": "seguro-de-viaje-cuba-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-cuba",
+    "to": "/es/guias/seguro-de-viaje-cuba-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "53288d5dba9599368055fab4e13a62893a66806f6ce0107132dc65d2ee9faf07",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "uae",
+    "oldSlug": "seguro-de-viaje-dubai-emiratos",
+    "newSlug": "seguro-de-viaje-dubai-emiratos-guia",
+    "from": "/es/guias/seguro-de-viaje-dubai-emiratos",
+    "to": "/es/guias/seguro-de-viaje-dubai-emiratos-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "90895ef04c3fb883261d25a703bddc36770e9e4eabfb5ab8b8359898dc42e768",
+    "referenceChanges": [
+      {
+        "link": "https://u.ae/en/information-and-services/visa-and-emirates-id",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Emiratos%20Arabes%20Unidos",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "egypt",
+    "oldSlug": "seguro-de-viaje-egipto",
+    "newSlug": "seguro-de-viaje-egipto-2027-guia",
+    "from": "/es/guias/seguro-de-viaje-egipto",
+    "to": "/es/guias/seguro-de-viaje-egipto-2027-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c91017e6efe835e04666426bf0eb5bf94a5bcc7f0c95461e42068e0d68907029",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "pregnancy",
+    "oldSlug": "seguro-de-viaje-embarazo",
+    "newSlug": "seguro-de-viaje-y-embarazo-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-embarazo",
+    "to": "/es/guias/seguro-de-viaje-y-embarazo-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8a9b861ceddcd1d82301d73fbb6bc45c67a22f9d1b206a97c7f6ac65221b4b62",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "weekend-insurance",
+    "oldSlug": "seguro-de-viaje-escapadas-fin-de-semana",
+    "newSlug": "seguro-de-viaje-para-escapadas-fin-de-semana-guia",
+    "from": "/es/guias/seguro-de-viaje-escapadas-fin-de-semana",
+    "to": "/es/guias/seguro-de-viaje-para-escapadas-fin-de-semana-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "df6e41087e80147d183279d99f4ee23153870cfdb270cd8a7262804258ddc95e",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "spain",
+    "oldSlug": "seguro-de-viaje-espana",
+    "newSlug": "guia-seguro-viaje-espana-cobertura-riesgos",
+    "from": "/es/guias/seguro-de-viaje-espana",
+    "to": "/es/guias/guia-seguro-viaje-espana-cobertura-riesgos",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2b81d70e48364f0fcc8dcc9d4ef686d9c637cb7e8250421f22b33c6856dd67b8",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "usa",
+    "oldSlug": "seguro-de-viaje-estados-unidos",
+    "newSlug": "seguro-de-viaje-estados-unidos-cobertura-medica",
+    "from": "/es/guias/seguro-de-viaje-estados-unidos",
+    "to": "/es/guias/seguro-de-viaje-estados-unidos-cobertura-medica",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "17611768053c527a370d20eb138bdab391761cd7554504c027a1db7be8052fa7",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "philippines",
+    "oldSlug": "seguro-de-viaje-filipinas",
+    "newSlug": "seguro-de-viaje-filipinas-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-filipinas",
+    "to": "/es/guias/seguro-de-viaje-filipinas-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "da66ea88a142e375c1db35a1ccc2bd9d318d377e21264f36fe511a7d475685be",
+    "referenceChanges": [
+      {
+        "link": "https://etravel.gov.ph/frequently-asked-questions",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "france",
+    "oldSlug": "seguro-de-viaje-francia",
+    "newSlug": "seguro-de-viaje-francia-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-francia",
+    "to": "/es/guias/seguro-de-viaje-francia-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "79ac75f50b59a557bf8d959ca14129d34cda4e1feaf077b0bd1a7c4f2bb6687b",
+    "referenceChanges": [
+      {
+        "link": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/france-european-health-insurance-card_es",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17760?lang=en",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "greece",
+    "oldSlug": "seguro-de-viaje-grecia",
+    "newSlug": "seguro-de-viaje-grecia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-grecia",
+    "to": "/es/guias/seguro-de-viaje-grecia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "fa8c636dddc26c20c9e7e019b0eb980028bade3ae5ac7b172f90ecd11124e26b",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "hungary",
+    "oldSlug": "seguro-de-viaje-hungria",
+    "newSlug": "seguro-de-viaje-hungria-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-hungria",
+    "to": "/es/guias/seguro-de-viaje-hungria-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f26c1235d994fec358561b9a001058480f47a5892771540bf4095c9da78d309a",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "india",
+    "oldSlug": "seguro-de-viaje-india",
+    "newSlug": "seguro-de-viaje-india-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-india",
+    "to": "/es/guias/seguro-de-viaje-india-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2db730794c8dcf6a2a45fd1367a0f20efc6c733ff3869da0cb5f1ca1036c34f2",
+    "referenceChanges": [
+      {
+        "link": "https://indianvisaonline.gov.in/evisa/",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=India",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "indonesia",
+    "oldSlug": "seguro-de-viaje-indonesia",
+    "newSlug": "seguro-de-viaje-indonesia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-indonesia",
+    "to": "/es/guias/seguro-de-viaje-indonesia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "92bc4fe6c8f7b688dc6c9e26dd0d66ad2317a421c79d0b1b1f098faf78a7f472",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "iceland",
+    "oldSlug": "seguro-de-viaje-islandia",
+    "newSlug": "seguro-de-viaje-islandia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-islandia",
+    "to": "/es/guias/seguro-de-viaje-islandia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "cf9d1164bf5b4199fe031d088561fc40bcc51cb99a9cd3e2dddcc1d856de5862",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "italy",
+    "oldSlug": "seguro-de-viaje-italia",
+    "newSlug": "seguro-de-viaje-italia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-italia",
+    "to": "/es/guias/seguro-de-viaje-italia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "be4682c220d81e67aac6a00ce55077f1e23960faacca2f15524c0ec0eb2b7364",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "japan",
+    "oldSlug": "seguro-de-viaje-japon",
+    "newSlug": "seguro-de-viaje-japon-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-japon",
+    "to": "/es/guias/seguro-de-viaje-japon-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "7401a15418b44af3f326acb40c3b5e2174a12bee24b7cab538888570dcd4503f",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "lapland",
+    "oldSlug": "seguro-de-viaje-laponia",
+    "newSlug": "seguro-de-viaje-laponia-2027",
+    "from": "/es/guias/seguro-de-viaje-laponia",
+    "to": "/es/guias/seguro-de-viaje-laponia-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f5a2990a05940e89dec10727cf400df62e1913a040439916abcffd81640ec4c4",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "maldives",
+    "oldSlug": "seguro-de-viaje-maldivas",
+    "newSlug": "seguro-de-viaje-maldivas-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-maldivas",
+    "to": "/es/guias/seguro-de-viaje-maldivas-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ef3740f9722dad9e86d2635687fac3f1809524d694bd6ed8fc23dbfa1a8729e9",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Maldivas",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "malta",
+    "oldSlug": "seguro-de-viaje-malta",
+    "newSlug": "seguro-de-viaje-malta-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-malta",
+    "to": "/es/guias/seguro-de-viaje-malta-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1eb6d4e21b3bccb9aac43ad0eb6ab4610bed0a83ef697109c1d72ccc7e456a69",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "morocco",
+    "oldSlug": "seguro-de-viaje-marruecos",
+    "newSlug": "seguro-de-viaje-marruecos-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-marruecos",
+    "to": "/es/guias/seguro-de-viaje-marruecos-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "5ca443b706ee8199901ddd144cd969cc9c6ab04ab7ad9f05c0a3c38ed1503f2f",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-Recomendaciones-de-viaje.aspx?trc=Marruecos",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "mexico",
+    "oldSlug": "seguro-de-viaje-mexico",
+    "newSlug": "seguro-de-viaje-mexico-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-mexico",
+    "to": "/es/guias/seguro-de-viaje-mexico-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "139a33094b30b5eae8ba44963b901f20d3081b86eeee55025cce76c6c7b26d3b",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "backpackers",
+    "oldSlug": "seguro-de-viaje-mochileros",
+    "newSlug": "seguro-de-viaje-mochileros-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-mochileros",
+    "to": "/es/guias/seguro-de-viaje-mochileros-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6add0f9d00d6d49a9fab3653175ad3c5d5571f25ac8efdd4ad0a6740ad6b9161",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "mandatory",
+    "oldSlug": "seguro-de-viaje-obligatorio",
+    "newSlug": "es-obligatorio-seguro-de-viaje-extranjero",
+    "from": "/es/guias/seguro-de-viaje-obligatorio",
+    "to": "/es/guias/es-obligatorio-seguro-de-viaje-extranjero",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2066ae7a301c5cf489b5a716f646e104a9c888a52b03c23132c14521614f3c3b",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "peru",
+    "oldSlug": "seguro-de-viaje-peru",
+    "newSlug": "seguro-de-viaje-peru-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-peru",
+    "to": "/es/guias/seguro-de-viaje-peru-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d974b6cf20b105bbc27e470aa19140f1d3de5bf330cec7eca56b7dc032bb15e0",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "poland",
+    "oldSlug": "seguro-de-viaje-polonia",
+    "newSlug": "seguro-de-viaje-polonia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-polonia",
+    "to": "/es/guias/seguro-de-viaje-polonia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f5d8930f923227d83e0ca24cd9c61d953903c8e609bcf8e9c9d5b45be5b066ce",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "portugal",
+    "oldSlug": "seguro-de-viaje-portugal",
+    "newSlug": "seguro-de-viaje-portugal-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-portugal",
+    "to": "/es/guias/seguro-de-viaje-portugal-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a0ee9408a8f76efd06d28ef5a384c88c5f45db21355db6cf5c299285887a6b6e",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "united-kingdom",
+    "oldSlug": "seguro-de-viaje-reino-unido",
+    "newSlug": "seguro-de-viaje-reino-unido-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-reino-unido",
+    "to": "/es/guias/seguro-de-viaje-reino-unido-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "495e94877abfadbf17a8ae9988b1b142b21e88270c834d4dfbbd1b5e5007976c",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=reino+unido",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "dominican-republic",
+    "oldSlug": "seguro-de-viaje-republica-dominicana",
+    "newSlug": "seguro-de-viaje-republica-dominicana-guia",
+    "from": "/es/guias/seguro-de-viaje-republica-dominicana",
+    "to": "/es/guias/seguro-de-viaje-republica-dominicana-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0cb34d5b5755968e4e41b53cfee5003d32e499162f749ab4451621e67d8750f7",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "revolut-travel-spain",
+    "oldSlug": "seguro-de-viaje-revolut-espana",
+    "newSlug": "seguro-viaje-revolut-analisis-cobertura",
+    "from": "/es/guias/seguro-de-viaje-revolut-espana",
+    "to": "/es/guias/seguro-viaje-revolut-analisis-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "75663fe2eda92b9671156ebad1f2a299f1b8d7a2824bbd7315d1bd0f2d37a463",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen",
+    "oldSlug": "seguro-de-viaje-schengen",
+    "newSlug": "seguro-de-viaje-visado-schengen-requisitos-certificado",
+    "from": "/es/guias/seguro-de-viaje-schengen",
+    "to": "/es/guias/seguro-de-viaje-visado-schengen-requisitos-certificado",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "712e7ea2b9e78324ea363f48c7a40815bc8c6b8729f958961b8ec1f285f2150f",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "holy-week-insurance",
+    "oldSlug": "seguro-de-viaje-semana-santa-2027",
+    "newSlug": "seguro-de-viaje-semana-santa-2027-guia",
+    "from": "/es/guias/seguro-de-viaje-semana-santa-2027",
+    "to": "/es/guias/seguro-de-viaje-semana-santa-2027-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0883654cf4178838535aea0ec813ad7507cb5a66546fbb8408978aedc425a0b8",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "singapore",
+    "oldSlug": "seguro-de-viaje-singapur",
+    "newSlug": "seguro-de-viaje-singapur-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-singapur",
+    "to": "/es/guias/seguro-de-viaje-singapur-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8a853824c8498b3d906fced5c760e491465ace2fcad105c5e592034b0f1fc7ac",
+    "referenceChanges": [
+      {
+        "link": "https://www.hsa.gov.sg/personal-medication",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "sri-lanka",
+    "oldSlug": "seguro-de-viaje-sri-lanka",
+    "newSlug": "seguro-de-viaje-sri-lanka-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-sri-lanka",
+    "to": "/es/guias/seguro-de-viaje-sri-lanka-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "26174ea42564420b1da10ab6f6f027d453c5b27fdb4f9488df5ce961e7651d35",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "turkey",
+    "oldSlug": "seguro-de-viaje-turquia",
+    "newSlug": "seguro-de-viaje-turquia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-turquia",
+    "to": "/es/guias/seguro-de-viaje-turquia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6ecc3fdb7d662dc1d6297b2fe06c33feb01dd8e0f8f05bcb37bb015db233fb53",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Turquia",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "solo",
+    "oldSlug": "seguro-de-viaje-viajar-solo",
+    "newSlug": "seguro-de-viaje-para-viajeros-solitarios",
+    "from": "/es/guias/seguro-de-viaje-viajar-solo",
+    "to": "/es/guias/seguro-de-viaje-para-viajeros-solitarios",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "25719168963a954f5f212409087d38f375e3697c746089da35ff7f3fb8fda6ed",
+    "referenceChanges": [
+      {
+        "link": "https://registroviajeros.exteriores.gob.es/",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "vietnam",
+    "oldSlug": "seguro-de-viaje-vietnam",
+    "newSlug": "seguro-de-viaje-vietnam-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-vietnam",
+    "to": "/es/guias/seguro-de-viaje-vietnam-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "de79062553c59da0806e0e3e442f8b0c7d0e494448fd89c93def5c8bc9d29f0d",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-30k-50k",
+    "oldSlug": "seguro-schengen-30000-o-50000",
+    "newSlug": "seguro-schengen-cobertura-30000-50000",
+    "from": "/es/guias/seguro-schengen-30000-o-50000",
+    "to": "/es/guias/seguro-schengen-cobertura-30000-50000",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "9ac5ab90d862e3059ddf5f2f1be08c8b330cd8aba297309529651f8794c121f9",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-us",
+    "oldSlug": "seguro-schengen-ciudadanos-estadounidenses",
+    "newSlug": "seguro-viaje-ciudadanos-estadounidenses-europa",
+    "from": "/es/guias/seguro-schengen-ciudadanos-estadounidenses",
+    "to": "/es/guias/seguro-viaje-ciudadanos-estadounidenses-europa",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "49e986b51c8589f2f6891a7181c7b79fad4193bb2730549caa5741dcb55e23d9",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cancellation-only-vs-full",
+    "oldSlug": "seguro-solo-cancelacion-o-completo",
+    "newSlug": "seguro-solo-cancelacion-o-completo-guia",
+    "from": "/es/guias/seguro-solo-cancelacion-o-completo",
+    "to": "/es/guias/seguro-solo-cancelacion-o-completo-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a6ad456c69063882aeb13e5b7c1c0fdda6e4fc8c192f820a4f3cc183b0caca2e",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-china",
+    "oldSlug": "seguro-visado-schengen-ciudadanos-chinos",
+    "newSlug": "seguro-visado-schengen-ciudadanos-chinos-guia",
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-chinos",
+    "to": "/es/guias/seguro-visado-schengen-ciudadanos-chinos-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "57521df76a49786650e6d656b90bce6f94215abbfc8f22fc5c7a5f076d8e8bc0",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-pakistan",
+    "oldSlug": "seguro-visado-schengen-ciudadanos-pakistanies",
+    "newSlug": "seguro-visado-schengen-ciudadanos-pakistanies-guia",
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-pakistanies",
+    "to": "/es/guias/seguro-visado-schengen-ciudadanos-pakistanies-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0a338b939a5fb885dcd58b273227f175ad998821b4a8c4ca49c14c849648a714",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://mzv.gov.cz/dublin/en/visas_and_consular_information/schengen_visa/travel_medical_insurance.html",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-russia",
+    "oldSlug": "seguro-visado-schengen-ciudadanos-rusos",
+    "newSlug": "seguro-visado-schengen-ciudadanos-rusos-guia",
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-rusos",
+    "to": "/es/guias/seguro-visado-schengen-ciudadanos-rusos-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "0168fda1d36a779abfff43f793d476e55ce7b53628b0e54d711efe62fb05ca3e",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-family",
+    "oldSlug": "seguro-visado-schengen-familia",
+    "newSlug": "seguro-visado-schengen-familiar-requisitos",
+    "from": "/es/guias/seguro-visado-schengen-familia",
+    "to": "/es/guias/seguro-visado-schengen-familiar-requisitos",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8e12752d4286373b6f89b7333bcb1e0e22653644a96ee38cf71892fd03558fdc",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "ehic",
+    "oldSlug": "tarjeta-sanitaria-europea-seguro-de-viaje",
+    "newSlug": "tarjeta-sanitaria-europea-vs-seguro-de-viaje",
+    "from": "/es/guias/tarjeta-sanitaria-europea-seguro-de-viaje",
+    "to": "/es/guias/tarjeta-sanitaria-europea-vs-seguro-de-viaje",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "214183a4f072ee56fc02fa4bd0656ea28f186ad88148e9b9006a5492b63e087a",
+    "referenceChanges": [
+      {
+        "link": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-japan-15-day",
+    "oldSlug": "viajar-japon-15-dias",
+    "newSlug": "planificar-viaje-japon-15-dias",
+    "from": "/es/guias/viajar-japon-15-dias",
+    "to": "/es/guias/planificar-viaje-japon-15-dias",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1dba62c68c80e844c36323752d18eea143b49c2fb1a12d3b268b0c9a6e98d7b3",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-new-york-first-trip",
+    "oldSlug": "viajar-nueva-york-primera-vez",
+    "newSlug": "guia-planificacion-primer-viaje-nueva-york",
+    "from": "/es/guias/viajar-nueva-york-primera-vez",
+    "to": "/es/guias/guia-planificacion-primer-viaje-nueva-york",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "8dced8ec76352a2e6b6487aaec878a25fb7959d9f37c0d83f964dfb97e287cfe",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-thailand-15-day",
+    "oldSlug": "viajar-tailandia-15-dias",
+    "newSlug": "guia-planificacion-viaje-tailandia-15-dias",
+    "from": "/es/guias/viajar-tailandia-15-dias",
+    "to": "/es/guias/guia-planificacion-viaje-tailandia-15-dias",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "b10b19a5cb0aea6d08b97d3cba062ead61e468325a79392093654c44ee64fe30",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-refused",
+    "oldSlug": "visado-schengen-denegado-seguro-de-viaje",
+    "newSlug": "visado-schengen-denegado-seguro-de-viaje-guia",
+    "from": "/es/guias/visado-schengen-denegado-seguro-de-viaje",
+    "to": "/es/guias/visado-schengen-denegado-seguro-de-viaje-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "c7b1bdbb014b648317e6f180f95821609380d161d31cbe2938c51d52e15e2dc1",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "missed-flight",
+    "oldSlug": "vuelo-perdido-conexion-seguro-de-viaje",
+    "newSlug": "cobertura-seguro-viaje-vuelo-conexion-perdida",
+    "from": "/es/guias/vuelo-perdido-conexion-seguro-de-viaje",
+    "to": "/es/guias/cobertura-seguro-viaje-vuelo-conexion-perdida",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "dcd48d9fbc8da43bf2a9961793f401fec689f8289977561f6d4389a394d500f9",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "flight-delay-cancellation",
+    "oldSlug": "vuelo-retrasado-cancelado-seguro-de-viaje",
+    "newSlug": "vuelo-retrasado-cancelado-derechos-seguro",
+    "from": "/es/guias/vuelo-retrasado-cancelado-seguro-de-viaje",
+    "to": "/es/guias/vuelo-retrasado-cancelado-derechos-seguro",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "10e14b35970db40f6d8533a306755a3988757d7a4aa940ffd3b3574ea50d2972",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-chronic",
+    "oldSlug": "seguro-de-viaje-mayores-enfermedades-cronicas",
+    "newSlug": "seguro-viaje-mayores-patologias-cronicas",
+    "from": "/es/guias/seguro-de-viaje-mayores-enfermedades-cronicas",
+    "to": "/es/guias/seguro-viaje-mayores-patologias-cronicas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "289ebf1fcbfd66e29743eab1a2a214fef0f258a57ff3aa5a410c89f358b3602c",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "senior-heart",
+    "oldSlug": "seguro-de-viaje-mayores-problemas-cardiacos",
+    "newSlug": "seguro-viaje-mayores-antecedentes-cardiacos",
+    "from": "/es/guias/seguro-de-viaje-mayores-problemas-cardiacos",
+    "to": "/es/guias/seguro-viaje-mayores-antecedentes-cardiacos",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "bde4c6efbc30f7a22b610977a35c92e28a4cd945fe7111532f4b3df656e65cc5",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "early-booking-summer",
+    "oldSlug": "reserva-anticipada-verano-2027-seguro-de-viaje",
+    "newSlug": "reserva-anticipada-verano-2027-seguro-viaje-guia",
+    "from": "/es/guias/reserva-anticipada-verano-2027-seguro-de-viaje",
+    "to": "/es/guias/reserva-anticipada-verano-2027-seguro-viaje-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "118ca2858308f0ad7f677cbcc52c3881cf3985dc8ffa6fdc0adb5650fe7e83e3",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/dir/2015/2302/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "thailand",
+    "oldSlug": "seguro-de-viaje-tailandia",
+    "newSlug": "seguro-viaje-tailandia-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-tailandia",
+    "to": "/es/guias/seguro-viaje-tailandia-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6e6c32d32cc980e6c814ba28f10e81a5d53f87a5276a4592a71db1cff175b855",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "imserso-insurance",
+    "oldSlug": "seguro-viajes-imserso-cobertura",
+    "newSlug": "seguro-viajes-imserso-cobertura-guia",
+    "from": "/es/guias/seguro-viajes-imserso-cobertura",
+    "to": "/es/guias/seguro-viajes-imserso-cobertura-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "aca1a70fe7fe18c25bf14cbc0c0e265521e3bb98b13cd07c6deaf4c2294c6b6c",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://sipaceapat.imserso.es/documents/20123/2317288/solicitudmanual_turismo_26_27.pdf/30327e41-46c6-9463-91e6-01601096958a",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "schengen-india",
+    "oldSlug": "seguro-visado-schengen-ciudadanos-indios",
+    "newSlug": "seguro-visado-schengen-ciudadanos-indios-guia",
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-indios",
+    "to": "/es/guias/seguro-visado-schengen-ciudadanos-indios-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "882955ca318b6a89d1f203fb93fc5ed14d8d72cc9c4b76c3b6aabb1ee9f353c3",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "pre-existing",
+    "oldSlug": "seguro-de-viaje-enfermedades-preexistentes",
+    "newSlug": "seguro-de-viaje-y-enfermedades-preexistentes-guia-cobertura",
+    "from": "/es/guias/seguro-de-viaje-enfermedades-preexistentes",
+    "to": "/es/guias/seguro-de-viaje-y-enfermedades-preexistentes-guia-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a466d1d2660cf0b9a99ccd8c942d1823ce8c7141f00952e43f8fcb08fc59276a",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "retired-solo",
+    "oldSlug": "seguro-de-viaje-jubilados-solos",
+    "newSlug": "seguro-de-viaje-para-jubilados-viajeros-solos",
+    "from": "/es/guias/seguro-de-viaje-jubilados-solos",
+    "to": "/es/guias/seguro-de-viaje-para-jubilados-viajeros-solos",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "77c084c1295e0f780bbd499839ae1642ff29c2a81c918615c0f88b1393e184ea",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "plan-holy-week-destinations",
+    "oldSlug": "donde-viajar-semana-santa-2027",
+    "newSlug": "planificacion-viajes-semana-santa-2027",
+    "from": "/es/guias/donde-viajar-semana-santa-2027",
+    "to": "/es/guias/planificacion-viajes-semana-santa-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "38dbcc7c63b43f13f343869806cddd2a6f2343175e6a762a386e6f6ab7d57444",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "bridges-insurance",
+    "oldSlug": "seguro-de-viaje-puentes-festivos",
+    "newSlug": "seguro-viaje-puentes-festivos-guia",
+    "from": "/es/guias/seguro-de-viaje-puentes-festivos",
+    "to": "/es/guias/seguro-viaje-puentes-festivos-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6dd35b6260c5b3a57d10645731b467ea13f0245bcc48dd3edab53e625d596a83",
+    "referenceChanges": [
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "how-to-compare",
+    "oldSlug": "como-comparar-seguros-de-viaje",
+    "newSlug": "guia-comparar-seguros-viaje-paso-a-paso",
+    "from": "/es/guias/como-comparar-seguros-de-viaje",
+    "to": "/es/guias/guia-comparar-seguros-viaje-paso-a-paso",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "fd3b31331b8ac98e7ceef27f24627fa9114dade50f671ff27172afa08b102fab",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "when-to-buy",
+    "oldSlug": "cuando-contratar-seguro-de-viaje",
+    "newSlug": "cuando-contratar-seguro-de-viaje-plazos-recomendaciones",
+    "from": "/es/guias/cuando-contratar-seguro-de-viaje",
+    "to": "/es/guias/cuando-contratar-seguro-de-viaje-plazos-recomendaciones",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "6dc7987ddec21fb9fcc2f3c32b8296c7f845472e9eddbcdff7987cb0901f6780",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "two-policies",
+    "oldSlug": "dos-seguros-de-viaje",
+    "newSlug": "contratar-dos-seguros-de-viaje-simultaneamente",
+    "from": "/es/guias/dos-seguros-de-viaje",
+    "to": "/es/guias/contratar-dos-seguros-de-viaje-simultaneamente",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "9b6636cebf4dc1ae3d666ce7d00c38e966b720ddcb515fb3acf6a36525a20af6",
+    "referenceChanges": [
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "ees-etias",
+    "oldSlug": "ees-etias-vuelo-perdido-seguro-de-viaje",
+    "newSlug": "ees-etias-vuelo-perdido-seguro-viaje-guia-2027",
+    "from": "/es/guias/ees-etias-vuelo-perdido-seguro-de-viaje",
+    "to": "/es/guias/ees-etias-vuelo-perdido-seguro-viaje-guia-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "9369fd0bc13ab8705fb19eaa1f893534c9b84939faef71c96068c9789348d6f4",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "cfar",
+    "oldSlug": "seguro-cancelacion-por-cualquier-motivo",
+    "newSlug": "seguro-cancelacion-por-cualquier-motivo-guia-practica",
+    "from": "/es/guias/seguro-cancelacion-por-cualquier-motivo",
+    "to": "/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "e89012c74ac2d0ad5ba271c5cb349b816431546e96f6bbea8d999377548b3491",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "annual",
+    "oldSlug": "seguro-de-viaje-anual",
+    "newSlug": "seguro-de-viaje-anual-multiviaje-guia-practica",
+    "from": "/es/guias/seguro-de-viaje-anual",
+    "to": "/es/guias/seguro-de-viaje-anual-multiviaje-guia-practica",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "a724d2c4948be3d62388d8953c287593eda47f8d2d1a6c34e724d5b2ebed2142",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "market-spain",
+    "oldSlug": "seguro-de-viaje-desde-espana-2027",
+    "newSlug": "seguro-de-viaje-desde-espana-guia-2027",
+    "from": "/es/guias/seguro-de-viaje-desde-espana-2027",
+    "to": "/es/guias/seguro-de-viaje-desde-espana-guia-2027",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f562b7f03deb6e67614cfdcecb0ab09fb3fb6d83fce061b0cb43083c0811c701",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "organized-tour",
+    "oldSlug": "seguro-de-viaje-organizado",
+    "newSlug": "seguro-viaje-viaje-organizado-guia",
+    "from": "/es/guias/seguro-de-viaje-organizado",
+    "to": "/es/guias/seguro-viaje-viaje-organizado-guia",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "d3b348c5a36e3e31ebc9544cdf1a20852a99c7f5ed2ede701cfef576e06aa263",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "south-africa",
+    "oldSlug": "seguro-de-viaje-sudafrica",
+    "newSlug": "seguro-de-viaje-sudafrica-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-sudafrica",
+    "to": "/es/guias/seguro-de-viaje-sudafrica-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "ded49501c1ebcf6a6e2b0018eacf6438fe87198e692a31c6fc8c9a2e99fb6fde",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sudafrica",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "southeast-asia",
+    "oldSlug": "seguro-de-viaje-sudeste-asiatico",
+    "newSlug": "seguro-de-viaje-sudeste-asiatico-guia-coberturas",
+    "from": "/es/guias/seguro-de-viaje-sudeste-asiatico",
+    "to": "/es/guias/seguro-de-viaje-sudeste-asiatico-guia-coberturas",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "f60ee7fa56461a6013fe2cdf72bd9962678d705e6253a76104724f578bcf0659",
+    "referenceChanges": []
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "credit-card",
+    "oldSlug": "seguro-de-viaje-tarjeta-de-credito",
+    "newSlug": "seguro-de-viaje-tarjeta-de-credito-analisis-cobertura",
+    "from": "/es/guias/seguro-de-viaje-tarjeta-de-credito",
+    "to": "/es/guias/seguro-de-viaje-tarjeta-de-credito-analisis-cobertura",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "2f925aee78d771e54057f47c188ddea559b397e214765a2bfb329cd2f8c56e2f",
+    "referenceChanges": [
+      {
+        "link": "https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "family-latin-america",
+    "oldSlug": "seguro-de-viaje-visitar-familia-latinoamerica",
+    "newSlug": "seguro-viaje-visita-familia-latinoamerica",
+    "from": "/es/guias/seguro-de-viaje-visitar-familia-latinoamerica",
+    "to": "/es/guias/seguro-viaje-visita-familia-latinoamerica",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "1825cf83e07a41806bd9bec78cfd945dadd4d34af7a33ba34e89232161798262",
+    "referenceChanges": [
+      {
+        "link": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "source": "existing-frontmatter"
+      },
+      {
+        "link": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm",
+        "source": "existing-frontmatter"
+      }
+    ]
+  },
+  {
+    "kind": "guides",
+    "locale": "es",
+    "translationKey": "buy-abroad",
+    "oldSlug": "seguro-de-viaje-ya-en-el-extranjero",
+    "newSlug": "contratar-seguro-de-viaje-estando-ya-en-el-extranjero",
+    "from": "/es/guias/seguro-de-viaje-ya-en-el-extranjero",
+    "to": "/es/guias/contratar-seguro-de-viaje-estando-ya-en-el-extranjero",
+    "generatedAt": "2026-12-20",
+    "model": "gemini-3.1-flash-lite",
+    "sourceSha256": "925c70f27ebf51b3c0bc5313189accd519c914295740adc3dce9cec65d4260d1",
+    "referenceChanges": []
   }
 ]
