@@ -1509,5 +1509,553 @@
       }
     ],
     "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-obligatorio",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "a todos los viajeros extranjeros, independientemente de su nacionalidad o motivo de viaje",
+        "value": "a determinadas categorías de visitantes extranjeros, con posibles exenciones según nacionalidad, residencia, visado o tránsito"
+      },
+      {
+        "expected": "se requiere adquirir el seguro público local,",
+        "value": "se requiere adquirir un seguro local a través del sistema o asegurador designado,"
+      },
+      {
+        "expected": "Seguro médico público keniano, gestionado mediante la eTA o el portal eCitizen (coste de 44 USD, hasta 90 días)",
+        "value": "Seguro de entrada a través de proveedores designados en eCitizen; hasta 44 USD por persona y cobertura anunciada de hasta 90 días, con exenciones"
+      },
+      {
+        "expected": "Seguro de la aseguradora pública NIC (44 USD, hasta 92 días); exentos residentes de la EAC y SADC",
+        "value": "Seguro NIC para entrada continental (44 USD por persona según el catálogo, confirmar vigencia y exenciones)"
+      },
+      {
+        "expected": "Seguro de ZIC (44 USD por adulto, 22 USD por niño); una póliza cubre Tanzania continental y Zanzíbar",
+        "value": "Seguro ZIC para entrada a Zanzíbar; confirmar tarifa, duración y validez para ambas zonas según el punto de entrada"
+      },
+      {
+        "expected": "Cobertura mínima de 100.000 CAD, con una vigencia de un año desde la fecha de entrada.",
+        "value": "Cobertura mínima de 100.000 CAD durante al menos un año desde la entrada, con asegurador admisible conforme a IRCC."
+      },
+      {
+        "expected": "En destinos como Estados Unidos, Japón, Tailandia, Australia y gran parte de Latinoamérica, no se solicita justificante de seguro para entrar como turista.",
+        "value": "En destinos como Estados Unidos, Japón, Tailandia o Australia, la visita turística ordinaria generalmente no exige seguro; pueden existir requisitos diferentes según visado, itinerario o nacionalidad. En Latinoamérica las normas varían por país."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Ejemplos habituales: solicitudes de visado Schengen, muchas vías de visado para Emiratos, el súper visado de Canadá, algunos visados de estudiante, larga estancia y Working Holiday, y unos pocos países para todos los visitantes, como Georgia, Kenia, la Tanzania continental, Zanzíbar, Cuba y Bielorrusia. Las normas cambian: consulta la fuente oficial.\"",
+        "value": "    a: \"Ejemplos: visados Schengen cuando corresponde, súper visado de Canadá, determinados visados de Emiratos, estudios o larga estancia y requisitos de entrada en Georgia, Kenia, Tanzania, Zanzíbar, Cuba y Bielorrusia. Consulta las exenciones y reglas oficiales para tu caso.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-schengen",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Las reglas son uniformes en todo el espacio Schengen, y presentar una póliza que no cumpla con estos criterios es una causa común de retrasos o denegaciones en la solicitud.",
+        "value": "El Código de visados establece los requisitos comunes, con determinadas excepciones; el consulado evalúa el certificado y la documentación de cada solicitud."
+      },
+      {
+        "expected": "están obligados a presentar un seguro de viaje al realizar su solicitud.",
+        "value": "deben acreditar un seguro de viaje salvo las exenciones previstas (por ejemplo, determinados familiares que ejercen derechos de libre circulación o pasaportes diplomáticos)."
+      },
+      {
+        "expected": "Contrata a través de HelloSafe y descarga el certificado oficial necesario para adjuntar a tu solicitud de visado.",
+        "value": "Si una oferta cumple tus requisitos, contrata a través de HelloSafe y confirma que puedes obtener el certificado nominativo exigido por el consulado."
+      },
+      {
+        "expected": "Confiar en el seguro de una tarjeta de crédito, ya que rara vez emiten un certificado nominativo que cumpla con los límites mínimos legales.",
+        "value": "Confiar en el seguro de una tarjeta sin comprobar que su certificado y garantías cumplen todos los requisitos."
+      },
+      {
+        "expected": "asegurar que la repatriación se realice a coste real.",
+        "value": "comprobar los límites y condiciones de repatriación."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia.\"",
+        "value": "  intro: \"Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura.\""
+      },
+      {
+        "expected": "            - \"Repatriación a coste real y asistencia 24 h\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Repatriación y asistencia según condiciones\"\n            - \"Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €\"\n            - \"Límite de 74 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"80.000 € de gastos médicos\"",
+        "value": "            - \"80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida\""
+      },
+      {
+        "expected": "            - \"Certificado Schengen, válido en todos los Estados Schengen\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Certificado listado; confirma ámbito y validez con el consulado\"\n            - \"Reembolso por denegación sujeto a condiciones\"\n            - \"Límite de 75 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"Enfermedades previas indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones\""
+      },
+      {
+        "expected": "            - \"Viajeros hasta 69 años\"",
+        "value": "            - \"Límite de 69 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "      note: \"¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación.\"",
+        "value": "      note: \"La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-schengen-30000-o-50000",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Los consulados no otorgan preferencia a quienes presentan pólizas de 50.000 € o superiores; simplemente verifican que se cumpla el umbral legal.",
+        "value": "El Código de visados no contempla una preferencia por límites de 50.000 € o superiores: el mínimo es 30.000 €, pero el consulado debe verificar el cumplimiento de todas las condiciones."
+      },
+      {
+        "expected": "| Sí, cumple el criterio legal | Sí, cumple el criterio legal |",
+        "value": "| Cumple el importe mínimo si reúne todos los demás requisitos | Supera el importe mínimo, sin garantizar aceptación |"
+      },
+      {
+        "expected": "30.000 € es suficiente.",
+        "value": "30.000 € cumple el requisito de importe, siempre que se satisfagan los demás criterios legales."
+      },
+      {
+        "expected": "un límite superior a 50.000 € puede evitarte gastos imprevistos significativos.",
+        "value": "un límite superior a 50.000 € puede ofrecer más margen si la póliza cubre la causa del gasto."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. El consulado comprueba los criterios mínimos; 30.000 € que los cumplen todos son plenamente válidos. Un límite mayor mejora tu protección, no tu solicitud.",
+        "value": "    a: \"No existe una preferencia por un límite superior en el Código de visados. El límite mínimo debe acompañarse de las demás garantías y requisitos aplicables.\""
+      },
+      {
+        "expected": "    a: Para viajeros mayores, estancias largas, personas con enfermedades previas y viajes con países o actividades caros. La diferencia de precio suele ser pequeña.",
+        "value": "    a: \"Puede interesar para estancias largas, destinos con sanidad costosa o viajeros mayores. Verifica específicamente las exclusiones de enfermedades previas y actividades, además de la diferencia de precio.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia.\"",
+        "value": "  intro: \"Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura.\""
+      },
+      {
+        "expected": "            - \"Repatriación a coste real y asistencia 24 h\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Repatriación y asistencia según condiciones\"\n            - \"Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €\"\n            - \"Límite de 74 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"80.000 € de gastos médicos\"",
+        "value": "            - \"80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida\""
+      },
+      {
+        "expected": "            - \"Certificado Schengen, válido en todos los Estados Schengen\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Certificado listado; confirma ámbito y validez con el consulado\"\n            - \"Reembolso por denegación sujeto a condiciones\"\n            - \"Límite de 75 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"Enfermedades previas indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones\""
+      },
+      {
+        "expected": "            - \"Viajeros hasta 69 años\"",
+        "value": "            - \"Límite de 69 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "      note: \"¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación.\"",
+        "value": "      note: \"La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-schengen-ciudadanos-estadounidenses",
+    "edits": [
+      {
+        "field": "description",
+        "expected": "Los ciudadanos estadounidenses no necesitan seguro para entrar en Schengen, pero es fundamental. Descubre cuándo es obligatorio y por qué tu seguro médico de EE. UU. no es suficiente.",
+        "value": "Consulta los requisitos de visado y ETIAS para viajeros estadounidenses, los límites del seguro médico fuera de EE. UU. y cuándo conviene una póliza de viaje."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "Cuando entre en vigor, los ciudadanos estadounidenses deberán tramitar una autorización ETIAS (con un coste de 20 € y una validez de tres años), pero este trámite no incluye la contratación de un seguro.",
+        "value": "Cuando entre en vigor, los viajeros estadounidenses sujetos a ETIAS deberán solicitarlo: tasa prevista de 20 €, con exenciones, y vigencia máxima de tres años o hasta el vencimiento del pasaporte. No exige seguro."
+      },
+      {
+        "expected": "donde el seguro es un requisito de entrada para todos los visitantes, independientemente de su nacionalidad.",
+        "value": "donde el seguro es un requisito de entrada para ciertas categorías de visitantes, con posibles exenciones."
+      },
+      {
+        "expected": "Tu seguro médico de EE. UU. o Medicare rara vez ofrecen cobertura fuera de las fronteras estadounidenses.",
+        "value": "Medicare normalmente no cubre asistencia fuera de EE. UU., con excepciones específicas según [Medicare](https://www.medicare.gov/coverage/travel-outside-the-u.s.); si tienes un seguro privado, revisa su ámbito internacional."
+      },
+      {
+        "expected": "un ingreso hospitalario puede alcanzar cifras de decenas de miles de euros.",
+        "value": "un ingreso hospitalario puede ser costoso según el país y el tratamiento."
+      },
+      {
+        "expected": "el precio de tu seguro dependerá de tu país de residencia y no de tu nacionalidad.",
+        "value": "el precio y la elegibilidad dependen de la residencia, edad, destino y demás criterios del producto, no solo del pasaporte."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No para entrar. Pueden estar hasta 90 días de cada 180 en Schengen sin visado y sin mostrar seguro en frontera. Es muy recomendable porque los seguros médicos estadounidenses y Medicare casi nunca cubren en Europa.",
+        "value": "    a: \"En visitas cortas con pasaporte estadounidense, hasta 90 días de cada 180 si cumples los requisitos, no se exige normalmente seguro en frontera. Medicare limita la cobertura fuera de EE. UU.; verifica tu contrato médico.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-chinos",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Los ciudadanos chinos que planean viajar al espacio Schengen deben cumplir con requisitos específicos de entrada, siendo el seguro médico de viaje una pieza fundamental para la aprobación del visado.",
+        "value": "Los titulares de pasaporte chino que deban solicitar un visado de corta estancia Schengen deben comprobar los requisitos documentales, entre ellos el seguro médico de viaje salvo exenciones aplicables."
+      },
+      {
+        "expected": "un límite superior a 30.000 € es siempre aceptado",
+        "value": "un límite superior a 30.000 € supera el mínimo, pero no garantiza aceptación si faltan otros requisitos"
+      },
+      {
+        "expected": "pueden optar a visados de mayor duración (uno, dos o cinco años).",
+        "value": "pueden cumplir el criterio de un visado de un año; los de dos y cinco años requieren el historial previsto en el artículo 24, sujeto a las condiciones de entrada, pasaporte y reglas locales."
+      },
+      {
+        "expected": "y los servicios de experiencias o tours se gestionan de forma independiente mediante proveedores como Viator.",
+        "value": "y las experiencias se reservan por separado mediante Viator. Voyelis puede recibir comisión por reservas o contrataciones mediante sus enlaces."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia.\"",
+        "value": "  intro: \"Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura.\""
+      },
+      {
+        "expected": "            - \"Repatriación a coste real y asistencia 24 h\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Repatriación y asistencia según condiciones\"\n            - \"Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €\"\n            - \"Límite de 74 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"80.000 € de gastos médicos\"",
+        "value": "            - \"80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida\""
+      },
+      {
+        "expected": "            - \"Certificado Schengen, válido en todos los Estados Schengen\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Certificado listado; confirma ámbito y validez con el consulado\"\n            - \"Reembolso por denegación sujeto a condiciones\"\n            - \"Límite de 75 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"Enfermedades previas indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones\""
+      },
+      {
+        "expected": "            - \"Viajeros hasta 69 años\"",
+        "value": "            - \"Límite de 69 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "      note: \"¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación.\"",
+        "value": "      note: \"La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-pakistanies",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Fechas exactas que coincidan con tu reserva de vuelo.",
+        "value": "Fechas que cubran toda la estancia prevista, no solo los vuelos."
+      },
+      {
+        "expected": "debes solicitar el visado en el consulado correspondiente a tu lugar de residencia",
+        "value": "por regla general debes solicitarlo al consulado competente por destino principal y lugar de residencia legal"
+      },
+      {
+        "expected": "Contrata tu seguro solo cuando tengas las fechas y reservas de vuelo definitivas.",
+        "value": "Confirma las fechas previstas y los requisitos de la solicitud antes de contratar; no es necesario asumir reservas no reembolsables para comparar."
+      },
+      {
+        "expected": "El mercado ofrece distintas alternativas. Por ejemplo, el plan \"Go Schengen\" de Mutuaide ofrece 30.000 € de gastos médicos para viajeros hasta 75 años. El \"Gold Plan\" de Vyv International Assistance eleva la cobertura a 80.000 €. Para quienes buscan cobertura de enfermedades previas, \"Schengen Start\" de AIG cubre hasta 69 años. Ten en cuenta que, actualmente, no se muestran opciones para mayores de 75 años y ninguna de estas pólizas incluye cancelación de viaje.",
+        "value": "Como referencia histórica de un residente en India de 40 años con destino Francia, Go Schengen indicaba 30.000 € y edad máxima 74 años; Gold Plan, hasta 80.000 € hospitalarios de urgencia con condiciones; Schengen Start, edad máxima 69 años y afecciones previas sujetas a exclusiones. La búsqueda no incluía cancelación y no confirma ofertas para residentes en Pakistán ni otros perfiles."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia.\"",
+        "value": "  intro: \"Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura.\""
+      },
+      {
+        "expected": "            - \"Repatriación a coste real y asistencia 24 h\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Repatriación y asistencia según condiciones\"\n            - \"Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €\"\n            - \"Límite de 74 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"80.000 € de gastos médicos\"",
+        "value": "            - \"80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida\""
+      },
+      {
+        "expected": "            - \"Certificado Schengen, válido en todos los Estados Schengen\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Certificado listado; confirma ámbito y validez con el consulado\"\n            - \"Reembolso por denegación sujeto a condiciones\"\n            - \"Límite de 75 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"Enfermedades previas indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones\""
+      },
+      {
+        "expected": "            - \"Viajeros hasta 69 años\"",
+        "value": "            - \"Límite de 69 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "      note: \"¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación.\"",
+        "value": "      note: \"La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-visado-schengen-ciudadanos-rusos",
+    "edits": [
+      {
+        "field": "title",
+        "expected": "Seguro de viaje para visado Schengen: requisitos para ciudadanos rusos tras los cambios de 2025",
+        "value": "Seguro de viaje para visado Schengen: requisitos para ciudadanos rusos"
+      },
+      {
+        "field": "seoTitle",
+        "expected": "Seguro Schengen para rusos: requisitos 2025",
+        "value": "Seguro Schengen para ciudadanos rusos: requisitos y guía"
+      },
+      {
+        "field": "description",
+        "expected": "Conoce los requisitos de seguro médico de 30.000 € para ciudadanos rusos. Tras las normas de 2025, cada visado de una entrada requiere un nuevo certificado de cobertura para todo el espacio Schengen.",
+        "value": "Consulta los requisitos del seguro médico para el visado Schengen, las normas de entrada para ciudadanos rusos y cómo verificar el certificado según tu residencia."
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "los ciudadanos rusos deben contratar una póliza con una cobertura mínima de 30.000 €",
+        "value": "los solicitantes rusos sujetos al requisito de seguro deben acreditar cobertura mínima de 30.000 €"
+      },
+      {
+        "expected": "desde noviembre de 2025, la Unión Europea emite mayoritariamente visados de una sola entrada. Esto implica que cada viaje requiere una nueva solicitud y, por tanto, la presentación de un nuevo certificado de seguro.",
+        "value": "la decisión de noviembre de 2025 limita con excepciones los visados de entradas múltiples para ciudadanos rusos residentes en Rusia que solicitan allí visados de corta estancia. La documentación requerida depende del tipo de visado y de la validez de la póliza."
+      },
+      {
+        "expected": "Desde noviembre de 2025, la Comisión Europea ha endurecido los criterios, limitando la concesión de visados a una sola entrada, salvo excepciones muy específicas, y reforzando los controles de seguridad.",
+        "value": "Desde noviembre de 2025, la decisión limita las entradas múltiples para las solicitudes de ciudadanos rusos residentes en Rusia presentadas allí, con excepciones. En diciembre de 2026 la Comisión publicó además [orientaciones actualizadas sobre controles y restricciones](https://home-affairs.ec.europa.eu/news/commission-adopted-guidelines-implementing-visa-ban-combatants-russias-war-aggression-against-2026-12-17_en). Consulta el consulado competente."
+      },
+      {
+        "expected": "El comparador de HelloSafe mostrará únicamente las opciones disponibles según tu perfil específico; si no se muestra ninguna oferta, significa que no hay productos contratables para esa combinación de nacionalidad y residencia.",
+        "value": "El comparador puede mostrar ofertas de HelloSafe que dependen del perfil. Que no aparezca una oferta no demuestra que no existan otros productos en el mercado; verifica elegibilidad con la aseguradora."
+      },
+      {
+        "expected": "Dado que el visado de una sola entrada es ahora la norma, debes planificar cada desplazamiento como un proceso independiente: una solicitud de visado y un certificado de seguro por cada viaje.",
+        "value": "Si debes solicitar un nuevo visado de una sola entrada, confirma que el certificado cubra toda la nueva estancia y que la póliza siga siendo válida; no implica automáticamente contratar otra póliza."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Sí, con normas más estrictas. Desde una decisión de la Comisión de noviembre de 2025, reciben por lo general visados de una sola entrada, con excepciones limitadas, y controles reforzados. Varios Estados miembros aplican además restricciones nacionales.",
+        "value": "    a: \"Puede ser posible. La decisión de noviembre de 2025 se aplica a ciudadanos rusos residentes en Rusia que solicitan allí visados de corta estancia; limita las entradas múltiples, con excepciones. Consulta las orientaciones posteriores y restricciones nacionales vigentes.\""
+      },
+      {
+        "expected": "    a: \"En la práctica sí: con visados de una entrada, cada solicitud requiere un certificado para esa estancia, de al menos 30.000 € válido en todos los Estados Schengen.\"",
+        "value": "    a: \"La solicitud debe acreditar cobertura para la estancia cuando sea exigible; una póliza vigente que cumpla todos los requisitos puede servir sin necesidad automática de contratar una nueva.\""
+      },
+      {
+        "expected": "    a: Depende de lo que acepten las aseguradoras de HelloSafe según el país de residencia. Si no hay oferta para tu caso, el comparador lo indica; no mostramos ofertas que no se puedan contratar.",
+        "value": "    a: \"Depende del catálogo, la residencia y las condiciones de aceptación. Si no aparecen ofertas, confirma opciones directamente con el intermediario o un asegurador; no equivale a una ausencia en todo el mercado.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia.\"",
+        "value": "  intro: \"Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura.\""
+      },
+      {
+        "expected": "            - \"Repatriación a coste real y asistencia 24 h\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Repatriación y asistencia según condiciones\"\n            - \"Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €\"\n            - \"Límite de 74 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"80.000 € de gastos médicos\"",
+        "value": "            - \"80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida\""
+      },
+      {
+        "expected": "            - \"Certificado Schengen, válido en todos los Estados Schengen\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Certificado listado; confirma ámbito y validez con el consulado\"\n            - \"Reembolso por denegación sujeto a condiciones\"\n            - \"Límite de 75 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"Enfermedades previas indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones\""
+      },
+      {
+        "expected": "            - \"Viajeros hasta 69 años\"",
+        "value": "            - \"Límite de 69 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "      note: \"¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación. Residentes en Rusia: para el visado Schengen, el comparador solo muestra actualmente los planes de Vyv International Assistance (Silver y Gold).\"",
+        "value": "      note: \"Ejemplo de un residente en India, no una confirmación para residentes en Rusia. Comprueba ofertas por residencia, edad y fechas; las devoluciones por denegación no equivalen a cobertura de cancelación.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/seguro-visado-schengen-familia",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "cada integrante, independientemente de su edad, debe contar con una cobertura médica válida.",
+        "value": "cada integrante sujeto al requisito de seguro, incluidos los menores, debe acreditar cobertura médica válida."
+      },
+      {
+        "expected": "es obligatorio para obtener el visado.",
+        "value": "es obligatorio en los casos en que se aplica, salvo exenciones."
+      },
+      {
+        "expected": "muchos expertos recomiendan optar por coberturas superiores a los 30.000 €, considerando límites de 50.000 €",
+        "value": "puede interesar comparar límites superiores a 30.000 €, como 50.000 €, si las demás garantías y condiciones son adecuadas"
+      },
+      {
+        "expected": "Es posible que el anfitrión residente en España actúe como tomador del seguro, mientras que los familiares visitantes figuran como asegurados.",
+        "value": "Según el artículo 15, puede contratarse el seguro en nombre del solicitante; confirma si el producto admite que el anfitrión residente en España sea tomador y los visitantes asegurados."
+      },
+      {
+        "expected": "Los familiares de ciudadanos de la Unión Europea que se acojan a las normas de libre circulación suelen estar exentos de la obligación de presentar un seguro médico de viaje para la obtención del visado.",
+        "value": "Los familiares que acrediten que acompañan o se reúnen con un ciudadano de la UE en un Estado miembro de acogida y estén protegidos por las normas de libre circulación no pueden ser obligados a aportar este seguro para el visado. Consulta la [orientación de la Comisión sobre la Directiva 2004/38/CE](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52023XC01392)."
+      },
+      {
+        "expected": "las fechas coincidan con el itinerario de vuelo.",
+        "value": "las fechas incluyan toda la estancia prevista."
+      },
+      {
+        "expected": "donde encontrarás pólizas que cumplen con los estándares exigidos por las autoridades consulares.",
+        "value": "donde puedes comprobar si aparecen ofertas y solicitar confirmación de los requisitos consulares antes de contratar."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Sí, el tomador puede ser el anfitrión y los asegurados los visitantes, siempre que la póliza cumpla los criterios del visado. El precio y la disponibilidad dependen del país de residencia de los visitantes.",
+        "value": "    a: \"Puede ser posible si el contrato permite un tomador distinto de los viajeros y cumplen las condiciones del visado. Declara la residencia real de los asegurados.\""
+      }
+    ],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia.\"",
+        "value": "  intro: \"Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura.\""
+      },
+      {
+        "expected": "            - \"Repatriación a coste real y asistencia 24 h\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Repatriación y asistencia según condiciones\"\n            - \"Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €\"\n            - \"Límite de 74 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"80.000 € de gastos médicos\"",
+        "value": "            - \"80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida\""
+      },
+      {
+        "expected": "            - \"Certificado Schengen, válido en todos los Estados Schengen\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Certificado listado; confirma ámbito y validez con el consulado\"\n            - \"Reembolso por denegación sujeto a condiciones\"\n            - \"Límite de 75 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"Enfermedades previas indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones\""
+      },
+      {
+        "expected": "            - \"Viajeros hasta 69 años\"",
+        "value": "            - \"Límite de 69 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "      note: \"¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación.\"",
+        "value": "      note: \"La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación.\""
+      }
+    ]
+  },
+  {
+    "from": "/es/guias/visado-schengen-denegado-seguro-de-viaje",
+    "edits": [
+      {
+        "field": "seoTitle",
+        "expected": "Denegación de visado Schengen: cómo recuperar tu seguro",
+        "value": "Visado Schengen denegado: devolución de prima y recurso"
+      }
+    ],
+    "replacements": [
+      {
+        "expected": "La prima suele devolverse al presentar la carta, a veces restando gastos de gestión",
+        "value": "Puede devolverse si la póliza prevé esa cláusula y se cumplen sus requisitos, con posibles gastos de gestión"
+      },
+      {
+        "expected": "Las pérdidas económicas derivadas de reservas de transporte o alojamiento no reembolsables solo estarán cubiertas si tu seguro incluye explícitamente la «denegación de visado» como causa de cancelación.",
+        "value": "Las pérdidas por reservas no recuperables derivadas de una denegación pueden estar cubiertas si el motivo encaja en las garantías de cancelación contratadas y cumple sus requisitos."
+      },
+      {
+        "expected": "la tasa de visado no es reembolsable bajo ninguna circunstancia, ya que corresponde a los costes administrativos de tramitación.",
+        "value": "la tasa de tramitación no se reembolsa por la mera denegación; otras circunstancias administrativas tienen sus propias reglas."
+      },
+      {
+        "expected": "las fechas del nuevo certificado de seguro coincidan exactamente con las nuevas fechas de viaje propuestas.",
+        "value": "el certificado cubra toda la nueva estancia prevista y siga siendo válido para la solicitud."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "  intro: \"Estas pólizas emiten un certificado Schengen y son las que el comparador muestra actualmente a quienes solicitan el visado. El precio depende de tu residencia, tu edad y la duración de la estancia.\"",
+        "value": "  intro: \"Ejemplos de cotización del 19 de diciembre de 2026: residente en India de 40 años con destino Francia. Confirma la disponibilidad y los requisitos de tu consulado.\""
+      },
+      {
+        "expected": "  disclaimer: \"Resumen basado en los datos del comparador en diciembre de 2026. Los límites de edad y las coberturas pueden cambiar: prevalecen las ofertas del comparador y el IPID de cada póliza. Voyelis no vende seguros; las pólizas las vende HelloSafe.\"",
+        "value": "  disclaimer: \"Datos ilustrativos, sujetos a elegibilidad y condiciones. Revisa certificado, IPID, franquicias y póliza; la aceptación depende del consulado. Voyelis facilita la comparación, HelloSafe intermedia y las aseguradoras proporcionan la cobertura.\""
+      },
+      {
+        "expected": "            - \"Repatriación a coste real y asistencia 24 h\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Repatriación y asistencia según condiciones\"\n            - \"Reembolso por denegación sujeto a condiciones: antes del inicio, al menos 30 días de cobertura y cargo de 20 €\"\n            - \"Límite de 74 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"80.000 € de gastos médicos\"",
+        "value": "            - \"80.000 € de gastos hospitalarios de urgencia; franquicia 80 € por acto, asistencia extrahospitalaria restringida\""
+      },
+      {
+        "expected": "            - \"Certificado Schengen, válido en todos los Estados Schengen\"\n            - \"Prima reembolsada si deniegan el visado (ver IPID)\"\n            - \"Viajeros hasta 75 años\"",
+        "value": "            - \"Certificado listado; confirma ámbito y validez con el consulado\"\n            - \"Reembolso por denegación sujeto a condiciones\"\n            - \"Límite de 75 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "            - \"Enfermedades previas indicadas como cubiertas (con condiciones)\"",
+        "value": "            - \"Las enfermedades previas figuran con cobertura condicionada; revisa exclusiones\""
+      },
+      {
+        "expected": "            - \"Viajeros hasta 69 años\"",
+        "value": "            - \"Límite de 69 años en oferta consultada; confirma elegibilidad\""
+      },
+      {
+        "expected": "      note: \"¿Más de 75 años? El comparador no muestra actualmente ningún seguro para el visado Schengen por encima de esa edad. Ninguna de estas pólizas incluye cancelación.\"",
+        "value": "      note: \"La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación.\""
+      }
+    ]
   }
 ]
