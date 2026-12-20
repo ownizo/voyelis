@@ -2465,5 +2465,301 @@
       "expected": "Para un viajero de 35 años residente en España, un seguro de viaje de dos semanas con al menos 300.000 € de gastos médicos costaba **desde 33,34 € (Italia, Tailandia)** y **desde 44,30 € (Estados Unidos)** en nuestro comparador el 10 de diciembre de 2026; la oferta mediana estaba entre 55 y 95 €. El precio depende sobre todo del destino, la edad, la duración del viaje y la cobertura de cancelación.",
       "value": "En una consulta histórica del 10 de diciembre de 2026 para una persona de 35 años residente en España, del 1 al 14 de marzo de 2027 y sin cancelación, las ofertas con al menos 300.000 € de gastos médicos partían de **33,34 € (Italia y Tailandia)** y **44,30 € (Estados Unidos)**. Consulta las condiciones y precios actuales para tu perfil."
     }
+  },
+  {
+    "from": "/es/guias/esta-seguro-de-viaje-estados-unidos",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "| Validez | Dos años desde la aprobación, o hasta que caduque el pasaporte si es antes |",
+        "value": "| Validez | Generalmente dos años o hasta que caduque el pasaporte, con excepciones por nacionalidad |"
+      },
+      {
+        "expected": "Repatriación: Debe incluir el traslado sanitario sin límites de coste.",
+        "value": "Repatriación: Compara el límite y quién autoriza u organiza el traslado sanitario."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No. La solicitud del ESTA no pide ninguna prueba de seguro. El seguro te protege de las facturas médicas de EE. UU., que se cobran íntegras a los visitantes.",
+        "value": "    a: \"No. La solicitud del ESTA no exige prueba de seguro. Una póliza puede cubrir gastos médicos elegibles; la atención urgente no implica gratuidad.\""
+      },
+      {
+        "expected": "    a: Dos años desde la aprobación, o hasta que caduque el pasaporte si es antes, para varios viajes. Cada estancia con el Visa Waiver Program está limitada a 90 días.",
+        "value": "    a: \"Generalmente dos años o hasta el vencimiento del pasaporte, con excepciones por nacionalidad. Cada estancia admitida con el Visa Waiver Program se limita a 90 días.\""
+      }
+    ],
+    "pickReplacements": [],
+    "answerReplacement": {
+      "expected": "No, el ESTA no exige seguro de viaje: cuesta **40,62 USD**, es válido **dos años** (o hasta que caduque el pasaporte) y permite estancias de hasta 90 días (CBP, 1 de diciembre de 2026). Pero los hospitales de EE. UU. cobran todo a los visitantes, así que elige una cobertura médica alta. En nuestra comparativa del 10 de diciembre de 2026, dos semanas en EE. UU. para una persona de 35 años residente en España, con al menos 300.000 € de gastos médicos, costaban desde **44,30 €**.",
+      "value": "El ESTA no exige seguro de viaje. La CBP indica una tasa de **40,62 USD**, validez generalmente de dos años o hasta el vencimiento del pasaporte y estancias de hasta 90 días, con excepciones y sin garantía de admisión. La atención médica en EE. UU. puede generar facturas elevadas. El 10 de diciembre de 2026 una consulta para una persona de 35 años residente en España, del 1 al 14 de marzo de 2027, sin cancelación y con al menos 300.000 € para gastos médicos, partía de **44,30 €**."
+    }
+  },
+  {
+    "from": "/es/guias/merece-la-pena-seguro-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "La Seguridad Social no ofrece cobertura fuera de nuestras fronteras, salvo en países con convenios específicos. En Europa, la Tarjeta Sanitaria Europea (TSE) permite el acceso a la sanidad pública en igualdad de condiciones que los residentes, pero no cubre la sanidad privada, la repatriación ni el transporte sanitario urgente.",
+        "value": "Si tienes derecho a la TSE, puedes recibir atención médicamente necesaria del sistema público durante estancias temporales en los países participantes, con las reglas y copagos locales. No cubre asistencia privada ni repatriación; comprueba el transporte sanitario según el sistema local."
+      },
+      {
+        "expected": "Vas a realizar actividades como esquiar, conducir o alquilar material",
+        "value": "Vas a realizar actividades como esquiar o alquilar material (la responsabilidad civil del automóvil requiere cobertura independiente)"
+      },
+      {
+        "expected": "Ciertos visados, programas de entrada y el propio espacio Schengen pueden exigir una póliza con coberturas mínimas.",
+        "value": "Ciertos visados y requisitos de entrada pueden exigir una póliza con coberturas mínimas, como determinadas solicitudes de visado Schengen."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/que-cubre-un-seguro-de-viaje",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Cubre la atención necesaria por enfermedad o accidente: consultas, hospitalización, cirugía y medicamentos.",
+        "value": "Puede cubrir la atención necesaria por enfermedad o accidente, incluidas consultas, hospitalización, cirugía y medicamentos, según el contrato."
+      },
+      {
+        "expected": "Si sufres una lesión grave, la aseguradora organiza tu traslado al hospital más adecuado o tu regreso a casa, incluso mediante avión medicalizado. Este suele ser el gasto más elevado, por lo que se recomienda contratar coberturas a coste real. La mayoría incluye el retorno de un acompañante y, en casos extremos, la repatriación de restos mortales.",
+        "value": "Si sufres una lesión grave, la asistencia puede organizar un traslado o repatriación cuando proceda médicamente y conforme al contrato. Revisa límites y autorización, así como las posibles prestaciones de acompañante y repatriación de restos mortales."
+      },
+      {
+        "expected": "esta cobertura costea el billete de vuelta y, en ocasiones, la parte del viaje no disfrutada.",
+        "value": "si se ha contratado y el motivo está cubierto, esta garantía puede sufragar el regreso y, cuando se prevea, la parte no disfrutada."
+      },
+      {
+        "expected": "la contratación debe realizarse preferiblemente al reservar el viaje para protegerte desde el primer día",
+        "value": "conviene revisar al reservar los plazos, fechas de efecto, riesgos cubiertos y exclusiones de cada garantía"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: \"Lo ideal es en cuanto reserves. La cobertura médica empieza con el viaje, pero la de cancelación te protege desde el día de la contratación; un seguro contratado tarde deja sin protección las semanas previas.\"",
+        "value": "    a: \"Comprueba las fechas de efecto y el plazo para contratar cancelación a partir de la reserva. La cancelación solo cubre los sucesos previstos ocurridos durante su vigencia.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-esqui-deportes-de-invierno",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "La realidad de los deportes de invierno es que el riesgo de sufrir un accidente es significativamente mayor que en otros entornos vacacionales, y los costes asociados, especialmente el rescate y la repatriación, pueden ser muy elevados.",
+        "value": "En deportes de invierno, el rescate y la repatriación tras un accidente pueden generar gastos importantes."
+      },
+      {
+        "expected": "las pólizas son vendidas y gestionadas por HelloSafe.",
+        "value": "HelloSafe actúa como intermediario y la aseguradora proporciona las garantías conforme al contrato."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": [
+      {
+        "expected": "          badge: \"Esquí incluido\"",
+        "value": "          badge: \"Actividad por confirmar\""
+      },
+      {
+        "expected": "          badge: \"Límite médico más alto\"",
+        "value": "          badge: \"Límite médico del catálogo\""
+      },
+      {
+        "expected": "          badge: \"Cobertura amplia\"",
+        "value": "          badge: \"Consultar actividades\""
+      },
+      {
+        "expected": "            - \"Para viajeros de hasta 99 años\"",
+        "value": "            - \"Edad máxima del catálogo: 99 años; sujeta a elegibilidad\""
+      },
+      {
+        "expected": "            - \"Acepta viajeros de hasta 98 años\"",
+        "value": "            - \"Edad máxima del catálogo: 98 años; sujeta a elegibilidad\""
+      },
+      {
+        "expected": "            - \"Para viajeros de hasta 65 años\"",
+        "value": "            - \"Edad máxima del catálogo: 65 años; sujeta a elegibilidad\""
+      }
+    ],
+    "answerReplacement": {
+      "expected": "en la nieve el riesgo de accidente es mayor que en la playa, y lo caro suele ser el rescate, no el tratamiento. Elige una póliza que cite el esquí como cubierto, con gastos médicos altos, un límite propio de **búsqueda y rescate**, repatriación y responsabilidad civil. Revisa las reglas del fuera de pista y la **franquicia** de cada garantía.",
+      "value": "El rescate y la repatriación tras un accidente de esquí pueden ser costosos. Verifica que la actividad concreta esté incluida, con límites propios de **búsqueda y rescate**, gastos médicos, repatriación y responsabilidad civil. Revisa las condiciones del fuera de pista y la franquicia."
+    }
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-alcohol",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "la aseguradora tiene bases legales para denegar la cobertura de los gastos médicos o de asistencia.",
+        "value": "la aseguradora puede aplicar las exclusiones válidas del contrato, según las circunstancias y la normativa."
+      },
+      {
+        "expected": "cualquier accidente ocurrido bajo los efectos del alcohol invalidará la cobertura",
+        "value": "un accidente relacionado con el alcohol puede quedar excluido"
+      },
+      {
+        "expected": "Intentar ocultar información o realizar una declaración falsa es una causa mucho más frecuente de rechazo de reclamaciones que el propio consumo de alcohol.",
+        "value": "Facilita información veraz y conserva los documentos médicos; las consecuencias de declaraciones incorrectas dependen de la normativa y el contrato."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: No necesariamente. La exclusión suele aplicarse cuando el alcohol causó el accidente o superabas un límite legal o estabas ebrio. Una copa en la cena no anula la cobertura, pero la aseguradora puede investigar.",
+        "value": "    a: \"No necesariamente. Depende de la cláusula aplicable, los hechos y la legislación. No presupongas que una cantidad concreta de alcohol queda permitida por el seguro.\""
+      },
+      {
+        "expected": "    a: Las consecuencias del abuso de alcohol suelen excluirse. Una intoxicación alimentaria o un accidente sin relación con el alcohol se cubren con normalidad.",
+        "value": "    a: \"El abuso de alcohol puede estar excluido. Para otros sucesos, comprueba los riesgos cubiertos y las demás exclusiones aplicables.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-andorra",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "No asumas que la Tarjeta Sanitaria Europea (TSE) es suficiente. Consulta siempre con la Seguridad Social española sobre el convenio aplicable y el formulario necesario antes de iniciar tu viaje.",
+        "value": "La TSE no se aplica en Andorra. Existe un convenio bilateral de Seguridad Social con España para determinados supuestos; si eres beneficiario, confirma el certificado requerido, centros concertados y copagos antes del viaje."
+      },
+      {
+        "expected": "a través de Viator, quienes gestionan las reservas y pagos directamente.",
+        "value": "a través de Viator, que gestiona las reservas y los pagos. Voyelis puede recibir una comisión."
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-argentina",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "En Argentina, la calidad de la atención médica privada es buena, pero los costes pueden ser elevados. Al comparar seguros, prioriza aquellos que ofrezcan garantía de pago directo a hospitales, evitando así tener que adelantar grandes sumas de dinero.",
+        "value": "La normativa migratoria argentina modificada por el [Decreto 366/2025](https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto) prevé una declaración sobre seguro de salud al solicitar admisión; verifica su aplicación y los documentos exigidos con Migraciones y el consulado. La atención privada puede generar gastos importantes; consulta si es posible una garantía de pago en el centro elegido."
+      },
+      {
+        "expected": "y solo se cubre la urgencia médica inesperada.",
+        "value": "y una urgencia inesperada solo estará cubierta si cumple las condiciones."
+      },
+      {
+        "expected": "a través de Viator. Asimismo,",
+        "value": "a través de Viator, que gestiona las reservas y el pago; Voyelis puede recibir una comisión. Asimismo,"
+      }
+    ],
+    "faqReplacements": [],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-australia",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "Todos los servicios, desde una consulta médica básica hasta una hospitalización o el uso de una ambulancia, deben ser abonados íntegramente por el paciente.",
+        "value": "Los visitantes sin derecho a Medicare u otra cobertura pueden recibir facturas por consultas, hospitalización y ambulancia."
+      },
+      {
+        "expected": "Los traslados aéreos, gestionados frecuentemente por el Royal Flying Doctor Service, se facturan a los no residentes.",
+        "value": "Confirma las condiciones y el coste de los servicios de traslado, que dependen del proveedor y del derecho a cobertura."
+      },
+      {
+        "expected": "| Gastos médicos | Todo se factura a precio privado, sin subsidios públicos |",
+        "value": "| Gastos médicos | Comprueba tu derecho a Medicare y las tarifas de los centros |"
+      },
+      {
+        "expected": "| Duración | Los viajes largos o el visado Working Holiday requieren una póliza específica de [seguro de larga estancia](product:long-stay) |",
+        "value": "| Duración | Comprueba si la póliza admite toda la estancia y la actividad laboral; consulta [seguro de larga estancia](product:long-stay) |"
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Casi nunca. Los seguros de vacaciones limitan la duración a pocas semanas y excluyen el trabajo. Elige una póliza para Working Holiday o larga estancia.",
+        "value": "    a: \"Depende del contrato: revisa la duración, actividad laboral, exclusiones y condiciones de entrada de tu visado Working Holiday.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-bali",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "el traslado en avión medicalizado a Yakarta, Singapur o Australia es una necesidad frecuente",
+        "value": "puede ser necesario un traslado médico a otro centro, incluso fuera de la isla"
+      },
+      {
+        "expected": "pero exigen el pago por adelantado o una garantía directa de la aseguradora antes de iniciar cualquier tratamiento.",
+        "value": "y pueden solicitar un anticipo o garantía de pago según el centro y la situación clínica."
+      },
+      {
+        "expected": "garantice el pago directo de los gastos médicos",
+        "value": "prevea la coordinación de un posible pago directo"
+      },
+      {
+        "expected": "Los accidentes en moto son la principal causa de lesiones entre los turistas en Bali.",
+        "value": "Conducir una moto en Bali implica riesgos que conviene evaluar antes de alquilar."
+      },
+      {
+        "expected": "la aseguradora rechazará cualquier reclamación.",
+        "value": "la aseguradora puede aplicar las exclusiones correspondientes."
+      },
+      {
+        "expected": "el seguro de viaje cubre tus lesiones, pero no los daños al vehículo",
+        "value": "el seguro de viaje puede cubrir lesiones elegibles, pero normalmente no los daños al vehículo"
+      },
+      {
+        "expected": "mordeduras de animales (monos o perros, que requieren vacunación antirrábica) son frecuentes.",
+        "value": "mordeduras de animales; ante una mordedura, busca evaluación médica urgente sobre la profilaxis antirrábica."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Solo si tienes un permiso válido para motos en Indonesia (normalmente el permiso internacional con la categoría de moto), llevas casco y no has bebido. Si falta algo, la mayoría de pólizas lo rechaza.",
+        "value": "    a: \"Comprueba si la moto está incluida, la categoría de permiso válida, casco y exclusiones de alcohol, cilindrada o actividad. Cumplir las normas locales no garantiza cobertura.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-barato-o-mejor",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "En Voyelis, presentamos las ofertas priorizando la cobertura médica para que puedas identificar rápidamente el equilibrio entre coste y protección.",
+        "value": "En Voyelis puedes comparar las ofertas facilitadas a través de HelloSafe según los límites, franquicias, exclusiones y precio."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Por diferencias en límites médicos, franquicias, cancelación, límites de edad, deportes y calidad de la asistencia. La diferencia de precio casi siempre refleja una diferencia de coberturas.",
+        "value": "    a: \"Pueden influir los límites médicos, franquicias, cancelación, edad, actividades y criterios tarifarios. El precio no garantiza una cobertura mejor.\""
+      }
+    ],
+    "pickReplacements": []
+  },
+  {
+    "from": "/es/guias/seguro-de-viaje-brasil",
+    "edits": [],
+    "replacements": [
+      {
+        "expected": "lo que hace que la mayoría de los turistas opten por la sanidad privada, la cual es de alta calidad pero requiere un pago íntegro por adelantado o una garantía de pago de tu aseguradora.",
+        "value": "por lo que conviene comprobar las opciones de atención. Los centros privados pueden solicitar pago o garantía de pago."
+      },
+      {
+        "expected": "Estos centros exigen el pago de los servicios médicos de forma inmediata. Contar con un seguro de viaje permite que la aseguradora gestione la garantía de pago directamente con el hospital, evitando que debas desembolsar grandes sumas de dinero durante tu estancia.",
+        "value": "Estos centros pueden solicitar un pago anticipado. La asistencia puede intentar coordinar una garantía de pago si el contrato y el centro lo permiten; consulta también el procedimiento de reembolso."
+      }
+    ],
+    "faqReplacements": [
+      {
+        "expected": "    a: Sí, el SUS atiende urgencias gratis a cualquier persona, también extranjeros. Pero las esperas y los medios varían mucho, por eso la mayoría de viajeros asegurados va a la privada, que cobra íntegro.",
+        "value": "    a: \"El SUS presta atención pública de salud, incluida urgencia, a extranjeros. La disponibilidad varía según el centro; la atención privada puede generar facturas.\""
+      }
+    ],
+    "pickReplacements": []
   }
 ]
