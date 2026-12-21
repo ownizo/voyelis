@@ -2,9 +2,9 @@
 lang: es
 translationKey: senior
 label: Mayores
-title: "Seguro de viaje para mayores de 65 y 70 años: guía de contratación"
-seoTitle: "Seguro de viaje para mayores de 65 y 70: comparar coberturas"
-description: "Compara seguros de viaje para mayores de 65, 70 y 80 años. Revisa edad máxima, antelación, exclusiones médicas, cancelación y repatriación."
+title: "Seguro de viaje para mayores de 65 y 70 años: precios y coberturas"
+seoTitle: "Seguro de viaje para mayores de 65 y 70: precios por edad"
+description: "De los 65 a los 79 años: precios reales, edad máxima de cada póliza, gastos médicos, enfermedades previas, cancelación y repatriación."
 pubDate: 2026-11-29
 updatedDate: 2026-12-21
 order: 2
@@ -67,8 +67,6 @@ faqs:
     a: "No necesariamente. Muchas pólizas estándar te siguen aceptando, pero el precio sube con la edad y algunas limitan la duración o hacen más preguntas médicas. Tratamos 65 y 70 años en una sola página porque las comprobaciones son las mismas."
   - q: ¿Tengo que declarar mis enfermedades?
     a: "Responde completa y verazmente al cuestionario de la aseguradora. Los efectos de una declaración inexacta dependen del contrato y de la legislación aplicable. Comprueba exclusiones y conserva una copia."
-  - q: "¿Puedo contratar un seguro de viaje con más de 80 años?"
-    a: "Puede haber menos opciones. El catálogo de diciembre de 2026 indicaba límites de hasta 99 años para Go Protect y 98 para SafeTrip Tourism; no garantizan la elegibilidad ni las coberturas de cada viajero. Indica edad, residencia y fechas."
 ---
 
 A partir de los 65 años, y especialmente al superar los 70, la planificación de un viaje requiere una atención especial a la protección sanitaria. La disponibilidad depende de residencia, fechas, edad exacta y producto. Los límites de edad, preguntas de salud y primas varían. La clave para viajar con tranquilidad es priorizar límites de gastos médicos elevados, una repatriación a coste real y una declaración de salud precisa.
@@ -86,17 +84,18 @@ Al comparar opciones, es fundamental revisar los siguientes puntos, independient
 | Repatriación | Cobertura a coste real, incluyendo acompañamiento médico si fuera necesario |
 | Cancelación | Verificación de que la enfermedad de familiares cercanos (cónyuge, hijos, nietos) sea causa justificada |
 
-## Precios reales a los 65, 70 y 80 años
+## Precios reales a los 65 y 70 años
 
 Para una persona residente en España, de vacaciones en Italia del 1 al 14 de marzo de 2027, sin opción de cancelación, estas fueron las primas más bajas obtenidas el 12 de diciembre de 2026:
 
-| Edad | Precio más bajo | Contrato a los 65 y 80 años |
-| --- | ---: | --- |
-| 65 años | 21,47 € | Vyv International Assistance Silver Plan |
-| 70 años | 21,47 € | — |
-| 80 años | 48,93 € | Mutuaide Go Protect |
+| Edad | Precio más bajo |
+| --- | ---: |
+| 65 años (Vyv International Assistance Silver Plan) | 21,47 € |
+| 70 años | 21,47 € |
 
 Los ejemplos son históricos y corresponden a las ofertas más baratas, sin filtrar por límite médico. No garantizan el precio actual, la elegibilidad ni la cobertura. Compara los límites, las franquicias, la repatriación y las exclusiones antes de contratar. [Registro de cotizaciones para mayores en Europa](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-2026-12-12.json) · [Nuestra metodología](page:methodology#quote-research).
+
+Para Estados Unidos cambian mucho los precios y los límites: mira [las cotizaciones de 65 a 85 años](key:usa-over-65).
 
 ## Disponibilidad de pólizas según edad y residencia
 
@@ -106,12 +105,12 @@ El límite de edad es el primer filtro del comparador. A título orientativo, la
 | --- | --- | --- |
 | 70–74 | Entre los ejemplos del catálogo figura IMA Secure Gold (hasta 74) | World Travel, Go Explore, Go Explore + |
 | 75–79 | Go Protect, AIG SafeTrip Tourism, World Travel, Go Explore + | World Travel, Go Explore + (hasta 79); anual Safe World para el Reino Unido (hasta 79) |
-| 80–84 | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (hasta 84) |
-| 85 o más | Go Protect (hasta 99), AIG SafeTrip Tourism (hasta 98), sujeto a perfil | Confirmar opciones disponibles para tu residencia |
+
+A partir de los 80 hay menos opciones y cambian las comprobaciones. Precios y límites están en la guía del [seguro de viaje para mayores de 80](key:over-80).
 
 ## Gestión de enfermedades preexistentes
 
-Las enfermedades preexistentes pueden estar sujetas a exclusiones, condiciones de estabilidad o límites específicos. Es vital consultar nuestra guía sobre [enfermedades preexistentes](key:pre-existing) para entender conceptos como «declarada», «estable» y «excluida». Si tomas medicación, llévala siempre en su envase original junto con un informe médico, especialmente si se trata de sustancias controladas o inyectables. Contesta con precisión a las preguntas del asegurador y conserva su respuesta.
+Las enfermedades preexistentes pueden estar sujetas a exclusiones, condiciones de estabilidad o límites específicos. Es vital consultar nuestra guía sobre [enfermedades preexistentes](key:pre-existing) para entender conceptos como «declarada», «estable» y «excluida». Para el corazón o la tensión, lee [hipertensión y cardiopatías](key:heart-conditions). Si tomas medicación, llévala siempre en su envase original junto con un informe médico, especialmente si se trata de sustancias controladas o inyectables. Contesta con precisión a las preguntas del asegurador y conserva su respuesta.
 
 ## Asistencia médica y repatriación
 
@@ -119,10 +118,10 @@ Un problema cardíaco o una fractura en el extranjero puede requerir asistencia 
 
 ## Viajes específicos: cruceros y frecuencia anual
 
-Si planeas un crucero, ten en cuenta que la atención médica a bordo se factura como privada y las evacuaciones marítimas son extremadamente costosas; revisa el [seguro para cruceros](key:cruise). Para quienes viajan con frecuencia, es esencial verificar el límite de edad en las [pólizas anuales](key:annual). Si buscas información específica para edades avanzadas, consulta nuestra guía de [seguro de viaje para mayores de 80](key:over-80) o el [seguro de viaje anual para mayores de 65](key:annual-over-65).
+Si planeas un crucero, ten en cuenta que la atención médica a bordo se factura como privada y las evacuaciones marítimas son extremadamente costosas; compara [precios de cruceros a partir de los 65](key:cruise-over-65). Para quienes viajan con frecuencia, es esencial verificar el límite de edad en las [pólizas anuales](key:annual). Los detalles están en el [seguro de viaje anual para mayores de 65](key:annual-over-65). Para un invierno al sol, compara [30 y 90 días en Portugal](key:long-stay-over-65).
 
 ## Cómo realizar la comparación
 
-Introduce la edad exacta de cada viajero en nuestro formulario para visualizar las ofertas vigentes. Lee siempre el IPID y las condiciones particulares de cada producto. Recuerda que Voyelis es una plataforma de comparación; HelloSafe intermedia y las aseguradoras ofrecen las garantías contractuales. Voyelis puede recibir comisión por la contratación.
+¿Organizas el viaje de otra persona? Lee antes [cómo asegurar a tus padres](key:parents). Introduce la edad exacta de cada viajero en nuestro formulario para visualizar las ofertas vigentes. Lee siempre el IPID y las condiciones particulares de cada producto. Recuerda que Voyelis es una plataforma de comparación; HelloSafe intermedia y las aseguradoras ofrecen las garantías contractuales. Voyelis puede recibir comisión por la contratación.
 
 Para más información, explora nuestras secciones sobre [buscar ofertas según tu edad](/es/herramientas-viaje/seguro-de-viaje-por-edad), [cruceros](key:cruise), [enfermedades previas](key:pre-existing) y [viajar después de los 80](key:over-80). Para consejos adicionales, puedes consultar la [OCU — Seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).

@@ -92,7 +92,7 @@ Antes de formalizar la contratación, verifica los siguientes puntos clave:
 1. Duración máxima por viaje: Asegúrate de que los 90 días (o el límite estipulado) sean suficientes para tus planes. Si planeas estancias más largas, consulta nuestra guía de [seguro de larga estancia](product:long-stay).
 2. Cobertura médica y repatriación: Los límites deben ser comparables a una póliza de alta calidad para un solo viaje.
 3. Cancelación: Revisa si la cobertura de cancelación es por viaje o anual, y si el límite por siniestro es suficiente para tus reservas más caras.
-4. Límites de edad: Las pólizas anuales suelen ser más restrictivas que las individuales. Verifica si tu edad está dentro del rango permitido (algunas pólizas cubren hasta 79 años, otras hasta 74).
+4. Límites de edad: Las pólizas anuales suelen ser más restrictivas que las individuales. Si tienes 65 años o más, consulta los precios y límites en el [seguro de viaje anual para mayores de 65](key:annual-over-65).
 
 ## El viaje que anula el ahorro: ejemplo con cifras
 

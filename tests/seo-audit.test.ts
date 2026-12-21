@@ -37,12 +37,13 @@ test('published quote evidence and human editorial roles are linked from commerc
     for (const file of ['en/senior-travel-insurance-guide.md', 'fr/assurance-voyage-senior-conseils.md', 'es/seguro-viaje-mayores-guia-coberturas.md']) {
         const content = read('src/content/products/' + file);
         assert.ok(content.includes(QUOTE_RECORDS.seniorEurope), file);
-        assert.match(content, /48[.,]93/);
+        assert.match(content, file.startsWith('es') ? /21,47/ : /33[.,]45/);
+        assert.doesNotMatch(content, /^\| 8[05]/m, 'prices and limits from 80 belong to the over-80 guide');
         assert.match(content, /page:methodology#quote-research/);
     }
     assert.match(read('src/views/Product.astro'), /editor: personLd\(authorPath, e.author.role\)/);
     assert.match(read('src/views/Product.astro'), /href=\{authorPath\} rel="author"/);
     assert.match(read('src/views/Methodology.astro'), /id="quote-research"/);
     assert.match(read('src/views/About.astro'), /#quote-research/);
-    assert.match(read('src/views/Home.astro'), /£39\.22.*£52\.94/);
+    assert.doesNotMatch(read('src/views/Home.astro') + read('src/i18n/ui.ts'), /£39\.22|£52\.94/, 'prices by age live on the senior page only');
 });

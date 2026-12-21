@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 2
 featured: false
 order: 6
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer les assurances frais médicaux à l’étranger"
 related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
@@ -42,6 +42,8 @@ Il est crucial de comprendre les limites de cette carte pour éviter des frais i
 - Les services de sauvetage, dont les secours en montagne, ne sont pas couverts par la carte.
 - Les garanties annexes : L’annulation de voyage, le retour anticipé, les bagages et la responsabilité civile sont exclus.
 - La couverture hors dispositif : la CEAM ne s’applique pas dans les autres pays. Des conventions bilatérales ou d’autres droits peuvent exister ; vérifiez-les avec votre caisse et prévoyez une assurance adaptée.
+
+Ces limites pèsent davantage pour [un hiver de deux ou trois mois au soleil](key:long-stay-over-65) et [en croisière](key:cruise-over-65), où le médecin de bord est privé.
 
 ## Pourquoi combiner CEAM et assurance voyage
 

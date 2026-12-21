@@ -48,6 +48,8 @@ picks:
       note: "Si aucun résultat ne s’affiche pour votre résidence et votre âge, cherchez une solution spécialisée ; ce n’est pas une preuve d’absence d’assurance sur le marché."
 related: [pre-existing, medical-cover, evacuation-repatriation, annual]
 sources:
+  - title: "Voyelis — relevé de devis de 65 à 85 ans, 21 décembre 2026"
+    url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
@@ -57,7 +59,7 @@ faqs:
     a: "Le prix et le nombre d’offres peuvent évoluer avec l’âge, mais pas systématiquement à chaque anniversaire. Comparez le profil exact de chaque voyageur."
   - q: "Faut-il un examen médical ?"
     a: "Les formalités varient. Répondez sincèrement aux questions éventuelles et vérifiez les exclusions même sans examen ni questionnaire."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 Partir en voyage après 80 ans reste tout à fait réalisable, bien que la sélection d'une protection adaptée demande une attention accrue. Si le marché se restreint avec l'avancée en âge, des solutions demeurent accessibles pour sécuriser vos déplacements. Voyelis est un outil de comparaison ; les offres sont distribuées par HelloSafe. La disponibilité dépend de la résidence, de l’âge et du séjour.
@@ -77,6 +79,17 @@ Le 19 décembre 2026, deux devis hypothétiques pour un résident français, âg
 
 Pour les résidents d’autres pays, vérifiez la disponibilité selon votre pays. La limite d’âge de World Travel est indiquée à 84 ans dans le catalogue. L’absence d’une offre dans un devis ne signifie pas qu’aucun assureur du marché ne peut couvrir votre voyage.
 
+## Prix relevés à 80 et 85 ans
+
+Un résident français, 14 jours en mars 2027, sans option annulation :
+
+| Âge | Espagne (12 décembre 2026) | États-Unis (21 décembre 2026) |
+| --- | --- | --- |
+| 80 ans | Dès 48,93 € (Go Protect) | 3 offres, dès 65,20 € (Go Protect) |
+| 85 ans | Voir l’exemple d’avril ci-dessus | 2 offres, dès 65,20 € (Go Protect) |
+
+Les plafonds médicaux pour l’Amérique sont comparés dans [partir aux États-Unis après 65 ans](key:usa-over-65). [Voir toutes les offres relevées](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json).
+
 ## Points de vigilance pour les seniors
 
 Lorsque vous comparez les contrats, gardez en tête ces éléments essentiels :
@@ -88,10 +101,10 @@ Lorsque vous comparez les contrats, gardez en tête ces éléments essentiels :
 
 ## Maladies préexistantes et couverture
 
-Il est fréquent d'avoir une pathologie à déclarer. Avant de souscrire, consultez notre guide sur les [maladies préexistantes](key:pre-existing) pour comprendre comment les assureurs évaluent votre dossier. Il est souvent exigé que vos pathologies soient stabilisées avant le départ. Pour les voyages à partir de 65 ans, voir notre page [assurance voyage senior](product:senior).
+Il est fréquent d'avoir une pathologie à déclarer. Avant de souscrire, consultez notre guide sur les [maladies préexistantes](key:pre-existing) pour comprendre comment les assureurs évaluent votre dossier. Le cœur et la tension ont [leur propre guide](key:heart-conditions). Il est souvent exigé que vos pathologies soient stabilisées avant le départ. Pour les voyages à partir de 65 ans, voir notre page [assurance voyage senior](product:senior).
 
 ## Comment bien choisir votre assurance
 
-Pour obtenir des résultats pertinents, indiquez l'âge exact de chaque voyageur dans notre comparateur. Les offres affichées correspondent à la simulation ; les conditions d’éligibilité et la couverture de chaque pathologie restent à vérifier. Pour des besoins spécifiques, vous pouvez également consulter nos guides sur [le rapatriement et l'évacuation](key:evacuation-repatriation), [quel plafond de frais médicaux](key:medical-cover) choisir. Pour plus d'informations générales, consultez le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
+Vous organisez le voyage d’un parent ? Suivez les étapes pour [assurer ses parents](key:parents). Pour obtenir des résultats pertinents, indiquez l'âge exact de chaque voyageur dans notre comparateur. Les offres affichées correspondent à la simulation ; les conditions d’éligibilité et la couverture de chaque pathologie restent à vérifier. Pour des besoins spécifiques, vous pouvez également consulter nos guides sur [le rapatriement et l'évacuation](key:evacuation-repatriation), [quel plafond de frais médicaux](key:medical-cover) choisir. Pour plus d'informations générales, consultez le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
 
 *Voyelis ne distribue pas d’assurance ; HelloSafe intervient comme intermédiaire et les assureurs fournissent la couverture. Exemples datés du 19 décembre 2026, tarifs variables et non contractuels.*

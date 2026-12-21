@@ -1,8 +1,8 @@
 ---
 lang: es
 translationKey: cancellation-reasons
-title: "Seguro de cancelación: motivos tasados, causa justificada o libre"
-seoTitle: "Seguro de cancelación: motivos tasados, justificados o CFAR"
+title: "Motivos de cancelación cubiertos: tasados, causa justificada o libre"
+seoTitle: "Motivos de cancelación cubiertos: tasados o justificados"
 description: "Comparamos los tres tipos de cobertura de cancelación: qué reembolsan, franquicias, requisitos de documentación y cómo elegir la mejor opción para tu viaje."
 category: cancellation
 pubDate: 2026-11-27
@@ -29,6 +29,8 @@ faqs:
 ---
 
 No todas las pólizas de viaje que incluyen cancelación funcionan igual. La diferencia fundamental reside en qué motivos específicos activan el derecho al reembolso de los gastos no recuperables.
+
+Para lo básico (plazos, límites y reembolsos), empieza por nuestra guía principal del [seguro de cancelación de viaje](key:cancellation).
 
 ## 1. Motivos tasados
 

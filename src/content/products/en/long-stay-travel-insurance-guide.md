@@ -23,10 +23,10 @@ faqs:
     a: "Some insurers allow an extension before expiry, subject to eligibility and exclusions. A replacement policy from abroad may not be available and may have a waiting period; ask before expiry."
   - q: What happens if I come home in the middle of the trip?
     a: "Rules vary: some long-stay policies allow short returns and resume cover when you leave again, others end. Read the clause on trips home before buying."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
-For any trip lasting 3 months or longer, the most effective approach is to secure a policy that covers the entire duration in a single purchase. Standard annual multi-trip policies typically impose a cap on individual trip lengths, often ranging from 30 to 90 days, which may leave you uninsured for the latter part of your journey. Ensure you verify the maximum trip duration, the rules regarding return visits home, the feasibility of extending cover while abroad, and the medical coverage limits for every country on your itinerary. Please note that this guide focuses on travel without remote work; if you intend to work during your travels, please consult our [digital nomad insurance](product:digital-nomad) guide.
+For any trip lasting 3 months or longer, the most effective approach is to secure a policy that covers the entire duration in a single purchase. Standard annual multi-trip policies typically impose a cap on individual trip lengths, often ranging from 30 to 90 days, which may leave you uninsured for the latter part of your journey. Ensure you verify the maximum trip duration, the rules regarding return visits home, the feasibility of extending cover while abroad, and the medical coverage limits for every country on your itinerary. Please note that this guide focuses on travel without remote work; if you intend to work during your travels, please consult our [digital nomad insurance](product:digital-nomad) guide. If you are over 65 and going away for the winter, compare [prices for 30, 60 and 90 days](key:long-stay-over-65).
 
 ## Selecting cover for a 3-month trip
 

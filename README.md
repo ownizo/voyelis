@@ -38,6 +38,8 @@ npm run build
 
 - A new guide needs a place in a cluster, a version in all three languages and at least one primary source (`npm test` checks this). Improve an existing guide before adding one.
 - No bulk generation. AI may help draft and translate; the methodology page says so. A person reads the text before it is published.
+- One page per search intent. The home page presents the service, the senior page owns 65 to 79 with prices, the over-80 guide owns 80 and over, and `annual-over-65` owns annual cover from 65. Do not repeat their prices elsewhere.
+- Prices come from dated records in `docs/price-reference-*.json`. The age-limit chart reads `src/data/age-limits.ts`.
 - Never claim experience, reviews or credentials that cannot be shown.
 
 ## MCP server for AI assistants

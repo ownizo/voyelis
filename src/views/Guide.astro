@@ -8,6 +8,10 @@ import ClusterNav from '../components/ClusterNav.astro';
 import { EDITOR_VIEW_TITLE, EDITOR_VIEWS } from '../i18n/editor-views';
 import { CLUSTER_TEXT } from '../i18n/clusters';
 import ArticleSalesCta from '../components/ArticleSalesCta.astro';
+import AgeLimits from '../components/AgeLimits.astro';
+import { AGE_LIMIT_PAGES } from '../data/age-limits';
+import { OVER65, OVER65_TITLE } from '../i18n/over65';
+import { inlineMdLinks } from '../lib/inline-md';
 import PageImage from '../components/PageImage.astro';
 import ProductPicks from '../components/ProductPicks.astro';
 import DirectAnswer from '../components/DirectAnswer.astro';
@@ -37,6 +41,7 @@ const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const self = guidePath(locale, guideSlug(post));
 const cluster = post.data.category;
+const over65 = OVER65[post.data.translationKey]?.[locale];
 const a = ui.article;
 const e = eeat(locale);
 const authorPath = pagePath('author', locale);
@@ -97,10 +102,20 @@ const crumbs = breadcrumbLd([
 
         <div class="container-vy grid gap-14 lg:grid-cols-[1fr_270px]">
             <div class="min-w-0 max-w-[720px]">
+                {AGE_LIMIT_PAGES.guide.includes(post.data.translationKey) && <AgeLimits locale={locale} class="mb-10" />}
                 {image && <PageImage image={image} locale={locale} class="mb-10" />}
                 <EditorView locale={locale} guide={post.data.translationKey} />
                 <div class="prose-vy"><Content /></div>
-                <div class="mt-5"><ExperienceSalesCta locale={locale} /></div>
+                {
+                    over65 && (
+                        <section class="prose-vy mt-12" aria-labelledby="over-65">
+                            <h2 id="over-65">{OVER65_TITLE[locale]}</h2>
+                            <p set:html={inlineMdLinks(over65, locale)} />
+                        </section>
+                    )
+                }
+                {/* Tours only next to destination and trip guides: health pages stay about insurance. */}
+                {['destinations', 'trips'].includes(cluster) && <div class="mt-5"><ExperienceSalesCta locale={locale} /></div>}
                 {post.data.priceTable && <PriceReference locale={locale} />}
                 {(post.data.quoteWidget || post.data.priceTable) && <ExcessNote locale={locale} class="mt-8" />}
                 {

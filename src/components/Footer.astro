@@ -17,7 +17,7 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const all = await activeGuidesFor(locale);
-const guides = ['over-80', 'annual-over-65', 'pre-existing', 'evacuation-repatriation', 'cruise', 'cancellation'].map(key => all.find(g => g.data.translationKey === key)).filter((g): g is (typeof all)[number] => !!g);
+const guides = ['over-80', 'annual-over-65', 'pre-existing', 'heart-conditions', 'usa-over-65', 'cruise-over-65', 'long-stay-over-65', 'cancellation'].map(key => all.find(g => g.data.translationKey === key)).filter((g): g is (typeof all)[number] => !!g);
 const year = new Date().getFullYear();
 const values = { site: SITE.name, operator: OPERATOR.legalName, address: OPERATOR.address, partner: PARTNER.name, partnerLegal: PARTNER.legalName, orias: PARTNER.orias };
 const complaints = { en: 'Complaints book (Portugal)', fr: 'Livre de réclamations (Portugal)', es: 'Libro de reclamaciones (Portugal)', }[locale];

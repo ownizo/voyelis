@@ -6,7 +6,6 @@ import Layout from '../layouts/Layout.astro';
 import EditorView from '../components/EditorView.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ArticleSalesCta from '../components/ArticleSalesCta.astro';
-import ExperienceSalesCta from '../components/ExperienceSalesCta.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import ProductPicks from '../components/ProductPicks.astro';
 import PageImage from '../components/PageImage.astro';
@@ -20,6 +19,8 @@ import { eeat, AUTHOR_NAME, AUTHOR_AVATAR } from '../i18n/eeat';
 import { EDITOR_LABEL } from '../i18n/research';
 import { absoluteUrl, breadcrumbLd, faqLd, personLd } from '../lib/seo';
 import { SITE } from '../site';
+import AgeLimits from '../components/AgeLimits.astro';
+import { AGE_LIMIT_PAGES } from '../data/age-limits';
 import { imageFor } from '../lib/images';
 import { enrichCompare } from '../lib/markdown';
 
@@ -106,11 +107,11 @@ const pageLd = {
     {post.data.picks && <ProductPicks picks={post.data.picks} locale={locale} href="#compare-form" />}
 
     <div class="container-vy">
+        {AGE_LIMIT_PAGES.product.includes(post.data.translationKey) && <AgeLimits locale={locale} class="mb-10 max-w-[760px]" />}
         {image && <PageImage image={image} locale={locale} class="max-w-[760px] pb-10" />}
         <div class="max-w-[760px]"><EditorView locale={locale} guide={post.data.translationKey} kind="product" /></div>
         <div class="prose-vy max-w-[760px]"><Content /></div>
         <div class="mt-10 max-w-[760px]"><ArticleSalesCta locale={locale} href="#compare-form" position="body" /></div>
-        <div class="mt-5 max-w-[760px]"><ExperienceSalesCta locale={locale} /></div>
         {post.data.priceTable && <div class="max-w-[760px]"><PriceReference locale={locale} /></div>}
     </div>
 

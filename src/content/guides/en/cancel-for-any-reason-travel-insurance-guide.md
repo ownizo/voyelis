@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 9
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare policies with cancellation cover"
 compare:
   cancellation: true
@@ -31,6 +31,8 @@ faqs:
 ---
 
 Deciding that you simply do not wish to travel anymore is a common dilemma, yet standard travel insurance policies rarely cover a change of heart. Cancel for any reason (CFAR) insurance is an optional upgrade designed precisely for this situation. It can increase flexibility where available, but eligibility and refund terms vary by jurisdiction and policy.
+
+For the basics, such as deadlines and refunds, start with our main guide to [trip cancellation insurance](key:cancellation).
 
 ## What is CFAR insurance?
 

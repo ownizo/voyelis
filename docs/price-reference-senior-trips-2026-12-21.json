@@ -1,0 +1,2738 @@
+{
+ "collected_at": "2026-12-21",
+ "source": "https://voyelis.com/mcp search_travel_insurance (HelloSafe live quotes)",
+ "scenario": {
+  "travellers": 1,
+  "cancellation_cover": false,
+  "note": "Every offer returned, not filtered by medical limit. An empty list means that the comparison returned no priced offer. Historical examples, not current prices or proof of eligibility."
+ },
+ "quotes": [
+  {
+   "residence": "ES",
+   "destinations": [
+    "FR",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "FR",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "FR",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "FR",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "PT"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 32.77,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 39.32,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 49.95,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 59.33,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 65.54,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 100.57,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 135.6,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 146.9,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "PT"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 32.77,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 39.32,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 49.95,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 100.57,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 135.6,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 146.9,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "PT"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 32.77,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 39.32,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 49.95,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 100.57,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 135.6,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 146.9,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "PT"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 73.68,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 100.57,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 135.6,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 146.9,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "PT"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 53.79,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 55.37,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 66.44,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 174.02,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 177.98,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 292.67,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 395.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 419.23,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "PT"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 53.79,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 55.37,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 66.44,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 292.67,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 395.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 419.23,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "PT"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 53.79,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 55.37,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 66.44,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 292.67,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 395.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 419.23,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "PT"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 79.44,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 292.67,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 395.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 419.23,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 21.47,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 25.76,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 44.3,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 97.18,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 122.04,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 196.62,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 197.75,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 227.13,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 21.47,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 25.76,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 44.3,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 122.04,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Silver Plan",
+     "price": 21.47,
+     "currency": "EUR",
+     "medical_abroad_eur": 30000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Vyv International Assistance",
+     "name": "Gold Plan",
+     "price": 25.76,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 80
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 44.3,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 122.04,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 65.2,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 122.04,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 85,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 65.2,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 39.1,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 41.25,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 49.16,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 39.1,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 41.25,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 49.16,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 51.3,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 84.41,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 106.22,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 51.3,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 84.41,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 106.22,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 49.95,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 59.33,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 59.78,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 63.17,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 65.54,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 75.48,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 100.57,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 135.6,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 146.9,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 294.51,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 49.95,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 59.78,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 63.17,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 75.48,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 100.57,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 135.6,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 146.9,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 294.51,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 49.95,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 100.57,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 135.6,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 146.9,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 294.51,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 73.68,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 90.4,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 100.57,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 135.6,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 146.9,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 53.79,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 154.58,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 163.85,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 174.02,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 177.98,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 196.96,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 292.67,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 395.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 419.23,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 883.52,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 53.79,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 154.58,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 163.85,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 196.96,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 292.67,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 395.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 419.23,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 883.52,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 53.79,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 292.67,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 395.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 419.23,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 883.52,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 79.44,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 292.67,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 395.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 419.23,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 44.3,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 53.11,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 96.05,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 97.18,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 122.04,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 128.93,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 149.1,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 196.62,
+     "currency": "EUR",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 197.75,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 227.13,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 44.3,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 53.11,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 96.05,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 122.04,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 128.93,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 149.1,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 44.3,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 122.04,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "Axa",
+     "name": "Ready World Go",
+     "price": 149.1,
+     "currency": "EUR",
+     "medical_abroad_eur": 80000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 65.2,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 122.04,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 85,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 65.2,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 113.0,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 35,
+   "offers": []
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES",
+    "FR",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 65,
+   "offers": []
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "US",
+    "BS",
+    "JM"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "cruise",
+   "age": 65,
+   "offers": []
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 57.08,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 64.48,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 87.59,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 118.1,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 127.94,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 87.59,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 118.1,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 127.94,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 87.59,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 118.1,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 127.94,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-08",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 87.59,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 118.1,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 127.94,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-03-10",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 103.34,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 161.2,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 167.3,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 231.27,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 247.02,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-03-10",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 167.3,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 231.27,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 247.02,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-03-10",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 167.3,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 231.27,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 247.02,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-03-10",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 167.3,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 231.27,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 247.02,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 151.56,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 193.44,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 254.89,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 344.45,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 365.12,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 254.89,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 344.45,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 365.12,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 254.89,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 344.45,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 365.12,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-09",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 254.89,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 344.45,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 365.12,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 65,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 84.64,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 106.29,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "WorldSecure Platinum",
+     "price": 169.27,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 171.24,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 197.81,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 106.29,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 75,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 106.29,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 80,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 106.29,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "US"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "age": 85,
+   "offers": []
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES",
+    "IT",
+    "GR"
+   ],
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-15",
+   "trip_type": "holiday",
+   "age": 70,
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "World Travel",
+     "price": 53.14,
+     "currency": "GBP",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 50
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore",
+     "price": 71.84,
+     "currency": "GBP",
+     "medical_abroad_eur": 250000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "MGEN",
+     "name": "Go Explore +",
+     "price": 87.59,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": null
+    }
+   ]
+  }
+ ]
+}

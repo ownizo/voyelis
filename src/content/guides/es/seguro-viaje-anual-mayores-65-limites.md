@@ -55,7 +55,7 @@ faqs:
     a: "Puede ser posible. En el catálogo Safe World y Go Annual figuraban hasta 79 años, pero las afecciones previas están sujetas a exclusiones y condiciones; no confirma aceptación ni cobertura individual."
   - q: "¿Sale más barato el anual que varios seguros por viaje después de los 65?"
     a: "A menudo sí a partir de dos o tres viajes al año, pero revisa los días máximos por viaje (90 en las pólizas anuales de nuestro comparador) y la edad límite en la renovación."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 sources:
   - title: "OCU — Seguros de asistencia en viajes"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -76,6 +76,8 @@ Es fundamental verificar si la edad límite se aplica al inicio de la contrataci
 ### ¿Cuándo es rentable el seguro anual?
 
 La modalidad anual suele ser más económica si realizas dos o tres viajes al año, incluyendo escapadas cortas. Además, puede simplificar la gestión; la cancelación solo estará cubierta si se contrata y se cumplen sus requisitos. Si tu plan es realizar un único viaje largo, es preferible optar por un [seguro de viaje para mayores](product:senior) por trayecto. Para quienes superan los 80 años, disponemos de una guía específica sobre [seguro de viaje para mayores de 80](key:over-80).
+
+Para una sola estancia de invierno, compara antes [una póliza de 30 o 90 días](key:long-stay-over-65).
 
 ### Aspectos clave antes de contratar
 

@@ -6,13 +6,13 @@ import QuoteForm from '../components/QuoteForm.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { t } from '../i18n/ui';
-import { QUOTE_RECORDS } from '../i18n/research';
 import { HOME_SALES } from '../i18n/home-sales';
 import { EXPERIENCES } from '../i18n/experiences';
 import { LOCALES, guidePath, pagePath, productPath, type Locale } from '../i18n/routes';
 import { activeGuidesFor, guideSlug, activeProductsFor, productSlug } from '../lib/content';
 import { faqLd } from '../lib/seo';
 import { resolveHref } from '../lib/links';
+import { inlineMdLinks } from '../lib/inline-md';
 
 interface Props {
     locale: Locale;
@@ -26,7 +26,7 @@ const destinations = ['US', 'ES', 'FR', 'IT', 'TH', 'JP'].map(code => ({ code, n
 const experience = EXPERIENCES[locale];
 const xp = experience.home;
 const xpBase = pagePath('experiences', locale);
-const faqs: [string, string][] = [...h.faqs, xp.faq];
+const faqs = h.faqs.map(([q, a]) => ({ q, a: inlineMdLinks(a, locale) }));
 const XP_PLACES = ['Lisbon', 'Madeira', 'Barcelona', 'Rome', 'Paris', 'Malta'];
 const destinationImages: Record<string, string> = { US: 'usa-new-york', ES: 'spain-alhambra', FR: 'france-mont-saint-michel', IT: 'italy-colosseum', TH: 'thailand-phi-phi', JP: 'japan-chureito-fuji' };
 const allGuides = await activeGuidesFor(locale);
@@ -48,15 +48,14 @@ const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)
 // Curated senior guides, not an unverified search-demand ranking.
 const seniorPage = (await activeProductsFor(locale)).find((p) => p.data.translationKey === 'senior');
 const SENIOR_CTA: Record<Locale, string> = { en: '65 or older? Check age limits and European options', fr: '65 ans ou plus ? Vérifiez les limites d’âge et offres européennes', es: '¿65 años o más? Consulta límites de edad y opciones europeas' };
-const DATA_LABEL: Record<Locale, string> = { en: 'Quote record', fr: 'Relevé de devis', es: 'Registro de cotizaciones' };
 const POPULAR_TITLE: Record<Locale, string> = { en: 'Essential reading for senior travellers', fr: 'À lire avant de voyager après 65 ans', es: 'Guías esenciales para mayores de 65', };
-// Historical senior quotes, with exact residence, age, dates and cancellation setting.
-const PRICE_EXAMPLE: Record<Locale, string> = {
-    en: 'Historical quote: UK resident aged 65, Spain, 1–14 March 2027, no cancellation option: £39.22 (10 Dec 2026). At age 80: £52.94. Lowest returned prices; check medical cover and live eligibility.',
-    fr: 'Devis historique : résident français de 80 ans, Espagne, 1–14 mars 2027, sans option annulation : 48,93 € (12 déc. 2026), offre la moins chère. Vérifiez les garanties et l’éligibilité actuelles.',
-    es: 'Cotización histórica: residente en España de 80 años, Italia, 1–14 marzo 2027, sin opción de cancelación: 48,93 € (12 dic. 2026), oferta más barata. Comprueba las coberturas y la elegibilidad actuales.',
+// The home page presents the service. Prices by age live on the senior page only, so that the two do not compete.
+const PRICES_BY_AGE: Record<Locale, string> = {
+    en: 'Dated prices at 65, 70 and 75, and the age limit of each policy',
+    fr: 'Prix relevés à 65 et 70 ans, et âge limite de chaque contrat',
+    es: 'Precios con fecha a los 65 y 70 años, y edad máxima de cada póliza'
 };
-const POPULAR_KEYS = ['over-80', 'annual-over-65', 'pre-existing', 'evacuation-repatriation', 'cruise', 'medical-cover', 'cancellation'];
+const POPULAR_KEYS = ['over-80', 'annual-over-65', 'pre-existing', 'evacuation-repatriation', 'medical-cover', 'cancellation', 'ehic'];
 const popularGuides = POPULAR_KEYS.map((k) => allGuides.find((g) => g.data.translationKey === k)).filter((g): g is (typeof allGuides)[number] => !!g);
 const popular = [
     ...(seniorPage ? [{ href: productPath(locale, productSlug(seniorPage)), title: seniorPage.data.title }] : []),
@@ -64,7 +63,7 @@ const popular = [
 ];
 ---
 
-<Layout locale={locale} title={ui.meta.homeTitle} description={sell.description} alternates={alternates} jsonLd={faqLd(faqs.map(([q, a]) => ({ q, a })))}>
+<Layout locale={locale} title={ui.meta.homeTitle} description={sell.description} alternates={alternates} jsonLd={faqLd(h.faqs.map(([q, a]) => ({ q, a: a.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') })))}>
     <section class="vy-hero relative">
         <div class="container-vy grid items-start gap-5 pb-6 pt-5 sm:gap-8 sm:pb-9 sm:pt-10 lg:grid-cols-[minmax(0,.92fr)_minmax(0,1.18fr)] lg:gap-10">
             <div class="min-w-0 lg:self-start">
@@ -103,10 +102,7 @@ const popular = [
             </div>
         </div>
         <div class="container-vy space-y-4 pb-6">
-            <div class="rounded-xl border border-lagoon/20 bg-white px-4 py-3 text-sm leading-relaxed text-ink">
-                <p data-price-example-mobile>{PRICE_EXAMPLE[locale]} <a href={locale === 'en' ? QUOTE_RECORDS.base : QUOTE_RECORDS.seniorEurope} class="underline text-lagoon-deep" target="_blank" rel="noopener">{DATA_LABEL[locale]}</a></p>
-                {seniorPage && <a class="mt-2 inline-flex font-bold text-lagoon-deep underline underline-offset-4" href={productPath(locale, productSlug(seniorPage))} data-cta="senior-entry">{SENIOR_CTA[locale]} →</a>}
-            </div>
+            {seniorPage && <p class="rounded-xl border border-lagoon/20 bg-white px-4 py-3 text-sm"><a class="font-bold text-lagoon-deep underline underline-offset-4" href={productPath(locale, productSlug(seniorPage))} data-cta="senior-entry">{PRICES_BY_AGE[locale]} →</a></p>}
             <ul class="space-y-3 lg:hidden">
                 {
                     h.trust.map((item) => (
@@ -263,20 +259,6 @@ const popular = [
                     <button class="btn-experience mt-3 w-full" type="submit">{experience.search.button} →</button>
                 </form>
             </div>
-            <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                {
-                    xp.cats.map((c) => (
-                        <a href={`${xpBase}?q=${encodeURIComponent(c.q)}`} data-experience-cta="home-category" class="group rounded-xl border border-ink/10 bg-mist/40 p-5 transition hover:border-lagoon/40">
-                            <span class="block font-bold group-hover:text-lagoon-deep">{c.t}</span>
-                            <span class="mt-1 block text-sm text-ink-soft">{c.b}</span>
-                        </a>
-                    ))
-                }
-            </div>
-            <div class="mt-6 flex flex-wrap items-center gap-2 text-sm">
-                <span class="text-ink-soft">{xp.places}</span>
-                {XP_PLACES.map((pl) => <a href={`${xpBase}?q=${encodeURIComponent(pl)}`} data-experience-cta="home-place" class="rounded-xl border border-ink/15 bg-white px-3 py-2 font-semibold hover:border-lagoon hover:text-lagoon-deep">{pl}</a>)}
-            </div>
             <a href={xpBase} data-experience-cta="home-all" class="btn-experience mt-6">{xp.cta}</a>
         </div>
     </section>
@@ -285,13 +267,13 @@ const popular = [
         <h2 class="text-3xl">{h.faqTitle}</h2>
         <div class="mt-8 divide-y divide-ink/10 border-y border-ink/10">
             {
-                faqs.map(([q, a]) => (
+                faqs.map(({ q, a }) => (
                     <details class="group py-5">
                         <summary class="flex cursor-pointer list-none items-center justify-between gap-6 font-bold">
                             {q}
                             <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-ink/15 transition group-open:rotate-45">+</span>
                         </summary>
-                        <p class="mt-3 leading-relaxed text-ink-soft">{a}</p>
+                        <p class="mt-3 leading-relaxed text-ink-soft [&_a]:font-semibold [&_a]:text-lagoon-deep [&_a]:underline" set:html={a} />
                     </details>
                 ))
             }

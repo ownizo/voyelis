@@ -75,7 +75,7 @@ Un contrat multivoyages peut assurer des séjours répétés durant l’année s
 
 ## Quand privilégier l'assurance annuelle ?
 
-Le seuil de rentabilité dépend des destinations, des primes ponctuelles et des garanties équivalentes. Par exemple, les simulations France–Espagne du 19 décembre 2026 pour un résident de 70 ans, départ le 1er mars 2027, sans option annulation sélectionnée, indiquaient trois primes annuelles de 318,66 €, 338,95 € et 389,85 €. Comparez ces montants au cumul de vos devis ponctuels ; ils ne sont pas des tarifs universels. Il est particulièrement recommandé si :
+Le seuil de rentabilité dépend des destinations, des primes ponctuelles et des garanties équivalentes. Comparez la prime annuelle au cumul de vos devis ponctuels. **Vous avez 65 ans ou plus ?** Les prix, les limites d’âge et les exclusions sont dans notre guide de l’[assurance voyage annuelle après 65 ans](key:annual-over-65). Le contrat annuel est particulièrement recommandé si :
 
 * Vous alternez entre déplacements professionnels et loisirs.
 * Vous multipliez les courts séjours ou week-ends à l'étranger.
@@ -89,7 +89,7 @@ Avant de valider votre choix, vérifiez scrupuleusement les éléments suivants 
 
 * Plafonds médicaux et rapatriement : Ils doivent être suffisants pour couvrir les frais de santé, qui varient drastiquement selon la destination (voir [ce qui influence le prix](key:cost)).
 * Garantie annulation : Vérifiez si elle est incluse, quel est son plafond par voyage et si elle couvre les motifs qui vous concernent.
-* Limites d'âge : Les contrats annuels imposent souvent des restrictions plus strictes que les contrats ponctuels, notamment pour les [voyageurs seniors](product:senior).
+* Limites d'âge : Les contrats annuels imposent souvent des restrictions plus strictes que les contrats ponctuels, notamment après 65 ans.
 * Famille : vérifiez si les enfants restent couverts lorsqu’ils voyagent sans vous.
 * Couverture en France : Certains contrats excluent les séjours dans votre pays de résidence. Si vous voyagez régulièrement en France, assurez-vous que le contrat inclut les déplacements avec nuitée.
 

@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 2
 featured: false
 order: 6
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar seguros médicos de viaje"
 related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
@@ -44,6 +44,8 @@ La TSE no es un seguro de viaje completo y presenta vacíos significativos que p
 - **Rescate:** No incluye gastos de rescate, como el uso de helicópteros en zonas de montaña.
 - **Coberturas adicionales:** No ofrece protección ante cancelación de viaje, pérdida de equipaje, responsabilidad civil o regreso anticipado por causas familiares.
 - **Alcance geográfico:** No se aplica en general fuera de la UE, el EEE, Suiza y el Reino Unido (por ejemplo, no sirve en Estados Unidos, Marruecos, Turquía, Asia o América Latina).
+
+Estos límites pesan más en [un invierno de dos o tres meses fuera](key:long-stay-over-65) y [en un crucero](key:cruise-over-65), donde el médico de a bordo es privado.
 
 ## La estrategia recomendada: combinar ambas protecciones
 

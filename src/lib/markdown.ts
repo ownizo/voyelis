@@ -63,7 +63,7 @@ export const CTA_TEXT: Record<Locale, { eyebrow: string; label: string; note: st
 export type ComparePrefill = { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean; ages?: number[] };
 
 /** Ages the comparator should open with when the page is about a specific age. Destination guides leave age blank. */
-const PREFILL_AGES: Record<string, number[]> = { senior: [65], 'over-80': [80], 'annual-over-65': [70] };
+const PREFILL_AGES: Record<string, number[]> = { senior: [65], 'over-80': [80], 'annual-over-65': [70], 'cruise-over-65': [70], 'usa-over-65': [70], 'long-stay-over-65': [70], parents: [80] };
 
 export function enrichCompare(compare?: ComparePrefill, translationKey?: string): ComparePrefill {
     const ages = compare?.ages?.length ? compare.ages : translationKey ? PREFILL_AGES[translationKey] : undefined;
@@ -111,7 +111,10 @@ export function rehypeContextualCta() {
         const h2s = kids.map((n, i) => (n.type === 'element' && n.tagName === 'h2' ? i : -1)).filter((i) => i >= 0);
         const inserts: [number, Node][] = [];
         // With the comparator right above the article (`quoteWidget`), the intro box would only repeat it.
-        if (firstP >= 0 && fm.quoteWidget !== true) inserts.push([firstP + 1, ctaBox('intro', T.eyebrow, T.note, label, href)]);
+        // The "At a glance" box (a blockquote right after the introduction) stays above the call to action.
+        let afterIntro = firstP + 1;
+        for (let i = afterIntro; i < kids.length && (kids[i].type === 'text' || kids[i].tagName === 'blockquote'); i++) if (kids[i].tagName === 'blockquote') afterIntro = i + 1;
+        if (firstP >= 0 && fm.quoteWidget !== true) inserts.push([afterIntro, ctaBox('intro', T.eyebrow, T.note, label, href)]);
         if (h2s.length >= 3) inserts.push([h2s[Math.floor(h2s.length / 2)], ctaBox('mid', label, T.midNote, T.mid, href)]);
         if (isGuide) inserts.push([kids.length, ctaBox('end', T.end, T.endNote, T.start, href)]);
         for (const [i, node] of inserts.sort((a, b) => b[0] - a[0])) kids.splice(i, 0, node);

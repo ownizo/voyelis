@@ -54,13 +54,26 @@ faqs:
     a: "Puede aumentar según las tarifas, el destino, la duración y la edad. Compara con la edad exacta de cada viajero; las primas y la disponibilidad no son uniformes."
   - q: "¿Hace falta un reconocimiento médico antes de contratar?"
     a: "Normalmente no, pero hay que responder con sinceridad al cuestionario médico de la aseguradora. Una enfermedad no declarada puede llevar al rechazo de un siniestro."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 sources:
+  - title: "Voyelis — registro de cotizaciones de 65 a 85 años, 21 de diciembre de 2026"
+    url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json
   - title: "OCU — Seguros de asistencia en viajes"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 ---
 
 Encontrar un seguro de viaje siendo mayor de 80 años es posible, aunque la disponibilidad de pólizas se vuelve más selectiva y depende directamente de tu país de residencia. Si resides en la Unión Europea, el Espacio Económico Europeo (EEE) o Suiza, el catálogo consultado en diciembre de 2026 indicaba edades máximas de 98 o 99 años en algunos productos. Para otros mercados figuraban opciones con límite de 84 años; confirma la disponibilidad real según el país de residencia.
+
+## Precios reales a los 80 y 85 años
+
+Residente en España, 14 días en marzo de 2027, sin opción de cancelación:
+
+| Edad | Italia (12 de diciembre de 2026) | Estados Unidos (21 de diciembre de 2026) |
+| --- | --- | --- |
+| 80 años | Desde 48,93 € (Go Protect) | 3 ofertas, desde 65,20 € (Go Protect) |
+| 85 años | No consultado en estos registros | 2 ofertas, desde 65,20 € (Go Protect) |
+
+Comparamos los límites médicos en [Estados Unidos a partir de los 65](key:usa-over-65). [Ver todas las ofertas registradas](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json).
 
 ## Factores clave tras cumplir los 80 años
 
@@ -76,7 +89,7 @@ Al planificar un viaje a esta edad, es fundamental prestar atención a los sigui
 
 ## La importancia de las enfermedades preexistentes
 
-Es habitual que los viajeros mayores de 80 años tengan alguna patología previa que deba ser declarada. Algunos productos indican protección para afecciones previas con condiciones, pero Go Protect puede excluir las inestables y SafeTrip Tourism las no consolidadas; verifica la póliza completa, no solo el resumen IPID. Antes de completar cualquier cuestionario médico, te recomendamos consultar nuestra guía detallada sobre el [seguro de viaje con enfermedades preexistentes](key:pre-existing). Recuerda que una declaración inexacta puede derivar en el rechazo de una reclamación.
+Es habitual que los viajeros mayores de 80 años tengan alguna patología previa que deba ser declarada. Algunos productos indican protección para afecciones previas con condiciones, pero Go Protect puede excluir las inestables y SafeTrip Tourism las no consolidadas; verifica la póliza completa, no solo el resumen IPID. Antes de completar cualquier cuestionario médico, te recomendamos consultar nuestra guía detallada sobre el [seguro de viaje con enfermedades preexistentes](key:pre-existing). El corazón y la tensión tienen [su propia guía](key:heart-conditions). Recuerda que una declaración inexacta puede derivar en el rechazo de una reclamación.
 
 ## Cobertura médica y repatriación
 
@@ -88,4 +101,4 @@ Las pólizas anuales suelen presentar restricciones de edad más estrictas, deja
 
 ## Cómo realizar la comparativa
 
-Al utilizar nuestro comparador, es imprescindible introducir la edad exacta de cada viajero. Esto permite filtrar las ofertas disponibles según tu perfil y país de residencia. Ten en cuenta que Voyelis es una plataforma de comparación y marketing; las pólizas son comercializadas por HelloSafe, y los contratos de seguro son proporcionados por las aseguradoras correspondientes. La edad de 80, 84, 85, 98 y 99 años son hitos que pueden cambiar el acceso a determinadas pólizas, al igual que los límites de cobertura como los 12.000 € en cancelación o los 300.000 € y 500.000 € en gastos médicos.
+Si organizas el viaje de tus padres, sigue los pasos para [asegurarlos](key:parents). Al utilizar nuestro comparador, es imprescindible introducir la edad exacta de cada viajero. Esto permite filtrar las ofertas disponibles según tu perfil y país de residencia. Ten en cuenta que Voyelis es una plataforma de comparación y marketing; las pólizas son comercializadas por HelloSafe, y los contratos de seguro son proporcionados por las aseguradoras correspondientes. La edad de 80, 84, 85, 98 y 99 años son hitos que pueden cambiar el acceso a determinadas pólizas, al igual que los límites de cobertura como los 12.000 € en cancelación o los 300.000 € y 500.000 € en gastos médicos.
