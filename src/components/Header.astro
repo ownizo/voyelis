@@ -26,11 +26,11 @@ const actionHref = isExperience ? '#experience-search' : quoteHref;
 const actionLabel = isExperience ? experience.home.cta : quoteLabel;
 const nav = [
     { href: pagePath('compare', locale), label: ui.nav.compare },
-    { href: pagePath('experiences', locale), label: EXPERIENCES[locale].nav },
     { href: resolveHref('product:senior', locale), label: SENIOR_LINK[locale] },
     { href: pagePath('insurance', locale), label: ui.nav.insurance },
     { href: pagePath('guides', locale), label: ui.nav.guides },
-    { href: pagePath('tools', locale), label: tr(locale, TOOLS_UI.nav) }
+    { href: pagePath('tools', locale), label: tr(locale, TOOLS_UI.nav) },
+    { href: pagePath('experiences', locale), label: EXPERIENCES[locale].nav }
 ];
 // Language switcher: same page in the other language, or that language's home page.
 const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l), meta: LOCALE_META[l] }));

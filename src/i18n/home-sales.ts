@@ -3,27 +3,27 @@ import type { Locale } from "./routes";
 // Homepage-only commercial copy; editorial guides and checkout are unchanged.
 export const HOME_SALES: Record<Locale, { button: string; form: string; prompt: string; destinations: string; destinationIntro: string; description: string }> = {
     "en": {
-        "button": "Get my quote",
-        "form": "Compare & buy travel insurance",
-        "prompt": "Enter your actual residence, destination, dates and travellers’ ages. Compare available offers for free, then choose a policy and buy online through HelloSafe.",
+        "button": "Compare my insurance",
+        "form": "Compare senior travel insurance",
+        "prompt": "Enter your residence, destination, dates and exact ages. Compare available offers, medical limits, excesses and repatriation before choosing; buy through HelloSafe.",
         "destinations": "Where are you heading?",
         "destinationIntro": "Choose a destination to start a quote.",
-        "description": "Compare prices and buy travel insurance online with HelloSafe. Check medical, cancellation and other cover for your trip, age and country of residence."
+        "description": "Compare travel insurance for seniors over 65, 70, 80 and 90. Live offers by age, residence and trip; check medical cover and exclusions."
     },
     "fr": {
-        "button": "Obtenir mon devis",
-        "form": "Comparer et souscrire une assurance voyage",
-        "prompt": "Indiquez votre résidence réelle, la destination, les dates et l’âge des voyageurs. Comparez gratuitement les offres, puis souscrivez en ligne via HelloSafe.",
+        "button": "Comparer mon assurance",
+        "form": "Comparer les assurances voyage seniors",
+        "prompt": "Indiquez résidence, destination, dates et âges exacts. Comparez les offres, frais médicaux, franchises et rapatriement ; souscrivez via HelloSafe.",
         "destinations": "Où partez-vous ?",
         "destinationIntro": "Choisissez une destination pour commencer votre devis.",
-        "description": "Comparez les prix et garanties d’assurance voyage, puis souscrivez en ligne via HelloSafe. Devis gratuit selon votre résidence, votre âge et votre destination."
+        "description": "Comparez les assurances voyage senior à 65, 70, 80 et 90 ans. Devis selon votre âge, votre résidence et votre séjour."
     },
     "es": {
-        "button": "Ver mi cotización",
-        "form": "Compara y contrata tu seguro de viaje",
-        "prompt": "Indica tu residencia real, el destino, las fechas y la edad de los viajeros. Compara las ofertas gratis y contrata en línea a través de HelloSafe.",
+        "button": "Comparar mi seguro",
+        "form": "Compara seguros de viaje para mayores",
+        "prompt": "Indica residencia, destino, fechas y edades exactas. Compara coberturas, franquicias y repatriación; contrata a través de HelloSafe.",
         "destinations": "¿Adónde viajas?",
         "destinationIntro": "Elige un destino para empezar tu cotización.",
-        "description": "Compara precios y coberturas de seguros de viaje y contrata en línea con HelloSafe. Cotización gratuita según tu residencia, edad y destino."
+        "description": "Comparador de seguros de viaje para mayores de 65, 70, 80 y 90 años. Cotizaciones según edad, residencia y viaje."
     },
 };

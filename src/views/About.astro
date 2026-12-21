@@ -15,9 +15,9 @@ const { locale } = Astro.props;
 const ui = t(locale);
 const a = ui.about;
 const seoTitles: Record<Locale, string> = {
-    en: 'About Voyelis – travel insurance comparison',
-    fr: 'À propos de Voyelis – comparateur d’assurance voyage',
-    es: 'Quiénes somos – Comparador de seguros de viaje Voyelis',
+    en: 'About Voyelis – senior travel insurance comparison',
+    fr: 'À propos de Voyelis – assurance voyage senior',
+    es: 'Quiénes somos – Seguros de viaje para mayores',
 };
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('about', l)]));
 const e = eeat(locale);

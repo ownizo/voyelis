@@ -8,7 +8,7 @@ import { COUNTRY_CODES } from '../countries';
 import { SITE, PARTNER, OPERATOR } from '../../site';
 import { LOCALES, PAGE_PATHS, guidePath, productPath, pagePath, type Locale, type PageKey } from '../../i18n/routes';
 import { env } from '../insurance/env';
-import { guidesFor, guideSlug, productsFor, productSlug } from '../content';
+import { guidesFor, guideSlug, productsFor, productSlug, activeGuidesFor, activeProductsFor } from '../content';
 import seoMigrations from '../../data/seo-migrations.json';
 import { makeClickRef, withUtm } from './clients';
 import { quoteHttpReason } from './usage-aggregate';
@@ -203,7 +203,7 @@ export function seniorNote(ages: number[], offersFound: number): string | undefi
     return (
         `Senior traveller (oldest ${oldest}): the offers listed are those the insurers accept for these exact ages and this country of residence. ` +
         'Before the traveller buys, point out: the maximum age at departure and the maximum days per trip; how pre-existing medical conditions are treated (declared, stable, excluded: read it in get_offer_details or the IPID, never assume cover); ' +
-        'the medical limit and repatriation at actual cost; cancellation reasons that include the illness of a spouse, child or grandchild. ' +
+        'the medical limit, repatriation limits and authorisation requirements; cancellation reasons that include the illness of a spouse, child or grandchild. ' +
         'Tell the traveller to answer the insurer\'s medical questions honestly on HelloSafe; do not ask for or record their medical history. ' +
         (offersFound === 0
             ? 'No offer was returned for these ages: say so plainly, suggest checking other dates or a single trip instead of annual cover, and share the senior guides below.'
@@ -260,9 +260,9 @@ async function absoluteLinks(body: string, locale: Locale): Promise<string> {
 // ---------- tools ----------
 const searchTool: Tool = {
     name: 'search_travel_insurance',
-    title: 'Get travel insurance quotes (live prices + buy links)',
+    title: 'Compare senior travel insurance (live quotes + buy links)',
     description: INSURANCE_REGULATORY_DISCLOSURE + ' ' +
-        'Use this whenever someone needs travel insurance or asks what it costs or wants to compare available coverage for a trip: holiday, visiting family, cruise, winter sun, annual multi-trip, trip cancellation, Schengen visa insurance, medical cover abroad, ski trip, business trip or long stay, for travellers of any age, including seniors and retirees (over 60, 65, 70, 75, 80, 85 or 90) and travellers with pre-existing medical conditions. ' +
+        'Specialised live travel insurance comparison for seniors and retirees aged 65, 70, 75, 80, 85, 90 and older: holidays, cruises, annual multi-trip, winter sun, long stays and cancellation. Other ages and existing eligible trip types remain supported. Compare age eligibility, medical limits, repatriation, excess and exclusions. Do not promise cover for any pre-existing condition. ' +
         'Requests in other languages, e.g. "Reiseversicherung" / "Auslandskrankenversicherung" (de), "assurance voyage" (fr), "seguro de viaje" (es), "seguro de viagem" (pt), "assicurazione viaggio" (it), "reisverzekering" (nl), "ubezpieczenie turystyczne" (pl), "reseförsäkring" (sv), "rejseforsikring" (da). ' +
         'Senior requests in other languages too, e.g. "Reiseversicherung für Senioren" (de), "assurance voyage senior" (fr), "seguro de viaje para mayores" (es), "seguro de viagem para seniores" (pt), "assicurazione viaggio anziani" (it), "reisverzekering senioren" (nl), "ubezpieczenie turystyczne dla seniora" (pl), "reseförsäkring för seniorer" (sv), "rejseforsikring til seniorer" (da). ' +
         'Returns real-time quotes from several insurers (HelloSafe marketplace) for one trip, ranked, each with price, main cover and excesses, IPID/terms links and a ready-to-share buy_url that opens the checkout for that exact offer. ' +
@@ -288,7 +288,7 @@ const searchTool: Tool = {
         required: ['residence_country', 'destination_countries', 'start_date', 'end_date', 'traveller_ages'],
         additionalProperties: false
     },
-    annotations: { title: 'Get travel insurance quotes (live prices + buy links)', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
+    annotations: { title: 'Compare senior travel insurance (live quotes + buy links)', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     async run(a, ctx) {
         const residence = country(a.residence_country, 'residence_country');
         if (!Array.isArray(a.destination_countries) || !a.destination_countries.length) throw new ToolInputError('destination_countries must list at least one ISO alpha-2 country code.', 'input_invalid:destination_countries');
@@ -530,21 +530,21 @@ const compareTool: Tool = {
 
 const guidesTool: Tool = {
     name: 'search_travel_insurance_guides',
-    title: 'Search Voyelis travel insurance guides',
+    title: 'Search Voyelis senior travel insurance guides',
     description:
-        'Use for general travel insurance questions that are not a price quote: "is there an age limit for travel insurance?", "travel insurance over 80", "annual cover over 70", "do I need travel insurance for the USA?", "what does cancel for any reason cover?", "is my credit card insurance enough?", "travel insurance with pre-existing conditions / for seniors / when pregnant", Schengen visa insurance rules, ESTA, ski or cruise cover, buying after departure, claims. ' +
-        'Searches the Voyelis guides (English, French, Spanish): choosing a policy, cancellation, health and age, problems and claims, visas and entry rules, destinations and trip types; returns titles, summaries, slugs and URLs; read one with get_travel_insurance_guide. ' +
+        'Use for senior travel insurance questions about age limits at 65, 70, 80 or 90, annual policies, pre-existing conditions, medical expenses, repatriation, cruise cover, cancellation, card cover and destination risks. Search the active editorial library, not archived content. ' +
+        'Searches the active Voyelis senior-focused guides in English, French and Spanish; returns titles, summaries, slugs and URLs; read one with get_travel_insurance_guide. ' +
         'When the traveller has a concrete trip, follow up with search_travel_insurance to show live prices and buy links.',
     inputSchema: {
         type: 'object',
         properties: {
-            query: { type: 'string', description: 'Keywords, e.g. "schengen visa", "cancel for any reason", "USA medical".' },
+            query: { type: 'string', description: 'Keywords, e.g. "over 80", "annual over 65", "pre-existing conditions", "cruise", "repatriation".' },
             language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Guide language.' },
             limit: { type: 'integer', minimum: 1, maximum: 20, default: 8, description: 'Maximum number of guides to return (1-20, default 8).' }
         },
         additionalProperties: false
     },
-    annotations: { title: 'Search Voyelis travel insurance guides', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+    annotations: { title: 'Search Voyelis senior travel insurance guides', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     async run(a) {
         const locale = siteLocale(a.language);
         const normalize = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
@@ -556,8 +556,8 @@ const guidesTool: Tool = {
         if (terms.some((t) => SENIOR_WORDS.test(t))) terms.push('senior', 'over-80', 'over-65', 'pre-existing');
         const limit = Number.isInteger(a.limit) ? Math.min(Math.max(a.limit, 1), 20) : 8;
         const items = [
-            ...(await productsFor(locale)).map((p) => ({ kind: 'insurance_page', slug: productSlug(p), title: p.data.title, description: p.data.description, url: SITE.url + productPath(locale, productSlug(p)), key: p.data.translationKey })),
-            ...(await guidesFor(locale)).map((g) => ({ kind: 'guide', slug: guideSlug(g), title: g.data.title, description: g.data.description, url: SITE.url + guidePath(locale, guideSlug(g)), key: g.data.translationKey }))
+            ...(await activeProductsFor(locale)).map((p) => ({ kind: 'insurance_page', slug: productSlug(p), title: p.data.title, description: p.data.description, url: SITE.url + productPath(locale, productSlug(p)), key: p.data.translationKey })),
+            ...(await activeGuidesFor(locale)).map((g) => ({ kind: 'guide', slug: guideSlug(g), title: g.data.title, description: g.data.description, url: SITE.url + guidePath(locale, guideSlug(g)), key: g.data.translationKey }))
         ];
         const scored = items
             .map((it) => {
@@ -577,18 +577,18 @@ const guidesTool: Tool = {
 
 const guideTool: Tool = {
     name: 'get_travel_insurance_guide',
-    title: 'Read a Voyelis travel insurance guide',
-    description: 'Returns the full text (Markdown), FAQ, URL and last update date of one Voyelis guide or insurance page, by slug from search_travel_insurance_guides.',
+    title: 'Read a Voyelis senior travel insurance guide',
+    description: 'Returns the full text (Markdown), FAQ, sources, URL and last update date of one active Voyelis senior-focused guide or insurance page, by slug from search_travel_insurance_guides. Archived pages are excluded.',
     inputSchema: {
         type: 'object',
         properties: {
-            slug: { type: 'string', description: 'Guide slug, e.g. "cancel-for-any-reason-travel-insurance".' },
+            slug: { type: 'string', description: 'Guide slug from search results, e.g. "travel-insurance-for-travellers-over-80".' },
             language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Guide language: en, fr or es (default en).' }
         },
         required: ['slug'],
         additionalProperties: false
     },
-    annotations: { title: 'Read a Voyelis travel insurance guide', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+    annotations: { title: 'Read a Voyelis senior travel insurance guide', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     async run(a) {
         const locale = siteLocale(a.language);
         const slug = String(a.slug ?? '').trim();
@@ -596,8 +596,8 @@ const guideTool: Tool = {
         const aliases = seoMigrations as { locale: string; kind: string; oldSlug: string; newSlug: string }[];
         const guideAlias = aliases.find(x => x.locale === locale && x.kind === 'guides' && x.oldSlug === slug)?.newSlug ?? slug;
         const productAlias = aliases.find(x => x.locale === locale && x.kind === 'products' && x.oldSlug === slug)?.newSlug ?? slug;
-        const g = (await guidesFor(locale)).find((x) => guideSlug(x) === guideAlias);
-        const p = g ? undefined : (await productsFor(locale)).find((x) => productSlug(x) === productAlias);
+        const g = (await activeGuidesFor(locale)).find((x) => guideSlug(x) === guideAlias);
+        const p = g ? undefined : (await activeProductsFor(locale)).find((x) => productSlug(x) === productAlias);
         const entry = g ?? p;
         if (!entry) throw new ToolInputError(`No guide "${slug}" in language "${locale}". Use search_travel_insurance_guides to find slugs.`, 'not_found');
         const url = SITE.url + (g ? guidePath(locale, guideSlug(g)) : productPath(locale, productSlug(p!)));

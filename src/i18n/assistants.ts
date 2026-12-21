@@ -67,19 +67,19 @@ const JSON_BRIDGE = `{
 }`;
 
 const en: AssistantsCopy = {
-    seoTitle: 'Use Voyelis in your AI assistant: Claude, ChatGPT, Grok',
-    description: 'Connect Claude, ChatGPT, Grok, Cursor or any MCP client to Voyelis: compare live travel insurance quotes, see the full cover and excesses, and get the purchase link. Free, no account.',
+    seoTitle: "Senior travel insurance in your AI assistant | Voyelis",
+    description: "Connect Voyelis to your AI assistant to compare live senior travel insurance offers, check age limits, medical cover and exclusions, and get HelloSafe purchase links.",
     eyebrow: 'AI assistants',
     h1: 'Use Voyelis in your',
     accent: 'AI assistant',
-    intro: 'Add Voyelis to Claude, ChatGPT, Grok or Cursor and ask for travel insurance in plain language. Your assistant compares live offers, explains the cover and excesses, and hands you the link to buy. Free, no account, one address to paste.',
+    intro: "Add Voyelis to your MCP-compatible assistant for senior travel insurance. Compare live offers for ages 65, 70, 80 or 90, review medical limits and exclusions, and get the HelloSafe purchase link. Experiences and transfers are also available on request.",
     can: {
         title: 'What your assistant can do with Voyelis',
         items: [
             ['Compare live quotes', 'Prices come in real time from several insurers through HelloSafe, for your residence, destination, dates and the ages of everyone travelling.'],
             ['See the full cover, excesses included', 'For any offer the assistant can list every guarantee with its limit and excess, what is included and excluded, and link the IPID and policy terms.'],
             ['Get the purchase link', 'Once you pick an offer, the assistant gives you the link to that policy on HelloSafe. You enter your details and pay there, never in the chat.'],
-            ['Read the Voyelis guides', 'It can search and read our guides, for example Schengen visa insurance, cancellation cover or medical cover for the USA, and use them to answer.']
+            ['Read the Voyelis guides', 'It can search our senior guides on age limits, annual trips, medical exclusions, repatriation and cruises.']
         ]
     },
     connect: {
@@ -184,18 +184,15 @@ const en: AssistantsCopy = {
             ['get_offer_details', 'Full cover of one offer: every guarantee with its limit and excess, inclusions, exclusions and the IPID and policy terms.'],
             ['get_purchase_link', 'The HelloSafe link to buy the offer you chose.'],
             ['search_travel_insurance_guides', 'Searches the Voyelis guides and insurance pages.'],
-            ['get_travel_insurance_guide', 'Reads one guide in full.']
+            ['get_travel_insurance_guide', 'Reads one active senior guide in full.'],
+            ['search_experiences', 'Finds complementary Viator activities, tickets and transfers with booking links.'],
+            ['get_experience', 'Reads the experience details and booking conditions.']
         ]
     },
     prompts: {
         title: 'Try these prompts',
         intro: 'Copy one into your assistant once Voyelis is connected.',
-        items: [
-            'Compare travel insurance for two adults (35 and 33) living in the UK, going to Japan from 1 to 15 February.',
-            'I live in Germany and I am going to the USA for three weeks in May with two children aged 6 and 9. Which policies cover medical expenses and what are the excesses?',
-            'Find insurance with cancellation cover for a 2,400 EUR trip from France to Thailand in March, then give me the purchase link for the cheapest offer with at least 1 million EUR of medical cover.',
-            'What is “cancel for any reason” insurance, and when is it worth paying for?'
-        ]
+        items: ["Compare travel insurance for a UK couple aged 72 and 75 visiting Spain from 1 to 14 March 2027. Show price, medical limits, repatriation and exclusions.", "I live in France and am 85. Find current offers for Japan from 1 to 21 April 2027.", "Compare annual multi-trip insurance for a retired couple aged 68 and 71 in Spain. Ask about residence, destinations and dates.", "What policy conditions should I check for pre-existing medical conditions and a cruise?"]
     },
     purchase: {
         title: 'How buying works',
@@ -223,19 +220,19 @@ const en: AssistantsCopy = {
 };
 
 const fr: AssistantsCopy = {
-    seoTitle: 'Voyelis dans votre assistant IA : Claude, ChatGPT, Grok',
-    description: 'Connectez Claude, ChatGPT, Grok, Cursor ou tout client MCP à Voyelis : comparez des assurances voyage en temps réel, consultez garanties et franchises, obtenez le lien de souscription. Gratuit, sans compte.',
+    seoTitle: "Assurance voyage senior dans votre assistant IA | Voyelis",
+    description: "Connectez Voyelis à votre assistant IA pour comparer les assurances voyage seniors, vérifier limites d’âge, garanties et exclusions, et obtenir le lien HelloSafe.",
     eyebrow: 'Assistants IA',
     h1: 'Utilisez Voyelis dans votre',
     accent: 'assistant IA',
-    intro: 'Ajoutez Voyelis à Claude, ChatGPT, Grok ou Cursor et demandez une assurance voyage en langage naturel. Votre assistant compare les offres en temps réel, explique les garanties et les franchises, puis vous donne le lien pour souscrire. Gratuit, sans compte, une seule adresse à coller.',
+    intro: "Ajoutez Voyelis à votre assistant compatible MCP pour comparer des assurances voyage seniors à 65, 70, 80 ou 90 ans. Consultez frais médicaux et exclusions puis obtenez un lien HelloSafe. Activités et transferts disponibles sur demande.",
     can: {
         title: 'Ce que votre assistant peut faire avec Voyelis',
         items: [
             ['Comparer des offres en direct', 'Les prix arrivent en temps réel de plusieurs assureurs via HelloSafe, selon votre pays de résidence, votre destination, vos dates et l’âge de chaque voyageur.'],
             ['Voir toutes les garanties, franchises comprises', 'Pour chaque offre, l’assistant peut lister chaque garantie avec son plafond et sa franchise, ce qui est inclus ou exclu, et renvoyer vers l’IPID et les conditions générales.'],
             ['Obtenir le lien de souscription', 'Une fois l’offre choisie, l’assistant vous donne le lien vers ce contrat sur HelloSafe. Vous saisissez vos informations et payez là-bas, jamais dans la conversation.'],
-            ['Lire les guides Voyelis', 'Il peut chercher et lire nos guides, par exemple sur l’assurance visa Schengen, l’annulation ou les frais médicaux aux États-Unis, et s’en servir pour répondre.']
+            ['Lire les guides Voyelis', 'Il peut consulter nos guides seniors : limites d’âge, contrats annuels, exclusions médicales, rapatriement et croisières.']
         ]
     },
     connect: {
@@ -340,18 +337,15 @@ const fr: AssistantsCopy = {
             ['get_offer_details', 'Toutes les garanties d’une offre avec plafond et franchise, inclusions, exclusions, IPID et conditions.'],
             ['get_purchase_link', 'Le lien HelloSafe pour souscrire l’offre choisie.'],
             ['search_travel_insurance_guides', 'Cherche dans les guides et pages assurance de Voyelis.'],
-            ['get_travel_insurance_guide', 'Lit un guide en entier.']
+            ['get_travel_insurance_guide', 'Lit un guide en entier.'],
+            ['search_experiences', 'Recherche des visites, activités et transferts complémentaires sur Viator.'],
+            ['get_experience', 'Affiche les détails et conditions de réservation.']
         ]
     },
     prompts: {
         title: 'Quelques demandes à essayer',
         intro: 'Copiez-en une dans votre assistant une fois Voyelis connecté.',
-        items: [
-            'Compare les assurances voyage pour deux adultes (35 et 33 ans) résidant en France, qui partent au Japon du 1er au 15 février.',
-            'J’habite en Belgique et je pars trois semaines aux États-Unis en mai avec deux enfants de 6 et 9 ans. Quels contrats couvrent les frais médicaux, et quelles sont les franchises ?',
-            'Trouve une assurance avec annulation pour un voyage en Thaïlande en mars (2 400 EUR, résidence en France), puis donne-moi le lien de souscription de l’offre la moins chère avec au moins 1 million d’euros de frais médicaux.',
-            'Qu’est-ce qu’une assurance annulation « toutes causes » et dans quel cas vaut-elle le coup ?'
-        ]
+        items: ["Compare les assurances pour un couple résidant en France, âgé de 72 et 75 ans, en Espagne du 1 au 14 mars 2027.", "J’ai 85 ans et je réside en France. Quelles offres pour le Japon du 1 au 21 avril 2027 ?", "Compare une assurance annuelle pour des retraités de 68 et 71 ans. Demande-moi les informations manquantes.", "Quels points vérifier pour des antécédents médicaux et une croisière ?"]
     },
     purchase: {
         title: 'Comment se passe la souscription',
@@ -379,19 +373,19 @@ const fr: AssistantsCopy = {
 };
 
 const es: AssistantsCopy = {
-    seoTitle: 'Usa Voyelis en tu asistente de IA: Claude, ChatGPT, Grok',
-    description: 'Conecta Claude, ChatGPT, Grok, Cursor o cualquier cliente MCP a Voyelis: compara seguros de viaje en tiempo real, consulta coberturas y franquicias y obtén el enlace de contratación. Gratis y sin cuenta.',
+    seoTitle: "Seguro de viaje sénior en tu asistente IA | Voyelis",
+    description: "Conecta Voyelis a tu asistente IA para comparar seguros de viaje para mayores, límites de edad, coberturas y exclusiones, con enlaces HelloSafe.",
     eyebrow: 'Asistentes de IA',
     h1: 'Usa Voyelis en tu',
     accent: 'asistente de IA',
-    intro: 'Añade Voyelis a Claude, ChatGPT, Grok o Cursor y pide tu seguro de viaje con tus propias palabras. Tu asistente compara ofertas en tiempo real, te explica las coberturas y las franquicias y te da el enlace para contratar. Gratis, sin cuenta y con una sola dirección que pegar.',
+    intro: "Añade Voyelis a tu asistente compatible con MCP y compara seguros de viaje para mayores de 65, 70, 80 o 90 años. Revisa coberturas y exclusiones y obtén el enlace HelloSafe. Actividades y traslados también disponibles.",
     can: {
         title: 'Qué puede hacer tu asistente con Voyelis',
         items: [
             ['Comparar ofertas en directo', 'Los precios llegan en tiempo real de varias aseguradoras a través de HelloSafe, según tu país de residencia, el destino, las fechas y la edad de cada viajero.'],
             ['Ver toda la cobertura, franquicias incluidas', 'De cada oferta, el asistente puede listar todas las garantías con su límite y su franquicia, lo incluido y lo excluido, y enlazar el IPID y las condiciones de la póliza.'],
             ['Obtener el enlace de contratación', 'Cuando eliges una oferta, el asistente te da el enlace a esa póliza en HelloSafe. Allí introduces tus datos y pagas, nunca en el chat.'],
-            ['Leer las guías de Voyelis', 'Puede buscar y leer nuestras guías, por ejemplo sobre el seguro para el visado Schengen, la cancelación o la cobertura médica en Estados Unidos, y usarlas para responderte.']
+            ['Leer las guías de Voyelis', 'Puede consultar nuestras guías para mayores: límites de edad, seguro anual, exclusiones médicas, repatriación y cruceros.']
         ]
     },
     connect: {
@@ -496,18 +490,15 @@ const es: AssistantsCopy = {
             ['get_offer_details', 'Todas las garantías de una oferta con límite y franquicia, inclusiones, exclusiones, IPID y condiciones.'],
             ['get_purchase_link', 'El enlace de HelloSafe para contratar la oferta elegida.'],
             ['search_travel_insurance_guides', 'Busca en las guías y páginas de seguros de Voyelis.'],
-            ['get_travel_insurance_guide', 'Lee una guía completa.']
+            ['get_travel_insurance_guide', 'Lee una guía completa.'],
+            ['search_experiences', 'Busca actividades, entradas y traslados complementarios en Viator.'],
+            ['get_experience', 'Consulta los detalles y condiciones de reserva.']
         ]
     },
     prompts: {
         title: 'Prueba con estas peticiones',
         intro: 'Copia una en tu asistente cuando Voyelis esté conectado.',
-        items: [
-            'Compara seguros de viaje para dos adultos (35 y 33 años) que viven en España y viajan a Japón del 1 al 15 de febrero.',
-            'Vivo en México y voy tres semanas a Estados Unidos en mayo con dos niños de 6 y 9 años. ¿Qué pólizas cubren los gastos médicos y qué franquicias tienen?',
-            'Busca un seguro con cancelación para un viaje a Tailandia en marzo (2.400 EUR, residencia en España) y dame el enlace de contratación de la oferta más barata con al menos 1 millón de euros de cobertura médica.',
-            '¿Qué es un seguro de cancelación «por cualquier causa» y cuándo merece la pena?'
-        ]
+        items: ["Compara seguros para una pareja de 72 y 75 años residente en España que viaja a Japón del 1 al 14 de marzo de 2027.", "Tengo 85 años y vivo en Francia. ¿Qué ofertas hay para Italia del 1 al 21 de abril de 2027?", "Compara seguro anual para jubilados de 68 y 71 años. Pregunta por los datos que falten.", "¿Qué condiciones debo revisar para enfermedades preexistentes y cruceros?"]
     },
     purchase: {
         title: 'Cómo se contrata',

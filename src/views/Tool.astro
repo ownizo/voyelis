@@ -9,7 +9,7 @@ import { TOOLS, TOOLS_UI, TOOL_KEYS, ENTRY_CHECKED, ENTRY_RULES, ENTRY_UI, TRAVE
 import { t } from '../i18n/ui';
 import { eeat, AUTHOR_NAME } from '../i18n/eeat';
 import { countries } from '../lib/countries';
-import { guidesFor } from '../lib/content';
+import { activeGuidesFor } from '../lib/content';
 import { absoluteUrl, breadcrumbLd, personLd } from '../lib/seo';
 import { SITE } from '../site';
 
@@ -24,8 +24,8 @@ const intl = LOCALE_META[locale].intl;
 const self = toolPath(locale, tool);
 const compare = pagePath('compare', locale);
 const list = countries(intl);
-const all = await guidesFor(locale);
-const guides = def.guides.map((k) => all.find((p) => p.data.translationKey === k)!);
+const all = await activeGuidesFor(locale);
+const guides = def.guides.map((k) => all.find((p) => p.data.translationKey === k)).filter((p): p is (typeof all)[number] => !!p);
 const checked = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(ENTRY_CHECKED));
 // Thresholds of the card check and flight compensation are in euros; sums of the visitor's own costs are in the usual currency.
 const currency = locale === 'en' && (tool === 'cancellation' || tool === 'annual') ? 'GBP' : 'EUR';
@@ -283,3 +283,4 @@ const purpose = tool === 'cancellation' || tool === 'annual' ? `?purpose=${tool}
         });
     }
 </script>
+

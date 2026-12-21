@@ -4,22 +4,22 @@ import type { Locale } from './routes';
 
 const en = {
     meta: {
-        homeTitle: 'Travel Insurance Comparison: Cover & Prices | Voyelis',
+        homeTitle: "Senior Travel Insurance Over 65, 70, 80 & 90 | Voyelis",
         homeDescription:
-            'Compare travel insurance prices, medical cover, exclusions and cancellation options for your age, destination and dates. Free comparison.',
+            "Compare travel insurance for seniors aged 65, 70, 80 and 90+. Check live prices, age limits, medical cover and exclusions before buying.",
         skip: 'Skip to content'
     },
     brand: {
-        slogan: 'Go further. Fully covered.',
-        tagline: 'The travel insurance comparison that puts protection before price.'
+        slogan: "Travel well at every age.",
+        tagline: "Travel insurance comparison focused on travellers aged 65 and over."
     },
     nav: { compare: 'Compare', guides: 'Guides', about: 'About us', insurance: 'Travel insurance', simulator: 'Medical cover calculator', cta: 'See my price', menu: 'Open menu', language: 'Language' },
     langSuggest: { text: 'This page is also available in English.', go: 'Switch', dismiss: 'Dismiss' },
     home: {
-        eyebrow: 'Compare cover before you travel',
-        title: 'Find travel insurance',
-        accent: 'that fits your trip',
-        intro: 'Start with your destination, travel dates and age. Compare available prices alongside medical limits, cancellation options and exclusions, rather than choosing a policy on price alone. The comparison is free and does not ask for your name or telephone number.',
+        eyebrow: "Travel insurance for older travellers",
+        title: "Travel insurance for seniors",
+        accent: "over 65, 70, 80 & 90",
+        intro: "Compare offers for your actual age and country of residence, including medical limits, exclusions and repatriation. Availability varies by traveller and trip.",
         trust: ['Free comparison without a name or phone number', 'Compare available offers from several insurers', 'Review the policy documents before choosing'],
         formTitle: 'See my price',
         broker: 'Policies are sold by HelloSafe, a regulated insurance broker (ORIAS no. 21008038). We earn a commission if you buy, at no extra cost to you.',
@@ -51,24 +51,18 @@ const en = {
             ['Personal liability', 'Check what accidental damage to other people or their property the contract covers.'],
             ['Assistance 24/7', 'Keep the assistance contact details accessible and check the procedure for authorisation or payment of eligible expenses.']
         ],
-        typesEyebrow: 'Choose by traveller and trip',
-        typesTitle: 'Find the right starting point',
-        typesAccent: 'for your situation',
-        types: [
-            ['Senior travellers', 'Check age eligibility, medical history and trip duration before choosing cover.', 'product:senior|leisure'],
-            ['Holidays', 'Compare a policy for a city break, a holiday or a longer single trip.', 'leisure'],
-            ['Annual multi-trip', 'Check whether an annual policy fits your destinations and each planned trip length.', 'annual'],
-            ['Schengen visa', 'Check the visa requirements and whether the insurance certificate meets them.', 'schengen'],
-            ['Cancellation only', 'Check the prepaid, non-refundable expenses and covered cancellation reasons.', 'cancellation'],
-            ['Students and interns', 'Compare options for studying abroad, Erasmus or internships.', 'study'],
-            ['Digital nomads', 'Check suitable options and eligibility for long stays and remote work abroad.', 'nomad']
-        ],
+        typesEyebrow: "Travel in retirement",
+        typesTitle: "Find cover",
+        typesAccent: "for your plans",
+        types: [["Over 65 and 70", "Check age limits, medical cover and exclusions.", "product:senior"], ["Over 80 and 90", "Check offers for your exact age and residence.", "key:over-80"], ["Annual multi-trip", "Compare maximum trip length and age conditions.", "key:annual-over-65"], ["Pre-existing conditions", "Check disclosure rules and policy exclusions.", "key:pre-existing"], ["Cruise holidays", "Check cruise-specific exclusions and evacuation.", "key:cruise"], ["Long stays", "Check maximum stay duration and eligibility.", "product:long-stay"]],
         guidesEyebrow: 'Practical guides',
         guidesTitle: 'Know what to check',
         guidesAccent: 'before you book',
         guidesAll: 'Explore all guides',
-        faqTitle: 'Questions before comparing travel insurance',
+        faqTitle: "Senior travel insurance questions",
         faqs: [
+            ["Can I find cover at age 80 or 90?", "Some offers may accept older travellers. Compare using your actual age and country of residence; the results and policy conditions determine eligibility."],
+            ["Does insurance cover existing medical conditions?", "It depends on the policy and the condition. Check exclusions, stability requirements and disclosure rules with the insurer. Never assume a condition is covered."],
             ['Who sells the insurance compared on Voyelis?', 'HelloSafe (HELLO SAFE SAS), a regulated insurance broker registered in France with ORIAS no. 21008038, handles the insurance purchase, payment and customer service. Voyelis is a digital marketing and comparison platform that brings offers together.'],
             ['Does it cost anything to compare?', 'No. The comparison is free and we do not ask for your name or telephone number. You can optionally leave an email address after seeing offers if you want a reminder.'],
             ['Can I sort offers by medical cover?', 'The comparison is provided by HelloSafe. Offers are listed by price by default, and you can sort them by cover at any time. Voyelis does not influence the order.'],
@@ -94,20 +88,20 @@ const en = {
         privacy: 'We use your address only to send this comparison and one reminder about it, then delete it after 30 days.'
     },
     compare: {
-        title: 'Compare travel insurance',
-        description: 'Compare travel insurance prices and cover in real time: medical expenses, repatriation, cancellation and baggage. Free, no personal details.',
+        title: "Compare senior travel insurance",
+        description: "Compare live travel insurance offers for older travellers; check medical limits, excesses, cancellation and repatriation. Other ages welcome.",
         eyebrow: 'Compare',
-        h1: 'Compare travel insurance',
+        h1: "Compare senior travel insurance",
         accent: 'in real time',
-        intro: 'Enter your trip details to see the policies available and compare their medical cover, not just the price. Quote and purchase happen right here, through HelloSafe.'
+        intro: "Enter every traveller’s exact age, residence, trip dates and destination. Compare available offers and their exclusions; buy through HelloSafe."
     },
     guides: {
-        title: 'Travel insurance guides',
-        description: 'Practical guides to travel insurance: what it covers, cancellation, Schengen visa, the United States, annual policies, credit cards and costs.',
+        title: "Senior travel insurance guides | Voyelis",
+        description: "Guides for older travellers: age limits, annual cover, pre-existing conditions, cruises, medical expenses and repatriation.",
         eyebrow: 'Guides',
-        h1: 'Travel insurance,',
-        accent: 'clearly explained',
-        intro: 'Plain-language guides to choose the right cover, avoid the classic exclusions and know what to do if something goes wrong.',
+        h1: "Senior travel insurance,",
+        accent: "clearly explained",
+        intro: "Check eligibility, medical exclusions and trip duration before choosing an insurance policy. Start with age-specific guides.",
         all: 'All',
         minRead: 'min read',
         inThisGuide: 'In this guide',
@@ -118,11 +112,11 @@ const en = {
     },
     about: {
         title: 'About Voyelis',
-        description: 'Voyelis is a digital marketing and comparison platform for travel insurance. Policies are sold by HelloSafe. Contact: info@voyelis.com.',
+        description: "Voyelis specialises in senior travel insurance comparison. Policies are distributed by HelloSafe; Voyelis is a marketing platform.",
         eyebrow: 'About us',
-        h1: 'Travel insurance compared',
-        accent: 'with judgement',
-        intro: 'Voyelis was born from a simple conviction: a travel policy is only worth the assistance you get on the day you need it. That is why we put protection before price.',
+        h1: "Senior travel insurance",
+        accent: "compared with care",
+        intro: "Our focus is travellers aged 65 and over. We use dated quote records and policy information to help you compare eligibility, medical cover and exclusions before you buy.",
         p1: 'Voyelis is a <strong>digital marketing and information platform</strong> for travel insurance, run by {operator}, part of the Ownizo group. We publish practical guides and let you compare the cover and prices of several insurers on one page, in three languages.',
         p2: '<strong>Compare here for free, buy securely from a licensed broker.</strong> The policies shown are sold by {partnerLegal} ("{partner}"), an insurance broker registered in France with ORIAS under no. {orias}. When you choose an offer, purchase, payment and customer service take place on the {partner} platform, and your contract is with the insurer named in the offer.',
         p3: 'We are paid by {partner} for each policy purchased through the site. This never changes the order: the comparison is provided by HelloSafe, and you can sort offers by price or by cover.',
@@ -185,12 +179,12 @@ const en = {
         disclosureLink: 'About Voyelis'
     },
     insurance: {
-        title: 'Travel insurance by traveller profile',
-        description: 'Travel insurance for families, seniors, students, digital nomads, long stays and adventure sports: what to check and live comparison.',
+        title: "Senior travel insurance options | Voyelis",
+        description: "Senior travel insurance and long-stay options: check age limits, medical expenses, repatriation and cancellation.",
         eyebrow: 'Travel insurance',
-        h1: 'Cover that fits',
-        accent: 'the way you travel',
-        intro: 'Each profile has its own risks: age, length of stay, activities, children. Choose yours to see what to check and compare the offers available.',
+        h1: "Travel insurance",
+        accent: "for your retirement journeys",
+        intro: "Start with the age-specific guide and compare available cover for your dates, residence and destination.",
         cardCta: 'See and compare',
         formEyebrow: 'Live comparison',
         formTitle: 'Compare offers for this profile',
@@ -243,22 +237,22 @@ export type UI = typeof en;
 
 const fr: UI = {
     meta: {
-        homeTitle: 'Comparateur d’assurance voyage : garanties et prix | Voyelis',
+        homeTitle: "Assurance voyage senior 65, 70, 80 et 90 ans | Voyelis",
         homeDescription:
-            'Comparez les tarifs, frais médicaux, annulation et exclusions selon votre âge, votre destination et vos dates. Comparaison gratuite.',
+            "Comparez les assurances voyage seniors dès 65 ans : devis, âge limite, frais médicaux, rapatriement et exclusions.",
         skip: 'Aller au contenu'
     },
     brand: {
-        slogan: 'Partez loin. Partez couvert.',
-        tagline: 'Le comparateur d’assurances voyage qui place la protection avant le prix.'
+        slogan: "Voyagez à tout âge.",
+        tagline: "Le comparateur d’assurance voyage spécialisé pour les voyageurs de 65 ans et plus."
     },
     nav: { compare: 'Comparer', guides: 'Guides', about: 'À propos', insurance: 'Assurance voyage', simulator: 'Simulateur frais médicaux', cta: 'Voir mon prix', menu: 'Ouvrir le menu', language: 'Langue' },
     langSuggest: { text: 'Cette page existe aussi en français.', go: 'Changer', dismiss: 'Fermer' },
     home: {
-        eyebrow: 'Comparez avant de réserver',
-        title: 'Assurance voyage : comparez',
-        accent: 'les garanties adaptées à votre séjour',
-        intro: 'Indiquez votre destination, vos dates et votre âge pour comparer les tarifs et les garanties disponibles : frais médicaux, rapatriement, annulation et exclusions. La comparaison est gratuite, sans demander votre nom ni votre numéro de téléphone.',
+        eyebrow: "Assurance voyage senior",
+        title: "Assurance voyage senior",
+        accent: "65, 70, 80 et 90 ans",
+        intro: "Comparez les offres selon votre âge exact et votre résidence. Vérifiez les frais médicaux, exclusions et conditions de rapatriement.",
         trust: ['Comparaison gratuite, sans nom ni téléphone', 'Offres disponibles de plusieurs assureurs', 'Documents contractuels à consulter avant de choisir'],
         formTitle: 'Voir mon prix',
         broker: 'Les contrats sont vendus par HelloSafe, courtier en assurance immatriculé à l’ORIAS sous le n° 21008038. Nous percevons une commission si vous souscrivez, sans frais supplémentaires pour vous.',
@@ -290,24 +284,18 @@ const fr: UI = {
             ['Responsabilité civile', 'Vérifiez les dommages accidentels causés à autrui ou à ses biens pris en charge par le contrat.'],
             ['Assistance 24 h/24', 'Gardez les coordonnées de l’assistance et renseignez-vous sur les démarches en cas de soins ou de demande d’accord préalable.']
         ],
-        typesEyebrow: 'Selon votre profil et votre voyage',
-        typesTitle: 'Trouvez où commencer',
-        typesAccent: 'selon votre situation',
-        types: [
-            ['Voyageurs seniors', 'Vérifiez l’âge admissible, les antécédents médicaux et la durée du séjour.', 'product:senior|leisure'],
-            ['Vacances', 'Comparez les offres pour un week-end, des vacances ou un séjour ponctuel plus long.', 'leisure'],
-            ['Assurance annuelle multivoyages', 'Vérifiez les destinations et la durée maximale de chaque déplacement.', 'annual'],
-            ['Visa Schengen', 'Vérifiez les exigences du visa et la conformité de l’attestation au dossier.', 'schengen'],
-            ['Annulation seule', 'Examinez les frais non remboursables et les motifs d’annulation couverts.', 'cancellation'],
-            ['Étudiants et stagiaires', 'Comparez les options pour des études à l’étranger, Erasmus ou un stage.', 'study'],
-            ['Nomades numériques', 'Vérifiez les conditions d’admission et la durée pour un long séjour ou du télétravail.', 'nomad']
-        ],
+        typesEyebrow: "Voyager à la retraite",
+        typesTitle: "Choisissez une assurance",
+        typesAccent: "adaptée à votre séjour",
+        types: [["Après 65 et 70 ans", "Vérifiez l’âge limite et les exclusions médicales.", "product:senior"], ["Après 80 et 90 ans", "Comparez selon votre âge exact et votre résidence.", "key:over-80"], ["Assurance annuelle", "Vérifiez la durée maximale de chaque voyage.", "key:annual-over-65"], ["Antécédents médicaux", "Vérifiez les déclarations et exclusions du contrat.", "key:pre-existing"], ["Croisières", "Vérifiez les exclusions et l’évacuation en mer.", "key:cruise"], ["Longs séjours", "Vérifiez la durée maximale et l’éligibilité.", "product:long-stay"]],
         guidesEyebrow: 'Conseils pratiques',
         guidesTitle: 'Les points à vérifier',
         guidesAccent: 'avant de réserver',
         guidesAll: 'Consulter tous les guides',
-        faqTitle: 'Vos questions avant de comparer',
+        faqTitle: "Questions sur l’assurance voyage senior",
         faqs: [
+            ["Peut-on être assuré à 80 ou 90 ans ?", "Certaines offres peuvent accepter les voyageurs âgés. Comparez selon votre âge exact et votre résidence ; les conditions des contrats déterminent l’éligibilité."],
+            ["Les maladies préexistantes sont-elles couvertes ?", "Cela dépend du contrat et de l’affection. Vérifiez exclusions, stabilité et obligations de déclaration auprès de l’assureur."],
             ['Qui vend les contrats comparés sur Voyelis ?', 'HelloSafe (HELLO SAFE SAS), courtier en assurance immatriculé à l’ORIAS sous le n° 21008038, gère la souscription, le paiement et le service client. Voyelis est une plateforme de marketing digital et de comparaison qui réunit les offres.'],
             ['La comparaison est-elle payante ?', 'Non. La comparaison est gratuite et ne demande ni nom ni numéro de téléphone. Après avoir consulté les offres, vous pouvez laisser votre adresse e-mail si vous souhaitez un rappel.'],
             ['Puis-je classer les offres par couverture médicale ?', 'Le comparateur est fourni par HelloSafe. Par défaut, les offres sont affichées par prix, et vous pouvez les trier par garanties à tout moment. Voyelis n’influence pas l’ordre.'],
@@ -333,20 +321,20 @@ const fr: UI = {
         privacy: 'Nous utilisons votre adresse uniquement pour vous envoyer cette comparaison et un rappel, puis nous la supprimons après 30 jours.'
     },
     compare: {
-        title: 'Comparer les assurances voyage',
-        description: 'Comparez en temps réel les prix et garanties des assurances voyage : frais médicaux, rapatriement, annulation et bagages. Gratuit, sans données personnelles.',
+        title: "Comparer les assurances voyage seniors",
+        description: "Comparez les offres selon votre âge et vérifiez frais médicaux, franchises, rapatriement et annulation.",
         eyebrow: 'Comparer',
-        h1: 'Comparez les assurances voyage',
+        h1: "Comparez les assurances voyage seniors",
         accent: 'en temps réel',
-        intro: 'Renseignez votre voyage pour voir les contrats disponibles et comparer leur couverture médicale, pas seulement le prix. Devis et souscription se font ici même, via HelloSafe.'
+        intro: "Indiquez les âges exacts, la résidence, les dates et la destination. Comparez les offres et exclusions ; souscrivez via HelloSafe."
     },
     guides: {
-        title: 'Guides de l’assurance voyage',
-        description: 'Guides pratiques sur l’assurance voyage : garanties, annulation, visa Schengen, États-Unis, contrats annuels, cartes bancaires et prix.',
+        title: "Guides assurance voyage senior | Voyelis",
+        description: "Guides seniors : limites d’âge, assurance annuelle, antécédents, croisières, frais médicaux et rapatriement.",
         eyebrow: 'Guides',
-        h1: 'L’assurance voyage,',
-        accent: 'expliquée clairement',
-        intro: 'Des guides simples pour choisir la bonne couverture, éviter les exclusions classiques et savoir quoi faire en cas de pépin.',
+        h1: "Assurance voyage senior,",
+        accent: "clairement expliquée",
+        intro: "Vérifiez l’âge admissible, les exclusions médicales et la durée du séjour. Commencez par les guides adaptés aux seniors.",
         all: 'Tous',
         minRead: 'min de lecture',
         inThisGuide: 'Dans ce guide',
@@ -357,11 +345,11 @@ const fr: UI = {
     },
     about: {
         title: 'À propos de Voyelis',
-        description: 'Voyelis est une plateforme de marketing digital et de comparaison d’assurances voyage. Les contrats sont vendus par HelloSafe. Contact : info@voyelis.com.',
+        description: "Voyelis est un comparateur spécialisé dans l’assurance voyage senior. Les contrats sont distribués par HelloSafe.",
         eyebrow: 'À propos',
-        h1: 'Comparer l’assurance voyage',
-        accent: 'avec discernement',
-        intro: 'Voyelis est né d’une conviction simple : une assurance voyage ne vaut que l’assistance reçue le jour où l’on en a besoin. C’est pourquoi nous plaçons la protection avant le prix.',
+        h1: "Assurance voyage senior",
+        accent: "comparée avec attention",
+        intro: "Notre spécialité : les voyageurs de 65 ans et plus. Nos relevés de devis datés aident à comparer l’éligibilité, les frais médicaux et les exclusions.",
         p1: 'Voyelis est une <strong>plateforme de marketing digital et d’information</strong> sur l’assurance voyage, exploitée par {operator}, société du groupe Ownizo. Nous publions des guides pratiques et permettons de comparer sur une seule page les garanties et les prix de plusieurs assureurs, en trois langues.',
         p2: '<strong>Comparez gratuitement ici, souscrivez en toute sécurité auprès d’un courtier immatriculé.</strong> Les contrats présentés sont commercialisés par {partnerLegal} (« {partner} »), courtier en assurance immatriculé à l’ORIAS sous le n° {orias}. Lorsque vous choisissez une offre, la souscription, le paiement et le service client ont lieu sur la plateforme {partner}, et votre contrat est conclu avec l’assureur indiqué dans l’offre.',
         p3: 'Nous sommes rémunérés par {partner} pour chaque contrat souscrit via le site. Cela ne modifie jamais l’ordre : le comparateur est fourni par HelloSafe, et vous pouvez trier les offres par prix ou par garanties.',
@@ -424,12 +412,12 @@ const fr: UI = {
         disclosureLink: 'À propos de Voyelis'
     },
     insurance: {
-        title: 'Assurance voyage selon votre profil',
-        description: 'Assurance voyage pour familles, seniors, étudiants, nomades digitaux, longs séjours et sports d’aventure : points à vérifier et comparaison en direct.',
+        title: "Assurance voyage senior et longs séjours | Voyelis",
+        description: "Comparez les assurances voyage seniors et longs séjours : âge limite, frais médicaux, rapatriement et annulation.",
         eyebrow: 'Assurance voyage',
-        h1: 'Une protection adaptée',
-        accent: 'à votre façon de voyager',
-        intro: 'Chaque profil a ses risques : âge, durée, activités, enfants. Choisissez le vôtre pour voir ce qu’il faut vérifier et comparer les offres disponibles.',
+        h1: "Assurance voyage",
+        accent: "pour vos voyages à la retraite",
+        intro: "Consultez les guides par âge pour comparer les offres selon votre résidence, votre destination et vos dates.",
         cardCta: 'Voir et comparer',
         formEyebrow: 'Comparaison en direct',
         formTitle: 'Comparer les offres pour ce profil',
@@ -480,22 +468,22 @@ const fr: UI = {
 
 const es: UI = {
     meta: {
-        homeTitle: 'Seguro de viaje: compara coberturas y precios | Voyelis',
+        homeTitle: "Seguro de viaje mayores de 65, 70, 80 y 90 | Voyelis",
         homeDescription:
-            'Compara seguros de viaje según tu edad, destino y fechas. Revisa límites médicos, repatriación, cancelación y exclusiones. Comparación gratuita.',
+            "Compara seguros de viaje para mayores de 65, 70, 80 y 90 años: precios, límites de edad, gastos médicos y exclusiones.",
         skip: 'Ir al contenido'
     },
     brand: {
-        slogan: 'Viaja más lejos. Siempre cubierto.',
-        tagline: 'El comparador de seguros de viaje que pone la protección por delante del precio.'
+        slogan: "Viaja a cualquier edad.",
+        tagline: "El comparador de seguros de viaje especializado en viajeros mayores de 65 años."
     },
     nav: { compare: 'Comparar', guides: 'Guías', about: 'Quiénes somos', insurance: 'Seguro de viaje', simulator: 'Simulador de cobertura médica', cta: 'Ver mi precio', menu: 'Abrir menú', language: 'Idioma' },
     langSuggest: { text: 'Esta página también está en español.', go: 'Cambiar', dismiss: 'Cerrar' },
     home: {
-        eyebrow: 'Compara antes de viajar',
-        title: 'Encuentra un seguro de viaje',
-        accent: 'que encaje con tus planes',
-        intro: 'Indica tu residencia, destino, fechas y edad de los viajeros. Compara los precios disponibles con los límites de gastos médicos, la repatriación, la cancelación y las exclusiones, en lugar de elegir solo por el precio. Consultar las ofertas es gratuito y no requiere nombre ni teléfono.',
+        eyebrow: "Seguros para viajeros sénior",
+        title: "Seguro de viaje para mayores",
+        accent: "de 65, 70, 80 y 90 años",
+        intro: "Compara ofertas según tu edad exacta y residencia. Revisa gastos médicos, exclusiones y condiciones de repatriación.",
         trust: ['Comparación gratuita sin nombre ni teléfono', 'Ofertas disponibles de varias aseguradoras', 'Consulta las condiciones de la póliza antes de elegir'],
         formTitle: 'Ver mi precio',
         broker: 'Las pólizas las vende HelloSafe, corredor de seguros inscrito en el ORIAS con el n.º 21008038. Recibimos una comisión si contratas, sin coste adicional para ti.',
@@ -527,24 +515,18 @@ const es: UI = {
             ['Responsabilidad civil', 'Consulta qué daños involuntarios a terceros o sus bienes cubre el contrato y en qué condiciones.'],
             ['Asistencia 24 h', 'Ten a mano sus datos de contacto y comprueba el procedimiento para solicitar atención, autorización o reembolso.']
         ],
-        typesEyebrow: 'Según tu perfil',
-        typesTitle: 'Un punto de partida',
-        typesAccent: 'para cada tipo de viaje',
-        types: [
-            ['Viajeros mayores', 'Revisa la edad admisible, los antecedentes médicos y la duración de la estancia.', 'product:senior|leisure'],
-            ['Vacaciones', 'Compara opciones para escapadas, vacaciones o un viaje puntual más largo.', 'leisure'],
-            ['Anual multiviaje', 'Comprueba si se ajusta a tus destinos y a la duración máxima de cada viaje.', 'annual'],
-            ['Visado Schengen', 'Contrasta los requisitos de tu visado y las características del certificado de seguro.', 'schengen'],
-            ['Solo cancelación', 'Examina los gastos anticipados no recuperables y los motivos de cancelación cubiertos.', 'cancellation'],
-            ['Estudiantes y prácticas', 'Consulta opciones para estudios en el extranjero, Erasmus o prácticas.', 'study'],
-            ['Nómadas digitales', 'Comprueba los requisitos para estancias prolongadas y teletrabajo fuera de tu residencia habitual.', 'nomad']
-        ],
+        typesEyebrow: "Viajar en la jubilación",
+        typesTitle: "Encuentra cobertura",
+        typesAccent: "para tus planes",
+        types: [["Mayores de 65 y 70", "Revisa la edad límite y las exclusiones médicas.", "product:senior"], ["Mayores de 80 y 90", "Compara según tu edad exacta y residencia.", "key:over-80"], ["Seguro anual", "Revisa la duración máxima de cada viaje.", "key:annual-over-65"], ["Enfermedades preexistentes", "Revisa declaración y exclusiones.", "key:pre-existing"], ["Cruceros", "Revisa exclusiones y evacuación marítima.", "key:cruise"], ["Largas estancias", "Comprueba duración máxima y elegibilidad.", "product:long-stay"]],
         guidesEyebrow: 'Información práctica',
         guidesTitle: 'Qué debes saber',
         guidesAccent: 'antes de reservar',
         guidesAll: 'Explorar las guías',
-        faqTitle: 'Preguntas antes de comparar seguros de viaje',
+        faqTitle: "Preguntas sobre seguros de viaje para mayores",
         faqs: [
+            ["¿Puedo contratar un seguro con 80 o 90 años?", "Algunas ofertas pueden admitir viajeros mayores. Compara según tu edad exacta y residencia; las condiciones de la póliza determinan la elegibilidad."],
+            ["¿Cubre enfermedades preexistentes?", "Depende de la póliza y la enfermedad. Confirma con la aseguradora las exclusiones, los requisitos de estabilidad y las declaraciones."],
             ['¿Quién vende las pólizas que comparo en Voyelis?', 'HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038, gestiona la contratación, el pago y la atención al cliente. Voyelis es una plataforma de marketing digital y comparación que reúne las ofertas.'],
             ['¿La comparación tiene algún coste?', 'No. Consultar las ofertas es gratuito y no te pedimos nombre ni teléfono. Puedes dejar tu correo electrónico después de verlas si deseas recibir un recordatorio.'],
             ['¿Puedo ordenar las ofertas por cobertura médica?', 'El comparador lo proporciona HelloSafe. Las ofertas se ordenan por precio de forma predeterminada y puedes clasificarlas por cobertura. Voyelis no influye en el orden.'],
@@ -570,20 +552,20 @@ const es: UI = {
         privacy: 'Usamos tu dirección solo para enviarte esta comparación y un recordatorio, y la borramos a los 30 días.'
     },
     compare: {
-        title: 'Comparar seguros de viaje',
-        description: 'Compara en tiempo real precios y coberturas de seguros de viaje: gastos médicos, repatriación, cancelación y equipaje. Gratis y sin datos personales.',
+        title: "Comparar seguros de viaje para mayores",
+        description: "Compara ofertas según la edad, gastos médicos, franquicias, repatriación y cancelación.",
         eyebrow: 'Comparar',
-        h1: 'Compara seguros de viaje',
+        h1: "Compara seguros de viaje para mayores",
         accent: 'en tiempo real',
-        intro: 'Introduce los datos de tu viaje para ver las pólizas disponibles y comparar su cobertura médica, no solo el precio. La cotización y la contratación se hacen aquí mismo, a través de HelloSafe.'
+        intro: "Indica las edades exactas, residencia, fechas y destino. Compara ofertas y exclusiones; contrata vía HelloSafe."
     },
     guides: {
-        title: 'Guías de seguros de viaje',
-        description: 'Guías prácticas sobre seguros de viaje: coberturas, cancelación, visado Schengen, Estados Unidos, pólizas anuales, tarjetas de crédito y precios.',
+        title: "Guías de seguros de viaje para mayores | Voyelis",
+        description: "Guías para mayores: límites de edad, seguro anual, enfermedades preexistentes, cruceros y repatriación.",
         eyebrow: 'Guías',
-        h1: 'El seguro de viaje,',
-        accent: 'explicado con claridad',
-        intro: 'Guías sencillas para elegir la cobertura adecuada, evitar las exclusiones típicas y saber qué hacer si algo sale mal.',
+        h1: "Seguro de viaje para mayores,",
+        accent: "bien explicado",
+        intro: "Revisa la edad admitida, las exclusiones médicas y la duración del viaje antes de elegir una póliza.",
         all: 'Todas',
         minRead: 'min de lectura',
         inThisGuide: 'En esta guía',
@@ -594,11 +576,11 @@ const es: UI = {
     },
     about: {
         title: 'Quiénes somos',
-        description: 'Voyelis es una plataforma de marketing digital y comparación de seguros de viaje. Las pólizas las vende HelloSafe. Contacto: info@voyelis.com.',
+        description: "Voyelis se especializa en comparar seguros de viaje para mayores. HelloSafe distribuye las pólizas.",
         eyebrow: 'Quiénes somos',
-        h1: 'Seguros de viaje comparados',
-        accent: 'con criterio',
-        intro: 'Voyelis nació de una convicción sencilla: un seguro de viaje solo vale la asistencia que recibes el día que la necesitas. Por eso ponemos la protección por delante del precio.',
+        h1: "Seguro de viaje para mayores",
+        accent: "comparado con cuidado",
+        intro: "Nos centramos en viajeros mayores de 65 años. Nuestros registros de cotizaciones ayudan a comparar elegibilidad, gastos médicos y exclusiones.",
         p1: 'Voyelis es una <strong>plataforma de marketing digital e información</strong> sobre seguros de viaje, gestionada por {operator}, empresa del grupo Ownizo. Publicamos guías prácticas y permitimos comparar en una sola página las coberturas y los precios de varias aseguradoras, en tres idiomas.',
         p2: '<strong>Compara gratis aquí y contrata de forma segura con un corredor registrado.</strong> Las pólizas que se muestran las comercializa {partnerLegal} («{partner}»), corredor de seguros inscrito en Francia en el ORIAS con el n.º {orias}. Cuando eliges una oferta, la contratación, el pago y la atención al cliente se realizan en la plataforma de {partner}, y tu contrato es con la aseguradora indicada en la oferta.',
         p3: 'Recibimos de {partner} una remuneración por cada póliza contratada a través del sitio. Eso nunca cambia el orden: el comparador lo ofrece HelloSafe, y puedes ordenar las ofertas por precio o por coberturas.',
@@ -661,12 +643,12 @@ const es: UI = {
         disclosureLink: 'Quiénes somos'
     },
     insurance: {
-        title: 'Seguro de viaje según tu perfil',
-        description: 'Seguro de viaje para familias, mayores, estudiantes, nómadas digitales, estancias largas y deportes de aventura: qué revisar y comparación en directo.',
+        title: "Seguros de viaje para mayores y largas estancias",
+        description: "Seguros de viaje para mayores y largas estancias: límites de edad, gastos médicos, repatriación y cancelación.",
         eyebrow: 'Seguro de viaje',
-        h1: 'Una protección a la medida',
-        accent: 'de tu forma de viajar',
-        intro: 'Cada perfil tiene sus riesgos: edad, duración, actividades, niños. Elige el tuyo para ver qué revisar y comparar las ofertas disponibles.',
+        h1: "Seguros de viaje",
+        accent: "para tus viajes de jubilación",
+        intro: "Empieza por las guías de edad y compara ofertas según tu residencia, destino y fechas.",
         cardCta: 'Ver y comparar',
         formEyebrow: 'Comparación en directo',
         formTitle: 'Comparar ofertas para este perfil',

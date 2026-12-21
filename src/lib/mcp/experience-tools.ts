@@ -45,7 +45,7 @@ const searchExperiences: Tool = {
     title: 'Search tours, tickets and things to do',
     description:
         'Find tours, attraction tickets, day trips, food and wine tours, boat trips, walking tours and airport transfers in a destination, from the Viator catalogue (300,000+ experiences, 2,500+ destinations). ' +
-        'Use it when a traveller asks what to do somewhere, wants a tour or ticket, or needs a transfer from the airport. Give a destination (city, region or country) and optionally a keyword. ' +
+        'Complementary service: use when a traveller explicitly asks for a tour, ticket or transfer. Check accessibility and mobility requirements in each listing; do not infer suitability from age. Give a destination (city, region or country) and optionally a keyword. ' +
         'Returns titles, ratings, durations, from-prices and Viator booking links. Read-only; booking and payment happen on Viator.',
     inputSchema: {
         type: 'object',
