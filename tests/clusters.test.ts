@@ -4,6 +4,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { CLUSTERS, CLUSTER_KEYS, clusterGuides, clusterOf } from '../src/data/clusters.ts';
 import { LOCALES, PAGE_PATHS } from '../src/i18n/routes.ts';
 import { ENTRY_RULES, ENTRY_UI, TOOLS, TOOLS_UI, TOOL_KEYS, toolPath } from '../src/i18n/tools.ts';
+import { EDITOR_VIEWS } from '../src/i18n/editor-views.ts';
 import { GONE } from '../netlify/lib/gone-paths.js';
 
 const keys = CLUSTER_KEYS.flatMap(clusterGuides);
@@ -62,4 +63,9 @@ test('redirects end on live pages, without chains, and removed pages are not red
 test('AI assistants can still open renamed or merged guides by their old slug', () => {
     const aliases = JSON.parse(readFileSync(new URL('../src/data/seo-migrations.json', import.meta.url), 'utf8'));
     for (const a of aliases) assert.ok(existsSync(new URL(`../src/content/${a.kind}/${a.locale}/${a.newSlug}.md`, import.meta.url)), JSON.stringify(a));
+});
+
+test('the main guide of every topic carries the editor’s view in every language', () => {
+    assert.deepEqual(Object.keys(EDITOR_VIEWS).sort(), CLUSTER_KEYS.map((k) => CLUSTERS[k].pillar).sort());
+    for (const v of Object.values(EDITOR_VIEWS)) for (const l of LOCALES) assert.ok(v[l]);
 });

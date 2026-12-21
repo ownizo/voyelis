@@ -2,6 +2,7 @@
 import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import AuthorBox from '../components/AuthorBox.astro';
+import EditorView from '../components/EditorView.astro';
 import ClusterNav from '../components/ClusterNav.astro';
 import { CLUSTER_TEXT } from '../i18n/clusters';
 import ArticleSalesCta from '../components/ArticleSalesCta.astro';
@@ -95,6 +96,7 @@ const crumbs = breadcrumbLd([
         <div class="container-vy grid gap-14 lg:grid-cols-[1fr_270px]">
             <div class="min-w-0 max-w-[720px]">
                 {image && <PageImage image={image} locale={locale} class="mb-10" />}
+                <EditorView locale={locale} guide={post.data.translationKey} />
                 <div class="prose-vy"><Content /></div>
                 <div class="mt-5"><ExperienceSalesCta locale={locale} /></div>
                 {post.data.priceTable && <PriceReference locale={locale} />}

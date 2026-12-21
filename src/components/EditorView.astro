@@ -1,0 +1,24 @@
+---
+import { EDITOR_VIEWS, EDITOR_VIEW_TITLE } from '../i18n/editor-views';
+import { AUTHOR_AVATAR } from '../i18n/eeat';
+import { pagePath, type Locale } from '../i18n/routes';
+
+interface Props {
+    locale: Locale;
+    guide: string;
+}
+const { locale, guide } = Astro.props;
+const view = EDITOR_VIEWS[guide]?.[locale];
+---
+
+{
+    view && (
+        <figure class="mb-10 rounded-3xl border border-ink/10 bg-white p-6">
+            <figcaption class="flex items-center gap-4">
+                <img src={AUTHOR_AVATAR} alt="" width="48" height="48" class="h-12 w-12 shrink-0 rounded-full object-cover" />
+                <a href={pagePath('author', locale)} rel="author" class="font-bold text-ink underline underline-offset-4 hover:text-lagoon-deep">{EDITOR_VIEW_TITLE[locale]}</a>
+            </figcaption>
+            <blockquote class="mt-4 text-lg leading-relaxed text-ink">{view}</blockquote>
+        </figure>
+    )
+}
