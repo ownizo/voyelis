@@ -55,6 +55,22 @@ Policies generally fall into two categories:
 
 For a deeper dive into how this works, see our [guide to trip cancellation insurance](/guides/trip-cancellation-insurance-guide) and our overview of [cancellation](key:cancellation).
 
+## One broken leg, five bills: a worked example
+
+*Illustrative example: we made up the travellers, the policy terms and the figures to show how the clauses work. It is not a real claim or a price.*
+
+Ana breaks her leg on a ten-day trip. Her policy has a £100 excess on medical costs, repatriation at actual cost, a £300 limit per item of baggage with a £50 excess, and no trip interruption cover.
+
+| Bill | Amount | Policy pays | Why |
+| --- | --- | --- | --- |
+| Hospital and ambulance | £10,200 | £10,100 | Medical cover, less the excess |
+| Flight home with a nurse | £3,400 | £3,400 | Repatriation approved by the assistance team |
+| Unused hotel nights | £400 | £0 | No interruption cover |
+| Broken phone | £700 | £250 | £300 item limit, less £50 |
+| **Total** | **£14,700** | **£13,750** | Ana pays £950 |
+
+The medical limit was never the problem. Most of her loss came from the item limit and the missing interruption cover.
+
 ## Early Return and Trip Interruption
 
 If you are required to cut your holiday short—for instance, due to a family emergency at home—a trip interruption benefit may cover return transport and the unused portion of the trip if the event meets its conditions.

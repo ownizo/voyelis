@@ -6,8 +6,8 @@ seoTitle: "¿Es obligatorio el seguro de viaje? Guía de requisitos"
 description: "Descubre en qué países es obligatorio el seguro de viaje, qué visados lo exigen y por qué sigue siendo esencial incluso cuando no es un requisito legal de entrada."
 category: entry
 pubDate: 2026-11-29
-updatedDate: 2026-12-20
-readingTime: 3
+updatedDate: 2026-12-21
+readingTime: 4
 order: 72
 related: [schengen, uae, worth-it, ees-etias]
 sources:
@@ -69,6 +69,16 @@ En el caso de Catar, el Ministerio de Salud Pública exige seguro médico a los 
 ## Consideraciones sobre ETIAS y el EES
 
 Es importante aclarar que el ETIAS, la futura autorización de viaje de la Unión Europea para visitantes exentos de visado, no constituye un requisito de seguro. Su implementación está prevista para el segundo trimestre de 2027, según la comunicación de la Comisión Europea del 1 de diciembre de 2026. Del mismo modo, el Sistema de Entradas y Salidas (EES), operativo desde abril de 2026, no realiza comprobaciones sobre el seguro de viaje. Para más información, consulte [colas del EES y ETIAS](key:ees-etias).
+
+## Asegurados, pero sin cumplir el requisito: ejemplo
+
+*Ejemplo ilustrativo: la familia es ficticia. La norma y el precio de Kenia son reales, comprobados en diciembre de 2026.*
+
+Una pareja con dos hijos viaja 12 días a Kenia. Han contratado una póliza familiar privada con 2 millones de euros de gastos médicos y creen que lo tienen todo.
+
+No es así. Kenia exige su propio seguro de entrada y la póliza privada no lo sustituye. El portal oficial indica un precio de hasta 44 USD por persona, así que la familia debe prever hasta 176 USD, salvo exención.
+
+La póliza privada sigue siendo útil si cubre cancelación, equipaje o límites médicos mayores. La lección: un límite alto responde a la pregunta médica, no a la de entrada. Comprueba ambas por separado, por ejemplo con nuestra [herramienta por país](/es/herramientas-viaje/seguro-obligatorio-por-pais).
 
 ## ¿Qué ocurre si el seguro no es obligatorio?
 

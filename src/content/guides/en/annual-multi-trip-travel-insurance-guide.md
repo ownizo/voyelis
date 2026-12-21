@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 4
 featured: false
 order: 5
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare annual multi-trip policies"
 compare:
   purpose: annual
@@ -98,6 +98,19 @@ To understand the potential savings, consider these figures based on live quotes
 | Cheapest single trip (14 days, USA) | Not in cited fixture | £84.32 |
 
 For the 65-year-old example, nine identical Spain single-trip premiums exceed the recorded annual premium. The cited file does not establish the age-35 single-trip comparison, so no age-35 break-even is asserted here. Compare equivalent benefits: both the age-65 annual Safe World and single-trip Safe Start quotes listed pre-existing conditions under conditions; confirm actual exclusions. On 19 December 2026, separate hypothetical annual UK quotes at 70 and 79 for Spain starting 1 March 2027 returned Safe World at £338.67 each, without the cancellation option selected. Always review the policy's Insurance Product Information Document (IPID) as per [EU Regulation 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj). Data source: [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
+
+## The trip that spoils the saving: a worked example
+
+*Illustrative example: we made up the travellers, the policy terms and the figures to show how the clauses work. It is not a real claim or a price.*
+
+Lucía plans three trips. Single policies would cost £28, £34 and £52, a total of £114. An annual policy costs £96 and covers up to 31 days per trip.
+
+| Her third trip lasts | Annual route | Single policies | Cheaper |
+| --- | --- | --- | --- |
+| 25 days | £96 | £114 | Annual, by £18 |
+| 40 days | £96 + £52 = £148 | £114 | Single, by £34 |
+
+Nine days too many turn the saving into a loss, because the long trip needs its own policy. Check your longest trip first, then the price. Our [annual or single-trip tool](/travel-tools/annual-or-single-trip-calculator) does both.
 
 ## Key Considerations Before You Buy
 

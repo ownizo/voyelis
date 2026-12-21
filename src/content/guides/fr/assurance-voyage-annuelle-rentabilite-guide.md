@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 5
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer les assurances voyage annuelles"
 compare:
   purpose: annual
@@ -92,6 +92,19 @@ Avant de valider votre choix, vérifiez scrupuleusement les éléments suivants 
 * Limites d'âge : Les contrats annuels imposent souvent des restrictions plus strictes que les contrats ponctuels, notamment pour les [voyageurs seniors](product:senior).
 * Famille : vérifiez si les enfants restent couverts lorsqu’ils voyagent sans vous.
 * Couverture en France : Certains contrats excluent les séjours dans votre pays de résidence. Si vous voyagez régulièrement en France, assurez-vous que le contrat inclut les déplacements avec nuitée.
+
+## Le voyage qui annule l’économie : exemple chiffré
+
+*Exemple illustratif : les voyageurs, les conditions et les montants sont fictifs et servent à montrer comment jouent les clauses. Ce n’est ni un sinistre réel ni un tarif.*
+
+Lucía prévoit trois voyages. Des contrats ponctuels coûteraient 28 €, 34 € et 52 €, soit 114 €. Un contrat annuel coûte 96 € et couvre 31 jours maximum par voyage.
+
+| Durée du troisième voyage | Option annuelle | Contrats ponctuels | Le moins cher |
+| --- | --- | --- | --- |
+| 25 jours | 96 € | 114 € | Annuel, de 18 € |
+| 40 jours | 96 € + 52 € = 148 € | 114 € | Ponctuels, de 34 € |
+
+Neuf jours de trop transforment l’économie en perte, car le long voyage exige son propre contrat. Vérifiez d’abord votre voyage le plus long, puis le prix. Notre [calculateur annuel ou ponctuel](/fr/outils-voyage/calculateur-annuel-ou-ponctuel) fait les deux.
 
 ## Contrat annuel vs Carte bancaire
 

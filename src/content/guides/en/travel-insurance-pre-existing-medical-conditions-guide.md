@@ -6,7 +6,7 @@ seoTitle: "Pre-Existing Conditions and Travel Insurance: What to Check"
 description: "Learn how to secure travel insurance for pre-existing medical conditions. Understand declarations, coverage types, and real pricing examples from 10 December 2026."
 category: health
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 readingTime: 5
 order: 40
 ctaLabel: Compare policies that list pre-existing condition cover
@@ -126,6 +126,19 @@ Insurers generally handle pre-existing conditions in one of three ways:
 | Covered after declaration | You complete a medical questionnaire; the insurer accepts, applies a surcharge, or excludes specific conditions |
 
 On Voyelis, offers display a "pre-existing conditions" line when the insurer provides it. A missing or negative entry is not evidence of cover. Even an included label does not establish that your particular condition is insured; ask for written confirmation.
+
+## Same traveller, two policies: a worked example
+
+*Illustrative example: we made up the travellers, the policy terms and the figures to show how the clauses work. It is not a real claim or a price.*
+
+Marta, 68, takes medication for high blood pressure. Her doctor changed the dose four months before the trip. Policy A excludes conditions whose treatment changed in the last six months. Policy B accepted the condition in writing for an extra £60. Both have a £100 excess.
+
+| What happens abroad | Policy A pays | Policy B pays |
+| --- | --- | --- |
+| Hospital for a blood pressure crisis, £6,200 | £0 | £6,100 |
+| Broken wrist after a fall, £1,800 | £1,700 | £1,700 |
+
+Policy A still covers the wrist, because the fall has nothing to do with her blood pressure. The question to ask is not only "is my condition accepted?" but also "what counts as a change in treatment, and since when?".
 
 ## Availability of cover by residence
 

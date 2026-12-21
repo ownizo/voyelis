@@ -6,7 +6,7 @@ seoTitle: "¿Qué cobertura médica contratar para tu seguro de viaje?"
 description: "No confundas el mínimo legal de 30.000 € con una recomendación. Aprende a elegir entre 100.000 €, 500.000 € o gasto real según tu destino y perfil de viajero."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 2
+readingTime: 3
 order: 13
 related: [evacuation-repatriation, usa, schengen]
 sources:
@@ -21,7 +21,7 @@ faqs:
     a: Que la aseguradora paga los costes razonables y habituales del tratamiento necesario sin un tope fijo, dentro de las condiciones y exclusiones. No es una promesa de pagarlo todo.
   - q: ¿Cuesta mucho más un límite alto?
     a: "Depende del perfil, destino y póliza. Compara cotizaciones reales para revisar la diferencia de prima, las franquicias y las exclusiones."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ---
 
 La cifra de 30.000 € que suele aparecer como requisito para el visado Schengen es el mínimo exigido por el Código de visados para las solicitudes sujetas a este requisito, no una recomendación médica universal. En la práctica, un incidente médico grave puede superar fácilmente esta cantidad. Para orientarte, considera al menos 100.000 € para viajes dentro de Europa, mientras que para destinos de largo radio se recomiendan varios cientos de miles de euros. Si viajas a países como Estados Unidos o Canadá, donde los costes sanitarios son extremadamente elevados, lo ideal es optar por límites millonarios o pólizas de gasto real. Puedes usar nuestro [simulador de cobertura médica](page:simulator) para obtener una orientación personalizada.
@@ -48,6 +48,20 @@ Tu necesidad de cobertura no es fija y depende de varios elementos clave:
 - Actividades: La práctica de deportes como esquí, buceo o trekking requiere coberturas específicas — revisa nuestra guía sobre [deportes de aventura](product:adventure).
 - Aislamiento: Viajar a zonas remotas, islas o realizar safaris incrementa los costes de una posible evacuación — lee más sobre [repatriación y evacuación](key:evacuation-repatriation).
 - Duración: A mayor número de días, mayor es tu exposición a posibles riesgos.
+
+## Cuando la evacuación consume el límite: ejemplo con cifras
+
+*Ejemplo ilustrativo: los viajeros, las condiciones y las cifras son ficticios y sirven para mostrar cómo funcionan las cláusulas. No es un siniestro real ni un precio.*
+
+Un viajero en Estados Unidos tiene una factura de hospital de 180.000 € y un vuelo sanitario de regreso de 45.000 €. En las tres pólizas la franquicia es de 250 €.
+
+| Póliza | La póliza paga | Queda por pagar |
+| --- | --- | --- |
+| Límite de 100.000 €, evacuación incluida en él | 100.000 € | 125.000 € |
+| Límite de 100.000 €, evacuación aparte a coste real | 145.000 € | 80.000 € |
+| Límite de 300.000 €, evacuación incluida en él | 224.750 € | 250 € |
+
+Las dos primeras pólizas anuncian el mismo límite, pero la diferencia es de 45.000 €. Pregunta si la evacuación está dentro del límite médico o se suma a él. En este ejemplo, la aseguradora resta la franquicia de la pérdida antes de aplicar el límite.
 
 ## Más allá de la cifra: qué revisar en tu póliza
 

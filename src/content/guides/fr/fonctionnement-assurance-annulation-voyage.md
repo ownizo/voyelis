@@ -6,10 +6,10 @@ seoTitle: "Assurance annulation voyage : motifs, frais et délais"
 description: "Comprenez le fonctionnement de l'assurance annulation, les motifs couverts, les délais de souscription et comment bien assurer le montant de votre séjour."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 3
+readingTime: 4
 featured: true
 order: 2
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer les contrats avec garantie annulation"
 compare:
   cancellation: true
@@ -62,6 +62,19 @@ Attention : vérifiez les exclusions relatives aux événements déjà connus ou
 ## Quand souscrire à une assurance annulation ?
 
 La règle d'or est de souscrire **dès la réservation** de votre voyage. La date de prise d’effet dépend du contrat ; une souscription tardive peut laisser une période sans couverture. De nombreux assureurs imposent un délai de carence ou une limite de temps après le premier paiement pour accepter l'ensemble des motifs d'annulation.
+
+## Comment 150 € de plafond en moins coûtent 140 € : exemple chiffré
+
+*Exemple illustratif : les voyageurs, les conditions et les montants sont fictifs et servent à montrer comment jouent les clauses. Ce n’est ni un sinistre réel ni un tarif.*
+
+Un couple annule un voyage de 2 400 € pour une maladie couverte. L’hôtel rembourse 600 € et la compagnie aérienne 160 € de taxes : la perte est de 1 640 €. Chacun a 50 € de franchise, que ce contrat déduit de l’indemnité.
+
+| Plafond par personne | Maximum pour deux | Le contrat paie | Le couple perd |
+| --- | --- | --- | --- |
+| 750 € | 1 500 € | 1 400 € | 240 € |
+| 900 € | 1 800 € | 1 540 € | 100 € |
+
+Calculez le plafond à partir de ce que vous ne pourriez pas récupérer, pas du prix du voyage. Notre [calculateur d’annulation](/fr/outils-voyage/calculateur-annulation-voyage) fait l’addition. Vérifiez aussi le mode de calcul de la franchise, qui varie selon les contrats.
 
 ## Quel montant faut-il assurer ?
 

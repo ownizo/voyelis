@@ -5,10 +5,10 @@ title: "Seguro de cancelación de viaje: guía de funcionamiento y reembolsos"
 description: "Descubre cómo funciona el seguro de cancelación, qué gastos reembolsa, qué motivos cubre y cuándo es el mejor momento para contratarlo."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 3
+readingTime: 4
 featured: true
 order: 2
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar pólizas con cobertura de cancelación"
 compare:
   cancellation: true
@@ -62,6 +62,19 @@ Nota: Los hechos anteriores, previsibles o conocidos al contratar pueden estar e
 ## El momento ideal para contratar
 
 La recomendación es contratar el seguro **en cuanto reserves el viaje**. La cobertura comienza en la fecha de efecto y, si existe, tras la carencia prevista por el contrato. Además, muchas aseguradoras exigen que la contratación se realice en un plazo breve tras el primer pago para poder activar las garantías contratadas, que siempre están limitadas por causas y exclusiones.
+
+## Cómo 150 € menos de límite cuestan 140 €: ejemplo con cifras
+
+*Ejemplo ilustrativo: los viajeros, las condiciones y las cifras son ficticios y sirven para mostrar cómo funcionan las cláusulas. No es un siniestro real ni un precio.*
+
+Una pareja cancela un viaje de 2.400 € por una enfermedad cubierta. El hotel devuelve 600 € y la aerolínea 160 € de tasas, así que pierden 1.640 €. Cada uno tiene 50 € de franquicia, que esta póliza descuenta de la indemnización.
+
+| Límite por persona | Máximo para dos | La póliza paga | La pareja pierde |
+| --- | --- | --- | --- |
+| 750 € | 1.500 € | 1.400 € | 240 € |
+| 900 € | 1.800 € | 1.540 € | 100 € |
+
+Calcula el límite según lo que no podrías recuperar, no según el precio del viaje. Nuestra [calculadora de cancelación](/es/herramientas-viaje/calculadora-cancelacion-viaje) hace la suma. Comprueba también cómo se aplica la franquicia, porque varía entre pólizas.
 
 ## Cómo calcular el importe a asegurar
 

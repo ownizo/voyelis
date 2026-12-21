@@ -6,7 +6,7 @@ seoTitle: "Assurance Voyage : Quel Plafond de Frais Médicaux ?"
 description: "Comparez les plafonds de frais médicaux, franchises, exclusions et rapatriement. Le minimum Schengen n’est pas un seuil de protection universel."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 2
+readingTime: 3
 order: 13
 related: [evacuation-repatriation, usa, schengen]
 sources:
@@ -21,7 +21,7 @@ faqs:
     a: L’assureur prend en charge les coûts raisonnables et usuels des soins nécessaires sans plafond fixe, dans le cadre des conditions et exclusions du contrat. Ce n’est pas une promesse de tout payer.
   - q: Un plafond plus élevé coûte-t-il beaucoup plus cher ?
     a: L’écart dépend du profil et des autres garanties. Comparez des devis avec les mêmes dates, destinations et conditions.
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 Le choix du plafond de frais médicaux est une décision cruciale pour tout voyageur. Le minimum de 30 000 € prévu pour les demandes de visa Schengen soumises à l’obligation d’assurance n’est pas une recommandation de couverture universelle. Voyelis est un outil de comparaison ; HelloSafe distribue les contrats, dont les limites et exclusions varient.
@@ -50,6 +50,20 @@ Votre profil de voyageur modifie radicalement le risque financier :
 - **Les activités :** La pratique de sports comme le ski ou la plongée nécessite une couverture adaptée — voir [sports d’aventure](product:adventure).
 - **L’isolement géographique :** Un séjour sur une île, en haute montagne ou dans une zone reculée implique des coûts logistiques importants en cas d'urgence — voir [rapatriement et évacuation](key:evacuation-repatriation).
 - **La durée du séjour :** Plus votre voyage est long, plus la probabilité d'un incident médical augmente.
+
+## Quand l’évacuation entame le plafond : exemple chiffré
+
+*Exemple illustratif : les voyageurs, les conditions et les montants sont fictifs et servent à montrer comment jouent les clauses. Ce n’est ni un sinistre réel ni un tarif.*
+
+Un voyageur aux États-Unis a une facture d’hôpital de 180 000 € et un vol sanitaire de retour à 45 000 €. Dans les trois contrats, la franchise est de 250 €.
+
+| Contrat | Le contrat paie | Reste à payer |
+| --- | --- | --- |
+| Plafond de 100 000 €, évacuation comprise | 100 000 € | 125 000 € |
+| Plafond de 100 000 €, évacuation à part aux frais réels | 145 000 € | 80 000 € |
+| Plafond de 300 000 €, évacuation comprise | 224 750 € | 250 € |
+
+Les deux premiers contrats affichent le même plafond, mais l’écart est de 45 000 €. Demandez si l’évacuation est comprise dans le plafond médical ou s’y ajoute. Dans cet exemple, l’assureur déduit la franchise de la perte avant d’appliquer le plafond.
 
 ## Au-delà du plafond : les points de vigilance
 

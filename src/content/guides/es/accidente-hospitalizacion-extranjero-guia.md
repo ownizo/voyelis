@@ -6,7 +6,7 @@ seoTitle: "Accidente u hospitalización en el extranjero: guía de pasos"
 description: "Sufre un accidente o ingreso hospitalario fuera de casa: pasos inmediatos, gestión de pagos, documentación necesaria y cómo activar tu seguro de viaje."
 category: problems
 pubDate: 2026-11-29
-readingTime: 2
+readingTime: 3
 order: 61
 related: [evacuation-repatriation, medical-cover]
 sources:
@@ -19,7 +19,7 @@ faqs:
     a: A menudo, en un ingreso, si la asistencia emite una garantía de pago. Las facturas pequeñas (médico, farmacia) suelen pagarse y reembolsarse después.
   - q: ¿Cubre el viaje de un familiar para acompañarme?
     a: "Algunas pólizas contemplan el desplazamiento o alojamiento de un acompañante, sujeto a duración del ingreso, límites y autorización; comprueba el contrato."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ---
 
 Sufrir un accidente o requerir hospitalización durante un viaje es una situación estresante. La clave para gestionar estos imprevistos reside en la rapidez de comunicación con tu aseguradora. Recuerda que HelloSafe actúa como intermediario para contratar tu póliza, mientras que la aseguradora es la responsable de gestionar la asistencia y cubrir los gastos según las condiciones contratadas.
@@ -49,6 +49,20 @@ Si el incidente involucra a terceros o vehículos, la gestión cambia ligerament
 
 * **Accidentes de tráfico:** Sigue las obligaciones locales de aviso a la policía, tomar fotografías de los daños y recopilar los datos de los implicados. Ten en cuenta que los daños al vehículo suelen estar cubiertos por el contrato de alquiler, no por el seguro de viaje; infórmate sobre el [accidente con coche de alquiler](key:rental-car).
 * **Daños a terceros:** Si se reclama responsabilidad civil, evita reconocer tu culpa por escrito o verbalmente ante terceros antes de hablar con tu aseguradora, ya que esto podría afectar a la cobertura.
+
+## Lo que puede cambiar una llamada: ejemplo con cifras
+
+*Ejemplo ilustrativo: los viajeros, las condiciones y las cifras son ficticios y sirven para mostrar cómo funcionan las cláusulas. No es un siniestro real ni un precio.*
+
+Tom necesita una operación programada dos días después de una caída. La clínica cobra 4.800 €. Su póliza tiene una franquicia de 75 € y paga solo el 80 % del tratamiento no urgente que la asistencia no haya autorizado antes.
+
+| | Llama primero | No llama |
+| --- | --- | --- |
+| Tom adelanta | 0 €, la aseguradora garantiza el pago | 4.800 € |
+| La póliza paga | 4.725 € | 3.765 € |
+| Coste final para Tom | 75 € | 1.035 € |
+
+Esto solo afecta a la atención que puede esperar. En una urgencia, recibe tratamiento primero y llama en cuanto puedas tú o quien te acompañe.
 
 ## Documentación esencial para reclamaciones
 

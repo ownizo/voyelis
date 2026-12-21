@@ -44,6 +44,22 @@ Esta cobertura reembolsa los gastos no recuperables, como vuelos o alojamientos,
 - **Motivos tasados:** Limitados a los eventos específicos enumerados en la póliza (enfermedad, fallecimiento, etc.).
 - **Cualquier motivo justificado:** Una protección más amplia ante imprevistos demostrables. Consulta nuestra [guía del seguro de cancelación](/es/guias/guia-seguro-cancelacion-viaje-funcionamiento) para más detalles.
 
+## Una pierna rota y cinco facturas: ejemplo con cifras
+
+*Ejemplo ilustrativo: los viajeros, las condiciones y las cifras son ficticios y sirven para mostrar cómo funcionan las cláusulas. No es un siniestro real ni un precio.*
+
+Ana se rompe una pierna en un viaje de diez días. Su póliza tiene una franquicia de 100 € en gastos médicos, repatriación a coste real, un límite de 300 € por objeto con 50 € de franquicia y ninguna cobertura de interrupción del viaje.
+
+| Factura | Importe | La póliza paga | Por qué |
+| --- | --- | --- | --- |
+| Hospital y ambulancia | 10.200 € | 10.100 € | Gastos médicos, menos la franquicia |
+| Vuelo de regreso con enfermera | 3.400 € | 3.400 € | Repatriación autorizada por la asistencia |
+| Noches de hotel no usadas | 400 € | 0 € | Sin cobertura de interrupción |
+| Teléfono roto | 700 € | 250 € | Límite de 300 € por objeto, menos 50 € |
+| **Total** | **14.700 €** | **13.750 €** | Ana paga 950 € |
+
+El límite médico nunca fue el problema. La mayor parte de su pérdida viene del límite por objeto y de la falta de cobertura de interrupción.
+
 ## Interrupción y regreso anticipado
 Si debes acortar tu estancia por una emergencia familiar, si se ha contratado y el motivo está cubierto, esta garantía puede sufragar el regreso y, cuando se prevea, la parte no disfrutada.
 

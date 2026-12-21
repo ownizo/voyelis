@@ -5,10 +5,10 @@ title: "Seguro de viaje anual multiviaje: ¿es la opción ideal para ti?"
 description: "Analizamos si el seguro de viaje anual multiviaje es rentable, sus límites de duración y qué aspectos revisar antes de contratar una póliza para todo el año."
 category: trips
 pubDate: 2026-11-27
-readingTime: 3
+readingTime: 4
 featured: false
 order: 5
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar seguros de viaje anuales"
 compare:
   purpose: annual
@@ -93,6 +93,19 @@ Antes de formalizar la contratación, verifica los siguientes puntos clave:
 2. Cobertura médica y repatriación: Los límites deben ser comparables a una póliza de alta calidad para un solo viaje.
 3. Cancelación: Revisa si la cobertura de cancelación es por viaje o anual, y si el límite por siniestro es suficiente para tus reservas más caras.
 4. Límites de edad: Las pólizas anuales suelen ser más restrictivas que las individuales. Verifica si tu edad está dentro del rango permitido (algunas pólizas cubren hasta 79 años, otras hasta 74).
+
+## El viaje que anula el ahorro: ejemplo con cifras
+
+*Ejemplo ilustrativo: los viajeros, las condiciones y las cifras son ficticios y sirven para mostrar cómo funcionan las cláusulas. No es un siniestro real ni un precio.*
+
+Lucía prevé tres viajes. Las pólizas por viaje costarían 28 €, 34 € y 52 €, en total 114 €. Una póliza anual cuesta 96 € y cubre hasta 31 días por viaje.
+
+| Duración del tercer viaje | Opción anual | Pólizas por viaje | Más barato |
+| --- | --- | --- | --- |
+| 25 días | 96 € | 114 € | Anual, por 18 € |
+| 40 días | 96 € + 52 € = 148 € | 114 € | Por viaje, por 34 € |
+
+Nueve días de más convierten el ahorro en pérdida, porque el viaje largo necesita su propia póliza. Comprueba primero tu viaje más largo y después el precio. Nuestra [calculadora anual o por viaje](/es/herramientas-viaje/calculadora-anual-o-un-viaje) hace ambas cosas.
 
 ## Comparativa: Póliza única vs. Anual
 

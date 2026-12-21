@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: true
 order: 2
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare policies with cancellation cover"
 compare:
   cancellation: true
@@ -62,6 +62,19 @@ Standard cancellation does not cover a simple change of mind or known events exc
 ## The Importance of Timing
 
 Purchase your policy as soon as you book your trip. Cancellation cover may start at issue or after a specified waiting period. The start of other benefits can be different. Furthermore, many insurers impose a strict deadline—often just a few days after your initial deposit—to qualify for the full range of covered reasons.
+
+## How a £150 difference in the limit costs £140: a worked example
+
+*Illustrative example: we made up the travellers, the policy terms and the figures to show how the clauses work. It is not a real claim or a price.*
+
+A couple cancels a £2,400 trip for a covered illness. The hotel refunds £600 and the airline returns £160 in taxes, so £1,640 is lost. Each has a £50 excess, which this policy deducts from the amount payable.
+
+| Limit per person | Maximum for two | Policy pays | The couple loses |
+| --- | --- | --- | --- |
+| £750 | £1,500 | £1,400 | £240 |
+| £900 | £1,800 | £1,540 | £100 |
+
+Work out the limit from what you could not recover, not from the price of the trip. Our [cancellation tool](/travel-tools/cancellation-amount-calculator) does the sum. Also check how the excess is applied, because policies differ.
 
 ## Calculating Your Insured Amount
 

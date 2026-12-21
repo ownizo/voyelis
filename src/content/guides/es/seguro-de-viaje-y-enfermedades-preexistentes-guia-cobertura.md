@@ -6,8 +6,8 @@ seoTitle: "Seguro de viaje con enfermedades preexistentes: qué cubre"
 description: "Descubre cómo las aseguradoras definen las enfermedades preexistentes, por qué es vital declararlas y cómo encontrar la mejor cobertura para tu salud."
 category: health
 pubDate: 2026-11-29
-updatedDate: 2026-12-20
-readingTime: 2
+updatedDate: 2026-12-21
+readingTime: 3
 order: 40
 ctaLabel: Comparar pólizas con cobertura de preexistentes
 picks:
@@ -88,6 +88,19 @@ En Voyelis, las ofertas detallan una línea específica de **«enfermedades pree
 ## La importancia de declarar tu historial
 
 En un siniestro, la aseguradora puede solicitar información médica pertinente. Los efectos de una declaración inexacta dependen del contrato y de la legislación aplicable. Esto es especialmente crítico en países como [Estados Unidos](key:usa), donde los costes médicos pueden ser extremadamente elevados. Declara siempre cualquier condición, por leve que parezca, si el cuestionario lo solicita.
+
+## La misma viajera, dos pólizas: ejemplo con cifras
+
+*Ejemplo ilustrativo: los viajeros, las condiciones y las cifras son ficticios y sirven para mostrar cómo funcionan las cláusulas. No es un siniestro real ni un precio.*
+
+Marta, de 68 años, toma medicación para la hipertensión. Su médico cambió la dosis cuatro meses antes del viaje. La póliza A excluye las enfermedades cuyo tratamiento haya cambiado en los últimos seis meses. La póliza B aceptó la enfermedad por escrito por 60 € más. Ambas tienen una franquicia de 100 €.
+
+| Qué ocurre en el extranjero | La póliza A paga | La póliza B paga |
+| --- | --- | --- |
+| Hospital por una crisis de hipertensión, 6.200 € | 0 € | 6.100 € |
+| Muñeca rota tras una caída, 1.800 € | 1.700 € | 1.700 € |
+
+La póliza A cubre igualmente la muñeca, porque la caída no tiene relación con la hipertensión. No preguntes solo «¿aceptan mi enfermedad?», sino también «¿qué se considera un cambio de tratamiento y desde cuándo?».
 
 ## Exclusiones generales
 

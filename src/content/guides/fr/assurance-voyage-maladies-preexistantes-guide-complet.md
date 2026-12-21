@@ -6,7 +6,7 @@ seoTitle: "Assurance Voyage et Maladies Préexistantes : Conditions"
 description: "Comparez les conditions des assurances voyage avec antécédents médicaux : stabilité, hospitalisation, exclusions, déclaration et confirmation écrite."
 category: health
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 readingTime: 3
 order: 40
 ctaLabel: Comparer les contrats couvrant les maladies préexistantes
@@ -88,6 +88,19 @@ Sur Voyelis, les résultats affichent, lorsque l’assureur la communique, la li
 ## L'importance capitale de la déclaration
 
 En cas de sinistre, l'assureur examinera votre dossier médical. Une omission peut avoir des conséquences sur le contrat ou l’indemnité selon les questions posées, les circonstances et le droit applicable. Pour les contrats relevant du droit français, [l’article L113-8 du Code des assurances](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006792058/2026-06-09) prévoit la nullité pour certaines réticences ou fausses déclarations intentionnelles. Dans des pays comme les [États-Unis](key:usa), où les coûts hospitaliers sont extrêmement élevés, une telle omission peut avoir des conséquences financières dramatiques. Déclarez toute condition, même mineure, si le questionnaire le demande explicitement. Pour plus d'informations sur les soins à l'étranger, consultez le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).
+
+## Même voyageuse, deux contrats : exemple chiffré
+
+*Exemple illustratif : les voyageurs, les conditions et les montants sont fictifs et servent à montrer comment jouent les clauses. Ce n’est ni un sinistre réel ni un tarif.*
+
+Marta, 68 ans, est traitée pour une hypertension. Son médecin a modifié la dose quatre mois avant le voyage. Le contrat A exclut les maladies dont le traitement a changé au cours des six derniers mois. Le contrat B a accepté la maladie par écrit, contre 60 € de plus. Les deux ont une franchise de 100 €.
+
+| Ce qui arrive à l’étranger | Le contrat A paie | Le contrat B paie |
+| --- | --- | --- |
+| Hospitalisation pour une crise d’hypertension, 6 200 € | 0 € | 6 100 € |
+| Poignet cassé après une chute, 1 800 € | 1 700 € | 1 700 € |
+
+Le contrat A couvre tout de même le poignet, car la chute n’a aucun lien avec l’hypertension. Ne demandez pas seulement « ma maladie est-elle acceptée ? », mais aussi « qu’est-ce qu’un changement de traitement, et depuis quand ? ».
 
 ## Exclusions habituelles à vérifier
 

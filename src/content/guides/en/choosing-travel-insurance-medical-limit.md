@@ -6,7 +6,7 @@ seoTitle: "Travel Insurance Medical Cover: Choosing the Right Limit"
 description: "Compare €100,000, €500,000 and higher medical limits according to your destination and circumstances. Understand the Schengen visa minimum."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 2
+readingTime: 3
 order: 13
 related: [evacuation-repatriation, usa, schengen]
 sources:
@@ -21,7 +21,7 @@ faqs:
     a: "An actual-cost benefit may have no fixed monetary cap for that benefit, but medical necessity, authorisation, territorial restrictions and exclusions still apply."
   - q: Does a higher limit cost much more?
     a: "Price differences depend on the policy and traveller. Compare actual quotes with equivalent benefits and exclusions."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 The short answer is that the €30,000 minimum required for a Schengen visa is a legal floor, not a recommendation for your actual needs. There is no universal safe medical limit. For UK travellers, [MoneyHelper’s guidance](https://www.moneyhelper.org.uk/en/everyday-money/insurance/a-good-travel-insurance-policy) suggests at least £1 million in Europe and £2 million in the USA. Compare destination costs, separate evacuation limits and the policy’s exclusions rather than treating a lower limit as automatically adequate. You can use our [medical cover calculator](page:simulator) to get an indicative level for your specific journey.
@@ -48,6 +48,20 @@ Several variables will change the level of cover you should consider:
 - **Activities:** Engaging in skiing, scuba diving, or trekking significantly alters your risk profile. Ensure your policy covers your chosen [adventure sports](product:adventure).
 - **Remoteness:** If you are travelling to islands, remote mountain regions, or going on safaris, your policy must account for high evacuation costs. See [evacuation and repatriation](key:evacuation-repatriation) for more details.
 - **Length of stay:** The longer you are away, the greater your exposure to potential medical events.
+
+## When evacuation eats into the limit: a worked example
+
+*Illustrative example: we made up the travellers, the policy terms and the figures to show how the clauses work. It is not a real claim or a price.*
+
+A traveller in the United States has a hospital bill of £180,000 and a medical flight home at £45,000. In all three policies the excess is £250.
+
+| Policy | Policy pays | Left to pay |
+| --- | --- | --- |
+| £100,000 limit, evacuation included in it | £100,000 | £125,000 |
+| £100,000 limit, evacuation separate at actual cost | £145,000 | £80,000 |
+| £300,000 limit, evacuation included in it | £224,750 | £250 |
+
+The first two policies advertise the same limit, yet the gap between them is £45,000. Ask whether evacuation sits inside the medical limit or beside it. In this example the insurer deducts the excess from the loss, before it applies the limit.
 
 ## Understanding policy terms
 

@@ -6,7 +6,7 @@ seoTitle: "Hospitalisation à l’étranger : démarches et assistance"
 description: "En cas d’urgence à l’étranger, contactez les secours, puis votre assistance. Vérifiez le paiement des soins, les justificatifs et les conditions du rapatriement."
 category: problems
 pubDate: 2026-11-29
-readingTime: 2
+readingTime: 3
 order: 61
 related: [evacuation-repatriation, medical-cover]
 sources:
@@ -19,7 +19,7 @@ faqs:
     a: Souvent, pour une hospitalisation, si l’assistance émet une prise en charge. Les petites dépenses (médecin, pharmacie) sont en général avancées puis remboursées.
   - q: Le voyage d’un proche est-il couvert ?
     a: "Beaucoup de contrats prévoient la présence d’un proche : transport et hébergement d’une personne au-delà d’un nombre de jours d’hospitalisation, ou si vous êtes mineur voyageant seul."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 En cas d'accident ou d'hospitalisation lors d'un séjour à l'étranger, la réactivité est primordiale. En urgence, la priorité reste votre sécurité et les secours locaux. Votre contrat définit ensuite les conditions dans lesquelles l’assureur peut intervenir. Voici la marche à suivre pour naviguer dans cette situation stressante.
@@ -46,6 +46,20 @@ En cas d'accident ou d'hospitalisation lors d'un séjour à l'étranger, la réa
 Si vous êtes impliqué dans un accident de la route, contactez systématiquement les autorités locales pour établir un procès-verbal. Prenez des photos de la scène et échangez vos coordonnées avec les autres parties. Rappel important : les dommages liés à un véhicule de location sont régis par le contrat de location lui-même, et non par votre assurance voyage classique — consultez notre guide sur l'[accident avec une voiture de location](key:rental-car).
 
 En cas de dommages causés à autrui, votre garantie responsabilité civile peut être sollicitée. Il est crucial de ne jamais reconnaître votre responsabilité par écrit avant d'avoir consulté votre assureur.
+
+## Ce qu’un appel peut changer : exemple chiffré
+
+*Exemple illustratif : les voyageurs, les conditions et les montants sont fictifs et servent à montrer comment jouent les clauses. Ce n’est ni un sinistre réel ni un tarif.*
+
+Tom doit subir une opération programmée deux jours après une chute. La clinique facture 4 800 €. Son contrat prévoit une franchise de 75 € et ne paie que 80 % des soins non urgents sans accord préalable de l’assistance.
+
+| | Il appelle d’abord | Il n’appelle pas |
+| --- | --- | --- |
+| Avancé par Tom | 0 €, l’assureur garantit le paiement | 4 800 € |
+| Le contrat paie | 4 725 € | 3 765 € |
+| Coût final pour Tom | 75 € | 1 035 € |
+
+Cela ne concerne que les soins qui peuvent attendre. En cas d’urgence, faites-vous soigner d’abord et appelez dès que possible, vous ou un proche.
 
 ## Documents indispensables à conserver
 

@@ -6,8 +6,8 @@ seoTitle: "Assurance voyage obligatoire : pays, visas et exceptions"
 description: "Identifiez les situations où une assurance est exigée, les justificatifs et les dispositifs locaux. Vérifiez les règles officielles selon votre visa et votre nationalité."
 category: entry
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
-readingTime: 3
+updatedDate: 2026-12-21
+readingTime: 4
 order: 72
 related: [schengen, uae, worth-it, ees-etias]
 sources:
@@ -70,6 +70,16 @@ Concernant le Qatar, le ministère de la Santé publique exige une assurance san
 ## Destinations sans obligation légale
 
 Pour de nombreux courts séjours touristiques aux États-Unis, au Japon, en Australie, en Thaïlande ou dans d’autres pays d’Asie du Sud-Est et d’Amérique latine, une assurance n’était pas systématiquement demandée à l’entrée en novembre 2026. Vérifiez néanmoins le type de visa et les règles officielles concernant votre itinéraire. Néanmoins, l'absence d'obligation ne signifie pas absence de risque. Dans ces pays, les frais médicaux peuvent atteindre des sommes très élevées, rendant l'assurance vivement recommandée. Pour approfondir, consultez [l'assurance voyage est-elle utile ?](key:worth-it).
+
+## Déjà assurés, mais pas en règle : exemple
+
+*Exemple illustratif : la famille est fictive. La règle et le prix kényans sont réels, vérifiés en décembre 2026.*
+
+Un couple et ses deux enfants partent 12 jours au Kenya. Ils ont souscrit un contrat familial privé avec 2 millions d’euros de frais médicaux et se croient prêts.
+
+Ils ne le sont pas. Le Kenya exige sa propre assurance d’entrée, que le contrat privé ne remplace pas. Le portail officiel indique un prix allant jusqu’à 44 USD par personne : la famille doit donc prévoir jusqu’à 176 USD, sauf exemption.
+
+Le contrat privé reste utile s’il couvre l’annulation, les bagages ou des plafonds médicaux plus élevés. À retenir : un plafond élevé répond à la question médicale, pas à celle de l’entrée. Vérifiez les deux séparément, par exemple avec notre [outil par pays](/fr/outils-voyage/assurance-voyage-obligatoire-par-pays).
 
 ## Précisions sur ETIAS et EES
 

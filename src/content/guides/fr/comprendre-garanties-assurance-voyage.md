@@ -5,7 +5,7 @@ title: "Que couvre une assurance voyage ? Garanties, plafonds et exclusions"
 description: "Comprenez les garanties de frais médicaux, rapatriement, annulation et bagages. Comparez leurs limites et exclusions selon votre destination et votre séjour."
 category: choosing
 pubDate: 2026-11-27
-readingTime: 3
+readingTime: 4
 featured: true
 order: 1
 updatedDate: 2026-12-21
@@ -52,6 +52,22 @@ Deux logiques existent :
 - Tout motif justifié : certains contrats prévoient une définition plus large de l'événement couvert, avec justificatifs et exclusions ; ce n'est pas une annulation sans motif.
 
 Tous les détails dans notre [guide de l'assurance annulation](/fr/guides/fonctionnement-assurance-annulation-voyage).
+
+## Une jambe cassée, cinq factures : exemple chiffré
+
+*Exemple illustratif : les voyageurs, les conditions et les montants sont fictifs et servent à montrer comment jouent les clauses. Ce n’est ni un sinistre réel ni un tarif.*
+
+Ana se casse la jambe pendant un voyage de dix jours. Son contrat prévoit une franchise de 100 € sur les soins, un rapatriement aux frais réels, un plafond de 300 € par objet avec 50 € de franchise, et aucune garantie d’interruption de séjour.
+
+| Facture | Montant | Le contrat paie | Pourquoi |
+| --- | --- | --- | --- |
+| Hôpital et ambulance | 10 200 € | 10 100 € | Frais médicaux, moins la franchise |
+| Retour en avion avec une infirmière | 3 400 € | 3 400 € | Rapatriement validé par l’assistance |
+| Nuits d’hôtel non utilisées | 400 € | 0 € | Pas de garantie interruption |
+| Téléphone cassé | 700 € | 250 € | Plafond de 300 € par objet, moins 50 € |
+| **Total** | **14 700 €** | **13 750 €** | Ana paie 950 € |
+
+Le plafond médical n’a jamais posé problème. L’essentiel de sa perte vient du plafond par objet et de l’absence de garantie interruption.
 
 ## Retour anticipé et interruption de séjour
 

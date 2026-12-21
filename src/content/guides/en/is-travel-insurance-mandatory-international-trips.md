@@ -6,8 +6,8 @@ seoTitle: "Mandatory travel insurance: visa and entry rules"
 description: "Check where travel medical insurance is required for entry or visas, including Schengen, the Canada super visa and statutory visitor schemes."
 category: entry
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
-readingTime: 3
+updatedDate: 2026-12-21
+readingTime: 4
 order: 72
 related: [schengen, uae, worth-it, ees-etias]
 sources:
@@ -70,6 +70,16 @@ Qatar’s [official tourism guidance](https://visitqatar.com/intl-en/plan-your-t
 ## Destinations Where Insurance is Not Mandatory
 
 Many popular destinations, including the USA, Japan, Thailand, Australia, and most of Latin America, do not legally require proof of insurance for ordinary tourist entry as of November 2026. However, this does not mean it is optional in practice. Depending on your healthcare entitlement and destination, you may need to pay substantial costs yourself, including expenses not met by a public health arrangement. For a deeper look at why this is a critical decision, see [is travel insurance worth it?](key:worth-it).
+
+## Already insured, still not compliant: a worked example
+
+*Illustrative example: the family is made up. The Kenyan rule and price are real, as checked in December 2026.*
+
+A couple with two children fly to Kenya for 12 days. They bought a private family policy with £2 million of medical cover, so they assume they are ready.
+
+They are not. Kenya's rule asks for its own inbound insurance, and the private policy does not replace it. The official portal lists a price of up to USD 44 per person, so the family should budget up to USD 176, unless an exemption applies.
+
+The private policy is still worth having if it covers cancellation, baggage or higher medical limits. The lesson: a high limit answers the medical question, not the entry question. Check the two separately, for example with our [country tool](/travel-tools/mandatory-insurance-by-country).
 
 ## ETIAS and EES Requirements
 
