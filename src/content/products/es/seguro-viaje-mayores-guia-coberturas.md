@@ -6,7 +6,7 @@ title: "Seguro de viaje para mayores de 65 y 70 años: guía de contratación"
 seoTitle: "Seguro de viaje para mayores de 65 y 70: comparar coberturas"
 description: "Compara seguros de viaje para mayores de 65, 70 y 80 años. Revisa edad máxima, antelación, exclusiones médicas, cancelación y repatriación."
 pubDate: 2026-11-29
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 order: 2
 ctaLabel: Ver seguros que aceptan mi edad
 compare:
@@ -56,6 +56,8 @@ picks:
       note: "Revisa las exclusiones de Safe World y las de cada póliza de viaje único según tu residencia. Si ninguna oferta se ajusta, consulta un especialista; al retirar la cancelación del filtro no presupongas que está incluida."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cost]
 sources:
+  - title: "Voyelis — registro de cotizaciones para mayores en Europa, 12 de diciembre de 2026"
+    url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-2026-12-12.json
   - title: "OCU — Seguros de asistencia en viajes"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 faqs:
@@ -83,6 +85,18 @@ Al comparar opciones, es fundamental revisar los siguientes puntos, independient
 | Gastos médicos | Límites altos recomendados, ya que los tratamientos pueden ser más prolongados |
 | Repatriación | Cobertura a coste real, incluyendo acompañamiento médico si fuera necesario |
 | Cancelación | Verificación de que la enfermedad de familiares cercanos (cónyuge, hijos, nietos) sea causa justificada |
+
+## Precios reales a los 65, 70 y 80 años
+
+Para una persona residente en España, de vacaciones en Italia del 1 al 14 de marzo de 2027, sin opción de cancelación, estas fueron las primas más bajas obtenidas el 12 de diciembre de 2026:
+
+| Edad | Precio más bajo | Contrato a los 65 y 80 años |
+| --- | ---: | --- |
+| 65 años | 21,47 € | Vyv International Assistance Silver Plan |
+| 70 años | 21,47 € | — |
+| 80 años | 48,93 € | Mutuaide Go Protect |
+
+Los ejemplos son históricos y corresponden a las ofertas más baratas, sin filtrar por límite médico. No garantizan el precio actual, la elegibilidad ni la cobertura. Compara los límites, las franquicias, la repatriación y las exclusiones antes de contratar. [Registro de cotizaciones para mayores en Europa](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-2026-12-12.json) · [Nuestra metodología](page:methodology#quote-research).
 
 ## Disponibilidad de pólizas según edad y residencia
 

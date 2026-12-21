@@ -6,7 +6,7 @@ title: "Assurance voyage senior : guide après 65 et 70 ans"
 seoTitle: "Assurance voyage senior : comparer selon votre âge"
 description: "Comparez les offres d’assurance voyage après 65 ou 70 ans. Vérifiez l’âge maximal, les antécédents médicaux, l’annulation et le rapatriement."
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 order: 2
 ctaLabel: Voir les offres qui acceptent mon âge
 compare:
@@ -56,6 +56,8 @@ picks:
       note: "Vérifiez les exclusions de Safe World et des contrats voyage unique selon votre résidence. Si aucun résultat ne correspond, consultez un spécialiste ; ne présumez pas que l’annulation est incluse après l’avoir retirée des critères."
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cost]
 sources:
+  - title: "Voyelis — relevé de devis seniors en Europe, 12 décembre 2026"
+    url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-2026-12-12.json
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 faqs:
@@ -85,6 +87,18 @@ quoteWidget: true
 | Annulation | Vérifier l’option souscrite, les proches visés, les motifs et les exclusions |
 
 Nous regroupons volontairement les tranches d’âge « plus de 65 ans » et « plus de 70 ans » dans cette analyse : les points de vigilance restent identiques, bien que le tarif et le nombre d’offres disponibles puissent varier selon votre profil.
+
+## Exemples de prix réels à 65, 70 et 80 ans
+
+Pour un voyageur résidant en France, en vacances en Espagne du 1er au 14 mars 2027, sans option annulation, voici les tarifs les plus bas obtenus le 12 décembre 2026 :
+
+| Âge | Tarif le plus bas | Contrat à 65 et 80 ans |
+| --- | ---: | --- |
+| 65 ans | 33,45 € | Mutuaide Go Protect |
+| 70 ans | 33,45 € | — |
+| 80 ans | 48,93 € | Mutuaide Go Protect |
+
+Ces exemples historiques sont les offres les moins chères, sans filtre de plafond médical. Ce ne sont ni des tarifs actuels ni une confirmation de couverture individuelle. Comparez les garanties, la franchise, le rapatriement et les exclusions. [Relevé de devis seniors en Europe](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-2026-12-12.json) · [Notre méthode](page:methodology#quote-research).
 
 ## Après 70, 75 et 80 ans : quels contrats vous acceptent
 

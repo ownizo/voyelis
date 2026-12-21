@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { LOCALES, LOCALE_META, pagePath, type Locale } from '../i18n/routes';
+import { QUOTE_RECORDS, RESEARCH } from '../i18n/research';
 import { eeat, AUTHOR_NAME, METHODOLOGY_REVIEWED } from '../i18n/eeat';
 import { absoluteUrl, personLd } from '../lib/seo';
 import { SITE } from '../site';
@@ -43,6 +44,11 @@ const [mistakeBefore, mistakeAfter] = m.mistakeText.split('{email}');
     <section class="container-vy">
         <div class="prose-vy max-w-[720px]">
             {[first, second].map(([h, p]) => (<><h2>{h}</h2><p>{p}</p></>))}
+            <h2 id="quote-research" class="scroll-mt-24">{RESEARCH[locale].title}</h2>
+            <p>{RESEARCH[locale].body}</p>
+            <p>{RESEARCH[locale].process}</p>
+            <h3>{RESEARCH[locale].records}</h3>
+            <ul>{Object.values(QUOTE_RECORDS).map((href, i) => <li><a href={href} target="_blank" rel="noopener">{RESEARCH[locale].links[i]}</a></li>)}</ul>
             <h2>{m.checksTitle}</h2>
             <ul>
                 {m.checks.map(([t, d]) => <li><strong>{t}.</strong> {d}</li>)}

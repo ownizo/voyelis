@@ -6,6 +6,7 @@ import QuoteForm from '../components/QuoteForm.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { t } from '../i18n/ui';
+import { QUOTE_RECORDS } from '../i18n/research';
 import { HOME_SALES } from '../i18n/home-sales';
 import { EXPERIENCES } from '../i18n/experiences';
 import { LOCALES, guidePath, pagePath, productPath, type Locale } from '../i18n/routes';
@@ -46,13 +47,15 @@ const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)
 // "Most searched" links: the pages with the most search demand (senior cover, price, Schengen visa, pre-existing conditions, annual).
 const allGuides = await guidesFor(locale);
 const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
+const SENIOR_CTA: Record<Locale, string> = { en: '65 or older? Check age limits and European options', fr: '65 ans ou plus ? Vérifiez les limites d’âge et offres européennes', es: '¿65 años o más? Consulta límites de edad y opciones europeas' };
+const DATA_LABEL: Record<Locale, string> = { en: 'Quote record', fr: 'Relevé de devis', es: 'Registro de cotizaciones' };
 const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', fr: 'Les plus recherchés', es: 'Lo más buscado', };
 // Price example under the hero: live quote, one traveller aged 35, 14 days (1-14 April 2027), no cancellation cover,
 // cheapest offer with at least 300,000 EUR of medical cover. Quoted 15 December 2026 (docs/price-reference-2026-12-15.json).
 const PRICE_EXAMPLE: Record<Locale, string> = {
-    en: 'Example: 14 days in Spain from £29 with €300,000 medical cover (age 35, UK resident, quote of 15 Dec 2026).',
-    fr: 'Exemple : 14 jours en Espagne dès 33 € avec 300 000 € de frais médicaux (35 ans, résident en France, devis du 15 déc. 2026).',
-    es: 'Ejemplo: 14 días en Italia desde 33 € con 300.000 € de gastos médicos (35 años, residente en España, presupuesto del 15 dic 2026).',
+    en: 'Historical example: 14 days in Spain, age 35, from £29.01 for a UK resident or €33.34 for a French resident, each with €300,000 medical cover (15 Dec 2026; no cancellation option).',
+    fr: 'Exemple : 14 jours en Espagne dès 33 € avec 300 000 € de frais médicaux (35 ans, résident en France, devis du 15 déc. 2026, sans option annulation).',
+    es: 'Ejemplo: 14 días en Italia desde 33 € con 300.000 € de gastos médicos (35 años, residente en España, presupuesto del 15 dic 2026, sin opción de cancelación).',
 };
 // Generic, high-demand guides first (cost, cover, cancellation, annual, USA, pre-existing, Schengen, Southeast Asia where it exists).
 // At most one senior link, always last.
@@ -105,7 +108,10 @@ const popular = [
             </div>
         </div>
         <div class="container-vy space-y-4 pb-6">
-            <p class="rounded-xl border border-lagoon/20 bg-white px-4 py-3 text-sm leading-relaxed text-ink" data-price-example-mobile>{PRICE_EXAMPLE[locale]}</p>
+            <div class="rounded-xl border border-lagoon/20 bg-white px-4 py-3 text-sm leading-relaxed text-ink">
+                <p data-price-example-mobile>{PRICE_EXAMPLE[locale]} <a href={QUOTE_RECORDS.home} class="underline text-lagoon-deep" target="_blank" rel="noopener">{DATA_LABEL[locale]}</a></p>
+                {seniorPage && <a class="mt-2 inline-flex font-bold text-lagoon-deep underline underline-offset-4" href={productPath(locale, productSlug(seniorPage))} data-cta="senior-entry">{SENIOR_CTA[locale]} →</a>}
+            </div>
             <ul class="space-y-3 lg:hidden">
                 {
                     h.trust.map((item) => (

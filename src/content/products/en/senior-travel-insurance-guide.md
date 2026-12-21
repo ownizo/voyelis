@@ -4,9 +4,9 @@ translationKey: senior
 label: Seniors
 title: "Travel insurance for seniors: compare cover over 65, 70 and 80"
 seoTitle: "Senior Travel Insurance Over 65, 70 and 80"
-description: "Compare real example quotes for older travellers and check eligibility, medical exclusions, repatriation, cancellation and annual trip limits."
+description: "Compare senior travel insurance over 65, 70 and 80. Check UK and European price examples, eligibility, age limits, medical exclusions and repatriation."
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 order: 2
 ctaLabel: Check which policies accept your age
 compare:
@@ -64,6 +64,8 @@ picks:
             - "Cancellation and trip interruption subject to selected cover and terms"
 related: [pre-existing, medical-cover, evacuation-repatriation, cancellation, annual, cost]
 sources:
+  - title: "Voyelis — European senior quote records, 12 December 2026"
+    url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-2026-12-12.json
   - title: "Voyelis — live HelloSafe quotes collected on 10 December 2026 (UK resident, 1–14 March 2027)"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json
   - title: "MoneyHelper — Travel insurance if you have a medical condition"
@@ -93,7 +95,7 @@ faqs:
     a: "Travel insurance is built for trips with a return date. If you live abroad or stay for many months, look at long-stay or expat health cover instead and check its maximum age at enrolment. See our long-stay travel insurance page."
   - q: "Can over 65s get travel insurance with pre-existing conditions?"
     a: "Some products list limited cover for pre-existing conditions. For example, Go Protect excludes unstable and recently hospitalised conditions, and SafeTrip Tourism excludes non-consolidated conditions. UK age-65 quotes listed Safe Start and Safe World under conditions. Confirm your condition with the insurer."
-answer: "Some policies accommodate older travellers. In historical UK-to-Spain quotes of 10 December 2026 (1–14 March 2027, no cancellation option), prices started at £39.22 at 65 and £52.94 at 70, 75 and 80. Check current eligibility, medical exclusions, maximum trip length, repatriation and cancellation terms. The comparison is not confirmation that a specific condition is insured."
+answer: "Some policies accommodate older travellers. Residence changes eligibility: French and Spanish examples returned European senior offers, while UK options differ. In historical UK-to-Spain quotes of 10 December 2026 (1–14 March 2027, no cancellation option), prices started at £39.22 at 65 and £52.94 at 70, 75 and 80. Check current eligibility, medical exclusions, maximum trip length, repatriation and cancellation terms. The comparison is not confirmation that a specific condition is insured."
 quoteWidget: true
 ---
 
@@ -110,7 +112,18 @@ Planning travel as an older adult involves specific insurance considerations. Wh
 | Repatriation | Check limits, prior approval and the conditions for any medical escort |
 | Cancellation | Check whether illness of a spouse, child or grandchild qualifies and any exclusions |
 
-## Travel insurance over 65: real prices by age
+## European residents: real prices at 65, 70 and 80
+
+Your actual country of residence affects both price and eligibility, not just the language or currency of the website. For one traveller taking a 14-day holiday (1–14 March 2027, no cancellation option), the quotes collected on 12 December 2026 returned these lowest premiums:
+
+| Residence → destination | Age 65 | Age 70 | Age 80 |
+| --- | ---: | ---: | ---: |
+| France → Spain | €33.45 | €33.45 | €48.93 |
+| Spain → Italy | €21.47 | €21.47 | €48.93 |
+
+These are the cheapest offers returned, **not filtered by medical limit**. At 80, both examples returned Mutuaide Go Protect as the cheapest offer; at 65, France returned Go Protect and Spain returned Vyv International Assistance Silver Plan. The catalogue also lists Go Protect up to age 99 and SafeTrip Tourism up to age 98, subject to eligibility and contract terms. A UK resident must not select an EU residence to obtain these offers. [Recorded European senior quotes](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-2026-12-12.json) · [How we research policies and prices](page:methodology#quote-research).
+
+## UK residents: real prices by age (over 65)
 
 Premiums and available policies can change with age. The same price can apply at different ages, while the choice of plans narrows. The following data reflects live quotes from our comparison (sold by HelloSafe), collected on 10 December 2026 for a UK resident, one traveller, 14 days from 1 to 14 March 2027, without cancellation cover:
 
@@ -127,7 +140,7 @@ Key takeaways from these figures:
 * At the quoted ages 70, 75 and 80, Safe Start was not returned. The Spain quotes listed Mutuaide World Travel (£52.94), MGEN Go Explore (£71.57) and Go Explore + (£87.26). For the USA, these same age profiles returned one offer, Mutuaide World Travel at £105.89.
 * Between the ages of 70 and 80, the price for these specific quotes remained static. These examples show that the premium does not necessarily rise at each birthday; other trips and profiles may differ.
 
-Quotes fluctuate daily based on your specific profile. Always enter your exact dates and ages into our comparison tool to receive current, accurate pricing. You can review the underlying data at [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
+Quotes fluctuate daily based on your specific profile. Always enter your exact dates and ages into our comparison tool to receive current, accurate pricing. You can review the underlying data at [recorded UK quote data of 10 December 2026](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
 
 ## Over 70s, over 75s and over 80s travel insurance: which policies accept you
 

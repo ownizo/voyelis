@@ -163,7 +163,7 @@ Securing cover for a pre-existing condition does not necessarily mean high costs
 | Mutuaide Safe World (annual, quoted for Spain) | 35 | £240.21 a year | | |
 | Mutuaide Safe World (annual, quoted for Spain) | 65 | £338.26 a year | | |
 
-For context, the cheapest policy that did not list pre-existing cover cost £28.92 for Spain at age 35. The additional fixture records an included flag for Safe Start at age 65 and Safe World in annual examples; the age-35 single-trip price records do not specify that flag. These figures do not confirm individual medical cover. Sources: [base price records](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-2026-12-10.json) and [price-reference-gb-extra-2026-12-10.json](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
+For context, the cheapest policy that did not list pre-existing cover cost £28.92 for Spain at age 35. The additional fixture records an included flag for Safe Start at age 65 and Safe World in annual examples; the age-35 single-trip price records do not specify that flag. These figures do not confirm individual medical cover. Sources: [base price records](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-2026-12-10.json) and [recorded UK quote data of 10 December 2026](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
 
 ## The importance of honest declaration
 

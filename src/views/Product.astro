@@ -15,7 +15,9 @@ import ExcessNote from '../components/ExcessNote.astro';
 import { t } from '../i18n/ui';
 import { pagePath, productPath, type Locale } from '../i18n/routes';
 import { guidesFor, productSlug } from '../lib/content';
-import { absoluteUrl, breadcrumbLd, faqLd } from '../lib/seo';
+import { eeat, AUTHOR_NAME, AUTHOR_AVATAR } from '../i18n/eeat';
+import { EDITOR_LABEL } from '../i18n/research';
+import { absoluteUrl, breadcrumbLd, faqLd, personLd } from '../lib/seo';
 import { SITE } from '../site';
 import { imageFor } from '../lib/images';
 import { enrichCompare } from '../lib/markdown';
@@ -30,6 +32,8 @@ const ui = t(locale);
 const g = ui.guides;
 const p = ui.insurance;
 const a = ui.article;
+const e = eeat(locale);
+const authorPath = pagePath('author', locale);
 const image = imageFor('product', post.data.translationKey);
 const compare = enrichCompare(post.data.compare, post.data.translationKey);
 const { Content } = await render(post);
@@ -49,6 +53,8 @@ const pageLd = {
     url: absoluteUrl(self),
     ...(image ? { image: absoluteUrl(image.src) } : {}),
     inLanguage: locale,
+    editor: personLd(authorPath, e.author.role),
+    ...(post.data.sources.length ? { citation: post.data.sources.map(s => s.url) } : {}),
     dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
     publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }
 };
@@ -73,6 +79,11 @@ const pageLd = {
             </nav>
             <h1 class="mt-6 max-w-4xl !text-[2.1rem] sm:!text-[3.3rem]">{post.data.title}</h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">{post.data.description}</p>
+            <p class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink-soft">
+                <img src={AUTHOR_AVATAR} alt="" width="28" height="28" class="h-7 w-7 rounded-full object-cover" loading="lazy" />
+                <span>{EDITOR_LABEL[locale]} <a href={authorPath} rel="author" class="font-semibold text-lagoon-deep underline">{AUTHOR_NAME}</a></span>
+                <span>· <a href={pagePath('methodology',locale)} class="underline">{e.byline.howWeWrite}</a></span>
+            </p>
             <div class="mt-8"><ArticleSalesCta locale={locale} href="#compare-form" position="top" /></div>
         </div>
     </header>
