@@ -10,6 +10,13 @@ export const AUTHOR_SAME_AS: string[] = [AUTHOR_LINKEDIN];
 export const AUTHOR_PHOTO = '/images/hugo-goncalves-640.jpg';
 export const AUTHOR_PHOTO_WEBP = '/images/hugo-goncalves-640.webp';
 export const AUTHOR_AVATAR = '/images/hugo-goncalves-avatar.webp';
+export const AUTHOR_REGISTRY_URL = 'https://www.asf.com.pt/documents/42559/3434092/Autoriza%C3%A7%C3%B5es%2Be%2Bregistos%2B05-08-2025%2Binternet.pdf/32d1cf6a-3649-2faa-e7fa-5a8831bdf222?t=1754561829629&version=1.0#page=3';
+export const AUTHOR_PROFESSIONAL_URL = 'https://adlerrochefort.com/en/international-health-insurance/allianz-care/';
+export const AUTHOR_REGISTRY: Record<Locale, { text: string; link: string; professional: string }> = {
+    en: { text: 'Adler & Rochefort is a trading name of Ownizo, Unipessoal Lda., registered as an insurance agent in Portugal by the ASF (no. 425591790). The registration belongs to the company; Hugo’s role at Voyelis is editorial.', link: 'Official ASF registration', professional: 'Professional profile at Adler & Rochefort' },
+    fr: { text: 'Adler & Rochefort est une marque d’Ownizo, Unipessoal Lda., immatriculée au Portugal comme agent d’assurance auprès de l’ASF (n° 425591790). L’immatriculation est celle de la société ; le rôle de Hugo chez Voyelis est éditorial.', link: 'Registre officiel de l’ASF', professional: 'Profil professionnel chez Adler & Rochefort' },
+    es: { text: 'Adler & Rochefort es una marca de Ownizo, Unipessoal Lda., inscrita en Portugal como agente de seguros ante la ASF (n.º 425591790). La inscripción corresponde a la empresa; el papel de Hugo en Voyelis es editorial.', link: 'Registro oficial de la ASF', professional: 'Perfil profesional en Adler & Rochefort' }
+};
 /** ISO date of the last change to the methodology page. */
 export const METHODOLOGY_REVIEWED = '2026-12-21';
 
@@ -66,7 +73,7 @@ const en: EeatText = {
         title: 'Hugo Gonçalves, editor of Voyelis',
         description: 'Hugo Gonçalves is responsible for the Voyelis travel insurance guides: 20+ years in tourism, now in insurance. Voyelis is a marketing site, not an insurance intermediary.',
         eyebrow: 'Who is responsible for the guides',
-        role: 'Editor of Voyelis',
+        role: 'Insurance intermediary in the European Union · Editorial lead at Voyelis',
         paragraphs: [
             'Hugo Gonçalves spent more than 20 years in tourism and hospitality, including at Hotelbeds (HBX). He has seen what happens to trips after they are booked: cancellations, delays, medical emergencies far from home, and travellers who find out too late what their policy did not cover.',
             'He now works in insurance. He founded the Ownizo group, which runs Voyelis, and the insurance agency Adler & Rochefort in Portugal, and keeps up ongoing professional qualifications with the Chartered Insurance Institute (CII, London).',
@@ -120,7 +127,7 @@ const fr: EeatText = {
         title: 'Hugo Gonçalves, rédacteur de Voyelis',
         description: 'Hugo Gonçalves est responsable des guides d’assurance voyage de Voyelis : plus de 20 ans dans le tourisme, aujourd’hui dans l’assurance. Voyelis est un site de marketing, pas un intermédiaire d’assurance.',
         eyebrow: 'Le responsable des guides',
-        role: 'Rédacteur de Voyelis',
+        role: 'Intermédiaire d’assurance dans l’Union européenne · Responsable éditorial de Voyelis',
         paragraphs: [
             'Hugo Gonçalves a passé plus de 20 ans dans le tourisme et l’hôtellerie, notamment chez Hotelbeds (HBX). Il sait ce qui arrive aux voyages une fois réservés : annulations, retards, urgences médicales loin de chez soi, et voyageurs qui découvrent trop tard ce que leur contrat ne couvrait pas.',
             'Il travaille aujourd’hui dans l’assurance. Il a fondé le groupe Ownizo, qui exploite Voyelis, ainsi que l’agence d’assurance Adler & Rochefort au Portugal, et suit une formation professionnelle continue auprès du Chartered Insurance Institute (CII, Londres).',
@@ -174,7 +181,7 @@ const es: EeatText = {
         title: 'Hugo Gonçalves, editor de Voyelis',
         description: 'Hugo Gonçalves es responsable de las guías de seguros de viaje de Voyelis: más de 20 años en el turismo, hoy en los seguros. Voyelis es un sitio de marketing, no un mediador de seguros.',
         eyebrow: 'Quién responde de las guías',
-        role: 'Editor de Voyelis',
+        role: 'Mediador de seguros en la Unión Europea · Responsable editorial de Voyelis',
         paragraphs: [
             'Hugo Gonçalves trabajó más de 20 años en turismo y hostelería, entre otros en Hotelbeds (HBX). Conoce lo que les pasa a los viajes después de reservarlos: cancelaciones, retrasos, urgencias médicas lejos de casa y viajeros que descubren demasiado tarde lo que su póliza no cubría.',
             'Hoy trabaja en el sector asegurador. Fundó el grupo Ownizo, que gestiona Voyelis, y la agencia de seguros Adler & Rochefort en Portugal, y mantiene una formación profesional continua con el Chartered Insurance Institute (CII, Londres).',
@@ -216,3 +223,4 @@ const es: EeatText = {
 export const EEAT: Record<Locale, EeatText> = { en, fr, es, };
 
 export const eeat = (locale: Locale): EeatText => EEAT[locale] ?? en;
+

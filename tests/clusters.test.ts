@@ -4,7 +4,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { CLUSTERS, CLUSTER_KEYS, clusterGuides, clusterOf } from '../src/data/clusters.ts';
 import { LOCALES, PAGE_PATHS } from '../src/i18n/routes.ts';
 import { ENTRY_RULES, ENTRY_UI, TOOLS, TOOLS_UI, TOOL_KEYS, toolPath } from '../src/i18n/tools.ts';
-import { EDITOR_VIEWS } from '../src/i18n/editor-views.ts';
+import { EDITOR_VIEWS, PRODUCT_EDITOR_VIEWS } from '../src/i18n/editor-views.ts';
 import { GONE } from '../netlify/lib/gone-paths.js';
 
 const keys = CLUSTER_KEYS.flatMap(clusterGuides);
@@ -68,4 +68,19 @@ test('AI assistants can still open renamed or merged guides by their old slug', 
 test('the main guide of every topic carries the editor’s view in every language', () => {
     assert.deepEqual(Object.keys(EDITOR_VIEWS).sort(), CLUSTER_KEYS.map((k) => CLUSTERS[k].pillar).sort());
     for (const v of Object.values(EDITOR_VIEWS)) for (const l of LOCALES) assert.ok(v[l]);
+});
+
+
+test('cluster index and product pages present the approved opinions without replacing pillar voices', () => {
+    assert.deepEqual(Object.keys(PRODUCT_EDITOR_VIEWS).sort(), ['adventure','senior']);
+    for (const opinion of Object.values(PRODUCT_EDITOR_VIEWS)) for(const locale of LOCALES) assert.ok(opinion[locale]);
+    const read = (file:string) => readFileSync(new URL('../'+file,import.meta.url),'utf8');
+    assert.match(read('src/views/Guides.astro'), /<EditorView locale=\{locale\} guide=\{c.pillar\} compact/);
+    assert.match(read('src/views/Product.astro'), /kind="product"/);
+    assert.match(read('src/components/EditorView.astro'), /eeat\(locale\).author.role/);
+    assert.match(read('src/components/EditorView.astro'), /AUTHOR_AVATAR/);
+    assert.match(read('src/lib/mcp/tools.ts'), /editorOpinionMarkdown\(g \? 'guide' : 'product'/);
+    assert.match(read('src/lib/llms.ts'), /editorOpinionMarkdown\('guide', CLUSTERS\[c\].pillar/);
+    assert.match(read('src/views/Author.astro'), /AUTHOR_REGISTRY_URL/);
+    assert.doesNotMatch(read('src/lib/seo.ts'), /hasCredential:/);
 });

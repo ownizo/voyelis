@@ -1,7 +1,7 @@
 // Content of /llms.txt and /llms-full.txt (llmstxt.org): a plain-text map of the site for AI assistants and AI search engines.
 import { getCollection } from 'astro:content';
 import { TOOLS, TOOLS_UI, TOOL_KEYS, toolPath, tr } from '../i18n/tools';
-import { CLUSTER_KEYS, clusterGuides } from '../data/clusters';
+import { CLUSTERS, CLUSTER_KEYS, clusterGuides } from '../data/clusters';
 import { CLUSTER_TEXT } from '../i18n/clusters';
 import { SITE, OPERATOR, PARTNER } from '../site';
 import { LOCALES, LOCALE_META, pagePath, guidePath, productPath, type Locale } from '../i18n/routes';
@@ -10,6 +10,7 @@ import { UI_STRINGS } from '../i18n/ui';
 import { guidesFor, guideSlug, productsFor, productSlug } from './content';
 import { ASSISTANTS } from '../i18n/assistants';
 import { eeat } from '../i18n/eeat';
+import { editorOpinionMarkdown } from './editor-opinion';
 import { EXPERIENCES } from '../i18n/experiences';
 
 const url = (path: string) => (path === '/' ? `${SITE.url}/` : `${SITE.url}${path}`);
@@ -74,6 +75,7 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     const posts = await guidesFor(locale);
     for (const c of CLUSTER_KEYS) {
         out.push(`### ${ui.guides.eyebrow}: ${CLUSTER_TEXT[locale][c].name}`, '');
+        if (!full) out.push(editorOpinionMarkdown('guide', CLUSTERS[c].pillar, locale), '');
         for (const g of clusterGuides(c).map((k) => posts.find((p) => p.data.translationKey === k)!)) out.push(`- [${g.data.title}](${url(guidePath(locale, guideSlug(g)))}): ${g.data.description}`);
         out.push('');
     }
@@ -101,6 +103,8 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     };
     for (const p of products) {
         out.push(`---`, '', `# ${p.data.title}`, '', `Source: ${url(productPath(locale, productSlug(p)))}`, '', p.data.description, '');
+        const opinion = editorOpinionMarkdown('product', p.data.translationKey, locale);
+        if (opinion) out.push(opinion, '');
         out.push(...picksText(p.data.picks));
         out.push(absolutise(p.body ?? '', locale), '');
         if (p.data.faqs.length) {
@@ -110,6 +114,8 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     }
     for (const g of posts) {
         out.push(`---`, '', `# ${g.data.title}`, '', `Source: ${url(guidePath(locale, guideSlug(g)))}`, '', g.data.description, '');
+        const opinion = editorOpinionMarkdown('guide', g.data.translationKey, locale);
+        if (opinion) out.push(opinion, '');
         out.push(...picksText(g.data.picks));
         // Internal links become absolute so they still work out of context.
         out.push(absolutise(g.body ?? '', locale), '');
@@ -127,3 +133,4 @@ export async function llmsTxt(full: boolean): Promise<string> {
     for (const locale of LOCALES) lines.push(...(await pages(locale, full)));
     return lines.join('\n');
 }
+

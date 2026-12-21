@@ -41,3 +41,29 @@ export const EDITOR_VIEWS: Record<string, Record<Locale, string>> = {
         es: 'No todo el mundo necesita un seguro anual. Quien hace uno o dos viajes cortos al año debe hacer cuentas antes de pagar por doce meses.'
     }
 };
+
+
+// These two opinions were separately approved by Hugo for the Viagem Garantida editorial project.
+// Translations preserve the approved meaning. Do not invent further first-person opinions.
+export const PRODUCT_EDITOR_VIEWS: Record<string, Record<Locale, string>> = {
+    senior: {
+        en: 'After the age of 65, the quality of medical cover should carry more weight in the decision than the price.',
+        fr: 'Après 65 ans, la qualité de la couverture médicale doit peser davantage dans la décision que le prix.',
+        es: 'Después de los 65 años, la calidad de la cobertura médica debe pesar más en la decisión que el precio.'
+    },
+    adventure: {
+        en: 'Every activity has different risks. The insurance needs to match the itinerary you actually plan to follow.',
+        fr: 'Chaque activité présente des risques différents. L’assurance doit correspondre à l’itinéraire que vous envisagez réellement de suivre.',
+        es: 'Cada actividad tiene riesgos diferentes. El seguro debe ajustarse al itinerario que realmente tienes previsto realizar.'
+    }
+};
+
+export function editorOpinion(kind: 'guide' | 'product', key: string, locale: Locale): string | undefined {
+    return (kind === 'product' ? PRODUCT_EDITOR_VIEWS : EDITOR_VIEWS)[key]?.[locale];
+}
+
+export const EDITOR_OPINION_NOTE: Record<Locale, string> = {
+    en: 'Editorial opinion, not personalised insurance advice.',
+    fr: 'Opinion éditoriale, et non conseil personnalisé en assurance.',
+    es: 'Opinión editorial, no asesoramiento personalizado en seguros.'
+};

@@ -2,6 +2,7 @@
 // Commercial page: one traveller profile, with editorial content and the comparator embedded and prefilled.
 import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
+import EditorView from '../components/EditorView.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ArticleSalesCta from '../components/ArticleSalesCta.astro';
 import ExperienceSalesCta from '../components/ExperienceSalesCta.astro';
@@ -94,6 +95,7 @@ const pageLd = {
 
     <div class="container-vy">
         {image && <PageImage image={image} locale={locale} class="max-w-[760px] pb-10" />}
+        <div class="max-w-[760px]"><EditorView locale={locale} guide={post.data.translationKey} kind="product" /></div>
         <div class="prose-vy max-w-[760px]"><Content /></div>
         <div class="mt-10 max-w-[760px]"><ArticleSalesCta locale={locale} href="#compare-form" position="body" /></div>
         <div class="mt-5 max-w-[760px]"><ExperienceSalesCta locale={locale} /></div>
@@ -171,3 +173,4 @@ const pageLd = {
         )
     }
 </Layout>
+
