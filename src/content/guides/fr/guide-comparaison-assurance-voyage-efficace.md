@@ -4,11 +4,11 @@ translationKey: how-to-compare
 title: "Comparer une assurance voyage : cinq étapes pour vérifier les garanties"
 seoTitle: "Comment comparer les assurances voyage ?"
 description: "Identifiez votre profil, contrôlez les frais médicaux et le rapatriement, puis comparez franchises, exclusions et prix des contrats disponibles."
-category: essentials
+category: choosing
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 11
-related: [cheapest-vs-best, medical-cover, what-it-covers]
+related: [medical-cover, what-it-covers]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -48,6 +48,6 @@ La qualité d'un contrat se cache dans ses conditions restrictives. Examinez att
 Si vous avez engagé des dépenses non remboursables importantes, évaluez la garantie [l'annulation](key:cancellation) et ses motifs. Pour les sportifs, vérifiez l'inclusion des activités à risque. Si vous multipliez les escapades, [l'assurance annuelle](key:annual) peut s'avérer plus économique et pratique qu'une souscription ponctuelle.
 
 ## 5. Évaluer le rapport garanties-prix
-Une fois les garanties comparées, le prix devient le critère final. Entre deux options, consultez notre analyse sur [pas chère ou meilleure ?](key:cheapest-vs-best) pour comprendre pourquoi une prime légèrement plus élevée peut vous protéger bien mieux qu'un contrat basique. Une hospitalisation peut coûter bien plus que l'écart de prime ; vérifiez le plafond et la couverture effective.
+Une fois les garanties comparées, le prix devient le critère final. Une prime légèrement plus élevée peut mieux vous protéger qu’un contrat basique. Une hospitalisation peut coûter bien plus que l'écart de prime ; vérifiez le plafond et la couverture effective.
 
 Voyelis permet de comparer les offres disponibles via HelloSafe, intermédiaire d'assurance. Examinez les garanties et le prix, ainsi que l'IPID lorsqu'il est applicable et les conditions générales. Le panel ne représente pas tout le marché. Pour plus d'informations sur les soins à l'étranger, vous pouvez consulter le site officiel [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16640).

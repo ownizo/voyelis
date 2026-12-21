@@ -39,19 +39,6 @@ const COPY: Record<Locale, LeadCopy> = {
         footer: 'Voyelis does not sell insurance. Policies, payment and claims are handled by HelloSafe (ORIAS 21008038).',
         unsubscribe: 'Unsubscribe'
     },
-    de: {
-        subject1: 'Ihr Voyelis-Vergleich und 5 % Rabattcode',
-        intro1: 'Hier ist der Reiseversicherungsvergleich, den Sie sich angesehen haben.',
-        back1: 'Zurück zu Ihrem Vergleich',
-        codeLabel: 'Ihr Rabattcode',
-        codeHow: 'Geben Sie ihn beim Bezahlen auf HelloSafe ein: 5 % Rabatt auf die Servicegebühr von HelloSafe. Die Prämie des Versicherers wird nicht reduziert.',
-        subject2: 'Brauchen Sie noch eine Reiseversicherung?',
-        intro2: 'Ihr Vergleich ist noch da, und Ihr Code {code} für 5 % Rabatt auf die Servicegebühr von HelloSafe auch.',
-        back2: 'Dort weitermachen, wo Sie aufgehört haben',
-        last2: 'Das ist die einzige Erinnerung, die wir senden. Preise können sich ändern: Prüfen Sie den Preis auf der Seite, bevor Sie bezahlen.',
-        footer: 'Voyelis verkauft keine Versicherungen. Police, Zahlung und Schadenfälle laufen über HelloSafe (ORIAS 21008038).',
-        unsubscribe: 'Abmelden'
-    },
     fr: {
         subject1: 'Votre comparaison Voyelis et votre code de 5 %',
         intro1: 'Voici la comparaison d’assurance voyage que vous regardiez.',
@@ -78,58 +65,6 @@ const COPY: Record<Locale, LeadCopy> = {
         footer: 'Voyelis no vende seguros. La póliza, el pago y los siniestros los gestiona HelloSafe (ORIAS 21008038).',
         unsubscribe: 'Darse de baja'
     },
-    nl: {
-        subject1: 'Je Voyelis-vergelijking en 5% kortingscode',
-        intro1: 'Hier is de reisverzekeringsvergelijking die je bekeek.',
-        back1: 'Terug naar je vergelijking',
-        codeLabel: 'Je kortingscode',
-        codeHow: 'Vul hem in bij het afrekenen op HelloSafe: 5% korting op de servicekosten van HelloSafe. De premie van de verzekeraar wordt niet verlaagd.',
-        subject2: 'Heb je nog een reisverzekering nodig?',
-        intro2: 'Je vergelijking staat nog klaar, en je code {code} voor 5% korting op de servicekosten van HelloSafe ook.',
-        back2: 'Verder waar je gebleven was',
-        last2: 'Dit is de enige herinnering die we sturen. Prijzen kunnen veranderen: controleer de prijs op de pagina voordat je betaalt.',
-        footer: 'Voyelis verkoopt geen verzekeringen. Polis, betaling en schade lopen via HelloSafe (ORIAS 21008038).',
-        unsubscribe: 'Afmelden'
-    },
-    pl: {
-        subject1: 'Twoje porównanie Voyelis i kod rabatowy 5%',
-        intro1: 'Oto porównanie ubezpieczeń turystycznych, które oglądałeś.',
-        back1: 'Wróć do porównania',
-        codeLabel: 'Twój kod rabatowy',
-        codeHow: 'Wpisz go przy płatności w HelloSafe: 5% zniżki na opłatę serwisową HelloSafe. Składka ubezpieczyciela nie jest obniżana.',
-        subject2: 'Nadal potrzebujesz ubezpieczenia turystycznego?',
-        intro2: 'Twoje porównanie wciąż na Ciebie czeka, podobnie jak kod {code} na 5% zniżki na opłatę serwisową HelloSafe.',
-        back2: 'Wróć tam, gdzie skończyłeś',
-        last2: 'To jedyne przypomnienie, jakie wysyłamy. Ceny mogą się zmienić: sprawdź cenę na stronie przed zapłatą.',
-        footer: 'Voyelis nie sprzedaje ubezpieczeń. Polisą, płatnością i szkodami zajmuje się HelloSafe (ORIAS 21008038).',
-        unsubscribe: 'Wypisz się'
-    },
-    sv: {
-        subject1: 'Din Voyelis-jämförelse och rabattkod på 5 %',
-        intro1: 'Här är reseförsäkringsjämförelsen du tittade på.',
-        back1: 'Tillbaka till din jämförelse',
-        codeLabel: 'Din rabattkod',
-        codeHow: 'Ange den i kassan hos HelloSafe: 5 % rabatt på HelloSafes serviceavgift. Försäkringsbolagets premie sänks inte.',
-        subject2: 'Behöver du fortfarande en reseförsäkring?',
-        intro2: 'Din jämförelse finns kvar, och din kod {code} för 5 % rabatt på HelloSafes serviceavgift också.',
-        back2: 'Fortsätt där du slutade',
-        last2: 'Det här är den enda påminnelsen vi skickar. Priser kan ändras: kontrollera priset på sidan innan du betalar.',
-        footer: 'Voyelis säljer inte försäkringar. Försäkring, betalning och skador hanteras av HelloSafe (ORIAS 21008038).',
-        unsubscribe: 'Avregistrera'
-    },
-    da: {
-        subject1: 'Din Voyelis-sammenligning og rabatkode på 5 %',
-        intro1: 'Her er den rejseforsikringssammenligning, du kiggede på.',
-        back1: 'Tilbage til din sammenligning',
-        codeLabel: 'Din rabatkode',
-        codeHow: 'Indtast den ved betaling hos HelloSafe: 5 % rabat på HelloSafes servicegebyr. Forsikringsselskabets præmie nedsættes ikke.',
-        subject2: 'Har du stadig brug for en rejseforsikring?',
-        intro2: 'Din sammenligning er her stadig, og det samme er din kode {code} til 5 % rabat på HelloSafes servicegebyr.',
-        back2: 'Fortsæt hvor du slap',
-        last2: 'Dette er den eneste påmindelse, vi sender. Priser kan ændre sig: tjek prisen på siden, før du betaler.',
-        footer: 'Voyelis sælger ikke forsikringer. Police, betaling og skader håndteres af HelloSafe (ORIAS 21008038).',
-        unsubscribe: 'Afmeld'
-    }
 };
 
 export const leadLocale = (v: unknown): Locale => (typeof v === 'string' && v in COPY ? (v as Locale) : 'en');

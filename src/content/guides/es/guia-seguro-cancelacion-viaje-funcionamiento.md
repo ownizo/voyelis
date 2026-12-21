@@ -5,14 +5,14 @@ title: "Seguro de cancelación de viaje: guía de funcionamiento y reembolsos"
 description: "Descubre cómo funciona el seguro de cancelación, qué gastos reembolsa, qué motivos cubre y cuándo es el mejor momento para contratarlo."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: true
 order: 2
 updatedDate: 2026-12-20
 ctaLabel: "Comparar pólizas con cobertura de cancelación"
 compare:
   cancellation: true
-related: [early-booking-summer, cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
+related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

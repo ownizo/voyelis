@@ -4,12 +4,12 @@ translationKey: unrest-war
 title: "Seguro de viaje ante huelgas, disturbios y conflictos: guía de cobertura"
 seoTitle: "Seguro de viaje: huelgas, terrorismo y guerra | Guía Voyelis"
 description: "Descubre qué cubre tu seguro de viaje ante huelgas, terrorismo o guerra. Aprende cómo afectan las recomendaciones oficiales y tus derechos frente a las aerolíneas."
-category: claims
+category: problems
 pubDate: 2026-11-29
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 readingTime: 3
 order: 65
-related: [flight-delay-cancellation, eu-flight-rules-2027, natural-disasters, fear-of-travelling]
+related: [flight-delay-cancellation, eu-flight-rules-2027, cancellation-reasons]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx
@@ -62,6 +62,14 @@ En el asunto [C-28/20](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex
 
 ## Limitaciones ante el miedo a viajar
 
-El miedo a viajar, sin una recomendación oficial que lo respalde, no suele estar cubierto a menos que hayas contratado una póliza con [cancelación por cualquier motivo](key:cfar). Para más información, consulta nuestra guía sobre [cancelar un viaje por miedo](key:fear-of-travelling).
+El miedo a viajar, sin una recomendación oficial que lo respalde, no suele estar cubierto a menos que hayas contratado una póliza con [cancelación por cualquier motivo](key:cfar). Para más información, consulta nuestra guía sobre [cancelar un viaje por miedo](key:cancellation-reasons).
 
 *Nota: HelloSafe actúa como intermediario en la contratación de seguros. Las condiciones de cobertura dependen exclusivamente de la póliza seleccionada.*
+
+## Catástrofes naturales: qué cambia
+
+La atención urgente tras un terremoto, una tormenta o una inundación puede entrar en los gastos médicos. La cancelación, las noches adicionales y el regreso anticipado dependen de que la póliza incluya ese suceso.
+
+- **Los sucesos ya conocidos suelen quedar excluidos.** Una tormenta ya nombrada o una erupción ya anunciada al contratar rara vez está cubierta. Consulta [cuándo contratar](key:when-to-buy).
+- **La aerolínea sigue debiéndote una opción.** En los vuelos sujetos a las normas de la UE, una cancelación da derecho a reembolso o transporte alternativo, además de asistencia, incluso en circunstancias extraordinarias. Consulta [vuelos retrasados o cancelados](key:flight-delay-cancellation).
+- **Los viajes combinados tienen su propia regla.** Puedes cancelar sin penalización si circunstancias inevitables y extraordinarias afectan de forma significativa al viaje o al transporte ([derechos en viajes combinados](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm)).

@@ -5,9 +5,9 @@ title: "Seguro de esquí y deportes de invierno 2027: rescate, fuera de pista y 
 seoTitle: "Seguro de esquí 2027: rescate, fuera de pista y equipo"
 description: "Guía para elegir un seguro de esquí en 2027: rescate en helicóptero, responsabilidad civil, fuera de pista y normativa obligatoria en Italia. Compara coberturas antes de tu viaje."
 updatedDate: 2026-12-20
-category: trip-types
+category: trips
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 53
 ctaLabel: Comparar seguros de esquí
 compare:
@@ -102,7 +102,7 @@ Ignorar las señales de cierre o los avisos de seguridad puede invalidar tu segu
 
 ## Alcohol y accidentes
 
-Es fundamental recordar que los accidentes ocurridos bajo los efectos del alcohol suelen estar excluidos de la cobertura, incluso si ocurren en pista — ver [alcohol y seguro de viaje](key:alcohol).
+Es fundamental recordar que los accidentes ocurridos bajo los efectos del alcohol suelen estar excluidos de la cobertura, incluso si ocurren en pista — ver [alcohol y seguro de viaje](key:what-it-covers).
 
 ## Cancelación y planificación
 

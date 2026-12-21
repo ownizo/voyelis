@@ -6,12 +6,12 @@ seoTitle: "Assurance voyage Dubaï : soins privés et garanties"
 description: "L'assurance voyage est-elle nécessaire pour Dubaï ? Découvrez les exigences de visa, les coûts des soins privés et les risques à couvrir pour votre séjour aux Émirats."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 27
 ctaLabel: Comparer les assurances voyage pour Dubaï et les Émirats
 compare:
   destinations: [AE]
-related: [mandatory, medical-cover, alcohol]
+related: [mandatory, medical-cover, what-it-covers]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Émirats arabes unis"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/emirats-arabes-unis/

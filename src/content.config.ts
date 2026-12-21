@@ -1,9 +1,10 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { CLUSTER_KEYS } from './data/clusters';
 import { TRIP_PURPOSES } from './lib/insurance/types';
 
-const lang = z.enum(['en', 'de', 'fr', 'es', 'nl', 'pl', 'sv', 'da']);
+const lang = z.enum(['en', 'fr', 'es']);
 
 /**
  * Comparator prefill used by the contextual CTAs. Only parameters the compare form really reads
@@ -58,13 +59,12 @@ const guides = defineCollection({
         /** Short title for Google (max. 60 characters); the H1 keeps `title`. */
         seoTitle: z.string().max(60).optional(),
         description: z.string().max(200),
-        category: z.enum(['essentials', 'cancellation', 'destinations', 'medical', 'trip-types', 'claims', 'buying', 'visas', 'markets']),
+        /** Topic cluster; must match src/data/clusters.ts (tests/clusters.test.ts). */
+        category: z.enum(CLUSTER_KEYS),
         pubDate: z.coerce.date(),
         updatedDate: z.coerce.date().optional(),
         readingTime: z.number().int(),
         featured: z.boolean().default(false),
-        /** Editorial trip-planning guide, shown in the French/Spanish travel hub. */
-        planning: z.boolean().default(false),
         order: z.number().int().default(100),
         /** Label of the contextual CTA, e.g. "Compare travel insurance for Japan". */
         ctaLabel: z.string().optional(),

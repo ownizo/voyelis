@@ -10,7 +10,7 @@ order: 1
 ctaLabel: Comparer les assurances voyage famille
 compare:
   purpose: leisure
-related: [what-it-covers, cancellation, medical-cover, pregnancy, annual, schengen-family]
+related: [what-it-covers, cancellation, medical-cover, pregnancy, annual, schengen]
 sources:
   - title: "Commission européenne — Carte européenne d’assurance maladie"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_fr
@@ -50,7 +50,7 @@ Avant de valider votre choix, vérifiez ces éléments cruciaux :
 * **Motifs d'annulation :** Vérifiez les motifs d’annulation effectivement assurés, par exemple la maladie d’un enfant ou le licenciement d’un parent, ainsi que les justificatifs et exclusions. Plus de détails sur [l'assurance annulation](key:cancellation).
 * **Grossesse :** Si vous attendez un heureux événement, vérifiez les conditions spécifiques via [assurance voyage et grossesse](key:pregnancy).
 * **Fréquence des séjours :** Si vous voyagez régulièrement, un [contrat annuel](key:annual) famille peut convenir si la durée de chaque voyage et tous les participants remplissent les critères du contrat.
-* **Voyages en zone Schengen :** Pour les proches nécessitant un visa, consultez les règles pour [les demandes en famille](key:schengen-family).
+* **Voyages en zone Schengen :** Pour les proches nécessitant un visa, consultez les règles pour [les demandes en famille](key:schengen).
 
 Chaque membre éligible doit disposer de sa propre CEAM pour un séjour temporaire dans les pays couverts. Elle facilite l’accès aux soins nécessaires du système public local, mais ne couvre pas le rapatriement ni les soins privés hors de ce système.
 

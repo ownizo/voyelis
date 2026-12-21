@@ -10,7 +10,7 @@ order: 4
 ctaLabel: Comparer les assurances nomade digital
 compare:
   purpose: nomad
-related: [extend-abroad, buy-abroad, medical-cover, luggage, two-policies, pre-existing]
+related: [buy-abroad, medical-cover, luggage, credit-card, pre-existing]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/
@@ -51,7 +51,7 @@ De nombreux pays proposent désormais des visas spécifiques pour les télétrav
 
 ### Situations particulières
 
-Si vous avez déjà quitté votre pays de résidence, consultez nos guides pour [souscrire une fois parti](key:buy-abroad) ou [prolonger son assurance à l’étranger](key:extend-abroad). Si vous bénéficiez déjà d'une protection via votre carte bancaire ou votre employeur, renseignez-vous sur les modalités de cumul : [peut-on cumuler deux assurances ?](key:two-policies).
+Si vous avez déjà quitté votre pays de résidence, consultez nos guides pour [souscrire ou prolonger une fois parti](key:buy-abroad). Si vous bénéficiez déjà d'une protection via votre carte bancaire ou votre employeur, renseignez-vous sur les modalités de cumul : [peut-on cumuler deux assurances ?](key:credit-card).
 
 ### Méthode pour comparer les offres
 

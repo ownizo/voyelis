@@ -4,11 +4,11 @@ translationKey: medical-cover
 title: "¿Qué cobertura médica elegir para tu seguro de viaje?"
 seoTitle: "¿Qué cobertura médica contratar para tu seguro de viaje?"
 description: "No confundas el mínimo legal de 30.000 € con una recomendación. Aprende a elegir entre 100.000 €, 500.000 € o gasto real según tu destino y perfil de viajero."
-category: medical
+category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 13
-related: [evacuation-repatriation, usa, schengen-30k-50k]
+related: [evacuation-repatriation, usa, schengen]
 sources:
   - title: "OCU — Seguros de asistencia en viaje: qué límites exigir"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -34,7 +34,7 @@ El límite de cobertura es la cantidad máxima que la aseguradora abonará por g
 
 | Límite | Perfil de viaje orientativo |
 | --- | --- |
-| 30.000 € | Mínimo legal para visado Schengen — consulta [30.000 € o 50.000 €](key:schengen-30k-50k) |
+| 30.000 € | Mínimo legal para visado Schengen — consulta [30.000 € o 50.000 €](key:schengen) |
 | 100.000 € | Viajes cortos por Europa, complementando la Tarjeta Sanitaria Europea |
 | 300.000–500.000 € | Viajes largos fuera de Norteamérica |
 | 1.000.000 € o más | EE. UU., Canadá, viajes de larga duración o viajeros mayores |

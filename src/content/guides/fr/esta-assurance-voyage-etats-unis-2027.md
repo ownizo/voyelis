@@ -4,7 +4,7 @@ translationKey: esta
 title: "ESTA et assurance voyage USA en 2027 : formalités et frais médicaux"
 seoTitle: "ESTA USA 2027 : frais, durée et assurance voyage"
 description: "L'ESTA coûte 40,62 USD selon le CBP au 1er décembre 2026. Vérifiez la durée de validité, les conditions d'entrée et les garanties médicales à prévoir."
-category: visas
+category: entry
 pubDate: 2026-12-10
 updatedDate: 2026-12-19
 readingTime: 3

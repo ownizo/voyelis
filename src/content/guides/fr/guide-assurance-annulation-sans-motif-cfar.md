@@ -6,14 +6,14 @@ seoTitle: "Annulation sans motif (CFAR) : conditions et limites"
 description: "Découvrez comment fonctionne l'assurance annulation sans motif (CFAR), ses conditions de souscription, les taux de remboursement et quand cette option est réellement pertinente pour vos voyages."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 5
+readingTime: 4
 featured: false
 order: 9
 updatedDate: 2026-12-19
 ctaLabel: "Comparer les contrats avec garantie annulation"
 compare:
   cancellation: true
-related: [cancellation-reasons, cancellation, fear-of-travelling, when-to-buy]
+related: [cancellation-reasons, cancellation, when-to-buy]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -87,4 +87,4 @@ Sur Voyelis, chaque offre précise le fonctionnement de l'annulation : « Motifs
 
 La garantie « Cancel For Any Reason » est une option spécifique. Les conditions habituelles incluent une souscription peu après le premier paiement (10 à 21 jours), l'obligation d'assurer la totalité du coût non remboursable, une annulation au moins 48 heures avant le départ et un remboursement partiel (50 % à 75 %). Sur les marchés européens, l'annulation « toutes causes justifiées » est plus courante, comme expliqué dans notre guide [motifs garantis ou toutes causes justifiées](key:cancellation-reasons).
 
-Ces informations sont indicatives. Avant toute souscription, vérifiez systématiquement l'IPID et les conditions générales : délai de souscription, pourcentage remboursé, délai avant le départ et éligibilité liée à votre pays de résidence. Si votre inquiétude porte sur un événement précis, consultez notre page dédiée pour [annuler un voyage par peur](key:fear-of-travelling).
+Ces informations sont indicatives. Avant toute souscription, vérifiez systématiquement l'IPID et les conditions générales : délai de souscription, pourcentage remboursé, délai avant le départ et éligibilité liée à votre pays de résidence. Si votre inquiétude porte sur un événement précis, consultez notre page dédiée pour [annuler un voyage par peur](key:cancellation-reasons).

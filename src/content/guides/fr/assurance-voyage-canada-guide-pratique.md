@@ -6,7 +6,7 @@ seoTitle: "Assurance voyage Canada : soins, AVE et super visa"
 description: "Préparez votre séjour au Canada en vérifiant les frais médicaux, les sports d’hiver et les exigences d’assurance du super visa."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 25
 ctaLabel: Comparer les assurances voyage pour le Canada
 compare:

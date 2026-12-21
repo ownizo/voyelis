@@ -4,11 +4,11 @@ translationKey: evacuation-repatriation
 title: "Repatriación y evacuación médica: claves para entender tu seguro"
 seoTitle: "Repatriación y evacuación médica: guía de cobertura"
 description: "Entiende la diferencia entre evacuación y repatriación médica. Aprende por qué la cobertura por coste real es esencial para tu seguridad en el extranjero."
-category: medical
+category: health
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 42
-related: [accident-hospital, medical-cover, maldives]
+related: [accident-hospital, medical-cover]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -46,4 +46,4 @@ Al contratar tu póliza a través de HelloSafe, asegúrate de revisar qué inclu
 
 Es fundamental recordar que el contrato puede exigir que el traslado lo organice o autorice la asistencia. Si existe una urgencia vital, contacta con los servicios de emergencia locales y avisa al asegurador tan pronto como sea posible. Si decides reservar un vuelo por tu cuenta sin autorización previa, es muy probable que no recibas el reembolso. Asimismo, ten presente que las enfermedades preexistentes y las actividades excluidas en tu contrato pueden limitar estas coberturas; consulta siempre los detalles sobre [enfermedades preexistentes](key:pre-existing) antes de salir.
 
-Los destinos remotos, como las [Maldivas](key:maldives) o [Indonesia](key:indonesia), así como las expediciones de alta montaña, incrementan significativamente la probabilidad de necesitar una evacuación y su coste asociado. Recuerda que la Tarjeta Sanitaria Europea no cubre el regreso a tu país de residencia por motivos médicos. Un seguro puede cubrir costes de repatriación si el traslado cumple las condiciones y límites contratados. Al comparar opciones, desconfía de pólizas con límites bajos para estas coberturas; compara los límites y modalidades de coste real, sin asumir que todos los traslados se indemnizarán. Para más información sobre cómo elegir la mejor asistencia, puedes consultar los consejos de la [OCU sobre seguros de asistencia en viaje](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+Los destinos remotos, como las Maldivas o Indonesia, así como las expediciones de alta montaña, incrementan significativamente la probabilidad de necesitar una evacuación y su coste asociado. Recuerda que la Tarjeta Sanitaria Europea no cubre el regreso a tu país de residencia por motivos médicos. Un seguro puede cubrir costes de repatriación si el traslado cumple las condiciones y límites contratados. Al comparar opciones, desconfía de pólizas con límites bajos para estas coberturas; compara los límites y modalidades de coste real, sin asumir que todos los traslados se indemnizarán. Para más información sobre cómo elegir la mejor asistencia, puedes consultar los consejos de la [OCU sobre seguros de asistencia en viaje](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).

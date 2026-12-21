@@ -4,11 +4,11 @@ translationKey: rental-car
 title: "Accident en voiture de location à l’étranger : quelle assurance intervient ?"
 seoTitle: "Accident de voiture de location à l’étranger : guide"
 description: "Distinguez assurance voyage, responsabilité civile du véhicule et rachat de franchise après un accident à l’étranger. Vérifiez les conditions de chaque contrat."
-category: claims
+category: problems
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 66
-related: [accident-hospital, thailand, bali]
+related: [accident-hospital, thailand]
 sources:
   - title: "Your Europe — Location de voiture : vos droits"
     url: https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_fr.htm
@@ -44,10 +44,10 @@ Pour que vos frais médicaux soient couverts par votre assurance voyage en cas d
 
 - Un permis valable pour la catégorie du véhicule dans le pays visité (souvent le permis international est requis hors UE).
 - Le port du casque est obligatoire pour les deux-roues (moto et scooter).
-- L'absence d'alcool ou de stupéfiants au-delà des seuils légaux. Comme détaillé dans notre guide sur l'[assurance voyage et alcool](key:alcohol), les exclusions peuvent s’appliquer selon les termes du contrat, les circonstances et le droit applicable.
+- L'absence d'alcool ou de stupéfiants au-delà des seuils légaux. Comme détaillé dans notre guide sur l'[assurance voyage et alcool](key:what-it-covers), les exclusions peuvent s’appliquer selon les termes du contrat, les circonstances et le droit applicable.
 - Le respect des zones de circulation autorisées (le hors-piste est souvent exclu).
 
-Les accidents de scooter, particulièrement fréquents en [Thaïlande](key:thailand) ou à [Bali](key:bali), nécessitent une vigilance particulière en raison des risques routiers et des exclusions propres aux véhicules motorisés.
+Les accidents de scooter, particulièrement fréquents en [Thaïlande](key:thailand) ou à Bali, nécessitent une vigilance particulière en raison des risques routiers et des exclusions propres aux véhicules motorisés.
 
 ## Procédure en cas d'accident
 

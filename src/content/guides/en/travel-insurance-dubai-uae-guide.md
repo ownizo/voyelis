@@ -6,12 +6,12 @@ seoTitle: "Dubai and UAE travel insurance: visa and medical cover"
 description: "Check UAE visa insurance requirements, medical payment arrangements, controlled medicines and desert activity exclusions before travelling."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 4
+readingTime: 3
 order: 27
 ctaLabel: Compare travel insurance for Dubai and the UAE
 compare:
   destinations: [AE]
-related: [mandatory, medical-cover, alcohol]
+related: [mandatory, medical-cover, what-it-covers]
 sources:
   - title: "GOV.UK — United Arab Emirates travel advice"
     url: https://www.gov.uk/foreign-travel-advice/united-arab-emirates

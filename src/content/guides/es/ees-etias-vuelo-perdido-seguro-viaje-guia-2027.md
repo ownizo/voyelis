@@ -4,11 +4,11 @@ translationKey: ees-etias
 title: "Colas del EES y ETIAS en 2027: ¿cubre el seguro un vuelo perdido?"
 seoTitle: "Colas EES y ETIAS 2027: ¿Cubre el seguro un vuelo perdido?"
 description: "El EES está operativo desde abril de 2026 y ETIAS se prevé para 2027. Consulta las condiciones si pierdes un vuelo por las colas fronterizas."
-category: claims
+category: entry
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 64
-related: [missed-flight, flight-delay-cancellation, schengen-us, mandatory]
+related: [missed-flight, flight-delay-cancellation, schengen, mandatory]
 sources:
   - title: "Comisión Europea — El EES, plenamente operativo (10 de abril de 2026, inglés)"
     url: https://commission.europa.eu/news-and-media/news/more-secure-efficient-and-convenient-way-travelling-non-eu-nationals-2026-04-10_en
@@ -58,4 +58,4 @@ ETIAS funcionará como una autorización digital para visitantes exentos de visa
 
 Para mitigar riesgos, prioriza llegar con mayor antelación a aeropuertos con alta afluencia, especialmente en tu primera entrada al espacio Schengen. Consulta el seguro al reservar: contratar pronto no convierte cualquier incidencia posterior en un siniestro cubierto. Es vital revisar las condiciones de la garantía de pérdida de salida y la existencia de franquicias que puedan reducir tu indemnización. Conserva siempre toda la documentación: tarjetas de embarque, comunicaciones de la aerolínea y justificantes de gastos adicionales.
 
-Recuerda que Voyelis es una plataforma de comparación y marketing; la contratación de seguros se realiza a través de HelloSafe. Para más información, consulta si el [seguro de viaje es obligatorio](key:mandatory) o los detalles del [seguro Schengen para ciudadanos estadounidenses](key:schengen-us).
+Recuerda que Voyelis es una plataforma de comparación y marketing; la contratación de seguros se realiza a través de HelloSafe. Para más información, consulta si el [seguro de viaje es obligatorio](key:mandatory) o los detalles del [seguro Schengen para ciudadanos estadounidenses](key:schengen).

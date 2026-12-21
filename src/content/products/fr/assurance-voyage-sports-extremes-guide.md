@@ -12,7 +12,7 @@ ctaLabel: Comparer les assurances sports extrêmes
 compare:
   purpose: leisure
   extreme: true
-related: [ski, evacuation-repatriation, accident-hospital, medical-cover, alcohol, backpackers, rental-car]
+related: [ski, evacuation-repatriation, accident-hospital, medical-cover, what-it-covers, backpackers, rental-car]
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -60,7 +60,7 @@ Le ski est une activité spécifique qui nécessite souvent une extension « spo
 
 ## Les exclusions fréquentes à anticiper
 
-- **Alcool :** L’alcool peut déclencher une exclusion selon la rédaction et les circonstances du sinistre. Voir [alcool et assurance voyage](key:alcohol).
+- **Alcool :** L’alcool peut déclencher une exclusion selon la rédaction et les circonstances du sinistre. Voir [alcool et assurance voyage](key:what-it-covers).
 - **Non-respect des consignes :** Pistes fermées, plongée sans respecter les consignes du club ou trek dans une zone formellement déconseillée par les autorités.
 - **Défaut de permis :** Conduire un scooter sans le permis ou l’autorisation requise peut entraîner un refus de prise en charge. Vérifiez les règles locales et contractuelles. Voir [l'accident avec une voiture de location](key:rental-car).
 

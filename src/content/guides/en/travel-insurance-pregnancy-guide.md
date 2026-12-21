@@ -4,9 +4,9 @@ translationKey: pregnancy
 title: "Travelling while pregnant: what to check in your insurance"
 seoTitle: "Pregnancy travel insurance: complications and exclusions"
 description: "Compare pregnancy travel cover, emergency complications, policy week limits, cancellation and newborn care. Check your airline rules and ask your clinician."
-category: medical
+category: health
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 41
 ctaLabel: Compare travel insurance for your trip
 related: [pre-existing, medical-cover, cancellation]

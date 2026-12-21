@@ -1,6 +1,8 @@
 // Content of /llms.txt and /llms-full.txt (llmstxt.org): a plain-text map of the site for AI assistants and AI search engines.
 import { getCollection } from 'astro:content';
-import { GROWTH, TOOL_KEYS, isGrowthLocale, toolPath } from '../i18n/travel-growth';
+import { TOOLS, TOOLS_UI, TOOL_KEYS, toolPath, tr } from '../i18n/tools';
+import { CLUSTER_KEYS, clusterGuides } from '../data/clusters';
+import { CLUSTER_TEXT } from '../i18n/clusters';
 import { SITE, OPERATOR, PARTNER } from '../site';
 import { LOCALES, LOCALE_META, pagePath, guidePath, productPath, type Locale } from '../i18n/routes';
 import { resolveHref } from './links';
@@ -17,7 +19,7 @@ function header(): string[] {
     return [
         `# ${SITE.name}`,
         '',
-        `> ${SITE.name} (${SITE.url}) is a digital marketing and comparison platform for travel insurance, with a worldwide catalogue of tours, tickets, day trips and airport transfers, in English, German, French, Spanish, Dutch, Polish, Swedish and Danish. Slogan: "${ui.brand.slogan}" ${ui.brand.tagline}`,
+        `> ${SITE.name} (${SITE.url}) is a digital marketing and comparison platform for travel insurance, with a worldwide catalogue of tours, tickets, day trips and airport transfers, in English, French and Spanish. Slogan: "${ui.brand.slogan}" ${ui.brand.tagline}`,
         '',
         '## Key facts',
         '',
@@ -55,12 +57,8 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     out.push(`- [${ui.compare.title}](${url(pagePath('compare', locale))}): ${ui.compare.description}`);
     out.push(`- [${EXPERIENCES[locale].meta.title}](${url(pagePath('experiences', locale))}): ${EXPERIENCES[locale].meta.description}`);
     out.push(`- [${ui.guides.title}](${url(pagePath('guides', locale))}): ${ui.guides.description}`);
-    if (isGrowthLocale(locale)) {
-        const growth = GROWTH[locale];
-        out.push(`- [${growth.hubTitle}](${url(growth.hub)}): ${growth.hubDescription}`);
-        out.push(`- [${growth.toolsTitle}](${url(growth.tools)})`);
-        for (const key of TOOL_KEYS) out.push(`- [${growth.entries[key].title}](${url(toolPath(locale,key))}): ${growth.entries[key].description}`);
-    }
+    out.push(`- [${tr(locale, TOOLS_UI.title)}](${url(pagePath('tools', locale))}): ${tr(locale, TOOLS_UI.description)}`);
+    for (const key of TOOL_KEYS) out.push(`- [${tr(locale, TOOLS[key].title)}](${url(toolPath(locale, key))}): ${tr(locale, TOOLS[key].description)}`);
     out.push(`- [${ui.simulator.title}](${url(pagePath('simulator', locale))}): ${ui.simulator.description}`);
     const asst = ASSISTANTS[locale] ?? ASSISTANTS.en;
     out.push(`- [${asst.seoTitle}](${url(pagePath('assistants', locale))}): ${asst.description}`);
@@ -73,10 +71,12 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     const products = await productsFor(locale);
     for (const p of products) out.push(`- [${p.data.title}](${url(productPath(locale, productSlug(p)))}): ${p.data.description}`);
     out.push('');
-    out.push(`### ${ui.guides.eyebrow}`, '');
     const posts = await guidesFor(locale);
-    for (const g of posts) out.push(`- [${g.data.title}](${url(guidePath(locale, guideSlug(g)))}): ${g.data.description}`);
-    out.push('');
+    for (const c of CLUSTER_KEYS) {
+        out.push(`### ${ui.guides.eyebrow}: ${CLUSTER_TEXT[locale][c].name}`, '');
+        for (const g of clusterGuides(c).map((k) => posts.find((p) => p.data.translationKey === k)!)) out.push(`- [${g.data.title}](${url(guidePath(locale, guideSlug(g)))}): ${g.data.description}`);
+        out.push('');
+    }
     if (!full) {
         const legal = (await getCollection('legal', (d) => d.data.lang === locale)).sort((a, b) => a.data.key.localeCompare(b.data.key));
         out.push(`### ${ui.legal.eyebrow}`, '');

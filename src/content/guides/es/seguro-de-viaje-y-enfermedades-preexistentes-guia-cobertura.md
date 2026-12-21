@@ -4,10 +4,10 @@ translationKey: pre-existing
 title: "Seguro de viaje y enfermedades preexistentes: guía de cobertura"
 seoTitle: "Seguro de viaje con enfermedades preexistentes: qué cubre"
 description: "Descubre cómo las aseguradoras definen las enfermedades preexistentes, por qué es vital declararlas y cómo encontrar la mejor cobertura para tu salud."
-category: medical
+category: health
 pubDate: 2026-11-29
 updatedDate: 2026-12-20
-readingTime: 3
+readingTime: 2
 order: 40
 ctaLabel: Comparar pólizas con cobertura de preexistentes
 picks:
@@ -100,7 +100,7 @@ Es fundamental entender que son habituales exclusiones que conviene verificar:
 ## Consejos prácticos para tu viaje
 
 1. Lleva suficiente medicación para todo el viaje, más un margen extra, siempre en su envase original y acompañada de la receta médica.
-2. Consulta las normativas de tu destino: países como [Japón](key:japan) y [Singapur](key:singapore) tienen restricciones estrictas sobre ciertos medicamentos habituales.
+2. Consulta las normativas de tu destino: países como [Japón](key:japan) y Singapur tienen restricciones estrictas sobre ciertos medicamentos habituales.
 3. Prepara un resumen de tu historial médico traducido al inglés.
 4. Si tienes 65 años o más, consulta las opciones específicas en nuestro [seguro de viaje para mayores](product:senior).
 5. Si estás embarazada, ten en cuenta que existen condiciones específicas detalladas en nuestra guía de [seguro de viaje y embarazo](key:pregnancy).

@@ -10,7 +10,7 @@ order: 1
 ctaLabel: Compare family travel insurance
 compare:
   purpose: leisure
-related: [what-it-covers, cancellation, medical-cover, pregnancy, annual, schengen-family]
+related: [what-it-covers, cancellation, medical-cover, pregnancy, annual, schengen]
 sources:
   - title: "European Commission — European Health Insurance Card"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en
@@ -48,7 +48,7 @@ Before buying, check the following for each family member:
 - **Scope of cancellation cover:** Policies only pay out for specific, listed reasons. Check if your plan covers cancellation due to a child's illness, school schedule changes, or a parent's job loss. See our [trip cancellation insurance](key:cancellation) guide for more details.
 - **Pregnancy:** If you are travelling while expecting, ensure you review [travel insurance during pregnancy](key:pregnancy) to understand your coverage limitations.
 - **Frequent travellers:** If you plan on taking multiple holidays, including school breaks or weekend getaways, consider an [annual multi-trip policy](key:annual), checking the maximum length of each trip and who can travel independently.
-- **Visa requirements:** If any family members require a visa for your destination, consult our [family visa applications](key:schengen-family) guide.
+- **Visa requirements:** If any family members require a visa for your destination, consult our [family visa applications](key:schengen) guide.
 
 Eligible family members need their own EHIC, or applicable GHIC, on temporary trips to covered countries. It helps access necessary care in the public healthcare system on local terms, but does not pay for private care outside that system or repatriation.
 

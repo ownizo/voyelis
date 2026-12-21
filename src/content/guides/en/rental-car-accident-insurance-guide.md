@@ -4,11 +4,11 @@ translationKey: rental-car
 title: "Rental car accidents abroad: medical, vehicle and liability insurance"
 seoTitle: "Rental car accidents abroad: which insurance pays?"
 description: "Distinguish travel medical insurance from rental car damage waivers, excess reimbursement and motor liability. Check licence and activity exclusions before driving."
-category: claims
+category: problems
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 66
-related: [accident-hospital, thailand, bali]
+related: [accident-hospital, thailand]
 sources:
   - title: "Your Europe — Car rental rights"
     url: https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_en.htm
@@ -36,9 +36,9 @@ When navigating a rental car accident abroad, it is vital to understand that you
 
 ## Medical Coverage Conditions
 
-Your travel insurance medical cover is not automatic. Insurers enforce strict conditions, and failing to meet them can lead to a rejected claim. You must hold a valid licence for the specific vehicle category in the country you are visiting; note that an international driving permit is often required outside the EU. Use legally required safety equipment, including a suitable helmet when motorcycling. Never drive after drinking or using impairing substances; check policy restrictions even when local law permits an activity. For detailed guidance on how substance use affects your policy, refer to [alcohol and travel insurance](key:alcohol).
+Your travel insurance medical cover is not automatic. Insurers enforce strict conditions, and failing to meet them can lead to a rejected claim. You must hold a valid licence for the specific vehicle category in the country you are visiting; note that an international driving permit is often required outside the EU. Use legally required safety equipment, including a suitable helmet when motorcycling. Never drive after drinking or using impairing substances; check policy restrictions even when local law permits an activity. For detailed guidance on how substance use affects your policy, refer to [alcohol and travel insurance](key:what-it-covers).
 
-Furthermore, your insurer may exclude coverage for activities such as racing or off-road driving. Before riding in [Thailand](key:thailand) or [Bali](key:bali), verify that your licence and any required international permit cover the vehicle category. A helmet and valid licence do not override a policy's engine-size or motorcycle exclusions.
+Furthermore, your insurer may exclude coverage for activities such as racing or off-road driving. Before riding in [Thailand](key:thailand) or Bali, verify that your licence and any required international permit cover the vehicle category. A helmet and valid licence do not override a policy's engine-size or motorcycle exclusions.
 
 ## Steps to Take at the Scene
 

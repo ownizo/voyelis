@@ -10,7 +10,7 @@ order: 3
 ctaLabel: Comparar seguros para estudiantes
 compare:
   purpose: study
-related: [ehic, medical-cover, extend-abroad, luggage, mandatory, buy-abroad]
+related: [ehic, medical-cover, buy-abroad, luggage, mandatory]
 sources:
   - title: "Comisión Europea — Tarjeta Sanitaria Europea"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es
@@ -48,7 +48,7 @@ Si tu destino está fuera del espacio europeo, las reglas cambian drásticamente
 
 ## Gestión de imprevistos y cambios
 
-Si tus planes cambian y necesitas prolongar tu estancia, revisa las opciones para [ampliar el seguro en el extranjero](key:extend-abroad). Si ya has iniciado tu viaje y te das cuenta de que no cuentas con la protección adecuada, existen alternativas para [contratarlo estando fuera](key:buy-abroad). Asimismo, si tu equipo informático es fundamental para tus estudios, asegúrate de revisar los límites de indemnización en caso de [equipaje perdido o robado](key:luggage).
+Si tus planes cambian y necesitas prolongar tu estancia, revisa las opciones para [ampliar el seguro en el extranjero](key:buy-abroad). Si ya has iniciado tu viaje y te das cuenta de que no cuentas con la protección adecuada, existen alternativas para [contratarlo estando fuera](key:buy-abroad). Asimismo, si tu equipo informático es fundamental para tus estudios, asegúrate de revisar los límites de indemnización en caso de [equipaje perdido o robado](key:luggage).
 
 ## Cómo elegir la mejor opción
 

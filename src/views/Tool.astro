@@ -1,0 +1,285 @@
+---
+// One calculator, checklist or country check. Texts: src/i18n/tools.ts. Arithmetic: src/lib/tool-logic.ts.
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import ToolCards from '../components/ToolCards.astro';
+import { LOCALE_META, pagePath, type Locale } from '../i18n/routes';
+import { TOOLS, TOOLS_UI, TOOL_KEYS, ENTRY_CHECKED, ENTRY_RULES, ENTRY_UI, TRAVEL_ADVICE, toolAlternates, toolPath, tr, type ToolKey } from '../i18n/tools';
+import { t } from '../i18n/ui';
+import { eeat, AUTHOR_NAME } from '../i18n/eeat';
+import { countries } from '../lib/countries';
+import { guidesFor } from '../lib/content';
+import { absoluteUrl, breadcrumbLd, personLd } from '../lib/seo';
+import { SITE } from '../site';
+
+interface Props {
+    locale: Locale;
+    tool: ToolKey;
+}
+const { locale, tool } = Astro.props;
+const def = TOOLS[tool];
+const x = (k: keyof typeof TOOLS_UI) => tr(locale, TOOLS_UI[k]);
+const intl = LOCALE_META[locale].intl;
+const self = toolPath(locale, tool);
+const compare = pagePath('compare', locale);
+const list = countries(intl);
+const all = await guidesFor(locale);
+const guides = def.guides.map((k) => all.find((p) => p.data.translationKey === k)!);
+const checked = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(ENTRY_CHECKED));
+// Thresholds of the card check and flight compensation are in euros; sums of the visitor's own costs are in the usual currency.
+const currency = locale === 'en' && (tool === 'cancellation' || tool === 'annual') ? 'GBP' : 'EUR';
+const config = { tool, intl, currency, messages: Object.fromEntries(Object.entries(def.messages ?? {}).map(([k, v]) => [k, tr(locale, v)])), done: x('done') };
+const entry =
+    tool === 'entry'
+        ? {
+              rules: Object.fromEntries(Object.entries(ENTRY_RULES).map(([k, r]) => [k, { text: tr(locale, r.text), url: r.url }])),
+              schengen: tr(locale, ENTRY_UI.schengen),
+              unlisted: tr(locale, ENTRY_UI.unlisted),
+              official: tr(locale, ENTRY_UI.official),
+              advice: tr(locale, TRAVEL_ADVICE.url)
+          }
+        : null;
+const residence = { en: 'GB', fr: 'FR', es: 'ES' }[locale];
+const author = eeat(locale);
+const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: tr(locale, def.title),
+    description: tr(locale, def.description),
+    url: absoluteUrl(self),
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    isAccessibleForFree: true,
+    inLanguage: LOCALE_META[locale].htmlLang,
+    author: personLd(pagePath('author', locale), author.author.role),
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }
+};
+const crumbs = breadcrumbLd([
+    [t(locale).guides.breadcrumbHome, pagePath('home', locale)],
+    [x('nav'), pagePath('tools', locale)],
+    [tr(locale, def.title), self]
+]);
+const symbol = currency === 'GBP' ? '£' : '€';
+const checks = def.fields.filter((f) => f.type === 'check');
+const inputs = def.fields.filter((f) => f.type !== 'check');
+const others = TOOL_KEYS.filter((k) => k !== tool);
+const purpose = tool === 'cancellation' || tool === 'annual' ? `?purpose=${tool}` : '';
+---
+
+<Layout locale={locale} title={tr(locale, def.seoTitle)} description={tr(locale, def.description)} alternates={toolAlternates(tool)} jsonLd={[ld, crumbs]} page={{ type: 'tool', slug: tool }}>
+    <PageHeader eyebrow={x(def.kind)} title={tr(locale, def.title)} intro={tr(locale, def.description)}>
+        <p class="mt-4 text-sm text-ink-soft">
+            {author.byline.by} <a href={pagePath('author', locale)} class="font-semibold underline underline-offset-4">{AUTHOR_NAME}</a> · <a href={pagePath('tools', locale)} class="underline underline-offset-4">{x('other')}</a>
+        </p>
+    </PageHeader>
+
+    <section class="container-vy max-w-4xl">
+        {
+            def.kind === 'form' ? (
+                <form class="card space-y-5 bg-white" action={compare} method="get">
+                    <label class="block">
+                        <span class="field-label">{x('ageField')}</span>
+                        <input class="field" type="number" inputmode="numeric" min="0" max="110" name="ages" required />
+                    </label>
+                    <label class="block">
+                        <span class="field-label">{x('residence')}</span>
+                        <select name="residence" class="field" required>{list.map((c) => <option value={c.code} selected={c.code === residence}>{c.name}</option>)}</select>
+                    </label>
+                    <label class="block">
+                        <span class="field-label">{x('destination')}</span>
+                        <select name="destinations" class="field" required>
+                            <option value="">{x('choose')}</option>
+                            {list.map((c) => <option value={c.code}>{c.name}</option>)}
+                        </select>
+                    </label>
+                    <label class="block">
+                        <span class="field-label">{x('tripType')}</span>
+                        <select name="purpose" class="field">
+                            <option value="leisure">{x('leisure')}</option>
+                            <option value="annual">{x('yearly')}</option>
+                            <option value="cruise">{x('cruise')}</option>
+                        </select>
+                    </label>
+                    <p class="text-sm text-ink-soft">{x('ageNote')}</p>
+                    <button type="submit" class="btn-cta w-full">{x('ageSubmit')}</button>
+                </form>
+            ) : (
+                <form id="tool-form" class="card space-y-5 bg-white print:hidden" data-config={JSON.stringify(config)} data-entry={entry ? JSON.stringify(entry) : undefined}>
+                    {entry && (
+                        <label class="block">
+                            <span class="field-label">{tr(locale, ENTRY_UI.destination)}</span>
+                            <select name="dest" class="field" required>
+                                <option value="">{tr(locale, ENTRY_UI.pick)}</option>
+                                {list.map((c) => <option value={c.code}>{c.name}</option>)}
+                            </select>
+                        </label>
+                    )}
+                    <div class:list={['grid items-end gap-5', inputs.length > 2 && 'sm:grid-cols-2']}>
+                        {inputs.map((f) => (
+                            <label class="block" data-field-when={f.when}>
+                                <span class="field-label">
+                                    {tr(locale, f.label)}
+                                    {f.type === 'number' && f.money ? ` (${symbol})` : ''}
+                                </span>
+                                {f.type === 'number' && <input class="field" type="number" inputmode="decimal" name={f.id} min={f.min ?? 0} max={f.max ?? 10000000} step={f.money || f.id === 'hours' ? 'any' : '1'} value={f.value} required />}
+                                {f.type === 'select' && <select class="field" name={f.id}>{f.options.map(([v, label]) => <option value={v}>{tr(locale, label)}</option>)}</select>}
+                            </label>
+                        ))}
+                    </div>
+                    {checks.length > 0 && (
+                        <fieldset>
+                            <legend class="field-label">{x('applies')}</legend>
+                            <div class="mt-2 grid gap-3 sm:grid-cols-2">
+                                {checks.map((f) => (
+                                    <label class="flex items-start gap-3">
+                                        <input type="checkbox" name={f.id} class="mt-0.5 h-5 w-5 shrink-0" />
+                                        {tr(locale, f.label)}
+                                    </label>
+                                ))}
+                            </div>
+                        </fieldset>
+                    )}
+                    <button type="submit" class="btn-cta w-full">{def.kind === 'checklist' ? x('list') : x('result')}</button>
+                </form>
+            )
+        }
+        {
+            def.groups && (
+                <section id="tool-list" class="card mt-6 bg-white scroll-mt-24" tabindex="-1">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <p id="tool-done" class="font-bold" aria-live="polite" />
+                        <button type="button" id="tool-print" class="btn-ghost print:hidden">{x('print')}</button>
+                    </div>
+                    {def.groups.map((g) => (
+                        <div data-group class="mt-6">
+                            <h2 class="text-xl">{tr(locale, g.title)}</h2>
+                            <ul class="mt-3 divide-y divide-ink/10">
+                                {g.items.map((i) => (
+                                    <li data-when={i.when} hidden={!!i.when}>
+                                        <label class="flex cursor-pointer items-start gap-3 py-3">
+                                            <input type="checkbox" class="mt-0.5 h-5 w-5 shrink-0" />
+                                            <span>{tr(locale, i.text)}</span>
+                                        </label>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    ))}
+                </section>
+            )
+        }
+        {!def.groups && def.kind !== 'form' && <section id="tool-result" class="card mt-6 space-y-3 bg-white scroll-mt-24" aria-live="polite" tabindex="-1" hidden />}
+
+        <p class="mt-6 text-sm text-ink-soft">
+            {entry && tr(locale, ENTRY_UI.checked).replace('{date}', checked)} {def.kind !== 'form' && x('privacy')} {x('disclaimer')}
+        </p>
+        {def.kind !== 'form' && <a href={compare + purpose} data-cta="tool" class="btn-cta mt-5 print:hidden">{x('compare')}</a>}
+    </section>
+
+    <section class="container-vy mt-16 print:hidden">
+        <h2 class="text-2xl">{x('guides')}</h2>
+        <div class="mt-6 grid gap-5 md:grid-cols-2">{guides.map((p) => <ArticleCard post={p} />)}</div>
+        {
+            def.sources.length > 0 && (
+                <div class="mt-10">
+                    <h2 class="text-xl">{x('sources')}</h2>
+                    <ul class="mt-3 list-disc space-y-2 pl-6 text-[15px]">
+                        {def.sources.map((s) => (
+                            <li>
+                                <a href={tr(locale, s.url)} target="_blank" rel="noopener" class="font-semibold text-lagoon-deep underline">{tr(locale, s.title)}</a>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            )
+        }
+    </section>
+    <section class="container-vy mt-16 max-w-4xl print:hidden">
+        <h2 class="mb-6 text-2xl">{x('other')}</h2>
+        <ToolCards locale={locale} tools={others} compact />
+    </section>
+</Layout>
+
+<script>
+    import { RUN, type Block, type Values } from '../lib/tool-logic';
+
+    const form = document.querySelector<HTMLFormElement>('#tool-form');
+    if (form) {
+        const c = JSON.parse(form.dataset.config!) as { tool: string; intl: string; currency: string; messages: Record<string, string>; done: string };
+        const values = () => Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, String(v)])) as Values;
+        // Placeholders that are counts or days, not money.
+        const PLAIN = new Set(['count', 'trip', 'card', 'longest', 'limit']);
+        const fmt = (v: number) => new Intl.NumberFormat(c.intl, { style: 'currency', currency: c.currency, maximumFractionDigits: Number.isInteger(v) ? 0 : 2 }).format(v);
+        const fill = (b: Block) => c.messages[b.msg].replace(/\{(\w+)\}/g, (_, k) => (PLAIN.has(k) ? String(b.vars![k]) : fmt(b.vars![k])));
+
+        const box = document.querySelector<HTMLElement>('#tool-result');
+        const CLS = { h: 'text-2xl', p: '', ok: 'rounded-xl bg-mist p-3 font-semibold', warn: 'rounded-xl border border-coral-deep p-3' };
+        const add = (tag: string, text: string, cls = '') => {
+            const el = document.createElement(tag);
+            el.textContent = text;
+            el.className = cls;
+            box!.append(el);
+            return el;
+        };
+
+        const list = document.querySelector<HTMLElement>('#tool-list');
+        const progress = () => {
+            const boxes = [...list!.querySelectorAll<HTMLInputElement>('li:not([hidden]) input')];
+            document.querySelector('#tool-done')!.textContent = c.done.replace('{done}', String(boxes.filter((b) => b.checked).length)).replace('{total}', String(boxes.length));
+        };
+        const filter = () => {
+            const v = values();
+            list!.querySelectorAll<HTMLElement>('[data-when]').forEach((li) => {
+                const [k, want] = li.dataset.when!.split('=');
+                li.hidden = want ? v[k] !== want : !(k in v);
+            });
+            list!.querySelectorAll<HTMLElement>('[data-group]').forEach((g) => (g.hidden = !g.querySelector('li:not([hidden])')));
+            progress();
+        };
+        if (list) {
+            filter();
+            form.addEventListener('change', filter);
+            list.addEventListener('change', progress);
+            document.querySelector('#tool-print')!.addEventListener('click', () => window.print());
+        }
+
+        // Questions that only apply to some answers.
+        const questions = () => {
+            const v = values();
+            form.querySelectorAll<HTMLElement>('[data-field-when]').forEach((el) => {
+                const [k, want] = el.dataset.fieldWhen!.split('=');
+                el.hidden = v[k] !== want;
+            });
+        };
+        questions();
+        form.addEventListener('change', questions);
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (list) {
+                filter();
+                list.scrollIntoView({ block: 'start' });
+                list.focus({ preventScroll: true });
+                return;
+            }
+            box!.replaceChildren();
+            box!.hidden = false;
+            const v = values();
+            if (form.dataset.entry) {
+                const d = JSON.parse(form.dataset.entry) as { rules: Record<string, { text: string; url: string }>; schengen: string; unlisted: string; official: string; advice: string };
+                const link = (href: string) => Object.assign(add('a', d.official, 'block font-semibold text-lagoon-deep underline') as HTMLAnchorElement, { href, target: '_blank', rel: 'noopener' });
+                if (v.visa === 'yes') {
+                    add('p', d.schengen, CLS.warn);
+                    link('https://eur-lex.europa.eu/eli/reg/2009/810/oj');
+                }
+                const rule = d.rules[v.dest];
+                if (rule) add('p', rule.text, CLS.warn);
+                else if (v.visa !== 'yes') add('p', d.unlisted);
+                if (rule || v.visa !== 'yes') link(rule?.url ?? d.advice);
+            } else for (const b of RUN[c.tool](v)) add(b.kind === 'h' ? 'h2' : 'p', fill(b), CLS[b.kind]);
+            box!.scrollIntoView({ block: 'nearest' });
+            box!.focus({ preventScroll: true });
+        });
+    }
+</script>

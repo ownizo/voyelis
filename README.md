@@ -4,9 +4,7 @@
 
 **Go further. Fully covered.** — voyelis.com
 
-Digital marketing and comparison platform for travel insurance, **focused on senior travellers in the United Kingdom** until that market converts. Other languages stay published; new commercial work (offers, prices, follow-up) is English first. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
-
-Languages are limited to those supported by the HelloSafe subscription funnel (26 languages, no Chinese or Hebrew).
+Digital marketing and comparison platform for travel insurance and travel experiences, in **English, French and Spanish**. German, Dutch, Polish, Swedish and Danish were removed in December 2026 and answer 410. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
 
 ## Stack
 
@@ -23,17 +21,24 @@ npm run build
 | Path | Content |
 | --- | --- |
 | `src/pages/[...path].astro` | Single router for every page in every language |
-| `src/i18n/routes.ts` | Languages and localised URLs (`/`, `/de`, `/fr`, `/es`) |
+| `src/i18n/routes.ts` | Languages and localised URLs (`/`, `/fr`, `/es`) |
 | `src/i18n/ui.ts` | All interface text, per language (slogan, home page, form, footer, cookie banner) |
-| `src/i18n/senior.ts` | Senior positioning: home hero, metas, FAQs, CTAs and menu entry, applied on top of `ui.ts` by `t()` |
-| `src/data/senior-notes.ts` | “Travelling over 65” section shown on every guide and commercial page (`SeniorNote.astro`), by translationKey or category |
 | `src/views/` | Page templates (home, compare, experiences, guides, guide, about, legal) |
 | `src/views/Experiences.astro`, `src/lib/viator.ts`, `src/pages/api/experiences/` | Tours, tickets, day trips and transfers from the Viator Partner API (affiliate). Env: `VIATOR_API_KEY`; strings in `src/i18n/experiences.ts` |
+| `src/data/clusters.ts`, `src/i18n/clusters.ts` | Topic clusters: the only list of guides the site may have, with the main guide and tools of each topic |
+| `src/i18n/tools.ts`, `src/lib/tool-logic.ts`, `src/views/Tool.astro` | Calculators and checklists: texts, arithmetic and page |
+| `netlify/edge-functions/10-gone.js`, `netlify/lib/gone-paths.js` | 410 for removed languages and guides; merged guides are 301s in `public/_redirects` |
 | `src/content/guides/<lang>/` | Guides (Markdown). `translationKey` links translations for hreflang |
 | `src/content/legal/<lang>/` | Privacy policy, terms, cookie policy, legal notice |
 | `src/components/QuoteForm.astro` | HelloSafe comparison widget (ref, language, residence, trip type, events) |
 | `src/lib/insurance/` | HelloSafe sales webhook (signature, storage, email) |
 | `src/site.ts` | Brand, operator (Ownizo) and partner (HelloSafe) details |
+
+## Editorial rules
+
+- A new guide needs a place in a cluster, a version in all three languages and at least one primary source (`npm test` checks this). Improve an existing guide before adding one.
+- No bulk generation. AI may help draft and translate; the methodology page says so. A person reads the text before it is published.
+- Never claim experience, reviews or credentials that cannot be shown.
 
 ## MCP server for AI assistants
 
@@ -68,7 +73,7 @@ Step-by-step guide in EN/DE/FR/ES: [voyelis.com/ai-assistants](https://voyelis.c
 | `search_experiences` | Tours, attraction tickets, day trips, boat trips and airport transfers in a destination (Viator Partner API, affiliate), with ratings, from-prices in the chosen currency and Viator booking links |
 | `get_experience` | Details of one experience (description, inclusions, meeting point, cancellation, price, booking link) |
 | `get_purchase_link` | Tracked purchase link (`/api/v1/travel/links`, `clickRef` = `mcp:<assistant>:<random>`) behind a short `voyelis.com/go/…` URL |
-| `search_travel_insurance_guides` / `get_travel_insurance_guide` | Voyelis guides and insurance pages (8 languages) |
+| `search_travel_insurance_guides` / `get_travel_insurance_guide` | Voyelis guides and insurance pages (English, French, Spanish) |
 
 Prompts: `senior_travel_insurance_quote` and `travel_insurance_quote`. When a traveller is 65 or older, `search_travel_insurance` adds `senior_checks` (age limits, pre-existing conditions, repatriation, cancellation) and links to the senior guides of the language. Every quote answer tells the assistant to show the price and the buy link (`assistant_instructions`). Tool descriptions list the trigger phrases in 10 languages so assistants pick the tool.
 

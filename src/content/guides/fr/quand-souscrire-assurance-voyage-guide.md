@@ -4,12 +4,12 @@ translationKey: when-to-buy
 title: "Quand souscrire une assurance voyage : réservation, annulation et départ"
 seoTitle: "Quand Souscrire son Assurance Voyage et Annulation ?"
 description: "Découvrez quand souscrire selon vos frais non remboursables, le délai d’achat, la date d’effet de l’annulation et les garanties médicales."
-category: buying
+category: choosing
 pubDate: 2026-11-29
 readingTime: 2
 order: 71
 ctaLabel: Comparer les assurances pour votre réservation
-related: [early-booking-summer, cancellation, buy-abroad, natural-disasters]
+related: [cancellation, buy-abroad, unrest-war]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

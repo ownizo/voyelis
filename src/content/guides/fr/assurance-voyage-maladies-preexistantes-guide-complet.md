@@ -4,7 +4,7 @@ translationKey: pre-existing
 title: "Maladies préexistantes et assurance voyage : exclusions et conditions"
 seoTitle: "Assurance Voyage et Maladies Préexistantes : Conditions"
 description: "Comparez les conditions des assurances voyage avec antécédents médicaux : stabilité, hospitalisation, exclusions, déclaration et confirmation écrite."
-category: medical
+category: health
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
 readingTime: 3
@@ -100,7 +100,7 @@ Les contrats d'assurance voyage ne sont pas des outils de prise en charge de soi
 ## Conseils pratiques pour les voyageurs
 
 1. Demandez à votre médecin ou pharmacien comment préparer les médicaments nécessaires et vérifiez les règles de transport et d’importation, notamment pour l’ordonnance et les emballages.
-2. Vérifiez les restrictions locales : des pays comme le [Japon](key:japan) et [Singapour](key:singapore) imposent des règles strictes sur l'importation de certains médicaments.
+2. Vérifiez les restrictions locales : des pays comme le [Japon](key:japan) et Singapour imposent des règles strictes sur l'importation de certains médicaments.
 3. Si utile, préparez un résumé médical avec les professionnels qui vous suivent et gardez-le en sécurité.
 4. Si vous avez plus de 65 ans, consultez notre guide dédié à l'[assurance voyage senior](product:senior).
 5. La grossesse fait l'objet de règles spécifiques ; référez-vous à notre guide sur l'[assurance voyage et grossesse](key:pregnancy).

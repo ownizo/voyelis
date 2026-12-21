@@ -6,13 +6,13 @@ seoTitle: "Seguro de viaje a Tailandia: guía, asistencia y precios"
 description: "Compara seguros para viajar a Tailandia. Analizamos coberturas médicas, evacuación en islas y deportes de riesgo para que elijas la mejor protección para tu aventura por el Sudeste Asiático."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 4
+readingTime: 3
 updatedDate: 2026-12-20
 order: 21
 ctaLabel: Comparar seguros de viaje para Tailandia
 compare:
   destinations: [TH]
-related: [southeast-asia, vietnam, cambodia, rental-car, alcohol, evacuation-repatriation]
+related: [southeast-asia, rental-car, what-it-covers, evacuation-repatriation]
 sources:
   - title: "Tourism Authority of Thailand — 30-day visa exemption from 15 September 2026"
     url: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/
@@ -72,7 +72,7 @@ En estos presupuestos, los precios eran iguales para Tailandia, Vietnam, Camboya
 | --- | --- |
 | Accidente en moto sin permiso válido | Suele excluirse |
 | Sin casco | Excluido o reducido |
-| Lesión bajo los efectos del alcohol o drogas | Normalmente excluido: lee [alcohol y seguro de viaje](key:alcohol) |
+| Lesión bajo los efectos del alcohol o drogas | Normalmente excluido: lee [alcohol y seguro de viaje](key:what-it-covers) |
 | Superar límites de profundidad o certificación | Puede quedar excluido |
 
 ¿Vas a alquilar coche o moto? Consulta [accidente con coche de alquiler](key:rental-car): el seguro de viaje no cubre el vehículo en sí.

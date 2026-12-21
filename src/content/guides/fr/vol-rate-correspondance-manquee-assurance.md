@@ -4,11 +4,11 @@ translationKey: missed-flight
 title: "Vol ou correspondance manqués : recours et garanties à vérifier"
 seoTitle: "Vol Raté ou Correspondance Manquée : Assurance Voyage"
 description: "Comparez les recours selon la réservation, la cause du départ manqué, les justificatifs et les plafonds de réacheminement ou d’hébergement."
-category: claims
+category: problems
 pubDate: 2026-11-29
 readingTime: 2
 order: 63
-related: [flight-delay-cancellation, cruise, singapore]
+related: [flight-delay-cancellation, cruise]
 sources:
   - title: "Your Europe — Droits des passagers aériens : correspondance manquée"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_fr.htm
@@ -48,4 +48,4 @@ Rater le départ d'une croisière ou d'un circuit organisé entraîne des consé
 
 ## Conseils pratiques pour vos transferts
 
-Pour sécuriser vos déplacements, privilégiez autant que possible les réservations sur un seul billet. Si vous devez effectuer des transferts complexes, par exemple lors d'une escale longue via [Singapour](key:singapore), assurez-vous de prévoir des marges de temps réalistes. Si vous voyagez avec des billets séparés ou de multiples étapes, vérifiez que la garantie couvre le type de transfert et la cause du retard. Un nombre d’étapes ne suffit pas à définir le risque ou le droit à remboursement.
+Pour sécuriser vos déplacements, privilégiez autant que possible les réservations sur un seul billet. Si vous devez effectuer des transferts complexes, par exemple lors d'une escale longue via Singapour, assurez-vous de prévoir des marges de temps réalistes. Si vous voyagez avec des billets séparés ou de multiples étapes, vérifiez que la garantie couvre le type de transfert et la cause du retard. Un nombre d’étapes ne suffit pas à définir le risque ou le droit à remboursement.

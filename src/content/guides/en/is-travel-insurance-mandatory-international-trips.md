@@ -4,10 +4,10 @@ translationKey: mandatory
 title: "When is travel insurance a legal entry or visa requirement?"
 seoTitle: "Mandatory travel insurance: visa and entry rules"
 description: "Check where travel medical insurance is required for entry or visas, including Schengen, the Canada super visa and statutory visitor schemes."
-category: buying
+category: entry
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
-readingTime: 4
+readingTime: 3
 order: 72
 related: [schengen, uae, worth-it, ees-etias]
 sources:
@@ -58,8 +58,8 @@ As of December 2026, the destinations below impose insurance requirements on eli
 
 | Country | Since | What is Required |
 | --- | --- | --- |
-| Georgia | 1 January 2026 | Tourist health and accident insurance of at least 30,000 GEL for the whole stay, issued by a Georgian or foreign insurer, in English or Georgian — see [Georgia](key:georgia) |
-| Kenya | 5 October 2026 | Prescribed individual inbound health insurance for eligible non-Kenyan arrivals, including children. The [eCitizen portal](https://insurance.ecitizen.go.ke/dashboard/travel/) lists up to USD 44 for 90 days; exemptions apply — see [Kenya and Tanzania](key:kenya-tanzania) |
+| Georgia | 1 January 2026 | Tourist health and accident insurance of at least 30,000 GEL for the whole stay, issued by a Georgian or foreign insurer, in English or Georgian |
+| Kenya | 5 October 2026 | Prescribed individual inbound health insurance for eligible non-Kenyan arrivals, including children. The [eCitizen portal](https://insurance.ecitizen.go.ke/dashboard/travel/) lists up to USD 44 for 90 days; exemptions apply |
 | Mainland Tanzania | 1 October 2026 | Prescribed [NIC inbound scheme](https://inbound.nicinsurance.co.tz/) (USD 44 adult reference price, up to 92 days); qualifying EAC and SADC travellers are exempt from the mainland requirement |
 | Zanzibar | 1 October 2024 | [ZIC scheme](https://zic.co.tz/inbound-insurance) (USD 44 adult, USD 22 child; qualifying regional travellers have special rates). The [official clarification](https://zic.co.tz/2026/10/07/public-notice-clarification-on-the-implementation-of-mandatoryinbound-travel-insurance-for-foreign-visitors-enteringzanzibar-and-tanzania-mainland) explains acceptance of one applicable policy for both territories and the first-entry rule. |
 | Cuba | 1 May 2010 | Proof of medical insurance may be required at entry; [Canada’s travel advice](https://travel.gc.ca/destinations/cuba) confirms this. Check current travel warnings and actual policy territorial cover. |

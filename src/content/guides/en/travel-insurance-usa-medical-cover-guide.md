@@ -6,7 +6,7 @@ seoTitle: "USA travel insurance: medical costs and cover limits"
 description: "Visiting the United States? Compare medical limits, hospital payment arrangements, repatriation and exclusions. Check your visa requirements and existing cover."
 category: destinations
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 4
 updatedDate: 2026-12-19

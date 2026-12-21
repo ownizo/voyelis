@@ -3,12 +3,12 @@ lang: fr
 translationKey: schengen
 title: "Assurance médicale visa Schengen : vérifier l’attestation du court séjour"
 description: "Vérifiez le minimum de 30 000 €, les garanties exigées, les dates, le territoire et les règles des visas à entrées multiples avant de déposer un dossier."
-category: trip-types
+category: entry
 pubDate: 2026-11-27
 readingTime: 3
 featured: true
 order: 3
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer les assurances visa Schengen"
 compare:
   purpose: schengen
@@ -44,7 +44,7 @@ picks:
             - "30 000 € de frais médicaux et attestation Schengen"
             - "Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
       note: "Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage."
-related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
+related: [cost, schengen-refused]
 sources:
   - title: "UE — Code des visas, règlement (CE) n° 810/2009 (art. 15 : assurance maladie en voyage)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
@@ -99,4 +99,12 @@ Vérifiez que l’attestation identifie les assurés, le contrat, le territoire,
 
 Le plafond de 30 000 € est un seuil minimal réglementaire. Une hospitalisation prolongée dans certains États membres peut rapidement engendrer des coûts supérieurs. Si la différence de prime est minime, privilégiez des garanties plus élevées, comme des plafonds de 50 000 € ou un rapatriement aux frais réels, pour une sécurité renforcée.
 
-Pour des situations spécifiques, consultez nos guides dédiés : [30 000 € ou 50 000 € ?](key:schengen-30k-50k), [les demandes en famille](key:schengen-family), [que faire en cas de refus de visa](key:schengen-refused) ou encore [l'assurance visa Schengen après 75 ans](key:schengen-over-75). Notez que pour les voyageurs seniors, l'offre peut être limitée au-delà de 75 ans.
+Pour des situations spécifiques, voyez [que faire en cas de refus de visa](key:schengen-refused). Notez que pour les voyageurs seniors, l'offre peut être limitée au-delà de 75 ans.
+
+## 30 000 € ou 50 000 €, et demandes en famille
+
+**Le minimum légal est de 30 000 €.** Le Code des visas ne privilégie pas 50 000 €. Un plafond plus élevé sert à mieux vous protéger : comparez les sous-plafonds, le rapatriement et les exclusions, pas seulement le montant affiché.
+
+**Chaque demandeur doit être nommé.** Une attestation de groupe convient si elle mentionne chaque voyageur, bébés compris, comme sur le passeport, et couvre les dates de chacun. Un proche ou l’hébergeant peut souscrire le contrat ; le prix et l’éligibilité dépendent alors du pays de résidence des visiteurs.
+
+**Certains membres de la famille de citoyens de l’UE sont dispensés.** Ceux qui relèvent du droit européen à la libre circulation, et accompagnent ou rejoignent le citoyen de l’UE dans un autre État membre, n’ont pas à prouver une assurance.

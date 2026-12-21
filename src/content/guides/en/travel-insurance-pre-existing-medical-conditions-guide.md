@@ -4,10 +4,10 @@ translationKey: pre-existing
 title: "Travel Insurance with Pre-Existing Medical Conditions"
 seoTitle: "Pre-Existing Conditions and Travel Insurance: What to Check"
 description: "Learn how to secure travel insurance for pre-existing medical conditions. Understand declarations, coverage types, and real pricing examples from 10 December 2026."
-category: medical
+category: health
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
-readingTime: 6
+readingTime: 5
 order: 40
 ctaLabel: Compare policies that list pre-existing condition cover
 picks:
@@ -167,7 +167,7 @@ Check exclusions particularly for:
 To manage your health while travelling:
 
 1. Carry sufficient medication for the entire trip plus a buffer, kept in original packaging with a copy of your prescription.
-2. Verify destination-specific rules regarding medicines, as countries like [Japan](key:japan) and [Singapore](key:singapore) have strict regulations on common products.
+2. Verify destination-specific rules regarding medicines, as countries like [Japan](key:japan) and Singapore have strict regulations on common products.
 3. Keep a short medical summary in English with you at all times.
 4. If you are over 65, refer to our [senior travel insurance](product:senior) guidance.
 5. Pregnancy is subject to specific rules; please review [travel insurance during pregnancy](key:pregnancy).

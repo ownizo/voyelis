@@ -6,7 +6,7 @@ seoTitle: "Annulation seule ou multirisque : comparer les garanties"
 description: "Comparez une annulation seule et une multirisque : frais non remboursables, soins, assistance, rapatriement et conditions à vérifier avant de souscrire."
 category: cancellation
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 15
 ctaLabel: Comparer annulation seule et multirisque
 compare:

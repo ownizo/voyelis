@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { GROWTH, isGrowthLocale, toolPath } from '../i18n/travel-growth';
+import ToolCards from '../components/ToolCards.astro';
+import { TOOLS_UI, tr } from '../i18n/tools';
 import QuoteForm from '../components/QuoteForm.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CtaBanner from '../components/CtaBanner.astro';
@@ -45,18 +46,13 @@ const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('home', l)
 // "Most searched" links: the pages with the most search demand (senior cover, price, Schengen visa, pre-existing conditions, annual).
 const allGuides = await guidesFor(locale);
 const seniorPage = (await productsFor(locale)).find((p) => p.data.translationKey === 'senior');
-const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', de: 'Am häufigsten gesucht', fr: 'Les plus recherchés', es: 'Lo más buscado', nl: 'Meest gezocht', pl: 'Najczęściej wyszukiwane', sv: 'Mest sökt', da: 'Mest søgt' };
+const POPULAR_TITLE: Record<Locale, string> = { en: 'Most searched', fr: 'Les plus recherchés', es: 'Lo más buscado', };
 // Price example under the hero: live quote, one traveller aged 35, 14 days (1-14 April 2027), no cancellation cover,
 // cheapest offer with at least 300,000 EUR of medical cover. Quoted 15 December 2026 (docs/price-reference-2026-12-15.json).
 const PRICE_EXAMPLE: Record<Locale, string> = {
     en: 'Example: 14 days in Spain from £29 with €300,000 medical cover (age 35, UK resident, quote of 15 Dec 2026).',
-    de: 'Beispiel: 14 Tage Spanien ab 33 € mit 300.000 € Krankenschutz (35 Jahre, Wohnsitz Deutschland, Angebot vom 15.12.2026).',
     fr: 'Exemple : 14 jours en Espagne dès 33 € avec 300 000 € de frais médicaux (35 ans, résident en France, devis du 15 déc. 2026).',
     es: 'Ejemplo: 14 días en Italia desde 33 € con 300.000 € de gastos médicos (35 años, residente en España, presupuesto del 15 dic 2026).',
-    nl: 'Voorbeeld: 14 dagen Spanje vanaf € 33 met € 300.000 medische kosten (35 jaar, woonachtig in Nederland, offerte van 15 dec 2026).',
-    pl: 'Przykład: 14 dni w Hiszpanii od 155 zł z 300 000 € kosztów leczenia (35 lat, mieszkaniec Polski, wycena z 15.12.2026).',
-    sv: 'Exempel: 14 dagar i Spanien från 393 kr med 300 000 € i sjukvårdskostnader (35 år, bosatt i Sverige, offert 15 dec 2026).',
-    da: 'Eksempel: 14 dage i Spanien fra 259 kr med 300.000 € i sygdomsudgifter (35 år, bosat i Danmark, tilbud 15. dec. 2026).'
 };
 // Generic, high-demand guides first (cost, cover, cancellation, annual, USA, pre-existing, Schengen, Southeast Asia where it exists).
 // At most one senior link, always last.
@@ -237,17 +233,13 @@ const popular = [
         </div>
     </section>
 
-    {isGrowthLocale(locale) && <section class="container-vy mt-8 mb-10">
-        <div class="rounded-3xl border border-lagoon/20 bg-mist p-6 sm:p-8">
-            <h2 class="text-2xl">{GROWTH[locale].hubTitle}</h2>
-            <p class="mt-2 max-w-3xl text-ink-soft">{GROWTH[locale].hubDescription}</p>
-            <div class="mt-4 flex flex-wrap gap-3">
-                <a class="btn-cta" href={GROWTH[locale].hub}>{locale === 'fr' ? 'Itinéraires et destinations' : 'Rutas y destinos'}</a>
-                <a class="btn-ghost" href={toolPath(locale,'age')}>{GROWTH[locale].entries.age.title}</a>
-                <a class="btn-ghost" href={GROWTH[locale].tools}>{locale === 'fr' ? 'Tous les outils' : 'Todas las herramientas'}</a>
-            </div>
+    <section class="container-vy mt-16" aria-labelledby="tools-title">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+            <h2 id="tools-title" class="text-2xl">{tr(locale, TOOLS_UI.title)}</h2>
+            <a href={pagePath('tools', locale)} class="btn-ghost">{tr(locale, TOOLS_UI.all)}</a>
         </div>
-    </section>}
+        <div class="mt-6"><ToolCards locale={locale} tools={['policy', 'flight', 'cancellation']} /></div>
+    </section>
     <section class="container-vy mt-16" aria-labelledby="popular-title">
         <h2 id="popular-title" class="text-2xl">{POPULAR_TITLE[locale]}</h2>
         <ul class="mt-6 grid gap-3 sm:grid-cols-2">

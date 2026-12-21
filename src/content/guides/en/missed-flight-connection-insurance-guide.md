@@ -4,12 +4,12 @@ translationKey: missed-flight
 title: "Missed a flight or connection? What insurers require to pay"
 seoTitle: "Missed flight and connection insurance: covered causes"
 description: "Missed departure cover requires a listed cause, reasonable connection time and proof. Check the difference between single bookings and separate tickets."
-category: claims
+category: problems
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
 readingTime: 2
 order: 63
-related: [flight-delay-cancellation, cruise, singapore]
+related: [flight-delay-cancellation, cruise]
 sources:
   - title: "Your Europe — Air passenger rights: missed connections"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm
@@ -50,4 +50,4 @@ Missing a cruise departure or the start of a pre-booked tour often carries highe
 
 ## Bottom line
 
-Whenever possible, book connecting flights on a single reservation where practical, and check which rules apply to the carrier and route. Always leave realistic travel margins, especially when transiting through major hubs like [Singapore](key:singapore). If your itinerary necessitates separate tickets or long transfers, ensure your policy includes adequate missed connection cover. You can [compare policies and check the missed connection line](page:compare) before you buy to ensure your specific travel needs are met. For further information on passenger rights, refer to the [Your Europe — Air passenger rights: missed connections](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm) resource.
+Whenever possible, book connecting flights on a single reservation where practical, and check which rules apply to the carrier and route. Always leave realistic travel margins, especially when transiting through major hubs like Singapore. If your itinerary necessitates separate tickets or long transfers, ensure your policy includes adequate missed connection cover. You can [compare policies and check the missed connection line](page:compare) before you buy to ensure your specific travel needs are met. For further information on passenger rights, refer to the [Your Europe — Air passenger rights: missed connections](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm) resource.

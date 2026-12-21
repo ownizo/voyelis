@@ -1,8 +1,9 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
-import { GROWTH, isGrowthLocale, toolPath } from '../i18n/travel-growth';
-import ArticleCard from '../components/ArticleCard.astro';
+import AuthorBox from '../components/AuthorBox.astro';
+import ClusterNav from '../components/ClusterNav.astro';
+import { CLUSTER_TEXT } from '../i18n/clusters';
 import ArticleSalesCta from '../components/ArticleSalesCta.astro';
 import PageImage from '../components/PageImage.astro';
 import ProductPicks from '../components/ProductPicks.astro';
@@ -13,7 +14,7 @@ import ExcessNote from '../components/ExcessNote.astro';
 import { t } from '../i18n/ui';
 import ExperienceSalesCta from '../components/ExperienceSalesCta.astro';
 import { LOCALE_META, guidePath, pagePath, type Locale } from '../i18n/routes';
-import { guidesFor, guideSlug } from '../lib/content';
+import { guideSlug } from '../lib/content';
 import { absoluteUrl, breadcrumbLd, faqLd, personLd } from '../lib/seo';
 import { eeat, AUTHOR_NAME, AUTHOR_AVATAR } from '../i18n/eeat';
 import { SITE } from '../site';
@@ -32,10 +33,7 @@ const g = ui.guides;
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const self = guidePath(locale, guideSlug(post));
-// "Keep reading": guides chosen in the frontmatter first, then the same category.
-const all = (await guidesFor(locale)).filter((p) => p.id !== post.id);
-const picked = post.data.related.map((k) => all.find((p) => p.data.translationKey === k)).filter((p): p is (typeof all)[number] => !!p);
-const related = [...picked, ...all.filter((p) => !picked.includes(p) && p.data.category === post.data.category), ...all.filter((p) => !picked.includes(p) && p.data.category !== post.data.category)].slice(0, 3);
+const cluster = post.data.category;
 const a = ui.article;
 const e = eeat(locale);
 const authorPath = pagePath('author', locale);
@@ -58,11 +56,12 @@ const articleLd = {
     author: personLd(authorPath, e.author.role),
     ...(post.data.sources.length ? { citation: post.data.sources.map((s) => s.url) } : {}),
     publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/brand/logo.png` } },
-    articleSection: g.categories[post.data.category]
+    articleSection: CLUSTER_TEXT[locale][cluster].name
 };
 const crumbs = breadcrumbLd([
     [g.breadcrumbHome, pagePath('home', locale)],
     [g.eyebrow, pagePath('guides', locale)],
+    [CLUSTER_TEXT[locale][cluster].name, `${pagePath('guides', locale)}#${cluster}`],
     [post.data.title, self]
 ]);
 ---
@@ -74,7 +73,7 @@ const crumbs = breadcrumbLd([
                 <nav class="text-sm text-ink-soft" aria-label="Breadcrumb">
                     <a href={pagePath('guides', locale)} class="hover:text-lagoon-deep">{g.eyebrow}</a>
                     <span class="mx-2">/</span>
-                    <a href={`${pagePath('guides', locale)}?category=${post.data.category}`} class="hover:text-lagoon-deep">{g.categories[post.data.category]}</a>
+                    <a href={`${pagePath('guides', locale)}#${cluster}`} class="hover:text-lagoon-deep">{CLUSTER_TEXT[locale][cluster].name}</a>
                 </nav>
                 <h1 class="mt-6 max-w-4xl !text-[2.1rem] sm:!text-[3.3rem]">{post.data.title}</h1>
                 <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">{post.data.description}</p>
@@ -97,15 +96,7 @@ const crumbs = breadcrumbLd([
             <div class="min-w-0 max-w-[720px]">
                 {image && <PageImage image={image} locale={locale} class="mb-10" />}
                 <div class="prose-vy"><Content /></div>
-                <div class="mt-10"><ArticleSalesCta locale={locale} href={ctaHref} position="body" /></div>
                 <div class="mt-5"><ExperienceSalesCta locale={locale} /></div>
-                {isGrowthLocale(locale) && <aside class="mt-8 rounded-3xl border border-ink/10 bg-mist p-5">
-                    <p class="font-bold">{GROWTH[locale].toolsTitle}</p>
-                    <div class="mt-3 flex flex-wrap gap-3">
-                        <a class="btn-ghost" href={toolPath(locale,post.data.planning?'budget':post.data.translationKey.startsWith('card-')?'cards':'age')}>{GROWTH[locale].entries[post.data.planning?'budget':post.data.translationKey.startsWith('card-')?'cards':'age'].title}</a>
-                        <a class="btn-ghost" href={post.data.planning ? GROWTH[locale].hub : GROWTH[locale].tools}>{post.data.planning ? GROWTH[locale].hubTitle : GROWTH[locale].toolsTitle}</a>
-                    </div>
-                </aside>}
                 {post.data.priceTable && <PriceReference locale={locale} />}
                 {(post.data.quoteWidget || post.data.priceTable) && <ExcessNote locale={locale} class="mt-8" />}
                 {
@@ -147,7 +138,8 @@ const crumbs = breadcrumbLd([
                         </section>
                     )
                 }
-                <aside class="mt-12 rounded-3xl border border-ink/10 bg-white/70 p-6 text-sm leading-relaxed text-ink-soft">
+                <AuthorBox locale={locale} />
+                <aside class="mt-6 rounded-3xl border border-ink/10 bg-white/70 p-6 text-sm leading-relaxed text-ink-soft">
                     <p class="font-bold text-ink">{a.disclosureTitle}</p>
                     <p class="mt-2">
                         {a.disclosureText} <a href={pagePath('about', locale)} class="font-semibold text-lagoon-deep underline">{a.disclosureLink}</a>
@@ -178,10 +170,6 @@ const crumbs = breadcrumbLd([
         </div>
     </article>
 
-    <div class="container-vy mt-16"><ArticleSalesCta locale={locale} href={ctaHref} position="final" /></div>
-    <section class="container-vy mt-12">
-        <h2 class="text-2xl">{g.keepReading}</h2>
-        <div class="mt-8 grid gap-5 md:grid-cols-3">{related.map((p) => <ArticleCard post={p} />)}</div>
-    </section>
+    <ClusterNav locale={locale} guide={post.data.translationKey} />
 
 </Layout>

@@ -6,13 +6,13 @@ seoTitle: "Thailand Travel Insurance: Medical Care and Activities"
 description: "Compare Thailand travel insurance for hospital bills, island evacuation, scooter and sports exclusions. Check TDAC, visa rules and dated quotes."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 4
+readingTime: 3
 updatedDate: 2026-12-19
 order: 21
 ctaLabel: Compare travel insurance for Thailand
 compare:
   destinations: [TH]
-related: [southeast-asia, vietnam, cambodia, rental-car, alcohol, evacuation-repatriation]
+related: [southeast-asia, rental-car, what-it-covers, evacuation-repatriation]
 sources:
   - title: "Tourism Authority of Thailand — 30-day visa exemption from 15 September 2026"
     url: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/
@@ -71,7 +71,7 @@ When selecting a policy, prioritise medical expense limits and direct-billing ca
 
 ## Common Exclusions and Risks
 
-Many travellers face claim denials due to avoidable oversights. If you are renting a vehicle, review our guide on [rental car accidents abroad](key:rental-car), as standard travel insurance does not cover the vehicle itself. Furthermore, if you are planning to consume alcohol, be aware of how this impacts your coverage; see [alcohol and travel insurance](key:alcohol) for details. For diving, check the exact activity, certification, depth, supervision and policy conditions.
+Many travellers face claim denials due to avoidable oversights. If you are renting a vehicle, review our guide on [rental car accidents abroad](key:rental-car), as standard travel insurance does not cover the vehicle itself. Furthermore, if you are planning to consume alcohol, be aware of how this impacts your coverage; see [alcohol and travel insurance](key:what-it-covers) for details. For diving, check the exact activity, certification, depth, supervision and policy conditions.
 
 | Situation | Usual position |
 | --- | --- |

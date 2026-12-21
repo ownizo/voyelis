@@ -4,14 +4,14 @@ translationKey: cost
 title: "Prix de l’assurance voyage : exemples réels et facteurs de tarif"
 description: "Relevé HelloSafe du 10/12/2026 : dès 33,34 € pour l’Espagne et 44,30 € pour les États-Unis, profil et conditions précisés. Comparez les garanties."
 seoTitle: "Prix assurance voyage : exemples chiffrés et critères"
-category: essentials
+category: choosing
 pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 8
 updatedDate: 2026-12-19
 ctaLabel: "Voir les tarifs pour votre voyage"
-related: [cheapest-vs-best, how-to-compare, annual, worth-it]
+related: [how-to-compare, annual, worth-it]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -59,7 +59,7 @@ Pour réduire la facture sans sacrifier votre sécurité, suivez ces recommandat
 
 ## Les points de vigilance : là où l'économie est risquée
 
-Ne cherchez pas le prix le plus bas au détriment de l'essentiel. Une assurance [moins chère ou meilleure ?](key:cheapest-vs-best) doit toujours être évaluée selon ses plafonds. Il est déconseillé de réduire les garanties suivantes :
+Ne cherchez pas le prix le plus bas au détriment de l'essentiel. Une assurance doit toujours être évaluée selon ses plafonds : voir [comment comparer](key:how-to-compare). Il est déconseillé de réduire les garanties suivantes :
 
 - **Le plafond des frais médicaux** : À adapter aux coûts possibles des soins dans votre destination.
 - **Le rapatriement** : Vérifiez les plafonds, les critères médicaux et l’organisation par l’assistance.

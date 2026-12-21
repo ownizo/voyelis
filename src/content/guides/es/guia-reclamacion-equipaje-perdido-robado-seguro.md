@@ -4,11 +4,11 @@ translationKey: luggage
 title: "Equipaje perdido, retrasado o robado: guía de cobertura y reclamación"
 seoTitle: "Equipaje perdido o robado: qué cubre el seguro de viaje"
 description: "Descubre cómo reclamar por equipaje perdido, retrasado o dañado, los plazos del transportista y qué puede añadir una póliza de viaje."
-category: claims
+category: problems
 pubDate: 2026-11-29
 readingTime: 3
 order: 62
-related: [flight-delay-cancellation, passport, how-to-compare]
+related: [flight-delay-cancellation, how-to-compare]
 sources:
   - title: "Your Europe — Derechos de los pasajeros aéreos: equipaje"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm
@@ -19,7 +19,7 @@ faqs:
     a: Según el Convenio de Montreal, debes reclamar por escrito en 7 días si el equipaje está dañado y en 21 días desde que recibes un equipaje retrasado. Las aseguradoras tienen sus propios plazos.
   - q: ¿Cubre el robo del móvil?
     a: "Puede estar cubierto si el contrato incluye el móvil, con límites por objeto, franquicia y exclusiones de determinadas circunstancias. Comprueba el plazo de denuncia."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ---
 
 Ante la pérdida, retraso o daño de tu equipaje, el primer paso es siempre reclamar a la aerolínea, cuando sea responsable de la incidencia. Un seguro contratado a través de HelloSafe puede complementar la indemnización por gastos de primera necesidad o robos si incluye esas garantías y se cumplen sus condiciones. La clave para obtener una compensación reside en la correcta gestión de los plazos y la documentación.
@@ -57,6 +57,15 @@ Las aseguradoras suelen denegar las reclamaciones bajo las siguientes circunstan
 
 ## Documentación necesaria
 
-Para gestionar tu reclamación con éxito, conserva siempre el parte PIR, tu tarjeta de embarque, la etiqueta de facturación, las facturas de las compras de emergencia, fotografías de tus pertenencias y toda la correspondencia mantenida con la aerolínea. En caso de que el incidente incluya la pérdida de documentos de identidad, consulta nuestra guía sobre [pasaporte robado en el extranjero](key:passport).
+Para gestionar tu reclamación con éxito, conserva siempre el parte PIR, tu tarjeta de embarque, la etiqueta de facturación, las facturas de las compras de emergencia, fotografías de tus pertenencias y toda la correspondencia mantenida con la aerolínea. En caso de que el incidente incluya la pérdida de documentos de identidad, sigue los pasos indicados al final de esta guía.
 
 *Nota: Voyelis es una plataforma de comparación. La compra del seguro se realiza a través de HelloSafe, y la cobertura depende exclusivamente de la aseguradora elegida.*
+
+## Si también te han robado el pasaporte
+
+1. Denuncia el robo ante la policía local y pide una copia de la denuncia.
+2. Contacta con tu embajada o consulado para obtener un documento de viaje de emergencia.
+3. Avisa a la aerolínea y al alojamiento si cambian tus planes.
+4. Llama a la asistencia de tu aseguradora y guarda todos los recibos.
+
+Algunas pólizas pagan, hasta un límite, el documento de emergencia, el desplazamiento al consulado o noches adicionales. Si tu país no tiene representación en el destino, el consulado de otro país de la UE puede estudiar la emisión de un [documento provisional de viaje de la UE](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_es.htm).

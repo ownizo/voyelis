@@ -4,9 +4,9 @@ translationKey: annual-over-65
 title: "Annual travel insurance over 65: quotes, age limits and medical exclusions"
 seoTitle: "Annual Travel Insurance Over 65: Age Limits & Quotes"
 description: "Check annual travel insurance examples at 70 and 79, maximum trip lengths, pre-existing medical conditions and cancellation limits."
-category: trip-types
+category: health
 pubDate: 2026-12-07
-readingTime: 4
+readingTime: 3
 order: 7
 ctaLabel: Compare annual policies
 compare:

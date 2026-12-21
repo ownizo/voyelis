@@ -11,7 +11,7 @@ order: 31
 ctaLabel: Comparar seguros de viaje para Turquía
 compare:
   destinations: [TR]
-related: [ehic, pre-existing, natural-disasters]
+related: [ehic, pre-existing, unrest-war]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Turquía"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Turquia
@@ -44,7 +44,7 @@ Al planificar tu itinerario, revisa que tu póliza cubra las actividades que rea
 | Globo en Capadocia | Asegúrate de ser pasajero de un operador autorizado |
 | Parapente en Ölüdeniz | Suele requerir una extensión de cobertura de aventura |
 | Deportes acuáticos | Verifica exclusiones en motos de agua o parasailing |
-| Terremotos | Comprueba gastos médicos e interrupción en [desastres naturales](key:natural-disasters) |
+| Terremotos | Comprueba gastos médicos e interrupción en [desastres naturales](key:unrest-war) |
 | Gastroenteritis | Puede estar cubierta según condiciones y exclusiones |
 
 ## Viajeros con condiciones especiales

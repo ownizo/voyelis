@@ -4,12 +4,12 @@ translationKey: unrest-war
 title: "Grèves, guerre et troubles : exclusions et recours en assurance voyage"
 seoTitle: "Assurance voyage : grèves, guerre et troubles"
 description: "Comparez les exclusions liées aux grèves, à la guerre et aux avis de sécurité. Identifiez les droits applicables lors d'une annulation de vol."
-category: claims
+category: problems
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 readingTime: 3
 order: 65
-related: [flight-delay-cancellation, eu-flight-rules-2027, natural-disasters, fear-of-travelling]
+related: [flight-delay-cancellation, eu-flight-rules-2027, cancellation-reasons]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/
@@ -58,8 +58,16 @@ La jurisprudence a évolué. Dans l'affaire [C-28/20](https://eur-lex.europa.eu/
 
 ## La peur de voyager : un motif spécifique
 
-Renoncer à un voyage par simple crainte, sans avis officiel d'interdiction, n'est généralement pas couvert par les garanties classiques. Une option [annulation toutes causes sans motif](key:cfar), lorsqu'elle existe et que les conditions sont remplies, peut rembourser une partie des frais ; sa disponibilité via Voyelis n'est pas confirmée. Pour approfondir ce sujet, lisez notre guide sur [annuler un voyage par peur](key:fear-of-travelling).
+Renoncer à un voyage par simple crainte, sans avis officiel d'interdiction, n'est généralement pas couvert par les garanties classiques. Une option [annulation toutes causes sans motif](key:cfar), lorsqu'elle existe et que les conditions sont remplies, peut rembourser une partie des frais ; sa disponibilité via Voyelis n'est pas confirmée. Pour approfondir ce sujet, lisez notre guide sur [annuler un voyage par peur](key:cancellation-reasons).
 
 ## Conseils pour vos prochaines réservations
 
 Pour protéger votre budget, souscrivez votre assurance dès la réservation de votre séjour. Souscrire tôt peut limiter le risque d'exclusion pour événement déjà connu, sans supprimer les exclusions du contrat. Vérifiez systématiquement les clauses d'exclusion liées au terrorisme et à la guerre avant de valider votre contrat. Consultez les avis officiels avant le départ et conservez les justificatifs de vos frais.
+
+## Catastrophes naturelles : ce qui change
+
+Les soins urgents après un séisme, une tempête ou une inondation peuvent relever des frais médicaux. L’annulation, les nuits supplémentaires et le retour anticipé dépendent des événements prévus au contrat.
+
+- **Les événements déjà connus sont en général exclus.** Une tempête déjà nommée ou une éruption déjà annoncée lors de la souscription est rarement couverte. Voir [quand souscrire](key:when-to-buy).
+- **La compagnie aérienne vous doit toujours un choix.** Pour les vols soumis aux règles de l’UE, une annulation ouvre droit au remboursement ou au réacheminement, ainsi qu’à l’assistance, même en cas de circonstances extraordinaires. Voir [vols retardés ou annulés](key:flight-delay-cancellation).
+- **Les voyages à forfait ont leur propre règle.** Vous pouvez annuler sans frais si des circonstances exceptionnelles et inévitables affectent fortement le séjour ou le transport ([droits pour les voyages à forfait](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm)).

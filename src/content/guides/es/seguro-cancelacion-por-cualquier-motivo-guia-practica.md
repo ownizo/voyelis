@@ -6,14 +6,14 @@ seoTitle: "Cancelación por cualquier motivo (CFAR): condiciones"
 description: "Conoce las diferencias con la cancelación habitual, las condiciones y los plazos del CFAR, y qué comprobar antes de contratarlo."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 9
 updatedDate: 2026-12-20
 ctaLabel: "Comparar pólizas con cobertura de cancelación"
 compare:
   cancellation: true
-related: [cancellation-reasons, cancellation, fear-of-travelling, when-to-buy]
+related: [cancellation-reasons, cancellation, when-to-buy]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -69,4 +69,4 @@ El coste de esta ampliación incrementa la prima total de tu seguro. Su utilidad
 
 El CFAR es un producto muy común en el mercado norteamericano y menos frecuente en Europa, donde predomina la cancelación por «causa justificada». Algunas aseguradoras europeas están empezando a ofrecer modalidades sin justificante, pero suelen aplicar franquicias elevadas. Es fundamental consultar el IPID (documento de información normalizado, conforme al [Reglamento (UE) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj)) y las condiciones generales de cada póliza para verificar el porcentaje exacto de reembolso y las exclusiones aplicables.
 
-En Voyelis, puedes [comparar pólizas con cobertura de cancelación](/es/comparar?purpose=cancellation) para revisar las opciones de cancelación disponibles; no implica que exista una oferta CFAR para tu perfil. Si tu preocupación es un evento específico, te recomendamos revisar nuestra información sobre [cancelar un viaje por miedo](key:fear-of-travelling) y las diferencias con los [motivos tasados](key:cancellation-reasons). Recuerda que estas condiciones son orientativas y varían según la aseguradora y tu residencia.
+En Voyelis, puedes [comparar pólizas con cobertura de cancelación](/es/comparar?purpose=cancellation) para revisar las opciones de cancelación disponibles; no implica que exista una oferta CFAR para tu perfil. Si tu preocupación es un evento específico, te recomendamos revisar nuestra información sobre [cancelar un viaje por miedo](key:cancellation-reasons) y las diferencias con los [motivos tasados](key:cancellation-reasons). Recuerda que estas condiciones son orientativas y varían según la aseguradora y tu residencia.

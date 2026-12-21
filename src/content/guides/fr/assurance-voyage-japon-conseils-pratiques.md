@@ -6,12 +6,12 @@ seoTitle: "Assurance voyage Japon : soins et rapatriement"
 description: "Préparez votre séjour au Japon : frais médicaux, assistance linguistique, importation de médicaments, sports et conditions de rapatriement."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 4
+readingTime: 3
 order: 20
 ctaLabel: Comparer les assurances voyage pour le Japon
 compare:
   destinations: [JP]
-related: [medical-cover, evacuation-repatriation, natural-disasters]
+related: [medical-cover, evacuation-repatriation, unrest-war]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Japon"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/japon/
@@ -51,7 +51,7 @@ Une intervention chirurgicale ou un rapatriement sanitaire vers l'Europe peut co
 
 Le Japon présente des particularités qu'il convient d'anticiper avant votre départ :
 
-- **Séismes et typhons :** Le Japon est une zone sismique active et la saison des typhons se concentre en été et au début de l'automne. Si les soins médicaux sont couverts, l'indemnisation pour une interruption de séjour ou des nuits d'hôtel supplémentaires dépend des clauses de votre contrat. Reportez-vous à notre dossier sur les [catastrophes naturelles](key:natural-disasters).
+- **Séismes et typhons :** Le Japon est une zone sismique active et la saison des typhons se concentre en été et au début de l'automne. Si les soins médicaux sont couverts, l'indemnisation pour une interruption de séjour ou des nuits d'hôtel supplémentaires dépend des clauses de votre contrat. Reportez-vous à notre dossier sur les [catastrophes naturelles](key:unrest-war).
 - **Activités sportives :** Que vous pratiquiez le ski à Hokkaido, dans les stations de Nagano, ou que vous envisagiez l'ascension du mont Fuji, soyez vigilant. Le hors-piste, le ski de randonnée et le trek en altitude sont fréquemment exclus des contrats standards sans option sport.
 - **Réglementation sur les médicaments :** Le Japon applique une politique stricte. Certains médicaments, notamment des formulations contenant de la pseudoéphédrine ou de la codéine, sont réglementés et peuvent nécessiter une autorisation préalable. Consultez le [ministère japonais de la Santé](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) et le [service de contrôle des stupéfiants](https://www.ncd.mhlw.go.jp/en/application2.html) pour chaque substance et quantité. Ne comptez pas sur l'assurance pour régler un problème douanier.
 - **Bagages et JR Pass :** Une perte de bagages ou de titre de transport peut être indemnisée uniquement si le contrat prévoit cette garantie et que les conditions sont remplies.

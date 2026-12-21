@@ -1,0 +1,25 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import ToolCards from '../components/ToolCards.astro';
+import { LOCALES, pagePath, type Locale } from '../i18n/routes';
+import { TOOLS, TOOLS_UI, TOOL_KEYS, toolPath, tr } from '../i18n/tools';
+import { t } from '../i18n/ui';
+import { absoluteUrl, breadcrumbLd } from '../lib/seo';
+
+interface Props {
+    locale: Locale;
+}
+const { locale } = Astro.props;
+const x = (k: keyof typeof TOOLS_UI) => tr(locale, TOOLS_UI[k]);
+const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('tools', l)]));
+const list = [...TOOL_KEYS.map((k) => ({ name: tr(locale, TOOLS[k].title), url: toolPath(locale, k) })), { name: t(locale).simulator.title, url: pagePath('simulator', locale) }];
+const ld = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.name, url: absoluteUrl(i.url) })) };
+---
+
+<Layout locale={locale} title={x('seoTitle')} description={x('description')} alternates={alternates} jsonLd={[ld, breadcrumbLd([[t(locale).guides.breadcrumbHome, pagePath('home', locale)], [x('nav'), pagePath('tools', locale)]])]}>
+    <PageHeader eyebrow={x('eyebrow')} title={x('title')} intro={x('description')} />
+    <section class="container-vy"><ToolCards locale={locale} tools={['policy', 'medical', 'cards', 'cancellation', 'annual', 'flight', 'claims', 'entry', 'age', 'checklist']} /></section>
+    <CtaBanner locale={locale} />
+</Layout>

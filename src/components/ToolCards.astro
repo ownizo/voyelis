@@ -1,0 +1,45 @@
+---
+import { TOOLS, TOOLS_UI, toolPath, tr, type ToolKey } from '../i18n/tools';
+import { t } from '../i18n/ui';
+import { pagePath, type Locale } from '../i18n/routes';
+import type { ClusterTool } from '../data/clusters';
+
+interface Props {
+    locale: Locale;
+    tools: readonly ClusterTool[];
+    /** Compact links instead of cards. */
+    compact?: boolean;
+}
+const { locale, tools, compact = false } = Astro.props;
+const sim = t(locale).simulator;
+const items = tools.map((key) =>
+    key === 'medical'
+        ? { href: pagePath('simulator', locale), kind: tr(locale, TOOLS_UI.calculator), title: `${sim.h1} ${sim.accent}`, text: sim.description }
+        : { href: toolPath(locale, key as ToolKey), kind: tr(locale, TOOLS_UI[TOOLS[key as ToolKey].kind]), title: tr(locale, TOOLS[key as ToolKey].title), text: tr(locale, TOOLS[key as ToolKey].description) }
+);
+---
+
+{
+    compact ? (
+        <ul class="space-y-2">
+            {items.map((i) => (
+                <li>
+                    <a href={i.href} class="flex items-center justify-between gap-4 rounded-2xl border border-lagoon/25 bg-mist px-4 py-3 font-semibold text-ink hover:border-lagoon">
+                        <span>{i.title}</span>
+                        <span class="shrink-0 text-lagoon-deep" aria-hidden="true">→</span>
+                    </a>
+                </li>
+            ))}
+        </ul>
+    ) : (
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {items.map((i) => (
+                <a href={i.href} class="group flex h-full flex-col rounded-3xl border border-ink/10 bg-white/70 p-7 transition hover:border-lagoon/40 hover:bg-white">
+                    <span class="text-sm font-bold text-lagoon-deep">{i.kind}</span>
+                    <h3 class="mt-3 text-lg leading-snug group-hover:text-lagoon-deep">{i.title}</h3>
+                    <p class="mt-3 grow text-sm leading-relaxed text-ink-soft">{i.text}</p>
+                </a>
+            ))}
+        </div>
+    )
+}

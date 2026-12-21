@@ -1,7 +1,8 @@
 ---
 // Hub of the commercial pages (travel insurance by traveller profile).
 import Layout from '../layouts/Layout.astro';
-import { GROWTH, isGrowthLocale, toolPath } from '../i18n/travel-growth';
+import ToolCards from '../components/ToolCards.astro';
+import { TOOLS_UI, tr } from '../i18n/tools';
 import PageHeader from '../components/PageHeader.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { t } from '../i18n/ui';
@@ -30,17 +31,6 @@ const listLd = {
 
 <Layout locale={locale} title={p.title} description={p.description} alternates={alternates} jsonLd={[crumbs, listLd]}>
     <PageHeader eyebrow={p.eyebrow} title={p.h1} accent={p.accent} intro={p.intro} />
-    {isGrowthLocale(locale) && <section class="container-vy mt-8 mb-10">
-        <div class="rounded-3xl border border-lagoon/20 bg-mist p-6 sm:p-8">
-            <h2 class="text-2xl">{GROWTH[locale].hubTitle}</h2>
-            <p class="mt-2 max-w-3xl text-ink-soft">{GROWTH[locale].hubDescription}</p>
-            <div class="mt-4 flex flex-wrap gap-3">
-                <a class="btn-cta" href={GROWTH[locale].hub}>{locale === 'fr' ? 'Itinéraires et destinations' : 'Rutas y destinos'}</a>
-                <a class="btn-ghost" href={toolPath(locale,'age')}>{GROWTH[locale].entries.age.title}</a>
-                <a class="btn-ghost" href={GROWTH[locale].tools}>{locale === 'fr' ? 'Tous les outils' : 'Todas las herramientas'}</a>
-            </div>
-        </div>
-    </section>}
     <section class="container-vy">
         <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {
@@ -60,6 +50,13 @@ const listLd = {
                 <span class="mt-6 text-xs font-semibold text-paper/60">{ui.nav.simulator} →</span>
             </a>
         </div>
+    </section>
+    <section class="container-vy mt-16" aria-labelledby="tools-title">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+            <h2 id="tools-title" class="text-2xl">{tr(locale, TOOLS_UI.title)}</h2>
+            <a href={pagePath('tools', locale)} class="btn-ghost">{tr(locale, TOOLS_UI.all)}</a>
+        </div>
+        <div class="mt-6"><ToolCards locale={locale} tools={['policy', 'flight', 'cancellation']} /></div>
     </section>
     <CtaBanner locale={locale} />
 </Layout>

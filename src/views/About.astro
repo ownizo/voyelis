@@ -15,13 +15,8 @@ const ui = t(locale);
 const a = ui.about;
 const seoTitles: Record<Locale, string> = {
     en: 'About Voyelis – travel insurance comparison',
-    de: 'Über Voyelis – Reiseversicherungen vergleichen',
     fr: 'À propos de Voyelis – comparateur d’assurance voyage',
     es: 'Quiénes somos – Comparador de seguros de viaje Voyelis',
-    nl: 'Over Voyelis – Reisverzekeringen vergelijken',
-    pl: 'O Voyelis – porównywarka ubezpieczeń podróżnych',
-    sv: 'Om Voyelis – jämför reseförsäkringar',
-    da: 'Om Voyelis – sammenlign rejseforsikringer'
 };
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('about', l)]));
 const e = eeat(locale);

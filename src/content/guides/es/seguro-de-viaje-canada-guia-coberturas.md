@@ -6,7 +6,7 @@ seoTitle: "Seguro de viaje a Canadá: cobertura médica y súper visado"
 description: "Descubre por qué necesitas seguro de viaje para Canadá, los requisitos del súper visado de 100.000 CAD y cómo protegerte ante los elevados costes médicos en este destino."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 25
 ctaLabel: Comparar seguros de viaje para Canadá
 compare:

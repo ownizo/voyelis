@@ -4,14 +4,14 @@ translationKey: cost
 title: "¿Cuánto cuesta realmente un seguro de viaje? Factores y precios"
 seoTitle: "¿Cuánto cuesta un seguro de viaje? Precios y factores clave"
 description: "Descubre qué influye en el precio de tu seguro de viaje. Precios desde 33,34 € para Italia y 44,30 € para EE. UU. Compara coberturas antes de decidir."
-category: essentials
+category: choosing
 pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 8
 updatedDate: 2026-12-20
 ctaLabel: "Ver precios para tu viaje"
-related: [cheapest-vs-best, how-to-compare, annual, worth-it]
+related: [how-to-compare, annual, worth-it]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -64,4 +64,4 @@ Nunca sacrifiques el límite de gastos médicos en viajes de largo radio ni la r
 
 Voyelis permite comparar las ofertas facilitadas a través de HelloSafe; revisa límites, franquicias, exclusiones y condiciones, además del precio. Te recomendamos identificar primero las pólizas que ofrecen una protección sólida y, una vez seleccionadas, comparar sus precios finales.
 
-Para profundizar en tu decisión, consulta nuestras guías sobre [¿barato o mejor?](key:cheapest-vs-best), [¿merece la pena un seguro de viaje?](key:worth-it) y las ventajas de una [póliza anual](key:annual).
+Para profundizar en tu decisión, consulta nuestras guías sobre [cómo comparar](key:how-to-compare), [¿merece la pena un seguro de viaje?](key:worth-it) y las ventajas de una [póliza anual](key:annual).

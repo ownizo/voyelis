@@ -4,14 +4,14 @@ translationKey: cost
 title: "How much does travel insurance cost? Real UK quotes and price factors"
 description: "See historical UK quote examples from December 2026 and compare price factors: destination, age, trip duration, cancellation, limits and excess."
 seoTitle: "Travel insurance cost: UK quote examples and factors"
-category: essentials
+category: choosing
 pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 8
 updatedDate: 2026-12-19
 ctaLabel: "See prices for your trip"
-related: [cheapest-vs-best, how-to-compare, annual, worth-it]
+related: [how-to-compare, annual, worth-it]
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -65,4 +65,4 @@ Do not compromise on the following elements to save money:
 - Repatriation: Check the limits, medical criteria and assistance authorisation for repatriation.
 - Full disclosure: Answer the insurer’s medical and activity questions accurately and verify whether your circumstances are covered. Consequences of errors depend on the wording and applicable law.
 
-Before making a final decision, evaluate your needs by reading our guides on [cheapest vs best](key:cheapest-vs-best), whether insurance is [worth it](key:worth-it), and the financial benefits of an [annual policy](key:annual). Always prioritise the quality of your cover before sorting by price. You can [see real prices for your trip](/compare) to understand the current market.
+Before making a final decision, evaluate your needs by reading our guides on [how to compare policies](key:how-to-compare), whether insurance is [worth it](key:worth-it), and the financial benefits of an [annual policy](key:annual). Always prioritise the quality of your cover before sorting by price. You can [see real prices for your trip](/compare) to understand the current market.

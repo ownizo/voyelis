@@ -4,11 +4,11 @@ translationKey: ees-etias
 title: "EES, ETIAS et vol manqué : contrôler ses droits et son assurance"
 seoTitle: "EES, ETIAS et Vol Raté : Droits et Assurance Voyage"
 description: "L’EES est opérationnel depuis avril 2026 ; ETIAS est prévu en 2027. Vérifiez les règles officielles, les risques de retard et les garanties de départ manqué."
-category: claims
+category: entry
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 64
-related: [missed-flight, flight-delay-cancellation, schengen-us, mandatory]
+related: [missed-flight, flight-delay-cancellation, schengen, mandatory]
 sources:
   - title: "Commission européenne — L'EES pleinement opérationnel (10 avril 2026, anglais)"
     url: https://commission.europa.eu/news-and-media/news/more-secure-efficient-and-convenient-way-travelling-non-eu-nationals-2026-04-10_en
@@ -62,6 +62,6 @@ Pour minimiser les risques, prévoyez une marge de manœuvre importante lors de 
 
 Examinez attentivement les clauses de votre contrat, notamment la franchise appliquée aux garanties de retard. En cas d'incident, conservez systématiquement vos cartes d'embarquement, les messages de la compagnie aérienne et tous les justificatifs de dépenses supplémentaires (repas, hôtel, nouveaux billets). 
 
-Il est important de noter que ni l'EES ni l'ETIAS n'imposent d'assurance voyage. Cette dernière reste toutefois [obligatoire](key:mandatory) pour certaines demandes de visa ou recommandée pour les [citoyens américains](key:schengen-us) voyageant en Europe. Voyelis compare les offres ; HelloSafe distribue les contrats, émis par les assureurs. 
+Il est important de noter que ni l'EES ni l'ETIAS n'imposent d'assurance voyage. Cette dernière reste toutefois [obligatoire](key:mandatory) pour certaines demandes de visa ou recommandée pour les [citoyens américains](key:schengen) voyageant en Europe. Voyelis compare les offres ; HelloSafe distribue les contrats, émis par les assureurs. 
 
 Suivez les recommandations actualisées de votre aéroport et transporteur concernant l’arrivée, les contrôles et les correspondances. Les marges varient ; aucun délai fixe ne garantit l’embarquement ou l’indemnisation.

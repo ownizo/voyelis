@@ -6,13 +6,13 @@ seoTitle: "Assurance voyage Thaïlande : garanties et prix"
 description: "Comparez les assurances pour la Thaïlande : frais médicaux, évacuation, scooter, formalités TDAC et exemples de prix pour les résidents français."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 4
+readingTime: 3
 updatedDate: 2026-12-19
 order: 21
 ctaLabel: Comparer les assurances voyage pour la Thaïlande
 compare:
   destinations: [TH]
-related: [southeast-asia, vietnam, cambodia, rental-car, alcohol, evacuation-repatriation]
+related: [southeast-asia, rental-car, what-it-covers, evacuation-repatriation]
 sources:
   - title: "Tourism Authority of Thailand — 30-day visa exemption from 15 September 2026"
     url: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/
@@ -72,7 +72,7 @@ Ces tarifs historiques correspondent uniquement à cette simulation pour la Tha�
 | --- | --- |
 | Accident de scooter sans permis moto | Souvent exclu |
 | Absence de port du casque | Souvent exclu ou indemnisation réduite |
-| Blessure sous l’emprise d’alcool ou de drogue | Généralement exclu — voir [alcool et assurance voyage](key:alcohol) |
+| Blessure sous l’emprise d’alcool ou de drogue | Généralement exclu — voir [alcool et assurance voyage](key:what-it-covers) |
 | Plongée hors niveau autorisé | Exclusion possible selon le contrat |
 
 Attention : l’assurance voyage ne couvre pas les dommages causés au véhicule lui-même en cas de location. Pour plus d’informations, lisez notre guide sur l’[accident avec une voiture de location](key:rental-car).

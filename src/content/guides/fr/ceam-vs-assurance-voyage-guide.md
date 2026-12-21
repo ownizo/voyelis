@@ -4,14 +4,14 @@ translationKey: ehic
 title: "CEAM et assurance voyage : accès aux soins et limites de la carte européenne"
 seoTitle: "CEAM et Assurance Voyage : Soins et Limites"
 description: "La CEAM facilite les soins nécessaires en Europe et au Royaume-Uni. Vérifiez les restes à charge, soins privés, secours et rapatriement."
-category: medical
+category: health
 pubDate: 2026-11-27
-readingTime: 3
+readingTime: 2
 featured: false
 order: 6
 updatedDate: 2026-12-19
 ctaLabel: "Comparer les assurances frais médicaux à l’étranger"
-related: [market-france, medical-cover, what-it-covers, evacuation-repatriation]
+related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
   - title: "Commission européenne — Carte européenne d’assurance maladie"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_fr

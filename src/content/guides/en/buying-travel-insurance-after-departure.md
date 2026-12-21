@@ -4,13 +4,13 @@ translationKey: buy-abroad
 title: "Buying travel insurance after departure: eligibility and waiting periods"
 seoTitle: "Travel Insurance After Departure: What Is Covered?"
 description: "Already abroad? Check which policies allow late purchase, when benefits start, how waiting periods work and what happens to events before purchase."
-category: buying
+category: choosing
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 readingTime: 4
 order: 70
 ctaLabel: Compare policies with your real dates
-related: [extend-abroad, when-to-buy, backpackers]
+related: [when-to-buy, backpackers]
 sources:
   - title: "MoneyHelper (UK) — Travel insurance guidance"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition
@@ -30,7 +30,7 @@ faqs:
   - q: "Does travel insurance cost more if I buy it abroad?"
     a: "Premiums depend on the profile and policy. A price for a future trip cannot be used as evidence of the rate or eligibility for a trip already underway."
   - q: "My travel insurance expires while I am abroad: what can I do?"
-    a: "Ask your insurer to extend before the end date, because many only extend an active policy. If that is not possible, buy a new policy that accepts travellers already abroad and expect a waiting period. See our guide on travel insurance that expires abroad."
+    a: "Ask your insurer to extend before the end date, because many only extend an active policy. If that is not possible, buy a new policy that accepts travellers already abroad and expect a waiting period. See the section on expiring policies below."
 compare:
   purpose: leisure
 answer: "Sometimes, if the policy explicitly allows purchase after departure. Waiting periods and accident exceptions vary; insurance is not retroactive. Cancellation of an already-started trip is generally unavailable. Use real dates and confirm eligibility and benefit start times before paying."
@@ -81,7 +81,7 @@ When buying mid-trip, benefits usually apply only to eligible new events after t
 There are several common reasons why you might find yourself needing to buy cover after departure:
 
 * You left home without insurance and have reconsidered the risks.
-* Your original trip has been extended, and your initial policy is about to expire. In this case, consult our [travel insurance that expires abroad](key:extend-abroad) guide.
+* Your original trip has been extended, and your initial policy is about to expire. See the last section of this guide.
 * Your credit card travel insurance has reached its maximum duration limit. See our guide on [credit card insurance](key:credit-card).
 
 ## How to Find a Policy
@@ -100,3 +100,15 @@ For further guidance on medical coverage, you may refer to [MoneyHelper (UK) —
 While buying abroad is a viable safety net, it is always better to secure your insurance when you first book your trip. If you choose cancellation cover, an early purchase may protect eligible future events once that benefit takes effect. Check its own purchase deadline, waiting period and exclusions. For more information, see our guide on [when to buy travel insurance](key:when-to-buy).
 
 [Compare policies with your real dates](page:compare)
+
+## If your current policy is about to expire
+
+Ask your insurer for an extension before the end date; it may ask for a new health declaration. If it refuses, look for a policy that accepts travellers who have already left, and check its waiting period so you are not left with a gap.
+
+| Situation | What to do |
+| --- | --- |
+| You want to stay longer | Request the extension before the policy ends |
+| Your return is delayed by a covered event | Look for an automatic extension clause and call the insurer |
+| You are in hospital on the end date | Get written confirmation that treatment stays covered |
+
+Card insurance often stops after a fixed number of days abroad: check [your card's limits](key:credit-card).

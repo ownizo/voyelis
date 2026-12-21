@@ -4,11 +4,11 @@ translationKey: medical-cover
 title: "Choisir le plafond médical de son assurance voyage selon sa destination"
 seoTitle: "Assurance Voyage : Quel Plafond de Frais Médicaux ?"
 description: "Comparez les plafonds de frais médicaux, franchises, exclusions et rapatriement. Le minimum Schengen n’est pas un seuil de protection universel."
-category: medical
+category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 13
-related: [evacuation-repatriation, usa, schengen-30k-50k]
+related: [evacuation-repatriation, usa, schengen]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -36,7 +36,7 @@ Le tableau suivant vous guide dans le choix du plafond selon votre zone de voyag
 
 | Plafond | Repère indicatif, non garantie de suffisance |
 | --- | --- |
-| 30 000 € | Minimum légal pour le visa Schengen — voir [30 000 € ou 50 000 €](key:schengen-30k-50k) |
+| 30 000 € | Minimum légal pour le visa Schengen — voir [30 000 € ou 50 000 €](key:schengen) |
 | 100 000 € | À comparer pour des séjours en Europe avec accès aux soins publics, selon le profil |
 | 300 000–500 000 € | Exemples de plafonds pour des voyages long-courriers ; vérifier les soins et l’évacuation |
 | 1 000 000 € et plus | Plafonds à comparer pour les destinations coûteuses et les séjours longs, notamment [seniors](product:senior) |

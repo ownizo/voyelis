@@ -6,7 +6,7 @@ seoTitle: "Seguro de viaje a Estados Unidos: precios y coberturas"
 description: "Viajar a EE. UU. requiere un seguro médico robusto. Desde 44,30 € por dos semanas, protege tu salud con límites altos. Consulta nuestra guía esencial."
 category: destinations
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 4
 updatedDate: 2026-12-20

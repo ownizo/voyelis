@@ -6,13 +6,13 @@ seoTitle: "Turkey travel insurance: medical cover and UK prices"
 description: "Check healthcare outside EHIC/GHIC, planned treatment exclusions, Cappadocia balloon flights and six historical UK quote examples for Turkey."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 31
 ctaLabel: Compare travel insurance for Turkey
 compare:
   destinations: [TR]
 quoteWidget: true
-related: [ehic, pre-existing, natural-disasters]
+related: [ehic, pre-existing, unrest-war]
 sources:
   - title: "Voyelis — live HelloSafe quotes collected on 10 December 2026 (UK resident, 1–14 March 2027)"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json
@@ -65,7 +65,7 @@ When planning your itinerary, verify that your chosen policy covers your intende
 * Cappadocia Hot-Air Balloons: Check whether the activity as a passenger with a licensed operator is listed or excluded.
 * Ölüdeniz Paragliding: Often classified as an adventure activity requiring an additional premium.
 * Water Sports: Activities like jet-skiing or parasailing may have specific exclusions.
-* Seismic Activity: Check injury treatment and trip disruption provisions for [natural disasters](key:natural-disasters).
+* Seismic Activity: Check injury treatment and trip disruption provisions for [natural disasters](key:unrest-war).
 * Health Risks: Heat-related or gastrointestinal illness may require emergency medical care; check terms and excess.
 
 ## Guidance for Specific Needs

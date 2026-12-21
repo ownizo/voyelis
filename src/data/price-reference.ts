@@ -15,7 +15,7 @@ export const PRICE_REF_SCENARIO = { travellers: 1, age: 35, days: 14, start: '20
 export type PriceRow = { destination: string; from300k: number; median: number; offers: number };
 export type PriceMarket = { currency: string; rows: PriceRow[] };
 
-export const PRICE_REF: Record<'GB' | 'DE' | 'FR' | 'ES' | 'NL' | 'PL' | 'SE' | 'DK', PriceMarket> = {
+export const PRICE_REF: Record<'GB' | 'FR' | 'ES', PriceMarket> = {
     GB: {
         currency: 'GBP',
         rows: [
@@ -24,52 +24,12 @@ export const PRICE_REF: Record<'GB' | 'DE' | 'FR' | 'ES' | 'NL' | 'PL' | 'SE' | 
             { destination: 'US', from300k: 41.17, median: 82.34, offers: 6 }
         ]
     },
-    DE: {
-        currency: 'EUR',
-        rows: [
-            { destination: 'ES', from300k: 33.34, median: 61.02, offers: 11 },
-            { destination: 'TH', from300k: 33.34, median: 70.06, offers: 11 },
-            { destination: 'US', from300k: 44.3, median: 97.18, offers: 11 }
-        ]
-    },
     FR: {
         currency: 'EUR',
         rows: [
             { destination: 'ES', from300k: 33.34, median: 56.16, offers: 15 },
             { destination: 'TH', from300k: 33.34, median: 70.06, offers: 15 },
             { destination: 'US', from300k: 44.3, median: 96.05, offers: 15 }
-        ]
-    },
-    NL: {
-        currency: 'EUR',
-        rows: [
-            { destination: 'ES', from300k: 33.34, median: 61.02, offers: 11 },
-            { destination: 'TH', from300k: 33.34, median: 70.06, offers: 11 },
-            { destination: 'US', from300k: 44.3, median: 97.18, offers: 11 }
-        ]
-    },
-    DK: {
-        currency: 'DKK',
-        rows: [
-            { destination: 'ES', from300k: 259.17, median: 474.35, offers: 11 },
-            { destination: 'TH', from300k: 259.17, median: 544.62, offers: 11 },
-            { destination: 'US', from300k: 344.37, median: 755.44, offers: 11 }
-        ]
-    },
-    SE: {
-        currency: 'SEK',
-        rows: [
-            { destination: 'ES', from300k: 391.14, median: 715.88, offers: 11 },
-            { destination: 'TH', from300k: 391.14, median: 821.94, offers: 11 },
-            { destination: 'US', from300k: 519.72, median: 1140.11, offers: 11 }
-        ]
-    },
-    PL: {
-        currency: 'PLN',
-        rows: [
-            { destination: 'ES', from300k: 155.13, median: 257.64, offers: 13 },
-            { destination: 'TH', from300k: 155.13, median: 283.93, offers: 13 },
-            { destination: 'US', from300k: 206.13, median: 441.67, offers: 13 }
         ]
     },
     ES: {

@@ -4,9 +4,9 @@ translationKey: eu-flight-rules-2027
 title: "EU air passenger rights from 23 October 2027: compensation, refunds and insurance"
 seoTitle: "EU Flight Rights From 23 October 2027: What Changes"
 description: "Review Regulation 2026/2202: application date, compensation, refund and rerouting rules, claim deadlines and possible travel insurance gaps."
-category: claims
+category: problems
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 61
 related: [flight-delay-cancellation, unrest-war, missed-flight, ees-etias]
 sources:

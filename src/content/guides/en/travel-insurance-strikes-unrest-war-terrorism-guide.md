@@ -4,12 +4,12 @@ translationKey: unrest-war
 title: "Strikes, war and civil unrest: travel insurance exclusions and passenger rights"
 seoTitle: "Travel insurance: strikes, war and unrest"
 description: "Check how strikes, official travel warnings, terrorism and war exclusions can affect a claim, alongside your rights if a flight is cancelled."
-category: claims
+category: problems
 pubDate: 2026-11-29
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 readingTime: 3
 order: 65
-related: [flight-delay-cancellation, eu-flight-rules-2027, natural-disasters, fear-of-travelling]
+related: [flight-delay-cancellation, eu-flight-rules-2027, cancellation-reasons]
 sources:
   - title: "GOV.UK — Foreign travel advice (all countries)"
     url: https://www.gov.uk/foreign-travel-advice
@@ -60,6 +60,14 @@ In case C-28/20 (Airhelp v SAS, 23 March 2021), the Court of Justice of the EU r
 
 ## Personal Safety and 'Fear of Travel'
 
-Choosing not to travel because you feel unsafe, in the absence of official government advice, is generally not a valid reason for an insurance claim. An eligible [cancel for any reason](key:cfar) option may reimburse part of the cost, but availability and conditions vary; it is not confirmed as a Voyelis offer. Check refund rights with your travel provider first. For more information on this, please read our guide on [cancelling a trip out of fear](key:fear-of-travelling).
+Choosing not to travel because you feel unsafe, in the absence of official government advice, is generally not a valid reason for an insurance claim. An eligible [cancel for any reason](key:cfar) option may reimburse part of the cost, but availability and conditions vary; it is not confirmed as a Voyelis offer. Check refund rights with your travel provider first. For more information on this, please read our guide on [cancelling a trip out of fear](key:cancellation-reasons).
 
 To protect your investment, always check official government travel advice before booking and before departure. Read your policy's specific exclusions regarding war and terrorism, and consider buying insurance when you book, before a disruption becomes known. Early purchase does not override exclusions.
+
+## Natural disasters: what changes
+
+Emergency treatment after an earthquake, storm or flood may fall under medical cover. Cancellation, extra nights and early return depend on the policy naming the event.
+
+- **Known events are usually excluded.** A storm already named, or an eruption already announced, when you buy is rarely covered. Check [when to buy](key:when-to-buy).
+- **The airline still owes you a choice.** On flights covered by EU rules, a cancellation gives you a refund or rerouting, plus care, even in extraordinary circumstances. See [flight delays and cancellations](key:flight-delay-cancellation).
+- **Package holidays have their own right.** You may cancel without a fee if unavoidable, extraordinary circumstances seriously affect the package or the transport to it ([EU package travel rights](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm)).

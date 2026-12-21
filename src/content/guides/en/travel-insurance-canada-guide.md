@@ -7,7 +7,7 @@ description: "Compare medical and repatriation benefits for Canada. Check your e
 updatedDate: 2026-12-19
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 25
 ctaLabel: Compare travel insurance for Canada
 compare:

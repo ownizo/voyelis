@@ -10,7 +10,7 @@ order: 5
 ctaLabel: Compare long-stay travel insurance
 compare:
   purpose: nomad
-related: [backpackers, extend-abroad, annual, medical-cover, buy-abroad, pre-existing]
+related: [backpackers, buy-abroad, annual, medical-cover, pre-existing]
 sources:
   - title: "GOV.UK — Foreign travel insurance"
     url: https://www.gov.uk/guidance/foreign-travel-insurance
@@ -34,7 +34,7 @@ For any trip lasting 3 months or longer, the most effective approach is to secur
 2. **List all destinations:** Select a geographic territory that encompasses every country you intend to visit. Only include the USA and Canada if there is a possibility you will travel there.
 3. **Verify medical limits:** Extended travel increases your exposure to potential illness; review [how much medical cover you need](key:medical-cover) to ensure you are adequately protected.
 4. **Understand return trip rules:** Some policies terminate immediately upon your return to your country of residence. Always check the specific clause regarding trips home.
-5. **Prepare for extensions:** Research the possibility of [extending travel insurance abroad](key:extend-abroad) should your plans change.
+5. **Prepare for extensions:** Research the possibility of [extending travel insurance abroad](key:buy-abroad) should your plans change.
 
 ## Comparing long-stay and annual policies
 

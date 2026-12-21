@@ -1,0 +1,41 @@
+---
+// Links every guide to the main guide, the other guides and the tools of its topic (src/data/clusters.ts).
+import { CLUSTERS, clusterGuides, clusterOf } from '../data/clusters';
+import { CLUSTER_TEXT, CLUSTER_UI } from '../i18n/clusters';
+import ToolCards from './ToolCards.astro';
+import { guidePath, pagePath, type Locale } from '../i18n/routes';
+import { guidesFor, guideSlug } from '../lib/content';
+
+interface Props {
+    locale: Locale;
+    guide: string;
+}
+const { locale, guide } = Astro.props;
+const key = clusterOf(guide)!;
+const ui = CLUSTER_UI[locale];
+const all = await guidesFor(locale);
+const items = clusterGuides(key).filter((k) => k !== guide).map((k) => ({ k, post: all.find((p) => p.data.translationKey === k)! }));
+---
+
+<section class="container-vy mt-16 grid gap-10 lg:grid-cols-[1.5fr_1fr]" aria-labelledby="topic">
+    <div>
+        <h2 id="topic" class="text-2xl">{ui.inTopic}{locale === 'fr' ? '\u00a0:' : ':'} {CLUSTER_TEXT[locale][key].name}</h2>
+        <ul class="mt-6 divide-y divide-ink/10 border-y border-ink/10">
+            {
+                items.map(({ k, post }) => (
+                    <li>
+                        <a href={guidePath(locale, guideSlug(post))} class="group block py-4">
+                            <span class="font-semibold group-hover:text-lagoon-deep">{post.data.title}</span>
+                            {k === CLUSTERS[key].pillar && <span class="ml-2 whitespace-nowrap rounded-full bg-mist px-2.5 py-0.5 text-xs font-bold text-lagoon-deep">{ui.start}</span>}
+                        </a>
+                    </li>
+                ))
+            }
+        </ul>
+        <p class="mt-5"><a href={pagePath('guides', locale)} class="font-semibold text-lagoon-deep underline">{ui.allGuides}</a></p>
+    </div>
+    <div>
+        <h2 class="text-2xl">{ui.tools}</h2>
+        <div class="mt-6"><ToolCards locale={locale} tools={CLUSTERS[key].tools} compact /></div>
+    </div>
+</section>

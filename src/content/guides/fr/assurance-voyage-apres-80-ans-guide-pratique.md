@@ -4,7 +4,7 @@ translationKey: over-80
 title: "Assurance voyage après 80 ans : comparer à 85 et 90 ans"
 seoTitle: "Assurance Voyage Après 80 Ans : Offres à 85 et 90 Ans"
 description: "Exemples de devis à 85 et 90 ans pour un voyage en Espagne : âge limite, franchises, rapatriement et exclusions liées aux maladies préexistantes."
-category: trip-types
+category: health
 pubDate: 2026-12-07
 readingTime: 3
 order: 6

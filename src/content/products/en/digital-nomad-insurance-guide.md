@@ -10,7 +10,7 @@ order: 4
 ctaLabel: Compare digital nomad insurance
 compare:
   purpose: nomad
-related: [extend-abroad, buy-abroad, medical-cover, luggage, two-policies, pre-existing]
+related: [buy-abroad, medical-cover, luggage, credit-card, pre-existing]
 sources:
   - title: "GOV.UK — Foreign travel advice (all countries)"
     url: https://www.gov.uk/foreign-travel-advice
@@ -51,7 +51,7 @@ Some remote-work visas impose health insurance requirements throughout the autho
 
 ## Managing your policy while travelling
 
-If you have already departed, you may need guidance on [buying insurance after leaving home](key:buy-abroad) or [extending cover abroad](key:extend-abroad). If you are considering supplementing existing employer-provided or bank-card insurance, read our advice on [can you have two policies?](key:two-policies).
+If you have already departed, you may need guidance on [buying or extending insurance after leaving home](key:buy-abroad). If you are considering supplementing existing employer-provided or bank-card insurance, read our advice on [can you have two policies?](key:credit-card).
 
 ## How to compare policies
 

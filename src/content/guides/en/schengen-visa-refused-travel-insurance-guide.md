@@ -4,7 +4,7 @@ translationKey: schengen-refused
 title: "Schengen visa refused: premium refunds, trip costs and reapplication"
 seoTitle: "Schengen visa refused: insurance premium refund rules"
 description: "Find out what a visa refusal premium refund covers, how it differs from trip cancellation, and which deadlines and documents to check."
-category: visas
+category: entry
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
 readingTime: 3
@@ -44,7 +44,7 @@ picks:
             - "€30,000 medical cover and Schengen certificate"
             - "Age limit field 69 in the checked offer; confirm eligibility"
       note: "These examples were obtained without trip cancellation cover. Availability depends on residence, age and dates; a visa refusal premium refund is distinct from trip cancellation."
-related: [schengen, schengen-30k-50k, schengen-family, cancellation]
+related: [schengen, cancellation]
 sources:
   - title: "EU — Visa Code, Regulation (EC) No 810/2009 (Article 32: refusal of a visa and right of appeal)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
@@ -81,7 +81,7 @@ Before purchasing, scrutinise the policy conditions and the Insurance Product In
 A comparison on 19 December 2026 for a resident of India travelling to France showed policies with conditional premium refunds. For example, Go Schengen listed a refund before cover starts, requiring at least 30 days of cover and a €20 deduction. The Gold Plan and Schengen Start must each be checked against their own terms. Premium refunds are not trip cancellation cover. If you have already paid for flights or hotels, you must ensure your chosen policy explicitly lists "refusal of a visa" as a covered reason for cancellation. Always review the [trip cancellation insurance](key:cancellation) guidelines to understand how these covered reasons function. Where possible, prioritise refundable bookings until your visa is officially issued.
 
 ## Addressing insurance-related refusals
-If your visa was refused due to issues with your medical insurance, verify that your certificate meets the mandatory requirements: a minimum coverage of €30,000, validity across all Schengen member states, and inclusion of repatriation and emergency hospital care. Ensure there is no excess that the consulate deems unacceptable. For detailed guidance on coverage limits, refer to our comparison of [€30,000 or €50,000?](key:schengen-30k-50k) limits and our comprehensive [Schengen visa insurance guide](key:schengen). If you are travelling as a group, ensure you follow the specific requirements for [family applications](key:schengen-family).
+If your visa was refused due to issues with your medical insurance, verify that your certificate meets the mandatory requirements: a minimum coverage of €30,000, validity across all Schengen member states, and inclusion of repatriation and emergency hospital care. Ensure there is no excess that the consulate deems unacceptable. For detailed guidance on coverage limits, refer to our comparison of [€30,000 or €50,000?](key:schengen) limits and our comprehensive [Schengen visa insurance guide](key:schengen). If you are travelling as a group, ensure you follow the specific requirements for [family applications](key:schengen).
 
 ## Appeals and reapplication
 You can usually either appeal within the deadline on the refusal form, or submit a new application that addresses the reasons given. A new application means a new visa fee. If you reapply with new dates, make sure the insurance certificate matches them exactly.

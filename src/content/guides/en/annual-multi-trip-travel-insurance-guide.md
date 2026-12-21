@@ -3,9 +3,9 @@ lang: en
 translationKey: annual
 title: "Annual multi-trip travel insurance: compare cost, limits and exclusions"
 description: "Compare annual and single-trip insurance with dated example quotes, trip duration limits, medical exclusions and cancellation conditions."
-category: trip-types
+category: trips
 pubDate: 2026-11-27
-readingTime: 5
+readingTime: 4
 featured: false
 order: 5
 updatedDate: 2026-12-19
@@ -48,7 +48,7 @@ picks:
             - "90 days per trip in the catalogue"
             - "Cancellation €6,000 per trip and €12,000 per insured per year; check conditions"
       note: "Availability depends on the residence and profile entered. If no annual offer is returned, compare single trips or specialist policies."
-related: [credit-card, cost, how-to-compare, extend-abroad]
+related: [credit-card, cost, how-to-compare, buy-abroad]
 sources:
   - title: "Voyelis — live HelloSafe quotes collected on 10 December 2026 (UK resident, 1–14 March 2027)"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json

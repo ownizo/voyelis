@@ -3,14 +3,14 @@ lang: en
 translationKey: ehic
 title: "GHIC, EHIC and travel insurance: public healthcare and what is not covered"
 description: "Check where GHIC and EHIC apply, how state healthcare works and why travel insurance may be needed for private care, rescue and repatriation."
-category: medical
+category: health
 pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 6
 updatedDate: 2026-12-19
 ctaLabel: "Compare travel medical insurance"
-related: [market-uk, market-ireland, medical-cover, what-it-covers, evacuation-repatriation]
+related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
   - title: "European Commission — European Health Insurance Card"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en

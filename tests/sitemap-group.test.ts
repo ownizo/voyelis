@@ -17,8 +17,8 @@ test('language and type partitions use the real translated routes', () => {
         }
     }
 });
-test('English fallback and trailing slash retain a single canonical grouping', () => {
+test('legal pages and trailing slash retain a single canonical grouping', () => {
     assert.equal(sitemapGroup('https://voyelis.com/privacy', locales), 'en-pages');
-    assert.equal(sitemapGroup('https://voyelis.com/de/ratgeber/example/', locales), 'de-guides');
+    assert.equal(sitemapGroup('https://voyelis.com/fr/guides/example/', locales), 'fr-guides');
     assert.equal(sitemapGroup('https://voyelis.com/guides', locales), 'en-pages');
 });

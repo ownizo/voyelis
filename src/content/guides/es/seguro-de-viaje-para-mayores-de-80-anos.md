@@ -4,9 +4,9 @@ translationKey: over-80
 title: "Seguro de viaje para mayores de 80: opciones y coberturas"
 seoTitle: "Seguro de viaje para mayores de 80, 85 y 90 años"
 description: "Descubre cómo contratar un seguro de viaje si tienes más de 80 años. Analizamos las opciones de cobertura, límites de edad y la importancia de declarar enfermedades preexistentes."
-category: trip-types
+category: health
 pubDate: 2026-12-11
-readingTime: 3
+readingTime: 2
 order: 6
 ctaLabel: Ver qué pólizas aceptan mi edad
 compare:
@@ -55,6 +55,9 @@ faqs:
   - q: "¿Hace falta un reconocimiento médico antes de contratar?"
     a: "Normalmente no, pero hay que responder con sinceridad al cuestionario médico de la aseguradora. Una enfermedad no declarada puede llevar al rechazo de un siniestro."
 updatedDate: 2026-12-20
+sources:
+  - title: "OCU — Seguros de asistencia en viajes"
+    url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 ---
 
 Encontrar un seguro de viaje siendo mayor de 80 años es posible, aunque la disponibilidad de pólizas se vuelve más selectiva y depende directamente de tu país de residencia. Si resides en la Unión Europea, el Espacio Económico Europeo (EEE) o Suiza, el catálogo consultado en diciembre de 2026 indicaba edades máximas de 98 o 99 años en algunos productos. Para otros mercados figuraban opciones con límite de 84 años; confirma la disponibilidad real según el país de residencia.

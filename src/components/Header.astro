@@ -1,6 +1,6 @@
 ---
 import Logo from './Logo.astro';
-import { GROWTH, isGrowthLocale } from '../i18n/travel-growth';
+import { TOOLS_UI, tr } from '../i18n/tools';
 import InstallApp from './InstallApp.astro';
 import { t } from '../i18n/ui';
 import { HOME_SALES } from '../i18n/home-sales';
@@ -27,7 +27,7 @@ const nav = [
     { href: pagePath('experiences', locale), label: EXPERIENCES[locale].nav },
     { href: pagePath('insurance', locale), label: ui.nav.insurance },
     { href: pagePath('guides', locale), label: ui.nav.guides },
-    ...(isGrowthLocale(locale) ? [{ href: GROWTH[locale].hub, label: locale === 'fr' ? 'Voyages' : 'Viajes' }] : [])
+    { href: pagePath('tools', locale), label: tr(locale, TOOLS_UI.nav) }
 ];
 // Language switcher: same page in the other language, or that language's home page.
 const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l), meta: LOCALE_META[l] }));

@@ -4,9 +4,9 @@ translationKey: annual
 title: "Assurance voyage annuelle ou ponctuelle : comparer les coûts et les garanties"
 description: "Comparez assurance annuelle et ponctuelle selon le coût, le nombre de voyages, les plafonds, la durée maximale et les exclusions médicales."
 seoTitle: "Assurance Voyage Annuelle : Coût, Durée et Garanties"
-category: trip-types
+category: trips
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 5
 updatedDate: 2026-12-19
@@ -49,7 +49,7 @@ picks:
             - "90 jours par voyage au catalogue"
             - "Annulation 6 000 € par voyage et 12 000 € par assuré et par an, selon conditions"
       note: "La disponibilité dépend de la résidence et du profil. En l’absence d’offre annuelle, comparez les contrats ponctuels ou spécialisés."
-related: [credit-card, cost, how-to-compare, extend-abroad]
+related: [credit-card, cost, how-to-compare, buy-abroad]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

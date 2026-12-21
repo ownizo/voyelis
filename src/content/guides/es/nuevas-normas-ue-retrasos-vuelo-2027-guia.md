@@ -4,9 +4,9 @@ translationKey: eu-flight-rules-2027
 title: "Nuevas normas de la UE para retrasos de vuelos desde octubre de 2027"
 seoTitle: "Derechos pasajeros UE: cambios clave desde octubre 2027"
 description: "El Reglamento (UE) 2026/2202 actualiza los derechos de los pasajeros a partir del 23 de octubre de 2027. Conoce los cambios en reembolsos, plazos y el papel del seguro de viaje."
-category: claims
+category: problems
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 61
 related: [flight-delay-cancellation, unrest-war, missed-flight, ees-etias]
 sources:

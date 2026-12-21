@@ -10,7 +10,7 @@ order: 5
 ctaLabel: Comparar seguros de larga estancia
 compare:
   purpose: nomad
-related: [backpackers, extend-abroad, annual, medical-cover, buy-abroad, pre-existing]
+related: [backpackers, buy-abroad, annual, medical-cover, pre-existing]
 sources:
   - title: "OCU — Seguros de asistencia en viajes"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -34,7 +34,7 @@ Para viajes de tres meses o más, es fundamental seleccionar una póliza diseña
 2. **Ámbito geográfico:** Verifica que todos los países de tu itinerario estén incluidos. Si planeas visitar Estados Unidos o Canadá, asegúrate de que la póliza contemple estos destinos, ya que suelen requerir primas específicas debido a sus costes sanitarios.
 3. **Límite de gastos médicos:** Al pasar más tiempo fuera, aumenta la probabilidad de necesitar asistencia. Revisa detalladamente [cuánta cobertura médica necesitas](key:medical-cover) según el destino.
 4. **Cláusulas de retorno:** Algunas pólizas finalizan automáticamente al volver a tu país de residencia. Lee bien las condiciones sobre los viajes a casa antes de contratar.
-5. **Flexibilidad de ampliación:** Si prevés que tu estancia pueda prolongarse, comprueba si la aseguradora permite [ampliar el seguro en el extranjero](key:extend-abroad) una vez iniciado el viaje.
+5. **Flexibilidad de ampliación:** Si prevés que tu estancia pueda prolongarse, comprueba si la aseguradora permite [ampliar el seguro en el extranjero](key:buy-abroad) una vez iniciado el viaje.
 
 ## Comparativa: Larga estancia frente a seguros anuales
 

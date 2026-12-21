@@ -5,9 +5,9 @@ title: "Assurance ski 2027 : secours sur piste, hors-piste et responsabilité ci
 seoTitle: "Assurance ski 2027 : secours et responsabilité civile"
 description: "Comparez plafonds de secours, frais médicaux et responsabilité civile au ski. Vérifiez le hors-piste, les franchises et les règles italiennes."
 updatedDate: 2026-12-19
-category: trip-types
+category: trips
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 53
 ctaLabel: Comparer les assurances ski
 compare:
@@ -102,7 +102,7 @@ Le non-respect d'une interdiction ou d'un avertissement peut entraîner une déc
 
 ## Points de vigilance : alcool et annulation
 
-Les exclusions liées à l’alcool, notamment leurs critères de causalité, dépendent du contrat, y compris sur les pistes — voir [alcool et assurance voyage](key:alcohol). Concernant l'annulation, les séjours au ski étant réservés longtemps à l'avance, une [assurance annulation](key:cancellation) peut couvrir les frais non récupérables en cas de maladie répondant aux critères du contrat. Notez que le manque de neige n'est généralement pas un motif couvert. Pour les skieurs réguliers, l'[assurance voyage annuelle](key:annual) peut s'avérer plus économique. En famille ? Voir [assurance voyage famille](product:family).
+Les exclusions liées à l’alcool, notamment leurs critères de causalité, dépendent du contrat, y compris sur les pistes — voir [alcool et assurance voyage](key:what-it-covers). Concernant l'annulation, les séjours au ski étant réservés longtemps à l'avance, une [assurance annulation](key:cancellation) peut couvrir les frais non récupérables en cas de maladie répondant aux critères du contrat. Notez que le manque de neige n'est généralement pas un motif couvert. Pour les skieurs réguliers, l'[assurance voyage annuelle](key:annual) peut s'avérer plus économique. En famille ? Voir [assurance voyage famille](product:family).
 
 ## Comment choisir votre assurance ?
 

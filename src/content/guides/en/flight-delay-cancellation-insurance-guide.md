@@ -4,10 +4,10 @@ translationKey: flight-delay-cancellation
 title: "Flight delayed or cancelled? Airline rights and insurance claims explained"
 seoTitle: "Flight disruptions: airline rights and insurance claims"
 description: "Check the airline's duties, current EU and UK rules, October 2027 EU changes, and when insurance may cover extra expenses."
-category: claims
+category: problems
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
-readingTime: 4
+readingTime: 3
 order: 60
 related: [eu-flight-rules-2027, missed-flight, unrest-war, cancellation]
 sources:

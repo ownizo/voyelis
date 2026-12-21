@@ -4,11 +4,11 @@ translationKey: how-to-compare
 title: "Compare travel insurance in five steps: cover before price"
 seoTitle: "Compare travel insurance: cover, exclusions and price"
 description: "Compare medical and evacuation limits, excesses, exclusions and cancellation benefits for your trip before choosing on price."
-category: essentials
+category: choosing
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 11
-related: [cheapest-vs-best, medical-cover, what-it-covers]
+related: [medical-cover, what-it-covers]
 sources:
   - title: "MoneyHelper (UK) — Travel insurance guidance"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition
@@ -47,7 +47,7 @@ Before purchasing, scrutinise the policy wording for elements that limit your pr
 Choose benefits according to your particular itinerary. Ensure you include [cancellation](key:cancellation) cover if you have significant prepaid costs, select an adventure sports add-on if you plan to dive or trek, and opt for [annual cover](key:annual) if you anticipate travelling several times throughout the year.
 
 ## Step 5: Evaluate value over initial price
-Once you have filtered for adequate protection, compare the remaining options by price. When benefits, eligibility, exclusions, limits, excesses and service arrangements are comparable, price can help you choose. However, be cautious when comparing a low-cost policy with limited medical cover against a more comprehensive one. A small saving on the premium may be poor value if essential medical costs are not covered. See our guide on [cheapest vs best](key:cheapest-vs-best) for further analysis.
+Once you have filtered for adequate protection, compare the remaining options by price. When benefits, eligibility, exclusions, limits, excesses and service arrangements are comparable, price can help you choose. However, be cautious when comparing a low-cost policy with limited medical cover against a more comprehensive one. A small saving on the premium may be poor value if essential medical costs are not covered.
 
 ## How the Voyelis comparison works
 Our comparison tool, powered by HelloSafe, provides real-time quotes. Policies are listed by price by default, but you can sort them by coverage to prioritise higher medical limits. Open the available IPID and full policy conditions for each offer; if any document is missing, request it from the intermediary before buying. As noted by [MoneyHelper (UK)](https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition), understanding your specific health requirements is essential when selecting a policy. Voyelis is a marketing and comparison site and receives a commission from HelloSafe for purchases through its links. HelloSafe distributes the offers; insurers provide coverage.

@@ -4,9 +4,9 @@ translationKey: annual-over-65
 title: "Assurance voyage annuelle après 65 ans : limites d’âge et conditions"
 seoTitle: "Assurance Voyage Annuelle Senior : 65, 74 et 79 Ans"
 description: "Comparez des exemples de contrats annuels pour seniors : 74 ou 79 ans, 90 jours par voyage, exclusions médicales et plafonds d’annulation."
-category: trip-types
+category: health
 pubDate: 2026-12-11
-readingTime: 4
+readingTime: 3
 order: 7
 ctaLabel: Comparer les contrats annuels
 compare:
@@ -56,6 +56,9 @@ faqs:
   - q: "L’annuelle est-elle moins chère que plusieurs contrats au voyage après 65 ans ?"
     a: "Cela dépend des tarifs, des destinations et des garanties. Comparez les coûts à garanties équivalentes et vérifiez durée, âge et renouvellement."
 updatedDate: 2026-12-19
+sources:
+  - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
 ---
 
 Pour les voyageurs de plus de 65 ans, l'assurance voyage annuelle représente une solution pratique pour couvrir plusieurs séjours sur une année. Toutefois, les conditions d'accès sont plus restrictives que pour les contrats souscrits au voyage. Voici les points de vigilance essentiels pour structurer votre protection.

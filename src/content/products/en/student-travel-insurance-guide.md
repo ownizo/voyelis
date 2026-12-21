@@ -10,7 +10,7 @@ order: 3
 ctaLabel: Compare student travel insurance
 compare:
   purpose: study
-related: [ehic, medical-cover, extend-abroad, luggage, mandatory, buy-abroad]
+related: [ehic, medical-cover, buy-abroad, luggage, mandatory]
 sources:
   - title: "European Commission — European Health Insurance Card"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en
@@ -48,7 +48,7 @@ International students often face stricter requirements. Certain countries and v
 
 ## Managing your stay
 
-Student life can be unpredictable. If your programme is extended, consult our advice on [extending travel insurance abroad](key:extend-abroad). If you have already departed without securing a policy, see our guide on [buying travel insurance after departure](key:buy-abroad). For students concerned about their tech, read our tips on [lost or stolen luggage](key:luggage) to understand how to protect your laptop and phone.
+Student life can be unpredictable. If your programme is extended, consult our advice on [extending travel insurance abroad](key:buy-abroad). If you have already departed without securing a policy, see our guide on [buying travel insurance after departure](key:buy-abroad). For students concerned about their tech, read our tips on [lost or stolen luggage](key:luggage) to understand how to protect your laptop and phone.
 
 ## How to choose the right policy
 

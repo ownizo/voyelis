@@ -6,7 +6,7 @@ seoTitle: "Cancellation-Only vs Full Travel Insurance: Cover Compared"
 description: "Compare cancellation, medical expenses, repatriation and assistance. Find out when existing cover may leave gaps and what to check before you buy."
 category: cancellation
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 15
 ctaLabel: Compare cancellation and full travel insurance
 compare:

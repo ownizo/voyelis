@@ -4,11 +4,11 @@ translationKey: accident-hospital
 title: "Qué hacer ante un accidente u hospitalización en el extranjero"
 seoTitle: "Accidente u hospitalización en el extranjero: guía de pasos"
 description: "Sufre un accidente o ingreso hospitalario fuera de casa: pasos inmediatos, gestión de pagos, documentación necesaria y cómo activar tu seguro de viaje."
-category: claims
+category: problems
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 61
-related: [evacuation-repatriation, medical-cover, solo]
+related: [evacuation-repatriation, medical-cover]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

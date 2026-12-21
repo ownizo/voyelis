@@ -7,12 +7,12 @@ description: "Assurance voyage pour un circuit en Asie du Sud-Est : formalités 
 category: destinations
 pubDate: 2026-12-10
 updatedDate: 2026-12-19
-readingTime: 4
+readingTime: 3
 order: 20
 ctaLabel: "Comparer les assurances voyage pour l’Asie du Sud-Est"
 compare:
   destinations: [TH, VN, KH, LA]
-related: [backpackers, thailand, vietnam, cambodia, philippines, bali]
+related: [backpackers, thailand]
 sources:
   - title: "Tourism Authority of Thailand — new 30-day visa exemption from 15 September 2026"
     url: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/
@@ -44,12 +44,12 @@ Organiser un circuit en Asie du Sud-Est demande une préparation minutieuse, tan
 | Pays | Passeport français | Avant le départ |
 | --- | --- | --- |
 | [Thaïlande](key:thailand) | 30 jours sans visa (depuis le 15/09/2026) | Carte d’arrivée TDAC dans les 3 jours avant l’arrivée (gratuite) |
-| [Vietnam](key:vietnam) | Exemption jusqu’à 45 jours pour les Français, sous conditions | Vérifiez validité du passeport et formalités propres au séjour |
-| [Cambodge](key:cambodia) | Visa (e-visa ou à l’arrivée) | Carte e-Arrival dans les 7 jours avant une arrivée par avion (gratuite) |
+| Vietnam | Exemption jusqu’à 45 jours pour les Français, sous conditions | Vérifiez validité du passeport et formalités propres au séjour |
+| Cambodge | Visa (e-visa ou à l’arrivée) | Carte e-Arrival dans les 7 jours avant une arrivée par avion (gratuite) |
 | Laos | Visa (e-visa ou à l’arrivée), 30 jours | Formulaire numérique Lao Digital Immigration Form dans les 3 jours avant l’arrivée aux principaux postes |
-| [Philippines](key:philippines) | 30 jours sans visa | eTravel dans les 72 heures avant l’arrivée (gratuit) |
+| Philippines | 30 jours sans visa | eTravel dans les 72 heures avant l’arrivée (gratuit) |
 | Malaisie | Sans visa, en général 90 jours | Carte d’arrivée en ligne (MDAC) avant le voyage |
-| [Sri Lanka](key:sri-lanka) | ETA gratuite de 30 jours | ETA avant le voyage |
+| Sri Lanka | ETA gratuite de 30 jours | ETA avant le voyage |
 
 La Thaïlande a réduit le séjour sans visa de 60 à 30 jours le 15 septembre 2026 (Tourism Authority of Thailand) et limite les entrées sans visa par voie terrestre à deux par année civile. Les passages terrestres et les conseils de sécurité peuvent évoluer. Vérifiez les itinéraires et évitez les zones officiellement déconseillées ; France Diplomatie signale notamment un risque dans les zones frontalières cambodgiennes.
 
@@ -78,8 +78,8 @@ Pour une protection efficace, votre contrat doit impérativement inclure les poi
 ## Conseils d'itinéraire et points de vigilance
 
 - **Zones à risque** : les avis officiels évoluent. France Diplomatie déconseille formellement les zones frontalières avec le Cambodge à 50 km à la date de cette vérification ; consultez également les avis pour chaque autre région de votre itinéraire et les clauses territoriales du contrat.
-- **Climat** : les typhons et moussons affectent le Vietnam et les Philippines (juin à novembre). Une garantie annulation dépend du motif, de la date de souscription, des exclusions et des frais non récupérables ; voir [catastrophes naturelles](key:natural-disasters).
-- **Vie nocturne** : lors d'événements comme la Full Moon Party, les exclusions liées à l'alcool s'appliquent strictement ; voir [alcool et assurance voyage](key:alcohol).
+- **Climat** : les typhons et moussons affectent le Vietnam et les Philippines (juin à novembre). Une garantie annulation dépend du motif, de la date de souscription, des exclusions et des frais non récupérables ; voir [catastrophes naturelles](key:unrest-war).
+- **Vie nocturne** : lors d'événements comme la Full Moon Party, les exclusions liées à l'alcool s'appliquent strictement ; voir [alcool et assurance voyage](key:what-it-covers).
 - **Souscription tardive** : si vous avez déjà quitté votre pays de résidence, consultez [souscrire une assurance voyage une fois parti](key:buy-abroad).
 
-Pour approfondir, consultez nos guides par pays : [Thaïlande](key:thailand) · [Vietnam](key:vietnam) · [Cambodge](key:cambodia) · [Philippines](key:philippines) · [Bali](key:bali) · [Indonésie](key:indonesia) · [Sri Lanka](key:sri-lanka) · [Singapour](key:singapore) · [Japon](key:japan) · [Assurance voyage backpacker](key:backpackers).
+Pour approfondir : [Thaïlande](key:thailand) · [Japon](key:japan) · [Assurance voyage backpacker](key:backpackers).

@@ -6,14 +6,14 @@ seoTitle: "Assurance annulation voyage : motifs, frais et délais"
 description: "Comprenez le fonctionnement de l'assurance annulation, les motifs couverts, les délais de souscription et comment bien assurer le montant de votre séjour."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: true
 order: 2
 updatedDate: 2026-12-19
 ctaLabel: "Comparer les contrats avec garantie annulation"
 compare:
   cancellation: true
-related: [early-booking-summer, cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
+related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

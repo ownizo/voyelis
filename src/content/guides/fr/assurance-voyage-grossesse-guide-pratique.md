@@ -4,9 +4,9 @@ translationKey: pregnancy
 title: "Voyager enceinte : quelles garanties d’assurance contrôler ?"
 seoTitle: "Assurance voyage grossesse : urgences et limite de terme"
 description: "Vérifiez les complications imprévues, la limite de terme, l’annulation, les frais du nouveau-né et les règles de la compagnie avant de voyager enceinte."
-category: medical
+category: health
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 41
 ctaLabel: Comparer les assurances voyage pour votre séjour
 related: [pre-existing, medical-cover, cancellation]

@@ -4,15 +4,15 @@ translationKey: backpackers
 title: "Backpacker travel insurance: long trips, activities and belongings"
 seoTitle: "Backpacker Travel Insurance: Long Trips and Activities"
 description: "Check backpacker travel insurance for long stays, multiple countries, adventure activities, luggage and cover purchased after departure."
-category: trip-types
+category: trips
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
-readingTime: 3
+readingTime: 2
 order: 51
 ctaLabel: Compare travel insurance for a long trip
 compare:
   purpose: nomad
-related: [southeast-asia, thailand, vietnam, buy-abroad, extend-abroad, luggage]
+related: [southeast-asia, thailand, buy-abroad, luggage]
 sources:
   - title: "GOV.UK — Foreign travel advice (all countries)"
     url: https://www.gov.uk/foreign-travel-advice
@@ -31,7 +31,7 @@ Backpacking trips differ significantly from standard package holidays, typically
 
 When mapping out your itinerary, the geographical scope and duration are the most critical factors for your policy.
 
-- Maximum trip length: Ensure your policy covers the entire intended duration. Check if the insurer allows you to extend your cover from abroad, as this varies by provider. See our guide on [extending cover abroad](key:extend-abroad).
+- Maximum trip length: Ensure your policy covers the entire intended duration. Check if the insurer allows you to extend your cover from abroad, as this varies by provider. See our guide on [extending cover abroad](key:buy-abroad).
 - Territory selection: Select a territory that includes every country you plan to visit. Note that many insurers categorise 'Worldwide including USA/Canada' as a separate, higher-priced tier.
 - Returning home: If you plan to return home briefly during your travels, verify the policy wording. Some insurers consider a return home as the end of your trip, which may invalidate the remainder of your cover.
 
@@ -64,4 +64,4 @@ If you have already left home without insurance or your current policy is expiri
 
 Do not choose a policy based solely on the daily price. A backpacker policy should be judged on its ability to provide support if you are injured or become ill in a remote location. Medical evacuation and repatriation costs can be substantial, often exceeding the total cost of your trip. Always consult official [GOV.UK Foreign travel advice](https://www.gov.uk/foreign-travel-advice) for your destinations before you depart.
 
-Heading to Southeast Asia? See our guides to [Southeast Asia travel insurance](key:southeast-asia), [Thailand](key:thailand), [Vietnam](key:vietnam), [Cambodia](key:cambodia) and [the Philippines](key:philippines) for specific entry rules and regional advice.
+Heading to Southeast Asia? See our guides to [Southeast Asia travel insurance](key:southeast-asia) and [Thailand](key:thailand) for specific entry rules and regional advice.

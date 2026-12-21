@@ -22,7 +22,7 @@ interface Props {
     compact?: boolean;
 }
 const { locale, defaults = {}, compact = false } = Astro.props;
-const RESIDENCE: Record<Locale, string> = { en: 'GB', de: 'DE', fr: 'FR', es: 'ES', nl: 'NL', pl: 'PL', sv: 'SE', da: 'DK' };
+const RESIDENCE: Record<Locale, string> = { en: 'GB', fr: 'FR', es: 'ES', };
 const ui = t(locale);
 const q = quoteUI(locale);
 const lead = ui.lead;

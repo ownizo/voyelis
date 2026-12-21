@@ -4,9 +4,9 @@ translationKey: cruise
 title: "Seguro de viaje para cruceros: asistencia médica y escalas"
 seoTitle: "Seguro de viaje para cruceros: qué revisar antes de zarpar"
 description: "El centro médico del barco es privado y la evacuación es costosa. Aprende a elegir un seguro para cruceros que cubra confinamiento, pérdida de salida y cambios de itinerario."
-category: trip-types
+category: trips
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 52
 ctaLabel: Comparar seguros para cruceros
 compare:

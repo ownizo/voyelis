@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { readdirSync, readFileSync } from 'node:fs';
 import { LOCALES, LOCALE_META, PAGE_PATHS, guidePath, productPath, type Locale } from './src/i18n/routes';
-import { GROWTH_LOCALES, GROWTH, TOOL_KEYS, toolPath } from './src/i18n/travel-growth';
+import { TOOL_KEYS, toolAlternates } from './src/i18n/tools';
 import { remarkKeyLinks, rehypeContextualCta } from './src/lib/markdown';
 import { sitemapGroup } from './src/lib/sitemap-group';
 
@@ -38,8 +38,9 @@ for (const paths of Object.values(PAGE_PATHS)) {
     const links = LOCALES.map((l) => ({ lang: LOCALE_META[l].htmlLang, url: abs('/' + paths[l]) })).filter((x, i, all) => all.findIndex((y) => y.url === x.url) === i);
     for (const l of links) alternates.set(l.url, links);
 }
-for (const key of ['hub', 'tools', ...TOOL_KEYS] as const) {
-    const links = GROWTH_LOCALES.map(lang => ({lang, url: abs(key === 'hub' || key === 'tools' ? GROWTH[lang][key] : toolPath(lang,key))}));
+for (const key of TOOL_KEYS) {
+    const paths = toolAlternates(key);
+    const links = LOCALES.map((l) => ({ lang: LOCALE_META[l].htmlLang, url: abs(paths[l]) }));
     for (const link of links) alternates.set(link.url, links);
 }
 for (const g of guides) {

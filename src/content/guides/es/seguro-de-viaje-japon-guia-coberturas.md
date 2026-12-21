@@ -6,12 +6,12 @@ seoTitle: "Seguro de viaje a Japón: coberturas y consejos útiles"
 description: "Japón no exige seguro, pero los costes médicos son elevados. Descubre qué coberturas priorizar, cómo gestionar medicamentos y qué riesgos considerar en tu viaje."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 4
+readingTime: 3
 order: 20
 ctaLabel: Comparar seguros de viaje para Japón
 compare:
   destinations: [JP]
-related: [medical-cover, evacuation-repatriation, natural-disasters]
+related: [medical-cover, evacuation-repatriation, unrest-war]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Japón"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Japon
@@ -47,7 +47,7 @@ Una intervención quirúrgica, una estancia en la UCI o un traslado sanitario de
 
 ## Riesgos específicos en Japón
 
-- **Desastres naturales:** Japón es una zona sísmica y la temporada de tifones suele afectar al país en verano y principios de otoño. Las lesiones derivadas de estos eventos pueden estar cubiertas según el contrato, y la cobertura por noches de hotel extra o interrupción del viaje depende de las condiciones específicas de tu póliza. Consulta más detalles en nuestra guía sobre [desastres naturales](key:natural-disasters).
+- **Desastres naturales:** Japón es una zona sísmica y la temporada de tifones suele afectar al país en verano y principios de otoño. Las lesiones derivadas de estos eventos pueden estar cubiertas según el contrato, y la cobertura por noches de hotel extra o interrupción del viaje depende de las condiciones específicas de tu póliza. Consulta más detalles en nuestra guía sobre [desastres naturales](key:unrest-war).
 - **Deportes de invierno y montaña:** Si planeas visitar las estaciones de esquí de Nagano o disfrutar de la nieve en Hokkaido, ten en cuenta que actividades como el fuera de pista o el trekking en altitud suelen requerir una extensión deportiva. Sin ella, podrías quedar desprotegido.
 - **Gestión de medicamentos:** Japón tiene normas muy estrictas sobre la importación de fármacos. Los productos con pseudoefedrina o codeína pueden estar restringidos o requerir autorización según su composición y cantidad; revisa las reglas del Ministerio de Salud japonés. Un problema en la aduana no es un siniestro cubierto por el seguro, por lo que debes verificar cada producto con la embajada antes de salir.
 - **Equipaje y pases de transporte:** La pérdida de equipaje se indemniza bajo los límites de la póliza, a menudo aplicando una franquicia. Recuerda que el valor de objetos como el JR Pass no suele estar cubierto por las garantías de equipaje estándar.

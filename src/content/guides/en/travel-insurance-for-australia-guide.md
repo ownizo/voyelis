@@ -6,7 +6,7 @@ seoTitle: "Australia travel insurance: medical cover and visas"
 description: "Check reciprocal healthcare eligibility, ambulance and evacuation gaps, sports and working holiday insurance requirements for your Australian itinerary."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 24
 ctaLabel: Compare travel insurance for Australia
 compare:

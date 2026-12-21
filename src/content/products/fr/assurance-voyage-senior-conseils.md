@@ -97,7 +97,7 @@ La limite d’âge constitue le premier filtre de sélection. Voici des pistes t
 | 80–84 ans | Go Protect, AIG SafeTrip Tourism, World Travel | World Travel (jusqu’à 84 ans) |
 | 85 ans et plus | Go Protect et SafeTrip Tourism (limites catalogue 99 et 98 ans) | Aucun exemple vérifié dans ces données ; consulter les spécialistes |
 
-Après 80 ans, le choix se restreint considérablement : consultez notre guide sur l’[assurance voyage après 80 ans](key:over-80). Pour une demande de visa Schengen, référez-vous à [l’assurance visa Schengen après 75 ans](key:schengen-over-75).
+Après 80 ans, le choix se restreint considérablement : consultez notre guide sur l’[assurance voyage après 80 ans](key:over-80). Pour une demande de visa Schengen, référez-vous à [l’assurance visa Schengen après 75 ans](key:schengen).
 
 ## La gestion des maladies antérieures
 
@@ -121,4 +121,4 @@ Indiquez l’âge exact de chaque voyageur dans le formulaire ci-dessous : les o
 
 ## Préparer votre prochain voyage après 50 ans
 
-Découvrez nos [itinéraires et idées de voyage](/fr/voyages), apprenez à [vérifier les offres pour votre âge](/fr/outils-voyage/assurance-voyage-par-age), ou renseignez-vous sur les [croisières après 75 ans](key:senior-cruise-75) et [voyager avec un diabète](key:senior-diabetes). Si vous prévoyez un séjour de plusieurs mois, vérifiez les conditions d’hivernage [au Maroc](key:retired-winter-morocco) ou [au Portugal](key:retired-winter-portugal).
+[Vérifiez les offres pour votre âge](/fr/outils-voyage/assurance-voyage-par-age), ou renseignez-vous sur les [croisières](key:cruise) et les [maladies préexistantes](key:pre-existing).

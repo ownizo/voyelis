@@ -3,9 +3,9 @@ lang: es
 translationKey: annual
 title: "Seguro de viaje anual multiviaje: ¿es la opción ideal para ti?"
 description: "Analizamos si el seguro de viaje anual multiviaje es rentable, sus límites de duración y qué aspectos revisar antes de contratar una póliza para todo el año."
-category: trip-types
+category: trips
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 5
 updatedDate: 2026-12-20
@@ -48,7 +48,7 @@ picks:
             - "Hasta 90 días por viaje"
             - "Cancelación por cualquier motivo justificado"
       note: "La disponibilidad de anuales varía por residencia; si no aparecen ofertas, compara pólizas por viaje y comprueba las condiciones."
-related: [credit-card, cost, how-to-compare, extend-abroad]
+related: [credit-card, cost, how-to-compare, buy-abroad]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

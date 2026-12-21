@@ -6,12 +6,12 @@ seoTitle: "Japan travel insurance: medical and emergency cover"
 description: "Plan a Japan trip with appropriate medical and evacuation cover. Check payment arrangements, medicine import rules, sporting activities and emergency support."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 4
+readingTime: 3
 order: 20
 ctaLabel: Compare travel insurance for Japan
 compare:
   destinations: [JP]
-related: [medical-cover, evacuation-repatriation, natural-disasters]
+related: [medical-cover, evacuation-repatriation, unrest-war]
 sources:
   - title: "GOV.UK — Japan travel advice: health"
     url: https://www.gov.uk/foreign-travel-advice/japan/health
@@ -49,7 +49,7 @@ For a detailed breakdown of how to select the right financial limits for your tr
 
 Japan presents specific environmental and activity-based risks that your policy should address:
 
-* **Natural Hazards:** Japan experiences frequent earthquakes and a typhoon season, typically during the summer and early autumn. Medical treatment, additional nights and cancellation depend on the relevant insured benefits and disaster exclusions. Review our guide on [natural disasters and travel insurance](key:natural-disasters) for more information.
+* **Natural Hazards:** Japan experiences frequent earthquakes and a typhoon season, typically during the summer and early autumn. Medical treatment, additional nights and cancellation depend on the relevant insured benefits and disaster exclusions. Review our guide on [natural disasters and travel insurance](key:unrest-war) for more information.
 * **Skiing and Hiking:** Whether you are enjoying powder skiing in Hokkaido or Nagano, or trekking Mount Fuji, be aware that standard policies often exclude off-piste skiing, back-country tours, and high-altitude trekking. Check the exact sport, altitude and rescue limits; an optional adventure sports extension may be required and may still exclude particular activities.
 * **Prescription Medicines:** Japan enforces strict regulations on imported medicines. Some medicines, including formulations containing pseudoephedrine or codeine, may be restricted or require advance permission. Check the exact substance, quantity and authorisation with Japan's [Ministry of Health](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html) and [Narcotics Control Department](https://www.ncd.mhlw.go.jp/en/application2.html). Do not rely on insurance to resolve customs or legal issues.
 * **Travel Logistics:** Loss of luggage or a travel pass is only reimbursable if included under the relevant benefit; check travel documents, valuables and excess separately.

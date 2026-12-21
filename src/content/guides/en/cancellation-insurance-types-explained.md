@@ -6,14 +6,14 @@ seoTitle: "Trip Cancellation Cover: Named, Justified and CFAR"
 description: "Compare cancellation definitions, claim evidence, deductibles, partial refunds and deadlines without confusing justified reasons with true CFAR."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 10
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare cancellation cover"
 compare:
   cancellation: true
-related: [cfar, cancellation, cancellation-only-vs-full, fear-of-travelling]
+related: [cfar, cancellation, cancellation-only-vs-full]
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -78,4 +78,8 @@ Where a cancellation type is provided in the comparison, use it as a starting po
 
 ## Further Guidance
 
-For additional information, see our guides on [cancel for any reason](key:cfar), [cancellation only or full cover?](key:cancellation-only-vs-full), and [cancelling out of fear](key:fear-of-travelling). You may also refer to the [EU Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj) regarding standard insurance documentation or [EU package travel rights](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm) for broader consumer protections.
+For additional information, see our guides on [cancel for any reason](key:cfar) and [cancellation only or full cover?](key:cancellation-only-vs-full). You may also refer to the [EU Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj) regarding standard insurance documentation or [EU package travel rights](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm) for broader consumer protections.
+
+## Cancelling because you are afraid to travel
+
+Fear alone is not a covered reason, even with "any justified reason" cover. Your position changes in three cases: some policies respond if your government advises against travel after you bought; [cancel for any reason](key:cfar) refunds a percentage; and a doctor's certificate that you are unfit to travel may qualify, subject to the rules on pre-existing conditions.

@@ -3,12 +3,12 @@ lang: en
 translationKey: what-it-covers
 title: "What does travel insurance cover? Benefits, limits and exclusions"
 description: "Compare medical expenses, repatriation, cancellation, baggage and liability benefits. Learn which policy limits and exclusions matter for your trip."
-category: essentials
+category: choosing
 pubDate: 2026-11-27
 readingTime: 4
 featured: true
 order: 1
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare travel insurance cover"
 related: [medical-cover, evacuation-repatriation, cancellation, how-to-compare]
 sources:
@@ -89,3 +89,7 @@ For relevant EU non-life insurance, the IPID is a standardised summary under [EU
 2. Include cancellation cover if you have significant pre-paid trip costs.
 3. Accurately declare all planned activities and the ages of every traveller.
 4. [Compare policies](/compare) using our [how to compare](key:how-to-compare) methodology to find the best value for your specific needs.
+
+## Alcohol: when it can affect a claim
+
+One drink does not cancel your policy, but many contracts exclude accidents caused by alcohol or drugs. Some exclude any injury "under the influence"; others require alcohol to have caused the accident. Riding or driving over the local legal limit is a common exclusion. Insurers may ask for blood test results or witness statements. The UK [Financial Ombudsman Service case studies](https://www.financial-ombudsman.org.uk/files/2865/issue120.pdf) show how the evidence is weighed.

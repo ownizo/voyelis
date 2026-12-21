@@ -6,12 +6,12 @@ seoTitle: "Seguro de viaje a Emiratos: Guía y requisitos médicos"
 description: "Descubre si necesitas seguro para Dubái, cómo funcionan los hospitales privados y qué coberturas priorizar para actividades en el desierto y salud."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 27
 ctaLabel: Comparar seguros de viaje para Dubái y Emiratos
 compare:
   destinations: [AE]
-related: [mandatory, medical-cover, alcohol]
+related: [mandatory, medical-cover, what-it-covers]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Emiratos Árabes Unidos"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Emiratos%20Arabes%20Unidos

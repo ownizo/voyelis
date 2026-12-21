@@ -6,14 +6,14 @@ seoTitle: "Cancel for Any Reason (CFAR): Refunds and Deadlines"
 description: "Understand true CFAR, how it differs from justified-reason cover, partial reimbursements, purchase deadlines and eligibility by market."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 9
 updatedDate: 2026-12-19
 ctaLabel: "Compare policies with cancellation cover"
 compare:
   cancellation: true
-related: [cancellation-reasons, cancellation, fear-of-travelling, when-to-buy]
+related: [cancellation-reasons, cancellation, when-to-buy]
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -77,6 +77,6 @@ CFAR availability varies by country and product. The example above comes from a 
 
 When using Voyelis to compare policies, look for the cancellation type listed on each offer—either "Named reasons" or "Any justified reason." Always consult the Insurance Product Information Document (IPID) and the full policy wording to verify the excess, purchase deadlines, and any specific exclusions. For further information on standard insurance product documentation, you may refer to [EU Implementing Regulation (EU) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj).
 
-If you are specifically worried about the impact of global events or personal anxiety, read our guide on [cancelling a trip because you are afraid to travel](key:fear-of-travelling). For broader information on travel insurance standards, the [NAIC](https://content.naic.org/insurance-topics/travel-insurance) provides useful background on how these products are regulated. For more on standard cancellation conditions, refer to our [cancellation reasons](key:cancellation-reasons) guide.
+If you are specifically worried about the impact of global events or personal anxiety, read our guide on [cancelling a trip because you are afraid to travel](key:cancellation-reasons). For broader information on travel insurance standards, the [NAIC](https://content.naic.org/insurance-topics/travel-insurance) provides useful background on how these products are regulated. For more on standard cancellation conditions, refer to our [cancellation reasons](key:cancellation-reasons) guide.
 
 [Compare cancellation cover for your trip](/compare?purpose=cancellation).

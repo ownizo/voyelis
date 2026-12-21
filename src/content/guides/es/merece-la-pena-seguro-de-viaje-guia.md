@@ -4,11 +4,11 @@ translationKey: worth-it
 title: "¿Merece la pena contratar un seguro de viaje? Guía práctica"
 seoTitle: "¿Merece la pena el seguro de viaje? Análisis y consejos"
 description: "Descubre cuándo es realmente necesario un seguro de viaje basándote en tu destino, salud y tipo de reserva. Evita gastos imprevistos con nuestra guía experta."
-category: essentials
+category: choosing
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 14
-related: [what-it-covers, cheapest-vs-best, mandatory]
+related: [what-it-covers, how-to-compare, mandatory]
 sources:
   - title: "OCU — Seguros de asistencia en viaje, siempre necesarios"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

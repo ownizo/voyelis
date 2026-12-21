@@ -5,9 +5,9 @@ title: "Ski travel insurance 2027: mountain rescue, off-piste rules and liabilit
 seoTitle: "Ski travel insurance 2027: rescue and off-piste cover"
 description: "Check medical costs, mountain rescue, personal liability, equipment and off-piste exclusions before buying winter sports insurance for 2027."
 updatedDate: 2026-12-19
-category: trip-types
+category: trips
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 53
 ctaLabel: Compare ski travel insurance
 compare:
@@ -102,7 +102,7 @@ Always check the specific definitions in your policy wording. Ignoring resort cl
 
 ## Alcohol and policy exclusions
 
-Most insurers include a standard exclusion for accidents occurring while under the influence of alcohol. Read the definition of the alcohol exclusion and how it applies to the activity and circumstances; claims may be declined where the relevant exclusion applies. See our guide on [alcohol and travel insurance](key:alcohol) for further details.
+Most insurers include a standard exclusion for accidents occurring while under the influence of alcohol. Read the definition of the alcohol exclusion and how it applies to the activity and circumstances; claims may be declined where the relevant exclusion applies. See our guide on [alcohol and travel insurance](key:what-it-covers) for further details.
 
 ## Cancellation and trip planning
 

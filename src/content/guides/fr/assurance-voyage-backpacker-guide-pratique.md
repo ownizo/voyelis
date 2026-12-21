@@ -4,15 +4,15 @@ translationKey: backpackers
 title: "Assurance voyage backpacker : longs séjours et activités"
 seoTitle: "Assurance voyage backpacker : durée, pays et activités"
 description: "Comparez les assurances pour un voyage sac à dos : durée, pays visités, sports, bagages et conditions de souscription après le départ."
-category: trip-types
+category: trips
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
-readingTime: 3
+readingTime: 2
 order: 51
 ctaLabel: Comparer les assurances pour un long voyage
 compare:
   purpose: nomad
-related: [southeast-asia, thailand, vietnam, buy-abroad, extend-abroad, luggage]
+related: [southeast-asia, thailand, buy-abroad, luggage]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -29,7 +29,7 @@ Le voyage en mode sac à dos se distingue par sa durée, sa flexibilité et la d
 
 ## Durée et zone géographique
 
-La durée de votre contrat est le premier critère. Vérifiez si votre assureur permet de prolonger votre couverture depuis l'étranger, une option indispensable si vous décidez de rester plus longtemps sur place. Consultez notre guide pour [prolonger son assurance à l’étranger](key:extend-abroad) si votre itinéraire évolue. Concernant la zone, assurez-vous qu'elle englobe l'intégralité de votre parcours. Notez que les contrats incluant les États-Unis et le Canada sont généralement plus onéreux en raison des coûts de santé locaux. Soyez vigilant : un retour dans le pays de résidence peut mettre fin à la période de couverture selon le contrat.
+La durée de votre contrat est le premier critère. Vérifiez si votre assureur permet de prolonger votre couverture depuis l'étranger, une option indispensable si vous décidez de rester plus longtemps sur place. Consultez notre guide pour [prolonger son assurance à l’étranger](key:buy-abroad) si votre itinéraire évolue. Concernant la zone, assurez-vous qu'elle englobe l'intégralité de votre parcours. Notez que les contrats incluant les États-Unis et le Canada sont généralement plus onéreux en raison des coûts de santé locaux. Soyez vigilant : un retour dans le pays de résidence peut mettre fin à la période de couverture selon le contrat.
 
 ## Sports et activités d'aventure
 
@@ -55,4 +55,4 @@ Si vous avez oublié de souscrire avant de partir ou si votre contrat actuel arr
 
 ## Conseils par destination
 
-Si votre itinéraire vous mène en Asie, la préparation est cruciale. Pour des informations spécifiques, consultez nos guides dédiés : [assurance voyage Asie du Sud-Est](key:southeast-asia), [Thaïlande](key:thailand), [Vietnam](key:vietnam), [Cambodge](key:cambodia) et [Philippines](key:philippines). Ces ressources vous aideront à anticiper les formalités et les coûts de santé locaux. Pour toute question sur les soins, le site [Service-Public.fr — Soins à l’étranger](https://www.service-public.gouv.fr/particuliers/actualites/A16640) reste une référence utile.
+Si votre itinéraire vous mène en Asie, la préparation est cruciale. Pour des informations spécifiques, consultez nos guides dédiés : [assurance voyage Asie du Sud-Est](key:southeast-asia) et [Thaïlande](key:thailand). Ces ressources vous aideront à anticiper les formalités et les coûts de santé locaux. Pour toute question sur les soins, le site [Service-Public.fr — Soins à l’étranger](https://www.service-public.gouv.fr/particuliers/actualites/A16640) reste une référence utile.

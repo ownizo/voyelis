@@ -23,14 +23,14 @@ interface Props {
     jsonLd?: Record<string, unknown> | Record<string, unknown>[];
     noindex?: boolean;
     /** Context sent with the analytics events (src/components/Analytics.astro). */
-    page?: { type: 'guide' | 'product' | 'page'; slug?: string; category?: string };
+    page?: { type: 'guide' | 'product' | 'tool' | 'page'; slug?: string; category?: string };
 }
 
 const { locale, title, description, alternates, type = 'website', jsonLd, noindex = false, page, articleQuoteHref } = Astro.props;
 const ui = t(locale);
 const meta = LOCALE_META[locale];
 // Only these localized social cards exist; use the existing brand card rather than a 404.
-const ogLocale = (['en', 'de', 'fr', 'es'] as const).some(l => l === locale) ? locale : 'en';
+const ogLocale = locale;
 const selfPath = alternates[locale] ?? '/';
 const canonical = absoluteUrl(selfPath);
 // Brand suffix only when the whole title still fits in ~60 characters (what Google shows).

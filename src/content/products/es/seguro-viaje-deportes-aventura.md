@@ -12,7 +12,7 @@ ctaLabel: Comparar seguros para deportes de aventura
 compare:
   purpose: leisure
   extreme: true
-related: [ski, evacuation-repatriation, accident-hospital, medical-cover, alcohol, backpackers, rental-car]
+related: [ski, evacuation-repatriation, accident-hospital, medical-cover, what-it-covers, backpackers, rental-car]
 sources:
   - title: "OCU — Seguros de asistencia en viajes"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -58,7 +58,7 @@ El esquí es uno de los deportes de aventura más comunes, pero cuenta con norma
 
 ## Exclusiones comunes que debes conocer
 
-- **Alcohol.** Los accidentes ocurridos bajo los efectos del alcohol suelen estar excluidos de la cobertura; consulta [alcohol y seguro de viaje](key:alcohol).
+- **Alcohol.** Los accidentes ocurridos bajo los efectos del alcohol suelen estar excluidos de la cobertura; consulta [alcohol y seguro de viaje](key:what-it-covers).
 - **Incumplimiento de normativas locales.** Esquiar en pistas cerradas, bucear ignorando las instrucciones del centro o realizar trekking en zonas desaconsejadas por autoridades locales.
 - **Falta de permisos.** Conducir un scooter o moto sin poseer el permiso necesario en el país de destino; revisa también nuestra información sobre [accidentes con coche de alquiler](key:rental-car).
 

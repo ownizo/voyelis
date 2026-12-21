@@ -7,12 +7,12 @@ description: "Compare insurance for Thailand, Vietnam, Cambodia and Laos: entry 
 category: destinations
 pubDate: 2026-12-10
 updatedDate: 2026-12-19
-readingTime: 4
+readingTime: 3
 order: 20
 ctaLabel: "Compare travel insurance for Southeast Asia"
 compare:
   destinations: [TH, VN, KH, LA]
-related: [backpackers, thailand, vietnam, cambodia, philippines, bali]
+related: [backpackers, thailand]
 sources:
   - title: "Tourism Authority of Thailand — new 30-day visa exemption from 15 September 2026"
     url: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/
@@ -35,7 +35,7 @@ answer: "A single policy may cover a multi-country trip if all countries, transi
 quoteWidget: true
 ---
 
-Planning a multi-country trip across Southeast Asia requires careful preparation, particularly regarding your travel insurance. Whether you are backpacking through [Thailand](key:thailand), [Vietnam](key:vietnam), [Cambodia](key:cambodia), or the [Philippines](key:philippines), one policy may cover the itinerary if every destination, transit and date is eligible. Voyelis presents offers via HelloSafe, an insurance intermediary; insurers issue the policies.
+Planning a multi-country trip across Southeast Asia requires careful preparation, particularly regarding your travel insurance. Whether you are backpacking through [Thailand](key:thailand), Vietnam, Cambodia, or the Philippines, one policy may cover the itinerary if every destination, transit and date is eligible. Voyelis presents offers via HelloSafe, an insurance intermediary; insurers issue the policies.
 
 ## Entry Requirements and Regional Logistics
 
@@ -44,13 +44,12 @@ Entry rules vary significantly across the region. As of 10 December 2026, travel
 | Country | UK passport | US passport | Most EU passports | Before you fly |
 | --- | --- | --- | --- | --- |
 | [Thailand](key:thailand) | 30 days visa-free (since 15 Sep 2026) | 30 days visa-free | Check nationality (30-day or other category) | TDAC arrival card within 3 days before arrival (free) |
-| [Vietnam](key:vietnam) | 45 days visa-free | E-visa (up to 90 days) | 45 days for eligible nationalities; otherwise check visa rules | Check passport, entry and health requirements |
-| [Cambodia](key:cambodia) | Visa (e-visa or on arrival) | Visa | Visa | e-Arrival card within 7 days before arrival by air (free) |
+| Vietnam | 45 days visa-free | E-visa (up to 90 days) | 45 days for eligible nationalities; otherwise check visa rules | Check passport, entry and health requirements |
+| Cambodia | Visa (e-visa or on arrival) | Visa | Visa | e-Arrival card within 7 days before arrival by air (free) |
 | Laos | Visa (e-visa or on arrival), 30 days | Visa | Visa | Lao Digital Immigration Form within 3 days before arrival at main checkpoints |
-| [Philippines](key:philippines) | 30 days visa-free | 30 days visa-free | 30 days visa-free | eTravel within 72 hours before arrival (free) |
+| Philippines | 30 days visa-free | 30 days visa-free | 30 days visa-free | eTravel within 72 hours before arrival (free) |
 | Malaysia | Visa-free, normally 90 days | Check nationality and duration | Check nationality and duration | MDAC if required before arrival |
-| [Indonesia / Bali](key:bali) | See our [Indonesia](key:indonesia) guide | | | |
-| [Sri Lanka](key:sri-lanka) | Free 30-day ETA | Free 30-day ETA | Free ETA for listed countries | ETA before travel |
+| Sri Lanka | Free 30-day ETA | Free 30-day ETA | Free ETA for listed countries | ETA before travel |
 
 Thailand reduced its visa-free stay from 60 to 30 days on 15 September 2026 and restricts visa-free land-border entries to two per calendar year. Note that land borders between Thailand and Cambodia are currently suspended; you must fly or transit via a third country like Laos or Vietnam.
 
@@ -70,7 +69,7 @@ For shorter trips of 14 days at age 35, the cheapest policy was consistent acros
 
 When securing your policy, ensure it includes these critical components:
 
-1. **Comprehensive Destination List**: Include every country you plan to visit, including short side trips to [Singapore](key:singapore) or [Japan](key:japan). 
+1. **Comprehensive Destination List**: Include every country you plan to visit, including short side trips to Singapore or [Japan](key:japan). 
 2. **Trip Duration**: Cover the entire journey from the day you leave home. For trips beyond the maximum duration of a standard policy, compare [long-stay](product:long-stay) policies.
 3. **Evacuation and Repatriation**: This is vital. Serious medical emergencies in remote areas of Cambodia or Laos often require [evacuation and repatriation](key:evacuation-repatriation) to advanced medical facilities in Bangkok or Singapore. Check the medical necessity, authorisation process and the evacuation limit, including any actual-cost provision.
 4. **Motorbike Safety**: Scooter accidents may be excluded when the policy or applicable legal requirements are not met. You must hold a valid licence for the bike, wear a helmet, and remain sober. See [rental car](key:rental-car) and scooter guidelines.
@@ -79,4 +78,4 @@ When securing your policy, ensure it includes these critical components:
 
 ## Navigating Risks and Regional Advice
 
-Be aware that government travel advice, such as that from the FCDO, may warn against travel in specific zones, such as parts of the Thailand–Cambodia border or regions in Mindanao, Philippines. Travel against official advice may affect claims; check the current country guidance and wording. Furthermore, monsoon and storm seasons vary by destination and can disrupt travel; check your [natural disasters](key:natural-disasters) cover before booking. Finally, maintain awareness of [alcohol](key:alcohol) exclusions and, if you have already departed, review options for [buying abroad](key:buy-abroad). For those travelling with a group, ensure your policy is suitable for [backpackers](key:backpackers) and covers all planned activities. Older travellers should verify that their specific age is covered under the policy terms, as some providers may have age-related restrictions or higher premiums. Before booking an itinerary, verify every border crossing and whether the applicable policy covers the full journey.
+Be aware that government travel advice, such as that from the FCDO, may warn against travel in specific zones, such as parts of the Thailand–Cambodia border or regions in Mindanao, Philippines. Travel against official advice may affect claims; check the current country guidance and wording. Furthermore, monsoon and storm seasons vary by destination and can disrupt travel; check your [natural disasters](key:unrest-war) cover before booking. Finally, maintain awareness of [alcohol](key:what-it-covers) exclusions and, if you have already departed, review options for [buying abroad](key:buy-abroad). For those travelling with a group, ensure your policy is suitable for [backpackers](key:backpackers) and covers all planned activities. Older travellers should verify that their specific age is covered under the policy terms, as some providers may have age-related restrictions or higher premiums. Before booking an itinerary, verify every border crossing and whether the applicable policy covers the full journey.

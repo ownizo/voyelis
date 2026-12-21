@@ -4,10 +4,10 @@ translationKey: mandatory
 title: "Assurance voyage obligatoire : visas, pays concernés et exceptions à vérifier"
 seoTitle: "Assurance voyage obligatoire : pays, visas et exceptions"
 description: "Identifiez les situations où une assurance est exigée, les justificatifs et les dispositifs locaux. Vérifiez les règles officielles selon votre visa et votre nationalité."
-category: buying
+category: entry
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
-readingTime: 4
+readingTime: 3
 order: 72
 related: [schengen, uae, worth-it, ees-etias]
 sources:
@@ -59,7 +59,7 @@ Certaines destinations imposent une assurance pour entrer sur leur territoire. L
 | Pays | Depuis | Ce qui est exigé |
 | --- | --- | --- |
 | Géorgie | 1er janvier 2026 | Assurance santé et accident d'au moins 30 000 GEL pour tout le séjour, auprès de n'importe quel assureur, en anglais ou en géorgien |
-| Kenya | 5 octobre 2026 | Assurance santé du dispositif officiel, via eTA ou eCitizen (jusqu’à 44 USD, 90 jours), sauf exemptions — voir [Kenya et Tanzanie](key:kenya-tanzania) |
+| Kenya | 5 octobre 2026 | Assurance santé du dispositif officiel, via eTA ou eCitizen (jusqu’à 44 USD, 90 jours), sauf exemptions |
 | Tanzanie continentale | 1er octobre 2026 | Assurance de l'assureur public NIC (44 USD, jusqu'à 92 jours) ; résidents de l'EAC et de la SADC exemptés |
 | Zanzibar | 1er octobre 2024 | Assurance ZIC (44 USD par adulte, 22 USD par enfant) ; une seule police couvre la Tanzanie continentale et Zanzibar |
 | Cuba | 1er mai 2010 | Assurance médicale de voyage valable à Cuba pour tous les visiteurs étrangers |

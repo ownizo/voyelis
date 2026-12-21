@@ -4,7 +4,7 @@ translationKey: flight-delay-cancellation
 title: "Vuelo retrasado o cancelado: guía de reclamación y cobertura"
 seoTitle: "Vuelo retrasado o cancelado: derechos y seguro de viaje"
 description: "Compara tus derechos ante retrasos y cancelaciones con las garantías de viaje que pueden cubrir gastos no recuperables. Reglamento 261/2004 y cambios desde 2027."
-category: claims
+category: problems
 pubDate: 2026-11-29
 updatedDate: 2026-12-20
 readingTime: 3

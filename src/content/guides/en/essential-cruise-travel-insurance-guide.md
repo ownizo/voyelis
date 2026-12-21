@@ -4,7 +4,7 @@ translationKey: cruise
 title: "Cruise travel insurance: check onboard medical bills, evacuation and missed departures"
 seoTitle: "Cruise Travel Insurance: Medical Care and Missed Departure"
 description: "Check whether your policy covers cruises, onboard care, evacuation, missed embarkation and itinerary changes. Compare the limits and exclusions before sailing."
-category: trip-types
+category: trips
 pubDate: 2026-11-29
 readingTime: 3
 order: 52

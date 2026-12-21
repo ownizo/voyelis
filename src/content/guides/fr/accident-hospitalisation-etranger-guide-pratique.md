@@ -4,11 +4,11 @@ translationKey: accident-hospital
 title: "Accident ou hospitalisation à l’étranger : secours, assistance et remboursement"
 seoTitle: "Hospitalisation à l’étranger : démarches et assistance"
 description: "En cas d’urgence à l’étranger, contactez les secours, puis votre assistance. Vérifiez le paiement des soins, les justificatifs et les conditions du rapatriement."
-category: claims
+category: problems
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 61
-related: [evacuation-repatriation, medical-cover, solo]
+related: [evacuation-repatriation, medical-cover]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

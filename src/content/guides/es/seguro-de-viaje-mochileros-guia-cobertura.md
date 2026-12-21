@@ -4,15 +4,15 @@ translationKey: backpackers
 title: "Seguro de viaje para mochileros: guía de cobertura y riesgos"
 seoTitle: "Seguro de viaje para mochileros: guía de cobertura y riesgos"
 description: "Descubre cómo elegir un seguro de viaje para mochileros que cubra largas estancias, múltiples países y actividades de aventura sin descuidar tu seguridad médica."
-category: trip-types
+category: trips
 pubDate: 2026-11-29
 updatedDate: 2026-12-20
-readingTime: 3
+readingTime: 2
 order: 51
 ctaLabel: Comparar seguros para un viaje largo
 compare:
   purpose: nomad
-related: [southeast-asia, thailand, vietnam, buy-abroad, extend-abroad, luggage]
+related: [southeast-asia, thailand, buy-abroad, luggage]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -31,7 +31,7 @@ El viaje de mochilero se caracteriza por una mayor exposición a riesgos que las
 
 Las pólizas convencionales suelen limitar los viajes a periodos de 30 a 90 días. Si tu ruta supera el límite, compara seguros de larga estancia o vuelta al mundo, según la admisión del perfil y la duración. Antes de contratar, verifica:
 
-- La duración máxima de la póliza y la posibilidad de [ampliar el seguro en el extranjero](key:extend-abroad) si decides extender tu estancia.
+- La duración máxima de la póliza y la posibilidad de [ampliar el seguro en el extranjero](key:buy-abroad) si decides extender tu estancia.
 - El ámbito territorial: asegúrate de que incluya todos los países de tu ruta. Ten en cuenta que incluir Estados Unidos o Canadá suele implicar una tarifa diferente debido a los altos costes sanitarios en estas regiones.
 - Las condiciones de retorno: algunas pólizas finalizan automáticamente si regresas a tu país de residencia antes de lo previsto.
 
@@ -63,8 +63,5 @@ Si tu ruta incluye el sudeste asiático, consulta nuestras guías específicas p
 
 - [Seguro de viaje para el Sudeste Asiático](key:southeast-asia)
 - [Tailandia](key:thailand)
-- [Vietnam](key:vietnam)
-- [Camboya](key:cambodia)
-- [Filipinas](key:philippines)
 
 Para más información sobre la asistencia en viaje, puedes consultar los recursos de la [OCU](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes). Recuerda que la calidad de tu seguro se mide por su capacidad de respuesta ante imprevistos en lugares remotos, no solo por su coste diario.

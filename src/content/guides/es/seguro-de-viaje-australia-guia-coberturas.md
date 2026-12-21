@@ -6,7 +6,7 @@ seoTitle: "Seguro de viaje a Australia: guía esencial y coberturas"
 description: "España no tiene convenio sanitario con Australia. Descubre por qué el seguro es vital para cubrir gastos médicos, ambulancias y actividades de aventura en el país."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 24
 ctaLabel: Comparar seguros de viaje para Australia
 compare:

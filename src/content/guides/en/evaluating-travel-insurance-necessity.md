@@ -4,11 +4,11 @@ translationKey: worth-it
 title: "Is travel insurance worth it? Weighing costs and existing protection"
 seoTitle: "Is travel insurance worth it for your trip?"
 description: "Assess the financial risk of medical emergencies and cancellations, check existing card and health cover, and decide which travel insurance benefits matter."
-category: essentials
+category: choosing
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 14
-related: [what-it-covers, cheapest-vs-best, mandatory]
+related: [what-it-covers, how-to-compare, mandatory]
 sources:
   - title: "GOV.UK — Travel insurance: what to check before you travel"
     url: https://www.gov.uk/guidance/foreign-travel-insurance

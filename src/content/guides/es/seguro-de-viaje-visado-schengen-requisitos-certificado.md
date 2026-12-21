@@ -4,12 +4,12 @@ translationKey: schengen
 title: "Seguro médico para visado Schengen: guía de requisitos y obtención del certificado"
 seoTitle: "Seguro de viaje para el visado Schengen: requisitos y guía"
 description: "Guía sobre los requisitos del seguro para el visado Schengen: cobertura mínima de 30.000 €, validez en todo el espacio y repatriación. Cómo obtener tu certificado oficial."
-category: trip-types
+category: entry
 pubDate: 2026-11-27
 readingTime: 3
 featured: true
 order: 3
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar seguros para el visado Schengen"
 compare:
   purpose: schengen
@@ -45,7 +45,7 @@ picks:
             - "30.000 € de gastos médicos y certificado Schengen"
             - "Límite de 69 años en oferta consultada; confirma elegibilidad"
       note: "La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación."
-related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
+related: [cost, schengen-refused]
 sources:
   - title: "UE — Código de visados, Reglamento (CE) n.º 810/2009 (art. 15: seguro médico de viaje)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
@@ -99,4 +99,12 @@ Los consulados verifican minuciosamente que el certificado de seguro sea nominat
 
 Los 30.000 € establecidos por la normativa son un requisito legal mínimo, no una recomendación de cobertura ideal. Una hospitalización prolongada o una intervención compleja en Europa occidental puede superar fácilmente esta cifra. Si la diferencia de precio es mínima, es aconsejable optar por límites de cobertura más altos y comprobar los límites y condiciones de repatriación.
 
-Recuerda que Voyelis es una plataforma de comparación y marketing; la contratación se realiza a través de HelloSafe y las coberturas son proporcionadas por las aseguradoras. Para más información, consulta nuestras guías sobre [¿30.000 € o 50.000 €?](key:schengen-30k-50k), [solicitudes familiares](key:schengen-family) y [qué hacer si te deniegan el visado](key:schengen-refused).
+Recuerda que Voyelis es una plataforma de comparación y marketing; la contratación se realiza a través de HelloSafe y las coberturas son proporcionadas por las aseguradoras. Para más información, consulta [qué hacer si te deniegan el visado](key:schengen-refused).
+
+## 30.000 € o 50.000 €, y solicitudes en familia
+
+**El mínimo legal es de 30.000 €.** El Código de visados no da preferencia a los 50.000 €. Un límite mayor sirve para protegerte mejor: compara sublímites, repatriación y exclusiones, no solo la cifra principal.
+
+**Cada solicitante debe figurar con su nombre.** Un certificado de grupo es válido si incluye a cada viajero, bebés incluidos, tal como aparece en el pasaporte, y cubre las fechas de cada uno. Un familiar o el anfitrión puede contratar la póliza; el precio y la admisión dependen entonces del país de residencia de los visitantes.
+
+**Algunos familiares de ciudadanos de la UE están exentos.** Quienes se acogen a la libre circulación y acompañan al ciudadano de la UE en otro Estado miembro, o se reúnen con él, no tienen que acreditar un seguro.

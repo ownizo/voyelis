@@ -10,7 +10,7 @@ order: 4
 ctaLabel: Comparar seguros para nómadas digitales
 compare:
   purpose: nomad
-related: [extend-abroad, buy-abroad, medical-cover, luggage, two-policies, pre-existing]
+related: [buy-abroad, medical-cover, luggage, credit-card, pre-existing]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx
@@ -51,7 +51,7 @@ Muchos países que ofrecen visados para teletrabajadores exigen un seguro médic
 
 ## Gestión del seguro durante el viaje
 
-Si ya has iniciado tu viaje, revisa nuestras guías sobre [contratar estando ya fuera](key:buy-abroad) y cómo [ampliar el seguro en el extranjero](key:extend-abroad). Si cuentas con coberturas adicionales a través de tarjetas bancarias o seguros de empresa, infórmate sobre [¿se pueden tener dos seguros?](key:two-policies) para evitar solapamientos o conflictos en caso de siniestro. Para consejos adicionales sobre asistencia en viaje, puedes consultar la [OCU](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+Si ya has iniciado tu viaje, revisa cómo [contratar o ampliar el seguro estando ya fuera](key:buy-abroad). Si cuentas con coberturas adicionales a través de tarjetas bancarias o seguros de empresa, infórmate sobre [¿se pueden tener dos seguros?](key:credit-card) para evitar solapamientos o conflictos en caso de siniestro. Para consejos adicionales sobre asistencia en viaje, puedes consultar la [OCU](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
 
 ## Cómo comparar tu póliza
 

@@ -26,8 +26,8 @@ test('main CTA colours meet WCAG AA contrast', () => {
         assert.ok((Math.max(x,y)+.05)/(Math.min(x,y)+.05) >= 4.5, a+' / '+b);
     }
 });
-test('all eight languages retain the insurance and experience paths and localized CTAs', () => {
-    assert.equal(LOCALES.length,8);
+test('all languages retain the insurance and experience paths and localized CTAs', () => {
+    assert.equal(LOCALES.length,3);
     for(const lang of LOCALES){
         assert.ok(pagePath('compare',lang).startsWith('/'));
         assert.ok(pagePath('experiences',lang).startsWith('/'));

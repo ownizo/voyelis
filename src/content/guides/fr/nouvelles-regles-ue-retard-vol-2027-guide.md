@@ -4,9 +4,9 @@ translationKey: eu-flight-rules-2027
 title: "Droits des passagers aériens au 23 octobre 2027 : indemnisation et recours"
 seoTitle: "Droits Aériens au 23 Octobre 2027 : Ce Qui Change"
 description: "Règlement 2026/2202 : date d’application, remboursements, réacheminement, délai de réclamation et garanties d’assurance complémentaires."
-category: claims
+category: problems
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 61
 related: [flight-delay-cancellation, unrest-war, missed-flight, ees-etias]
 sources:

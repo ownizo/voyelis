@@ -18,7 +18,7 @@ const SENIOR_KEYS = new Set(['over-80', 'annual-over-65']);
 const guides = (await guidesFor(locale)).filter((g) => !SENIOR_KEYS.has(g.data.translationKey)).slice(0, 6);
 const year = new Date().getFullYear();
 const values = { site: SITE.name, operator: OPERATOR.legalName, address: OPERATOR.address, partner: PARTNER.name, partnerLegal: PARTNER.legalName, orias: PARTNER.orias };
-const complaints = { en: 'Complaints book (Portugal)', de: 'Beschwerdebuch (Portugal)', fr: 'Livre de réclamations (Portugal)', es: 'Libro de reclamaciones (Portugal)', nl: 'Klachtenboek (Portugal)', pl: 'Księga skarg (Portugalia)', sv: 'Klagomålsbok (Portugal)', da: 'Klagebog (Portugal)' }[locale];
+const complaints = { en: 'Complaints book (Portugal)', fr: 'Livre de réclamations (Portugal)', es: 'Libro de reclamaciones (Portugal)', }[locale];
 ---
 
 <footer class="mt-16 bg-ink pb-[env(safe-area-inset-bottom)] text-paper/80">

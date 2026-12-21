@@ -4,9 +4,9 @@ translationKey: annual-over-65
 title: "Seguro de viaje anual para mayores de 65: límites y consejos"
 seoTitle: "Seguro de viaje anual para mayores de 65 y 70 años"
 description: "Guía sobre seguros de viaje anuales para mayores de 65 y 70 años: límites de edad, cobertura de enfermedades preexistentes y consejos para elegir la mejor póliza multiviaje."
-category: trip-types
+category: health
 pubDate: 2026-12-11
-readingTime: 3
+readingTime: 2
 order: 7
 ctaLabel: Comparar pólizas anuales
 compare:
@@ -56,6 +56,9 @@ faqs:
   - q: "¿Sale más barato el anual que varios seguros por viaje después de los 65?"
     a: "A menudo sí a partir de dos o tres viajes al año, pero revisa los días máximos por viaje (90 en las pólizas anuales de nuestro comparador) y la edad límite en la renovación."
 updatedDate: 2026-12-20
+sources:
+  - title: "OCU — Seguros de asistencia en viajes"
+    url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
 ---
 
 Para los viajeros mayores de 65 años, el seguro de viaje anual multiviaje es una opción eficiente, aunque requiere atención a los límites de edad, que suelen ser más estrictos que en las pólizas de un solo trayecto. En nuestro comparador, el catálogo consultado en diciembre de 2026 indicaba para algunos residentes de la UE, EEE y Suiza edades máximas de 74 o 79 años y hasta 90 días por viaje, según condiciones.

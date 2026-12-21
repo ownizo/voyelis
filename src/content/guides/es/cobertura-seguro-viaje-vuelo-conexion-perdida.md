@@ -4,11 +4,11 @@ translationKey: missed-flight
 title: "Vuelo o conexión perdida: cuándo cubre el seguro de viaje"
 seoTitle: "Vuelo o conexión perdida: ¿lo cubre el seguro de viaje?"
 description: "Perder un vuelo por causas ajenas a tu voluntad puede estar cubierto. Descubre cuándo responde el seguro de viaje ante una conexión perdida y cómo proteger tus trayectos."
-category: claims
+category: problems
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 63
-related: [flight-delay-cancellation, cruise, singapore]
+related: [flight-delay-cancellation, cruise]
 sources:
   - title: "Your Europe — Derechos de los pasajeros aéreos: conexiones perdidas"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm
@@ -48,4 +48,4 @@ Perder el embarque de un [seguro para cruceros](key:cruise) o el inicio de un ci
 
 ## Recomendaciones finales
 
-Siempre que tengas la opción, prioriza las conexiones en una sola reserva para poder ejercer los derechos que correspondan a ese itinerario. Si decides viajar con billetes separados o realizar traslados largos, como los que a menudo ocurren al hacer escala en [Singapur](key:singapore), asegúrate de contratar una póliza que incluya explícitamente la cobertura por pérdida de conexión. Recuerda que HelloSafe actúa como intermediario en la compra de seguros y que las condiciones específicas dependen de la póliza contratada.
+Siempre que tengas la opción, prioriza las conexiones en una sola reserva para poder ejercer los derechos que correspondan a ese itinerario. Si decides viajar con billetes separados o realizar traslados largos, como los que a menudo ocurren al hacer escala en Singapur, asegúrate de contratar una póliza que incluya explícitamente la cobertura por pérdida de conexión. Recuerda que HelloSafe actúa como intermediario en la compra de seguros y que las condiciones específicas dependen de la póliza contratada.

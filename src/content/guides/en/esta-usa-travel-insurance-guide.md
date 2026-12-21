@@ -4,7 +4,7 @@ translationKey: esta
 title: "ESTA and US travel insurance in 2027: entry requirements and medical costs"
 seoTitle: "ESTA 2027: US entry and travel insurance"
 description: "Check the US$40.62 ESTA fee, eligible stays and validity, then compare US medical expense, evacuation and travel insurance exclusions."
-category: visas
+category: entry
 pubDate: 2026-12-10
 updatedDate: 2026-12-19
 readingTime: 3

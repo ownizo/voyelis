@@ -4,13 +4,13 @@ translationKey: buy-abroad
 title: "Souscrire une assurance voyage après le départ : conditions et carence"
 seoTitle: "Assurance Voyage Après le Départ : Conditions et Carence"
 description: "Déjà à l’étranger ? Vérifiez l’éligibilité, le délai de carence, les événements antérieurs et la date d’effet avant de souscrire une assurance."
-updatedDate: 2026-12-19
-category: buying
+updatedDate: 2026-12-21
+category: choosing
 pubDate: 2026-11-29
 readingTime: 2
 order: 70
 ctaLabel: Comparer avec vos vraies dates
-related: [extend-abroad, when-to-buy, backpackers]
+related: [when-to-buy, backpackers]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -50,9 +50,21 @@ Une nouvelle assurance ne permet pas de financer rétroactivement un événement
 Plusieurs scénarios expliquent pourquoi un voyageur cherche une couverture en cours de route :
 
 - Vous avez débuté votre séjour sans protection et réalisez l'importance d'une couverture médicale.
-- Votre voyage se prolonge au-delà de la durée initialement prévue ; dans ce cas, consultez nos conseils pour [prolonger son assurance à l’étranger](key:extend-abroad).
+- Votre voyage se prolonge au-delà de la durée initialement prévue ; dans ce cas, consultez la dernière partie de ce guide.
 - La durée de couverture offerte par votre [assurance de la carte bancaire](key:credit-card) a atteint sa limite maximale, vous laissant sans protection pour la suite du séjour.
 
 ## Avant de souscrire
 
 En prenant l’assurance dès la réservation, vous pouvez bénéficier plus tôt de l’annulation lorsqu’elle est prévue au contrat. Lisez [quand souscrire une assurance voyage](key:when-to-buy). Si vous êtes déjà parti, saisissez vos dates réelles, sans les décaler pour obtenir un devis. Demandez à HelloSafe ou à l’assureur de confirmer que le contrat accepte un séjour déjà commencé, puis vérifiez la carence avant de payer.
+
+## Si votre contrat actuel arrive à échéance
+
+Demandez une prolongation à votre assureur avant la date de fin ; il peut exiger une nouvelle déclaration de santé. En cas de refus, cherchez un contrat ouvert aux voyageurs déjà partis et vérifiez son délai de carence pour éviter toute interruption.
+
+| Situation | Que faire |
+| --- | --- |
+| Vous voulez rester plus longtemps | Demander la prolongation avant l’échéance |
+| Votre retour est retardé par un événement couvert | Chercher une clause de prolongation automatique et appeler l’assureur |
+| Vous êtes hospitalisé à la date de fin | Obtenir une confirmation écrite de la poursuite de la prise en charge |
+
+L’assurance d’une carte s’arrête souvent après un nombre de jours fixe : vérifiez [les limites de votre carte](key:credit-card).

@@ -532,7 +532,7 @@ const guidesTool: Tool = {
     title: 'Search Voyelis travel insurance guides',
     description:
         'Use for general travel insurance questions that are not a price quote: "is there an age limit for travel insurance?", "travel insurance over 80", "annual cover over 70", "do I need travel insurance for the USA?", "what does cancel for any reason cover?", "is my credit card insurance enough?", "travel insurance with pre-existing conditions / for seniors / when pregnant", Schengen visa insurance rules, ESTA, ski or cruise cover, buying after departure, claims. ' +
-        'Searches the Voyelis guides (English, German, French, Spanish, Dutch, Polish, Swedish, Danish), including French and Spanish trip-planning itineraries, senior travel, country-specific advice and bank-card comparisons; returns titles, summaries, slugs and URLs; read one with get_travel_insurance_guide. ' +
+        'Searches the Voyelis guides (English, French, Spanish): choosing a policy, cancellation, health and age, problems and claims, visas and entry rules, destinations and trip types; returns titles, summaries, slugs and URLs; read one with get_travel_insurance_guide. ' +
         'When the traveller has a concrete trip, follow up with search_travel_insurance to show live prices and buy links.',
     inputSchema: {
         type: 'object',
@@ -582,7 +582,7 @@ const guideTool: Tool = {
         type: 'object',
         properties: {
             slug: { type: 'string', description: 'Guide slug, e.g. "cancel-for-any-reason-travel-insurance".' },
-            language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Guide language: en, de, fr, es, nl, pl, sv or da (default en).' }
+            language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Guide language: en, fr or es (default en).' }
         },
         required: ['slug'],
         additionalProperties: false

@@ -4,14 +4,14 @@ translationKey: credit-card
 title: "Relying on credit card travel insurance? Check the benefits, activation and limits"
 seoTitle: "Credit Card Travel Insurance: Activation, Cover and Gaps"
 description: "Check your card’s medical limits, trip duration, payment rules, cancellation and visa certificates. Compare the gaps with a dedicated travel policy."
-category: essentials
+category: choosing
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 7
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare a dedicated travel policy"
-related: [annual, cost, what-it-covers, medical-cover, two-policies]
+related: [annual, cost, what-it-covers, medical-cover]
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -102,4 +102,8 @@ If your card provides solid medical cover, you might consider a cancellation-onl
 
 ## Related guides
 
-To make an informed decision, compare your options with an [annual policy](key:annual), understand [how much medical cover you need](key:medical-cover), and learn whether you can [hold two policies](key:two-policies) simultaneously.
+To make an informed decision, compare your options with an [annual policy](key:annual) and understand [how much medical cover you need](key:medical-cover).
+
+## Can you combine your card with a second policy?
+
+Yes, holding two policies is legal. It helps when the second fills a gap, such as a higher medical limit or [cancellation-only cover](key:cancellation-only-vs-full). It wastes money when both cover the same thing: you cannot be reimbursed for more than your actual loss. Tell each insurer about the other when you claim.

@@ -4,9 +4,9 @@ translationKey: ehic
 title: "Tarjeta Sanitaria Europea frente al seguro de viaje: diferencias clave"
 seoTitle: "Tarjeta Sanitaria Europea vs Seguro de Viaje: Qué necesitas"
 description: "La Tarjeta Sanitaria Europea facilita el acceso a la sanidad pública, pero no cubre repatriaciones ni clínicas privadas. Descubre por qué es vital complementar tu viaje con un seguro."
-category: medical
+category: health
 pubDate: 2026-11-27
-readingTime: 3
+readingTime: 2
 featured: false
 order: 6
 updatedDate: 2026-12-20

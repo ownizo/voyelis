@@ -4,9 +4,9 @@ translationKey: cruise
 title: "Assurance croisière : soins à bord, escales et évacuation"
 seoTitle: "Assurance croisière : soins à bord et évacuation"
 description: "Vérifiez les soins au centre médical du navire, l’évacuation sanitaire, les escales, le départ manqué et les modifications d’itinéraire avant votre croisière."
-category: trip-types
+category: trips
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 52
 ctaLabel: Comparer les assurances croisière
 compare:

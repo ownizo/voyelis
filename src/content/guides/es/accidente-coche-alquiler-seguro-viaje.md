@@ -4,11 +4,11 @@ translationKey: rental-car
 title: "Accidente con coche alquilado en el extranjero: qué seguros intervienen y qué cubre cada uno"
 seoTitle: "Accidente con coche de alquiler en el extranjero: qué cubre"
 description: "Descubre qué gastos cubre tu seguro de viaje tras un accidente con coche de alquiler y cómo diferenciar las coberturas del vehículo y de la asistencia médica en el extranjero."
-category: claims
+category: problems
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 66
-related: [accident-hospital, thailand, bali]
+related: [accident-hospital, thailand]
 sources:
   - title: "Your Europe — Alquiler de coches: tus derechos"
     url: https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_es.htm
@@ -42,10 +42,10 @@ Tu seguro de viaje solo cubrirá tus gastos médicos si cumples estrictamente co
 
 - Disponer de un permiso de conducir válido para la categoría del vehículo en el país de destino (fuera de la UE, es frecuente que se requiera el permiso internacional).
 - El uso obligatorio de casco en caso de accidentes en moto.
-- Cumplir tanto la normativa local como las exclusiones de alcohol o drogas del contrato; para más detalles, consulta nuestra guía sobre [alcohol y seguro de viaje](key:alcohol).
+- Cumplir tanto la normativa local como las exclusiones de alcohol o drogas del contrato; para más detalles, consulta nuestra guía sobre [alcohol y seguro de viaje](key:what-it-covers).
 - Evitar actividades excluidas como carreras o conducción todoterreno fuera de vías autorizadas.
 
-En destinos como [Tailandia](key:thailand) y [Bali](key:bali), comprueba expresamente que la conducción de motos o scooters esté admitida por tu póliza y los requisitos locales.
+En destinos como [Tailandia](key:thailand) y Bali, comprueba expresamente que la conducción de motos o scooters esté admitida por tu póliza y los requisitos locales.
 
 ## Pasos a seguir tras un accidente
 

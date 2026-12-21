@@ -10,7 +10,7 @@ order: 3
 ctaLabel: Comparer les assurances étudiant
 compare:
   purpose: study
-related: [ehic, medical-cover, extend-abroad, luggage, mandatory, buy-abroad]
+related: [ehic, medical-cover, buy-abroad, luggage, mandatory]
 sources:
   - title: "Commission européenne — Carte européenne d’assurance maladie"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_fr
@@ -48,7 +48,7 @@ Certaines destinations imposent des exigences strictes. Par exemple, l’Austral
 
 ## Conseils pratiques pour votre séjour
 
-Si votre projet d’études se prolonge, consultez nos conseils pour [prolonger son assurance à l’étranger](key:extend-abroad). Si vous avez déjà quitté votre pays de résidence sans protection, il est parfois possible de [souscrire une fois parti](key:buy-abroad). Enfin, pour sécuriser vos appareils électroniques, référez-vous à notre section sur les [bagages perdus ou volés](key:luggage).
+Si votre projet d’études se prolonge, consultez nos conseils pour [prolonger son assurance à l’étranger](key:buy-abroad). Si vous avez déjà quitté votre pays de résidence sans protection, il est parfois possible de [souscrire une fois parti](key:buy-abroad). Enfin, pour sécuriser vos appareils électroniques, référez-vous à notre section sur les [bagages perdus ou volés](key:luggage).
 
 ## Comment comparer les offres
 

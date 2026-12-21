@@ -4,10 +4,10 @@ translationKey: esta
 title: "Guía ESTA para viajar a EE. UU. en 2027: trámites y consejos sobre el seguro médico"
 seoTitle: "ESTA y seguro para EE. UU.: lo que debes saber"
 description: "Gestiona tu ESTA por 40,62 USD y conoce por qué, aunque no sea obligatorio, un seguro de viaje es esencial ante los elevados costes sanitarios en Estados Unidos. Evita riesgos innecesarios."
-category: visas
+category: entry
 pubDate: 2026-12-10
 updatedDate: 2026-12-20
-readingTime: 3
+readingTime: 2
 featured: false
 order: 30
 ctaLabel: "Comparar seguros de viaje para EE. UU."

@@ -4,11 +4,11 @@ translationKey: how-to-compare
 title: "Cómo comparar seguros de viaje: guía para elegir la mejor póliza"
 seoTitle: "Cómo comparar seguros de viaje: guía paso a paso"
 description: "No existe un seguro de viaje universal. Aprende a comparar límites, exclusiones y coberturas con este método práctico para encontrar la póliza que realmente protege tu viaje."
-category: essentials
+category: choosing
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 11
-related: [cheapest-vs-best, medical-cover, what-it-covers]
+related: [medical-cover, what-it-covers]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -54,7 +54,7 @@ No todas las coberturas son obligatorias para todos los viajeros. Evalúa si nec
 
 ## 5. El precio como factor final
 
-Una vez que hayas filtrado las opciones que cumplen con tus requisitos de seguridad, el precio debe ser el criterio de desempate. Si comparas 2 pólizas con coberturas idénticas, elige la más económica. Entre 3 opciones, prioriza siempre los límites médicos más altos si la diferencia de precio es pequeña; el coste de 1 noche de hospitalización suele superar con creces cualquier ahorro en la prima. Lee nuestra comparativa sobre [barato o el mejor](key:cheapest-vs-best) para profundizar en este análisis.
+Una vez que hayas filtrado las opciones que cumplen con tus requisitos de seguridad, el precio debe ser el criterio de desempate. Si comparas 2 pólizas con coberturas idénticas, elige la más económica. Entre 3 opciones, prioriza siempre los límites médicos más altos si la diferencia de precio es pequeña; el coste de 1 noche de hospitalización suele superar con creces cualquier ahorro en la prima.
 
 ## Transparencia en el comparador
 

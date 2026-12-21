@@ -4,11 +4,11 @@ translationKey: worth-it
 title: "L’assurance voyage est-elle utile ? Évaluer les risques et les garanties existantes"
 seoTitle: "Assurance voyage : est-elle vraiment utile ?"
 description: "Évaluez les frais médicaux et d'annulation que vous devriez assumer, votre CEAM et votre carte bancaire avant de choisir vos garanties."
-category: essentials
+category: choosing
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 14
-related: [what-it-covers, cheapest-vs-best, mandatory]
+related: [what-it-covers, how-to-compare, mandatory]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

@@ -6,14 +6,14 @@ seoTitle: "Seguro de cancelación: motivos tasados, justificados o CFAR"
 description: "Comparamos los tres tipos de cobertura de cancelación: qué reembolsan, franquicias, requisitos de documentación y cómo elegir la mejor opción para tu viaje."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 10
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar coberturas de cancelación"
 compare:
   cancellation: true
-related: [cfar, cancellation, cancellation-only-vs-full, fear-of-travelling]
+related: [cfar, cancellation, cancellation-only-vs-full]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -82,4 +82,8 @@ En Voyelis, facilitamos el acceso a la información de cada oferta, según las c
 
 ## Información adicional
 
-Para seguir planificando, consulta nuestras guías sobre [cancelación por cualquier motivo](key:cfar), [¿solo cancelación o completo?](key:cancellation-only-vs-full) y [cancelar por miedo](key:fear-of-travelling). Para más información sobre derechos en viajes combinados, puedes consultar el portal oficial de [Tu Europa](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm).
+Para seguir planificando, consulta nuestras guías sobre [cancelación por cualquier motivo](key:cfar), [¿solo cancelación o completo?](key:cancellation-only-vs-full) y cancelar por miedo. Para más información sobre derechos en viajes combinados, puedes consultar el portal oficial de [Tu Europa](https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm).
+
+## Cancelar porque da miedo viajar
+
+El miedo por sí solo no es un motivo cubierto, ni siquiera con «cualquier causa justificada». Hay tres casos distintos: algunas pólizas responden si las autoridades desaconsejan el destino después de contratar; la [cancelación por cualquier motivo](key:cfar) devuelve un porcentaje; y un certificado médico que te declare no apto para viajar puede aceptarse, según las reglas sobre enfermedades previas.

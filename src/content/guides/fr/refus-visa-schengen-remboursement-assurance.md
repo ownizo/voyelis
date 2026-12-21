@@ -4,7 +4,7 @@ translationKey: schengen-refused
 title: "Visa Schengen refusé : demander un remboursement de prime"
 seoTitle: "Visa Schengen refusé : remboursement de prime et recours"
 description: "Séparez le remboursement de prime, les frais de visa et l’annulation du voyage. Vérifiez la lettre de refus, la durée de couverture et les délais du contrat."
-category: visas
+category: entry
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
 readingTime: 3
@@ -44,7 +44,7 @@ picks:
             - "30 000 € de frais médicaux et attestation Schengen"
             - "Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
       note: "Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage."
-related: [schengen, schengen-30k-50k, schengen-family, cancellation]
+related: [schengen, cancellation]
 sources:
   - title: "UE — Code des visas, règlement (CE) n° 810/2009 (art. 32 : refus de visa et droit de recours)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
@@ -84,7 +84,7 @@ Si vous avez déjà réglé vos vols ou vos hébergements, sachez que les pertes
 
 ## Conformité de l'assurance et exigences Schengen
 
-Si le motif de refus mentionne spécifiquement l'assurance, vérifiez que votre contrat respecte les critères stricts de l'espace Schengen : une couverture minimale de 30 000 € pour les frais médicaux, une validité dans tous les États membres, et une prise en charge complète du rapatriement et des soins hospitaliers d'urgence. Pour approfondir ces critères, consultez nos ressources sur [30 000 € ou 50 000 € ?](key:schengen-30k-50k) et le [guide principal de l’assurance visa Schengen](key:schengen). Si vous voyagez en groupe, référez-vous aux spécificités pour [les demandes en famille](key:schengen-family).
+Si le motif de refus mentionne spécifiquement l'assurance, vérifiez que votre contrat respecte les critères stricts de l'espace Schengen : une couverture minimale de 30 000 € pour les frais médicaux, une validité dans tous les États membres, et une prise en charge complète du rapatriement et des soins hospitaliers d'urgence. Pour approfondir ces critères, consultez nos ressources sur [30 000 € ou 50 000 € ?](key:schengen) et le [guide principal de l’assurance visa Schengen](key:schengen). Si vous voyagez en groupe, référez-vous aux spécificités pour [les demandes en famille](key:schengen).
 
 ## Recours et nouvelles démarches
 

@@ -3,14 +3,14 @@ lang: fr
 translationKey: credit-card
 title: "Assurance voyage par carte bancaire : assistance, limites et compléments"
 description: "Visa Premier, Gold Mastercard, Infinite : distinguez assistance médicale et assurances liées au paiement. Vérifiez la durée, les bénéficiaires et l'attestation."
-category: essentials
+category: choosing
 pubDate: 2026-11-27
 readingTime: 4
 featured: false
 order: 7
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer une assurance voyage dédiée"
-related: [annual, cost, what-it-covers, medical-cover, two-policies]
+related: [annual, cost, what-it-covers, medical-cover]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -87,8 +87,12 @@ Si les garanties médicales de votre carte semblent suffisantes, vous pouvez opt
 
 ## Pour aller plus loin
 
-Pour une analyse complète, comparez ces garanties avec un [contrat annuel](key:annual), vérifiez [le plafond de frais médicaux nécessaire](key:medical-cover) selon votre destination et informez-vous sur la possibilité de [cumuler deux assurances](key:two-policies).
+Pour une analyse complète, comparez ces garanties avec un [contrat annuel](key:annual) et vérifiez [le plafond de frais médicaux nécessaire](key:medical-cover) selon votre destination.
 
 ## Vérification spécifique par carte
 
-Consultez nos fiches détaillées pour la [Visa Premier](key:card-visa-premier), la [Gold Mastercard](key:card-gold-mastercard), la [Visa Infinite](key:card-visa-infinite), la [World Elite](key:card-mastercard-world-elite), l'[Amex Gold](key:card-american-express-gold) et l'[Amex Platinum](key:card-american-express-platinum). [Comparez les valeurs de vos notices](/fr/outils-voyage/comparateur-cartes-bancaires) ; seul le document officiel de votre émetteur fait foi.
+Les garanties d’une Visa Premier, d’une Gold Mastercard, d’une Visa Infinite, d’une World Elite ou d’une Amex dépendent de la banque et de la version de la carte. [Comparez votre notice à votre voyage](/fr/outils-voyage/comparateur-cartes-bancaires) ; seul le document officiel de votre émetteur fait foi.
+
+## Peut-on cumuler sa carte et un second contrat ?
+
+Oui, détenir deux contrats est légal. C’est utile lorsque le second comble un manque, comme un plafond médical plus élevé ou une [annulation seule](key:cancellation-only-vs-full). C’est une dépense inutile si les deux couvrent la même chose : l’indemnisation ne peut pas dépasser la perte réelle. Déclarez à chaque assureur l’existence de l’autre contrat.

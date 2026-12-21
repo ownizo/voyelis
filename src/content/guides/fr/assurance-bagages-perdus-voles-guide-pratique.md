@@ -4,12 +4,12 @@ translationKey: luggage
 title: "Bagages perdus, volés ou retardés : recours et assurance voyage"
 seoTitle: "Bagages perdus ou volés : recours et assurance"
 description: "Que faire si votre valise n'arrive pas ? Consultez les délais de réclamation, la responsabilité du transporteur et les conditions de l'assurance bagages."
-updatedDate: 2026-12-19
-category: claims
+updatedDate: 2026-12-21
+category: problems
 pubDate: 2026-11-29
 readingTime: 3
 order: 62
-related: [flight-delay-cancellation, passport, how-to-compare]
+related: [flight-delay-cancellation, how-to-compare]
 sources:
   - title: "Your Europe — Droits des passagers aériens : bagages"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_fr.htm
@@ -59,8 +59,17 @@ Pour monter un dossier solide, conservez précieusement les éléments suivants 
 - Le dépôt de plainte officiel en cas de vol.
 - L'historique complet de vos échanges avec la compagnie aérienne.
 
-Si votre sac contenait également vos documents d'identité, consultez notre guide sur le [passeport volé à l'étranger](key:passport) pour connaître les démarches consulaires à entreprendre immédiatement.
+Si votre sac contenait également vos documents d'identité, suivez les démarches indiquées à la fin de ce guide.
 
 ## Conseils pour les voyageurs
 
 La responsabilité de la compagnie est une base, mais elle est souvent insuffisante pour couvrir le coût réel de vos équipements. Si vous voyagez avec du matériel coûteux, vérifiez systématiquement le plafond d'indemnisation par objet dans votre contrat. Pour les voyageurs seniors ou ceux transportant du matériel professionnel, il peut être judicieux d'envisager une extension de garantie spécifique. Avant tout départ, comparez les offres pour choisir la protection la plus adaptée à vos besoins.
+
+## Si votre passeport a aussi été volé
+
+1. Déclarez le vol à la police locale et demandez un récépissé écrit.
+2. Contactez votre ambassade ou consulat pour obtenir un document de voyage d’urgence.
+3. Prévenez la compagnie aérienne et l’hébergement si votre programme change.
+4. Appelez l’assistance de votre assureur et conservez tous les reçus.
+
+Certains contrats prennent en charge, dans une limite, le document d’urgence, le trajet jusqu’au consulat ou des nuits supplémentaires. Si votre pays n’est pas représenté sur place, le consulat d’un autre pays de l’UE peut étudier la délivrance d’un [titre de voyage provisoire de l’UE](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_fr.htm).

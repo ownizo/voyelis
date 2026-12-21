@@ -3,12 +3,12 @@ lang: es
 translationKey: what-it-covers
 title: "¿Qué cubre un seguro de viaje? Guía esencial de coberturas"
 description: "Descubre qué gastos médicos, repatriación, cancelación y asistencia incluye un seguro de viaje y cómo evitar exclusiones. Guía práctica para elegir tu póliza."
-category: essentials
+category: choosing
 pubDate: 2026-11-27
 readingTime: 3
 featured: true
 order: 1
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar coberturas de seguros de viaje"
 related: [medical-cover, evacuation-repatriation, cancellation, how-to-compare]
 sources:
@@ -69,3 +69,7 @@ Es vital leer el IPID (Documento de Información Normalizado), conforme al Regla
 4. Compara las ofertas disponibles en [nuestro comparador](/es/comparar) siguiendo nuestro método para [comparar pólizas](key:how-to-compare).
 
 Recuerda que conviene revisar al reservar los plazos, fechas de efecto, riesgos cubiertos y exclusiones de cada garantía. Para más información, consulta la [OCU sobre seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+
+## Alcohol: cuándo puede afectar a un siniestro
+
+Una copa no anula tu póliza, pero muchos contratos excluyen los accidentes causados por el alcohol o las drogas. Algunos excluyen cualquier lesión «bajo los efectos»; otros exigen que el alcohol haya causado el accidente. Conducir por encima de la tasa legal local es una exclusión habitual. La aseguradora puede pedir análisis de sangre o declaraciones de testigos.

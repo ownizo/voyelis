@@ -4,11 +4,11 @@ translationKey: medical-cover
 title: "Choosing a travel insurance medical limit for your destination"
 seoTitle: "Travel Insurance Medical Cover: Choosing the Right Limit"
 description: "Compare €100,000, €500,000 and higher medical limits according to your destination and circumstances. Understand the Schengen visa minimum."
-category: medical
+category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 13
-related: [evacuation-repatriation, usa, schengen-30k-50k]
+related: [evacuation-repatriation, usa, schengen]
 sources:
   - title: "GOV.UK — Travel insurance: what to check before you travel"
     url: https://www.gov.uk/guidance/foreign-travel-insurance
@@ -34,7 +34,7 @@ A medical limit represents the maximum amount your insurer will pay for treatmen
 
 | Limit | Points to consider |
 | --- | --- |
-| €30,000 | Legal minimum for Schengen visas — see [€30,000 vs €50,000](key:schengen-30k-50k) |
+| €30,000 | Legal minimum for Schengen visas — see [€30,000 vs €50,000](key:schengen) |
 | €100,000 | Lower than MoneyHelper’s UK guidance for Europe; EHIC/GHIC only applies where eligible |
 | €300,000–€500,000 | Compare emergency treatment and evacuation costs; no universal sufficiency |
 | €1,000,000+ | Compare higher limits for expensive destinations, longer stays and individual needs |

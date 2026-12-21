@@ -4,11 +4,11 @@ translationKey: evacuation-repatriation
 title: "Évacuation sanitaire et rapatriement : organisation, plafonds et exclusions"
 seoTitle: "Rapatriement et Évacuation Sanitaire : Conditions"
 description: "Distinguez le transport vers un hôpital adapté du retour au pays, puis vérifiez l’accord de l’assistance, les plafonds et les exclusions."
-category: medical
+category: health
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 42
-related: [accident-hospital, medical-cover, maldives]
+related: [accident-hospital, medical-cover]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -48,6 +48,6 @@ Lors de la lecture de votre contrat, privilégiez les garanties stipulant une pr
 
 ## Points de vigilance pour les destinations isolées
 
-Certaines zones géographiques augmentent mécaniquement le risque et le coût d'une intervention. Si vous voyagez dans des archipels comme les [Maldives](key:maldives) ou des régions reculées en [Indonésie](key:indonesia), un transfert vers un centre hospitalier de référence peut être nécessaire avant un éventuel rapatriement. 
+Certaines zones géographiques augmentent mécaniquement le risque et le coût d'une intervention. Si vous voyagez dans des archipels comme les Maldives ou des régions reculées en Indonésie, un transfert vers un centre hospitalier de référence peut être nécessaire avant un éventuel rapatriement. 
 
 Gardez à l'esprit que les exclusions classiques de votre contrat, notamment concernant les [maladies préexistantes](key:pre-existing) ou certaines activités sportives non déclarées, s'appliquent également à ces garanties. Pour toute information complémentaire sur la prise en charge des soins lors de vos déplacements, vous pouvez consulter les ressources officielles comme le [Service-Public.fr — Soins à l’étranger](https://www.service-public.gouv.fr/particuliers/actualites/A16640).

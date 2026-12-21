@@ -12,7 +12,7 @@ ctaLabel: Compare adventure sports insurance
 compare:
   purpose: leisure
   extreme: true
-related: [ski, evacuation-repatriation, accident-hospital, medical-cover, alcohol, backpackers, rental-car]
+related: [ski, evacuation-repatriation, accident-hospital, medical-cover, what-it-covers, backpackers, rental-car]
 quoteWidget: true
 sources:
   - title: "Voyelis — live HelloSafe quotes collected on 10 December 2026 (UK resident, 1–14 March 2027)"
@@ -90,7 +90,7 @@ Skiing has activity-specific conditions that deserve a separate check. Many stan
 
 Even with an extreme sports policy, certain actions can invalidate your cover:
 
-- **Alcohol:** Accidents occurring while under the influence of alcohol are frequently excluded. See [alcohol and travel insurance](key:alcohol).
+- **Alcohol:** Accidents occurring while under the influence of alcohol are frequently excluded. See [alcohol and travel insurance](key:what-it-covers).
 - **Ignoring local advice:** This includes skiing on closed runs, diving against an operator's instructions, or trekking in regions where official government advice warns against travel.
 - **No licence:** Renting a scooter or motorbike without holding the appropriate licence for both your home country and the destination is a common cause for claim denial. See [rental car accidents](key:rental-car).
 

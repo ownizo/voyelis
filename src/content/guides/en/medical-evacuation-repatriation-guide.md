@@ -4,11 +4,11 @@ translationKey: evacuation-repatriation
 title: "Medical Evacuation and Repatriation: Understanding Your Travel Insurance Cover"
 seoTitle: "Medical Evacuation vs Repatriation: Travel Cover Explained"
 description: "Compare medical evacuation and repatriation, the policy triggers, who approves transport, and the limits and exclusions to check before travelling."
-category: medical
+category: health
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 42
-related: [accident-hospital, medical-cover, maldives]
+related: [accident-hospital, medical-cover]
 sources:
   - title: "Verbraucherzentrale NRW — repatriation: medically reasonable vs necessary (in German)"
     url: https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-darum-ist-sie-wichtig-13885
@@ -58,7 +58,7 @@ To ensure your coverage remains valid, you must strictly follow the insurer's pr
 
 - In a medical emergency, call local emergency services first. Contact the assistance company as soon as possible; eligible evacuation or repatriation generally requires its medical assessment and approval. Self-arranged flights may not be reimbursed.
 - Pre-existing conditions and excluded activities apply to these services just as they do to other medical claims. You can find more details in our guide on [pre-existing conditions](key:pre-existing).
-- Travellers visiting remote destinations, such as the [Maldives](key:maldives), [Indonesia](key:indonesia), or mountainous regions, face a higher risk of needing evacuation, which often carries a higher price tag.
+- Travellers visiting remote destinations, such as the Maldives, Indonesia, or mountainous regions, face a higher risk of needing evacuation, which often carries a higher price tag.
 
 ## Final Advice for Travellers
 

@@ -6,7 +6,7 @@ seoTitle: "Seguro de cancelación vs. seguro de viaje: qué elegir"
 description: "Descubre cuándo es suficiente un seguro de cancelación y cuándo necesitas la protección integral de un seguro de viaje completo para tus desplazamientos."
 category: cancellation
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 15
 ctaLabel: Comparar cancelación y seguro completo
 compare:

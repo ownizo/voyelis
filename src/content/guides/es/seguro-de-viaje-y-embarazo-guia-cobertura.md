@@ -4,9 +4,9 @@ translationKey: pregnancy
 title: "Seguro de viaje y embarazo: coberturas y límites esenciales"
 seoTitle: "Seguro de viaje y embarazo: qué cubre y límites"
 description: "Descubre qué cubre realmente el seguro de viaje durante el embarazo. Entiende los límites de semanas, complicaciones y por qué el parto no suele estar incluido."
-category: medical
+category: health
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 41
 ctaLabel: Comparar seguros de viaje para tu viaje
 related: [pre-existing, medical-cover, cancellation]

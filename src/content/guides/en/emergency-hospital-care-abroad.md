@@ -4,11 +4,11 @@ translationKey: accident-hospital
 title: "Hospitalised abroad? Emergency help, insurer assistance and claims"
 seoTitle: "Accident or Hospital Admission Abroad: Steps and Claims"
 description: "Find out what to do after a medical emergency abroad, how to contact assistance, request payment authorisation and keep documents for your claim."
-category: claims
+category: problems
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 61
-related: [evacuation-repatriation, medical-cover, solo]
+related: [evacuation-repatriation, medical-cover]
 sources:
   - title: "GOV.UK — Foreign travel advice (all countries)"
     url: https://www.gov.uk/foreign-travel-advice
@@ -62,4 +62,4 @@ To facilitate a smooth claims process, you must retain all relevant documentatio
 - Receipts for any additional transport or accommodation costs.
 - The assistance file number provided by your insurer.
 
-For general guidance on travel safety and local requirements, consult the [GOV.UK Foreign travel advice](https://www.gov.uk/foreign-travel-advice) portal. If you are travelling alone, you may also find our guide on [solo travel insurance](key:solo) useful for understanding how assistance services can support you when you have no companion to help.
+For general guidance on travel safety and local requirements, consult the [GOV.UK Foreign travel advice](https://www.gov.uk/foreign-travel-advice) portal.

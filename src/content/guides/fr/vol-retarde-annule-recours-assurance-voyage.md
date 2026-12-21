@@ -4,7 +4,7 @@ translationKey: flight-delay-cancellation
 title: "Vol retardé ou annulé : droits des passagers et recours à l’assurance"
 seoTitle: "Vol Retardé ou Annulé : Droits et Assurance Voyage"
 description: "Vérifiez les droits actuels des passagers, la réforme applicable en octobre 2027 et les garanties d’assurance pour les pertes non remboursées."
-category: claims
+category: problems
 pubDate: 2026-11-29
 updatedDate: 2026-12-19
 readingTime: 3

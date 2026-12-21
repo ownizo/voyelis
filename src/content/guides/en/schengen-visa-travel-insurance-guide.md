@@ -4,12 +4,12 @@ translationKey: schengen
 title: "How to choose travel medical insurance for a Schengen short-stay visa"
 seoTitle: "Schengen visa medical insurance: certificate checklist"
 description: "Check the €30,000 minimum, required territory, stay dates, repatriation and multiple-entry rules before buying insurance for a uniform Schengen visa."
-category: trip-types
+category: entry
 pubDate: 2026-11-27
 readingTime: 3
 featured: true
 order: 3
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare Schengen visa insurance"
 compare:
   purpose: schengen
@@ -45,7 +45,7 @@ picks:
             - "€30,000 medical cover and Schengen certificate"
             - "Age limit shown as 69 in the checked offer; confirm eligibility"
       note: "Availability depends on age, residence and dates. These examples were returned for a search without cancellation cover. Visa refusal premium refunds are separate from trip cancellation insurance."
-related: [schengen-30k-50k, cost, schengen-family, schengen-refused, schengen-us]
+related: [cost, schengen-refused]
 sources:
   - title: "EU — Visa Code, Regulation (EC) No 810/2009 (Article 15: travel medical insurance)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
@@ -93,10 +93,18 @@ Practical tip: If your travel plans are subject to change, align your policy dat
 - Limiting coverage to only the country where you are applying, rather than the entire Schengen Area.
 - Providing dates that do not match your flight reservations or the full duration of your trip.
 - Relying on [credit card travel insurance](key:credit-card) without verifying that the certificate, covered travellers, territory and €30,000 minimum satisfy the consulate.
-- Neglecting to include every family member on the certificate, which is a common error for [family applications](key:schengen-family).
+- Neglecting to include every family member on the certificate, which is a common error for family applications.
 
 ## Beyond the Legal Minimum
 
 The €30,000 limit is a legal minimum, not a guarantee that all medical costs will be met. Compare higher medical limits, inpatient and outpatient benefits, exclusions, excesses and repatriation terms for your circumstances.
 
-For more detailed guidance, see our resources on [choosing between 30,000 and 50,000 limits](key:schengen-30k-50k) and [what to do if your visa is refused](key:schengen-refused).
+For more detailed guidance, see [what to do if your visa is refused](key:schengen-refused).
+
+## €30,000 or €50,000, and family applications
+
+**The legal minimum is €30,000.** The Visa Code gives no preference to €50,000. A higher limit is about your own protection: compare sublimits, repatriation and exclusions, not only the headline figure.
+
+**Every applicant must be named.** A group certificate works if it lists each traveller, babies included, exactly as in the passport, and covers each person's own dates. A relative or host may buy the policy; price and eligibility then depend on where the visitors live, not the host.
+
+**Some family members of EU citizens are exempt.** Those who qualify under EU free-movement law, and accompany or join the EU citizen in another member state, do not have to prove insurance.

@@ -6,14 +6,14 @@ seoTitle: "Assurance Annulation : Motifs Listés, Justifiés ou CFAR"
 description: "Distinguez les garanties annulation sur motifs listés, toutes causes justifiées et sans motif. Vérifiez les preuves, plafonds, franchises et délais."
 category: cancellation
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 10
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer les garanties annulation"
 compare:
   cancellation: true
-related: [cfar, cancellation, cancellation-only-vs-full, fear-of-travelling]
+related: [cfar, cancellation, cancellation-only-vs-full]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -80,4 +80,8 @@ Lorsque l’information est disponible, comparez le type de garantie indiqué, p
 
 ## À lire aussi
 
-Pour approfondir, consultez nos guides sur [l’annulation sans motif](key:cfar), [l’arbitrage entre annulation seule ou multirisque](key:cancellation-only-vs-full) et [l’assurance en cas d’annulation par peur](key:fear-of-travelling).
+Pour approfondir, consultez nos guides sur [l’annulation sans motif](key:cfar) et [l’arbitrage entre annulation seule ou multirisque](key:cancellation-only-vs-full).
+
+## Annuler parce que l’on a peur de partir
+
+La peur seule n’est pas un motif couvert, même avec une garantie « toutes causes justifiées ». Trois cas changent la donne : certains contrats interviennent si les autorités déconseillent la destination après la souscription ; [l’annulation sans motif](key:cfar) rembourse un pourcentage ; et un certificat médical d’inaptitude au voyage peut être retenu, sous réserve des règles sur les antécédents.

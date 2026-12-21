@@ -21,7 +21,6 @@
     ],
     "shortcuts": [
         { "name": "Compare travel insurance", "url": "/compare?source=pwa", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
-        { "name": "Reiseversicherung vergleichen", "url": "/de/vergleich?source=pwa", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
         { "name": "Comparer les assurances voyage", "url": "/fr/comparer?source=pwa", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
         { "name": "Comparar seguros de viaje", "url": "/es/comparar?source=pwa", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
     ]

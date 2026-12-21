@@ -4,12 +4,12 @@ translationKey: when-to-buy
 title: "When to buy travel insurance: booking deadlines and when cover starts"
 seoTitle: "When to Buy Travel Insurance: Cancellation Deadlines"
 description: "Check the best time to buy before departure, when cancellation cover takes effect, exclusions for known events and rules for late purchase."
-category: buying
+category: choosing
 pubDate: 2026-11-29
 readingTime: 3
 order: 71
 ctaLabel: Compare travel insurance for your booking
-related: [cancellation, buy-abroad, natural-disasters, early-booking-summer]
+related: [cancellation, buy-abroad, unrest-war]
 compare:
   purpose: leisure
 quoteWidget: true
@@ -43,7 +43,7 @@ Securing travel insurance is a critical step in your trip planning. The timing m
 The most effective time to purchase your policy is the moment you pay your first non-refundable deposit. Whether you are booking a flight, a hotel, or a tour, this initial payment marks the start of your financial risk.
 
 *   **Cancellation timing:** Buying at booking can protect eligible costs once cancellation cover takes effect, if you selected it. Illness, injury or family emergencies must meet the specified terms and exclusions.
-*   **Mitigating Known Events:** Insurance is designed to protect against the unknown. If you purchase your policy after a specific event, such as a [natural disasters](key:natural-disasters) announcement, a strike, or a named storm, that event is typically excluded from your coverage. Buying before an event becomes known avoids some exclusions, but an event is only covered if it meets the policy terms.
+*   **Mitigating Known Events:** Insurance is designed to protect against the unknown. If you purchase your policy after a specific event, such as a [natural disasters](key:unrest-war) announcement, a strike, or a named storm, that event is typically excluded from your coverage. Buying before an event becomes known avoids some exclusions, but an event is only covered if it meets the policy terms.
 *   **Policy Deadlines:** Be aware that some insurers impose strict deadlines. They may require you to purchase your policy within a specific number of days after your initial booking to qualify for full cancellation benefits.
 
 ## Understanding Coverage Timing

@@ -3,12 +3,12 @@ lang: fr
 translationKey: what-it-covers
 title: "Que couvre une assurance voyage ? Garanties, plafonds et exclusions"
 description: "Comprenez les garanties de frais médicaux, rapatriement, annulation et bagages. Comparez leurs limites et exclusions selon votre destination et votre séjour."
-category: essentials
+category: choosing
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: true
 order: 1
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer les garanties des assurances voyage"
 related: [medical-cover, evacuation-repatriation, cancellation, how-to-compare]
 sources:
@@ -91,3 +91,7 @@ Pour les produits concernés, demandez l'IPID (document d'information normalisé
 ## À lire aussi
 
 Pour aller plus loin : [quel plafond de frais médicaux](key:medical-cover), [rapatriement et évacuation](key:evacuation-repatriation), [l'assurance annulation](key:cancellation) et notre méthode pour [comparer les contrats](key:how-to-compare).
+
+## Alcool : quand il peut compromettre une prise en charge
+
+Un verre n’annule pas votre contrat, mais beaucoup de contrats excluent les accidents causés par l’alcool ou les stupéfiants. Certains écartent toute blessure survenue « sous l’emprise » ; d’autres exigent que l’alcool soit la cause de l’accident. La conduite au-delà du taux légal local est une exclusion courante. L’assureur peut demander des analyses de sang ou des témoignages.

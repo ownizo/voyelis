@@ -4,11 +4,11 @@ translationKey: ees-etias
 title: "EES, ETIAS and missed flights: border checks and insurance conditions"
 seoTitle: "EES, ETIAS and Missed Flights: Insurance and Rights"
 description: "Check the EU border system, planned ETIAS launch, missed departure conditions, passenger rights and evidence you may need if airport queues disrupt travel."
-category: claims
+category: entry
 pubDate: 2026-12-08
-readingTime: 4
+readingTime: 3
 order: 64
-related: [missed-flight, flight-delay-cancellation, schengen-us, mandatory]
+related: [missed-flight, flight-delay-cancellation, schengen, mandatory]
 sources:
   - title: "European Commission — The Entry/Exit System is fully operational (10 April 2026)"
     url: https://commission.europa.eu/news-and-media/news/more-secure-efficient-and-convenient-way-travelling-non-eu-nationals-2026-04-10_en
@@ -68,4 +68,4 @@ To mitigate the risk of disruption, consider these strategies:
 
 ## Final considerations
 
-It is important to remember that neither EES nor ETIAS checks for travel insurance, as they are not insurance requirements. Insurance remains separate; it is required for Schengen visa applicants subject to the Visa Code insurance obligation, with applicable exceptions. While Voyelis provides comparison tools to help you find coverage, please note that policies are distributed by HelloSafe or authorised partners where required and issued by insurers, not by Voyelis. For further reading, see our guides on [is travel insurance mandatory?](key:mandatory) and [Schengen insurance for US citizens](key:schengen-us).
+It is important to remember that neither EES nor ETIAS checks for travel insurance, as they are not insurance requirements. Insurance remains separate; it is required for Schengen visa applicants subject to the Visa Code insurance obligation, with applicable exceptions. While Voyelis provides comparison tools to help you find coverage, please note that policies are distributed by HelloSafe or authorised partners where required and issued by insurers, not by Voyelis. For further reading, see our guides on [is travel insurance mandatory?](key:mandatory) and [Schengen insurance for US citizens](key:schengen).

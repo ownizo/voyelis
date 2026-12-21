@@ -4,12 +4,12 @@ translationKey: when-to-buy
 title: "Cuándo contratar el seguro de viaje: ¿al reservar o más tarde?"
 seoTitle: "¿Cuándo contratar el seguro de viaje? Plazos y consejos"
 description: "Aprende el momento ideal para contratar tu seguro de viaje. Descubre por qué reservar pronto es clave para la cobertura de cancelación y qué opciones tienes si ya estás fuera."
-category: buying
+category: choosing
 pubDate: 2026-11-29
-readingTime: 1
+readingTime: 2
 order: 71
 ctaLabel: Comparar seguros para tu reserva
-related: [early-booking-summer, cancellation, buy-abroad, natural-disasters]
+related: [cancellation, buy-abroad, unrest-war]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

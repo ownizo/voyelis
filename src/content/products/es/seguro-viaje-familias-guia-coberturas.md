@@ -10,7 +10,7 @@ order: 1
 ctaLabel: Comparar seguros de viaje para familias
 compare:
   purpose: leisure
-related: [what-it-covers, cancellation, medical-cover, pregnancy, annual, schengen-family]
+related: [what-it-covers, cancellation, medical-cover, pregnancy, annual, schengen]
 sources:
   - title: "Comisión Europea — Tarjeta Sanitaria Europea"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es
@@ -48,7 +48,7 @@ Al comparar opciones, presta atención a los siguientes puntos:
 - Causas de cancelación: Asegúrate de que la enfermedad de un hijo o el despido de un progenitor sean causas cubiertas. Consulta los detalles en el [seguro de cancelación](key:cancellation).
 - Embarazo: Si viajas esperando un bebé, revisa las condiciones específicas del [seguro de viaje y embarazo](key:pregnancy).
 - Frecuencia de viajes: Si realizáis varias escapadas o vacaciones escolares al año, una [póliza anual](key:annual) suele ser más eficiente.
-- Requisitos de visado: Si algún miembro de la familia requiere visado, infórmate sobre las [solicitudes familiares](key:schengen-family) para el espacio Schengen.
+- Requisitos de visado: Si algún miembro de la familia requiere visado, infórmate sobre las [solicitudes familiares](key:schengen) para el espacio Schengen.
 
 La Tarjeta Sanitaria Europea, si tienes derecho a ella, permite acceder a asistencia pública médicamente necesaria durante estancias temporales según las condiciones y costes locales. No incluye repatriación ni asistencia privada. Puedes consultar más información en la [Comisión Europea](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es) o en la [OCU](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
 

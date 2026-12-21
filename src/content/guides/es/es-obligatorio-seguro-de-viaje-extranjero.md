@@ -4,10 +4,10 @@ translationKey: mandatory
 title: "¿Es obligatorio contratar un seguro de viaje para viajar al extranjero?"
 seoTitle: "¿Es obligatorio el seguro de viaje? Guía de requisitos"
 description: "Descubre en qué países es obligatorio el seguro de viaje, qué visados lo exigen y por qué sigue siendo esencial incluso cuando no es un requisito legal de entrada."
-category: buying
+category: entry
 pubDate: 2026-11-29
 updatedDate: 2026-12-20
-readingTime: 4
+readingTime: 3
 order: 72
 related: [schengen, uae, worth-it, ees-etias]
 sources:

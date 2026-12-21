@@ -10,7 +10,7 @@ order: 5
 ctaLabel: Comparer les assurances long séjour
 compare:
   purpose: nomad
-related: [backpackers, extend-abroad, annual, medical-cover, buy-abroad, pre-existing]
+related: [backpackers, buy-abroad, annual, medical-cover, pre-existing]
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -36,7 +36,7 @@ Pour tout voyage d'une durée de trois mois ou plus, il est impératif de souscr
 2. **Zonage géographique :** Sélectionnez une zone couvrant l'ensemble de vos destinations. L'inclusion des États-Unis et du Canada, souvent plus onéreuse, ne doit être choisie que si vous prévoyez effectivement d'y séjourner.
 3. **Plafond médical :** La probabilité d'un pépin de santé augmente avec la durée du séjour. Référez-vous à [quel plafond de frais médicaux](key:medical-cover) pour calibrer votre protection.
 4. **Clauses de retour :** Certains contrats sont résiliés automatiquement dès que vous posez le pied dans votre pays de résidence. Vérifiez cette condition avant de signer.
-5. **Flexibilité :** Anticipez la possibilité de [prolonger son assurance à l’étranger](key:extend-abroad) si vous décidez de prolonger votre aventure.
+5. **Flexibilité :** Anticipez la possibilité de [prolonger son assurance à l’étranger](key:buy-abroad) si vous décidez de prolonger votre aventure.
 
 ## Comparatif : Long séjour vs Contrat annuel
 

@@ -3,14 +3,14 @@ lang: es
 translationKey: credit-card
 title: "Seguro de viaje con tarjeta de crédito: ¿es suficiente para tu tranquilidad?"
 description: "Analizamos si el seguro de tu tarjeta de crédito basta para viajar o si necesitas una póliza adicional. Descubre límites, condiciones de pago y riesgos comunes."
-category: essentials
+category: choosing
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 3
 featured: false
 order: 7
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar un seguro de viaje específico"
-related: [annual, cost, what-it-covers, medical-cover, two-policies]
+related: [annual, cost, what-it-covers, medical-cover]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
@@ -85,6 +85,10 @@ Si la cobertura médica de tu tarjeta es adecuada, podrías optar por un seguro 
 
 ## Recursos adicionales
 
-Para profundizar, compara las ventajas de una [póliza anual](key:annual), analiza [cuánta cobertura médica necesitas](key:medical-cover) y descubre si es posible [tener dos seguros](key:two-policies) simultáneamente.
+Para profundizar, compara las ventajas de una [póliza anual](key:annual) y analiza [cuánta cobertura médica necesitas](key:medical-cover).
 
-Revisa también la [guía de Revolut en España](key:revolut-travel-spain) o utiliza nuestro [comparador de límites y franquicias de tus documentos](/es/herramientas-viaje/comparador-seguros-tarjetas). Recuerda que las condiciones dependen exclusivamente del emisor y del producto financiero contratado. Para más información sobre la normativa europea, puedes consultar el [Reglamento de Ejecución (UE) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj) sobre el documento de información normalizado (IPID) o las recomendaciones de la [OCU sobre seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+Utiliza también nuestra [herramienta para comparar tu tarjeta con tu viaje](/es/herramientas-viaje/comparador-seguros-tarjetas). Recuerda que las condiciones dependen exclusivamente del emisor y del producto financiero contratado. Para más información sobre la normativa europea, puedes consultar el [Reglamento de Ejecución (UE) 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj) sobre el documento de información normalizado (IPID) o las recomendaciones de la [OCU sobre seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+
+## ¿Se puede combinar la tarjeta con una segunda póliza?
+
+Sí, tener dos pólizas es legal. Resulta útil cuando la segunda cubre una carencia, como un límite médico mayor o la [cancelación sola](key:cancellation-only-vs-full). Es dinero perdido si ambas cubren lo mismo: no puedes recibir más que tu pérdida real. Informa a cada aseguradora de la existencia de la otra.

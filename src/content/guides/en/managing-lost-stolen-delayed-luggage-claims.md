@@ -4,11 +4,11 @@ translationKey: luggage
 title: "Lost, delayed or stolen luggage: airline claims and insurance"
 seoTitle: "Lost luggage and travel insurance: how to claim"
 description: "Report missing luggage, check airline liability and claim deadlines, and find out which costs a travel insurance policy may reimburse."
-category: claims
+category: problems
 pubDate: 2026-11-29
 readingTime: 3
 order: 62
-related: [flight-delay-cancellation, passport, how-to-compare]
+related: [flight-delay-cancellation, how-to-compare]
 sources:
   - title: "Your Europe — Air passenger rights: lost, delayed or damaged luggage"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm
@@ -19,7 +19,7 @@ faqs:
     a: Under the Montreal Convention, you must complain in writing within 7 days for damaged baggage and within 21 days of receiving delayed baggage. Insurers also have their own reporting deadlines.
   - q: Is a stolen phone covered?
     a: It depends on the contract. Check whether phones are insured, single-item limits, any excess, theft exclusions and the deadline for police and insurer notifications.
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 If checked baggage fails to arrive or arrives damaged, report the incident to your airline. If belongings are stolen elsewhere, report the theft to local police and your insurer. A policy with baggage cover may contribute towards necessary purchases, lost belongings or theft, subject to the contract and any compensation from the carrier.
@@ -61,8 +61,17 @@ To support your claim, keep a comprehensive file of all relevant evidence. This 
 - A formal police report for any items stolen during your trip.
 - All correspondence between you and the airline regarding the incident.
 
-If your travel documents were stolen alongside your luggage, please refer to our guidance on [stolen passport abroad](key:passport) for immediate steps to take.
+If your travel documents were stolen alongside your luggage, follow the passport steps at the end of this guide.
 
 ## Practical Advice for Travellers
 
 If you are travelling with expensive equipment, such as professional cameras or high-end electronics, verify your policy's single-item limit before you depart. If your equipment is worth more than those limits, check whether separate specialist cover is available before relying on it. For older travellers or those with mobility concerns, ensure you have digital copies of all receipts and reports stored in a secure cloud account, making it easier to manage claims if physical documents are misplaced during the stress of travel.
+
+## If your passport was stolen too
+
+1. Report the theft to the local police and ask for a written report.
+2. Contact your embassy or consulate for an emergency travel document. British travellers must also [cancel the passport on GOV.UK](https://www.gov.uk/report-a-lost-or-stolen-passport).
+3. Tell your airline and accommodation if your plans change.
+4. Call your insurer's assistance line and keep every receipt.
+
+Some policies pay for the emergency document, the journey to the consulate or extra nights, up to a limit. Citizens of an EU country without a local embassy can ask another EU country's consulate about an [EU emergency travel document](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-travel-document/index_en.htm).

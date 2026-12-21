@@ -6,12 +6,12 @@ seoTitle: "Assurance voyage Turquie : soins et exclusions"
 description: "Vérifiez les droits aux soins en Turquie hors CEAM, les hôpitaux privés, la montgolfière et les exclusions liées au tourisme médical."
 category: destinations
 pubDate: 2026-11-29
-readingTime: 3
+readingTime: 2
 order: 31
 ctaLabel: Comparer les assurances voyage pour la Turquie
 compare:
   destinations: [TR]
-related: [ehic, pre-existing, natural-disasters]
+related: [ehic, pre-existing, unrest-war]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Turquie"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/turquie/
@@ -44,7 +44,7 @@ La pratique de certaines activités nécessite une attention particulière lors 
 | Montgolfière en Cappadoce | Vérifiez que l'opérateur est agréé et que l'activité est incluse |
 | Parapente à Ölüdeniz | Souvent considérée comme sport à risque, nécessite une option spécifique |
 | Sports nautiques | Jet-ski et parachute ascensionnel sont fréquemment exclus des contrats de base |
-| Séismes | Vérifiez les frais médicaux et l’interruption de séjour liés aux [catastrophes naturelles](key:natural-disasters) |
+| Séismes | Vérifiez les frais médicaux et l’interruption de séjour liés aux [catastrophes naturelles](key:unrest-war) |
 | Problèmes digestifs | Vérifiez les soins d’urgence, exclusions et franchise |
 
 ## Conseils pour les profils spécifiques

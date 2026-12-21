@@ -4,10 +4,10 @@ translationKey: schengen-refused
 title: "Visado Schengen denegado: qué hacer con tu seguro de viaje"
 seoTitle: "Visado Schengen denegado: devolución de prima y recurso"
 description: "Si te deniegan el visado Schengen, descubre si puedes recuperar la prima de tu seguro, cómo interpretar la carta de denegación y qué pasos seguir para una nueva solicitud."
-category: visas
+category: entry
 pubDate: 2026-11-29
 updatedDate: 2026-12-20
-readingTime: 3
+readingTime: 2
 order: 87
 ctaLabel: Comparar seguros para el visado Schengen
 compare:
@@ -44,7 +44,7 @@ picks:
             - "30.000 € de gastos médicos y certificado Schengen"
             - "Límite de 69 años en oferta consultada; confirma elegibilidad"
       note: "La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación."
-related: [schengen, schengen-30k-50k, schengen-family, cancellation]
+related: [schengen, cancellation]
 sources:
   - title: "UE — Código de visados, Reglamento (CE) n.º 810/2009 (art. 32: denegación de visado y recurso)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj
@@ -84,7 +84,7 @@ Las pérdidas por reservas no recuperables derivadas de una denegación pueden e
 
 ## Si la denegación fue por motivos del seguro
 
-Si el motivo citado en la carta es la insuficiencia del seguro, verifica que tu certificado cumpla con los estándares obligatorios: una cobertura mínima de 30.000 €, validez en todo el territorio Schengen, cobertura de repatriación y asistencia hospitalaria de urgencia. Para profundizar en los requisitos técnicos, consulta nuestra comparativa sobre si elegir [30.000 € o 50.000 €](key:schengen-30k-50k) y revisa la [guía principal del seguro Schengen](key:schengen). Si viajas con acompañantes, infórmate sobre las [solicitudes familiares](key:schengen-family).
+Si el motivo citado en la carta es la insuficiencia del seguro, verifica que tu certificado cumpla con los estándares obligatorios: una cobertura mínima de 30.000 €, validez en todo el territorio Schengen, cobertura de repatriación y asistencia hospitalaria de urgencia. Para profundizar en los requisitos técnicos, consulta nuestra comparativa sobre si elegir [30.000 € o 50.000 €](key:schengen) y revisa la [guía principal del seguro Schengen](key:schengen). Si viajas con acompañantes, infórmate sobre las [solicitudes familiares](key:schengen).
 
 ## Recursos y nuevas solicitudes
 
