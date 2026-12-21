@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 4
 featured: false
 order: 9
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer les contrats avec garantie annulation"
 compare:
   cancellation: true
@@ -31,6 +31,8 @@ faqs:
 ---
 
 « Finalement, je n’ai plus envie de partir. » Aucune assurance annulation classique ne rembourse ce cas de figure. L’option « cancel for any reason » (CFAR), ou annulation sans motif, est conçue précisément pour répondre à cette situation. Toutefois, elle impose des conditions strictes qu'il est indispensable de maîtriser avant de s'y fier.
+
+Pour les bases (délais, plafonds, remboursement), commencez par notre guide principal de l’[assurance annulation voyage](key:cancellation).
 
 ## Qu'est-ce que l'annulation sans motif ?
 

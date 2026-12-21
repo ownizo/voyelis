@@ -1,8 +1,8 @@
 ---
 lang: fr
 translationKey: cancellation-reasons
-title: "Assurance annulation : motifs listés, toutes causes justifiées ou sans motif"
-seoTitle: "Assurance Annulation : Motifs Listés, Justifiés ou CFAR"
+title: "Motifs d’annulation couverts : listés, toutes causes justifiées ou sans motif"
+seoTitle: "Motifs d’annulation couverts : listés, justifiés ou CFAR"
 description: "Distinguez les garanties annulation sur motifs listés, toutes causes justifiées et sans motif. Vérifiez les preuves, plafonds, franchises et délais."
 category: cancellation
 pubDate: 2026-11-27
@@ -29,6 +29,8 @@ faqs:
 ---
 
 Deux contrats d'assurance peuvent afficher « annulation incluse » et réagir de manière radicalement différente le jour où vous devez annuler. La différence majeure réside dans les **motifs** qui déclenchent le remboursement. Voyelis présente des offres distribuées par HelloSafe ; les garanties et exclusions relèvent des conditions de chaque assureur.
+
+Pour les bases (délais, plafonds, remboursement), commencez par notre guide principal de l’[assurance annulation voyage](key:cancellation).
 
 ## 1. Les motifs garantis : la sécurité par la liste
 

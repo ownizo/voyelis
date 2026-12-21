@@ -183,7 +183,7 @@
     }
 
     .prose-vy blockquote {
-        @apply my-10 border-l-4 border-lagoon pl-6 font-serif text-2xl leading-snug text-ink italic;
+        @apply my-8 rounded-2xl border border-lagoon/25 bg-lagoon/5 p-5 text-[17px] leading-relaxed text-ink sm:p-7;
     }
 
     .prose-vy table {

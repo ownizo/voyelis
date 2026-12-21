@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 4
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare travel insurance for the USA"
 compare:
   destinations: [US]
@@ -54,7 +54,7 @@ On Voyelis, select the United States and review medical limits for the offers av
 Before purchasing, carefully review the policy wording regarding the following:
 
 - [Pre-existing conditions](key:pre-existing): Answer health questions accurately and verify whether chronic or pre-existing conditions are accepted. Failure to make required disclosures can affect claims.
-- Age limits: Some insurers increase premiums or reduce coverage levels for travellers above a certain age.
+- Age limits: Some insurers increase premiums or stop accepting travellers above a certain age. We recorded [US medical cover limits and prices for seniors](key:usa-over-65).
 - Activities: High-risk pursuits, such as skiing in Colorado, hiking in national parks or scuba diving, may require additional coverage options.
 - [Rental car](key:rental-car) usage: Travel insurance generally does not cover the rental car itself. Always check your rental agreement for collision and liability coverage.
 

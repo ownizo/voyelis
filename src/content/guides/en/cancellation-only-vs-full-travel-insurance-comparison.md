@@ -22,10 +22,12 @@ faqs:
     a: Only if you already have solid medical and repatriation cover from another source, for example an annual policy or a premium card with high limits. Otherwise you are protected before departure but not during the trip.
   - q: Can I buy cancellation cover on its own on Voyelis?
     a: Yes. Choose the “Cancellation only” trip type; the comparison then shows offers designed to protect the cost of the trip.
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 Choosing the right level of travel insurance is essential for protecting your finances. Cancellation-only policies may protect eligible non-refundable costs. Comprehensive travel insurance can add cover during the trip, but the benefits, limits and exclusions vary.
+
+For the basics, such as deadlines and refunds, start with our main guide to [trip cancellation insurance](key:cancellation).
 
 ### Understanding the core differences
 

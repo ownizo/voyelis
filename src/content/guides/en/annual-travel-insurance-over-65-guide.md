@@ -58,7 +58,7 @@ faqs:
     a: "Some policies may be available. The French Go Annual catalogue excludes unstable conditions; Safe World in France excludes prior conditions following hospitalisation within six months before departure. Check each local contract and obtain confirmation."
   - q: "Is annual cover cheaper than single trips after 65?"
     a: "It depends on the prices and equivalent benefits for your planned trips. Check the maximum days per trip and age limit at renewal."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 Finding the right annual multi-trip travel insurance after 65 requires careful planning, as age limits for these policies are typically more restrictive than those for single-trip alternatives. While annual cover offers convenience for frequent travellers, it is essential to understand the specific constraints regarding your age and medical history.
@@ -75,13 +75,13 @@ Annual policies generally have lower maximum age thresholds compared to single-t
 | Go Annual (Mutuaide) | FR example | 79 | 90 | Unstable conditions excluded |
 | Secure Annual (IMA Assurances) | FR example | 74 | 90 | Pre-existing conditions excluded after relapse within six months before purchase |
 
-Hypothetical quotes on 19 December 2026 for Spain, starting 1 March 2027, with no cancellation option selected: a UK resident at 70 and at 79 received one offer each, Safe World at £338.67. French residents aged 70 received three offers (Go Annual €318.66, Secure Annual €338.95, Safe World €389.85); at 79, the first and last were returned at the same prices. This does not establish availability across other markets or trips.
+Hypothetical quotes on 19 December 2026 for Spain, starting 1 March 2027, with no cancellation option selected: a UK resident at 70 and at 79 received one offer each, Safe World at £338.67. French residents aged 70 received three offers (Go Annual €318.66, Secure Annual €338.95, Safe World €389.85); at 79, the first and last were returned at the same prices. At 65, the same Safe World policy cost £338.26 on 10 December 2026, against £39.22 for the cheapest 14-day trip to Spain, so nine such trips would cost more than a year of cover. This does not establish availability across other markets or trips.
 
 ## Is Annual Cover Right for You?
 
 An annual plan may be economical, but the break-even point depends on prices and equivalent benefits. Compare actual quotes for your planned trips. However, you must ensure your travel habits align with the policy terms:
 
-* Trip Duration: The policies listed above cap each individual trip at 90 days. If you plan to travel for longer periods, a single-trip policy may be more appropriate.
+* Trip Duration: The policies listed above cap each individual trip at 90 days. For a whole winter away, compare the cost of [30, 60 and 90 days abroad](key:long-stay-over-65); a single policy was cheaper in our quotes.
 * Cancellation Cover: If cancellation cover is included, check which bookings qualify and the limit per trip.
 * Frequency: If you only take one long trip per year, a single-trip policy is often simpler to manage. For those aged 80 and above, please refer to our specific guide on [travel insurance over 80](key:over-80).
 

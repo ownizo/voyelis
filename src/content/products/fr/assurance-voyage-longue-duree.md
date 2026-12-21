@@ -23,12 +23,12 @@ faqs:
     a: "Certains assureurs acceptent une prolongation avant échéance, sous conditions. Un nouveau contrat souscrit depuis l’étranger n’est pas toujours accessible et peut comporter un délai de carence."
   - q: Que se passe-t-il si je rentre en cours de voyage ?
     a: "Les règles varient : certains contrats long séjour autorisent de courts retours, d’autres prennent fin. Lisez la clause sur les retours avant de souscrire."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 ## Choisir une protection adaptée aux longs séjours
 
-Pour tout voyage d'une durée de trois mois ou plus, il est impératif de souscrire un contrat couvrant l'intégralité de votre séjour en une seule fois. Les assurances voyage classiques ou les contrats annuels imposent souvent des limites de 30 à 90 jours par déplacement, ce qui rend ces options inadaptées aux longs périples. Assurez-vous de vérifier la durée maximale autorisée, les conditions de retour dans votre pays de résidence, les possibilités de prolongation depuis l'étranger ainsi que les plafonds de frais médicaux, qui doivent être adaptés au coût de la santé dans vos pays de destination. Notez que ce guide traite des voyages de loisirs ; si vous exercez une activité professionnelle, consultez [l’assurance nomade digital](product:digital-nomad).
+Pour tout voyage d'une durée de trois mois ou plus, il est impératif de souscrire un contrat couvrant l'intégralité de votre séjour en une seule fois. Les assurances voyage classiques ou les contrats annuels imposent souvent des limites de 30 à 90 jours par déplacement, ce qui rend ces options inadaptées aux longs périples. Assurez-vous de vérifier la durée maximale autorisée, les conditions de retour dans votre pays de résidence, les possibilités de prolongation depuis l'étranger ainsi que les plafonds de frais médicaux, qui doivent être adaptés au coût de la santé dans vos pays de destination. Notez que ce guide traite des voyages de loisirs ; si vous exercez une activité professionnelle, consultez [l’assurance nomade digital](product:digital-nomad). Après 65 ans, comparez les [prix de 30 et 90 jours pour un hiver au soleil](key:long-stay-over-65).
 
 ## Les étapes clés pour votre souscription
 

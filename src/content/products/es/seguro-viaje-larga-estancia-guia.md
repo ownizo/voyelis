@@ -23,10 +23,10 @@ faqs:
     a: "Depende de la póliza. Solicita la ampliación antes del vencimiento y obtén confirmación. Si no es posible, puede haber productos que admitan contratación desde el extranjero, sujetos a elegibilidad, carencia y exclusiones."
   - q: ¿Qué pasa si vuelvo a casa a mitad del viaje?
     a: "Depende: algunas pólizas de larga estancia permiten regresos cortos y otras terminan. Lee la cláusula de viajes a casa antes de contratar."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ---
 
-Para viajes de tres meses o más, es fundamental seleccionar una póliza diseñada específicamente para cubrir todo el periodo de forma ininterrumpida. Las pólizas anuales multiviaje suelen imponer límites de estancia por cada viaje, generalmente situados entre 30 y 90 días, lo cual puede dejarte desprotegido si tu estancia supera estos plazos. Si tu objetivo es trabajar mientras viajas, te recomendamos consultar nuestra guía sobre el [seguro para nómadas digitales](product:digital-nomad).
+Para viajes de tres meses o más, es fundamental seleccionar una póliza diseñada específicamente para cubrir todo el periodo de forma ininterrumpida. Las pólizas anuales multiviaje suelen imponer límites de estancia por cada viaje, generalmente situados entre 30 y 90 días, lo cual puede dejarte desprotegido si tu estancia supera estos plazos. Si tu objetivo es trabajar mientras viajas, te recomendamos consultar nuestra guía sobre el [seguro para nómadas digitales](product:digital-nomad). Si tienes más de 65 años y pasas fuera el invierno, compara [precios de 30 y 90 días](key:long-stay-over-65).
 
 ## Criterios para elegir tu cobertura de larga estancia
 

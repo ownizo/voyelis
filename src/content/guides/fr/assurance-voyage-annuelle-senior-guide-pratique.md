@@ -55,7 +55,7 @@ faqs:
     a: "Des offres peuvent exister. Go Annual exclut notamment les affections non stabilisées ; Safe World en France exclut les affections préexistantes après hospitalisation dans les six mois avant le départ. Faites confirmer votre situation."
   - q: "L’annuelle est-elle moins chère que plusieurs contrats au voyage après 65 ans ?"
     a: "Cela dépend des tarifs, des destinations et des garanties. Comparez les coûts à garanties équivalentes et vérifiez durée, âge et renouvellement."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -72,6 +72,10 @@ Les exemples du catalogue indiquent des limites de 74 ou 79 ans ; vérifiez la d
 | Safe World (Mutuaide) | Exemples FR et UK | 79 ans | 90 | Catalogue FR : exclusion après hospitalisation dans les six mois avant départ |
 | Go Annual (Mutuaide) | Exemple FR | 79 ans | 90 | Affections non stabilisées exclues |
 | Secure Annual (IMA Assurances) | Exemple FR | 74 ans | 90 | Affections préexistantes exclues en cas de rechute dans les six mois avant achat |
+
+## Exemples de prix à 70 et 79 ans
+
+Devis hypothétiques du 19 décembre 2026 pour un résident français, Espagne, début le 1er mars 2027, sans option annulation. À 70 ans : Go Annual 318,66 €, Secure Annual 338,95 € et Safe World 389,85 €. À 79 ans, Go Annual et Safe World restaient proposés aux mêmes prix. Pour un seul hivernage, comparez avec [un contrat de 30 ou 90 jours](key:long-stay-over-65).
 
 ## Quand privilégier l’assurance annuelle ?
 

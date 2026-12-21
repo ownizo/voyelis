@@ -22,10 +22,12 @@ faqs:
     a: Seulement si vous avez déjà une bonne couverture frais médicaux et rapatriement, par un contrat annuel ou une carte haut de gamme. Sinon, vous êtes protégé avant le départ mais pas pendant le voyage.
   - q: Peut-on comparer l’annulation seule sur Voyelis ?
     a: "Oui, choisissez le type de voyage « Annulation seule » : le comparateur affiche les offres destinées à protéger le prix du voyage."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 Choisir entre une assurance annulation seule et une formule multirisque est une étape cruciale pour sécuriser votre budget et votre santé. L’assurance annulation peut rembourser des frais non récupérables lorsque le motif est prévu au contrat. Une formule multirisque peut ajouter des garanties pendant le séjour, selon ses propres conditions. Voici comment orienter votre décision selon votre profil et votre destination.
+
+Pour les bases (délais, plafonds, remboursement), commencez par notre guide principal de l’[assurance annulation voyage](key:cancellation).
 
 ## Comparatif des garanties
 

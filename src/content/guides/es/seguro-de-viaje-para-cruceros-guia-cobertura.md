@@ -11,7 +11,7 @@ order: 52
 ctaLabel: Comparar seguros para cruceros
 compare:
   purpose: cruise
-related: [evacuation-repatriation, missed-flight, cancellation]
+related: [cruise-over-65, evacuation-repatriation, missed-flight, cancellation]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -22,7 +22,7 @@ faqs:
     a: Algunas pólizas pagan el viaje para incorporarte en el siguiente puerto si pierdes la salida por una causa cubierta, como un vuelo retrasado. Llega el día antes si puedes.
   - q: ¿Cubre el confinamiento en el camarote?
     a: "Algunas pólizas de crucero pagan una cantidad diaria si el médico de a bordo te confina en el camarote. Es una cobertura específica: comprueba si está incluida."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ---
 
 La atención médica a bordo de un crucero se factura como privada y las emergencias graves pueden requerir evacuaciones marítimas extremadamente costosas. Al planificar tu viaje, es fundamental seleccionar una póliza que incluya específicamente la cobertura para cruceros, priorizando límites altos en gastos médicos, rescate en el mar y protección ante la pérdida de la salida.
@@ -52,4 +52,4 @@ Dado que los cruceros suelen reservarse con gran antelación, los gastos de canc
 
 ## Recomendaciones finales
 
-Al utilizar nuestro comparador, asegúrate de seleccionar el tipo de viaje "crucero". Esto permitirá que las ofertas presentadas consideren las particularidades de la vida a bordo. Antes de fijarte únicamente en el precio, verifica que los límites de evacuación y las garantías por pérdida de salida sean suficientes para tu tranquilidad. Para más información sobre asistencia en viaje, puedes consultar las recomendaciones de la [OCU](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
+Al utilizar nuestro comparador, asegúrate de seleccionar el tipo de viaje "crucero". Esto permitirá que las ofertas presentadas consideren las particularidades de la vida a bordo. Antes de fijarte únicamente en el precio, verifica que los límites de evacuación y las garantías por pérdida de salida sean suficientes para tu tranquilidad. Si tienes 65 años o más, mira los [precios y la edad límite para cruceros](key:cruise-over-65). Para más información sobre asistencia en viaje, puedes consultar las recomendaciones de la [OCU](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).

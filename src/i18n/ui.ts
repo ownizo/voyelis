@@ -4,7 +4,7 @@ import type { Locale } from './routes';
 
 const en = {
     meta: {
-        homeTitle: "Senior Travel Insurance Over 65, 70, 80 & 90 | Voyelis",
+        homeTitle: "Voyelis | Compare Senior Travel Insurance Online",
         homeDescription:
             "Compare travel insurance for seniors aged 65, 70, 80 and 90+. Check live prices, age limits, medical cover and exclusions before buying.",
         skip: 'Skip to content'
@@ -17,8 +17,8 @@ const en = {
     langSuggest: { text: 'This page is also available in English.', go: 'Switch', dismiss: 'Dismiss' },
     home: {
         eyebrow: "Travel insurance for older travellers",
-        title: "Travel insurance for seniors",
-        accent: "over 65, 70, 80 & 90",
+        title: "The travel insurance comparison",
+        accent: "for senior travellers",
         intro: "Compare offers for your actual age and country of residence, including medical limits, exclusions and repatriation. Availability varies by traveller and trip.",
         trust: ['Free comparison without a name or phone number', 'Compare available offers from several insurers', 'Review the policy documents before choosing'],
         formTitle: 'See my price',
@@ -54,15 +54,15 @@ const en = {
         typesEyebrow: "Travel in retirement",
         typesTitle: "Find cover",
         typesAccent: "for your plans",
-        types: [["Over 65 and 70", "Check age limits, medical cover and exclusions.", "product:senior"], ["Over 80 and 90", "Check offers for your exact age and residence.", "key:over-80"], ["Annual multi-trip", "Compare maximum trip length and age conditions.", "key:annual-over-65"], ["Pre-existing conditions", "Check disclosure rules and policy exclusions.", "key:pre-existing"], ["Cruise holidays", "Check cruise-specific exclusions and evacuation.", "key:cruise"], ["Long stays", "Check maximum stay duration and eligibility.", "product:long-stay"]],
+        types: [["Over 65 and 70", "Check age limits, medical cover and exclusions.", "product:senior"], ["Over 80 and 90", "Check offers for your exact age and residence.", "key:over-80"], ["Annual multi-trip", "Compare maximum trip length and age conditions.", "key:annual-over-65"], ["Pre-existing conditions", "Check disclosure rules and policy exclusions.", "key:pre-existing"], ["Heart and blood pressure", "What “stable” means and what to declare.", "key:heart-conditions"], ["Cruises", "Prices from 65 to 80 and evacuation from the ship.", "key:cruise-over-65"], ["United States", "Quotes and medical limits from 65 to 85.", "key:usa-over-65"], ["Winter sun and long stays", "What 30, 60 and 90 days cost.", "key:long-stay-over-65"], ["For your parents", "How to buy a policy for them, step by step.", "key:parents"]],
         guidesEyebrow: 'Practical guides',
         guidesTitle: 'Know what to check',
         guidesAccent: 'before you book',
         guidesAll: 'Explore all guides',
         faqTitle: "Senior travel insurance questions",
         faqs: [
-            ["Can I find cover at age 80 or 90?", "Some offers may accept older travellers. Compare using your actual age and country of residence; the results and policy conditions determine eligibility."],
-            ["Does insurance cover existing medical conditions?", "It depends on the policy and the condition. Check exclusions, stability requirements and disclosure rules with the insurer. Never assume a condition is covered."],
+            ["Can I buy travel insurance for my parents?", "Yes. You can compare and pay, but they must agree and the medical answers must be theirs. Follow our guide on [how to buy travel insurance for elderly parents](key:parents)."],
+            ["Where do I find prices for my age?", "Prices at 65, 70 and 75 are on our [senior page](product:senior). Those at 80 and 85 are in the [over 80 guide](key:over-80)."],
             ['Who sells the insurance compared on Voyelis?', 'HelloSafe (HELLO SAFE SAS), a regulated insurance broker registered in France with ORIAS no. 21008038, handles the insurance purchase, payment and customer service. Voyelis is a digital marketing and comparison platform that brings offers together.'],
             ['Does it cost anything to compare?', 'No. The comparison is free and we do not ask for your name or telephone number. You can optionally leave an email address after seeing offers if you want a reminder.'],
             ['Can I sort offers by medical cover?', 'The comparison is provided by HelloSafe. Offers are listed by price by default, and you can sort them by cover at any time. Voyelis does not influence the order.'],
@@ -237,7 +237,7 @@ export type UI = typeof en;
 
 const fr: UI = {
     meta: {
-        homeTitle: "Assurance voyage senior 65, 70, 80 et 90 ans | Voyelis",
+        homeTitle: "Voyelis | Comparateur d’assurance voyage senior",
         homeDescription:
             "Comparez les assurances voyage seniors dès 65 ans : devis, âge limite, frais médicaux, rapatriement et exclusions.",
         skip: 'Aller au contenu'
@@ -250,8 +250,8 @@ const fr: UI = {
     langSuggest: { text: 'Cette page existe aussi en français.', go: 'Changer', dismiss: 'Fermer' },
     home: {
         eyebrow: "Assurance voyage senior",
-        title: "Assurance voyage senior",
-        accent: "65, 70, 80 et 90 ans",
+        title: "Le comparateur d’assurance voyage",
+        accent: "pour les seniors",
         intro: "Comparez les offres selon votre âge exact et votre résidence. Vérifiez les frais médicaux, exclusions et conditions de rapatriement.",
         trust: ['Comparaison gratuite, sans nom ni téléphone', 'Offres disponibles de plusieurs assureurs', 'Documents contractuels à consulter avant de choisir'],
         formTitle: 'Voir mon prix',
@@ -287,15 +287,15 @@ const fr: UI = {
         typesEyebrow: "Voyager à la retraite",
         typesTitle: "Choisissez une assurance",
         typesAccent: "adaptée à votre séjour",
-        types: [["Après 65 et 70 ans", "Vérifiez l’âge limite et les exclusions médicales.", "product:senior"], ["Après 80 et 90 ans", "Comparez selon votre âge exact et votre résidence.", "key:over-80"], ["Assurance annuelle", "Vérifiez la durée maximale de chaque voyage.", "key:annual-over-65"], ["Antécédents médicaux", "Vérifiez les déclarations et exclusions du contrat.", "key:pre-existing"], ["Croisières", "Vérifiez les exclusions et l’évacuation en mer.", "key:cruise"], ["Longs séjours", "Vérifiez la durée maximale et l’éligibilité.", "product:long-stay"]],
+        types: [["Après 65 et 70 ans", "Vérifiez l’âge limite et les exclusions médicales.", "product:senior"], ["Après 80 et 90 ans", "Comparez selon votre âge exact et votre résidence.", "key:over-80"], ["Assurance annuelle", "Vérifiez la durée maximale de chaque voyage.", "key:annual-over-65"], ["Antécédents médicaux", "Vérifiez les déclarations et exclusions du contrat.", "key:pre-existing"], ["Cœur et tension", "Ce que veut dire « stable » et quoi déclarer.", "key:heart-conditions"], ["Croisières", "Prix de 65 à 80 ans et évacuation du navire.", "key:cruise-over-65"], ["États-Unis", "Devis et plafonds médicaux de 65 à 85 ans.", "key:usa-over-65"], ["Hiver au soleil", "Ce que coûtent 30 et 90 jours.", "key:long-stay-over-65"], ["Pour vos parents", "Comment souscrire pour eux, étape par étape.", "key:parents"]],
         guidesEyebrow: 'Conseils pratiques',
         guidesTitle: 'Les points à vérifier',
         guidesAccent: 'avant de réserver',
         guidesAll: 'Consulter tous les guides',
         faqTitle: "Questions sur l’assurance voyage senior",
         faqs: [
-            ["Peut-on être assuré à 80 ou 90 ans ?", "Certaines offres peuvent accepter les voyageurs âgés. Comparez selon votre âge exact et votre résidence ; les conditions des contrats déterminent l’éligibilité."],
-            ["Les maladies préexistantes sont-elles couvertes ?", "Cela dépend du contrat et de l’affection. Vérifiez exclusions, stabilité et obligations de déclaration auprès de l’assureur."],
+            ["Puis-je souscrire pour mes parents ?", "Oui. Vous pouvez comparer et payer, mais ils doivent être d’accord et les réponses médicales doivent être les leurs. Suivez notre guide pour [assurer ses parents âgés](key:parents)."],
+            ["Où trouver les prix pour mon âge ?", "Les prix à 65 et 70 ans sont sur notre [page senior](product:senior). Ceux à 80 et 85 ans sont dans le [guide après 80 ans](key:over-80)."],
             ['Qui vend les contrats comparés sur Voyelis ?', 'HelloSafe (HELLO SAFE SAS), courtier en assurance immatriculé à l’ORIAS sous le n° 21008038, gère la souscription, le paiement et le service client. Voyelis est une plateforme de marketing digital et de comparaison qui réunit les offres.'],
             ['La comparaison est-elle payante ?', 'Non. La comparaison est gratuite et ne demande ni nom ni numéro de téléphone. Après avoir consulté les offres, vous pouvez laisser votre adresse e-mail si vous souhaitez un rappel.'],
             ['Puis-je classer les offres par couverture médicale ?', 'Le comparateur est fourni par HelloSafe. Par défaut, les offres sont affichées par prix, et vous pouvez les trier par garanties à tout moment. Voyelis n’influence pas l’ordre.'],
@@ -468,7 +468,7 @@ const fr: UI = {
 
 const es: UI = {
     meta: {
-        homeTitle: "Seguro de viaje mayores de 65, 70, 80 y 90 | Voyelis",
+        homeTitle: "Voyelis | Comparador de seguros de viaje para mayores",
         homeDescription:
             "Compara seguros de viaje para mayores de 65, 70, 80 y 90 años: precios, límites de edad, gastos médicos y exclusiones.",
         skip: 'Ir al contenido'
@@ -481,8 +481,8 @@ const es: UI = {
     langSuggest: { text: 'Esta página también está en español.', go: 'Cambiar', dismiss: 'Cerrar' },
     home: {
         eyebrow: "Seguros para viajeros sénior",
-        title: "Seguro de viaje para mayores",
-        accent: "de 65, 70, 80 y 90 años",
+        title: "El comparador de seguros de viaje",
+        accent: "para personas mayores",
         intro: "Compara ofertas según tu edad exacta y residencia. Revisa gastos médicos, exclusiones y condiciones de repatriación.",
         trust: ['Comparación gratuita sin nombre ni teléfono', 'Ofertas disponibles de varias aseguradoras', 'Consulta las condiciones de la póliza antes de elegir'],
         formTitle: 'Ver mi precio',
@@ -518,15 +518,15 @@ const es: UI = {
         typesEyebrow: "Viajar en la jubilación",
         typesTitle: "Encuentra cobertura",
         typesAccent: "para tus planes",
-        types: [["Mayores de 65 y 70", "Revisa la edad límite y las exclusiones médicas.", "product:senior"], ["Mayores de 80 y 90", "Compara según tu edad exacta y residencia.", "key:over-80"], ["Seguro anual", "Revisa la duración máxima de cada viaje.", "key:annual-over-65"], ["Enfermedades preexistentes", "Revisa declaración y exclusiones.", "key:pre-existing"], ["Cruceros", "Revisa exclusiones y evacuación marítima.", "key:cruise"], ["Largas estancias", "Comprueba duración máxima y elegibilidad.", "product:long-stay"]],
+        types: [["Mayores de 65 y 70", "Revisa la edad límite y las exclusiones médicas.", "product:senior"], ["Mayores de 80 y 90", "Compara según tu edad exacta y residencia.", "key:over-80"], ["Seguro anual", "Revisa la duración máxima de cada viaje.", "key:annual-over-65"], ["Enfermedades preexistentes", "Revisa declaración y exclusiones.", "key:pre-existing"], ["Corazón y tensión", "Qué significa «estable» y qué declarar.", "key:heart-conditions"], ["Cruceros", "Precios de 65 a 80 años y evacuación del barco.", "key:cruise-over-65"], ["Estados Unidos", "Cotizaciones y límites médicos de 65 a 85 años.", "key:usa-over-65"], ["Invierno al sol", "Lo que cuestan 30 y 90 días.", "key:long-stay-over-65"], ["Para tus padres", "Cómo contratar por ellos, paso a paso.", "key:parents"]],
         guidesEyebrow: 'Información práctica',
         guidesTitle: 'Qué debes saber',
         guidesAccent: 'antes de reservar',
         guidesAll: 'Explorar las guías',
         faqTitle: "Preguntas sobre seguros de viaje para mayores",
         faqs: [
-            ["¿Puedo contratar un seguro con 80 o 90 años?", "Algunas ofertas pueden admitir viajeros mayores. Compara según tu edad exacta y residencia; las condiciones de la póliza determinan la elegibilidad."],
-            ["¿Cubre enfermedades preexistentes?", "Depende de la póliza y la enfermedad. Confirma con la aseguradora las exclusiones, los requisitos de estabilidad y las declaraciones."],
+            ["¿Puedo contratar el seguro de mis padres?", "Sí. Puedes comparar y pagar, pero ellos deben estar de acuerdo y las respuestas médicas deben ser suyas. Sigue la guía para [asegurar a tus padres mayores](key:parents)."],
+            ["¿Dónde veo precios para mi edad?", "Los precios a los 65 y 70 años están en nuestra [página para mayores](product:senior). Los de 80 y 85, en la [guía para mayores de 80](key:over-80)."],
             ['¿Quién vende las pólizas que comparo en Voyelis?', 'HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038, gestiona la contratación, el pago y la atención al cliente. Voyelis es una plataforma de marketing digital y comparación que reúne las ofertas.'],
             ['¿La comparación tiene algún coste?', 'No. Consultar las ofertas es gratuito y no te pedimos nombre ni teléfono. Puedes dejar tu correo electrónico después de verlas si deseas recibir un recordatorio.'],
             ['¿Puedo ordenar las ofertas por cobertura médica?', 'El comparador lo proporciona HelloSafe. Las ofertas se ordenan por precio de forma predeterminada y puedes clasificarlas por cobertura. Voyelis no influye en el orden.'],

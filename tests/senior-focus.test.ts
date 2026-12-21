@@ -15,8 +15,9 @@ test('archive policy is consistent in every active language and preserves senior
             if (kind === 'guides') for (const key of SENIOR_GUIDES) assert.ok(keys.includes(key) && !isArchived('guides', key), key);
             else assert.ok(keys.includes('senior') && !isArchived('products','senior'));
         }
-        assert.match(UI_STRINGS[locale].meta.homeTitle, /65/);
-        assert.match(UI_STRINGS[locale].home.accent, /90/);
+        // The home page presents the service; the age terms belong to the senior page and the over-80 guide.
+        assert.match(UI_STRINGS[locale].meta.homeTitle, /^Voyelis \| /);
+        assert.doesNotMatch(UI_STRINGS[locale].meta.homeTitle + UI_STRINGS[locale].home.accent, /65|70|80|90/);
     }
 });
 test('MCP registry, discovery, runtime and plugin share version and focus', () => {
@@ -27,4 +28,25 @@ test('MCP registry, discovery, runtime and plugin share version and focus', () =
     assert.match(read('src/lib/mcp/server.ts'), /version: '1.7.0'/);
     assert.match(read('src/lib/mcp/tools.ts'), /await activeGuidesFor\(locale\)/);
     assert.match(read('src/lib/llms.ts'), /await activeGuidesFor\(locale\)/);
+});
+
+test('the five senior trip guides are linked from existing pages, link to each other and leave the head term to the senior page', () => {
+    const NEW = ['cruise-over-65', 'usa-over-65', 'heart-conditions', 'long-stay-over-65', 'parents'];
+    const HEAD = /\[(travel insurance (for )?over 65s?|assurance voyage senior|seguro de viaje para mayores)\]\(key:/i;
+    for (const locale of LOCALES) {
+        const dir = 'src/content/guides/' + locale;
+        const guides = readdirSync(new URL('../' + dir, import.meta.url)).map((f) => read(dir + '/' + f));
+        const keyOf = (md: string) => md.match(/^translationKey:\s*(\S+)/m)![1];
+        for (const key of NEW) {
+            const from = guides.filter((md) => !NEW.includes(keyOf(md)) && md.includes('(key:' + key + ')')).length;
+            assert.ok(from >= 2, `${locale}: only ${from} older guides link to ${key}`);
+            const own = guides.find((md) => keyOf(md) === key)!;
+            assert.ok(NEW.some((k) => k !== key && own.includes('(key:' + k + ')')), key);
+            assert.ok(own.includes('(product:senior)') || own.includes('(key:over-80)') || own.includes('(key:annual-over-65)'), key);
+            assert.match(own, /^> \*\*/m, `${locale}/${key} has no summary box`);
+            assert.doesNotMatch(own, /\[Insert/);
+        }
+        for (const md of guides) assert.doesNotMatch(md, HEAD);
+        for (const key of ['cancellation-reasons', 'cfar', 'cancellation-only-vs-full']) assert.ok(guides.find((md) => keyOf(md) === key)!.includes('(key:cancellation)'), key);
+    }
 });

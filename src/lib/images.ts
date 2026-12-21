@@ -54,12 +54,13 @@ export const GUIDE_IMAGES: Record<string, string> = {
     turkey: 'turkey-cappadocia',
     uae: 'uae-dubai-skyline',
     usa: 'usa-golden-gate',
+    'usa-over-65': 'usa-new-york',
+    'cruise-over-65': 'cruise-ship',
+    'long-stay-over-65': 'spain-alhambra',
     canada: 'canada-moraine-lake',
     australia: 'australia-sydney',
     // Schengen visa
     schengen: 'schengen-prague',
-    'over-80': 'seniors-seaside-bench',
-    'annual-over-65': 'seniors-seaside-bench',
     // Topics and traveller profiles
     'evacuation-repatriation': 'air-ambulance',
     cruise: 'cruise-ship',
@@ -75,7 +76,6 @@ export const PRODUCT_IMAGES: Record<string, string> = {
     adventure: 'adventure-triptych',
     'digital-nomad': 'digital-nomad-beach-cafe',
     family: 'family-beach-sunset',
-    senior: 'seniors-seaside-bench',
     student: 'students-university-courtyard'
 };
 

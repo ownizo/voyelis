@@ -75,6 +75,8 @@ Les assureurs considèrent généralement comme « préexistant » tout état de
 
 La notion de **stabilité** peut être déterminante. Les événements pris en compte (hospitalisation, changement de traitement, rechute ou examens) et leur période de référence varient selon le produit.
 
+Pour le cas le plus fréquent, lisez [hypertension, stent et infarctus : quoi déclarer](key:heart-conditions). Si vous répondez à la place d’un parent, voyez [les erreurs à éviter](key:parents).
+
 ## Les trois approches de couverture
 
 | Approche | Conséquence |

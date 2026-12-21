@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 9
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar pólizas con cobertura de cancelación"
 compare:
   cancellation: true
@@ -31,6 +31,8 @@ faqs:
 ---
 
 «Al final ya no me apetece ir». Ningún seguro de cancelación clásico cubre una decisión basada simplemente en una falta de ganas. La opción conocida como **«cancel for any reason»** (CFAR), o cancelación por cualquier motivo, está diseñada precisamente para ofrecer flexibilidad ante situaciones que no figuran en las pólizas estándar, aunque su contratación conlleva condiciones estrictas que debes conocer.
+
+Para lo básico (plazos, límites y reembolsos), empieza por nuestra guía principal del [seguro de cancelación de viaje](key:cancellation).
 
 ## Qué es la cobertura de cancelación por cualquier motivo
 

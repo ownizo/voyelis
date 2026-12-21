@@ -61,7 +61,9 @@ const siteLd = {
     publisher: { '@type': 'Organization', name: SITE.name }
 };
 const isHome = ['/', '/de', '/fr', '/es', '/nl', '/pl', '/sv', '/da'].includes(selfPath);
-const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [])];
+// One JSON-LD block with @graph, so that Article, BreadcrumbList and FAQPage are read together.
+const ldNodes = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [])];
+const graphLd = { '@context': 'https://schema.org', '@graph': ldNodes.map(({ '@context': _context, ...node }: Record<string, unknown>) => node) };
 ---
 
 <!doctype html>
@@ -128,7 +130,7 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
         <meta name="twitter:title" content={fullTitle} />
         <meta name="twitter:description" content={description} />
 
-        {ldBlocks.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
+        <script type="application/ld+json" set:html={JSON.stringify(graphLd)} />
     </head>
     <body class="flex min-h-screen flex-col" data-partner={PARTNER.name} data-page-type={page?.type ?? 'page'} data-page-slug={page?.slug} data-page-category={page?.category}>
         <a href="#content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper"

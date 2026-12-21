@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 4
 featured: false
 order: 4
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Comparer les assurances voyage pour les États-Unis"
 compare:
   destinations: [US]
@@ -54,7 +54,7 @@ Sur Voyelis, assurez-vous de sélectionner les **États-Unis** comme destination
 Avant de souscrire, examinez attentivement les clauses suivantes :
 
 - **Maladies préexistantes :** Si vous souffrez d'une pathologie chronique, vérifiez les conditions de prise en charge. Une déclaration incomplète peut conduire à un refus de couverture.
-- **Limites d'âge :** Certains contrats appliquent des restrictions ou des hausses de tarifs au-delà d'un certain âge. Si vous voyagez en tant que senior, assurez-vous que les garanties restent optimales.
+- **Limites d'âge :** Certains contrats appliquent des restrictions ou des hausses de tarifs au-delà d'un certain âge. Nous avons relevé [les prix et plafonds de 65 à 85 ans](key:usa-over-65).
 - **Activités sportives :** La pratique du ski dans le Colorado, la randonnée dans les parcs nationaux ou la plongée peuvent nécessiter des options spécifiques non incluses dans le socle de base.
 - **Location de véhicule :** Votre assurance voyage ne couvre pas les dommages causés au véhicule de location. Vérifiez systématiquement les garanties proposées par le loueur.
 

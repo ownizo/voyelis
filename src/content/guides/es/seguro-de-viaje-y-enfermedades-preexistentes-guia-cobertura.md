@@ -75,6 +75,8 @@ En términos generales, una enfermedad preexistente es cualquier patología, les
 
 Es común que las pólizas apliquen una **cláusula de estabilidad**, que exige que no hayas tenido cambios en tu tratamiento ni ingresos hospitalarios durante un periodo determinado (a menudo entre 3 y 12 meses) antes de iniciar tu viaje.
 
+Para el caso más frecuente, lee [hipertensión, stent e infarto: qué declarar](key:heart-conditions). Si contestas por tu madre o tu padre, mira [qué errores evitar](key:parents).
+
 ## Tres enfoques de cobertura
 
 | Enfoque | Qué significa |

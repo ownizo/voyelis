@@ -1,0 +1,43 @@
+---
+// Bar chart of the upper age limit of each policy (src/data/age-limits.ts). Plain HTML and CSS, readable as a list.
+import { AGE_LIMITS, AGE_LIMITS_TEXT } from '../data/age-limits';
+import type { Locale } from '../i18n/routes';
+
+interface Props {
+    locale: Locale;
+    class?: string;
+}
+const { locale, class: className = '' } = Astro.props;
+const x = AGE_LIMITS_TEXT[locale];
+const width = (max: number) => `${((max - 60) / 40) * 100}%`;
+---
+
+<figure class:list={['rounded-2xl border border-ink/10 bg-white p-5 sm:p-7', className]} data-age-limits>
+    <figcaption>
+        <p class="text-lg font-bold text-ink">{x.title}</p>
+        <p class="mt-1 text-sm text-ink-soft">{x.intro}</p>
+        <p class="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm text-ink-soft">
+            <span class="inline-flex items-center gap-2"><span class="h-3 w-3 rounded-sm bg-lagoon" aria-hidden="true"></span>{x.uk}</span>
+            <span class="inline-flex items-center gap-2"><span class="h-3 w-3 rounded-sm bg-coral" aria-hidden="true"></span>{x.eea}</span>
+        </p>
+    </figcaption>
+    <ul class="mt-5 space-y-3">
+        {
+            AGE_LIMITS.map((p) => (
+                <li class="grid items-center gap-x-4 gap-y-1 sm:grid-cols-[13rem_1fr]">
+                    <span class="text-sm leading-snug">
+                        <span class="font-semibold text-ink">{p.name}</span> <span class="text-ink-soft">({p.insurer}, {p.annual ? x.annual : x.single})</span>
+                        <span class="sr-only">: {p.uk ? x.uk : x.eea},</span>
+                    </span>
+                    <span class="flex items-center gap-3">
+                        <span class="h-4 flex-1 rounded bg-mist" aria-hidden="true">
+                            <span class:list={['block h-4 rounded', p.uk ? 'bg-lagoon' : 'bg-coral']} style={`width:${width(p.max)}`} />
+                        </span>
+                        <span class="w-16 shrink-0 text-right text-sm font-bold tabular-nums text-ink">{x.until.replace('{n}', String(p.max))}</span>
+                    </span>
+                </li>
+            ))
+        }
+    </ul>
+    <p class="mt-5 text-sm leading-relaxed text-ink-soft">{x.note}</p>
+</figure>

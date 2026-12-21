@@ -1,8 +1,8 @@
 ---
 lang: es
 translationKey: cancellation-only-vs-full
-title: "Seguro de cancelación frente a seguro de viaje completo: guía de elección"
-seoTitle: "Seguro de cancelación vs. seguro de viaje: qué elegir"
+title: "¿Solo cancelación o seguro de viaje completo? Guía de elección"
+seoTitle: "¿Solo cancelación o seguro de viaje completo? Qué elegir"
 description: "Descubre cuándo es suficiente un seguro de cancelación y cuándo necesitas la protección integral de un seguro de viaje completo para tus desplazamientos."
 category: cancellation
 pubDate: 2026-11-29
@@ -22,10 +22,12 @@ faqs:
     a: Solo si ya tienes buena cobertura médica y de repatriación por otra vía, como un seguro anual o una tarjeta premium. Si no, estás protegido antes de salir pero no durante el viaje.
   - q: ¿Puedo comparar solo cancelación en Voyelis?
     a: "Consulta la modalidad de cancelación en el comparador. La disponibilidad de pólizas solo cancelación depende de residencia y perfil; confirma que no se trate de una garantía incluida en otra modalidad."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ---
 
 La elección entre un seguro de cancelación y un seguro de viaje completo depende fundamentalmente de dónde viajas y qué protecciones ya posees. Mientras que el seguro de cancelación protege tu inversión económica antes de partir, el seguro completo es una herramienta de asistencia integral que te acompaña durante toda tu estancia.
+
+Para lo básico (plazos, límites y reembolsos), empieza por nuestra guía principal del [seguro de cancelación de viaje](key:cancellation).
 
 ## Diferencias clave entre coberturas
 

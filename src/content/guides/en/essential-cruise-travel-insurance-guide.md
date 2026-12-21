@@ -10,8 +10,8 @@ readingTime: 3
 order: 52
 ctaLabel: Compare cruise travel insurance
 compare:
-  purpose: cruise
-related: [evacuation-repatriation, missed-flight, cancellation]
+  purpose: leisure
+related: [cruise-over-65, evacuation-repatriation, missed-flight, cancellation]
 sources:
   - title: "GOV.UK — Foreign travel advice (all countries)"
     url: https://www.gov.uk/foreign-travel-advice
@@ -22,7 +22,7 @@ faqs:
     a: Some policies pay the cost of joining the cruise at the next port if you miss the departure because of a covered reason, such as a delayed flight. Arrive the day before whenever possible.
   - q: Is cabin confinement covered?
     a: "Some cruise policies pay a daily amount if the ship's doctor confines you to your cabin. It is a specific benefit: check whether the policy includes it."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 Cruising presents unique risks that standard travel insurance may not fully address. When you are at sea, you are often outside the reach of public healthcare systems, and the logistics of emergency medical care become significantly more complex and expensive. Check whether the operator requires particular cover and whether the policy expressly covers your cruise, including emergency medical treatment and evacuation.
@@ -50,10 +50,10 @@ When comparing policies, ensure they include the following cruise-specific prote
 
 Cruise fares are typically paid months in advance, often incurring steep cancellation charges if your plans change. Ensure your policy includes robust [cancellation cover](key:cancellation) to protect your financial investment if you are forced to cancel due to illness or another covered event. 
 
-For those travelling with pre-existing conditions, ensure these are fully disclosed during the quote process to avoid invalidating your medical cover. If you are an older traveller, verify that the policy does not have age-related exclusions that could limit your access to emergency medical care.
+For those travelling with pre-existing conditions, ensure these are fully disclosed during the quote process to avoid invalidating your medical cover. From 65, the choice depends on your age and residence: see [cruise medical evacuation cover and prices from 65 to 80](key:cruise-over-65).
 
 ## Practical Advice for Cruisers
 
 To minimise risk, always aim to fly to your departure city at least one day before embarkation. This provides a buffer against travel delays and reduces the likelihood of needing to claim for a missed departure. For further guidance on managing travel disruptions, refer to our guide on [missed flights and connections](key:missed-flight).
 
-When using our comparison tool, always select the 'cruise' trip type. The cruise trip type helps identify relevant offers; verify each policy’s medical limits, sea evacuation, cruise eligibility and exclusions before buying. For general travel advice, you can also consult the [GOV.UK Foreign travel advice](https://www.gov.uk/foreign-travel-advice) for the countries you intend to visit. Always prioritise evacuation and medical limits over the total premium price, as these are the areas where the most significant costs arise.
+In our comparison tool, start with the 'cruise' trip type if you live in the EU. On 21 December 2026 it returned no offer for a UK resident aged 35 or 65; an ordinary holiday search did return offers, but check in writing that they cover cruises. For every offer, verify the medical limits, sea evacuation, cruise eligibility and exclusions before buying. For general travel advice, you can also consult the [GOV.UK Foreign travel advice](https://www.gov.uk/foreign-travel-advice) for the countries you intend to visit. Always prioritise evacuation and medical limits over the total premium price, as these are the areas where the most significant costs arise.

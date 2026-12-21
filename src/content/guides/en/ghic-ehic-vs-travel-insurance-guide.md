@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 6
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ctaLabel: "Compare travel medical insurance"
 related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
@@ -48,7 +48,7 @@ It is a common misconception that these cards cover all medical emergencies. In 
 | Lost or Stolen Luggage | No | If included, subject to limits |
 | Personal Liability | No | If included, subject to exclusions |
 
-Crucially, these cards do not cover private hospitals or clinics, which are frequently the primary facilities in many tourist destinations. Furthermore, they offer zero protection for non-medical issues such as lost luggage, trip cancellation, or personal liability.
+Crucially, these cards do not cover private hospitals or clinics, which are frequently the primary facilities in many tourist destinations. This gap weighs more on [a two or three-month winter stay in Spain or Portugal](key:long-stay-over-65). The cards are also useless in a ship's medical centre, so look at [cruise medical and evacuation cover](key:cruise-over-65) before you sail. Furthermore, they offer zero protection for non-medical issues such as lost luggage, trip cancellation, or personal liability.
 
 ## Why You Need Both
 

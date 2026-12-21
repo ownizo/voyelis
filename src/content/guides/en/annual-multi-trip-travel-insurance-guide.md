@@ -89,15 +89,19 @@ To determine if it is right for you, compare the annual premium against the tota
 
 ## Price Comparison and Value
 
-To understand the potential savings, consider these figures based on live quotes from 10 December 2026 for one UK-resident traveller, with cover starting 1 March 2027:
+To understand the potential savings, consider these figures based on live quotes from 10 December 2026 for one UK-resident traveller aged 35, with cover starting 1 March 2027:
 
-| Policy Type | Age 35 | Age 65 |
-| --- | --- | --- |
-| Annual policy (Mutuaide Safe World, quoted for Spain, 90-day trip limit; pre-existing conditions listed as covered) | £240.21 | £338.26 |
-| Cheapest single trip (14 days, Spain) | Not in cited fixture | £39.22 |
-| Cheapest single trip (14 days, USA) | Not in cited fixture | £84.32 |
+| Policy type | Age 35 |
+| --- | --- |
+| Annual policy (Mutuaide Safe World, quoted for Spain, 90-day trip limit) | £240.21 |
+| Cheapest single trip (14 days, Spain) | £28.92 |
+| Cheapest single trip (14 days, USA) | £41.17 |
 
-For the 65-year-old example, nine identical Spain single-trip premiums exceed the recorded annual premium. The cited file does not establish the age-35 single-trip comparison, so no age-35 break-even is asserted here. Compare equivalent benefits: both the age-65 annual Safe World and single-trip Safe Start quotes listed pre-existing conditions under conditions; confirm actual exclusions. On 19 December 2026, separate hypothetical annual UK quotes at 70 and 79 for Spain starting 1 March 2027 returned Safe World at £338.67 each, without the cancellation option selected. Always review the policy's Insurance Product Information Document (IPID) as per [EU Regulation 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj). Data source: [recorded UK quote data of 10 December 2026](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json).
+At these prices, nine identical trips to Spain would cost more than the annual policy, and six to the USA. Compare equivalent benefits, because the cheapest single policy does not cover the same things. 
+
+**Aged 65 or over?** Prices, age limits and medical exclusions are different. Go straight to [annual travel insurance over 65](key:annual-over-65).
+
+Always review the policy's Insurance Product Information Document (IPID) as per [EU Regulation 2017/1469](https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj). Data sources: [single-trip records](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-2026-12-10.json) and [annual records](https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json) of 10 December 2026.
 
 ## The trip that spoils the saving: a worked example
 
@@ -120,7 +124,7 @@ Before committing to an annual policy, verify the following details:
 2. Territorial scope: Confirm if your policy covers the USA and Canada if you intend to travel there.
 3. Medical and repatriation limits: Check medical expense limits, excesses, repatriation terms and approval requirements.
 4. Cancellation cover: Check if cancellation is included, and if the limit per trip is sufficient for your most expensive planned booking.
-5. Age restrictions: Some policies have strict age caps. For older travellers, ensure the policy remains valid for your age bracket. See our [senior travel insurance](product:senior) guide for specific options.
+5. Age restrictions: Some policies have strict age caps. From 65, see [annual cover and its age limits](key:annual-over-65).
 6. Family coverage: Verify if children or spouses are covered, especially if they travel independently.
 
 ## Annual Policy Versus Credit Card Cover

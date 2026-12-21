@@ -1,8 +1,8 @@
 ---
 lang: en
 translationKey: cancellation-reasons
-title: "Trip cancellation cover: named, justified and any-reason options explained"
-seoTitle: "Trip Cancellation Cover: Named, Justified and CFAR"
+title: "Which cancellation reasons are covered? Named, justified and any-reason options"
+seoTitle: "Covered Cancellation Reasons: Named, Justified or CFAR"
 description: "Compare cancellation definitions, claim evidence, deductibles, partial refunds and deadlines without confusing justified reasons with true CFAR."
 category: cancellation
 pubDate: 2026-11-27
@@ -29,6 +29,8 @@ faqs:
 ---
 
 When comparing travel insurance, two policies may both state "cancellation included" while offering vastly different levels of protection. The critical distinction lies in which specific circumstances trigger a refund. Understanding these categories is essential for ensuring you are adequately protected before you book.
+
+For the basics, such as deadlines and refunds, start with our main guide to [trip cancellation insurance](key:cancellation).
 
 ## 1. Named Reasons
 

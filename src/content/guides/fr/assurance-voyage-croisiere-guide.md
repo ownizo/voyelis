@@ -11,7 +11,7 @@ order: 52
 ctaLabel: Comparer les assurances croisière
 compare:
   purpose: cruise
-related: [evacuation-repatriation, missed-flight, cancellation]
+related: [cruise-over-65, evacuation-repatriation, missed-flight, cancellation]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -22,7 +22,7 @@ faqs:
     a: Certains contrats paient le trajet pour rejoindre le navire à l’escale suivante si vous manquez le départ pour un motif garanti, comme un vol retardé. Arrivez la veille si possible.
   - q: Le confinement en cabine est-il couvert ?
     a: "Certains contrats croisière versent une indemnité journalière si le médecin de bord vous confine en cabine. C’est une garantie spécifique : vérifiez sa présence."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-21
 ---
 
 Partir en croisière offre une expérience unique, mais les spécificités de la vie en mer imposent une vigilance particulière en matière de couverture santé et assistance. Contrairement à un séjour terrestre classique, le navire fonctionne comme une entité privée où les règles de la Sécurité sociale ne s'appliquent pas.
@@ -52,4 +52,4 @@ Les croisières représentent souvent un budget conséquent réglé plusieurs mo
 
 ## Conseils pour votre choix
 
-Pour une protection optimale, utilisez notre comparateur en sélectionnant explicitement le type de voyage **croisière**. Cela permet de filtrer les offres incluant les spécificités liées à la vie à bord. Priorisez les plafonds de frais médicaux et les garanties d'évacuation en mer avant de comparer les tarifs. Pour les voyageurs seniors, vérifiez que les conditions d'âge du contrat correspondent à votre situation pour éviter toute exclusion lors de la souscription.
+Pour une protection optimale, utilisez notre comparateur en sélectionnant explicitement le type de voyage **croisière**. Cela permet de filtrer les offres incluant les spécificités liées à la vie à bord. Priorisez les plafonds de frais médicaux et les garanties d'évacuation en mer avant de comparer les tarifs. Après 65 ans, consultez les [prix d’une croisière et les limites d’âge de 65 à 80 ans](key:cruise-over-65).

@@ -97,6 +97,8 @@ In the context of travel insurance, a pre-existing condition is generally define
 
 There is no universal "official" list of pre-existing conditions. Instead, each insurer establishes its own definitions and medical questionnaire. Answer the questions asked, and read the policy’s separate medical definitions and exclusions, even if no questionnaire is required. A **stability clause** may consider changes in treatment, hospitalisation or investigations over a product-specific period.
 
+For the most frequent case, we have a separate guide to [declaring high blood pressure, stents and heart attacks](key:heart-conditions). If you are answering for your mother or father, read [how to avoid medical screening mistakes for parents](key:parents).
+
 ## Common areas of medical questioning
 
 While there is no single list, medical questionnaires typically focus on specific groups of conditions. The following table illustrates common focus areas, though you must always refer to your specific policy's questionnaire:

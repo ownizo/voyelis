@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 4
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 ctaLabel: "Comparar seguros de viaje para Estados Unidos"
 compare:
   destinations: [US]
@@ -53,7 +53,7 @@ En nuestro comparador, puedes añadir **Estados Unidos** como destino para filtr
 ## Aspectos clave en las condiciones de tu póliza
 
 - **Enfermedades preexistentes:** Si tienes condiciones crónicas, verifica cómo se cubren. Una dolencia no declarada puede invalidar la cobertura. Consulta nuestra guía sobre [enfermedades preexistentes](key:pre-existing).
-- **Límites de edad:** Algunas pólizas ajustan sus precios o coberturas a partir de los 65 años. Revisa las opciones en nuestra sección de [seguro de viaje para mayores](product:senior).
+- **Límites de edad:** Algunas pólizas ajustan sus precios o coberturas a partir de los 65 años. Hemos registrado [precios y límites médicos de 65 a 85 años](key:usa-over-65).
 - **Actividades incluidas:** Deportes como el esquí en Colorado, el senderismo en parques nacionales o el buceo pueden requerir una extensión específica.
 - **Vehículos de alquiler:** El seguro de viaje no cubre el coche de alquiler. Revisa siempre el contrato de tu agencia de alquiler para conocer las coberturas de daños a terceros y propios. Más información en nuestra guía sobre [accidentes con coche de alquiler](key:rental-car).
 
