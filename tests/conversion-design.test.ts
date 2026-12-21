@@ -36,7 +36,7 @@ test('all languages retain the insurance and experience paths and localized CTAs
     const home = read('src/views/Home.astro');
     assert.match(home,/href="#compare" data-cta="hero"/);
     assert.match(home,/id="compare"/);
-    assert.match(home,/href="#experiences"/);
+    assert.ok(home.indexOf('id="experiences"') > home.indexOf('id="popular-title"'));
     assert.match(home,/id="experiences"/);
     assert.match(home,/action=\{xpBase\}/);
     assert.match(home,/name="q"/);
@@ -50,3 +50,4 @@ test('all homepage photographs are existing local assets', () => {
         assert.ok(existsSync(new URL('../public/images/'+name+'.webp',import.meta.url)),name);
     }
 });
+

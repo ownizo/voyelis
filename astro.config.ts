@@ -6,6 +6,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { LOCALES, LOCALE_META, PAGE_PATHS, guidePath, productPath, type Locale } from './src/i18n/routes';
 import { TOOL_KEYS, toolAlternates } from './src/i18n/tools';
 import { remarkKeyLinks, rehypeContextualCta } from './src/lib/markdown';
+import { isArchived } from './src/data/editorial-focus';
 import { sitemapGroup } from './src/lib/sitemap-group';
 
 const SITE = 'https://voyelis.com';
@@ -13,6 +14,7 @@ const SITE = 'https://voyelis.com';
 // Guides: last update (for <lastmod>) and the URL of each translation (for hreflang).
 type Guide = { lang: Locale; path: string; key: string; date?: string };
 const guides: Guide[] = [];
+const archivedPaths = new Set<string>();
 for (const [kind, toPath] of [
     ['guides', guidePath],
     ['products', productPath]
@@ -20,6 +22,8 @@ for (const [kind, toPath] of [
     for (const lang of LOCALES) {
         for (const f of readdirSync(`./src/content/${kind}/${lang}`).filter((f) => f.endsWith('.md'))) {
             const fm = readFileSync(`./src/content/${kind}/${lang}/${f}`, 'utf8');
+            const translationKey = fm.match(/^translationKey:\s*['"]?([^'"\s]+)/m)?.[1] ?? f;
+            if (isArchived(kind, translationKey)) archivedPaths.add(toPath(lang, f.replace(/\.md$/, '')));
             guides.push({
                 lang,
                 path: toPath(lang, f.replace(/\.md$/, '')),
@@ -78,7 +82,7 @@ export default defineConfig({
     },
     integrations: [
         sitemap({
-            filter: (page) => !page.includes('/404'),
+            filter: (page) => !page.includes('/404') && !archivedPaths.has(new URL(page).pathname.replace(/\/$/, '') || '/'),
             chunks: sitemapChunks,
             serialize(item) {
                 const url = item.url.replace(/\/$/, '') || item.url;

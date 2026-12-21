@@ -80,7 +80,7 @@ test('cluster index and product pages present the approved opinions without repl
     assert.match(read('src/components/EditorView.astro'), /eeat\(locale\).author.role/);
     assert.match(read('src/components/EditorView.astro'), /AUTHOR_AVATAR/);
     assert.match(read('src/lib/mcp/tools.ts'), /editorOpinionMarkdown\(g \? 'guide' : 'product'/);
-    assert.match(read('src/lib/llms.ts'), /editorOpinionMarkdown\('guide', CLUSTERS\[c\].pillar/);
+    assert.match(read('src/lib/llms.ts'), /editorOpinionMarkdown\('guide', g.data.translationKey/);
     assert.match(read('src/views/Author.astro'), /AUTHOR_REGISTRY_URL/);
     assert.doesNotMatch(read('src/lib/seo.ts'), /hasCredential:/);
 });

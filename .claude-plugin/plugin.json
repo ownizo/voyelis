@@ -1,8 +1,8 @@
 {
   "name": "voyelis-travel-insurance",
-  "displayName": "Voyelis – Travel Insurance & Experiences",
-  "version": "1.6.1",
-  "description": "Compare HelloSafe travel insurance offers and discover Viator tours, activities and transfers.",
+  "displayName": "Voyelis – Senior Travel Insurance",
+  "version": "1.7.0",
+  "description": "Senior travel insurance comparison (65, 70, 80, 90+): live HelloSafe offers, eligibility, medical cover, exclusions, annual trips and cruise cover; external purchase links. Voyelis is a marketing platform, not the broker. HelloSafe (ORIAS 21008038) handles insurance distribution and checkout; Viator provides complementary experiences and transfers.",
   "author": {
     "name": "Ownizo, Unipessoal Lda.",
     "email": "info@voyelis.com",

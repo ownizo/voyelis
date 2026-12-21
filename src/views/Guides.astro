@@ -8,7 +8,7 @@ import PageHeader from '../components/PageHeader.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import { t } from '../i18n/ui';
 import { LOCALES, pagePath, guidePath, type Locale } from '../i18n/routes';
-import { guidesFor, guideSlug } from '../lib/content';
+import { activeGuidesFor, guideSlug } from '../lib/content';
 import { absoluteUrl, breadcrumbLd } from '../lib/seo';
 
 interface Props {
@@ -17,9 +17,9 @@ interface Props {
 const { locale } = Astro.props;
 const ui = t(locale);
 const g = ui.guides;
-const all = await guidesFor(locale);
+const all = await activeGuidesFor(locale);
 const cui = CLUSTER_UI[locale];
-const clusters = CLUSTER_KEYS.map((key) => ({ key, ...CLUSTER_TEXT[locale][key], pillar: CLUSTERS[key].pillar, tools: CLUSTERS[key].tools, posts: clusterGuides(key).map((k) => all.find((p) => p.data.translationKey === k)!) }));
+const clusters = (['health', 'trips', 'cancellation', 'destinations', 'choosing', 'problems', 'entry'] as const).map((key) => ({ key, ...CLUSTER_TEXT[locale][key], pillar: CLUSTERS[key].pillar, tools: CLUSTERS[key].tools, posts: clusterGuides(key).map((k) => all.find((p) => p.data.translationKey === k)).filter((p): p is (typeof all)[number] => !!p) }));
 const posts = clusters.flatMap((c) => c.posts);
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('guides', l)]));
 const listLd = {

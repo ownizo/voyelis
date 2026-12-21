@@ -1,10 +1,10 @@
-# Voyelis
+# Voyelis — Senior Travel Insurance
 
 [![mcptry](https://mcptry.com/badge/io.github.ownizo/voyelis)](https://mcptry.com/servers/io.github.ownizo/voyelis)
 
-**Go further. Fully covered.** — voyelis.com
+**Travel well at every age.** — voyelis.com
 
-Digital marketing and comparison platform for travel insurance and travel experiences, in **English, French and Spanish**. German, Dutch, Polish, Swedish and Danish were removed in December 2026 and answer 410. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
+Digital marketing and comparison platform specialising in senior travel insurance (65, 70, 80 and 90+), with complementary travel experiences, in **English, French and Spanish**. German, Dutch, Polish, Swedish and Danish were removed in December 2026 and answer 410. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
 
 ## Stack
 

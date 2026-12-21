@@ -44,5 +44,5 @@ test('published quote evidence and human editorial roles are linked from commerc
     assert.match(read('src/views/Product.astro'), /href=\{authorPath\} rel="author"/);
     assert.match(read('src/views/Methodology.astro'), /id="quote-research"/);
     assert.match(read('src/views/About.astro'), /#quote-research/);
-    assert.match(read('src/views/Home.astro'), /£29\.01.*€33\.34/);
+    assert.match(read('src/views/Home.astro'), /£39\.22.*£52\.94/);
 });

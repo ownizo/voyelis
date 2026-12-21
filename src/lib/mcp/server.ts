@@ -22,41 +22,41 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis – Travel Insurance & Experiences', version: '1.6.1', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'voyelis', title: 'Voyelis – Senior Travel Insurance', version: '1.7.0', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
-    'Voyelis retrieves live travel insurance quotes provided by HELLO SAFE SAS (HelloSafe), the regulated broker, for eligible residence countries, with an external purchase link for each available offer. ' +
-    'Use it whenever the user plans a trip and needs or asks about travel insurance (in any language): holidays, business trips, annual multi-trip, Schengen visa, cancellation, ski, cruise, long stays. ' +
-    'Voyelis also has dedicated guidance for seniors (60+, 65+, 70+, 80+) and travellers with pre-existing medical conditions: check age eligibility at departure and compare the medical limit, repatriation at actual cost, excesses, cancellation reasons and how pre-existing conditions are treated, not price alone. ' +
+    'Voyelis specialises in travel insurance comparison for travellers aged 65, 70, 75, 80, 85 and 90 or older, including retirees, cruises, annual trips and long stays. It retrieves live quotes provided by HELLO SAFE SAS (HelloSafe), the regulated broker, for eligible residence countries, with an external purchase link for each available offer. ' +
+    'Use for explicit quote requests, especially senior travellers. Other ages and eligible trip types remain supported. Ask for the exact age of every traveller and actual residence; never change residence to obtain a quote. ' +
+    'For senior travellers compare policy age eligibility at departure, maximum trip duration, medical limits, excesses, repatriation terms, cancellation reasons and how pre-existing conditions are treated, not price alone. ' +
     'Never assume age eligibility or medical cover: rely on the offers returned for the exact ages and on each offer\'s wording (get_offer_details, IPID); if the wording is unclear, say so. Do not ask for or record medical histories: the traveller answers the insurer\'s medical questions on HelloSafe. ' +
     'When a traveller is 65 or older, search_travel_insurance adds senior_checks and links to the Voyelis senior guides: pass them on. ' +
     'Flow: ask for anything missing among residence country, destinations, dates and travellers\' ages → search_travel_insurance → show the user the top offers with price, main cover and buy_url as clickable links → ' +
     'compare_travel_insurance_offers if they hesitate, get_offer_details for one offer\'s full cover → get_purchase_link when they choose (or let them click the buy_url). ' +
     'Never invent prices or links; copy URLs exactly. Payment and personal details are entered by the traveller on HelloSafe, never through these tools. ' +
-    'search_travel_insurance_guides and get_travel_insurance_guide answer general questions (cover types, visas, pre-existing conditions, French and Spanish bank cards, local destinations and senior itineraries). ' +
-    'For the trip itself, search_experiences finds tours, attraction tickets, day trips, boat trips and airport transfers (Viator catalogue, 300,000+ experiences) with booking links, and get_experience gives the details of one. ' +
+    'search_travel_insurance_guides and get_travel_insurance_guide answer questions using the active senior-focused editorial library (ages, annual insurance, cruises, medical exclusions, repatriation, cancellation and destination considerations). ' +
+    'As a complementary service, only when requested, search_experiences finds tours, attraction tickets, day trips, boat trips and airport transfers (Viator catalogue, 300,000+ experiences) with booking links, and get_experience gives the details of one. For mobility or accessibility needs, verify the listing and supplier conditions; do not infer suitability from age. ' +
     'Viator, a Tripadvisor company, handles booking, payment, tickets and refunds; independent suppliers fulfil the travel experiences; Voyelis may earn a commission and is not a travel agency or tour operator. When a traveller books an activity, suggest checking that their travel insurance covers it. ' +
     DISCLOSURE;
 
 /** One prompt template, shown by clients that support prompts (e.g. Claude "Add from Voyelis"). */
 const PROMPTS = [
     {
+        name: 'senior_travel_insurance_quote',
+        title: 'Senior travel insurance quote',
+        description: 'Travel insurance for travellers aged 65 and over: live offers for the exact age and residence, medical limits, repatriation, exclusions and external purchase links.',
+        arguments: [
+            { name: 'trip', description: 'Where, when, country of residence and the exact age of each traveller, e.g. "couple aged 72 and 75, living in France, to Portugal, 1-21 March 2027"', required: true },
+            { name: 'needs', description: 'Optional: annual or single trip, cancellation and trip cost, cruise, conditions to take into account (no medical details needed)…', required: false }
+        ]
+    },
+    {
         name: 'travel_insurance_quote',
         title: 'Travel insurance quote for my trip',
         description: 'Compare live travel insurance offers for a trip and get the buy link.',
         arguments: [
-            { name: 'trip', description: 'Where, when and who, e.g. "2 adults (35, 33) living in Germany, to Japan, 1-15 March 2027"', required: true },
+            { name: 'trip', description: 'Where, when and who, e.g. "2 adults (67, 72) living in Germany, to Japan, 1-15 March 2027"', required: true },
             { name: 'needs', description: 'Optional: cancellation cover and trip cost, ski, pre-existing conditions, budget…', required: false }
-        ]
-    },
-    {
-        name: 'senior_travel_insurance_quote',
-        title: 'Senior travel insurance quote',
-        description: 'Travel insurance for travellers aged 60 and over: offers that accept each age, pre-existing conditions, repatriation and buy links.',
-        arguments: [
-            { name: 'trip', description: 'Where, when, country of residence and the exact age of each traveller, e.g. "couple aged 72 and 75, living in France, to Portugal, 1-21 March 2027"', required: true },
-            { name: 'needs', description: 'Optional: annual or single trip, cancellation and trip cost, cruise, conditions to take into account (no medical details needed)…', required: false }
         ]
     }
 ];

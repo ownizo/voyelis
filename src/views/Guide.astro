@@ -1,5 +1,6 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
+import { isArchived } from '../data/editorial-focus';
 import Layout from '../layouts/Layout.astro';
 import AuthorBox from '../components/AuthorBox.astro';
 import EditorView from '../components/EditorView.astro';
@@ -68,7 +69,7 @@ const crumbs = breadcrumbLd([
 ]);
 ---
 
-<Layout articleQuoteHref={ctaHref} locale={locale} title={post.data.seoTitle ?? post.data.title} description={post.data.description} type="article" alternates={{ ...alternates, [locale]: self }} jsonLd={[articleLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]} page={{ type: 'guide', slug: post.data.translationKey, category: post.data.category }}>
+<Layout noindex={isArchived('guides', post.data.translationKey)} articleQuoteHref={ctaHref} locale={locale} title={post.data.seoTitle ?? post.data.title} description={post.data.description} type="article" alternates={{ ...alternates, [locale]: self }} jsonLd={[articleLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]} page={{ type: 'guide', slug: post.data.translationKey, category: post.data.category }}>
     <article>
         <header class="horizon">
             <div class="container-vy pb-8 pt-8 sm:pb-10 sm:pt-12">
