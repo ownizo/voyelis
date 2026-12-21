@@ -176,7 +176,6 @@ const en = {
         close: 'Close'
     },
     article: {
-        author: 'Voyelis editorial team',
         reviewed: 'Updated',
         published: 'Published',
         sources: 'Sources and further reading',
@@ -416,7 +415,6 @@ const fr: UI = {
         close: 'Fermer'
     },
     article: {
-        author: 'Rédaction Voyelis',
         reviewed: 'Mis à jour le',
         published: 'Publié le',
         sources: 'Sources et pour aller plus loin',
@@ -654,7 +652,6 @@ const es: UI = {
         close: 'Cerrar'
     },
     article: {
-        author: 'Equipo editorial de Voyelis',
         reviewed: 'Actualizado el',
         published: 'Publicado el',
         sources: 'Fuentes y más información',

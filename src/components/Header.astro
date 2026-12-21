@@ -3,6 +3,8 @@ import Logo from './Logo.astro';
 import { TOOLS_UI, tr } from '../i18n/tools';
 import InstallApp from './InstallApp.astro';
 import { t } from '../i18n/ui';
+import { resolveHref } from '../lib/links';
+import { SENIOR_LINK } from '../i18n/research';
 import { HOME_SALES } from '../i18n/home-sales';
 import { EXPERIENCES } from '../i18n/experiences';
 import { LOCALES, LOCALE_META, pagePath, type Locale } from '../i18n/routes';
@@ -25,6 +27,7 @@ const actionLabel = isExperience ? experience.home.cta : quoteLabel;
 const nav = [
     { href: pagePath('compare', locale), label: ui.nav.compare },
     { href: pagePath('experiences', locale), label: EXPERIENCES[locale].nav },
+    { href: resolveHref('product:senior', locale), label: SENIOR_LINK[locale] },
     { href: pagePath('insurance', locale), label: ui.nav.insurance },
     { href: pagePath('guides', locale), label: ui.nav.guides },
     { href: pagePath('tools', locale), label: tr(locale, TOOLS_UI.nav) }
@@ -37,10 +40,10 @@ const langs = LOCALES.map((l) => ({ l, href: alternates[l] ?? pagePath('home', l
     <div class="container-vy flex h-[76px] items-center justify-between gap-3">
         <a href={pagePath('home', locale)} class="no-underline" aria-label="Voyelis"><Logo /></a>
 
-        <nav class="hidden items-center gap-3 xl:gap-4 xl:flex" aria-label="Main">
+        <nav class="hidden items-center gap-2 xl:flex 2xl:gap-4" aria-label="Main">
             {
                 nav.map((item) => (
-                    <a href={item.href} class:list={['text-sm font-semibold transition hover:text-lagoon-deep', path.startsWith(item.href) ? 'text-lagoon-deep' : 'text-ink']}>
+                    <a href={item.href} class:list={['whitespace-nowrap text-[0.85rem] font-semibold transition hover:text-lagoon-deep 2xl:text-sm', path.startsWith(item.href) ? 'text-lagoon-deep' : 'text-ink']}>
                         {item.label}
                     </a>
                 ))

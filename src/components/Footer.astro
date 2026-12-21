@@ -4,6 +4,8 @@ import InstallApp from './InstallApp.astro';
 import { SITE, OPERATOR, PARTNER, SOCIAL } from '../site';
 import { t, fill } from '../i18n/ui';
 import { pagePath, guidePath, type Locale } from '../i18n/routes';
+import { SENIOR_LINK } from '../i18n/research';
+import { resolveHref } from '../lib/links';
 import { eeat } from '../i18n/eeat';
 import { guidesFor, guideSlug } from '../lib/content';
 import { ASSISTANTS } from '../i18n/assistants';
@@ -88,6 +90,7 @@ const complaints = { en: 'Complaints book (Portugal)', fr: 'Livre de réclamatio
             <p class="text-xs font-bold uppercase tracking-[0.2em] text-peach">{ui.footer.info}</p>
             <ul class="mt-4 space-y-2 text-sm">
                 <li><a class="hover:text-peach" href={pagePath('compare', locale)}>{ui.footer.compare}</a></li>
+                <li><a class="hover:text-peach" href={resolveHref('product:senior', locale)}>{SENIOR_LINK[locale]}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('insurance', locale)}>{ui.nav.insurance}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('experiences', locale)}>{EXPERIENCES[locale].nav}</a></li>
                 <li><a class="hover:text-peach" href={pagePath('simulator', locale)}>{ui.nav.simulator}</a></li>

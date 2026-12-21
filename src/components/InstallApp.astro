@@ -1,7 +1,6 @@
 ---
-// "Install the app" button. Shown only when the browser can install the site:
-// Chrome / Edge / Android fire `beforeinstallprompt`; iPhone and iPad Safari get step-by-step instructions.
-// Hidden when the site is already running as an installed app.
+// Only compatible browsers reveal the install buttons. The iOS help dialog
+// is created on demand, so no duplicate hidden instructions are in page HTML.
 import { t } from '../i18n/ui';
 import type { Locale } from '../i18n/routes';
 
@@ -16,6 +15,9 @@ const p = t(locale).pwa;
 <button
     type="button"
     data-install-app
+    data-install-label={p.install}
+    data-install-copy={variant === 'footer' ? JSON.stringify({ title: p.iosTitle, steps: p.iosSteps, close: p.close }) : undefined}
+    aria-label={p.install}
     hidden
     class:list={[
         'items-center gap-2',
@@ -25,43 +27,77 @@ const p = t(locale).pwa;
     ]}
 >
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14"></path></svg>
-    {p.install}
+    <span data-install-label-text></span>
 </button>
-
-<dialog data-ios-install class="m-auto w-[min(92vw,420px)] rounded-3xl p-0 backdrop:bg-ink/50">
-    <div class="p-7">
-        <h2 class="text-xl">{p.iosTitle}</h2>
-        <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-ink-soft">
-            {p.iosSteps.map((s) => <li>{s}</li>)}
-        </ol>
-        <form method="dialog"><button class="btn-primary mt-6 w-full">{p.close}</button></form>
-    </div>
-</dialog>
 
 <script>
     const w = window as any;
     const standalone = matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone === true;
     const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     const buttons = () => document.querySelectorAll<HTMLButtonElement>('[data-install-app]');
-    const show = () => buttons().forEach((b) => (b.hidden = false));
+    const show = () => buttons().forEach((b) => {
+        const label = b.querySelector('[data-install-label-text]');
+        if (label) label.textContent = b.dataset.installLabel ?? '';
+        b.hidden = false;
+    });
+    const hide = () => buttons().forEach((b) => (b.hidden = true));
+
+    function showIosInstall() {
+        if (document.querySelector('[data-ios-install]')) return;
+        const copy = document.querySelector<HTMLElement>('[data-install-copy]')?.dataset.installCopy;
+        if (!copy) return;
+        const { title, steps, close } = JSON.parse(copy) as { title: string; steps: string[]; close: string };
+        const dialog = document.createElement('dialog');
+        dialog.dataset.iosInstall = '';
+        dialog.className = 'm-auto w-[min(92vw,420px)] rounded-3xl p-0 backdrop:bg-ink/50';
+        dialog.setAttribute('aria-labelledby', 'vy-install-title');
+        const body = document.createElement('div');
+        body.className = 'p-7';
+        const heading = document.createElement('h2');
+        heading.id = 'vy-install-title';
+        heading.className = 'text-xl';
+        heading.textContent = title;
+        const list = document.createElement('ol');
+        list.className = 'mt-4 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-ink-soft';
+        for (const step of steps) {
+            const item = document.createElement('li');
+            item.textContent = step;
+            list.append(item);
+        }
+        const form = document.createElement('form');
+        form.method = 'dialog';
+        const button = document.createElement('button');
+        button.type = 'submit';
+        button.className = 'btn-primary mt-6 w-full';
+        button.textContent = close;
+        form.append(button);
+        body.append(heading, list, form);
+        dialog.append(body);
+        document.body.append(dialog);
+        dialog.addEventListener('close', () => dialog.remove(), { once: true });
+        dialog.showModal();
+    }
 
     if (!w.__vyInstall) {
         w.__vyInstall = true;
         window.addEventListener('beforeinstallprompt', (e) => {
             e.preventDefault();
             w.__vyPrompt = e;
-            show();
+            if (!standalone) show();
         });
-        window.addEventListener('appinstalled', () => buttons().forEach((b) => (b.hidden = true)));
+        window.addEventListener('appinstalled', () => {
+            w.__vyPrompt = null;
+            hide();
+        });
         document.addEventListener('click', async (e) => {
-            if (!(e.target as HTMLElement).closest('[data-install-app]')) return;
+            if (!(e.target instanceof Element) || !e.target.closest('[data-install-app]')) return;
             if (w.__vyPrompt) {
                 w.__vyPrompt.prompt();
                 await w.__vyPrompt.userChoice;
                 w.__vyPrompt = null;
-                buttons().forEach((b) => (b.hidden = true));
-            } else if (ios) {
-                document.querySelector<HTMLDialogElement>('[data-ios-install]')?.showModal();
+                hide();
+            } else if (ios && !standalone) {
+                showIosInstall();
             }
         });
         if ('serviceWorker' in navigator && location.protocol === 'https:') {
