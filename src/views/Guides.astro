@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import EditorView from '../components/EditorView.astro';
 import ToolCards from '../components/ToolCards.astro';
 import { CLUSTERS, CLUSTER_KEYS, clusterGuides } from '../data/clusters';
 import { CLUSTER_TEXT, CLUSTER_UI } from '../i18n/clusters';
@@ -18,7 +19,7 @@ const ui = t(locale);
 const g = ui.guides;
 const all = await guidesFor(locale);
 const cui = CLUSTER_UI[locale];
-const clusters = CLUSTER_KEYS.map((key) => ({ key, ...CLUSTER_TEXT[locale][key], tools: CLUSTERS[key].tools, posts: clusterGuides(key).map((k) => all.find((p) => p.data.translationKey === k)!) }));
+const clusters = CLUSTER_KEYS.map((key) => ({ key, ...CLUSTER_TEXT[locale][key], pillar: CLUSTERS[key].pillar, tools: CLUSTERS[key].tools, posts: clusterGuides(key).map((k) => all.find((p) => p.data.translationKey === k)!) }));
 const posts = clusters.flatMap((c) => c.posts);
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, pagePath('guides', l)]));
 const listLd = {
@@ -58,7 +59,8 @@ const crumbs = breadcrumbLd([
                         </ul>
                     </div>
                     <div>
-                        <h3 class="text-lg">{cui.tools}</h3>
+                        <EditorView locale={locale} guide={c.pillar} compact id={'opinion-'+c.key} />
+                        <h3 class="mt-7 text-lg">{cui.tools}</h3>
                         <div class="mt-4"><ToolCards locale={locale} tools={c.tools} compact /></div>
                     </div>
                 </div>
@@ -68,3 +70,4 @@ const crumbs = breadcrumbLd([
 
     <CtaBanner locale={locale} />
 </Layout>
+

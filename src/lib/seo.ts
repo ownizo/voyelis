@@ -30,12 +30,9 @@ export function personLd(authorPath: string, jobTitle: string) {
         image: absoluteUrl(AUTHOR_PHOTO),
         jobTitle,
         knowsAbout: ['Travel insurance', 'Tourism and hospitality', 'Insurance distribution'],
-        hasCredential: {
-            '@type': 'EducationalOccupationalCredential',
-            credentialCategory: 'Professional qualifications',
-            recognizedBy: { '@type': 'Organization', name: 'Chartered Insurance Institute', url: 'https://www.cii.co.uk/' }
-        },
+        // The public profile mentions ongoing training, not a completed CII credential.
         worksFor: { '@type': 'Organization', name: SITE.name, url: SITE.url },
         ...(AUTHOR_SAME_AS.length ? { sameAs: AUTHOR_SAME_AS } : {})
     };
 }
+

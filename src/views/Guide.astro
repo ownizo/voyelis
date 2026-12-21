@@ -4,6 +4,7 @@ import Layout from '../layouts/Layout.astro';
 import AuthorBox from '../components/AuthorBox.astro';
 import EditorView from '../components/EditorView.astro';
 import ClusterNav from '../components/ClusterNav.astro';
+import { EDITOR_VIEW_TITLE, EDITOR_VIEWS } from '../i18n/editor-views';
 import { CLUSTER_TEXT } from '../i18n/clusters';
 import ArticleSalesCta from '../components/ArticleSalesCta.astro';
 import PageImage from '../components/PageImage.astro';
@@ -141,6 +142,7 @@ const crumbs = breadcrumbLd([
                     )
                 }
                 <AuthorBox locale={locale} />
+                {!EDITOR_VIEWS[post.data.translationKey] && <p class="mt-4 text-sm"><a class="font-semibold text-lagoon-deep underline" href={pagePath('guides',locale)+'#opinion-'+cluster}>{EDITOR_VIEW_TITLE[locale]} — {CLUSTER_TEXT[locale][cluster].name}</a></p>}
                 <aside class="mt-6 rounded-3xl border border-ink/10 bg-white/70 p-6 text-sm leading-relaxed text-ink-soft">
                     <p class="font-bold text-ink">{a.disclosureTitle}</p>
                     <p class="mt-2">
@@ -175,3 +177,4 @@ const crumbs = breadcrumbLd([
     <ClusterNav locale={locale} guide={post.data.translationKey} />
 
 </Layout>
+

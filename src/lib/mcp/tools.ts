@@ -1,5 +1,6 @@
 // Tools exposed to AI assistants by the Voyelis MCP server (/mcp).
 // Quotes and purchase links come from the HelloSafe Atlas API; payment, personal data and the policy stay with HelloSafe.
+import { editorOpinionMarkdown } from '../editor-opinion';
 import { getStore } from '@netlify/blobs';
 import { randomBytes } from 'node:crypto';
 import { AtlasError, atlasCredentials, atlasRequest } from '../insurance/atlas/client';
@@ -602,9 +603,11 @@ const guideTool: Tool = {
         const url = SITE.url + (g ? guidePath(locale, guideSlug(g)) : productPath(locale, productSlug(p!)));
         const faqs = entry.data.faqs ?? [];
         const sources = entry.data.sources ?? [];
-        const body = [`# ${entry.data.title}`, '', `Source: ${url}`, '', entry.data.description, '', await absoluteLinks(entry.body ?? '', locale), ...(faqs.length ? ['', '## FAQ', '', ...faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : []), ...(sources.length ? ['', '## Sources', ...sources.map(s => `- ${s.title}: ${s.url}`)] : [])].join('\n');
+        const opinion = editorOpinionMarkdown(g ? 'guide' : 'product', entry.data.translationKey, locale);
+        const body = [`# ${entry.data.title}`, '', `Source: ${url}`, '', entry.data.description, '', ...(opinion ? [opinion, ''] : []), await absoluteLinks(entry.body ?? '', locale), ...(faqs.length ? ['', '## FAQ', '', ...faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : []), ...(sources.length ? ['', '## Sources', ...sources.map(s => `- ${s.title}: ${s.url}`)] : [])].join('\n');
         return { text: body, structured: { title: entry.data.title, url, language: locale, updated: (entry.data.updatedDate ?? entry.data.pubDate)?.toISOString?.().slice(0, 10) } };
     }
 };
 
 export const TOOLS: Tool[] = [searchTool, compareTool, detailsTool, linkTool, guidesTool, guideTool];
+
