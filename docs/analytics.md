@@ -8,19 +8,19 @@
 | --- | --- | --- |
 | `article_view` | Guide or commercial page view | `language`, `page_type`, `slug` (translationKey), `category` |
 | `article_to_comparator_click` | Click from a guide/commercial page to the comparator | + `cta_position` (intro, mid, end, hero, link), `destinations`, `purpose` |
-| `hellosafe_quote_viewed` | HelloSafe widget shows prices | data sent by HelloSafe (number of offers, trip type, currency) + `purpose` |
-| `hellosafe_offer_clicked` | Click on an offer in the widget | data sent by HelloSafe (insurer, price, position) + `purpose` |
-| `hellosafe_sale_confirmed` | Sale confirmed in the widget | data sent by HelloSafe (value, currency, order number) + `purpose` |
-| `sale_confirmed` | Same sale, under the name used for the GA4 key event | `transaction_id`, `value`, `currency`, `source_of_sale=widget` |
+| `hellosafe_quote_viewed` | The comparison form shows prices | `purpose`, `offers` (number), `residence`, `destinations` |
+| `hellosafe_offer_clicked` | Click on an offer in the list | `purpose`, `insurer`, `value`, `currency` |
+| `hellosafe_sale_confirmed` | Sale confirmed in the HelloSafe checkout window | data sent by HelloSafe (value, currency, order number) + `purpose` |
+| `sale_confirmed` | Same sale, under the name used for the GA4 key event | `transaction_id`, `value`, `currency`, `source_of_sale=api` |
 | `purchase` | Same sale, as GA4's standard purchase event (key event, revenue) | `transaction_id`, `value`, `currency`, `items` |
 
 All events go to the GTM `dataLayer` and straight to GA4 (`gtag('event', …)`), so they appear in GA4 without extra GTM tags. In GA4 the key events are `purchase`, `hellosafe_offer_clicked` and `sale_confirmed` (plus the default `qualify_lead` / `close_convert_lead`).
 
-The three widget events come from `postMessage` (`hellosafe:embed:event`, origin `https://hellosafe.com`) and are forwarded in `src/components/QuoteForm.astro`. HelloSafe sends no personal data in them.
+`src/components/QuoteForm.astro` sends the quote and offer events itself. The sale events come from the checkout window by `postMessage` (`hellosafe:embed:event`, origin `https://hellosafe.com`). Before 20 December 2026 all of them came from the HelloSafe widget, with `source_of_sale=widget`. HelloSafe sends no personal data in them.
 
 ## Confirmed purchases and commission
 
-The reference figures for sales and commission are the HelloSafe sale webhooks (`/api/webhooks/hellosafe`, signed with `ATLAS_WEBHOOK_SECRET`), in live mode. Each one is stored in Netlify Blobs (re-deliveries are ignored) and emailed to `NOTIFY_TO`. With `GA4_API_SECRET` set in Netlify (GA4 Measurement Protocol API secret; `GA4_MEASUREMENT_ID` optional, default `G-VV35723ZSG`), every live confirmed sale is also sent to GA4 as `sale_confirmed` (value = commission, `source_of_sale=hellosafe_webhook`) with no browser identifier. Test-mode events (`liveMode`/`livemode` = false) are never sent. If the secret is set, the browser `sale_confirmed` (source_of_sale=widget) can double count the same sale: filter on `source_of_sale` or drop the browser one.
+The reference figures for sales and commission are the HelloSafe sale webhooks (`/api/webhooks/hellosafe`, signed with `ATLAS_WEBHOOK_SECRET`), in live mode. Each one is stored in Netlify Blobs (re-deliveries are ignored) and emailed to `NOTIFY_TO`. With `GA4_API_SECRET` set in Netlify (GA4 Measurement Protocol API secret; `GA4_MEASUREMENT_ID` optional, default `G-VV35723ZSG`), every live confirmed sale is also sent to GA4 as `sale_confirmed` (value = commission, `source_of_sale=hellosafe_webhook`) with no browser identifier. Test-mode events (`liveMode`/`livemode` = false) are never sent. If the secret is set, the browser `sale_confirmed` (`source_of_sale=api`) can double count the same sale: filter on `source_of_sale` or drop the browser one.
 
 ## Monthly report
 
