@@ -19,7 +19,7 @@ faqs:
     a: Pour le transport pris en charge par le contrat, l’assisteur coordonne généralement la décision avec les médecins sur place. Les soins urgents locaux ne doivent pas être retardés.
   - q: Le rapatriement du corps est-il couvert ?
     a: Certains contrats prévoient le transport du corps et des frais funéraires distincts. Vérifiez les plafonds, exclusions et formalités dans les conditions complètes.
-updatedDate: 2026-12-19
+updatedDate: 2026-12-22
 ---
 
 Lors d'un déplacement à l'étranger, les garanties de rapatriement et d'évacuation sanitaire constituent les piliers de votre protection. Il est crucial de distinguer ces deux notions, car elles répondent à des situations médicales distinctes. La [carte européenne d’assurance maladie](https://www.service-public.gouv.fr/particuliers/vosdroits/F34441) ne couvre ni les services de sauvetage ni le rapatriement. Une évacuation ou un transport médicalisé peut être coûteux ; les droits à remboursement dépendent du dispositif applicable et des garanties souscrites.
@@ -45,6 +45,8 @@ Lors de la lecture de votre contrat, privilégiez les garanties stipulant une pr
 - Le retour d'un accompagnant si votre état le nécessite.
 - Le retour des enfants mineurs voyageant avec vous.
 - Le rapatriement du corps ou les frais d'obsèques sur place, dans la limite d'un plafond défini dans votre IPID.
+
+Si le contrat exclut une maladie connue, il peut aussi exclure le retour qu’elle rend nécessaire. C’est important [pendant ou après un cancer](key:cancer).
 
 ## Points de vigilance pour les destinations isolées
 

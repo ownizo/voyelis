@@ -6,6 +6,7 @@ seoTitle: "Assurance voyage : hypertension et maladie cardiaque"
 description: "Hypertension, angor, stent, infarctus : ce que veut dire « stable », quand reprendre l’avion, quoi déclarer et quels contrats excluent les maladies connues."
 category: health
 pubDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 5
 order: 8
 ctaLabel: "Comparer les contrats et leurs exclusions"
@@ -88,6 +89,8 @@ La compagnie aérienne peut demander un formulaire médical. Obtenez l’accord 
 - Les maladies associées, comme le cholestérol ou le diabète de type 2.
 
 Répondez exactement aux questions. En droit français, une fausse déclaration intentionnelle peut entraîner la [nullité du contrat](https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073984/) (article L113-8 du Code des assurances). Si vous remplissez le formulaire pour un proche, lisez [comment assurer ses parents](key:parents).
+
+Si vous êtes aussi traité pour un diabète, voyez [les questions des assureurs sur le diabète](key:diabetes).
 
 ## L’hypertension fait-elle monter le prix ?
 

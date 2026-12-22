@@ -1,0 +1,299 @@
+{
+ "collected_at": "2026-12-22",
+ "source": "https://voyelis.com/mcp search_travel_insurance (HelloSafe live quotes)",
+ "scenario": {
+  "cancellation_cover": true,
+  "note": "Couples insured together and separately, with the cancellation option. trip_cost is the total for the travellers listed. An empty list means that no priced offer was returned. Historical examples, not current prices or proof of eligibility."
+ },
+ "quotes": [
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    68,
+    72
+   ],
+   "trip_cost": 3000,
+   "currency": "GBP",
+   "offers": []
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    68
+   ],
+   "trip_cost": 1500,
+   "currency": "GBP",
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 118.72,
+     "currency": "GBP",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "GB",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    72
+   ],
+   "trip_cost": 1500,
+   "currency": "GBP",
+   "offers": []
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    68,
+    76
+   ],
+   "trip_cost": 3000,
+   "currency": "EUR",
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 133.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 220.35,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    68
+   ],
+   "trip_cost": 1500,
+   "currency": "EUR",
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 66.75,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Bronze",
+     "price": 101.85,
+     "currency": "EUR",
+     "medical_abroad_eur": 150000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Silver",
+     "price": 104.33,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 110.18,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "IMA Assurances",
+     "name": "Secure Gold",
+     "price": 113.37,
+     "currency": "EUR",
+     "medical_abroad_eur": 600000,
+     "medical_excess_eur": null
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 121.48,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "FR",
+   "destinations": [
+    "ES"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    76
+   ],
+   "trip_cost": 1500,
+   "currency": "EUR",
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 66.75,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 110.18,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "IT"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    68,
+    76
+   ],
+   "trip_cost": 3000,
+   "currency": "EUR",
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 133.5,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 220.35,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "IT"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    68
+   ],
+   "trip_cost": 1500,
+   "currency": "EUR",
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 66.75,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 110.18,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "Mutuaide",
+     "name": "Safe Start",
+     "price": 121.48,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  },
+  {
+   "residence": "ES",
+   "destinations": [
+    "IT"
+   ],
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-14",
+   "trip_type": "holiday",
+   "ages": [
+    76
+   ],
+   "trip_cost": 1500,
+   "currency": "EUR",
+   "offers": [
+    {
+     "insurer": "Mutuaide",
+     "name": "Go Protect",
+     "price": 66.75,
+     "currency": "EUR",
+     "medical_abroad_eur": 300000,
+     "medical_excess_eur": 30
+    },
+    {
+     "insurer": "AIG",
+     "name": "SafeTrip Tourism",
+     "price": 110.18,
+     "currency": "EUR",
+     "medical_abroad_eur": 500000,
+     "medical_excess_eur": 30
+    }
+   ]
+  }
+ ]
+}

@@ -6,6 +6,7 @@ seoTitle: "Assurance voyage pour ses parents âgés : les étapes"
 description: "Vous pouvez assurer vos parents, mais les réponses médicales doivent être les leurs. Documents à réunir, âge limite après 80 ans, voyage en famille."
 category: health
 pubDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 4
 order: 9
 ctaLabel: "Comparer à l’âge de mes parents"
@@ -77,6 +78,8 @@ Pour 14 jours aux États-Unis à 80 ans, Go Protect coûtait 65,20 € et SafeTr
 Un seul contrat, c’est une seule attestation et un seul numéro. Mais si votre mère a 82 ans, seuls les contrats qui l’acceptent s’afficheront pour tous.
 
 Avec deux contrats, vérifiez une clause. Votre père tombe malade une semaine avant et vous annulez tous. Votre assureur ne rembourse votre part que si la maladie d’un proche ou d’un compagnon de voyage est un motif garanti. Beaucoup de contrats excluent les maladies déjà connues. Demandez avant, par écrit. En croisière, les montants sont plus élevés : voir [la croisière après 65 ans](key:cruise-over-65).
+
+Si l’un de vos parents est malade et l’autre non, lisez aussi [un contrat ou deux pour un couple](key:partner-condition).
 
 ## À imprimer et à glisser dans leur bagage
 

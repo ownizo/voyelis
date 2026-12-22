@@ -19,7 +19,7 @@ faqs:
     a: The insurer's medical team, in contact with the treating doctors. Policies that pay when repatriation is "medically reasonable" are more generous than those that require it to be "medically necessary".
   - q: Is repatriation of remains covered?
     a: Most travel insurance policies cover the repatriation of remains or local burial up to a limit. Check the amount in the IPID.
-updatedDate: 2026-12-19
+updatedDate: 2026-12-22
 ---
 
 Medical evacuation and repatriation are among the most critical components of travel insurance, yet they are often misunderstood. Understanding the circumstances in which these services are covered helps you compare the costs, authorisation requirements and exclusions. An air ambulance flight across continents can cost as much as a car, making this coverage essential for any traveller.
@@ -59,6 +59,8 @@ To ensure your coverage remains valid, you must strictly follow the insurer's pr
 - In a medical emergency, call local emergency services first. Contact the assistance company as soon as possible; eligible evacuation or repatriation generally requires its medical assessment and approval. Self-arranged flights may not be reimbursed.
 - Pre-existing conditions and excluded activities apply to these services just as they do to other medical claims. You can find more details in our guide on [pre-existing conditions](key:pre-existing).
 - Travellers visiting remote destinations, such as the Maldives, Indonesia, or mountainous regions, face a higher risk of needing evacuation, which often carries a higher price tag.
+
+If the policy excludes a known illness, it can also exclude the journey home because of it. This matters [during or after cancer treatment](key:cancer).
 
 ## Final Advice for Travellers
 

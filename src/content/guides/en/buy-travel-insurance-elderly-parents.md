@@ -6,6 +6,7 @@ seoTitle: "Buying Travel Insurance for Elderly Parents: Steps"
 description: "You can buy a policy for your parents, but the medical answers must be theirs. What to gather, age limits over 80, travelling together and what to print."
 category: health
 pubDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 5
 order: 9
 ctaLabel: "Compare policies for your parents' ages"
@@ -81,6 +82,8 @@ On 21 December 2026, a UK resident aged 80 received three offers for Spain and o
 One policy means one certificate and one phone number. But if your mother is 82, the results only show policies that accept her, and you may pay more or get less.
 
 With two policies, there is one clause to check. Suppose your father falls ill the week before and you all cancel. Your insurer pays your share only if the illness of a close relative or travelling companion is a covered reason, and many contracts exclude conditions that were already known. Ask before you buy, in writing. On a family cruise the sums are larger: see [cruise insurance after 65](key:cruise-over-65).
+
+If one parent is ill and the other healthy, read [one policy or two for a couple](key:partner-condition) as well.
 
 ## What to print and pack for them
 

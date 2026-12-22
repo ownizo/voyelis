@@ -6,7 +6,7 @@ seoTitle: "Pre-Existing Conditions and Travel Insurance: What to Check"
 description: "Learn how to secure travel insurance for pre-existing medical conditions. Understand declarations, coverage types, and real pricing examples from 10 December 2026."
 category: health
 pubDate: 2026-11-29
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 5
 order: 40
 ctaLabel: Compare policies that list pre-existing condition cover
@@ -98,6 +98,8 @@ In the context of travel insurance, a pre-existing condition is generally define
 There is no universal "official" list of pre-existing conditions. Instead, each insurer establishes its own definitions and medical questionnaire. Answer the questions asked, and read the policy’s separate medical definitions and exclusions, even if no questionnaire is required. A **stability clause** may consider changes in treatment, hospitalisation or investigations over a product-specific period.
 
 For the most frequent case, we have a separate guide to [declaring high blood pressure, stents and heart attacks](key:heart-conditions). If you are answering for your mother or father, read [how to avoid medical screening mistakes for parents](key:parents).
+
+Other conditions have their own page: [type 1 and type 2 diabetes](key:diabetes), [cancer, in treatment or in remission](key:cancer), and [hip or knee replacement](key:joint-replacement).
 
 ## Common areas of medical questioning
 

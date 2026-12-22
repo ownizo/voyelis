@@ -54,7 +54,7 @@ faqs:
     a: "Puede aumentar según las tarifas, el destino, la duración y la edad. Compara con la edad exacta de cada viajero; las primas y la disponibilidad no son uniformes."
   - q: "¿Hace falta un reconocimiento médico antes de contratar?"
     a: "Normalmente no, pero hay que responder con sinceridad al cuestionario médico de la aseguradora. Una enfermedad no declarada puede llevar al rechazo de un siniestro."
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 sources:
   - title: "Voyelis — registro de cotizaciones de 65 a 85 años, 21 de diciembre de 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json
@@ -90,6 +90,8 @@ Al planificar un viaje a esta edad, es fundamental prestar atención a los sigui
 ## La importancia de las enfermedades preexistentes
 
 Es habitual que los viajeros mayores de 80 años tengan alguna patología previa que deba ser declarada. Algunos productos indican protección para afecciones previas con condiciones, pero Go Protect puede excluir las inestables y SafeTrip Tourism las no consolidadas; verifica la póliza completa, no solo el resumen IPID. Antes de completar cualquier cuestionario médico, te recomendamos consultar nuestra guía detallada sobre el [seguro de viaje con enfermedades preexistentes](key:pre-existing). El corazón y la tensión tienen [su propia guía](key:heart-conditions). Recuerda que una declaración inexacta puede derivar en el rechazo de una reclamación.
+
+También tenemos guías sobre [la diabetes](key:diabetes), [el cáncer](key:cancer) y [una prótesis de cadera o rodilla](key:joint-replacement).
 
 ## Cobertura médica y repatriación
 

@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 2
 featured: false
 order: 6
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ctaLabel: "Comparar seguros médicos de viaje"
 related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
@@ -50,6 +50,19 @@ Estos límites pesan más en [un invierno de dos o tres meses fuera](key:long-st
 ## La estrategia recomendada: combinar ambas protecciones
 
 La opción más prudente es viajar con la TSE en vigor y un seguro de viaje contratado a través de un intermediario como HelloSafe. Mientras la tarjeta puede reducir los costes en la red pública, el seguro actúa como una red de seguridad esencial para gestionar y financiar la [evacuación y repatriación](key:evacuation-repatriation), además de cubrir [gastos médicos](key:medical-cover) en centros privados.
+
+## La tarjeta a partir de los 65 en Portugal, Italia o Francia
+
+La tarjeta funciona igual a los 40 que a los 80. Lo que cambia es cuánto puede costarte lo que no paga.
+
+| Situación en Europa | Tarjeta Sanitaria Europea | Qué revisar en el seguro |
+| --- | --- | --- |
+| La ambulancia te lleva a un hospital público | Atención pública en las condiciones del país | Reembolso de copagos, franquicia |
+| El hotel llama a un médico o una clínica privada | No se aplica | Gastos médicos privados y autorización |
+| Necesitas enfermero o camilla para volver | No se aplica | Repatriación, y si excluye tu enfermedad |
+| Tu pareja se queda cerca del hospital | No se aplica | Noches y viaje del acompañante |
+
+En una zona turística, la primera clínica que te ofrecen suele ser privada. Pide el hospital público y enseña la tarjeta. Comprueba también que la póliza acepta tu edad y tu salud: mira [los precios a partir de los 65](product:senior) y las [enfermedades preexistentes](key:pre-existing). Si te vas a vivir al país, esta tarjeta ya no es el documento adecuado: consulta a la Seguridad Social.
 
 ## Recomendaciones para tu planificación
 

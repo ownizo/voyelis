@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 6
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ctaLabel: "Compare travel medical insurance"
 related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
@@ -53,6 +53,19 @@ Crucially, these cards do not cover private hospitals or clinics, which are freq
 ## Why You Need Both
 
 The most effective strategy is to carry both your health card and a comprehensive travel insurance policy. The card acts as a first line of defence, potentially reducing the cost of public healthcare. A travel insurance contract may cover some remaining costs and medically authorised repatriation, according to its benefits and exclusions. Some contracts waive an excess when the card is used; check the wording rather than assuming this.
+
+## Using the card after 65 in Spain, Portugal or France
+
+The card works the same at 40 and at 80. What changes is how much the gaps can cost you.
+
+| Situation in Europe | GHIC or EHIC | What to check in the insurance |
+| --- | --- | --- |
+| Ambulance takes you to a public hospital | State care on local terms, with any local charges | Refund of charges, excess |
+| The hotel calls a private doctor or clinic | Does not apply | Private medical costs, who authorises them |
+| You need a nurse or a stretcher to get home | Does not apply | Repatriation, and whether your condition is excluded |
+| Your partner stays near the hospital | Does not apply | Extra nights and travel for a companion |
+
+In a resort, the first clinic you are offered is often private. Say "public hospital" and show the card. Check too that the policy accepts your age and your health: start with [prices for over 65s](product:senior) and [pre-existing conditions](key:pre-existing). If you move to live in the country, this card is not the right document: ask about healthcare for residents.
 
 ## Practical Guidance for Travellers
 

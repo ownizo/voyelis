@@ -6,7 +6,7 @@ seoTitle: "Assurance Voyage et Maladies Préexistantes : Conditions"
 description: "Comparez les conditions des assurances voyage avec antécédents médicaux : stabilité, hospitalisation, exclusions, déclaration et confirmation écrite."
 category: health
 pubDate: 2026-11-29
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 3
 order: 40
 ctaLabel: Comparer les contrats couvrant les maladies préexistantes
@@ -76,6 +76,8 @@ Les assureurs considèrent généralement comme « préexistant » tout état de
 La notion de **stabilité** peut être déterminante. Les événements pris en compte (hospitalisation, changement de traitement, rechute ou examens) et leur période de référence varient selon le produit.
 
 Pour le cas le plus fréquent, lisez [hypertension, stent et infarctus : quoi déclarer](key:heart-conditions). Si vous répondez à la place d’un parent, voyez [les erreurs à éviter](key:parents).
+
+D’autres situations ont leur page : [diabète de type 1 ou 2](key:diabetes), [cancer, en traitement ou en rémission](key:cancer) et [prothèse de hanche ou de genou](key:joint-replacement).
 
 ## Les trois approches de couverture
 

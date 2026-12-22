@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 4
 featured: true
 order: 2
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ctaLabel: "Comparer les contrats avec garantie annulation"
 compare:
   cancellation: true
@@ -58,6 +58,8 @@ Les contrats se divisent généralement en deux catégories de couverture :
 Pour examiner une option plus flexible lorsqu’elle est disponible, consultez notre guide sur l'[annulation sans motif (cancel for any reason)](/fr/guides/guide-assurance-annulation-sans-motif-cfar) ainsi que notre comparatif sur les [motifs garantis ou toutes causes justifiées](/fr/guides/comparatif-garanties-annulation-voyage-guide).
 
 Attention : vérifiez les exclusions relatives aux événements déjà connus ou prévisibles au moment de la souscription. De même, un simple changement d'avis n'est pas un motif valable d'indemnisation.
+
+Deux cas demandent plus d’attention : [un compagnon déjà malade](key:partner-condition) et [une opération proposée après la réservation](key:joint-replacement).
 
 ## Quand souscrire à une assurance annulation ?
 

@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 4
 featured: true
 order: 2
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ctaLabel: "Comparar pólizas con cobertura de cancelación"
 compare:
   cancellation: true
@@ -58,6 +58,8 @@ Las pólizas distinguen principalmente entre dos tipos de cobertura:
 Si buscas mayor flexibilidad, puedes consultar nuestra guía sobre el [seguro de cancelación por cualquier motivo (CFAR)](/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica) y nuestra comparativa detallada sobre [motivos tasados, causa justificada o cualquier motivo](/es/guias/guia-tipos-seguro-cancelacion-viaje).
 
 Nota: Los hechos anteriores, previsibles o conocidos al contratar pueden estar excluidos según la póliza. Tampoco se reembolsan cancelaciones por simple cambio de opinión.
+
+Dos casos piden más atención: [un acompañante con una enfermedad conocida](key:partner-condition) y [una operación que llega después de reservar](key:joint-replacement).
 
 ## El momento ideal para contratar
 

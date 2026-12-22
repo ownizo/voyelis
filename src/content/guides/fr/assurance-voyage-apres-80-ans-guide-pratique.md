@@ -59,7 +59,7 @@ faqs:
     a: "Le prix et le nombre d’offres peuvent évoluer avec l’âge, mais pas systématiquement à chaque anniversaire. Comparez le profil exact de chaque voyageur."
   - q: "Faut-il un examen médical ?"
     a: "Les formalités varient. Répondez sincèrement aux questions éventuelles et vérifiez les exclusions même sans examen ni questionnaire."
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ---
 
 Partir en voyage après 80 ans reste tout à fait réalisable, bien que la sélection d'une protection adaptée demande une attention accrue. Si le marché se restreint avec l'avancée en âge, des solutions demeurent accessibles pour sécuriser vos déplacements. Voyelis est un outil de comparaison ; les offres sont distribuées par HelloSafe. La disponibilité dépend de la résidence, de l’âge et du séjour.
@@ -102,6 +102,8 @@ Lorsque vous comparez les contrats, gardez en tête ces éléments essentiels :
 ## Maladies préexistantes et couverture
 
 Il est fréquent d'avoir une pathologie à déclarer. Avant de souscrire, consultez notre guide sur les [maladies préexistantes](key:pre-existing) pour comprendre comment les assureurs évaluent votre dossier. Le cœur et la tension ont [leur propre guide](key:heart-conditions). Il est souvent exigé que vos pathologies soient stabilisées avant le départ. Pour les voyages à partir de 65 ans, voir notre page [assurance voyage senior](product:senior).
+
+Voir aussi nos guides sur [le diabète](key:diabetes), [le cancer](key:cancer) et [une prothèse de hanche ou de genou](key:joint-replacement).
 
 ## Comment bien choisir votre assurance
 

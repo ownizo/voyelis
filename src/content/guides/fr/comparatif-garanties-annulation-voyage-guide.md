@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 10
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ctaLabel: "Comparer les garanties annulation"
 compare:
   cancellation: true
@@ -58,6 +58,8 @@ Cette option est bien plus large, mais le mot clé reste **justifiées**. Il ne 
 ## 3. Annulation sans motif (« Cancel For Any Reason »)
 
 Le CFAR peut permettre une annulation sans motif nommé, mais vous devrez prouver les frais et l’annulation dans les délais. Le remboursement est partiel : par exemple, une [offre externe de Travel Insured International](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) prévoit jusqu’à 75 % sous conditions. La disponibilité locale et sur Voyelis n’est pas établie. Pour plus de détails, consultez notre [guide de l’annulation sans motif](/fr/guides/guide-assurance-annulation-sans-motif-cfar).
+
+Un motif listé peut être refusé si la maladie était déjà connue. Cela touche souvent les couples assurés séparément : voir [annuler à cause de la maladie du conjoint](key:partner-condition).
 
 ## Tableau comparatif des garanties
 
