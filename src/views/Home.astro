@@ -143,11 +143,9 @@ const popular = [
             ))}
         </div>
         <p class="mt-3 text-xs leading-relaxed text-ink-soft" data-photo-credits>
-            {PHOTO_CREDITS[locale].title} ({PHOTO_CREDITS[locale].changes}):{' '}
+            {`${PHOTO_CREDITS[locale].title} (${PHOTO_CREDITS[locale].changes})${locale === 'fr' ? '\u00a0:' : ':'} `}
             {photoCredits.map((c, i) => (
-                <Fragment>
-                    {i > 0 && ' · '}{c.name}: {c.author}{c.authorSite && <Fragment>, <a href={c.authorSite.url} target="_blank" rel="noopener" class="underline">{c.authorSite.label}</a></Fragment>}, <a href={c.licenseUrl} target="_blank" rel="noopener license" class="underline">{c.license}</a>, {PHOTO_CREDITS[locale].via} <a href={c.source} target="_blank" rel="noopener" class="underline">Wikimedia Commons</a>
-                </Fragment>
+                <span>{`${i > 0 ? ' · ' : ''}${c.name}${locale === 'fr' ? '\u00a0' : ''}: ${c.author}, `}{c.authorSite && <Fragment><a href={c.authorSite.url} target="_blank" rel="noopener" class="underline">{c.authorSite.label}</a>{', License '}</Fragment>}<a href={c.licenseUrl} target="_blank" rel="noopener license" class="underline">{c.license}</a>{`, ${PHOTO_CREDITS[locale].via} `}<a href={c.source} target="_blank" rel="noopener" class="underline">Wikimedia Commons</a></span>
             ))}
         </p>
     </section>
