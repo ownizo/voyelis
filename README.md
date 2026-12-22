@@ -4,11 +4,11 @@
 
 **Travel well at every age.** — voyelis.com
 
-Digital marketing and comparison platform specialising in senior travel insurance (65, 70, 80 and 90+), with complementary travel experiences, in **English, French and Spanish**. German, Dutch, Polish, Swedish and Danish were removed in December 2026 and answer 410. Voyelis does not sell insurance: offers come in real time from the embedded HelloSafe comparison widget, where the purchase also happens (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
+Digital marketing and comparison platform specialising in senior travel insurance (65, 70, 80 and 90+), with complementary travel experiences, in **English, French and Spanish**. German, Dutch, Polish, Swedish and Danish were removed in December 2026 and answer 410. Voyelis does not sell insurance: offers come in real time from the HelloSafe Atlas API and are shown in Voyelis' own comparison form. The purchase happens on HelloSafe, in a checkout window on the same page (HELLO SAFE SAS, ORIAS 21008038). Run by Ownizo, Unipessoal Lda.
 
 ## Stack
 
-Astro 6 (static pages + Netlify Functions for the MCP server, sales webhook and report), Tailwind CSS 4, Netlify Blobs.
+Astro 6 (static pages + Netlify Functions for quotes, checkout, experiences, the MCP server, sales webhook and report), Tailwind CSS 4, Netlify Blobs.
 
 ```bash
 npm install
@@ -30,8 +30,9 @@ npm run build
 | `netlify/edge-functions/10-gone.js`, `netlify/lib/gone-paths.js` | 410 for removed languages and guides; merged guides are 301s in `public/_redirects` |
 | `src/content/guides/<lang>/` | Guides (Markdown). `translationKey` links translations for hreflang |
 | `src/content/legal/<lang>/` | Privacy policy, terms, cookie policy, legal notice |
-| `src/components/QuoteForm.astro` | HelloSafe comparison widget (ref, language, residence, trip type, events) |
-| `src/lib/insurance/` | HelloSafe sales webhook (signature, storage, email) |
+| `src/components/QuoteForm.astro` | Comparison form, offer list, HelloSafe checkout window and email follow-up |
+| `src/lib/insurance/web-quotes.ts`, `src/pages/api/quote.ts`, `src/pages/api/checkout.ts` | Quotes and checkout links for the form (Atlas API). Trip details are kept for 6 hours in Netlify Blobs |
+| `src/lib/insurance/` | Atlas API client, web quotes, and the HelloSafe sales webhook (signature, storage, email) |
 | `src/site.ts` | Brand, operator (Ownizo) and partner (HelloSafe) details |
 
 ## Editorial rules
@@ -63,7 +64,7 @@ The insurance operations (`search_travel_insurance`, `compare_travel_insurance_o
 | VS Code (Copilot) | [Install in VS Code](https://vscode.dev/redirect/mcp/install?name=voyelis&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fvoyelis.com%2Fmcp%22%7D) or `{"servers":{"voyelis":{"type":"http","url":"https://voyelis.com/mcp"}}}` in `.vscode/mcp.json` |
 | stdio-only clients | `npx -y mcp-remote https://voyelis.com/mcp` |
 
-Step-by-step guide in EN/DE/FR/ES: [voyelis.com/ai-assistants](https://voyelis.com/ai-assistants). Try: *"Compare travel insurance for two adults (35, 33) living in Germany going to Japan from 1 to 15 March."*
+Step-by-step guide in EN/FR/ES: [voyelis.com/ai-assistants](https://voyelis.com/ai-assistants). Try: *"Compare travel insurance for two adults (35, 33) living in Germany going to Japan from 1 to 15 March."*
 
 ### Tools
 
@@ -98,4 +99,4 @@ Create `src/content/guides/<lang>/<slug>.md` with the frontmatter used by the ex
 
 ## Deploy
 
-Netlify detects Astro automatically (build `npm run build`, publish `dist`). Set the environment variables listed in `.env.example` (only the sales webhook, notifications and report need them).
+Netlify detects Astro automatically (build `npm run build`, publish `dist`). Set the environment variables listed in `.env.example` (the comparison form and the MCP server need the `ATLAS_*` keys, the experiences pages need `VIATOR_API_KEY`).

@@ -13,7 +13,6 @@ updatedDate: 2026-12-22
 ctaLabel: "Comparer les garanties annulation"
 compare:
   cancellation: true
-related: [cfar, cancellation, cancellation-only-vs-full]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

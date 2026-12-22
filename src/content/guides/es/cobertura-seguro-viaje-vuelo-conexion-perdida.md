@@ -8,7 +8,6 @@ category: problems
 pubDate: 2026-11-29
 readingTime: 2
 order: 63
-related: [flight-delay-cancellation, cruise]
 sources:
   - title: "Your Europe — Derechos de los pasajeros aéreos: conexiones perdidas"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm

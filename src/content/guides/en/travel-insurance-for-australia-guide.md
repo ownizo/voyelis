@@ -11,7 +11,6 @@ order: 24
 ctaLabel: Compare travel insurance for Australia
 compare:
   destinations: [AU]
-related: [evacuation-repatriation, medical-cover, rental-car]
 sources:
   - title: "Services Australia — Reciprocal Health Care Agreements"
     url: https://www.servicesaustralia.gov.au/reciprocal-health-care-agreements

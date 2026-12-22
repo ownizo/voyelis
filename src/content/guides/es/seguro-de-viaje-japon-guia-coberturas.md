@@ -11,7 +11,6 @@ order: 20
 ctaLabel: Comparar seguros de viaje para Japón
 compare:
   destinations: [JP]
-related: [medical-cover, evacuation-repatriation, unrest-war]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Japón"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Japon

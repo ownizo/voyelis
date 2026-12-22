@@ -45,7 +45,6 @@ picks:
             - "Cancellation up to insured trip price (max. €9,000; €30 excess in checked offer)"
             - "Medical costs up to €300,000; rescue limit €5,000 in checked offer"
             - "Age limit field 65 in checked offer; confirm eligibility"
-related: [evacuation-repatriation, cancellation, ehic, annual]
 sources:
   - title: "Stiftung Warentest — Mountain rescue: which insurance pays (German)"
     url: https://www.test.de/Bergrettung-Welche-Versicherung-springt-im-Ernstfall-ein-5003677-0/

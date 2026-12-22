@@ -13,7 +13,6 @@ updatedDate: 2026-12-21
 ctaLabel: "Comparar seguros de viaje para Estados Unidos"
 compare:
   destinations: [US]
-related: [esta, medical-cover, cost, evacuation-repatriation, accident-hospital, rental-car]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx

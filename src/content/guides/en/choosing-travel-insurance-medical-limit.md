@@ -8,7 +8,6 @@ category: destinations
 pubDate: 2026-11-29
 readingTime: 3
 order: 13
-related: [evacuation-repatriation, usa, schengen]
 sources:
   - title: "GOV.UK — Travel insurance: what to check before you travel"
     url: https://www.gov.uk/guidance/foreign-travel-insurance

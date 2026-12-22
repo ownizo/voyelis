@@ -10,7 +10,6 @@ updatedDate: 2026-12-21
 readingTime: 4
 order: 70
 ctaLabel: Compare policies with your real dates
-related: [when-to-buy, backpackers]
 sources:
   - title: "MoneyHelper (UK) — Travel insurance guidance"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition

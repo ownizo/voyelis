@@ -13,6 +13,7 @@ import { activeGuidesFor, guideSlug, activeProductsFor, productSlug } from '../l
 import { faqLd } from '../lib/seo';
 import { resolveHref } from '../lib/links';
 import { inlineMdLinks } from '../lib/inline-md';
+import { IMAGES } from '../lib/images';
 
 interface Props {
     locale: Locale;
@@ -29,6 +30,16 @@ const xpBase = pagePath('experiences', locale);
 const faqs = h.faqs.map(([q, a]) => ({ q, a: inlineMdLinks(a, locale) }));
 const XP_PLACES = ['Lisbon', 'Madeira', 'Barcelona', 'Rome', 'Paris', 'Malta'];
 const destinationImages: Record<string, string> = { US: 'usa-new-york', ES: 'spain-alhambra', FR: 'france-mont-saint-michel', IT: 'italy-colosseum', TH: 'thailand-phi-phi', JP: 'japan-chureito-fuji' };
+// Photos on this page whose licence requires a credit (CC BY and CC BY-SA; CC0 photos need none).
+const photoCredits = destinations.flatMap(({ code, name }) => {
+    const credit = IMAGES[destinationImages[code]]?.credit;
+    return credit?.license.startsWith('CC BY') ? [{ name, ...credit }] : [];
+});
+const PHOTO_CREDITS: Record<Locale, { title: string; changes: string; via: string }> = {
+    en: { title: 'Photos', changes: 'cropped and resized', via: 'via' },
+    fr: { title: 'Photos', changes: 'recadrées et redimensionnées', via: 'via' },
+    es: { title: 'Fotos', changes: 'recortadas y redimensionadas', via: 'vía' }
+};
 const allGuides = await activeGuidesFor(locale);
 const guides = ['over-80','annual-over-65','pre-existing'].map(k => allGuides.find(g => g.data.translationKey === k)).filter((g): g is (typeof allGuides)[number] => !!g);
 // Trip types: a comparator purpose, or key:/product: links tried in order ("key:over-80|product:senior|leisure").
@@ -131,6 +142,12 @@ const popular = [
                 </a>
             ))}
         </div>
+        <p class="mt-3 text-xs leading-relaxed text-ink-soft" data-photo-credits>
+            {`${PHOTO_CREDITS[locale].title} (${PHOTO_CREDITS[locale].changes})${locale === 'fr' ? '\u00a0:' : ':'} `}
+            {photoCredits.map((c, i) => (
+                <span>{`${i > 0 ? ' · ' : ''}${c.name}${locale === 'fr' ? '\u00a0' : ''}: ${c.author}, `}{c.authorSite && <Fragment><a href={c.authorSite.url} target="_blank" rel="noopener" class="underline">{c.authorSite.label}</a>{', License '}</Fragment>}<a href={c.licenseUrl} target="_blank" rel="noopener license" class="underline">{c.license}</a>{`, ${PHOTO_CREDITS[locale].via} `}<a href={c.source} target="_blank" rel="noopener" class="underline">Wikimedia Commons</a></span>
+            ))}
+        </p>
     </section>
 
     <section class="container-vy mt-14">

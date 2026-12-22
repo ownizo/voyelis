@@ -11,7 +11,6 @@ order: 10
 ctaLabel: "Comparer les contrats et leurs exclusions"
 compare:
   purpose: leisure
-related: [pre-existing, heart-conditions, over-80, medical-cover]
 sources:
   - title: "Fédération Française des Diabétiques et DGAC — Le diabète à l’aéroport"
     url: https://www.ecologie.gouv.fr/sites/default/files/documents/guide_diabete_aeroport.pdf

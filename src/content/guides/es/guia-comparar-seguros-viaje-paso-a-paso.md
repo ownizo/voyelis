@@ -8,7 +8,6 @@ category: choosing
 pubDate: 2026-11-29
 readingTime: 2
 order: 11
-related: [medical-cover, what-it-covers]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

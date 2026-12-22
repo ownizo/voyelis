@@ -8,7 +8,6 @@ category: choosing
 pubDate: 2026-11-29
 readingTime: 2
 order: 14
-related: [what-it-covers, how-to-compare, mandatory]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

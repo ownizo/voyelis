@@ -11,7 +11,6 @@ order: 31
 ctaLabel: Comparer les assurances voyage pour la Turquie
 compare:
   destinations: [TR]
-related: [ehic, pre-existing, unrest-war]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Turquie"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/turquie/

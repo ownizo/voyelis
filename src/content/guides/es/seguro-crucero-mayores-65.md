@@ -11,7 +11,6 @@ order: 9
 ctaLabel: "Comparar seguros de crucero para mi edad"
 compare:
   purpose: cruise
-related: [cruise, usa-over-65, heart-conditions, evacuation-repatriation]
 sources:
   - title: "Voyelis — registro de cotizaciones de 65 a 85 años, 21 de diciembre de 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json

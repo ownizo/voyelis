@@ -45,7 +45,6 @@ picks:
             - "Plafond catalogue annulation 9 000 €, selon option et conditions"
             - "Frais médicaux jusqu'à 300 000 €"
             - "Limite catalogue : 65 ans, selon profil"
-related: [evacuation-repatriation, cancellation, ehic, annual]
 sources:
   - title: "Légifrance — Article L2331-4 du CGCT (remboursement des frais de secours)"
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028534365

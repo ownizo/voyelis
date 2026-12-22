@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { LOCALES } from '../src/i18n/routes.ts';
 import { ARCHIVED_GUIDES, ARCHIVED_PRODUCTS, SENIOR_GUIDES, isArchived } from '../src/data/editorial-focus.ts';
+import { CLUSTER_KEYS, clusterGuides } from '../src/data/clusters.ts';
 import { UI_STRINGS } from '../src/i18n/ui.ts';
 
 const read = (file: string) => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
@@ -49,4 +50,10 @@ test('the senior trip and health guides are linked from existing pages, link to 
         for (const md of guides) assert.doesNotMatch(md, HEAD);
         for (const key of ['cancellation-reasons', 'cfar', 'cancellation-only-vs-full']) assert.ok(guides.find((md) => keyOf(md) === key)!.includes('(key:cancellation)'), key);
     }
+});
+
+test('the methodology page states the real number of active topics', () => {
+    const topics = CLUSTER_KEYS.flatMap(clusterGuides).filter((key) => !isArchived('guides', key)).length;
+    const text = read('src/i18n/eeat.ts');
+    for (const word of ['topics', 'sujets', 'temas']) assert.ok(text.includes(`${topics} ${word},`), `${topics} ${word}`);
 });

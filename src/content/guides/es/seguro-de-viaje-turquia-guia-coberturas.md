@@ -11,7 +11,6 @@ order: 31
 ctaLabel: Comparar seguros de viaje para Turquía
 compare:
   destinations: [TR]
-related: [ehic, pre-existing, unrest-war]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Turquía"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Turquia

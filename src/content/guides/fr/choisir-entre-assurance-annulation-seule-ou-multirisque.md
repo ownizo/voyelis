@@ -11,7 +11,6 @@ order: 15
 ctaLabel: Comparer annulation seule et multirisque
 compare:
   cancellation: true
-related: [cancellation, cancellation-reasons, cfar]
 sources:
   - title: "Your Europe — Droits en cas de voyage à forfait"
     url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm

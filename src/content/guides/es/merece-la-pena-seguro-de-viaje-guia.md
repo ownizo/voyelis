@@ -8,7 +8,6 @@ category: choosing
 pubDate: 2026-11-29
 readingTime: 2
 order: 14
-related: [what-it-covers, how-to-compare, mandatory]
 sources:
   - title: "OCU — Seguros de asistencia en viaje, siempre necesarios"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

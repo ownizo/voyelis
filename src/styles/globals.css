@@ -20,7 +20,6 @@
     --color-danger: #b3261e;
     --color-experience: #194db5;
     --color-experience-hover: #123b8d;
-    --color-azure: #d7edff;
     /* Logo colours */
     --color-brand: #06275c;
     --color-ochre: #f19f15;
@@ -137,13 +136,6 @@
             radial-gradient(circle at 88% 22%, rgba(255, 207, 53, 0.12), transparent 38%);
     }
 
-    .flight-path {
-        background-image: radial-gradient(circle, currentColor 1.3px, transparent 1.5px);
-        background-size: 9px 4px;
-        background-repeat: repeat-x;
-        background-position: center;
-    }
-
     /* Articles and legal pages */
     .prose-vy {
         @apply text-[18px] leading-[1.75] text-ink-soft;
@@ -232,9 +224,6 @@
     }
     .prose-vy .cta-inline a.btn-cta {
         @apply shrink-0 text-ink no-underline hover:text-ink;
-    }
-    .prose-vy .sources-note {
-        @apply text-sm;
     }
 }
 

@@ -11,7 +11,6 @@ order: 52
 ctaLabel: Comparer les assurances croisière
 compare:
   purpose: cruise
-related: [cruise-over-65, evacuation-repatriation, missed-flight, cancellation]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

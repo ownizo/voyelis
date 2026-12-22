@@ -5,7 +5,7 @@ import { getStore } from '@netlify/blobs';
 import { randomBytes } from 'node:crypto';
 import { AtlasError, atlasCredentials, atlasRequest } from '../insurance/atlas/client';
 import { COUNTRY_CODES } from '../countries';
-import { SITE, PARTNER, OPERATOR } from '../../site';
+import { SITE, PARTNER } from '../../site';
 import { LOCALES, PAGE_PATHS, guidePath, productPath, pagePath, type Locale, type PageKey } from '../../i18n/routes';
 import { env } from '../insurance/env';
 import { guidesFor, guideSlug, productsFor, productSlug, activeGuidesFor, activeProductsFor } from '../content';

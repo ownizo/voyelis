@@ -27,7 +27,6 @@ Thematic images added to guides and commercial pages (`src/lib/images.ts`). File
 | `family-beach-sunset` | AI-generated | – | – | – | product:family |
 | `luggage-baggage-claim` | AI-generated | – | – | – | guide:luggage |
 | `rental-car-coast-road` | AI-generated | – | – | – | guide:rental-car |
-| `seniors-seaside-bench` | AI-generated | – | – | – | product:senior |
 | `students-university-courtyard` | AI-generated | – | – | – | product:student |
 | `summer-mediterranean-cove` | AI-generated | – | – | – | guide:early-booking-summer |
 | `adventure-triptych` | AI-generated | – | – | – | product:adventure |

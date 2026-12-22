@@ -11,7 +11,6 @@ order: 52
 ctaLabel: Comparar seguros para cruceros
 compare:
   purpose: cruise
-related: [cruise-over-65, evacuation-repatriation, missed-flight, cancellation]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

@@ -45,7 +45,6 @@ picks:
             - "30.000 € de gastos médicos y certificado Schengen"
             - "Límite de 69 años en oferta consultada; confirma elegibilidad"
       note: "La disponibilidad depende de residencia, edad y fechas. La búsqueda de ejemplo se hizo sin cancelación. El reembolso de la prima por denegación es distinto de un seguro de cancelación."
-related: [cost, schengen-refused]
 sources:
   - title: "UE — Código de visados, Reglamento (CE) n.º 810/2009 (art. 15: seguro médico de viaje)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj

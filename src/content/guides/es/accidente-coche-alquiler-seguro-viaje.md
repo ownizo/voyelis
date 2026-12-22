@@ -8,7 +8,6 @@ category: problems
 pubDate: 2026-11-29
 readingTime: 2
 order: 66
-related: [accident-hospital, thailand]
 sources:
   - title: "Your Europe — Alquiler de coches: tus derechos"
     url: https://europa.eu/youreurope/citizens/consumers/shopping/car-rental/index_es.htm

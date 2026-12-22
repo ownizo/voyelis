@@ -11,7 +11,6 @@ order: 52
 ctaLabel: Compare cruise travel insurance
 compare:
   purpose: leisure
-related: [cruise-over-65, evacuation-repatriation, missed-flight, cancellation]
 sources:
   - title: "GOV.UK — Foreign travel advice (all countries)"
     url: https://www.gov.uk/foreign-travel-advice

@@ -104,7 +104,6 @@ function cardOffer(o: Json): Json {
         coverCurrency: o.cover_currency,
         medical: medical?.state === 'value' && typeof medical.value === 'number' ? medical.value : medical?.state === 'actual_costs' || medical?.state === 'unlimited' ? Number.MAX_SAFE_INTEGER : 0,
         cover,
-        included: (o.included ?? []).slice(0, 4),
         documents: o.documents
     };
 }

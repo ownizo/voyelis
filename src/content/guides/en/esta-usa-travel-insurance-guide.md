@@ -13,7 +13,6 @@ order: 30
 ctaLabel: "Compare travel insurance for the USA"
 compare:
   destinations: [US]
-related: [usa, cost, medical-cover, evacuation-repatriation]
 sources:
   - title: "U.S. Customs and Border Protection — ESTA validity and fee (help article, published 1 December 2026)"
     url: https://www.help.cbp.gov/s/article/Article-1290?language=en_US

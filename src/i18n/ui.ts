@@ -5,8 +5,6 @@ import type { Locale } from './routes';
 const en = {
     meta: {
         homeTitle: "Voyelis | Compare Senior Travel Insurance Online",
-        homeDescription:
-            "Compare travel insurance for seniors aged 65, 70, 80 and 90+. Check live prices, age limits, medical cover and exclusions before buying.",
         skip: 'Skip to content'
     },
     brand: {
@@ -65,7 +63,7 @@ const en = {
             ["Where do I find prices for my age?", "Prices at 65, 70 and 75 are on our [senior page](product:senior). Those at 80 and 85 are in the [over 80 guide](key:over-80)."],
             ['Who sells the insurance compared on Voyelis?', 'HelloSafe (HELLO SAFE SAS), a regulated insurance broker registered in France with ORIAS no. 21008038, handles the insurance purchase, payment and customer service. Voyelis is a digital marketing and comparison platform that brings offers together.'],
             ['Does it cost anything to compare?', 'No. The comparison is free and we do not ask for your name or telephone number. You can optionally leave an email address after seeing offers if you want a reminder.'],
-            ['Can I sort offers by medical cover?', 'The comparison is provided by HelloSafe. Offers are listed by price by default, and you can sort them by cover at any time. Voyelis does not influence the order.'],
+            ['Can I sort offers by medical cover?', 'Yes. The list opens in the order HelloSafe returns (“Recommended”), and you can sort it by highest medical cover or lowest price at any time. Voyelis does not change HelloSafe’s order.'],
             ['What if I have already started my trip?', 'Some insurers accept travellers who are already abroad, usually subject to a waiting period. Enter your actual departure and return dates to check available offers and their terms.'],
             ['Whom do I contact for a claim or emergency?', 'Use the insurer or assistance company contact details in your policy documents. HelloSafe can help with questions about the insurance purchase.']
         ]
@@ -74,9 +72,7 @@ const en = {
         title: 'Compare before you go',
         text: 'Tell us where you are going, when and with whom, and compare the cover available for your trip.',
         button: 'See my price',
-        secure: 'The price you see is the price you pay.',
-        asideTitle: 'Travelling soon?',
-        asideText: 'See the policies available for your trip and compare their medical cover.'
+        secure: 'The price you see is the price you pay.'
     },
     lead: {
         title: 'Not ready to buy? Get 5% off',
@@ -106,7 +102,6 @@ const en = {
         minRead: 'min read',
         inThisGuide: 'In this guide',
         faq: 'Frequently asked questions',
-        keepReading: 'Keep reading',
         breadcrumbHome: 'Home',
         read: 'Read the guide'
     },
@@ -119,7 +114,7 @@ const en = {
         intro: "Our focus is travellers aged 65 and over. We use dated quote records and policy information to help you compare eligibility, medical cover and exclusions before you buy.",
         p1: 'Voyelis is a <strong>digital marketing and information platform</strong> for travel insurance, run by {operator}, part of the Ownizo group. We publish practical guides and let you compare the cover and prices of several insurers on one page, in three languages.',
         p2: '<strong>Compare here for free, buy securely from a licensed broker.</strong> The policies shown are sold by {partnerLegal} ("{partner}"), an insurance broker registered in France with ORIAS under no. {orias}. When you choose an offer, purchase, payment and customer service take place on the {partner} platform, and your contract is with the insurer named in the offer.',
-        p3: 'We are paid by {partner} for each policy purchased through the site. This never changes the order: the comparison is provided by HelloSafe, and you can sort offers by price or by cover.',
+        p3: 'We are paid by {partner} for each policy purchased through the site. We do not change the order of the offers because of it: the list opens in the order HelloSafe returns, and you can sort it by price or by medical cover.',
         cards: [
             ['Independent information', 'Guides on cover, destinations and cancellation, written to help you compare.'],
             ['Several insurers', 'Offers from several insurers, made available by HelloSafe.'],
@@ -164,7 +159,6 @@ const en = {
     },
     pwa: {
         install: 'Install the app',
-        installShort: 'Install',
         iosTitle: 'Add Voyelis to your Home Screen',
         iosSteps: ['Tap the Share button in Safari', 'Choose “Add to Home Screen”', 'Tap “Add”'],
         close: 'Close'
@@ -238,8 +232,6 @@ export type UI = typeof en;
 const fr: UI = {
     meta: {
         homeTitle: "Voyelis | Comparateur d’assurance voyage senior",
-        homeDescription:
-            "Comparez les assurances voyage seniors dès 65 ans : devis, âge limite, frais médicaux, rapatriement et exclusions.",
         skip: 'Aller au contenu'
     },
     brand: {
@@ -298,7 +290,7 @@ const fr: UI = {
             ["Où trouver les prix pour mon âge ?", "Les prix à 65 et 70 ans sont sur notre [page senior](product:senior). Ceux à 80 et 85 ans sont dans le [guide après 80 ans](key:over-80)."],
             ['Qui vend les contrats comparés sur Voyelis ?', 'HelloSafe (HELLO SAFE SAS), courtier en assurance immatriculé à l’ORIAS sous le n° 21008038, gère la souscription, le paiement et le service client. Voyelis est une plateforme de marketing digital et de comparaison qui réunit les offres.'],
             ['La comparaison est-elle payante ?', 'Non. La comparaison est gratuite et ne demande ni nom ni numéro de téléphone. Après avoir consulté les offres, vous pouvez laisser votre adresse e-mail si vous souhaitez un rappel.'],
-            ['Puis-je classer les offres par couverture médicale ?', 'Le comparateur est fourni par HelloSafe. Par défaut, les offres sont affichées par prix, et vous pouvez les trier par garanties à tout moment. Voyelis n’influence pas l’ordre.'],
+            ['Puis-je classer les offres par couverture médicale ?', 'Oui. La liste s’ouvre dans l’ordre transmis par HelloSafe (« Recommandées »), et vous pouvez la trier à tout moment par couverture médicale ou par prix. Voyelis ne modifie pas l’ordre de HelloSafe.'],
             ['Puis-je m’assurer si mon voyage a déjà commencé ?', 'Certains assureurs acceptent les voyageurs déjà à l’étranger, généralement avec un délai de carence. Indiquez vos dates réelles pour vérifier les offres disponibles et leurs conditions.'],
             ['Qui dois-je contacter en cas d’urgence ou de sinistre ?', 'Contactez l’assureur ou la société d’assistance dont les coordonnées figurent dans votre contrat. HelloSafe peut répondre aux questions sur votre souscription.']
         ]
@@ -307,9 +299,7 @@ const fr: UI = {
         title: 'Comparez avant de partir',
         text: 'Indiquez où, quand et avec qui vous partez, et comparez les garanties disponibles pour votre voyage.',
         button: 'Voir mon prix',
-        secure: 'Le prix affiché est le prix que vous payez.',
-        asideTitle: 'Vous partez bientôt ?',
-        asideText: 'Découvrez les contrats disponibles pour votre voyage et comparez leur couverture médicale.'
+        secure: 'Le prix affiché est le prix que vous payez.'
     },
     lead: {
         title: 'Pas encore prêt ? Profitez de 5 %',
@@ -339,7 +329,6 @@ const fr: UI = {
         minRead: 'min de lecture',
         inThisGuide: 'Dans ce guide',
         faq: 'Questions fréquentes',
-        keepReading: 'À lire aussi',
         breadcrumbHome: 'Accueil',
         read: 'Lire le guide'
     },
@@ -352,7 +341,7 @@ const fr: UI = {
         intro: "Notre spécialité : les voyageurs de 65 ans et plus. Nos relevés de devis datés aident à comparer l’éligibilité, les frais médicaux et les exclusions.",
         p1: 'Voyelis est une <strong>plateforme de marketing digital et d’information</strong> sur l’assurance voyage, exploitée par {operator}, société du groupe Ownizo. Nous publions des guides pratiques et permettons de comparer sur une seule page les garanties et les prix de plusieurs assureurs, en trois langues.',
         p2: '<strong>Comparez gratuitement ici, souscrivez en toute sécurité auprès d’un courtier immatriculé.</strong> Les contrats présentés sont commercialisés par {partnerLegal} (« {partner} »), courtier en assurance immatriculé à l’ORIAS sous le n° {orias}. Lorsque vous choisissez une offre, la souscription, le paiement et le service client ont lieu sur la plateforme {partner}, et votre contrat est conclu avec l’assureur indiqué dans l’offre.',
-        p3: 'Nous sommes rémunérés par {partner} pour chaque contrat souscrit via le site. Cela ne modifie jamais l’ordre : le comparateur est fourni par HelloSafe, et vous pouvez trier les offres par prix ou par garanties.',
+        p3: 'Nous sommes rémunérés par {partner} pour chaque contrat souscrit via le site. Nous ne modifions pas l’ordre des offres pour cette raison : la liste s’ouvre dans l’ordre transmis par HelloSafe, et vous pouvez la trier par prix ou par couverture médicale.',
         cards: [
             ['Information indépendante', 'Des guides sur les garanties, les destinations et l’annulation, écrits pour vous aider à comparer.'],
             ['Plusieurs assureurs', 'Des offres de plusieurs assureurs, mises à disposition par HelloSafe.'],
@@ -397,7 +386,6 @@ const fr: UI = {
     },
     pwa: {
         install: 'Installer l’application',
-        installShort: 'Installer',
         iosTitle: 'Ajouter Voyelis à l’écran d’accueil',
         iosSteps: ['Touchez le bouton Partager dans Safari', 'Choisissez « Sur l’écran d’accueil »', 'Touchez « Ajouter »'],
         close: 'Fermer'
@@ -469,8 +457,6 @@ const fr: UI = {
 const es: UI = {
     meta: {
         homeTitle: "Voyelis | Comparador de seguros de viaje para mayores",
-        homeDescription:
-            "Compara seguros de viaje para mayores de 65, 70, 80 y 90 años: precios, límites de edad, gastos médicos y exclusiones.",
         skip: 'Ir al contenido'
     },
     brand: {
@@ -529,7 +515,7 @@ const es: UI = {
             ["¿Dónde veo precios para mi edad?", "Los precios a los 65 y 70 años están en nuestra [página para mayores](product:senior). Los de 80 y 85, en la [guía para mayores de 80](key:over-80)."],
             ['¿Quién vende las pólizas que comparo en Voyelis?', 'HelloSafe (HELLO SAFE SAS), corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038, gestiona la contratación, el pago y la atención al cliente. Voyelis es una plataforma de marketing digital y comparación que reúne las ofertas.'],
             ['¿La comparación tiene algún coste?', 'No. Consultar las ofertas es gratuito y no te pedimos nombre ni teléfono. Puedes dejar tu correo electrónico después de verlas si deseas recibir un recordatorio.'],
-            ['¿Puedo ordenar las ofertas por cobertura médica?', 'El comparador lo proporciona HelloSafe. Las ofertas se ordenan por precio de forma predeterminada y puedes clasificarlas por cobertura. Voyelis no influye en el orden.'],
+            ['¿Puedo ordenar las ofertas por cobertura médica?', 'Sí. La lista se abre en el orden que envía HelloSafe («Recomendadas») y puedes ordenarla en cualquier momento por mayor cobertura médica o por precio más bajo. Voyelis no modifica el orden de HelloSafe.'],
             ['¿Puedo contratar si ya he comenzado mi viaje?', 'Algunas aseguradoras admiten viajeros que ya están en el extranjero, generalmente con un periodo de carencia. Indica tus fechas reales y comprueba las ofertas disponibles y sus condiciones.'],
             ['¿Con quién contacto en caso de emergencia o siniestro?', 'Utiliza los datos de contacto de la aseguradora o la empresa de asistencia que figuren en tu póliza. HelloSafe puede ayudarte con las dudas sobre la contratación.']
         ]
@@ -538,9 +524,7 @@ const es: UI = {
         title: 'Compara antes de salir',
         text: 'Dinos a dónde, cuándo y con quién viajas, y compara las coberturas disponibles para tu viaje.',
         button: 'Ver mi precio',
-        secure: 'El precio que ves es el precio que pagas.',
-        asideTitle: '¿Viajas pronto?',
-        asideText: 'Consulta las pólizas disponibles para tu viaje y compara su cobertura médica.'
+        secure: 'El precio que ves es el precio que pagas.'
     },
     lead: {
         title: '¿Todavía no compras? Llévate un 5 %',
@@ -570,7 +554,6 @@ const es: UI = {
         minRead: 'min de lectura',
         inThisGuide: 'En esta guía',
         faq: 'Preguntas frecuentes',
-        keepReading: 'Sigue leyendo',
         breadcrumbHome: 'Inicio',
         read: 'Leer la guía'
     },
@@ -583,7 +566,7 @@ const es: UI = {
         intro: "Nos centramos en viajeros mayores de 65 años. Nuestros registros de cotizaciones ayudan a comparar elegibilidad, gastos médicos y exclusiones.",
         p1: 'Voyelis es una <strong>plataforma de marketing digital e información</strong> sobre seguros de viaje, gestionada por {operator}, empresa del grupo Ownizo. Publicamos guías prácticas y permitimos comparar en una sola página las coberturas y los precios de varias aseguradoras, en tres idiomas.',
         p2: '<strong>Compara gratis aquí y contrata de forma segura con un corredor registrado.</strong> Las pólizas que se muestran las comercializa {partnerLegal} («{partner}»), corredor de seguros inscrito en Francia en el ORIAS con el n.º {orias}. Cuando eliges una oferta, la contratación, el pago y la atención al cliente se realizan en la plataforma de {partner}, y tu contrato es con la aseguradora indicada en la oferta.',
-        p3: 'Recibimos de {partner} una remuneración por cada póliza contratada a través del sitio. Eso nunca cambia el orden: el comparador lo ofrece HelloSafe, y puedes ordenar las ofertas por precio o por coberturas.',
+        p3: 'Recibimos de {partner} una remuneración por cada póliza contratada a través del sitio. No cambiamos el orden de las ofertas por ello: la lista se abre en el orden que envía HelloSafe y puedes ordenarla por precio o por cobertura médica.',
         cards: [
             ['Información independiente', 'Guías sobre coberturas, destinos y cancelación, escritas para ayudarte a comparar.'],
             ['Varias aseguradoras', 'Ofertas de varias aseguradoras, puestas a disposición por HelloSafe.'],
@@ -628,7 +611,6 @@ const es: UI = {
     },
     pwa: {
         install: 'Instalar la app',
-        installShort: 'Instalar',
         iosTitle: 'Añade Voyelis a tu pantalla de inicio',
         iosSteps: ['Toca el botón Compartir en Safari', 'Elige «Añadir a pantalla de inicio»', 'Toca «Añadir»'],
         close: 'Cerrar'

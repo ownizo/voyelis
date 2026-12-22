@@ -11,7 +11,6 @@ featured: false
 order: 8
 updatedDate: 2026-12-19
 ctaLabel: "See prices for your trip"
-related: [how-to-compare, annual, worth-it]
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

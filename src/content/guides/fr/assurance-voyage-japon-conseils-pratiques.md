@@ -11,7 +11,6 @@ order: 20
 ctaLabel: Comparer les assurances voyage pour le Japon
 compare:
   destinations: [JP]
-related: [medical-cover, evacuation-repatriation, unrest-war]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Japon"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/japon/

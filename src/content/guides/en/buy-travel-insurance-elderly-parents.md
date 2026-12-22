@@ -12,7 +12,6 @@ order: 9
 ctaLabel: "Compare policies for your parents' ages"
 compare:
   purpose: leisure
-related: [over-80, pre-existing, heart-conditions, cruise-over-65]
 sources:
   - title: "legislation.gov.uk — Consumer Insurance (Disclosure and Representations) Act 2012"
     url: https://www.legislation.gov.uk/ukpga/2012/6/contents

@@ -8,7 +8,6 @@ category: choosing
 pubDate: 2026-11-29
 readingTime: 2
 order: 14
-related: [what-it-covers, how-to-compare, mandatory]
 sources:
   - title: "GOV.UK — Travel insurance: what to check before you travel"
     url: https://www.gov.uk/guidance/foreign-travel-insurance

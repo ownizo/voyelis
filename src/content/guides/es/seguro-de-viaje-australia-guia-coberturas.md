@@ -11,7 +11,6 @@ order: 24
 ctaLabel: Comparar seguros de viaje para Australia
 compare:
   destinations: [AU]
-related: [evacuation-repatriation, medical-cover, rental-car]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Australia"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Australia

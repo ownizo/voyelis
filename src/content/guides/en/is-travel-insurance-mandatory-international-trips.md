@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 updatedDate: 2026-12-21
 readingTime: 4
 order: 72
-related: [schengen, uae, worth-it, ees-etias]
 sources:
   - title: "EU Visa Code, Article 15 — travel medical insurance for Schengen visas"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj

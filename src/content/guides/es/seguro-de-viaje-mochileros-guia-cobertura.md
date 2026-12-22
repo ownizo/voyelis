@@ -12,7 +12,6 @@ order: 51
 ctaLabel: Comparar seguros para un viaje largo
 compare:
   purpose: nomad
-related: [southeast-asia, thailand, buy-abroad, luggage]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

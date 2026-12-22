@@ -12,7 +12,6 @@ order: 25
 ctaLabel: Compare travel insurance for Canada
 compare:
   destinations: [CA]
-related: [usa, medical-cover, pre-existing]
 sources:
   - title: "IRCC — Super visa: insurance requirements"
     url: https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/parent-grandparent-super-visa/get-documents.html

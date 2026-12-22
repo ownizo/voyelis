@@ -13,7 +13,6 @@ updatedDate: 2026-12-21
 ctaLabel: "Comparer les contrats avec garantie annulation"
 compare:
   cancellation: true
-related: [cancellation-reasons, cancellation, when-to-buy]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

@@ -47,7 +47,6 @@ picks:
             - "90 days per trip in the catalogue"
             - "Cancellation €6,000 per trip and €12,000 per insured per year; check conditions"
       note: "Availability depends on the residence and profile entered. If no annual offer is returned, compare single trips or specialist policies."
-related: [annual, over-80, pre-existing, medical-cover]
 sources:
   - title: "MoneyHelper — Travel insurance if you have a medical condition"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition

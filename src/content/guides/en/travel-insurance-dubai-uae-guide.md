@@ -11,7 +11,6 @@ order: 27
 ctaLabel: Compare travel insurance for Dubai and the UAE
 compare:
   destinations: [AE]
-related: [mandatory, medical-cover, what-it-covers]
 sources:
   - title: "GOV.UK — United Arab Emirates travel advice"
     url: https://www.gov.uk/foreign-travel-advice/united-arab-emirates

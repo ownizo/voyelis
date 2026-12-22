@@ -12,7 +12,6 @@ updatedDate: 2026-12-22
 ctaLabel: "Comparar pólizas con cobertura de cancelación"
 compare:
   cancellation: true
-related: [cancellation-reasons, cfar, cancellation-only-vs-full, when-to-buy]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

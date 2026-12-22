@@ -11,7 +11,6 @@ featured: false
 order: 6
 updatedDate: 2026-12-22
 ctaLabel: "Comparar seguros médicos de viaje"
-related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
   - title: "Comisión Europea — Tarjeta Sanitaria Europea"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_es

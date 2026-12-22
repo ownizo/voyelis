@@ -44,7 +44,6 @@ picks:
             - "30 000 € de frais médicaux et attestation Schengen"
             - "Limite d’âge 69 indiquée dans l’offre vérifiée ; confirmer l’éligibilité"
       note: "Ces exemples ont été obtenus sans garantie annulation. Disponibilité selon résidence, âge et dates ; le remboursement de prime pour refus de visa est distinct de l’annulation du voyage."
-related: [schengen, cancellation]
 sources:
   - title: "UE — Code des visas, règlement (CE) n° 810/2009 (art. 32 : refus de visa et droit de recours)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj

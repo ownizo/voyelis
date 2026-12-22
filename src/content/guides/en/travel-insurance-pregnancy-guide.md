@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 readingTime: 2
 order: 41
 ctaLabel: Compare travel insurance for your trip
-related: [pre-existing, medical-cover, cancellation]
 sources:
   - title: "NHS — Travelling in pregnancy"
     url: https://www.nhs.uk/pregnancy/keeping-well/travelling/

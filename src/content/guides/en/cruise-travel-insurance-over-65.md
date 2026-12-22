@@ -11,7 +11,6 @@ order: 9
 ctaLabel: "Compare policies for your age"
 compare:
   purpose: leisure
-related: [cruise, usa-over-65, heart-conditions, evacuation-repatriation]
 sources:
   - title: "Voyelis — quote records for travellers aged 65 to 85, 21 December 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json

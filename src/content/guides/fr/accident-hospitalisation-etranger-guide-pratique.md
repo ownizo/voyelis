@@ -8,7 +8,6 @@ category: problems
 pubDate: 2026-11-29
 readingTime: 3
 order: 61
-related: [evacuation-repatriation, medical-cover]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

@@ -11,7 +11,6 @@ order: 27
 ctaLabel: Comparar seguros de viaje para Dubái y Emiratos
 compare:
   destinations: [AE]
-related: [mandatory, medical-cover, what-it-covers]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje: Emiratos Árabes Unidos"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Emiratos%20Arabes%20Unidos

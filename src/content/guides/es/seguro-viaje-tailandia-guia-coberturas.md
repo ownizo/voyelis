@@ -12,7 +12,6 @@ order: 21
 ctaLabel: Comparar seguros de viaje para Tailandia
 compare:
   destinations: [TH]
-related: [southeast-asia, rental-car, what-it-covers, evacuation-repatriation]
 sources:
   - title: "Tourism Authority of Thailand — 30-day visa exemption from 15 September 2026"
     url: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/

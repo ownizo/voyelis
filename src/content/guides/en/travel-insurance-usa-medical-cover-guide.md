@@ -13,7 +13,6 @@ updatedDate: 2026-12-21
 ctaLabel: "Compare travel insurance for the USA"
 compare:
   destinations: [US]
-related: [esta, medical-cover, cost, evacuation-repatriation, accident-hospital, rental-car]
 sources:
   - title: "GOV.UK — USA travel advice: health"
     url: https://www.gov.uk/foreign-travel-advice/usa/health

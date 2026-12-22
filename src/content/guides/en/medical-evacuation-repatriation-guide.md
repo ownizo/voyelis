@@ -8,7 +8,6 @@ category: health
 pubDate: 2026-11-29
 readingTime: 2
 order: 42
-related: [accident-hospital, medical-cover]
 sources:
   - title: "Verbraucherzentrale NRW — repatriation: medically reasonable vs necessary (in German)"
     url: https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-darum-ist-sie-wichtig-13885

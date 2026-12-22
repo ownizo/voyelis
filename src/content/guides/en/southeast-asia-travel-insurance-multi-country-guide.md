@@ -12,7 +12,6 @@ order: 20
 ctaLabel: "Compare travel insurance for Southeast Asia"
 compare:
   destinations: [TH, VN, KH, LA]
-related: [backpackers, thailand]
 sources:
   - title: "Tourism Authority of Thailand — new 30-day visa exemption from 15 September 2026"
     url: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/

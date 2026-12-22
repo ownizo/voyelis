@@ -8,7 +8,6 @@ category: problems
 pubDate: 2026-11-29
 readingTime: 3
 order: 62
-related: [flight-delay-cancellation, how-to-compare]
 sources:
   - title: "Your Europe — Air passenger rights: lost, delayed or damaged luggage"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm

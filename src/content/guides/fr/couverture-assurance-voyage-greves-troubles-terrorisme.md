@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 updatedDate: 2026-12-21
 readingTime: 3
 order: 65
-related: [flight-delay-cancellation, eu-flight-rules-2027, cancellation-reasons]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/

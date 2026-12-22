@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 readingTime: 2
 order: 41
 ctaLabel: Comparar seguros de viaje para tu viaje
-related: [pre-existing, medical-cover, cancellation]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

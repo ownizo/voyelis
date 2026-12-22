@@ -8,7 +8,6 @@ category: destinations
 pubDate: 2026-11-29
 readingTime: 3
 order: 13
-related: [evacuation-repatriation, usa, schengen]
 sources:
   - title: "OCU — Seguros de asistencia en viaje: qué límites exigir"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

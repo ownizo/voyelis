@@ -11,7 +11,6 @@ featured: false
 order: 8
 updatedDate: 2026-12-19
 ctaLabel: "Voir les tarifs pour votre voyage"
-related: [how-to-compare, annual, worth-it]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

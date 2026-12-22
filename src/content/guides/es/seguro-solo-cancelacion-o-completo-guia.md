@@ -11,7 +11,6 @@ order: 15
 ctaLabel: Comparar cancelación y seguro completo
 compare:
   cancellation: true
-related: [cancellation, cancellation-reasons, cfar]
 sources:
   - title: "Your Europe — Derechos en los viajes combinados"
     url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm

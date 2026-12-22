@@ -46,7 +46,6 @@ picks:
             - "Rapatriement aux frais réels, assistance 24 h/24"
             - "Maladies préexistantes non indiquées comme couvertes"
       note: "Si aucun résultat ne s’affiche pour votre résidence et votre âge, cherchez une solution spécialisée ; ce n’est pas une preuve d’absence d’assurance sur le marché."
-related: [pre-existing, medical-cover, evacuation-repatriation, annual]
 sources:
   - title: "Voyelis — relevé de devis de 65 à 85 ans, 21 décembre 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json

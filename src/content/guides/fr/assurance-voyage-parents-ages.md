@@ -12,7 +12,6 @@ order: 9
 ctaLabel: "Comparer à l’âge de mes parents"
 compare:
   purpose: leisure
-related: [over-80, pre-existing, heart-conditions, cruise-over-65]
 sources:
   - title: "Légifrance — Code des assurances (articles L112-1 et L113-8)"
     url: https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073984/

@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 readingTime: 2
 order: 71
 ctaLabel: Comparer les assurances pour votre réservation
-related: [cancellation, buy-abroad, unrest-war]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

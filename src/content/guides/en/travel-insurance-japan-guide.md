@@ -11,7 +11,6 @@ order: 20
 ctaLabel: Compare travel insurance for Japan
 compare:
   destinations: [JP]
-related: [medical-cover, evacuation-repatriation, unrest-war]
 sources:
   - title: "GOV.UK — Japan travel advice: health"
     url: https://www.gov.uk/foreign-travel-advice/japan/health

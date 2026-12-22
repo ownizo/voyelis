@@ -10,7 +10,6 @@ featured: true
 order: 1
 updatedDate: 2026-12-21
 ctaLabel: "Compare travel insurance cover"
-related: [medical-cover, evacuation-repatriation, cancellation, how-to-compare]
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
