@@ -1,4 +1,7 @@
 ---
+# RASCUNHO 22-12-2026: NÃO PUBLICAR SEM VALIDAÇÃO JURÍDICA. Pontos a validar:
+# [C1: confirmar se vy-lead-* (email no armazenamento de sessão) pode ficar em "estritamente necessário".]
+# [C2: o checkout da HelloSafe só carrega depois de escolher uma oferta e pode usar cookies próprios. Confirmar se basta esta informação.]
 lang: es
 key: cookies
 title: Política de cookies
@@ -13,7 +16,7 @@ Las cookies son pequeños archivos que un sitio web guarda en tu dispositivo. La
 
 | Categoría | Para qué sirve | Consentimiento |
 | --- | --- | --- |
-| **Estrictamente necesarias** | Guardar tus preferencias de cookies (almacenamiento local `vy-consent`, 12 meses) y tu idioma (`vy-lang`), y garantizar el funcionamiento y la seguridad del sitio. | No es necesario |
+| **Estrictamente necesarias** | Guardar tus preferencias de cookies (almacenamiento local `vy-consent`, 12 meses) y tu idioma (`vy-lang`), y garantizar el funcionamiento y la seguridad del sitio. Solo para la pestaña actual (almacenamiento de sesión, que se borra al cerrarla): tu país, para rellenar el formulario (`vy-geo`), las actividades que has abierto (`vy-exp-cards`) y, si dejas un email después de un presupuesto, esa dirección y si has comprado (`vy-lead-*`), para no volver a pedírtela ni enviarte un recordatorio innecesario. | No es necesario |
 | **Estadísticas** | Identificador de sesión aleatorio (almacenamiento de sesión `vy-sid`, se borra al cerrar la pestaña) para agrupar las páginas vistas en una misma visita. | Solo con tu consentimiento |
 | **Marketing** | Medir campañas y mostrar publicidad relevante en otras plataformas. | Solo con tu consentimiento |
 
@@ -21,11 +24,11 @@ Si utilizamos **Google Tag Manager** (Google Ireland Ltd.) para gestionar etique
 
 ## Contador de visitas sin cookies
 
-Para saber cuántas personas visitan el sitio y de dónde llegan, cada página vista envía a nuestro sistema interno la dirección de la página, la página o el sitio de procedencia (incluidos los parámetros de campaña) y el momento de la visita y, al salir, el tiempo en la página. El servidor añade el país y el tipo de dispositivo (ordenador, móvil o tableta). No guardamos la dirección IP ni la identificación del navegador, y este contador no guarda nada en tu dispositivo. Cuando usas el comparador, también envía si se mostraron precios, qué oferta se eligió y si se confirmó una contratación (tipo de viaje, aseguradora, precio y moneda), nunca datos personales. Cuando abres Viator para reservar una actividad, envía el destino, la actividad y la página de nuestro sitio de la que procede el clic. Se excluyen los robots de los buscadores.
+Para saber cuántas personas visitan el sitio y de dónde llegan, cada página vista envía a nuestro sistema interno la dirección de la página, la página o el sitio de procedencia (incluidos los parámetros de campaña) y el momento de la visita y, al salir, el tiempo en la página. El servidor añade el país y el tipo de dispositivo (ordenador, móvil o tableta). No guardamos la dirección IP ni la identificación del navegador, y este contador no guarda nada en tu dispositivo. Cuando usas el comparador, también envía si se mostraron precios, qué oferta se eligió y si se confirmó una contratación (tipo de viaje, país de residencia, destinos, número de ofertas, aseguradora, precio y moneda), nunca tu nombre ni tus datos de contacto. Cuando abres Viator para reservar una actividad, envía el destino, la actividad y la página de nuestro sitio de la que procede el clic. Se excluyen los robots de los buscadores.
 
 ## Contenidos y sitios de terceros
 
-El widget de comparación se carga desde servidores de HelloSafe (hellosafe.com y atlas.hellosafe.com), que reciben tu dirección IP y pueden usar las cookies o el almacenamiento local necesarios para la comparación y la contratación, según la política de cookies de HelloSafe.
+El formulario de comparación forma parte de este sitio y no carga nada desde HelloSafe. Si eliges una oferta, la contratación de HelloSafe se abre en una ventana dentro de nuestra página, cargada desde los servidores de HelloSafe (hellosafe.com), que reciben entonces tu dirección IP y pueden usar las cookies o el almacenamiento local necesarios para la contratación, según la política de cookies de HelloSafe.
 
 ## Cómo gestionarlas
 

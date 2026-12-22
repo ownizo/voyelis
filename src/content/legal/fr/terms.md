@@ -1,4 +1,7 @@
 ---
+# RASCUNHO 22-12-2026: NÃO PUBLICAR SEM VALIDAÇÃO JURÍDICA. Pontos a validar:
+# [T1, secções 2 e 3: o formulário e a lista de ofertas passaram a ser da própria Voyelis (API). Confirmar que continua a ser correto afirmar que não atua como mediador (Diretiva 2016/97, sites de comparação).]
+# [T2, secção 5: a lista abre em "Recomendadas", ordem definida pela HelloSafe. Obter dela os critérios principais e validar se têm de ser divulgados, incluindo se a comissão conta.]
 lang: fr
 key: terms
 title: Conditions générales d’utilisation
@@ -21,7 +24,7 @@ Nos guides et autres contenus ont un caractère général et informatif. Ils ne 
 
 Les contrats présentés sont commercialisés par **HELLO SAFE SAS** (« HelloSafe »), RCS Rennes 883 069 593, siège social 5 allée de la Grande Treille, 35200 Rennes, France, courtier en assurance immatriculé à l’ORIAS sous le n° 21008038 (vérifiable sur [orias.fr](https://www.orias.fr)).
 
-La comparaison et la souscription se font dans le widget HelloSafe intégré au site, qui fonctionne sur la plateforme HelloSafe. C’est là que vous recevez les informations précontractuelles, que vous souscrivez et payez, et que la relation contractuelle est régie par les conditions et la politique de confidentialité de HelloSafe. Le contrat d’assurance est conclu entre vous et l’assureur indiqué dans l’offre, par l’intermédiaire de HelloSafe. Toute question sur la souscription, le contrat, les modifications, les résiliations ou les sinistres doit être adressée à HelloSafe ou à l’assureur.
+Vous saisissez votre voyage et consultez les offres dans le comparateur de Voyelis, qui les obtient auprès de HelloSafe. Lorsque vous choisissez une offre, la souscription HelloSafe s’ouvre dans une fenêtre sur notre page ou dans un nouvel onglet et fonctionne sur la plateforme HelloSafe. C’est là que vous recevez les informations précontractuelles, que vous souscrivez et payez, et que la relation contractuelle est régie par les conditions et la politique de confidentialité de HelloSafe. Le contrat d’assurance est conclu entre vous et l’assureur indiqué dans l’offre, par l’intermédiaire de HelloSafe. Toute question sur la souscription, le contrat, les modifications, les résiliations ou les sinistres doit être adressée à HelloSafe ou à l’assureur.
 
 ## 4. Offres, prix et couverture du marché
 
@@ -33,7 +36,7 @@ La comparaison et la souscription se font dans le widget HelloSafe intégré au 
 
 ## 5. Ordre des offres
 
-Le comparateur est fourni par HelloSafe dans un widget intégré au site. Par défaut, les offres sont affichées par **prix** et peuvent être triées par **garanties**. Voyelis ne fixe ni n’influence l’ordre, et la rémunération que nous percevons n’a aucun effet sur celui-ci.
+La liste s’ouvre sur **« Recommandées »**, c’est-à-dire l’ordre dans lequel HelloSafe transmet les offres. Vous pouvez la trier par **prix le plus bas** ou par **meilleure couverture médicale**. Voyelis ne modifie pas l’ordre fixé par HelloSafe, et personne ne paie Voyelis pour une meilleure place dans la liste.
 
 ## 6. Notre rémunération
 

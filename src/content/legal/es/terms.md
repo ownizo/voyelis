@@ -1,4 +1,7 @@
 ---
+# RASCUNHO 22-12-2026: NÃO PUBLICAR SEM VALIDAÇÃO JURÍDICA. Pontos a validar:
+# [T1, secções 2 e 3: o formulário e a lista de ofertas passaram a ser da própria Voyelis (API). Confirmar que continua a ser correto afirmar que não atua como mediador (Diretiva 2016/97, sites de comparação).]
+# [T2, secção 5: a lista abre em "Recomendadas", ordem definida pela HelloSafe. Obter dela os critérios principais e validar se têm de ser divulgados, incluindo se a comissão conta.]
 lang: es
 key: terms
 title: Términos y condiciones
@@ -21,7 +24,7 @@ Nuestras guías y demás contenidos tienen carácter general e informativo. No c
 
 Las pólizas que se muestran las comercializa **HELLO SAFE SAS** («HelloSafe»), RCS Rennes 883 069 593, con domicilio en 5 allée de la Grande Treille, 35200 Rennes, Francia, corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038 (verificable en [orias.fr](https://www.orias.fr)).
 
-La comparación y la contratación se hacen en el widget de HelloSafe integrado en el sitio, que funciona en la plataforma de HelloSafe. Allí recibes la información precontractual, contratas y pagas, y la relación contractual se rige por las condiciones y la política de privacidad de HelloSafe. El contrato de seguro se celebra entre tú y la aseguradora indicada en la oferta, con la intermediación de HelloSafe. Las dudas sobre la contratación, el contrato, modificaciones, anulaciones o siniestros deben dirigirse a HelloSafe o a la aseguradora.
+Introduces tu viaje y ves las ofertas en el comparador de Voyelis, que las obtiene de HelloSafe. Cuando eliges una oferta, la contratación de HelloSafe se abre en una ventana dentro de nuestra página o en una pestaña nueva y funciona en la plataforma de HelloSafe. Allí recibes la información precontractual, contratas y pagas, y la relación contractual se rige por las condiciones y la política de privacidad de HelloSafe. El contrato de seguro se celebra entre tú y la aseguradora indicada en la oferta, con la intermediación de HelloSafe. Las dudas sobre la contratación, el contrato, modificaciones, anulaciones o siniestros deben dirigirse a HelloSafe o a la aseguradora.
 
 ## 4. Ofertas, precios y cobertura del mercado
 
@@ -33,7 +36,7 @@ La comparación y la contratación se hacen en el widget de HelloSafe integrado 
 
 ## 5. Cómo se ordenan las ofertas
 
-El comparador lo ofrece HelloSafe en un widget integrado en el sitio. Por defecto, las ofertas se muestran por **precio** y pueden ordenarse por **coberturas**. Voyelis no fija ni influye en el orden, y la remuneración que recibimos no lo afecta.
+La lista se abre en **«Recomendadas»**, que es el orden en que HelloSafe envía las ofertas. Puedes ordenarla por **precio más bajo** o por **mayor cobertura médica**. Voyelis no modifica el orden fijado por HelloSafe y nadie paga a Voyelis por una mejor posición en la lista.
 
 ## 6. Nuestra remuneración
 
