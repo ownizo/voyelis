@@ -5,8 +5,6 @@ import type { Locale } from './routes';
 const en = {
     meta: {
         homeTitle: "Voyelis | Compare Senior Travel Insurance Online",
-        homeDescription:
-            "Compare travel insurance for seniors aged 65, 70, 80 and 90+. Check live prices, age limits, medical cover and exclusions before buying.",
         skip: 'Skip to content'
     },
     brand: {
@@ -74,9 +72,7 @@ const en = {
         title: 'Compare before you go',
         text: 'Tell us where you are going, when and with whom, and compare the cover available for your trip.',
         button: 'See my price',
-        secure: 'The price you see is the price you pay.',
-        asideTitle: 'Travelling soon?',
-        asideText: 'See the policies available for your trip and compare their medical cover.'
+        secure: 'The price you see is the price you pay.'
     },
     lead: {
         title: 'Not ready to buy? Get 5% off',
@@ -106,7 +102,6 @@ const en = {
         minRead: 'min read',
         inThisGuide: 'In this guide',
         faq: 'Frequently asked questions',
-        keepReading: 'Keep reading',
         breadcrumbHome: 'Home',
         read: 'Read the guide'
     },
@@ -164,7 +159,6 @@ const en = {
     },
     pwa: {
         install: 'Install the app',
-        installShort: 'Install',
         iosTitle: 'Add Voyelis to your Home Screen',
         iosSteps: ['Tap the Share button in Safari', 'Choose “Add to Home Screen”', 'Tap “Add”'],
         close: 'Close'
@@ -238,8 +232,6 @@ export type UI = typeof en;
 const fr: UI = {
     meta: {
         homeTitle: "Voyelis | Comparateur d’assurance voyage senior",
-        homeDescription:
-            "Comparez les assurances voyage seniors dès 65 ans : devis, âge limite, frais médicaux, rapatriement et exclusions.",
         skip: 'Aller au contenu'
     },
     brand: {
@@ -307,9 +299,7 @@ const fr: UI = {
         title: 'Comparez avant de partir',
         text: 'Indiquez où, quand et avec qui vous partez, et comparez les garanties disponibles pour votre voyage.',
         button: 'Voir mon prix',
-        secure: 'Le prix affiché est le prix que vous payez.',
-        asideTitle: 'Vous partez bientôt ?',
-        asideText: 'Découvrez les contrats disponibles pour votre voyage et comparez leur couverture médicale.'
+        secure: 'Le prix affiché est le prix que vous payez.'
     },
     lead: {
         title: 'Pas encore prêt ? Profitez de 5 %',
@@ -339,7 +329,6 @@ const fr: UI = {
         minRead: 'min de lecture',
         inThisGuide: 'Dans ce guide',
         faq: 'Questions fréquentes',
-        keepReading: 'À lire aussi',
         breadcrumbHome: 'Accueil',
         read: 'Lire le guide'
     },
@@ -397,7 +386,6 @@ const fr: UI = {
     },
     pwa: {
         install: 'Installer l’application',
-        installShort: 'Installer',
         iosTitle: 'Ajouter Voyelis à l’écran d’accueil',
         iosSteps: ['Touchez le bouton Partager dans Safari', 'Choisissez « Sur l’écran d’accueil »', 'Touchez « Ajouter »'],
         close: 'Fermer'
@@ -469,8 +457,6 @@ const fr: UI = {
 const es: UI = {
     meta: {
         homeTitle: "Voyelis | Comparador de seguros de viaje para mayores",
-        homeDescription:
-            "Compara seguros de viaje para mayores de 65, 70, 80 y 90 años: precios, límites de edad, gastos médicos y exclusiones.",
         skip: 'Ir al contenido'
     },
     brand: {
@@ -538,9 +524,7 @@ const es: UI = {
         title: 'Compara antes de salir',
         text: 'Dinos a dónde, cuándo y con quién viajas, y compara las coberturas disponibles para tu viaje.',
         button: 'Ver mi precio',
-        secure: 'El precio que ves es el precio que pagas.',
-        asideTitle: '¿Viajas pronto?',
-        asideText: 'Consulta las pólizas disponibles para tu viaje y compara su cobertura médica.'
+        secure: 'El precio que ves es el precio que pagas.'
     },
     lead: {
         title: '¿Todavía no compras? Llévate un 5 %',
@@ -570,7 +554,6 @@ const es: UI = {
         minRead: 'min de lectura',
         inThisGuide: 'En esta guía',
         faq: 'Preguntas frecuentes',
-        keepReading: 'Sigue leyendo',
         breadcrumbHome: 'Inicio',
         read: 'Leer la guía'
     },
@@ -628,7 +611,6 @@ const es: UI = {
     },
     pwa: {
         install: 'Instalar la app',
-        installShort: 'Instalar',
         iosTitle: 'Añade Voyelis a tu pantalla de inicio',
         iosSteps: ['Toca el botón Compartir en Safari', 'Elige «Añadir a pantalla de inicio»', 'Toca «Añadir»'],
         close: 'Cerrar'

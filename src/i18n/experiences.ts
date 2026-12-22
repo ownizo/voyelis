@@ -7,7 +7,7 @@ export interface ExperiencesStrings {
     nav: string;
     meta: { title: string; description: string };
     hero: { eyebrow: string; title: string; accent: string; intro: string };
-    search: { placeholder: string; button: string; all: string; clear: string; popular: string };
+    search: { placeholder: string; button: string; all: string; popular: string };
     ideasTitle: string;
     ideas: Idea[];
     how: string;
@@ -54,7 +54,7 @@ export interface ExperiencesStrings {
     nudge: { kicker: string; title: string; body: string; cta: string };
     disclaimer: string;
     footer: string;
-    home: { kicker: string; title: string; accent: string; body: string; cats: Idea[]; places: string; cta: string; introAddon: string; description: string; faq: [string, string] };
+    home: { kicker: string; title: string; accent: string; body: string; places: string; cta: string; description: string; faq: [string, string] };
 }
 
 const PLACES_Q = { transfer: 'airport transfer', food: 'food tour', day: 'day trip', tickets: 'skip the line tickets', boat: 'boat tour', walk: 'walking tour' };
@@ -71,7 +71,7 @@ const en: ExperiencesStrings = {
         accent: 'not just the cover',
         intro: 'More than 300,000 tours, tickets, day trips and airport transfers worldwide, from Viator. Free cancellation on most of them, prices in your currency, and booking, tickets and refunds handled by Viator.'
     },
-    search: { placeholder: 'Where are you going? Or try “boat trip”', button: 'Search', all: 'Search all experiences for “{q}”', clear: 'Clear', popular: 'Popular:' },
+    search: { placeholder: 'Where are you going? Or try “boat trip”', button: 'Search', all: 'Search all experiences for “{q}”', popular: 'Popular:' },
     ideasTitle: 'Ideas for an easier trip',
     ideas: [
         { t: 'Airport transfers', b: 'A driver waiting at arrivals, with your name and the luggage help included.', q: PLACES_Q.transfer },
@@ -160,15 +160,8 @@ const en: ExperiencesStrings = {
         title: 'Covered? Now plan',
         accent: 'the days themselves',
         body: 'Book tours, attraction tickets, day trips and airport transfers in more than 2,500 destinations, powered by Viator. Free cancellation on most experiences and prices in your currency.',
-        cats: [
-            { t: 'Airport transfers', b: 'A driver waiting at arrivals.', q: PLACES_Q.transfer },
-            { t: 'Day trips', b: 'The sights nearby, without the timetables.', q: PLACES_Q.day },
-            { t: 'Skip-the-line tickets', b: 'Less queueing, more visiting.', q: PLACES_Q.tickets },
-            { t: 'Boat trips', b: 'Coastlines and rivers at a gentle pace.', q: PLACES_Q.boat }
-        ],
         places: 'Popular destinations:',
         cta: 'Find things to do',
-        introAddon: 'Then plan the trip itself: tours, tickets and airport transfers in 2,500+ destinations.',
         description: 'Compare travel insurance cover and prices for your age, destination and dates. Explore tours, tickets and transfers separately through Viator.',
         faq: [
             'Can I also book tours and activities?',
@@ -189,7 +182,7 @@ const fr: ExperiencesStrings = {
         accent: 'pas seulement votre assurance',
         intro: 'Plus de 300 000 visites, billets, excursions et transferts aéroport dans le monde, avec Viator. Annulation gratuite pour la plupart, prix dans votre devise ; réservation, billets et remboursements gérés par Viator.'
     },
-    search: { placeholder: 'Où partez-vous ? Ou essayez « croisière en bateau »', button: 'Rechercher', all: 'Rechercher toutes les activités pour « {q} »', clear: 'Effacer', popular: 'Populaire :' },
+    search: { placeholder: 'Où partez-vous ? Ou essayez « croisière en bateau »', button: 'Rechercher', all: 'Rechercher toutes les activités pour « {q} »', popular: 'Populaire :' },
     ideasTitle: 'Des idées pour un voyage plus serein',
     ideas: [
         { t: 'Transferts aéroport', b: 'Un chauffeur vous attend à l’arrivée, aide avec les bagages comprise.', q: PLACES_Q.transfer },
@@ -278,15 +271,8 @@ const fr: ExperiencesStrings = {
         title: 'Bien assuré ? Organisez',
         accent: 'maintenant vos journées',
         body: 'Réservez visites, billets d’entrée, excursions et transferts aéroport dans plus de 2 500 destinations, avec Viator. Annulation gratuite sur la plupart des activités et prix dans votre devise.',
-        cats: [
-            { t: 'Transferts aéroport', b: 'Un chauffeur vous attend à l’arrivée.', q: PLACES_Q.transfer },
-            { t: 'Excursions à la journée', b: 'Les sites voisins, sans les horaires.', q: PLACES_Q.day },
-            { t: 'Billets coupe-file', b: 'Moins d’attente, plus de visite.', q: PLACES_Q.tickets },
-            { t: 'Sorties en bateau', b: 'Côtes et rivières à un rythme tranquille.', q: PLACES_Q.boat }
-        ],
         places: 'Destinations populaires :',
         cta: 'Trouver des activités',
-        introAddon: 'Puis organisez le voyage lui-même : visites, billets et transferts aéroport dans plus de 2 500 destinations.',
         description: 'Comparez gratuitement les garanties et tarifs d’assurance voyage selon votre âge et votre destination. Découvrez aussi les activités et transferts avec Viator.',
         faq: [
             'Puis-je aussi réserver des visites et activités ?',
@@ -307,7 +293,7 @@ const es: ExperiencesStrings = {
         accent: 'no solo la cobertura',
         intro: 'Más de 300.000 tours, entradas, excursiones y traslados al aeropuerto en todo el mundo, de Viator. Cancelación gratuita en la mayoría, precios en tu moneda; la reserva, las entradas y los reembolsos los gestiona Viator.'
     },
-    search: { placeholder: '¿Adónde viajas? O prueba «paseo en barco»', button: 'Buscar', all: 'Buscar todas las experiencias para «{q}»', clear: 'Borrar', popular: 'Populares:' },
+    search: { placeholder: '¿Adónde viajas? O prueba «paseo en barco»', button: 'Buscar', all: 'Buscar todas las experiencias para «{q}»', popular: 'Populares:' },
     ideasTitle: 'Ideas para un viaje más tranquilo',
     ideas: [
         { t: 'Traslados al aeropuerto', b: 'Un conductor te espera a la llegada, con ayuda para el equipaje.', q: PLACES_Q.transfer },
@@ -396,15 +382,8 @@ const es: ExperiencesStrings = {
         title: '¿Bien asegurado? Ahora',
         accent: 'planifica los días',
         body: 'Busca tours, entradas, excursiones y traslados al aeropuerto en el catálogo de Viator, que abarca más de 2.500 destinos. Comprueba los precios disponibles y las condiciones de cancelación de cada actividad.',
-        cats: [
-            { t: 'Traslados al aeropuerto', b: 'Consulta las modalidades de recogida y los horarios.', q: PLACES_Q.transfer },
-            { t: 'Excursiones de un día', b: 'Explora los alrededores al ritmo que te convenga.', q: PLACES_Q.day },
-            { t: 'Entradas sin colas', b: 'Comprueba las condiciones de acceso y la hora de entrada.', q: PLACES_Q.tickets },
-            { t: 'Paseos en barco', b: 'Costas y ríos a un ritmo tranquilo.', q: PLACES_Q.boat }
-        ],
         places: 'Destinos populares:',
         cta: 'Buscar actividades',
-        introAddon: 'Y después, planifica el viaje: tours, entradas y traslados al aeropuerto en más de 2.500 destinos.',
         description: 'Compara seguros de viaje según tu edad, destino y fechas. Explora también tours, entradas y traslados a través de Viator.',
         faq: [
             '¿También puedo reservar tours y actividades?',
