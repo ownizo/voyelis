@@ -4,7 +4,7 @@
 // Sent only after "Statistics" consent (vy-consent.analytics); without consent nothing is pushed.
 // Events carry language, page type, slug and category, never personal or medical data:
 //   article_view, article_to_comparator_click, widget_residence; hellosafe_quote_viewed, hellosafe_offer_clicked
-//   and hellosafe_sale_confirmed (plus the GA4 "purchase" event) come from the HelloSafe widget (QuoteForm.astro).
+//   and hellosafe_sale_confirmed (plus the GA4 "purchase" event) come from the comparator and the HelloSafe checkout window (QuoteForm.astro).
 // Confirmed purchases and commissions are NOT browser events: they come from the HelloSafe webhook
 // (src/pages/api/webhooks/hellosafe.ts) and are reported by /api/report.
 ---
@@ -58,7 +58,7 @@
         if ((e.target as Element | null)?.matches('form[data-experience-search], form[data-exp-form]')) vyTrack('experience_search_submit', { cta_position: (e.target as Element).hasAttribute('data-experience-search') ? 'home' : 'catalogue' });
     });
     // Clicks from an article or commercial page to the comparator.
-    const comparePaths = new Set(['/compare', '/de/vergleich', '/fr/comparer', '/es/comparar', '/nl/vergelijken', '/pl/porownaj', '/sv/jamfor', '/da/sammenlign']);
+    const comparePaths = new Set(['/compare', '/fr/comparer', '/es/comparar']);
     document.addEventListener('click', (e) => {
         const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
         if (!a) return;
@@ -67,7 +67,7 @@
             return;
         }
         const url = new URL(a.href, location.href);
-        const isHome = ['/', '/de', '/fr', '/es', '/nl', '/pl', '/sv', '/da'].includes(location.pathname.replace(/\/$/, '') || '/');
+        const isHome = ['/', '/fr', '/es'].includes(location.pathname.replace(/\/$/, '') || '/');
         if (isHome && url.origin === location.origin && (comparePaths.has(url.pathname) || (url.pathname === location.pathname && ['#compare', '#compare-form', '#quote-widget'].includes(url.hash)))) {
             vyTrack('homepage_quote_cta_click', { cta_position: a.dataset.cta ?? 'link', destinations: url.searchParams.get('destinations') ?? '', purpose: url.searchParams.get('purpose') ?? '' });
             return;
