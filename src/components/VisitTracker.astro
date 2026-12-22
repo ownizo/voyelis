@@ -2,11 +2,14 @@
 // Cookie-free visit counter → Ownizo CRM (admin.adlerrochefort.com/api/site-track, table site_visits).
 // Sends the page, the source (referrer/UTM) and the time; the server adds country and device type.
 // Also sends the HelloSafe comparator events (quote_viewed, offer_clicked, sale_confirmed) for the CRM funnel.
+// And the clicks that open Viator to book an activity (experience_clicked: city, page of origin, product).
 // No IP or user agent stored. Session id (sessionStorage) only with "Statistics" consent.
 // To exclude your own visits: open voyelis.com/?no-count=1 once on each device.
 ---
 
 <script>
+    import { viatorClickData } from '../lib/viator-click';
+
     const ENDPOINT = 'https://admin.adlerrochefort.com/api/site-track';
     const HOST = 'voyelis.com';
 
@@ -76,6 +79,12 @@
             if (!['quote_viewed', 'offer_clicked'].includes(name)) return;
             const widget = document.getElementById('quote-widget');
             send({ action: 'widget-event', event: name, visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType: widget?.dataset.purpose || '', data: data ?? {} }, false);
+        });
+        // Clicks through to book on Viator → CRM, "Tours and tickets (Viator)".
+        document.addEventListener('click', (e) => {
+            const a = e.target instanceof Element ? e.target.closest<HTMLAnchorElement>('a[data-experience-cta="viator-booking"]') : null;
+            if (!a) return;
+            send({ action: 'widget-event', event: 'experience_clicked', visitId, sessionId: sessionId(), path: location.pathname, url: location.href, data: viatorClickData(a.href, document.referrer, location.href) });
         });
     }
 </script>
