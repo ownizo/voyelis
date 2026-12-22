@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 updatedDate: 2026-12-21
 readingTime: 3
 order: 65
-related: [flight-delay-cancellation, eu-flight-rules-2027, cancellation-reasons]
 sources:
   - title: "Ministerio de Asuntos Exteriores — Recomendaciones de viaje"
     url: https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx

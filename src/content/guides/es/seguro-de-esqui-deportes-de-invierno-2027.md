@@ -45,7 +45,6 @@ picks:
             - "Cancelación hasta el precio del viaje, máx. 9.000 €"
             - "Gastos médicos hasta 300.000 €"
             - "Edad máxima del catálogo: 65 años; sujeta a elegibilidad"
-related: [evacuation-repatriation, cancellation, ehic, annual]
 sources:
   - title: "Italia — Decreto legislativo 40/2021 sobre seguridad en los deportes de invierno (italiano)"
     url: https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=21G00047&atto.dataPubblicazioneGazzetta=2021-03-19&tipoDettaglio=vigente

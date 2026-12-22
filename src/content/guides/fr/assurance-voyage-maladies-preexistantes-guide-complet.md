@@ -46,7 +46,6 @@ picks:
             - "Limites catalogue 79 ans et 90 jours par voyage"
             - "Annulation selon motifs, plafonds et franchises"
       note: "Une simulation britannique à 65 ans avait affiché Safe Start avec une indication de couverture des antécédents sous conditions. Ne généralisez pas à d’autres pays, âges ou états de santé."
-related: [medical-cover, cost, pregnancy, how-to-compare]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

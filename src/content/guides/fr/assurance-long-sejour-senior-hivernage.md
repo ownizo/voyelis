@@ -12,7 +12,6 @@ ctaLabel: "Comparer pour un long séjour"
 compare:
   destinations: [ES]
   purpose: leisure
-related: [annual-over-65, ehic, heart-conditions, buy-abroad]
 sources:
   - title: "Voyelis — relevé de devis de 65 à 85 ans, 21 décembre 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json

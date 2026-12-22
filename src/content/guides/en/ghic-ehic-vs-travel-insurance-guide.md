@@ -10,7 +10,6 @@ featured: false
 order: 6
 updatedDate: 2026-12-22
 ctaLabel: "Compare travel medical insurance"
-related: [medical-cover, what-it-covers, evacuation-repatriation]
 sources:
   - title: "European Commission — European Health Insurance Card"
     url: https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en

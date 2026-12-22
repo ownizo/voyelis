@@ -11,7 +11,6 @@ order: 13
 ctaLabel: "Comparer pour nous deux"
 compare:
   purpose: leisure
-related: [cancellation-reasons, pre-existing, parents, heart-conditions]
 sources:
   - title: "Financial Ombudsman Service (Royaume-Uni) — Décision DRN-5114741 (en anglais)"
     url: https://www.financial-ombudsman.org.uk/decision/DRN-5114741.pdf

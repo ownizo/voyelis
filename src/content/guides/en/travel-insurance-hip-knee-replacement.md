@@ -11,7 +11,6 @@ order: 12
 ctaLabel: "Compare policies for your trip"
 compare:
   purpose: leisure
-related: [pre-existing, evacuation-repatriation, parents, cruise-over-65]
 sources:
   - title: "Cureus (2023) — Flying after hip or knee replacement: survey of UK surgeons, airlines and guidance"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10508977

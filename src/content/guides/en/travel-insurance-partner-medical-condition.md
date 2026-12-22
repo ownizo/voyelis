@@ -11,7 +11,6 @@ order: 13
 ctaLabel: "Compare policies for both of you"
 compare:
   purpose: leisure
-related: [cancellation-reasons, pre-existing, parents, heart-conditions]
 sources:
   - title: "Financial Ombudsman Service — Decision DRN-5114741 (couple with separate policies)"
     url: https://www.financial-ombudsman.org.uk/decision/DRN-5114741.pdf

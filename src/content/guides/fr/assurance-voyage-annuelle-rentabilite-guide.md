@@ -49,7 +49,6 @@ picks:
             - "90 jours par voyage au catalogue"
             - "Annulation 6 000 € par voyage et 12 000 € par assuré et par an, selon conditions"
       note: "La disponibilité dépend de la résidence et du profil. En l’absence d’offre annuelle, comparez les contrats ponctuels ou spécialisés."
-related: [credit-card, cost, how-to-compare, buy-abroad]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

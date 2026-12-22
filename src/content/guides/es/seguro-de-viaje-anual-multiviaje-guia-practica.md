@@ -48,7 +48,6 @@ picks:
             - "Hasta 90 días por viaje"
             - "Cancelación por cualquier motivo justificado"
       note: "La disponibilidad de anuales varía por residencia; si no aparecen ofertas, compara pólizas por viaje y comprueba las condiciones."
-related: [credit-card, cost, how-to-compare, buy-abroad]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

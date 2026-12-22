@@ -11,7 +11,6 @@ order: 11
 ctaLabel: "Compare policies and their exclusions"
 compare:
   purpose: leisure
-related: [pre-existing, medical-cover, cancellation, partner-condition]
 sources:
   - title: "Macmillan Cancer Support — Cancer and buying travel insurance"
     url: https://www.macmillan.org.uk/cancer-information-and-support/impacts-of-cancer/travel/buying-travel-insurance

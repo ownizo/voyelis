@@ -8,7 +8,6 @@ category: entry
 pubDate: 2026-12-08
 readingTime: 3
 order: 64
-related: [missed-flight, flight-delay-cancellation, schengen, mandatory]
 sources:
   - title: "Commission européenne — L'EES pleinement opérationnel (10 avril 2026, anglais)"
     url: https://commission.europa.eu/news-and-media/news/more-secure-efficient-and-convenient-way-travelling-non-eu-nationals-2026-04-10_en

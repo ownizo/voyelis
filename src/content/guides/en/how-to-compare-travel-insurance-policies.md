@@ -8,7 +8,6 @@ category: choosing
 pubDate: 2026-11-29
 readingTime: 2
 order: 11
-related: [medical-cover, what-it-covers]
 sources:
   - title: "MoneyHelper (UK) — Travel insurance guidance"
     url: https://www.moneyhelper.org.uk/en/everyday-money/insurance/travel-insurance-if-you-have-a-medical-condition

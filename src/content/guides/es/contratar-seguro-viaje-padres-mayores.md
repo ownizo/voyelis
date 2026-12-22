@@ -12,7 +12,6 @@ order: 9
 ctaLabel: "Comparar para la edad de mis padres"
 compare:
   purpose: leisure
-related: [over-80, pre-existing, heart-conditions, cruise-over-65]
 sources:
   - title: "BOE — Ley 50/1980, de Contrato de Seguro (artículos 7 y 10)"
     url: https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501

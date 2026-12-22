@@ -11,7 +11,6 @@ order: 11
 ctaLabel: "Comparar pólizas y exclusiones"
 compare:
   purpose: leisure
-related: [pre-existing, medical-cover, cancellation, partner-condition]
 sources:
   - title: "Ministerio de Sanidad — Preguntas y respuestas sobre el derecho al olvido oncológico"
     url: https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/040225-sanidad-derecho-olvido-oncologico.aspx

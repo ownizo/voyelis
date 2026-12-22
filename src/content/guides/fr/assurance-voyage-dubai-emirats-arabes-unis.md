@@ -11,7 +11,6 @@ order: 27
 ctaLabel: Comparer les assurances voyage pour Dubaï et les Émirats
 compare:
   destinations: [AE]
-related: [mandatory, medical-cover, what-it-covers]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Émirats arabes unis"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/emirats-arabes-unis/

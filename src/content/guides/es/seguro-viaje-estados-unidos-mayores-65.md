@@ -12,7 +12,6 @@ ctaLabel: "Comparar para Estados Unidos a mi edad"
 compare:
   destinations: [US]
   purpose: leisure
-related: [usa, over-80, heart-conditions, medical-cover]
 sources:
   - title: "Voyelis — registro de cotizaciones de 65 a 85 años, 21 de diciembre de 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json

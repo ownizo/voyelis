@@ -10,7 +10,6 @@ featured: false
 order: 7
 updatedDate: 2026-12-21
 ctaLabel: "Comparar un seguro de viaje específico"
-related: [annual, cost, what-it-covers, medical-cover]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

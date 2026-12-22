@@ -12,7 +12,6 @@ order: 8
 ctaLabel: "Comparar pólizas y exclusiones"
 compare:
   purpose: leisure
-related: [pre-existing, over-80, usa-over-65, evacuation-repatriation]
 sources:
   - title: "Aviación civil británica (CAA) — Aptitud para volar y enfermedades cardiovasculares (en inglés)"
     url: https://www.caa.co.uk/passengers-and-public/passenger-guidance/health-guidance/guidance-for-health-professionals/cardiovascular-disease/

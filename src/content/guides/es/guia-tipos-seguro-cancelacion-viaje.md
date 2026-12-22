@@ -13,7 +13,6 @@ updatedDate: 2026-12-22
 ctaLabel: "Comparar coberturas de cancelación"
 compare:
   cancellation: true
-related: [cfar, cancellation, cancellation-only-vs-full]
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

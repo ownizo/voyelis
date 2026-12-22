@@ -11,7 +11,6 @@ order: 15
 ctaLabel: Compare cancellation and full travel insurance
 compare:
   cancellation: true
-related: [cancellation, cancellation-reasons, cfar]
 sources:
   - title: "Your Europe — Package travel rights"
     url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm

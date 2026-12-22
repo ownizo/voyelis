@@ -8,7 +8,6 @@ category: health
 pubDate: 2026-11-29
 readingTime: 2
 order: 42
-related: [accident-hospital, medical-cover]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

@@ -12,7 +12,6 @@ ctaLabel: "Compare policies for a long stay"
 compare:
   destinations: [ES]
   purpose: leisure
-related: [annual-over-65, ehic, heart-conditions, buy-abroad]
 sources:
   - title: "Voyelis — quote records for travellers aged 65 to 85, 21 December 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json

@@ -48,7 +48,6 @@ picks:
             - "90 days per trip in the catalogue"
             - "Cancellation €6,000 per trip and €12,000 per insured per year; check conditions"
       note: "Availability depends on the residence and profile entered. If no annual offer is returned, compare single trips or specialist policies."
-related: [credit-card, cost, how-to-compare, buy-abroad]
 sources:
   - title: "Voyelis — live HelloSafe quotes collected on 10 December 2026 (UK resident, 1–14 March 2027)"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json

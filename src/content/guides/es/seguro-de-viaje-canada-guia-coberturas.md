@@ -11,7 +11,6 @@ order: 25
 ctaLabel: Comparar seguros de viaje para Canadá
 compare:
   destinations: [CA]
-related: [usa, medical-cover, pre-existing]
 sources:
   - title: "IRCC — Super visa: requisitos del seguro (en inglés)"
     url: https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/parent-grandparent-super-visa/get-documents.html

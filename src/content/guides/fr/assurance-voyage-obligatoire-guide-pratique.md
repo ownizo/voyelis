@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 updatedDate: 2026-12-21
 readingTime: 4
 order: 72
-related: [schengen, uae, worth-it, ees-etias]
 sources:
   - title: "Code des visas de l’UE, article 15 — assurance médicale de voyage"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj

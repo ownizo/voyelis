@@ -12,7 +12,6 @@ order: 51
 ctaLabel: Compare travel insurance for a long trip
 compare:
   purpose: nomad
-related: [southeast-asia, thailand, buy-abroad, luggage]
 sources:
   - title: "GOV.UK — Foreign travel advice (all countries)"
     url: https://www.gov.uk/foreign-travel-advice

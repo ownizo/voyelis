@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 readingTime: 3
 order: 71
 ctaLabel: Compare travel insurance for your booking
-related: [cancellation, buy-abroad, unrest-war]
 compare:
   purpose: leisure
 quoteWidget: true

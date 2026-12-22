@@ -54,7 +54,6 @@ picks:
             - "Catalogue limits: age 79 and 90 days per trip; verify terms"
             - "Cancellation subject to purchased cover and insured reasons"
       note: "No verified US or Australian pre-existing cover example is established by these records. Check specialist providers and the applicable policy wording."
-related: [medical-cover, cost, pregnancy, how-to-compare]
 sources:
   - title: "Voyelis — live HelloSafe quotes collected on 10 December 2026 (UK resident, 1–14 March 2027)"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json

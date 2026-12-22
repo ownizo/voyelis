@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 updatedDate: 2026-12-19
 readingTime: 2
 order: 63
-related: [flight-delay-cancellation, cruise]
 sources:
   - title: "Your Europe — Air passenger rights: missed connections"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm

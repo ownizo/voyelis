@@ -10,7 +10,6 @@ featured: true
 order: 1
 updatedDate: 2026-12-21
 ctaLabel: "Comparer les garanties des assurances voyage"
-related: [medical-cover, evacuation-repatriation, cancellation, how-to-compare]
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
     url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj

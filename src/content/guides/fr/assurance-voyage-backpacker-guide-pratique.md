@@ -12,7 +12,6 @@ order: 51
 ctaLabel: Comparer les assurances pour un long voyage
 compare:
   purpose: nomad
-related: [southeast-asia, thailand, buy-abroad, luggage]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

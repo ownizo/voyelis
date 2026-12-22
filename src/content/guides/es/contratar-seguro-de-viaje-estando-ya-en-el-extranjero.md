@@ -10,7 +10,6 @@ pubDate: 2026-11-29
 readingTime: 2
 order: 70
 ctaLabel: Comparar pólizas con tus fechas reales
-related: [when-to-buy, backpackers]
 sources:
   - title: "OCU — Seguros de asistencia en viaje"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

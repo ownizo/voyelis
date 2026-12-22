@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 readingTime: 2
 order: 41
 ctaLabel: Comparer les assurances voyage pour votre séjour
-related: [pre-existing, medical-cover, cancellation]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

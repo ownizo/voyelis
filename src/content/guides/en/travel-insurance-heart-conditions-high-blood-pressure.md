@@ -12,7 +12,6 @@ order: 8
 ctaLabel: "Compare policies and their exclusions"
 compare:
   purpose: leisure
-related: [pre-existing, over-80, usa-over-65, evacuation-repatriation]
 sources:
   - title: "UK Civil Aviation Authority — Fitness to fly: cardiovascular disease"
     url: https://www.caa.co.uk/passengers-and-public/passenger-guidance/health-guidance/guidance-for-health-professionals/cardiovascular-disease/

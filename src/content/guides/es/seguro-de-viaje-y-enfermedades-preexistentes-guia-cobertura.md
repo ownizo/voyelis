@@ -46,7 +46,6 @@ picks:
             - "Límites de catálogo: 79 años y 90 días por viaje; confirma condiciones"
             - "Cancelación según opción y causas aseguradas"
       note: "Las cotizaciones británicas incluyen ejemplos con indicador de preexistencias condicionado; no se ha verificado cobertura individual para EE. UU. o Australia. Consulta especialistas si no encuentras una oferta adecuada."
-related: [medical-cover, cost, pregnancy, how-to-compare]
 sources:
   - title: "OCU — Seguros de asistencia en viaje: qué revisar antes de contratar"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes

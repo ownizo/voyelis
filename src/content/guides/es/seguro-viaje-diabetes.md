@@ -11,7 +11,6 @@ order: 10
 ctaLabel: "Comparar pólizas y exclusiones"
 compare:
   purpose: leisure
-related: [pre-existing, heart-conditions, over-80, medical-cover]
 sources:
   - title: "Revista Diabetes (Sociedad Española de Diabetes) — Guía práctica para viajar con diabetes"
     url: https://www.revistadiabetes.org/wp-content/uploads/Preparando-la-maleta.-Guia-practica-para-viajar-con-diabetes.pdf

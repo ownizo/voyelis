@@ -11,7 +11,6 @@ order: 11
 ctaLabel: "Comparer les contrats et leurs exclusions"
 compare:
   purpose: leisure
-related: [pre-existing, medical-cover, cancellation, partner-condition]
 sources:
   - title: "Macmillan Cancer Support — Cancer et assurance voyage (en anglais)"
     url: https://www.macmillan.org.uk/cancer-information-and-support/impacts-of-cancer/travel/buying-travel-insurance

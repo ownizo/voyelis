@@ -11,7 +11,6 @@ order: 12
 ctaLabel: "Comparar pólizas para mi viaje"
 compare:
   purpose: leisure
-related: [pre-existing, evacuation-repatriation, parents, cruise-over-65]
 sources:
   - title: "Cureus (2023) — Volar tras una prótesis de cadera o rodilla (estudio en inglés)"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10508977

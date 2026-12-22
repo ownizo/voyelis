@@ -8,7 +8,6 @@ category: problems
 pubDate: 2026-12-08
 readingTime: 3
 order: 61
-related: [flight-delay-cancellation, unrest-war, missed-flight, ees-etias]
 sources:
   - title: "EUR-Lex — Regulation (EU) 2026/2202 amending Regulation (EC) No 261/2004"
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2202

@@ -9,7 +9,6 @@ pubDate: 2026-11-29
 updatedDate: 2026-12-19
 readingTime: 3
 order: 60
-related: [eu-flight-rules-2027, missed-flight, unrest-war, cancellation]
 sources:
   - title: "Your Europe — Droits des passagers aériens"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_fr.htm

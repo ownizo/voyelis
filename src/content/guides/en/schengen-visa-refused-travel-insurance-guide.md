@@ -44,7 +44,6 @@ picks:
             - "€30,000 medical cover and Schengen certificate"
             - "Age limit field 69 in the checked offer; confirm eligibility"
       note: "These examples were obtained without trip cancellation cover. Availability depends on residence, age and dates; a visa refusal premium refund is distinct from trip cancellation."
-related: [schengen, cancellation]
 sources:
   - title: "EU — Visa Code, Regulation (EC) No 810/2009 (Article 32: refusal of a visa and right of appeal)"
     url: https://eur-lex.europa.eu/eli/reg/2009/810/oj

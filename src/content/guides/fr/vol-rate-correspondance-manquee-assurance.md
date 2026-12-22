@@ -8,7 +8,6 @@ category: problems
 pubDate: 2026-11-29
 readingTime: 2
 order: 63
-related: [flight-delay-cancellation, cruise]
 sources:
   - title: "Your Europe — Droits des passagers aériens : correspondance manquée"
     url: https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_fr.htm

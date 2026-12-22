@@ -11,7 +11,6 @@ order: 12
 ctaLabel: "Comparer les contrats pour mon voyage"
 compare:
   purpose: leisure
-related: [pre-existing, evacuation-repatriation, parents, cruise-over-65]
 sources:
   - title: "Cureus (2023) — Prendre l’avion après une prothèse de hanche ou de genou (étude en anglais)"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10508977

@@ -46,7 +46,6 @@ picks:
             - "Repatriación a coste real y asistencia 24 horas"
             - "Enfermedades preexistentes no indicadas como cubiertas"
       note: "La disponibilidad fuera de la UE, EEE y Suiza varía por país de residencia y edad; consulta tu perfil sin presuponer ausencia de opciones en todo el mercado."
-related: [pre-existing, medical-cover, evacuation-repatriation, annual-over-65]
 faqs:
   - q: "¿Se puede contratar un seguro de viaje con 85 o 90 años?"
     a: "Puede haber opciones: el catálogo de diciembre de 2026 indicaba edades máximas de 99 y 98 años para Go Protect y SafeTrip Tourism en determinados perfiles europeos. Comprueba residencia, edad y condiciones vigentes; no hay aceptación garantizada."

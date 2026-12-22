@@ -11,7 +11,6 @@ order: 25
 ctaLabel: Comparer les assurances voyage pour le Canada
 compare:
   destinations: [CA]
-related: [usa, medical-cover, pre-existing]
 sources:
   - title: "IRCC — Modification de l’exigence d’assurance-maladie du super visa (janv. 2025)"
     url: https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/avis/modification-exigence-relative-assurance-maladie-rend-super-visa-plus-accessible.html

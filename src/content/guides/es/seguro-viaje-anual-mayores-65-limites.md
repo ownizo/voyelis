@@ -47,7 +47,6 @@ picks:
             - "Hasta 90 días por viaje, sujeto al contrato"
             - "Cancelación sujeta a motivos, importes y plazos contractuales"
       note: "La disponibilidad de pólizas anuales varía por país de residencia; si no hay ofertas, compara por viaje sin presumir cobertura."
-related: [annual, over-80, pre-existing, medical-cover]
 faqs:
   - q: "¿Cuál es la edad máxima para un seguro de viaje anual?"
     a: "El catálogo consultado en diciembre de 2026 indicaba límites de 74 o 79 años para determinadas anuales, y hasta 98 o 99 para algunas por viaje. Comprueba residencia, edad aplicable y condiciones de aceptación."

@@ -10,7 +10,6 @@ pubDate: 2026-11-29
 readingTime: 2
 order: 70
 ctaLabel: Comparer avec vos vraies dates
-related: [when-to-buy, backpackers]
 sources:
   - title: "Service-Public.fr — Soins à l’étranger"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640

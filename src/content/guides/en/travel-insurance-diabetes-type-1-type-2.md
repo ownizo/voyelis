@@ -11,7 +11,6 @@ order: 10
 ctaLabel: "Compare policies and their exclusions"
 compare:
   purpose: leisure
-related: [pre-existing, heart-conditions, over-80, medical-cover]
 sources:
   - title: "Diabetes UK — Travelling with diabetes"
     url: https://www.diabetes.org.uk/guide-to-diabetes/life-with-diabetes/travel

@@ -12,7 +12,6 @@ ctaLabel: Compare travel insurance for Turkey
 compare:
   destinations: [TR]
 quoteWidget: true
-related: [ehic, pre-existing, unrest-war]
 sources:
   - title: "Voyelis — live HelloSafe quotes collected on 10 December 2026 (UK resident, 1–14 March 2027)"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-gb-extra-2026-12-10.json

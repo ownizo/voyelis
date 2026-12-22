@@ -11,7 +11,6 @@ order: 9
 ctaLabel: "Comparer les contrats croisière à mon âge"
 compare:
   purpose: cruise
-related: [cruise, usa-over-65, heart-conditions, evacuation-repatriation]
 sources:
   - title: "Voyelis — relevé de devis de 65 à 85 ans, 21 décembre 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json

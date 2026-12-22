@@ -47,7 +47,6 @@ picks:
             - "90 jours par voyage au catalogue"
             - "Annulation 6 000 € par voyage et 12 000 € par assuré et par an, selon conditions"
       note: "La disponibilité dépend de la résidence et du profil. En l’absence d’offre annuelle, comparez les contrats ponctuels ou spécialisés."
-related: [annual, over-80, pre-existing, medical-cover]
 faqs:
   - q: "Quel est l’âge limite pour une assurance voyage annuelle ?"
     a: "Le catalogue des trois offres annuelles citées indique 74 ou 79 ans. Des contrats ponctuels affichent des limites différentes. Vérifiez l’âge applicable au début et au renouvellement, et votre résidence."

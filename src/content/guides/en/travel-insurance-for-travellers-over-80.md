@@ -46,7 +46,6 @@ picks:
             - "Repatriation and assistance subject to policy conditions"
             - "Pre-existing conditions are not listed as covered"
       note: "If no offer matches your residence and age, consider specialist providers; no offer in the comparison is not proof of no cover on the market."
-related: [pre-existing, medical-cover, evacuation-repatriation, annual-over-65]
 sources:
   - title: "Voyelis — quote records for travellers aged 65 to 85, 21 December 2026"
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json

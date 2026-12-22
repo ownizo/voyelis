@@ -76,8 +76,6 @@ const guides = defineCollection({
         quoteWidget: z.boolean().default(false),
         /** Show the dated table of indicative prices from real quotes (src/data/price-reference.ts). */
         priceTable: z.boolean().default(false),
-        /** translationKeys of guides to suggest first under "Keep reading". */
-        related: z.array(z.string()).default([]),
         sources,
         faqs
     })

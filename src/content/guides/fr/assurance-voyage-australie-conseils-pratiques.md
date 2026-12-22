@@ -11,7 +11,6 @@ order: 24
 ctaLabel: Comparer les assurances voyage pour l’Australie
 compare:
   destinations: [AU]
-related: [evacuation-repatriation, medical-cover, rental-car]
 sources:
   - title: "France Diplomatie — Conseils aux voyageurs : Australie"
     url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/australie/
