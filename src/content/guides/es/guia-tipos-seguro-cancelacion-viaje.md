@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 10
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ctaLabel: "Comparar coberturas de cancelación"
 compare:
   cancellation: true
@@ -58,6 +58,8 @@ Aunque es más amplia, no es una cancelación libre: el hecho debe ser real y es
 ## 3. Cancelación por cualquier motivo (CFAR)
 
 Esta modalidad, conocida como *Cancel for Any Reason* (CFAR), no requiere justificación ni presentación de pruebas médicas o legales. En ejemplos de productos de EE. UU., el reembolso parcial suele estar entre el 50 % y el 75 % del importe asegurado. Los porcentajes y la disponibilidad en España y otros países dependen del producto. Los plazos para contratar esta cobertura son muy estrictos. Puedes profundizar en nuestra [guía del CFAR](/es/guias/seguro-cancelacion-por-cualquier-motivo-guia-practica).
+
+Un motivo de la lista puede rechazarse si la enfermedad ya se conocía. Afecta mucho a parejas aseguradas por separado: mira [cancelar por la enfermedad de tu pareja](key:partner-condition).
 
 ## Comparativa de coberturas
 

@@ -6,7 +6,7 @@ seoTitle: "Seguro de viaje con enfermedades preexistentes: qué cubre"
 description: "Descubre cómo las aseguradoras definen las enfermedades preexistentes, por qué es vital declararlas y cómo encontrar la mejor cobertura para tu salud."
 category: health
 pubDate: 2026-11-29
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 3
 order: 40
 ctaLabel: Comparar pólizas con cobertura de preexistentes
@@ -76,6 +76,8 @@ En términos generales, una enfermedad preexistente es cualquier patología, les
 Es común que las pólizas apliquen una **cláusula de estabilidad**, que exige que no hayas tenido cambios en tu tratamiento ni ingresos hospitalarios durante un periodo determinado (a menudo entre 3 y 12 meses) antes de iniciar tu viaje.
 
 Para el caso más frecuente, lee [hipertensión, stent e infarto: qué declarar](key:heart-conditions). Si contestas por tu madre o tu padre, mira [qué errores evitar](key:parents).
+
+Otras situaciones tienen su propia página: [diabetes tipo 1 o tipo 2](key:diabetes), [cáncer, en tratamiento o en remisión](key:cancer) y [prótesis de cadera o rodilla](key:joint-replacement).
 
 ## Tres enfoques de cobertura
 

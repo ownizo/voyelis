@@ -6,6 +6,7 @@ seoTitle: "Seguro de viaje para tus padres mayores: paso a paso"
 description: "Puedes asegurar a tus padres, pero las respuestas médicas deben ser suyas. Qué reunir, edad máxima a partir de los 80, viajar juntos y qué imprimir."
 category: health
 pubDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 4
 order: 9
 ctaLabel: "Comparar para la edad de mis padres"
@@ -77,6 +78,8 @@ Para 14 días en Estados Unidos con 80 años, Go Protect costaba 65,20 € y Saf
 Una sola póliza es un solo certificado y un solo teléfono. Pero si tu madre tiene 82 años, solo verás las pólizas que la aceptan a ella.
 
 Con dos pólizas, revisa una cláusula. Tu padre enferma una semana antes y canceláis todos. Tu aseguradora solo pagará tu parte si la enfermedad de un familiar o de un acompañante es un motivo cubierto. Muchos contratos excluyen las enfermedades ya conocidas. Pregúntalo antes y por escrito. En un crucero las cantidades son mayores: mira [cruceros a partir de los 65](key:cruise-over-65).
+
+Si uno de tus padres está enfermo y el otro no, lee también [una póliza o dos para una pareja](key:partner-condition).
 
 ## Qué imprimir y meter en su equipaje
 

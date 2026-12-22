@@ -19,7 +19,7 @@ faqs:
     a: El equipo médico de la asistencia, en contacto con los médicos que te tratan. Depende de tu estado, no de tu preferencia.
   - q: ¿Está cubierta la repatriación de restos mortales?
     a: "Algunas pólizas contemplan repatriación de restos mortales o gastos de sepelio según condiciones. Revisa el IPID y la póliza para confirmar el límite, trámite y exclusiones."
-updatedDate: 2026-12-20
+updatedDate: 2026-12-22
 ---
 
 La diferencia entre evacuación y repatriación es fundamental para cualquier viajero. Mientras que la evacuación médica busca trasladarte al centro sanitario más cercano capacitado para tratar tu urgencia, la repatriación es el proceso de devolverte a tu país de residencia una vez que tu estado permite el traslado. El servicio de asistencia suele coordinar estos traslados con los médicos tratantes, según el contrato. Un traslado intercontinental puede ser costoso; revisa los límites, la autorización y qué transportes contempla la póliza.
@@ -41,6 +41,8 @@ Al contratar tu póliza a través de HelloSafe, asegúrate de revisar qué inclu
 - Regreso de un acompañante si el asegurado es trasladado.
 - Regreso de los niños que viajen contigo si quedan desatendidos.
 - Repatriación de restos mortales hasta un límite específico, que debe consultarse en el IPID de la póliza.
+
+Si la póliza excluye una enfermedad conocida, también puede excluir la vuelta a casa por esa causa. Importa mucho [durante o después de un cáncer](key:cancer).
 
 ## Condiciones críticas para el viajero
 

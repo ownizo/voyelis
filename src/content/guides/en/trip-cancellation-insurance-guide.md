@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: true
 order: 2
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ctaLabel: "Compare policies with cancellation cover"
 compare:
   cancellation: true
@@ -58,6 +58,8 @@ Insurance providers generally categorise coverage into two distinct frameworks:
 If you require flexibility without providing a specific reason, you may consider [cancel for any reason (CFAR)](/guides/cancel-for-any-reason-travel-insurance-guide) products. For a detailed breakdown of how these differ, consult our guide on [named reasons vs any justified reason](/guides/cancellation-insurance-types-explained).
 
 Standard cancellation does not cover a simple change of mind or known events excluded by the contract. CFAR, where available, has separate eligibility, refund limits and deadlines.
+
+Two cases need a closer look: [a companion with a known condition](key:partner-condition) and [an operation that is offered after you book](key:joint-replacement).
 
 ## The Importance of Timing
 

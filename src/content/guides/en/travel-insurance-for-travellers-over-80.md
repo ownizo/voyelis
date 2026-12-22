@@ -59,7 +59,7 @@ faqs:
     a: "Age and the available plans can affect premiums, but prices do not necessarily rise at every birthday. Compare each traveller’s precise details."
   - q: "Do I need a medical check before buying?"
     a: "Requirements vary. Answer questions accurately, read medical exclusions even without a questionnaire and seek written confirmation of cover."
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ---
 
 Travel insurance may be available after 80, but eligibility varies with residence, age, trip and health. On 19 December 2026 our hypothetical French-resident examples aged 85 and 90, travelling to Spain from 1–14 April 2027 without cancellation, showed Go Protect (€48.93) and SafeTrip Tourism (€90.40). The catalogue gave age limits of 99 and 98 respectively; it does not establish eligibility across countries or cover for any individual condition.
@@ -94,6 +94,8 @@ Enter your accurate date of birth or age as requested, and check which date the 
 ## Managing Pre-existing Medical Conditions
 
 Answer the insurer’s questions accurately and review exclusions even if no questionnaire is required. In the French examples, Go Protect excluded unstable or recently hospitalised pre-existing conditions; SafeTrip Tourism excluded non-consolidated conditions. Ask for written confirmation of cover for your own circumstances. Blood pressure and heart disease have [their own guide](key:heart-conditions). Before you begin, review our detailed guide on [travel insurance with pre-existing medical conditions](key:pre-existing) to understand how to approach the questionnaire.
+
+We also have separate guides to [diabetes](key:diabetes), [cancer](key:cancer) and [a new hip or knee](key:joint-replacement).
 
 ## Medical Cover and Repatriation
 

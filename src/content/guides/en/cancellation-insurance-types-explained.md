@@ -9,7 +9,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 10
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 ctaLabel: "Compare cancellation cover"
 compare:
   cancellation: true
@@ -58,6 +58,8 @@ This approach covers many scenarios that a standard list would exclude. However,
 ## 3. Cancel for Any Reason (CFAR)
 
 True CFAR may allow cancellation without a named reason, but proof of cancellation and costs is still required. A partial reimbursement percentage applies; for example, [Travel Insured International](https://www.travelinsured.com/plans/add-ons/cancel-for-any-reason-bundle) advertises up to 75% subject to conditions. This is an external example, not confirmed availability through Voyelis. Strict timing conditions apply to when you can purchase this cover. For more details, consult our [CFAR guide](/guides/cancel-for-any-reason-travel-insurance-guide).
+
+A listed reason can still fail if the illness was already known. This often affects couples insured separately: see [cancelling because of a partner’s condition](key:partner-condition).
 
 ## Comparison of Cancellation Cover
 

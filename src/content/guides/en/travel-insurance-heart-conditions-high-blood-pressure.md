@@ -6,6 +6,7 @@ seoTitle: "Travel Insurance With Heart Conditions or Hypertension"
 description: "How insurers treat high blood pressure, angina, stents and heart attacks: what “stable” means, when you can fly, what to declare and which policies exclude it."
 category: health
 pubDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 5
 order: 8
 ctaLabel: "Compare policies and their exclusions"
@@ -94,6 +95,8 @@ Airlines have their own rules and may ask for a medical form. Get your cardiolog
 - Related conditions such as high cholesterol or type 2 diabetes.
 
 Answer exactly what is asked. GOV.UK warns that [failing to declare a condition](https://www.gov.uk/guidance/foreign-travel-insurance) may invalidate the policy. Keep a copy of your answers. If you are filling in the form for someone else, see [how to buy a policy for your parents](key:parents).
+
+If you also use insulin or tablets for diabetes, see [what insurers ask about diabetes](key:diabetes).
 
 ## Does high blood pressure change the price?
 

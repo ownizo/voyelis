@@ -6,6 +6,7 @@ seoTitle: "Seguro de viaje con hipertensión o cardiopatía"
 description: "Hipertensión, angina, stent o infarto: qué significa «estable», cuándo se puede volar, qué declarar y qué pólizas excluyen las enfermedades conocidas."
 category: health
 pubDate: 2026-12-21
+updatedDate: 2026-12-22
 readingTime: 5
 order: 8
 ctaLabel: "Comparar pólizas y exclusiones"
@@ -87,6 +88,8 @@ La aerolínea puede pedir un formulario médico. Consigue el visto bueno de tu c
 - Enfermedades asociadas, como colesterol alto o diabetes tipo 2.
 
 Contesta exactamente a lo que te pregunten. El artículo 10 de la [Ley de Contrato de Seguro](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501) obliga a declarar lo que conoces según el cuestionario, y permite a la aseguradora no pagar si hubo dolo o culpa grave. Si rellenas el formulario por otra persona, lee [cómo asegurar a tus padres](key:parents).
+
+Si además tomas medicación para la diabetes, mira [qué preguntan sobre la diabetes](key:diabetes).
 
 ## ¿La hipertensión encarece el seguro?
 
