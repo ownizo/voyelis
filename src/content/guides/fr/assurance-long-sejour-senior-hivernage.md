@@ -6,6 +6,7 @@ seoTitle: "Long séjour senior : assurer 30 ou 90 jours en Europe"
 description: "Prix relevés pour 30 et 90 jours en Espagne à 65, 70, 75 et 80 ans, contrat annuel ou ponctuel, CEAM et médicaments pour un hiver complet."
 category: trips
 pubDate: 2026-12-21
+updatedDate: 2026-12-25
 readingTime: 5
 order: 10
 ctaLabel: "Comparer pour un long séjour"
@@ -17,8 +18,8 @@ sources:
     url: https://github.com/ownizo/voyelis/blob/main/docs/price-reference-senior-trips-2026-12-21.json
   - title: "Service-Public.fr — Carte européenne d’assurance maladie"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F34441
-  - title: "Assurance Maladie, forum ameli — Délivrance de médicaments pour un séjour à l’étranger"
-    url: https://forum-assures.ameli.fr/questions/1434403-derogation-delivrance-medicaments-superieur-3-mois-sejour-etranger
+  - title: "Légifrance — Code de la santé publique, article R. 5123-2 (quantité de médicaments délivrée en une seule fois)"
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006915040
   - title: "EUR-Lex — Directive 2004/38/CE sur le droit de séjour"
     url: https://eur-lex.europa.eu/eli/dir/2004/38/oj
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
@@ -29,7 +30,7 @@ faqs:
   - q: "La CEAM suffit-elle pour un hiver en Espagne ou au Portugal ?"
     a: "Non. Elle donne accès aux soins publics, mais ne paie ni les cliniques privées ni le rapatriement."
   - q: "Comment obtenir trois mois de médicaments ?"
-    a: "Au-delà d’un mois, l’Assurance Maladie demande une ordonnance qui mentionne le séjour à l’étranger et l’accord de votre caisse, à demander au moins trois semaines avant."
+    a: "Au-delà d’un mois, l’Assurance Maladie demande une ordonnance qui mentionne le séjour à l’étranger et l’accord de votre caisse. Confirmez bien à l’avance la démarche et le délai auprès de votre CPAM."
 ---
 
 Deux ou trois mois en Espagne, au Portugal ou aux Canaries restent un voyage, et le contrat doit en couvrir chaque jour. Après 65 ans, il faut accorder l’âge, la durée maximale et les médicaments. Pour une année sabbatique ou un séjour au-delà de trois mois, lisez notre page [assurance long séjour](product:long-stay).
@@ -39,7 +40,7 @@ Deux ou trois mois en Espagne, au Portugal ou aux Canaries restent un voyage, et
 > - **90 jours en Espagne :** dès 53,79 € de 65 à 75 ans et 79,44 € à 80 ans.
 > - **30 ou 90 jours :** chez Go Protect, l’écart n’est que de 3,84 € jusqu’à 75 ans.
 > - **La CEAM ne paie ni clinique privée ni rapatriement.**
-> - **Médicaments :** demandez l’accord de votre caisse trois semaines avant.
+> - **Médicaments :** renseignez-vous tôt auprès de votre CPAM pour obtenir plus d’un mois de traitement.
 
 ## Prix pour 30 et 90 jours
 
@@ -73,13 +74,15 @@ Elle est gratuite et utile. Elle donne accès aux soins publics nécessaires, co
 
 ## Les médicaments pour deux ou trois mois
 
-L’Assurance Maladie décrit [la démarche](https://forum-assures.ameli.fr/questions/1434403-derogation-delivrance-medicaments-superieur-3-mois-sejour-etranger) pour obtenir plus d’un mois de traitement :
+En règle générale, la pharmacie ne délivre pas plus de quatre semaines ou 30 jours de traitement en une seule fois ([article R. 5123-2 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006915040)). Pour un départ à l’étranger de plus d’un mois, l’Assurance Maladie prévoit une dérogation :
 
 1. Demandez à votre médecin une ordonnance qui mentionne le départ à l’étranger et la durée.
-2. Envoyez-la à votre caisse avec une attestation sur l’honneur, au moins trois semaines avant.
-3. Attendez l’accord avant d’acheter les médicaments. Le maximum est de six mois.
+2. Demandez l’accord de prise en charge à votre caisse, avec l’ordonnance et une attestation sur l’honneur.
+3. Attendez l’accord avant d’acheter les médicaments. Le maximum est en principe de six mois.
 
-Certains médicaments, comme les somnifères ou les stupéfiants, ont des règles plus strictes. Voyagez avec tout en cabine et une liste des noms génériques. Si votre dose change pendant la préparation, relisez [ce que veut dire « stable »](key:heart-conditions).
+Les modalités pratiques et le délai de la demande peuvent évoluer : confirmez-les bien à l’avance auprès de votre CPAM.
+
+Certains médicaments, comme les somnifères ou les stupéfiants, ont des règles plus strictes. Voyagez avec tout en cabine et une liste des noms génériques : notre guide [voyager avec des médicaments sur ordonnance](key:medication-abroad) détaille les ordonnances et les règles aux frontières. Si votre dose change pendant la préparation, relisez [ce que veut dire « stable »](key:heart-conditions).
 
 ## Avant de réserver l’appartement
 
