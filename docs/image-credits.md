@@ -7,7 +7,7 @@ Thematic images used on the homepage, guides and commercial pages (`src/lib/imag
 
 | Image id | Type | Author | Licence | Source | Used by |
 |---|---|---|---|---|---|
-| `spain-alhambra` | Wikimedia Commons | Jebulon | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Dawn Charles V Palace Alhambra Granada Andalusia Spain.jpg](https://commons.wikimedia.org/wiki/File:Dawn_Charles V_Palace_Alhambra_Granada_Andalusia_Spain.jpg) | home, guide:long-stay-over-65 |
+| `spain-alhambra` | Wikimedia Commons | Jebulon | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Dawn Charles V Palace Alhambra Granada Andalusia Spain.jpg](https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg) | home, guide:long-stay-over-65 |
 | `france-mont-saint-michel` | Wikimedia Commons | Lynx1211 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Mont St Michel at sunrise.jpg](https://commons.wikimedia.org/wiki/File:Mont_St_Michel_at_sunrise.jpg) | home |
 | `italy-colosseum` | Wikimedia Commons | Wilfredo Rodríguez (Wilfredor) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Colosseum of Rome, Italy.jpg](https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg) | home |
 | `japan-chureito-fuji` | Wikimedia Commons | Dang Son | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) | [12-Chureito-pagoda-and-Mount-Fuji-Japan (29677439878).jpg](https://commons.wikimedia.org/wiki/File:12-Chureito-pagoda-and-Mount-Fuji-Japan_(29677439878).jpg) | home, guide:japan |
