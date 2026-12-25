@@ -63,4 +63,4 @@ Nunca sacrifiques el límite de gastos médicos en viajes de largo radio ni la r
 
 Voyelis permite comparar las ofertas facilitadas a través de HelloSafe; revisa límites, franquicias, exclusiones y condiciones, además del precio. Te recomendamos identificar primero las pólizas que ofrecen una protección sólida y, una vez seleccionadas, comparar sus precios finales.
 
-Para profundizar en tu decisión, consulta nuestras guías sobre [cómo comparar](key:how-to-compare), [¿merece la pena un seguro de viaje?](key:worth-it) y las ventajas de una [póliza anual](key:annual).
+Para profundizar en tu decisión, consulta nuestras guías sobre [cómo comparar](key:how-to-compare) y las ventajas de una [póliza anual](key:annual).

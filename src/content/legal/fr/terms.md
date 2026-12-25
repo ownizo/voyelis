@@ -21,7 +21,7 @@ Nos guides et autres contenus ont un caractère général et informatif. Ils ne 
 
 Les contrats présentés sont commercialisés par **HELLO SAFE SAS** (« HelloSafe »), RCS Rennes 883 069 593, siège social 5 allée de la Grande Treille, 35200 Rennes, France, courtier en assurance immatriculé à l’ORIAS sous le n° 21008038 (vérifiable sur [orias.fr](https://www.orias.fr)).
 
-La comparaison et la souscription se font dans le widget HelloSafe intégré au site, qui fonctionne sur la plateforme HelloSafe. C’est là que vous recevez les informations précontractuelles, que vous souscrivez et payez, et que la relation contractuelle est régie par les conditions et la politique de confidentialité de HelloSafe. Le contrat d’assurance est conclu entre vous et l’assureur indiqué dans l’offre, par l’intermédiaire de HelloSafe. Toute question sur la souscription, le contrat, les modifications, les résiliations ou les sinistres doit être adressée à HelloSafe ou à l’assureur.
+La comparaison s’effectue dans le formulaire de comparaison de Voyelis à partir des offres en temps réel fournies par HelloSafe. Lorsque vous choisissez une offre, la souscription s’ouvre dans une fenêtre HelloSafe fonctionnant sur la plateforme HelloSafe : c’est là que vous recevez les informations précontractuelles, que vous souscrivez et payez, et que la relation contractuelle est régie par les conditions et la politique de confidentialité de HelloSafe. Le contrat d’assurance est conclu entre vous et l’assureur indiqué dans l’offre, par l’intermédiaire de HelloSafe. Toute question sur la souscription, le contrat, les modifications, les résiliations ou les sinistres doit être adressée à HelloSafe ou à l’assureur.
 
 ## 4. Offres, prix et couverture du marché
 
@@ -33,7 +33,7 @@ La comparaison et la souscription se font dans le widget HelloSafe intégré au 
 
 ## 5. Ordre des offres
 
-Le comparateur est fourni par HelloSafe dans un widget intégré au site. Par défaut, les offres sont affichées par **prix** et peuvent être triées par **garanties**. Voyelis ne fixe ni n’influence l’ordre, et la rémunération que nous percevons n’a aucun effet sur celui-ci.
+La liste s’ouvre sur **Recommandées**, qui correspond exactement à l’ordre transmis par HelloSafe. Vous pouvez à tout moment trier les offres par **prix le plus bas** ou par **meilleure couverture médicale**. Voyelis ne modifie pas l’ordre de HelloSafe, et la commission perçue n’a aucun effet sur celui-ci.
 
 ## 6. Notre rémunération
 

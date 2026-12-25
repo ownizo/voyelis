@@ -47,7 +47,7 @@ Travel insurance policies vary, but most include provisions for medical emergenc
 
 If your hospitalisation is the result of an accident involving others or a vehicle, specific steps are required to protect your claim:
 
-- Road accidents: Report the incident to the local police immediately. Capture photos of the scene and exchange contact details with other parties. Note that damage to a rental vehicle is generally governed by your rental contract rather than travel insurance; see our guide on [rental car accidents](key:rental-car) for further information.
+- Road accidents: Report the incident to the local police immediately. Capture photos of the scene and exchange contact details with other parties. Note that damage to a rental vehicle is generally governed by your rental contract rather than travel insurance.
 - Liability: If you are involved in an incident where you might be held responsible for injury to others, do not admit liability in writing or verbally before speaking with your insurer. Personal liability cover may be available under your policy.
 
 ## What one phone call can change: a worked example
@@ -74,5 +74,7 @@ To facilitate a smooth claims process, you must retain all relevant documentatio
 - Official police reports if an accident occurred.
 - Receipts for any additional transport or accommodation costs.
 - The assistance file number provided by your insurer.
+
+Once you are home, follow our step-by-step guide on [how to claim on travel insurance and avoid refusals](key:claims-process), and check [rules on carrying prescription medication abroad](key:medication-abroad) if you are discharged with new tablets.
 
 For general guidance on travel safety and local requirements, consult the [GOV.UK Foreign travel advice](https://www.gov.uk/foreign-travel-advice) portal.

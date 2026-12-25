@@ -2,7 +2,7 @@
 // - /api/* and non-GET requests always go to the network (prices are never cached).
 // - Built assets (/_astro/*), fonts and images: cache first.
 // - Pages: network first, falling back to the cached copy, then to /offline.html.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const STATIC = `voyelis-static-${VERSION}`;
 const PAGES = `voyelis-pages-${VERSION}`;
 const PRECACHE = ['/offline.html', '/favicon.ico', '/icon-192.png', '/brand/mark-160.png', '/site.webmanifest'];
@@ -24,7 +24,7 @@ self.addEventListener('fetch', (event) => {
     const req = event.request;
     if (req.method !== 'GET') return;
     const url = new URL(req.url);
-    if (url.origin !== self.location.origin || url.pathname.startsWith('/api/')) return;
+    if (url.origin !== self.location.origin || /^\/(api|go)\//.test(url.pathname) || url.pathname === '/mcp') return;
 
     if (req.mode === 'navigate') {
         event.respondWith(

@@ -25,7 +25,7 @@ To know how many people visit the site and where they come from, each page viewe
 
 ## Third-party content and sites
 
-The comparison widget is loaded from HelloSafe servers (hellosafe.com and atlas.hellosafe.com), which receive your IP address and may use the cookies or local storage needed for the comparison and purchase, under the HelloSafe cookie policy.
+When you choose an offer to buy, the checkout window is loaded from HelloSafe servers (hellosafe.com and atlas.hellosafe.com), which receive your IP address and may use the cookies or local storage needed for the subscription and payment, under the HelloSafe cookie policy.
 
 ## How to manage cookies
 

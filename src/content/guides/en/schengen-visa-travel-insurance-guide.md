@@ -98,7 +98,6 @@ Practical tip: If your travel plans are subject to change, align your policy dat
 
 The €30,000 limit is a legal minimum, not a guarantee that all medical costs will be met. Compare higher medical limits, inpatient and outpatient benefits, exclusions, excesses and repatriation terms for your circumstances.
 
-For more detailed guidance, see [what to do if your visa is refused](key:schengen-refused).
 
 ## €30,000 or €50,000, and family applications
 

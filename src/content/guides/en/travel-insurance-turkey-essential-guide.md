@@ -64,7 +64,7 @@ When planning your itinerary, verify that your chosen policy covers your intende
 * Cappadocia Hot-Air Balloons: Check whether the activity as a passenger with a licensed operator is listed or excluded.
 * Ölüdeniz Paragliding: Often classified as an adventure activity requiring an additional premium.
 * Water Sports: Activities like jet-skiing or parasailing may have specific exclusions.
-* Seismic Activity: Check injury treatment and trip disruption provisions for [natural disasters](key:unrest-war).
+* Seismic Activity: Check injury treatment and trip disruption provisions for natural disasters.
 * Health Risks: Heat-related or gastrointestinal illness may require emergency medical care; check terms and excess.
 
 ## Guidance for Specific Needs

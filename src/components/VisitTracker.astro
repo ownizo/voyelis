@@ -63,15 +63,14 @@
         document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && end());
         window.addEventListener('pagehide', end);
 
-        // HelloSafe comparator events (prices shown, offer clicked, sale confirmed) → CRM funnel, linked to this
-        // page view. The widget sends no personal data; the CRM drops any personal-looking field anyway.
+        // HelloSafe checkout window confirmation (sale_confirmed) → CRM funnel, linked to this page view.
         window.addEventListener('message', (e) => {
             if (e.origin !== 'https://hellosafe.com') return;
             const msg = e.data;
-            if (!msg || msg.type !== 'hellosafe:embed:event' || !['quote_viewed', 'offer_clicked', 'sale_confirmed'].includes(msg.name)) return;
+            if (!msg || msg.type !== 'hellosafe:embed:event' || msg.name !== 'sale_confirmed') return;
             const widget = document.getElementById('quote-widget');
             const tripType = new URLSearchParams(location.search).get('purpose') || widget?.dataset.purpose || '';
-            send({ action: 'widget-event', event: msg.name, visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType, data: msg.data ?? {} }, msg.name === 'sale_confirmed');
+            send({ action: 'widget-event', event: 'sale_confirmed', visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType, data: msg.data ?? {} }, true);
         });
         // API comparator (QuoteForm.astro): quotes shown and offers chosen arrive as an event of the page itself.
         window.addEventListener('vy:quote-event', (e) => {

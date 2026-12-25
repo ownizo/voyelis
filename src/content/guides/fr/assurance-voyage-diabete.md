@@ -69,7 +69,7 @@ Si votre traitement change après l’achat, prévenez l’assureur avant de par
 4. **Porteur de pompe : emportez un certificat médical.** Demandez un contrôle à l’écart. La plupart des pompes et capteurs ne doivent pas passer aux rayons X.
 5. **Gardez l’insuline au frais, sans la congeler.**
 
-Une garantie bagages ne remplace pas un stock d’insuline perdu. Elle rembourse le sac, pas la recherche d’un médecin un dimanche.
+Une garantie bagages ne remplace pas un stock d’insuline perdu : elle rembourse le sac, pas la recherche d’un médecin un dimanche. Voyez le rôle de l’assistance dans [voyager avec des médicaments sur ordonnance](key:medication-abroad).
 
 ## Vols longs et décalage horaire
 

@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 4
 featured: false
 order: 7
-updatedDate: 2026-12-21
+updatedDate: 2026-12-25
 ctaLabel: "Comparer une assurance voyage dédiée"
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
@@ -27,7 +27,7 @@ compare:
 answer: "L'assistance médicale et les assurances liées à une carte bancaire ont des conditions différentes. Certaines assurances exigent le paiement du voyage avec la carte, tandis que l'assistance médicale Visa France peut fonctionner sans paiement, dans les limites prévues (souvent 90 jours). Vérifiez la notice de votre émetteur, les plafonds, exclusions et bénéficiaires avant de comparer un contrat complémentaire."
 quoteWidget: true
 priceTable: true
-seoTitle: "Assurance voyage carte bancaire : assistance et limites"
+seoTitle: "Assurance carte bancaire : suffit-elle après 65 ans ?"
 ---
 
 Les cartes bancaires haut de gamme, telles que la Visa Premier, la Gold Mastercard, la Visa Infinite ou la World Elite, intègrent des garanties voyage souvent mises en avant par les banques. Si ces protections constituent une base utile, il est crucial de comprendre que la couverture dépend du contrat de groupe souscrit par votre établissement bancaire. Les lacunes peuvent être nombreuses et passer inaperçues jusqu'au moment d'un sinistre.
@@ -59,6 +59,18 @@ Pour bénéficier de ces garanties, plusieurs conditions doivent être réunies 
 3. **Plafonds d'annulation insuffisants :** Les limites de remboursement par voyage ou par an peuvent être inférieures au coût total d'un séjour long-courrier.
 4. **Exclusions spécifiques :** Les sports d'aventure, les maladies préexistantes ou les situations liées à l'âge des voyageurs sont souvent exclus des garanties de base.
 5. **Attestation :** Visa France propose une attestation d'assistance médicale et rapatriement. Son existence ne garantit pas sa conformité au visa demandé ; contrôlez le territoire, la durée, le bénéficiaire et les garanties.
+
+## Carte bancaire vs assurance voyage dédiée
+
+*Les plafonds et conditions ci-dessous résument le fonctionnement habituel des notices bancaires face à un contrat dédié ; référez-vous toujours à la notice en vigueur de votre banque.*
+
+| Critère à comparer | Assurance / assistance de carte bancaire | Contrat d’assurance voyage dédié |
+| --- | --- | --- |
+| Plafond de frais médicaux | Fixé par la gamme de carte (souvent limité hors Europe) | Plafonds au choix selon l’offre, jusqu’à 1 000 000 € ou frais réels |
+| Limite d’âge et santé | Plafonds ou exclusions fréquents après 70–75 ans et sur les [maladies préexistantes](key:pre-existing) | Contrats disponibles jusqu’à 84–99 ans selon résidence — voir [nos offres seniors](product:senior) |
+| Durée maximale couverte | Généralement limitée aux 90 premiers jours du déplacement | Calée sur vos dates exactes (ou plafond par voyage en annuel) |
+| Condition d’activation | Paiement total ou partiel avec la carte souvent exigé en annulation/bagages | Actif dès la date d’effet indiquée au certificat après souscription |
+| Gestion d’un sinistre | Coordination parfois complexe entre assistance et assurance carte | Un seul certificat, IPID clair et circuit détaillé dans [déclarer un sinistre](key:claims-process) |
 
 ## Comment auditer votre couverture actuelle
 

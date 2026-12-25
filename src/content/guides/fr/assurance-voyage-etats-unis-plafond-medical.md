@@ -79,4 +79,4 @@ Des villes comme New York, Boston, San Francisco ou Los Angeles concentrent des 
 
 ## Ressources complémentaires
 
-Pour approfondir, consultez nos guides sur [quel plafond de frais médicaux choisir](key:medical-cover), [que se passe-t-il en cas d'hospitalisation à l'étranger](key:accident-hospital) et les conseils en cas d'[accident avec une voiture de location](key:rental-car). Si vous voyagez avec une pathologie ou après 65 ans, renseignez-vous sur les [maladies préexistantes](key:pre-existing) et l'[assurance voyage senior](product:senior).
+Pour approfondir, consultez nos guides sur [quel plafond de frais médicaux choisir](key:medical-cover), [que se passe-t-il en cas d'hospitalisation à l'étranger](key:accident-hospital). Si vous voyagez avec une pathologie ou après 65 ans, renseignez-vous sur les [maladies préexistantes](key:pre-existing) et l'[assurance voyage senior](product:senior).

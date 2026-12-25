@@ -47,7 +47,7 @@ Le territoire australien est immense. Dans des régions comme le Kimberley, le C
 | Frais médicaux | Frais potentiellement élevés en l'absence d'éligibilité à Medicare |
 | Ambulance et évacuation | Coûts extrêmement élevés sans prise en charge publique |
 | Plongée et snorkeling | Vérifiez les garanties liées aux activités nautiques sur le récif |
-| Conduite | Exclusions fréquentes pour les vans et 4x4 sur pistes : vérifiez votre [accident de voiture de location](key:rental-car) |
+| Conduite | Exclusions fréquentes pour les vans et 4x4 sur pistes |
 | Durée du séjour | Vérifier la durée et les activités de travail couvertes en PVT |
 
 ## Spécificités pour les PVT et longs séjours

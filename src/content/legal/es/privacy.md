@@ -15,7 +15,7 @@ Voyelis es una plataforma de marketing digital e información sobre seguros de v
 
 ### a) Comparación de seguros
 
-La comparación se hace en un **widget de HelloSafe integrado en la página**. Los datos del viaje que introduces en él (residencia, destinos, fechas, edades y opciones) se envían directamente a HelloSafe, no a Voyelis; si eliges una oferta, la contratación se hace en el mismo widget, en la plataforma de HelloSafe. Voyelis no recibe ni guarda tus datos del viaje, nombre, datos de contacto, de pago ni de salud.
+En el sitio web, nuestro formulario de comparación envía los parámetros del viaje introducidos (país de residencia, destinos, fechas, edades, tipo de viaje y opciones, sin nombre, contacto, pago ni datos de salud) a la API Atlas de HelloSafe y conserva esa sesión anónima bajo una clave aleatoria hasta 6 horas para abrir la contratación si eliges una oferta. Cuando eliges una oferta, la contratación se abre en una ventana de HelloSafe en su propia plataforma, donde introduces tus datos personales y de pago directamente ante HelloSafe. Voyelis no recibe ni guarda tu nombre, datos de pago ni respuestas médicas.
 
 **Asistentes de IA (servidor MCP).** Si utiliza Voyelis a través de un asistente de IA conectado a nuestro servidor MCP ([voyelis.com/ai-assistants](/ai-assistants)), el asistente envía a Voyelis los datos del viaje necesarios para el presupuesto (países, fechas, edades, tipo de viaje y, para la cobertura de cancelación, el coste del viaje). Voyelis los transmite a HelloSafe para calcular los precios y los conserva, junto con las ofertas recibidas, hasta 6 horas para que la misma búsqueda pueda mostrar el detalle de las ofertas y crear un enlace de compra. No se solicitan nombre, datos de contacto, de pago ni de salud, y Voyelis no guarda la conversación. La compra se realiza en HelloSafe. Los enlaces de compra creados (el enlace de HelloSafe y una referencia anónima, sin datos del viaje) se conservan hasta que caducan, como máximo 30 días, y Voyelis cuenta cuándo se abren, sin dirección IP ni datos personales. Voyelis también cuenta de forma anónima cómo se usa el servidor: por cada llamada a una herramienta solo se registran la herramienta, el nombre del asistente, la fecha, los códigos de país de residencia y destino y el idioma, sin dirección IP, sin conversación y sin datos personales.
 
@@ -43,7 +43,8 @@ Consulta la [política de cookies](/es/cookies).
 
 | Finalidad | Base jurídica (RGPD) |
 | --- | --- |
-| Mostrar en el sitio el widget de comparación de HelloSafe a petición tuya | Interés legítimo en prestar el servicio solicitado (art. 6.1.f) |
+| Calcular ofertas en directo de HelloSafe según los parámetros de tu viaje y abrir la contratación en HelloSafe a petición tuya | Interés legítimo en prestar el servicio solicitado (art. 6.1.f) |
+| Enviar el enlace a tu comparación, un código promocional y un único recordatorio al email facilitado tras una cotización | Consentimiento (art. 6.1.a), otorgado al enviar el formulario |
 | Recibir de HelloSafe las ventas vinculadas a nuestra referencia para facturar nuestra comisión | Interés legítimo (art. 6.1.f) |
 | Funcionamiento, seguridad y prevención del fraude | Interés legítimo (art. 6.1.f) |
 | Responder a mensajes | Interés legítimo y medidas a petición tuya |
@@ -53,7 +54,7 @@ Consulta la [política de cookies](/es/cookies).
 
 ## 4. Con quién compartimos los datos
 
-- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, Francia): recibe directamente, a través del widget integrado en el sitio, los datos del viaje que introduces para calcular los precios y, si eliges una oferta, los datos necesarios para la contratación (identidad, contacto, pago, posibles datos de salud). Estos datos los tratan exclusivamente HelloSafe y las aseguradoras, según sus propias políticas. HelloSafe nos comunica las ventas y anulaciones vinculadas a nuestra referencia (identificador de venta, aseguradora, importes y estado), sin datos personales del viajero.
+- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, Francia): recibe mediante su API los parámetros anónimos del viaje para calcular los precios en tiempo real y, cuando eliges una oferta, recoge directamente en su plataforma de contratación los datos necesarios para la póliza (identidad, contacto, pago y posibles datos de salud). Estos datos los tratan exclusivamente HelloSafe y las aseguradoras, según sus propias políticas. HelloSafe nos comunica las ventas y anulaciones vinculadas a nuestra referencia (identificador de venta, aseguradora, importes y estado), sin datos personales del viajero.
 - **Proveedores de servicios** que actúan por cuenta nuestra (encargados del tratamiento): alojamiento y funciones de servidor (Netlify), base de datos de estadísticas de visitas (Supabase), gestión de etiquetas y estadísticas con consentimiento (Google Tag Manager / Google Analytics, Google Ireland Ltd., solo si se activa) y emails de servicio (Resend).
 - **Autoridades**, cuando la ley lo exija.
 - **Viator** (Viator, Inc., una empresa de Tripadvisor): en las páginas «Actividades», las fotos de las experiencias se cargan desde servidores de Tripadvisor, que reciben tu dirección IP como en cualquier carga de imágenes. Nuestro servidor envía tus búsquedas en esas páginas a Viator sin ningún dato personal. Si haces clic para reservar, Viator trata tus datos de reserva, pago y contacto como responsable independiente según su propia política de privacidad, y puede usar cookies para atribuir la reserva a Voyelis.
@@ -66,7 +67,7 @@ Algunos proveedores pueden tratar datos fuera del EEE, en particular en Estados 
 
 ## 6. Plazos de conservación
 
-- Datos del viaje recibidos a través del servidor MCP: hasta 6 horas.
+- Parámetros anónimos de una sesión de presupuesto (comparador web y servidor MCP): hasta 6 horas; referencias de enlaces de compra creados (sin datos del viaje): hasta su caducidad, máximo 30 días.
 - Contadores anónimos de uso del servidor MCP (herramienta, nombre del asistente, fecha, códigos de país, idioma): hasta 400 días.
 - Ventas y anulaciones comunicadas por HelloSafe: durante el plazo legal de conservación de la documentación contable (10 años).
 - Emails: el tiempo necesario para gestionar el asunto y, después, hasta 3 años.
@@ -79,7 +80,7 @@ Puedes solicitar el acceso, la rectificación, la supresión, la limitación o l
 
 ## 8. Seguridad
 
-El sitio utiliza conexión cifrada (HTTPS). El widget de comparación lo sirve HelloSafe por HTTPS; Voyelis no guarda claves de acceso a la plataforma de HelloSafe en el navegador.
+El sitio utiliza conexión cifrada (HTTPS). Las llamadas a la API Atlas de HelloSafe se firman de servidor a servidor; la ventana de contratación de HelloSafe funciona por HTTPS y Voyelis no expone claves de acceso a la API en el navegador.
 
 ## 9. Cambios
 

@@ -47,7 +47,7 @@ Australia es un continente de grandes distancias. Si te encuentras en regiones c
 | Gastos médicos | Comprueba tu derecho a Medicare y las tarifas de los centros |
 | Ambulancia y evacuación | Servicios extremadamente costosos y sin cobertura estatal |
 | Buceo y snorkel | Verifica que la póliza cubra la profundidad y requiera la certificación necesaria en el arrecife |
-| Conducción | Muchos seguros excluyen autocaravanas y 4x4 por pistas; revisa las condiciones de [accidente con coche de alquiler](key:rental-car) |
+| Conducción | Muchos seguros excluyen autocaravanas y 4x4 por pistas |
 | Duración | Comprueba si la póliza admite toda la estancia y la actividad laboral; consulta [seguro de larga estancia](product:long-stay) |
 
 ## Working Holiday y estancias prolongadas

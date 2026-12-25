@@ -43,7 +43,7 @@ Al planificar tu itinerario, revisa que tu póliza cubra las actividades que rea
 | Globo en Capadocia | Asegúrate de ser pasajero de un operador autorizado |
 | Parapente en Ölüdeniz | Suele requerir una extensión de cobertura de aventura |
 | Deportes acuáticos | Verifica exclusiones en motos de agua o parasailing |
-| Terremotos | Comprueba gastos médicos e interrupción en [desastres naturales](key:unrest-war) |
+| Terremotos | Comprueba gastos médicos e interrupción en desastres naturales |
 | Gastroenteritis | Puede estar cubierta según condiciones y exclusiones |
 
 ## Viajeros con condiciones especiales

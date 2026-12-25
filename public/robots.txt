@@ -2,28 +2,36 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /go/
 
 # AI assistants and AI search engines: access allowed (see /llms.txt and /llms-full.txt)
 User-agent: GPTBot
 Allow: /
 Disallow: /api/
+Disallow: /go/
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /api/
+Disallow: /go/
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /api/
+Disallow: /go/
 User-agent: ClaudeBot
 Allow: /
 Disallow: /api/
+Disallow: /go/
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /api/
+Disallow: /go/
 User-agent: PerplexityBot
 Allow: /
 Disallow: /api/
+Disallow: /go/
 User-agent: Google-Extended
 Allow: /
 Disallow: /api/
+Disallow: /go/
 
 Sitemap: https://voyelis.com/sitemap-index.xml

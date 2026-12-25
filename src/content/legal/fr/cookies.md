@@ -25,7 +25,7 @@ Pour savoir combien de personnes visitent le site et d’où elles viennent, cha
 
 ## Contenus et sites tiers
 
-Le widget de comparaison est chargé depuis les serveurs de HelloSafe (hellosafe.com et atlas.hellosafe.com), qui reçoivent votre adresse IP et peuvent utiliser les cookies ou le stockage local nécessaires à la comparaison et à la souscription, selon la politique cookies de HelloSafe.
+Lorsque vous choisissez une offre pour souscrire, la fenêtre de souscription est chargée depuis les serveurs de HelloSafe (hellosafe.com et atlas.hellosafe.com), qui reçoivent votre adresse IP et peuvent utiliser les cookies ou le stockage local nécessaires à la souscription et au paiement, selon la politique cookies de HelloSafe.
 
 ## Gérer les cookies
 

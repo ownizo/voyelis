@@ -63,7 +63,7 @@ export const CTA_TEXT: Record<Locale, { eyebrow: string; label: string; note: st
 export type ComparePrefill = { destinations?: string[]; purpose?: string; cancellation?: boolean; extreme?: boolean; ages?: number[] };
 
 /** Ages the comparator should open with when the page is about a specific age. Destination guides leave age blank. */
-const PREFILL_AGES: Record<string, number[]> = { senior: [65], 'over-80': [80], 'annual-over-65': [70], 'cruise-over-65': [70], 'usa-over-65': [70], 'long-stay-over-65': [70], parents: [80] };
+const PREFILL_AGES: Record<string, number[]> = { senior: [65], 'over-80': [80], 'annual-over-65': [70], 'cruise-over-65': [70], 'usa-over-65': [70], 'long-stay-over-65': [70], parents: [80], 'medication-abroad': [70], 'claims-process': [70] };
 
 export function enrichCompare(compare?: ComparePrefill, translationKey?: string): ComparePrefill {
     const ages = compare?.ages?.length ? compare.ages : translationKey ? PREFILL_AGES[translationKey] : undefined;

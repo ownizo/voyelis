@@ -68,7 +68,7 @@ Concernant le Qatar, le ministère de la Santé publique exige une assurance san
 
 ## Destinations sans obligation légale
 
-Pour de nombreux courts séjours touristiques aux États-Unis, au Japon, en Australie, en Thaïlande ou dans d’autres pays d’Asie du Sud-Est et d’Amérique latine, une assurance n’était pas systématiquement demandée à l’entrée en novembre 2026. Vérifiez néanmoins le type de visa et les règles officielles concernant votre itinéraire. Néanmoins, l'absence d'obligation ne signifie pas absence de risque. Dans ces pays, les frais médicaux peuvent atteindre des sommes très élevées, rendant l'assurance vivement recommandée. Pour approfondir, consultez [l'assurance voyage est-elle utile ?](key:worth-it).
+Pour de nombreux courts séjours touristiques aux États-Unis, au Japon, en Australie, en Thaïlande ou dans d’autres pays d’Asie du Sud-Est et d’Amérique latine, une assurance n’était pas systématiquement demandée à l’entrée en novembre 2026. Vérifiez néanmoins le type de visa et les règles officielles concernant votre itinéraire. Néanmoins, l'absence d'obligation ne signifie pas absence de risque. Dans ces pays, les frais médicaux peuvent atteindre des sommes très élevées, rendant l'assurance vivement recommandée.
 
 ## Déjà assurés, mais pas en règle : exemple
 
@@ -82,7 +82,7 @@ Le contrat privé reste utile s’il couvre l’annulation, les bagages ou des p
 
 ## Précisions sur ETIAS et EES
 
-Il est fréquent de confondre les nouvelles procédures européennes avec une obligation d'assurance. Le système d'entrée/sortie (EES), opérationnel depuis avril 2026, ne vérifie pas votre couverture santé. Pour ETIAS, la Commission européenne prévoyait au 1er décembre 2026 une mise en service au deuxième trimestre 2027. Il s’agit d’un calendrier prévisionnel, sans date de démarrage confirmée ; les demandes ne sont pas encore ouvertes. Consultez le [portail officiel ETIAS](https://travel-europe.europa.eu/etias/faq). Cette autorisation de voyage ne constitue pas une assurance. Voir [files EES et ETIAS](key:ees-etias).
+Il est fréquent de confondre les nouvelles procédures européennes avec une obligation d'assurance. Le système d'entrée/sortie (EES), opérationnel depuis avril 2026, ne vérifie pas votre couverture santé. Pour ETIAS, la Commission européenne prévoyait au 1er décembre 2026 une mise en service au deuxième trimestre 2027. Il s’agit d’un calendrier prévisionnel, sans date de démarrage confirmée ; les demandes ne sont pas encore ouvertes. Consultez le [portail officiel ETIAS](https://travel-europe.europa.eu/etias/faq). Cette autorisation de voyage ne constitue pas une assurance.
 
 ## Conseils pour vos démarches
 

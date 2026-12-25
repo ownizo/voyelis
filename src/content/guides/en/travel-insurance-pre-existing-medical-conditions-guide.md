@@ -113,7 +113,7 @@ While there is no single list, medical questionnaires typically focus on specifi
 | Neurological | Epilepsy, MS, Parkinson's | Seizure-free period, recent changes |
 | Joints and mobility | Hip or knee replacement, back problems | Recent surgery, waiting lists, mobility aids |
 | Mental health | Anxiety, depression, bipolar disorder | Hospital stays, treatment changes |
-| Pregnancy | Pregnancy, IVF | Weeks at return, complications: see [travel insurance during pregnancy](key:pregnancy) |
+| Pregnancy | Pregnancy, IVF | Weeks at return, complications: check the pregnancy exclusion and maternity limits |
 | Under investigation | Symptoms without a diagnosis, awaiting test results | Check whether undiagnosed symptoms or pending investigations are excluded |
 
 The period and definitions vary; cancellation cover may also have exclusions concerning a close relative’s known conditions.
@@ -186,7 +186,7 @@ To manage your health while travelling:
 2. Verify destination-specific rules regarding medicines, as countries like [Japan](key:japan) and Singapore have strict regulations on common products.
 3. Keep a short medical summary in English with you at all times.
 4. If you are over 65, refer to our [senior travel insurance](product:senior) guidance.
-5. Pregnancy is subject to specific rules; please review [travel insurance during pregnancy](key:pregnancy).
+5. Pregnancy is subject to specific rules; check the policy wording for gestational limits and complications.
 
 ## Final steps
 

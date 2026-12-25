@@ -2,7 +2,7 @@
 lang: es
 translationKey: medical-cover
 title: "¿Qué cobertura médica elegir para tu seguro de viaje?"
-seoTitle: "¿Qué cobertura médica contratar para tu seguro de viaje?"
+seoTitle: "¿Qué límite médico elegir en tu seguro de viaje?"
 description: "No confundas el mínimo legal de 30.000 € con una recomendación. Aprende a elegir entre 100.000 €, 500.000 € o gasto real según tu destino y perfil de viajero."
 category: destinations
 pubDate: 2026-11-29
@@ -20,7 +20,8 @@ faqs:
     a: Que la aseguradora paga los costes razonables y habituales del tratamiento necesario sin un tope fijo, dentro de las condiciones y exclusiones. No es una promesa de pagarlo todo.
   - q: ¿Cuesta mucho más un límite alto?
     a: "Depende del perfil, destino y póliza. Compara cotizaciones reales para revisar la diferencia de prima, las franquicias y las exclusiones."
-updatedDate: 2026-12-21
+updatedDate: 2026-12-25
+answer: "Los **30.000 € del visado Schengen** son un mínimo legal, no una cifra segura ante un ingreso grave. Compara al menos **300.000–500.000 €** fuera de tu país y **1.000.000 € o gastos reales** para EE. UU., Canadá o Japón, comprobando si la **evacuación médica** consume ese mismo tope o se cubre aparte a coste real."
 ---
 
 La cifra de 30.000 € que suele aparecer como requisito para el visado Schengen es el mínimo exigido por el Código de visados para las solicitudes sujetas a este requisito, no una recomendación médica universal. En la práctica, un incidente médico grave puede superar fácilmente esta cantidad. Para orientarte, considera al menos 100.000 € para viajes dentro de Europa, mientras que para destinos de largo radio se recomiendan varios cientos de miles de euros. Si viajas a países como Estados Unidos o Canadá, donde los costes sanitarios son extremadamente elevados, lo ideal es optar por límites millonarios o pólizas de gasto real. Puedes usar nuestro [simulador de cobertura médica](page:simulator) para obtener una orientación personalizada.
@@ -44,7 +45,7 @@ El límite de cobertura es la cantidad máxima que la aseguradora abonará por g
 Tu necesidad de cobertura no es fija y depende de varios elementos clave:
 
 - Edad: A mayor edad, aumenta la probabilidad de requerir asistencia médica.
-- Actividades: La práctica de deportes como esquí, buceo o trekking requiere coberturas específicas — revisa nuestra guía sobre [deportes de aventura](product:adventure).
+- Actividades y medicación habitual: Deportes como esquí, buceo o trekking exigen cobertura específica de rescate, y los tratamientos crónicos deben cumplir la ventana de estabilidad — consulta [viajar con medicamentos y receta](key:medication-abroad).
 - Aislamiento: Viajar a zonas remotas, islas o realizar safaris incrementa los costes de una posible evacuación — lee más sobre [repatriación y evacuación](key:evacuation-repatriation).
 - Duración: A mayor número de días, mayor es tu exposición a posibles riesgos.
 
@@ -67,7 +68,7 @@ Las dos primeras pólizas anuncian el mismo límite, pero la diferencia es de 45
 Un límite elevado solo es efectivo si la póliza incluye condiciones clave. Asegúrate de verificar:
 
 - La cobertura de repatriación por su coste real (a veces sujeta a un límite específico).
-- Si existe la posibilidad de pago directo al hospital y con qué autorización; en ocasiones deberás adelantar gastos.
+- Si existe pago directo al hospital previa llamada a asistencia 24/7 — revisa cómo funciona en [cómo reclamar al seguro de viaje sin rechazos](key:claims-process).
 - La existencia de franquicias o exclusiones que puedan limitar la eficacia de la cobertura contratada.
 
 En Voyelis puedes comparar precios y límites de las ofertas disponibles, prestando atención a las condiciones. Recuerda que HelloSafe actúa como intermediario en la contratación de seguros y Viator ofrece servicios de experiencias; elige siempre pensando en tu peor escenario posible, no en el promedio de tu viaje. Nota: el contenido es informativo y no constituye una garantía de cobertura.

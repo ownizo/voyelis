@@ -22,17 +22,22 @@ interface Props {
     type?: 'website' | 'article';
     jsonLd?: Record<string, unknown> | Record<string, unknown>[];
     noindex?: boolean;
+    /** Optional thematic Open Graph / Twitter image (1200x675). Falls back to localized brand card. */
+    image?: { src: string; width: number; height: number; alt: string };
     /** Context sent with the analytics events (src/components/Analytics.astro). */
     page?: { type: 'guide' | 'product' | 'tool' | 'page'; slug?: string; category?: string };
 }
 
-const { locale, title, description, alternates, type = 'website', jsonLd, noindex = false, page, articleQuoteHref } = Astro.props;
+const { locale, title, description, alternates, type = 'website', jsonLd, noindex = false, image, page, articleQuoteHref } = Astro.props;
 const ui = t(locale);
 const meta = LOCALE_META[locale];
-// Only these localized social cards exist; use the existing brand card rather than a 404.
-const ogLocale = locale;
+const hasSelf = Boolean(alternates[locale]);
 const selfPath = alternates[locale] ?? '/';
-const canonical = absoluteUrl(selfPath);
+const canonical = hasSelf ? absoluteUrl(selfPath) : undefined;
+const socialImage =
+    image && image.width >= 1200
+        ? { url: absoluteUrl(image.src), width: String(image.width), height: String(image.height), alt: image.alt }
+        : { url: `${SITE.url}/brand/og-${locale}.png`, width: '1200', height: '630', alt: `${SITE.name} — ${ui.brand.slogan}` };
 // Brand suffix only when the whole title still fits in ~60 characters (what Google shows).
 const fullTitle = title.includes(SITE.name) || title.length + SITE.name.length + 3 > 60 ? title : `${title} | ${SITE.name}`;
 // Google tag (GTM container). PUBLIC_GTM_ID in Netlify overrides the default.
@@ -41,10 +46,11 @@ const gtmId = (import.meta.env.PUBLIC_GTM_ID as string | undefined) || 'GTM-PFMN
 const orgLd = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${SITE.url}/#organization`,
     name: SITE.name,
     url: SITE.url,
     email: SITE.email,
-    logo: `${SITE.url}/brand/logo.png`,
+    logo: { '@type': 'ImageObject', url: `${SITE.url}/brand/logo.png` },
     sameAs: SOCIAL.map((s) => s.href),
     slogan: ui.brand.slogan,
     description: ui.brand.tagline,
@@ -55,12 +61,13 @@ const orgLd = {
 const siteLd = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': `${SITE.url}/#website`,
     name: SITE.name,
-    url: absoluteUrl(alternates[locale] ?? '/'),
+    url: canonical ?? SITE.url,
     inLanguage: meta.htmlLang,
-    publisher: { '@type': 'Organization', name: SITE.name }
+    publisher: { '@id': `${SITE.url}/#organization` }
 };
-const isHome = ['/', '/de', '/fr', '/es', '/nl', '/pl', '/sv', '/da'].includes(selfPath);
+const isHome = hasSelf && ['/', '/fr', '/es'].includes(selfPath);
 // One JSON-LD block with @graph, so that Article, BreadcrumbList and FAQPage are read together.
 const ldNodes = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [])];
 const graphLd = { '@context': 'https://schema.org', '@graph': ldNodes.map(({ '@context': _context, ...node }: Record<string, unknown>) => node) };
@@ -90,8 +97,8 @@ const graphLd = { '@context': 'https://schema.org', '@graph': ldNodes.map(({ '@c
         {
             gtmId && (
                 <>
+                    <script is:inline>window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });</script>
                     <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`} />
-                    <script is:inline>gtag('js', new Date());</script>
                 </>
             )
         }
@@ -99,8 +106,8 @@ const graphLd = { '@context': 'https://schema.org', '@graph': ldNodes.map(({ '@c
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
         <title>{fullTitle}</title>
         <meta name="description" content={description} />
-        <link rel="canonical" href={canonical} />
-        {noindex && <meta name="robots" content="noindex" />}
+        {canonical && <link rel="canonical" href={canonical} />}
+        <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
         {LOCALES.filter((l) => alternates[l]).map((l) => <link rel="alternate" hreflang={LOCALE_META[l].htmlLang} href={absoluteUrl(alternates[l]!)} />)}
         {alternates.en && <link rel="alternate" hreflang="x-default" href={absoluteUrl(alternates.en)} />}
         <link rel="icon" href="/favicon.ico" sizes="48x48" />
@@ -122,13 +129,15 @@ const graphLd = { '@context': 'https://schema.org', '@graph': ldNodes.map(({ '@c
         <meta property="og:site_name" content={SITE.name} />
         <meta property="og:title" content={fullTitle} />
         <meta property="og:description" content={description} />
-        <meta property="og:url" content={canonical} />
-        <meta property="og:image" content={`${SITE.url}/brand/og-${ogLocale}.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
+        {canonical && <meta property="og:url" content={canonical} />}
+        <meta property="og:image" content={socialImage.url} />
+        <meta property="og:image:width" content={socialImage.width} />
+        <meta property="og:image:height" content={socialImage.height} />
+        <meta property="og:image:alt" content={socialImage.alt} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={fullTitle} />
         <meta name="twitter:description" content={description} />
+        <meta name="twitter:image" content={socialImage.url} />
 
         <script type="application/ld+json" set:html={JSON.stringify(graphLd)} />
     </head>

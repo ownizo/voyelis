@@ -64,4 +64,4 @@ Ne cherchez pas le prix le plus bas au détriment de l'essentiel. Une assurance 
 - **Le rapatriement** : Vérifiez les plafonds, les critères médicaux et l’organisation par l’assistance.
 - **La transparence** : Répondez exactement aux questions de l’assureur et vérifiez les exclusions ; les conséquences d’une omission dépendent du contrat et du droit applicable.
 
-Avant de valider votre choix, demandez-vous si l'assurance [est-elle utile](key:worth-it) pour votre profil spécifique. Dans le comparateur disponible sur Voyelis via HelloSafe, examinez les garanties et exclusions avant de retenir un prix.
+Dans le comparateur disponible sur Voyelis via HelloSafe, examinez les garanties et exclusions avant de retenir un prix.

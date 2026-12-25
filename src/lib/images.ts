@@ -3,7 +3,7 @@ import type { Locale } from '../i18n/routes';
 /**
  * Thematic photos for guides and commercial pages.
  *
- * - Files live in public/images/<id>.webp (1200x675, 16:9). The same file is shared by the four languages
+ * - Files live in public/images/<id>.webp (1200x675, 16:9). The same file is shared by all three languages
  *   of a page; only the alt text and the caption change with the locale.
  * - Pages are matched by their `translationKey`, so no Markdown frontmatter has to change.
  * - Photos come from Wikimedia Commons (credit shown under the image) or are AI-generated illustrations

@@ -43,7 +43,7 @@ La pratique de certaines activités nécessite une attention particulière lors 
 | Montgolfière en Cappadoce | Vérifiez que l'opérateur est agréé et que l'activité est incluse |
 | Parapente à Ölüdeniz | Souvent considérée comme sport à risque, nécessite une option spécifique |
 | Sports nautiques | Jet-ski et parachute ascensionnel sont fréquemment exclus des contrats de base |
-| Séismes | Vérifiez les frais médicaux et l’interruption de séjour liés aux [catastrophes naturelles](key:unrest-war) |
+| Séismes | Vérifiez les frais médicaux et l’interruption de séjour liés aux catastrophes naturelles |
 | Problèmes digestifs | Vérifiez les soins d’urgence, exclusions et franchise |
 
 ## Conseils pour les profils spécifiques

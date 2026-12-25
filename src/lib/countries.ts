@@ -6,7 +6,7 @@ export const COUNTRY_CODES = new Set(CODES);
 
 const cache = new Map<string, { code: string; name: string }[]>();
 
-/** Countries sorted by name in the given Intl locale (e.g. 'de-DE'). */
+/** Countries sorted by name in the given Intl locale (e.g. 'fr-FR'). */
 export function countries(intlLocale: string): { code: string; name: string }[] {
     if (!cache.has(intlLocale)) {
         const names = new Intl.DisplayNames([intlLocale], { type: 'region' });

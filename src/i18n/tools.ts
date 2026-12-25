@@ -80,7 +80,7 @@ export const TOOLS: Record<ToolKey, ToolDef> = {
                 { when: 'long', text: ['Maximum days per trip, and whether you can extend from abroad', 'Durée maximale par voyage et prolongation possible depuis l’étranger', 'Días máximos por viaje y posibilidad de prórroga desde el extranjero'] }
             ] }
         ],
-        guides: ['what-it-covers', 'how-to-compare'],
+        guides: ['what-it-covers', 'how-to-compare', 'medication-abroad'],
         sources: [IPID]
     },
     cards: {
@@ -199,7 +199,7 @@ export const TOOLS: Record<ToolKey, ToolDef> = {
             outOfScope: ['EU Regulation 261/2004 does not cover this flight', 'Le règlement CE 261/2004 ne couvre pas ce vol', 'El Reglamento CE 261/2004 no cubre este vuelo'],
             outOfScopeNote: ['Flights from the UK, or to the UK on a UK or EU airline, have a similar UK scheme in pounds. Elsewhere, check local rules and your policy’s delay benefit.', 'Les vols au départ du Royaume-Uni relèvent d’un régime britannique similaire. Ailleurs, vérifiez les règles locales et la garantie retard de votre contrat.', 'Los vuelos desde el Reino Unido tienen un régimen británico similar. En otros casos, consulta las normas locales y la garantía de retraso de tu póliza.']
         },
-        guides: ['flight-delay-cancellation', 'eu-flight-rules-2027'],
+        guides: ['flight-delay-cancellation', 'missed-flight'],
         sources: [{ title: ['EUR-Lex — Regulation (EC) No 261/2004', 'EUR-Lex — Règlement (CE) nº 261/2004', 'EUR-Lex — Reglamento (CE) n.º 261/2004'], url: same('https://eur-lex.europa.eu/eli/reg/2004/261/oj') }, AIR]
     },
     claims: {
@@ -249,7 +249,7 @@ export const TOOLS: Record<ToolKey, ToolDef> = {
                 { text: ['A note of every call: date, name and case number', 'Une trace de chaque appel : date, nom et numéro de dossier', 'Un registro de cada llamada: fecha, nombre y número de expediente'] }
             ] }
         ],
-        guides: ['accident-hospital', 'luggage'],
+        guides: ['accident-hospital', 'claims-process', 'luggage'],
         sources: [AIR]
     },
     entry: {

@@ -55,7 +55,7 @@ Before purchasing, carefully review the policy wording regarding the following:
 - [Pre-existing conditions](key:pre-existing): Answer health questions accurately and verify whether chronic or pre-existing conditions are accepted. Failure to make required disclosures can affect claims.
 - Age limits: Some insurers increase premiums or stop accepting travellers above a certain age. We recorded [US medical cover limits and prices for seniors](key:usa-over-65).
 - Activities: High-risk pursuits, such as skiing in Colorado, hiking in national parks or scuba diving, may require additional coverage options.
-- [Rental car](key:rental-car) usage: Travel insurance generally does not cover the rental car itself. Always check your rental agreement for collision and liability coverage.
+- Rental car usage: Travel insurance generally does not cover the rental car itself. Always check your rental agreement for collision and liability coverage.
 
 ## Credit Card Coverage Limitations
 
@@ -78,6 +78,6 @@ Cities like New York, Boston, San Francisco and Los Angeles are home to some of 
 - Use the insurer's assistance line to find in-network hospitals or urgent care centres, which can help manage costs and arrange guarantees of payment.
 - Keep every bill and itemised statement. Your insurer will require all of these to process your claim.
 
-For further guidance, read our articles on [how much medical cover you need](key:medical-cover), [what happens if you are hospitalised abroad](key:accident-hospital) and [rental car accidents](key:rental-car).
+For further guidance, read our articles on [how much medical cover you need](key:medical-cover) and [what happens if you are hospitalised abroad](key:accident-hospital).
 
 [Compare travel insurance for the USA](/compare?destinations=US).

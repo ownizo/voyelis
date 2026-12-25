@@ -56,7 +56,7 @@ Las aseguradoras suelen denegar las reclamaciones bajo las siguientes circunstan
 
 ## Documentación necesaria
 
-Para gestionar tu reclamación con éxito, conserva siempre el parte PIR, tu tarjeta de embarque, la etiqueta de facturación, las facturas de las compras de emergencia, fotografías de tus pertenencias y toda la correspondencia mantenida con la aerolínea. En caso de que el incidente incluya la pérdida de documentos de identidad, sigue los pasos indicados al final de esta guía.
+Para gestionar tu reclamación con éxito, conserva siempre el parte PIR, tu tarjeta de embarque, la etiqueta de facturación, las facturas de las compras de emergencia, fotografías de tus pertenencias y toda la correspondencia mantenida con la aerolínea. Revisa también los plazos de la aseguradora en nuestra guía para [reclamar al seguro de viaje sin rechazos](key:claims-process) y, si el equipaje contenía fármacos habituales, consulta qué cubre la asistencia al [viajar con medicamentos con receta](key:medication-abroad). En caso de que el incidente incluya la pérdida de documentos de identidad, sigue los pasos indicados al final de esta guía.
 
 *Nota: Voyelis es una plataforma de comparación. La compra del seguro se realiza a través de HelloSafe, y la cobertura depende exclusivamente de la aseguradora elegida.*
 

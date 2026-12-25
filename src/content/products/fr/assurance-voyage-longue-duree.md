@@ -10,7 +10,7 @@ order: 5
 ctaLabel: Comparer les assurances long séjour
 compare:
   purpose: nomad
-related: [backpackers, buy-abroad, annual, medical-cover, pre-existing]
+related: [long-stay-over-65, medication-abroad, buy-abroad, annual, medical-cover, pre-existing]
 sources:
   - title: "Service-Public.fr — Assurance voyage : ce qu’il faut savoir"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A16640
@@ -28,7 +28,7 @@ updatedDate: 2026-12-21
 
 ## Choisir une protection adaptée aux longs séjours
 
-Pour tout voyage d'une durée de trois mois ou plus, il est impératif de souscrire un contrat couvrant l'intégralité de votre séjour en une seule fois. Les assurances voyage classiques ou les contrats annuels imposent souvent des limites de 30 à 90 jours par déplacement, ce qui rend ces options inadaptées aux longs périples. Assurez-vous de vérifier la durée maximale autorisée, les conditions de retour dans votre pays de résidence, les possibilités de prolongation depuis l'étranger ainsi que les plafonds de frais médicaux, qui doivent être adaptés au coût de la santé dans vos pays de destination. Notez que ce guide traite des voyages de loisirs ; si vous exercez une activité professionnelle, consultez [l’assurance nomade digital](product:digital-nomad). Après 65 ans, comparez les [prix de 30 et 90 jours pour un hiver au soleil](key:long-stay-over-65).
+Pour tout voyage d'une durée de trois mois ou plus, il est impératif de souscrire un contrat couvrant l'intégralité de votre séjour en une seule fois. Les assurances voyage classiques ou les contrats annuels imposent souvent des limites de 30 à 90 jours par déplacement, ce qui rend ces options inadaptées aux longs périples. Assurez-vous de vérifier la durée maximale autorisée, les conditions de retour dans votre pays de résidence, les possibilités de prolongation depuis l'étranger ainsi que les plafonds de frais médicaux, qui doivent être adaptés au coût de la santé dans vos pays de destination. Notez que ce guide traite des voyages de loisirs ; si vous travaillez à distance pendant le séjour, vérifiez auprès de l’assureur que cette activité est autorisée au contrat. Après 65 ans, comparez les [prix de 30 et 90 jours pour un hiver au soleil](key:long-stay-over-65).
 
 ## Les étapes clés pour votre souscription
 
@@ -50,7 +50,7 @@ Pour approfondir, consultez notre analyse sur [l’assurance voyage annuelle](ke
 
 ## Cas particuliers : Année sabbatique et hivernage
 
-Si vous prévoyez un tour du monde, consultez notre [guide backpacker](key:backpackers). Pour ceux qui choisissent l'hivernage à l'étranger, soyez vigilant : votre éligibilité dépend de votre pays de résidence officiel. Des séjours prolongés peuvent parfois modifier votre statut de résidence. N'oubliez pas de déclarer vos antécédents médicaux, notamment pour les [maladies préexistantes](key:pre-existing).
+Pour vos ordonnances sur une longue période, consultez [voyager avec des médicaments sur ordonnance](key:medication-abroad). Pour ceux qui choisissent l'hivernage à l'étranger, soyez vigilant : votre éligibilité dépend de votre pays de résidence officiel. Des séjours prolongés peuvent parfois modifier votre statut de résidence. N'oubliez pas de déclarer vos antécédents médicaux, notamment pour les [maladies préexistantes](key:pre-existing).
 
 ## Vous êtes déjà à l'étranger ?
 

@@ -70,7 +70,7 @@ When selecting a policy, prioritise medical expense limits and direct-billing ca
 
 ## Common Exclusions and Risks
 
-Many travellers face claim denials due to avoidable oversights. If you are renting a vehicle, review our guide on [rental car accidents abroad](key:rental-car), as standard travel insurance does not cover the vehicle itself. Furthermore, if you are planning to consume alcohol, be aware of how this impacts your coverage; see [alcohol and travel insurance](key:what-it-covers) for details. For diving, check the exact activity, certification, depth, supervision and policy conditions.
+Many travellers face claim denials due to avoidable oversights. Standard travel insurance does not cover damage to a rental car or scooter itself: check your rental agreement separately. Furthermore, if you are planning to consume alcohol, be aware of how this impacts your coverage; see [alcohol and travel insurance](key:what-it-covers) for details. For diving, check the exact activity, certification, depth, supervision and policy conditions.
 
 | Situation | Usual position |
 | --- | --- |

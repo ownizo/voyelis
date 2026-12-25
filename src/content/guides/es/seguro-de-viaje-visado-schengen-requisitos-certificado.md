@@ -98,7 +98,7 @@ Los consulados verifican minuciosamente que el certificado de seguro sea nominat
 
 Los 30.000 € establecidos por la normativa son un requisito legal mínimo, no una recomendación de cobertura ideal. Una hospitalización prolongada o una intervención compleja en Europa occidental puede superar fácilmente esta cifra. Si la diferencia de precio es mínima, es aconsejable optar por límites de cobertura más altos y comprobar los límites y condiciones de repatriación.
 
-Recuerda que Voyelis es una plataforma de comparación y marketing; la contratación se realiza a través de HelloSafe y las coberturas son proporcionadas por las aseguradoras. Para más información, consulta [qué hacer si te deniegan el visado](key:schengen-refused).
+Recuerda que Voyelis es una plataforma de comparación y marketing; la contratación se realiza a través de HelloSafe y las coberturas son proporcionadas por las aseguradoras.
 
 ## 30.000 € o 50.000 €, y solicitudes en familia
 

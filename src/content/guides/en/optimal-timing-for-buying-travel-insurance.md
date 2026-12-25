@@ -2,7 +2,7 @@
 lang: en
 translationKey: when-to-buy
 title: "When to buy travel insurance: booking deadlines and when cover starts"
-seoTitle: "When to Buy Travel Insurance: Cancellation Deadlines"
+seoTitle: "When Should You Buy Travel Insurance? Deadlines"
 description: "Check the best time to buy before departure, when cancellation cover takes effect, exclusions for known events and rules for late purchase."
 category: choosing
 pubDate: 2026-11-29
@@ -31,7 +31,7 @@ faqs:
     a: "Some insurers allow it. Check the purchase deadline and actual start date of each benefit. Cancellation must meet the insured reasons, conditions and exclusions."
   - q: "Should I buy travel insurance when I book the flight or the hotel?"
     a: "When you make the first non-refundable payment, whichever it is. Insure the full trip cost you expect to pay, and increase it if you add bookings later, if the insurer allows it."
-updatedDate: 2026-12-19
+updatedDate: 2026-12-25
 answer: "Compare travel insurance when you first commit to non-refundable costs. Cancellation protection requires that benefit to be included and effective, and the reason must be covered. Check insurer purchase deadlines, exclusions and medical benefit start dates; late purchase after departure is not guaranteed."
 ---
 
@@ -42,7 +42,7 @@ Securing travel insurance is a critical step in your trip planning. The timing m
 The most effective time to purchase your policy is the moment you pay your first non-refundable deposit. Whether you are booking a flight, a hotel, or a tour, this initial payment marks the start of your financial risk.
 
 *   **Cancellation timing:** Buying at booking can protect eligible costs once cancellation cover takes effect, if you selected it. Illness, injury or family emergencies must meet the specified terms and exclusions.
-*   **Mitigating Known Events:** Insurance is designed to protect against the unknown. If you purchase your policy after a specific event, such as a [natural disasters](key:unrest-war) announcement, a strike, or a named storm, that event is typically excluded from your coverage. Buying before an event becomes known avoids some exclusions, but an event is only covered if it meets the policy terms.
+*   **Mitigating Known Events:** Insurance is designed to protect against the unknown. If you purchase your policy after a specific event, such as an announced airline strike, a named storm, or a recent [medication or health change](key:medication-abroad), that event is typically excluded from your coverage. Buying before an event becomes known avoids some exclusions, but an event is only covered if it meets the policy terms.
 *   **Policy Deadlines:** Be aware that some insurers impose strict deadlines. They may require you to purchase your policy within a specific number of days after your initial booking to qualify for full cancellation benefits.
 
 ## Understanding Coverage Timing

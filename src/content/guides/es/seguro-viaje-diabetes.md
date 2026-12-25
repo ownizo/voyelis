@@ -69,7 +69,7 @@ Si te cambian el tratamiento después de comprar, avisa a la aseguradora antes d
 4. **No pases la bomba ni los sensores por rayos X o escáner corporal.** La mayoría puede cruzar el arco. Puedes pedir un registro manual.
 5. **Insulina fresca, nunca congelada.** Evita el contacto directo con el hielo.
 
-La cobertura de equipaje no resuelve la pérdida de la insulina. Paga la maleta, no encontrar un médico en domingo.
+La cobertura de equipaje no resuelve la pérdida de la insulina: paga la maleta, no encontrar un médico en domingo. Consulta cómo actúa la asistencia en [viajar con medicamentos y receta](key:medication-abroad).
 
 ## Vuelos largos y cambio de hora
 

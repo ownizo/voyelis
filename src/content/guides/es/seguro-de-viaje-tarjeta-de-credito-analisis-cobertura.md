@@ -8,7 +8,7 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: false
 order: 7
-updatedDate: 2026-12-21
+updatedDate: 2026-12-25
 ctaLabel: "Comparar un seguro de viaje específico"
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
@@ -27,7 +27,7 @@ compare:
 answer: "Una tarjeta puede ofrecer asistencia y seguros de viaje, con requisitos distintos: algunas garantías requieren pagar con ella, otras dependen de la titularidad. Revisa duración, límites, franquicias, beneficiarios, exclusiones y condiciones de activación en los documentos del emisor."
 quoteWidget: true
 priceTable: true
-seoTitle: "Seguro de viaje de tarjeta de crédito: ¿es suficiente?"
+seoTitle: "Seguro de tarjeta de crédito: ¿basta tras los 65?"
 ---
 
 Muchas tarjetas bancarias premium incluyen un seguro de viaje como ventaja añadida. Aunque puede servir como base, es vital recordar que la cobertura está definida por la póliza colectiva contratada por el banco, no por tus necesidades específicas de viaje. Es frecuente que los viajeros descubran las limitaciones de estas pólizas solo cuando ocurre un imprevisto.
@@ -59,6 +59,18 @@ No asumas que estás protegido automáticamente. Debes verificar estas condicion
 3. **Límites de cancelación:** El importe máximo cubierto por cancelación puede ser inferior al coste total de un viaje complejo o de larga duración.
 4. **Exclusiones específicas:** Es habitual que no cubran deportes de aventura, enfermedades preexistentes o que impongan restricciones de edad para viajeros mayores.
 5. **Ausencia de certificado:** Si necesitas visado Schengen, comprueba si el emisor puede facilitar un certificado que cumpla el [artículo 15 del Código de visados](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02009R0810-20200202), incluido el mínimo de 30.000 €.
+
+## Seguro de tarjeta bancaria frente a póliza de viaje específica
+
+*La tabla resume diferencias habituales entre pólizas colectivas de tarjeta y seguros individuales; verifica siempre el extracto vigente de tu entidad emisora.*
+
+| Punto clave | Seguro vinculado a tarjeta bancaria | Seguro de viaje específico |
+| --- | --- | --- |
+| Límite de gastos médicos | Fijado por la categoría de la tarjeta; a menudo corto fuera de Europa | Límites comparables por destino, hasta 1.000.000 € o gastos reales |
+| Edad máxima y salud previa | Frecuentes topes de edad (65–75 años) y exclusión de [preexistencias](key:pre-existing) | Pólizas comparables hasta 84–99 años según residencia — ver [viajeros mayores](product:senior) |
+| Duración del viaje | Habitualmente limitada a los primeros 60 o 90 días | Ajustada a las fechas exactas de tu viaje (o límite por viaje en anual) |
+| Condición de activación | Suele exigir haber pagado el billete o paquete con esa tarjeta | Activo según las fechas del certificado desde la contratación |
+| Tramitación de siniestros | Reembolsos a menudo posteriores y sujetos a prueba de pago con tarjeta | Asistencia 24/7 directa e IPID previo — ver [cómo reclamar sin rechazos](key:claims-process) |
 
 ## Cómo evaluar si tu tarjeta es suficiente
 

@@ -4,7 +4,9 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { readdirSync, readFileSync } from 'node:fs';
 import { LOCALES, LOCALE_META, PAGE_PATHS, guidePath, productPath, type Locale } from './src/i18n/routes';
-import { TOOL_KEYS, toolAlternates } from './src/i18n/tools';
+import { TOOL_KEYS, ENTRY_CHECKED, toolAlternates, toolPath } from './src/i18n/tools';
+import { METHODOLOGY_REVIEWED } from './src/i18n/eeat';
+import { LEGAL_UPDATED } from './src/site';
 import { remarkKeyLinks, rehypeContextualCta } from './src/lib/markdown';
 import { isArchived } from './src/data/editorial-focus';
 import { sitemapGroup } from './src/lib/sitemap-group';
@@ -52,6 +54,13 @@ for (const g of guides) {
     alternates.set(abs(g.path), links);
 }
 const guideDate = new Map(guides.map((g) => [abs(g.path), g.date]));
+const staticDate = new Map<string, string>();
+for (const l of LOCALES) {
+    staticDate.set(abs('/' + PAGE_PATHS.methodology[l]), METHODOLOGY_REVIEWED);
+    staticDate.set(abs('/' + PAGE_PATHS.assistants[l]), '2026-12-21');
+    staticDate.set(abs(toolPath(l, 'entry')), ENTRY_CHECKED);
+    for (const k of ['privacy', 'terms', 'cookies', 'notice'] as const) staticDate.set(abs('/' + PAGE_PATHS[k][l]), LEGAL_UPDATED);
+}
 // Static pages have no reliable per-page revision date. Do not infer their lastmod from unrelated guides.
 const sitemapLocales = LOCALES.map(locale => ({ locale, guides: PAGE_PATHS.guides[locale], insurance: PAGE_PATHS.insurance[locale] }));
 const sitemapChunks = Object.fromEntries(LOCALES.flatMap(locale =>
@@ -87,7 +96,7 @@ export default defineConfig({
             serialize(item) {
                 const url = item.url.replace(/\/$/, '') || item.url;
                 const key = url === SITE ? `${SITE}/` : url;
-                const date = guideDate.get(key);
+                const date = guideDate.get(key) ?? staticDate.get(key);
                 const isGuide = guideDate.has(key);
                 const links = alternates.get(key);
                 return {

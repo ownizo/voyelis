@@ -64,4 +64,4 @@ Do not compromise on the following elements to save money:
 - Repatriation: Check the limits, medical criteria and assistance authorisation for repatriation.
 - Full disclosure: Answer the insurer’s medical and activity questions accurately and verify whether your circumstances are covered. Consequences of errors depend on the wording and applicable law.
 
-Before making a final decision, evaluate your needs by reading our guides on [how to compare policies](key:how-to-compare), whether insurance is [worth it](key:worth-it), and the financial benefits of an [annual policy](key:annual). Always prioritise the quality of your cover before sorting by price. You can [see real prices for your trip](/compare) to understand the current market.
+Before making a final decision, evaluate your needs by reading our guides on [how to compare policies](key:how-to-compare), and the financial benefits of an [annual policy](key:annual). Always prioritise the quality of your cover before sorting by price. You can [see real prices for your trip](/compare) to understand the current market.

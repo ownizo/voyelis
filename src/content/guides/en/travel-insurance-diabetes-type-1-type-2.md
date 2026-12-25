@@ -69,7 +69,7 @@ If your medicine or dose changes after you buy, tell the insurer before you leav
 4. **Do not send pumps or sensors through X-ray or body scanners.** Most can pass a metal detector arch. You can ask for a pat-down.
 5. **Keep insulin cool, not frozen.** Avoid direct contact with ice packs.
 
-Baggage cover rarely solves a lost supply of insulin. The limit may pay for the bag, not for finding a doctor on a Sunday.
+Baggage cover rarely solves a lost supply of insulin: the limit may pay for the bag, not for finding a doctor on a Sunday. See how assistance handles replacement prescriptions in [travelling with prescription medication](key:medication-abroad).
 
 ## Long flights and time zones
 

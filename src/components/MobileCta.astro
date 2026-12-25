@@ -1,6 +1,6 @@
 ---
-// Bottom bar on phones with the main call to action. Hidden while the HelloSafe comparator is on screen,
-// once the visitor has used it, and on the compare page itself. Respects the iPhone home-indicator area.
+// Bottom bar on phones with the main call to action. Hidden while the Voyelis comparator is on screen,
+// once the visitor has run a quote, and on the compare page itself. Respects the iPhone home-indicator area.
 import { t } from '../i18n/ui';
 import { EXPERIENCES } from '../i18n/experiences';
 import { pagePath, type Locale } from '../i18n/routes';
@@ -21,8 +21,6 @@ const experience = EXPERIENCES[locale];
 
 <script>
     const bar = document.getElementById('mobile-cta');
-    // The HelloSafe comparator (QuoteForm.astro). While it is on screen, or once the visitor has used it,
-    // the bar stays hidden: it would cover the widget's own buttons and, if tapped, reload the comparator empty.
     const form = document.getElementById('quote-widget');
     const cookie = document.getElementById('cookie-banner');
     if (bar?.dataset.experiencePage === "true") {
@@ -45,53 +43,46 @@ const experience = EXPERIENCES[locale];
         addEventListener('popstate', refresh);
         refresh();
     } else {
-    const article = document.querySelector<HTMLAnchorElement>('main a[data-cta="article-top"], main a[data-cta="article-listing"]');
-    if (bar && article) {
-        const link = bar.querySelector('a')!;
-        link.setAttribute('href', article.getAttribute('href')!);
-        link.textContent = article.textContent?.trim() ?? link.textContent;
-        link.classList.add('article-sales-button');
-    }
-    // On a page that embeds the comparator, the bar scrolls to it instead of opening the empty compare page.
-    if (bar && form) {
-        const target = document.getElementById('compare-form') ?? document.getElementById('compare') ?? form;
-        bar.querySelector('a')?.setAttribute('href', `#${target.id}`);
-    }
-    // The bar repeats the page's own call to action when it is short enough for one line on a phone.
-    const label = document.querySelector<HTMLAnchorElement>('main a[data-cta="hero"], main a[data-cta="picks"]')?.textContent?.trim();
-    if (bar && !article && label && label.length <= 36) bar.querySelector('a')!.textContent = label;
-    // On a guide (no comparator on the page), the bar opens the comparator with the guide's own prefill
-    // (trip type, destinations…), the same link as the guide's main call to action.
-    if (bar && !form && !article) {
-        const own = document.querySelector<HTMLAnchorElement>('main a[data-cta="picks"], main a[data-cta="aside"], main aside.cta-inline a');
-        const href = own?.getAttribute('href');
-        if (href && /^\/(compare|de\/vergleich|fr\/comparer|es\/comparar|nl\/vergelijken|pl\/porownaj|sv\/jamfor|da\/sammenlign)(\?|$)/.test(href)) bar.querySelector('a')?.setAttribute('href', href);
-    }
-    if (bar && !(form && location.pathname.match(/^\/(compare|de\/vergleich|fr\/comparer|es\/comparar|nl\/vergelijken|pl\/porownaj|sv\/jamfor|da\/sammenlign)\/?$/))) {
-        let formVisible = false;
-        let usedWidget = false;
-        let scrolled = false;
-        const update = () => {
-            const cookieOpen = cookie && !cookie.classList.contains('hidden');
-            const on = scrolled && !formVisible && !usedWidget && !cookieOpen;
-            bar.classList.toggle('translate-y-full', !on);
-            bar.inert = !on;
-            document.body.classList.toggle('has-mobile-cta', on);
-        };
-        if (form) {
-            new IntersectionObserver(([e]) => ((formVisible = e.isIntersecting), update())).observe(form);
-            // Any message from the widget means the visitor is using it: keep the bar away for the rest of the visit.
-            addEventListener('message', (e) => {
-                if (e.origin === 'https://hellosafe.com' && e.data?.type === 'hellosafe:embed:event') ((usedWidget = true), update());
-            });
-            // Focus moving into the widget's iframe (a tap inside it) also counts as using it.
-            addEventListener('blur', () => {
-                if (document.activeElement?.tagName === 'IFRAME' && form.contains(document.activeElement)) ((usedWidget = true), update());
-            });
+        const article = document.querySelector<HTMLAnchorElement>('main a[data-cta="article-top"], main a[data-cta="article-listing"]');
+        if (bar && article) {
+            const link = bar.querySelector('a')!;
+            link.setAttribute('href', article.getAttribute('href')!);
+            link.textContent = article.textContent?.trim() ?? link.textContent;
+            link.classList.add('article-sales-button');
         }
-        addEventListener('scroll', () => ((scrolled = scrollY > 320), update()), { passive: true });
-        addEventListener('vy:consent', update);
-        update();
-    }
+        // On a page that embeds the comparator, the bar scrolls to it instead of opening the empty compare page.
+        if (bar && form) {
+            const target = document.getElementById('compare-form') ?? document.getElementById('compare') ?? form;
+            bar.querySelector('a')?.setAttribute('href', `#${target.id}`);
+        }
+        // The bar repeats the page's own call to action when it is short enough for one line on a phone.
+        const label = document.querySelector<HTMLAnchorElement>('main a[data-cta="hero"], main a[data-cta="picks"]')?.textContent?.trim();
+        if (bar && !article && label && label.length <= 36) bar.querySelector('a')!.textContent = label;
+        // On a guide without an embedded comparator, open the comparator with the guide's own prefill.
+        if (bar && !form && !article) {
+            const own = document.querySelector<HTMLAnchorElement>('main a[data-cta="picks"], main a[data-cta="aside"], main aside.cta-inline a');
+            const href = own?.getAttribute('href');
+            if (href && /^\/(compare|fr\/comparer|es\/comparar)(\?|$)/.test(href)) bar.querySelector('a')?.setAttribute('href', href);
+        }
+        if (bar && !(form && /^\/(compare|fr\/comparer|es\/comparar)\/?$/.test(location.pathname))) {
+            let formVisible = false;
+            let usedComparator = false;
+            let scrolled = false;
+            const update = () => {
+                const cookieOpen = cookie && !cookie.classList.contains('hidden');
+                const on = scrolled && !formVisible && !usedComparator && !cookieOpen;
+                bar.classList.toggle('translate-y-full', !on);
+                bar.inert = !on;
+                document.body.classList.toggle('has-mobile-cta', on);
+            };
+            if (form) {
+                new IntersectionObserver(([e]) => ((formVisible = e.isIntersecting), update())).observe(form);
+                addEventListener('vy:quote-event', () => ((usedComparator = true), update()));
+                form.addEventListener('focusin', () => ((usedComparator = true), update()), { once: true });
+            }
+            addEventListener('scroll', () => ((scrolled = scrollY > 320), update()), { passive: true });
+            addEventListener('vy:consent', update);
+            update();
+        }
     }
 </script>

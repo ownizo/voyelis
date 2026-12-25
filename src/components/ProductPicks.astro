@@ -13,7 +13,7 @@ interface Props {
     href?: string;
 }
 const { picks, locale, href = '#compare-form' } = Astro.props;
-// Same default residence as QuoteForm.astro: en → GB (intl), de/fr/es → DE/FR/ES (eea).
+// Same default residence as QuoteForm.astro: en → GB (intl), fr/es → FR/ES (eea).
 const defaultMarket = locale === 'en' ? 'intl' : 'eea';
 const shown = picks.groups.some((g) => g.market === defaultMarket) ? defaultMarket : picks.groups[0]?.market;
 ---

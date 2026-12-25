@@ -61,8 +61,8 @@ export function buildTrip(a: Json): { trip: Json; language: string } {
     if (!COUNTRY_CODES.has(residence)) throw new QuoteInputError('residence');
     const destinations = [...new Set((Array.isArray(a.destinations) ? a.destinations : []).slice(0, 20).map(code))];
     if (!destinations.length || destinations.some((c) => !COUNTRY_CODES.has(c))) throw new QuoteInputError('destinations');
-    const today = new Date().toISOString().slice(0, 10);
-    if (!isDate(a.start) || a.start < today) throw new QuoteInputError('start');
+    const minStart = new Date(Date.now() - 14 * 3600_000).toISOString().slice(0, 10);
+    if (!isDate(a.start) || a.start < minStart) throw new QuoteInputError('start');
     if (!isDate(a.end) || a.end < a.start) throw new QuoteInputError('end');
     const ages = Array.isArray(a.ages) ? a.ages.map(Number) : [];
     if (!ages.length || ages.length > 10 || ages.some((n) => !Number.isInteger(n) || n < 0 || n > 120)) throw new QuoteInputError('ages');

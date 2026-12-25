@@ -110,4 +110,4 @@ The destination weighs heavily too. Which? cites up to £230,000 for a heart att
 3. Carry your medicines in hand luggage, in their original packaging, with a copy of the prescription.
 4. Keep a one-page summary with your conditions, generic medicine names, doses and allergies.
 
-For journeys of several weeks, plan the supply early: see [medicines on a long winter stay](key:long-stay-over-65). Prices by age are on our page for [travellers over 65](product:senior).
+For border permits, dose changes and carrying tablets in cabin bags, read [travelling with prescription medication](key:medication-abroad), and for journeys of several weeks see [medicines on a long winter stay](key:long-stay-over-65). Prices by age are on our page for [travellers over 65](product:senior).

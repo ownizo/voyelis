@@ -71,16 +71,15 @@ Al configurar tu póliza, asegúrate de incluir los siguientes puntos:
 1. **Geografía completa**: Incluye todos los países de la ruta, incluso escapadas cortas a Bali, Indonesia, Singapur o [Japón](key:japan).
 2. **Duración total**: El seguro debe cubrir desde el día de salida hasta el regreso. Si tu estancia es de seis meses o más, considera un [seguro de larga estancia](product:long-stay).
 3. **Evacuación y repatriación**: En países como Camboya o Laos, las emergencias graves pueden requerir traslado a un centro especializado. Comprueba límites, autorización y condiciones de [evacuación y repatriación](key:evacuation-repatriation).
-4. **Uso de motocicletas**: Comprueba las exclusiones aplicables. Verifica que la póliza cubra [accidentes con moto de alquiler](key:rental-car) bajo condiciones de uso legal (permiso, casco, sobriedad).
-5. **Actividades de aventura**: Si planeas bucear en Filipinas o hacer trekking, asegúrate de añadir la [opción de deportes de aventura](product:adventure).
+4. **Uso de motocicletas**: Comprueba las exclusiones aplicables. Verifica que la póliza cubra accidentes con moto de alquiler bajo condiciones de uso legal (permiso, casco, sobriedad).
+5. **Actividades de aventura**: Si planeas bucear en Filipinas o hacer trekking, asegúrate de añadir la opción de deportes de aventura.
 6. **Enfermedades tropicales**: Comprueba si el dengue y otras enfermedades agudas están incluidos y bajo qué exclusiones, además de las condiciones del pago al hospital.
 7. **Electrónica**: Los límites de cobertura para móviles o portátiles suelen ser bajos; revisa las condiciones específicas de tu póliza.
 
 ## Consideraciones operativas y exclusiones
 
 - **Zonas de exclusión**: Las aseguradoras suelen excluir siniestros ocurridos en zonas desaconsejadas por autoridades gubernamentales, según el ámbito de las exclusiones del contrato. Por ejemplo, la recomendación británica ha desaconsejado desplazamientos en una franja de 20 km junto a la frontera Tailandia-Camboya; las autoridades españolas también emiten advertencias propias sobre áreas fronterizas y Mindanao. Consulta siempre las recomendaciones del Ministerio de Asuntos Exteriores.
-- **Climatología**: Los tifones y monzones son eventos conocidos. La cobertura por [catástrofes naturales](key:unrest-war) depende de los riesgos incluidos, los avisos previos, las fechas y las exclusiones de cada contrato.
+- **Climatología**: Los tifones y monzones son eventos conocidos. La cobertura por catástrofes naturales depende de los riesgos incluidos, los avisos previos, las fechas y las exclusiones de cada contrato.
 - **Alcohol**: Las fiestas tipo 'Full Moon' pueden invalidar tu cobertura si el siniestro está relacionado con el consumo de [alcohol](key:what-it-covers).
 - **Contratación en destino**: Si ya has iniciado tu viaje, revisa las opciones para [contratar el seguro estando ya en el extranjero](key:buy-abroad).
 
-Para más información sobre el perfil del viajero, consulta nuestra guía de [seguro para mochileros](key:backpackers).

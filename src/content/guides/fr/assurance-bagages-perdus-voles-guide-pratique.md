@@ -58,6 +58,8 @@ Pour monter un dossier solide, conservez précieusement les éléments suivants 
 - Le dépôt de plainte officiel en cas de vol.
 - L'historique complet de vos échanges avec la compagnie aérienne.
 
+Consultez nos conseils pour [déclarer un sinistre sans refus d’indemnisation](key:claims-process), et si votre sac contenait un traitement médical, lisez [que faire en cas de médicaments perdus à l’étranger](key:medication-abroad).
+
 Si votre sac contenait également vos documents d'identité, suivez les démarches indiquées à la fin de ce guide.
 
 ## Conseils pour les voyageurs

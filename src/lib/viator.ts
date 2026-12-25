@@ -6,7 +6,7 @@ import type { Locale } from '../i18n/routes';
 
 const DEFAULT_BASE = 'https://api.viator.com/partner';
 
-/** Viator content languages (Accept-Language). Polish is not offered by Viator, so Polish pages get English content. */
+/** Viator content languages (Accept-Language) for the three active site locales. */
 export const VIATOR_LANG: Record<Locale, string> = { en: 'en-GB', fr: 'fr', es: 'es', };
 
 /** Currencies accepted by /products/search and /search/freetext (Viator spec). */

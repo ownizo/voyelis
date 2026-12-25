@@ -119,7 +119,7 @@ Es fundamental entender que son habituales exclusiones que conviene verificar:
 2. Consulta las normativas de tu destino: países como [Japón](key:japan) y Singapur tienen restricciones estrictas sobre ciertos medicamentos habituales.
 3. Prepara un resumen de tu historial médico traducido al inglés.
 4. Si tienes 65 años o más, consulta las opciones específicas en nuestro [seguro de viaje para mayores](product:senior).
-5. Si estás embarazada, ten en cuenta que existen condiciones específicas detalladas en nuestra guía de [seguro de viaje y embarazo](key:pregnancy).
+5. Si estás embarazada, ten en cuenta que existen condiciones específicas sobre semanas de gestación y posibles complicaciones en el condicionado de la póliza.
 
 ## Conclusión
 

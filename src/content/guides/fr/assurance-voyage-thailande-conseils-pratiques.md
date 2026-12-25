@@ -74,7 +74,7 @@ Ces tarifs historiques correspondent uniquement à cette simulation pour la Tha�
 | Blessure sous l’emprise d’alcool ou de drogue | Généralement exclu — voir [alcool et assurance voyage](key:what-it-covers) |
 | Plongée hors niveau autorisé | Exclusion possible selon le contrat |
 
-Attention : l’assurance voyage ne couvre pas les dommages causés au véhicule lui-même en cas de location. Pour plus d’informations, lisez notre guide sur l’[accident avec une voiture de location](key:rental-car).
+Attention : l’assurance voyage ne couvre pas les dommages causés au véhicule lui-même en cas de location.
 
 ## Conseils pour les voyageurs
 

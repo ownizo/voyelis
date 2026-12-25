@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
+import { ARCHIVED_GUIDES, ARCHIVED_PRODUCTS } from '../src/data/editorial-focus.ts';
 import { LOCALES, pagePath } from '../src/i18n/routes.ts';
 import { RESEARCH, QUOTE_RECORDS, SENIOR_LINK, EDITOR_LABEL } from '../src/i18n/research.ts';
 const read = (file: string) => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
@@ -46,4 +47,35 @@ test('published quote evidence and human editorial roles are linked from commerc
     assert.match(read('src/views/Methodology.astro'), /id="quote-research"/);
     assert.match(read('src/views/About.astro'), /#quote-research/);
     assert.doesNotMatch(read('src/views/Home.astro') + read('src/i18n/ui.ts'), /£39\.22|£52\.94/, 'prices by age live on the senior page only');
+});
+
+test('technical SEO, GTM initialization, active cluster navigation and HTML escaping stay intact', () => {
+    const layout = read('src/layouts/Layout.astro');
+    assert.match(layout, /gtm\.start/);
+    assert.match(layout, /max-image-preview:large/);
+    assert.match(layout, /canonical && <link rel="canonical"/);
+    assert.match(read('src/components/ClusterNav.astro'), /activeGuidesFor\(locale\)/);
+    assert.doesNotMatch(read('src/components/ClusterNav.astro'), /guidesFor\(locale\)/);
+    assert.match(read('src/views/Product.astro'), /<time datetime=/);
+    assert.match(read('src/lib/insurance/notify.ts'), /&amp;/);
+    assert.match(read('src/lib/insurance/notify.ts'), /&lt;/);
+    assert.match(read('public/robots.txt'), /Disallow: \/go\//);
+});
+
+test('no active guide or product links to archived noindex pages', () => {
+    for (const kind of ['guides', 'products'] as const) {
+        for (const locale of LOCALES) {
+            const dir = new URL(`../src/content/${kind}/${locale}/`, import.meta.url);
+            for (const fn of readdirSync(dir).filter((f) => f.endsWith('.md'))) {
+                const content = readFileSync(new URL(fn, dir), 'utf8');
+                const key = content.match(/^translationKey:\s*['"]?([^'"\s]+)/m)?.[1] ?? fn;
+                const isArch = (kind === 'guides' ? ARCHIVED_GUIDES : ARCHIVED_PRODUCTS).has(key);
+                if (isArch) continue;
+                for (const [, lkKind, lkKey] of content.matchAll(/\((key|product):([a-z0-9-]+)/g)) {
+                    const bad = lkKind === 'key' ? ARCHIVED_GUIDES.has(lkKey) : ARCHIVED_PRODUCTS.has(lkKey);
+                    assert.ok(!bad, `${kind}/${locale}/${fn} links to archived ${lkKind}:${lkKey}`);
+                }
+            }
+        }
+    }
 });

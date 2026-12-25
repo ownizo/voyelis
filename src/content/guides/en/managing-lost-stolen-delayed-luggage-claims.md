@@ -60,6 +60,8 @@ To support your claim, keep a comprehensive file of all relevant evidence. This 
 - A formal police report for any items stolen during your trip.
 - All correspondence between you and the airline regarding the incident.
 
+See [how to submit a travel insurance claim and avoid rejection](key:claims-process) for insurer deadlines, and if your missing bag held daily tablets, read [what to do when prescription medication is lost abroad](key:medication-abroad).
+
 If your travel documents were stolen alongside your luggage, follow the passport steps at the end of this guide.
 
 ## Practical Advice for Travellers

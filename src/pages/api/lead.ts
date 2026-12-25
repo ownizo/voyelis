@@ -36,14 +36,25 @@ export const POST: APIRoute = async ({ request }) => {
     }
 
     const clip = (v: unknown, n: number) => String(v ?? '').slice(0, n);
+    const isIsoDate = (s: string) => /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s));
     const locale = leadLocale(body?.locale);
-    const path = clip(body?.path, 200);
-    const residence = clip(body?.residence, 2).toUpperCase();
-    const purpose = clip(body?.purpose, 40);
-    const destinations = clip(body?.destinations, 40);
-    const ages = clip(body?.ages, 40);
-    const query = new URLSearchParams({ ...(destinations ? { destinations } : {}), ...(ages ? { ages } : {}), ...(residence ? { residence } : {}) }).toString();
-    const back = `${SITE.url}${path.startsWith('/') ? path : '/'}${query ? `?${query}` : ''}`;
+    const rawPath = clip(body?.path, 200).split(/[?#]/)[0] ?? '/';
+    const path = /^\/[A-Za-z0-9/_-]*$/.test(rawPath) && !rawPath.startsWith('//') ? rawPath : '/';
+    const residence = clip(body?.residence, 2).toUpperCase().replace(/[^A-Z]/g, '');
+    const purpose = clip(body?.purpose, 40).replace(/[^a-z-]/gi, '');
+    const destinations = clip(body?.destinations, 40).toUpperCase().replace(/[^A-Z,]/g, '');
+    const ages = clip(body?.ages, 40).replace(/[^0-9,]/g, '');
+    const start = clip(body?.start, 10);
+    const end = clip(body?.end, 10);
+    const query = new URLSearchParams({
+        ...(destinations ? { destinations } : {}),
+        ...(ages ? { ages } : {}),
+        ...(residence.length === 2 ? { residence } : {}),
+        ...(purpose && purpose !== 'leisure' ? { purpose } : {}),
+        ...(isIsoDate(start) ? { start } : {}),
+        ...(isIsoDate(end) ? { end } : {})
+    }).toString();
+    const back = `${SITE.url}${path}${query ? `?${query}` : ''}`;
 
     // The same address left again: keep its history, so no second reminder is ever sent to it.
     const lead: Lead = {

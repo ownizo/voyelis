@@ -15,7 +15,7 @@ Voyelis is a digital marketing and information platform for travel insurance. **
 
 ### a) Insurance comparison
 
-To show offers, the comparison runs in a **HelloSafe widget embedded on the page**. The trip details you enter there (residence, destinations, dates, ages and options) are sent directly to HelloSafe, not to Voyelis; if you choose an offer, the purchase is completed inside the same widget on HelloSafe's platform. Voyelis does not receive or store your trip details, payment or health data from that widget. If you choose to leave an email after seeing a price, that address is handled as described under "Quote reminder" below.
+To show offers on the site, our comparison form sends the trip parameters you enter (country of residence, destinations, dates, ages, trip type and options — never your name, contact, payment or health details) to HelloSafe's Atlas API and keeps that anonymous quote session under a random key for up to 6 hours so you can open the checkout for a chosen offer. When you choose an offer, the subscription opens in a HelloSafe checkout window on HelloSafe's platform, where you enter your personal and payment details directly with HelloSafe. Voyelis never receives or stores your name, payment details or health answers from the checkout. If you choose to leave an email after seeing a price, that address is handled as described under "Quote reminder" below.
 
 **AI assistants (MCP server).** If you use Voyelis through an AI assistant connected to our MCP server ([voyelis.com/ai-assistants](/ai-assistants)), the assistant sends Voyelis the trip details needed for a quote (countries, dates, ages, trip type and, for cancellation cover, the trip cost). Voyelis forwards them to HelloSafe to calculate prices and keeps them, with the offers returned, for up to 6 hours so the same search can show offer details and create a purchase link. No name, contact, payment or health data is requested, and Voyelis does not store the conversation. The purchase itself is completed on HelloSafe. Purchase links created for you (the HelloSafe link and an anonymous reference, without trip details) are kept until they expire, at most 30 days, and Voyelis counts when one is opened, without IP address or personal data. Voyelis also counts how the server is used, anonymously: for each tool call only the tool, the name of the assistant, the date, the country codes of residence and destination and the language are recorded, with no IP address, no conversation and no personal data.
 
@@ -43,7 +43,7 @@ See the [cookie policy](/cookies).
 
 | Purpose | Legal basis (GDPR) |
 | --- | --- |
-| Show the HelloSafe comparison widget on the site at your request | Legitimate interest in providing the requested service (Art. 6(1)(f)) |
+| Calculate live HelloSafe offers from your trip parameters and open the HelloSafe checkout at your request | Legitimate interest in providing the requested comparison service (Art. 6(1)(f)) |
 | Receive from HelloSafe the sales linked to our reference to invoice our commission | Legitimate interest (Art. 6(1)(f)) |
 | Site operation, security and fraud prevention | Legitimate interest (Art. 6(1)(f)) |
 | Reply to messages you send us | Legitimate interest and steps taken at your request |
@@ -54,7 +54,7 @@ See the [cookie policy](/cookies).
 
 ## 4. Who we share data with
 
-- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, France): receives directly, through the widget embedded on the site, the trip details you enter to calculate prices and, if you choose an offer, the data needed for the purchase (identity, contact details, payment, any health data). This data is processed exclusively by HelloSafe and the insurers under their own privacy policies. HelloSafe informs us of the sales and cancellations linked to our reference (sale identifier, insurer, amounts and status), without the traveller's personal data.
+- **HelloSafe** (HELLO SAFE SAS, RCS Rennes 883 069 593, 5 allée de la Grande Treille, 35200 Rennes, France): receives the anonymous trip parameters needed to calculate live prices via its API and, when you choose an offer, collects directly on its checkout platform the data needed for the purchase (identity, contact details, payment, any health data). This data is processed exclusively by HelloSafe and the insurers under their own privacy policies. HelloSafe informs us of the sales and cancellations linked to our reference (sale identifier, insurer, amounts and status), without the traveller's personal data.
 - **Service providers** acting on our behalf (processors): website hosting and server functions (Netlify), visit statistics database (Supabase), tag management and statistics with consent (Google Tag Manager / Google Analytics, Google Ireland Ltd., only if enabled) and service emails (Resend).
 - **Viator** (Viator, Inc., a Tripadvisor company): on the "Things to do" pages, photos of the experiences are loaded from Tripadvisor's servers, which receive your IP address as for any image request. Your searches on those pages are sent to Viator by our server without any personal data. If you click through to book, Viator processes your booking, payment and contact details as an independent controller under its own privacy policy, and may use cookies to attribute the booking to Voyelis.
 - **Authorities**, where required by law.
@@ -67,7 +67,7 @@ Some service providers may process data outside the EEA, in particular in the Un
 
 ## 6. How long we keep data
 
-- Trip details received through the MCP server: up to 6 hours.
+- Anonymous trip parameters of a quote session (website comparator and MCP server): up to 6 hours; created purchase-link references (without trip parameters): until expiry, up to 30 days.
 - Anonymous MCP usage counters (tool, assistant name, date, country codes, language): up to 400 days.
 - Sales and cancellation records reported by HelloSafe: for the legal retention period for accounting records (10 years).
 - Emails you send us: until the matter is finished and then for up to 3 years.
@@ -80,7 +80,7 @@ You may request access, rectification, erasure, restriction or portability of yo
 
 ## 8. Security
 
-The site uses an encrypted connection (HTTPS). The comparison widget is served by HelloSafe over HTTPS; Voyelis keeps no access keys to the HelloSafe platform in the browser.
+The site uses an encrypted connection (HTTPS). Calls to the HelloSafe Atlas API are signed server-to-server; the HelloSafe checkout window runs over HTTPS, and Voyelis exposes no HelloSafe API keys in the browser.
 
 ## 9. Changes
 

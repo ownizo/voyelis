@@ -8,7 +8,8 @@ pubDate: 2026-11-27
 readingTime: 4
 featured: true
 order: 1
-updatedDate: 2026-12-21
+updatedDate: 2026-12-25
+answer: "A comprehensive travel policy combines **emergency medical expenses**, **24/7 repatriation**, **trip cancellation/interruption**, **baggage** and **personal liability**. After 65, two policies at a similar price often differ sharply on **excesses, sub-limits per item, and stability rules for pre-existing conditions**—always verify the IPID before looking at the premium."
 ctaLabel: "Compare travel insurance cover"
 sources:
   - title: "EU — Implementing Regulation (EU) 2017/1469: the standard insurance product information document (IPID)"
@@ -22,7 +23,7 @@ faqs:
     a: Many policies now treat COVID-19 like any other illness for medical expenses abroad, and some include it as a cancellation reason. It is not universal, so check the IPID and the cancellation reasons of each offer.
   - q: When should I buy travel insurance?
     a: Ideally compare when booking. Cancellation start dates and purchase windows vary by contract; medical cover must match your travel dates. Buying late can leave existing events uninsured.
-seoTitle: "What travel insurance covers: benefits and limits"
+seoTitle: "What Travel Insurance Covers (and Excludes) Over 65"
 ---
 
 Travel insurance is a modular product composed of several distinct building blocks. Because two policies with identical names can offer vastly different levels of protection, understanding how these components function is essential to securing the right coverage for your specific itinerary.
@@ -90,7 +91,7 @@ Confirm the assistance line's hours and languages. It may help arrange treatment
 
 Every policy contains specific exclusions. The most frequent include:
 
-* [Pre-existing medical conditions](key:pre-existing) that were not declared or accepted by the insurer.
+* [Pre-existing medical conditions](key:pre-existing) that were not declared or failed the stability window—including a recent [prescription dose change](key:medication-abroad).
 * Adventure or extreme sports undertaken without the appropriate policy extension (e.g., off-piste skiing, deep-sea diving, or high-altitude trekking).
 * Accidents occurring while under the influence of alcohol or drugs.
 * Travel to regions where your government has advised against all or all but essential travel, as noted by [GOV.UK — Foreign travel insurance](https://www.gov.uk/guidance/foreign-travel-insurance).
@@ -103,7 +104,7 @@ For relevant EU non-life insurance, the IPID is a standardised summary under [EU
 1. Prioritise medical cover and repatriation, ensuring the limits are appropriate for your destination.
 2. Include cancellation cover if you have significant pre-paid trip costs.
 3. Accurately declare all planned activities and the ages of every traveller.
-4. [Compare policies](/compare) using our [how to compare](key:how-to-compare) methodology to find the best value for your specific needs.
+4. [Compare policies](/compare) using our [how to compare](key:how-to-compare) methodology, check age limits on our [senior travel insurance page](product:senior), and keep every document required in our [claims guide](key:claims-process).
 
 ## Alcohol: when it can affect a claim
 

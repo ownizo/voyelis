@@ -10,7 +10,7 @@ order: 5
 ctaLabel: Compare long-stay travel insurance
 compare:
   purpose: nomad
-related: [backpackers, buy-abroad, annual, medical-cover, pre-existing]
+related: [long-stay-over-65, medication-abroad, buy-abroad, annual, medical-cover, pre-existing]
 sources:
   - title: "GOV.UK — Foreign travel insurance"
     url: https://www.gov.uk/guidance/foreign-travel-insurance
@@ -26,7 +26,7 @@ faqs:
 updatedDate: 2026-12-21
 ---
 
-For any trip lasting 3 months or longer, the most effective approach is to secure a policy that covers the entire duration in a single purchase. Standard annual multi-trip policies typically impose a cap on individual trip lengths, often ranging from 30 to 90 days, which may leave you uninsured for the latter part of your journey. Ensure you verify the maximum trip duration, the rules regarding return visits home, the feasibility of extending cover while abroad, and the medical coverage limits for every country on your itinerary. Please note that this guide focuses on travel without remote work; if you intend to work during your travels, please consult our [digital nomad insurance](product:digital-nomad) guide. If you are over 65 and going away for the winter, compare [prices for 30, 60 and 90 days](key:long-stay-over-65).
+For any trip lasting 3 months or longer, the most effective approach is to secure a policy that covers the entire duration in a single purchase. Standard annual multi-trip policies typically impose a cap on individual trip lengths, often ranging from 30 to 90 days, which may leave you uninsured for the latter part of your journey. Ensure you verify the maximum trip duration, the rules regarding return visits home, the feasibility of extending cover while abroad, and the medical coverage limits for every country on your itinerary. Please note that this guide focuses on travel without remote work; if you intend to work remotely during your travels, confirm with the insurer that remote work is permitted under the policy terms. If you are over 65 and going away for the winter, compare [prices for 30, 60 and 90 days](key:long-stay-over-65).
 
 ## Selecting cover for a 3-month trip
 
@@ -48,7 +48,7 @@ For more information, see our [annual multi-trip insurance](key:annual) guide.
 
 ## Sabbaticals, gap years and wintering abroad
 
-If you are planning a backpacking trip, please refer to our [backpacker guide](key:backpackers). For those spending the winter in a second home abroad, be mindful of residence requirements. Insurers determine eligibility based on your country of residence, and extended periods spent abroad may impact your status. Ensure you declare any medical conditions as required by the insurer; see our guide on [pre-existing conditions](key:pre-existing).
+For regular daily prescriptions on a long trip, read [travelling with prescription medication](key:medication-abroad). For those spending the winter in a second home abroad, be mindful of residence requirements. Insurers determine eligibility based on your country of residence, and extended periods spent abroad may impact your status. Ensure you declare any medical conditions as required by the insurer; see our guide on [pre-existing conditions](key:pre-existing).
 
 ## Already abroad?
 

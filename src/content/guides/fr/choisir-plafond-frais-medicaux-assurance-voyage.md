@@ -2,7 +2,7 @@
 lang: fr
 translationKey: medical-cover
 title: "Choisir le plafond médical de son assurance voyage selon sa destination"
-seoTitle: "Assurance Voyage : Quel Plafond de Frais Médicaux ?"
+seoTitle: "Quel plafond médical choisir en assurance voyage ?"
 description: "Comparez les plafonds de frais médicaux, franchises, exclusions et rapatriement. Le minimum Schengen n’est pas un seuil de protection universel."
 category: destinations
 pubDate: 2026-11-29
@@ -20,7 +20,8 @@ faqs:
     a: L’assureur prend en charge les coûts raisonnables et usuels des soins nécessaires sans plafond fixe, dans le cadre des conditions et exclusions du contrat. Ce n’est pas une promesse de tout payer.
   - q: Un plafond plus élevé coûte-t-il beaucoup plus cher ?
     a: L’écart dépend du profil et des autres garanties. Comparez des devis avec les mêmes dates, destinations et conditions.
-updatedDate: 2026-12-21
+updatedDate: 2026-12-25
+answer: "Le seuil de **30 000 € du visa Schengen** est un minimum administratif, pas une protection suffisante. Comparez au moins **300 000 à 500 000 €** pour des séjours courants et **1 000 000 € ou les frais réels** pour les États-Unis, le Canada ou le Japon, en vérifiant si **l’évacuation sanitaire** s’impute sur ce plafond ou s’ajoute aux frais réels."
 ---
 
 Le choix du plafond de frais médicaux est une décision cruciale pour tout voyageur. Le minimum de 30 000 € prévu pour les demandes de visa Schengen soumises à l’obligation d’assurance n’est pas une recommandation de couverture universelle. Voyelis est un outil de comparaison ; HelloSafe distribue les contrats, dont les limites et exclusions varient.
@@ -46,7 +47,7 @@ Le tableau suivant vous guide dans le choix du plafond selon votre zone de voyag
 Votre profil de voyageur modifie radicalement le risque financier :
 
 - **L’âge :** L’âge, les besoins de santé et les conditions du contrat peuvent influencer l’éligibilité et le risque financier.
-- **Les activités :** La pratique de sports comme le ski ou la plongée nécessite une couverture adaptée — voir [sports d’aventure](product:adventure).
+- **Les activités et traitements :** Le ski, la plongée ou le trek exigent une extension spécifique (secours compris), et un traitement régulier doit respecter la clause de stabilité — voir [voyager avec des médicaments sur ordonnance](key:medication-abroad).
 - **L’isolement géographique :** Un séjour sur une île, en haute montagne ou dans une zone reculée implique des coûts logistiques importants en cas d'urgence — voir [rapatriement et évacuation](key:evacuation-repatriation).
 - **La durée du séjour :** Plus votre voyage est long, plus la probabilité d'un incident médical augmente.
 
@@ -69,7 +70,7 @@ Les deux premiers contrats affichent le même plafond, mais l’écart est de 45
 Un plafond élevé n'est efficace que s'il est accompagné de garanties opérationnelles :
 
 1. Le **rapatriement** doit idéalement être couvert aux frais réels (parfois plafonné séparément).
-2. Le **paiement direct** à l’hôpital peut éviter certaines avances ; vérifiez s’il exige un accord préalable et s’il s’applique à votre établissement.
+2. Le **paiement direct** à l’hôpital évite d’avancer des sommes lourdes lorsqu’il est autorisé au préalable par l’assistance — voir [comment déclarer un sinistre sans refus](key:claims-process).
 3. La **franchise** et les **exclusions** de votre contrat peuvent limiter l'application du plafond. Lisez attentivement les conditions particulières avant de souscrire.
 
 En résumé, ne choisissez pas votre plafond en fonction d'une moyenne statistique, mais en vous projetant sur le pire scénario possible pour votre destination. Sur Voyelis, utilisez nos outils de comparaison pour identifier le meilleur compromis entre le niveau de garantie et le coût de la prime.

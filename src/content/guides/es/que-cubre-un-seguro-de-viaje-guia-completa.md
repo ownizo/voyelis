@@ -8,7 +8,8 @@ pubDate: 2026-11-27
 readingTime: 3
 featured: true
 order: 1
-updatedDate: 2026-12-21
+updatedDate: 2026-12-25
+answer: "Un seguro de viaje completo combina **gastos médicos de urgencia**, **repatriación 24/7**, **cancelación e interrupción**, **equipaje** y **responsabilidad civil**. A partir de los 65 años, la diferencia real entre dos pólizas de precio similar está en **las franquicias, los sublímites por objeto y la estabilidad de enfermedades previas**: revisa siempre el IPID antes que la prima."
 ctaLabel: "Comparar coberturas de seguros de viaje"
 sources:
   - title: "UE — Reglamento de Ejecución (UE) 2017/1469: el documento de información normalizado (IPID)"
@@ -22,7 +23,7 @@ faqs:
     a: "Muchas pólizas tratan hoy la COVID-19 como cualquier otra enfermedad para los gastos médicos en el extranjero, y algunas la incluyen como motivo de cancelación. No es universal: revisa el IPID y los motivos de cancelación de cada oferta."
   - q: "¿Cuándo debo contratar el seguro de viaje?"
     a: "Comprueba las fechas de efecto y el plazo para contratar cancelación a partir de la reserva. La cancelación solo cubre los sucesos previstos ocurridos durante su vigencia."
-seoTitle: "Qué cubre un seguro de viaje: Guía completa de coberturas"
+seoTitle: "Qué cubre (y qué excluye) un seguro de viaje"
 ---
 
 Un seguro de viaje es un conjunto de coberturas diseñadas para proteger tu economía ante imprevistos. Dado que dos pólizas pueden tener el mismo nombre pero condiciones radicalmente distintas, es fundamental entender qué protege cada cláusula antes de contratar a través de un intermediario como HelloSafe.
@@ -71,7 +72,7 @@ Es el servicio que coordina la ayuda real: localización de hospitales, gestión
 
 ## Exclusiones habituales
 Es vital leer el IPID (Documento de Información Normalizado), conforme al Reglamento de Ejecución (UE) 2017/1469, antes de la compra. Las exclusiones comunes incluyen:
-- Enfermedades preexistentes no declaradas.
+- [Enfermedades preexistentes](key:pre-existing) no declaradas o no estabilizadas, incluido un reciente [cambio de dosis en tu medicación](key:medication-abroad).
 - Deportes de aventura sin la cobertura específica.
 - Accidentes bajo efectos de alcohol o drogas.
 - Viajes a países desaconsejados por autoridades oficiales.
@@ -81,7 +82,7 @@ Es vital leer el IPID (Documento de Información Normalizado), conforme al Regla
 1. Define tus necesidades de [gastos médicos](key:medical-cover) y [repatriación](key:evacuation-repatriation) según el destino.
 2. Incluye [cancelación](key:cancellation) si has realizado pagos anticipados significativos.
 3. Declara correctamente la edad de los viajeros y las actividades previstas.
-4. Compara las ofertas disponibles en [nuestro comparador](/es/comparar) siguiendo nuestro método para [comparar pólizas](key:how-to-compare).
+4. Compara las ofertas disponibles en [nuestro comparador](/es/comparar) siguiendo nuestro método para [comparar pólizas](key:how-to-compare) y revisa qué justificantes guardar en nuestra guía para [reclamar al seguro sin rechazos](key:claims-process).
 
 Recuerda que conviene revisar al reservar los plazos, fechas de efecto, riesgos cubiertos y exclusiones de cada garantía. Para más información, consulta la [OCU sobre seguros de asistencia en viajes](https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes).
 

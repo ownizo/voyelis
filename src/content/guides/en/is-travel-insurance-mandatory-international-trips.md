@@ -68,7 +68,7 @@ Qatar’s [official tourism guidance](https://visitqatar.com/intl-en/plan-your-t
 
 ## Destinations Where Insurance is Not Mandatory
 
-Many popular destinations, including the USA, Japan, Thailand, Australia, and most of Latin America, do not legally require proof of insurance for ordinary tourist entry as of November 2026. However, this does not mean it is optional in practice. Depending on your healthcare entitlement and destination, you may need to pay substantial costs yourself, including expenses not met by a public health arrangement. For a deeper look at why this is a critical decision, see [is travel insurance worth it?](key:worth-it).
+Many popular destinations, including the USA, Japan, Thailand, Australia, and most of Latin America, do not legally require proof of insurance for ordinary tourist entry as of November 2026. However, this does not mean it is optional in practice. Depending on your healthcare entitlement and destination, you may need to pay substantial costs yourself, including expenses not met by a public health arrangement.
 
 ## Already insured, still not compliant: a worked example
 
@@ -82,7 +82,7 @@ The private policy is still worth having if it covers cancellation, baggage or h
 
 ## ETIAS and EES Requirements
 
-It is important to distinguish between travel authorisations and insurance requirements. ETIAS, the future travel authorisation for visa-exempt visitors to the EU, is not yet in operation. A [European Commission communication](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en) indicates a planned start in the second quarter of 2027; the exact date is to be announced. ETIAS is not an insurance requirement. EES, operational since April 2026, records eligible border crossings and is separate from the visa insurance rules. For more details, see [EES queues and ETIAS](key:ees-etias).
+It is important to distinguish between travel authorisations and insurance requirements. ETIAS, the future travel authorisation for visa-exempt visitors to the EU, is not yet in operation. A [European Commission communication](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en) indicates a planned start in the second quarter of 2027; the exact date is to be announced. ETIAS is not an insurance requirement. EES, operational since April 2026, records eligible border crossings and is separate from the visa insurance rules.
 
 ## How to Ensure Your Documentation is Compliant
 

@@ -1,43 +1,65 @@
 ---
 lang: es
 translationKey: when-to-buy
-title: "Cuándo contratar el seguro de viaje: ¿al reservar o más tarde?"
-seoTitle: "¿Cuándo contratar el seguro de viaje? Plazos y consejos"
-description: "Aprende el momento ideal para contratar tu seguro de viaje. Descubre por qué reservar pronto es clave para la cobertura de cancelación y qué opciones tienes si ya estás fuera."
+title: "Cuándo contratar el seguro de viaje: plazos de reserva y cancelación"
+seoTitle: "¿Cuándo contratar el seguro de viaje? Plazos clave"
+description: "¿Al reservar el vuelo o la víspera de salir? Plazos para activar la cancelación, inicio de la cobertura médica, hechos conocidos y compra ya en destino."
 category: choosing
 pubDate: 2026-11-29
-readingTime: 2
+updatedDate: 2026-12-25
+readingTime: 4
 order: 71
-ctaLabel: Comparar seguros para tu reserva
+ctaLabel: "Comparar seguros para tu reserva"
+compare:
+  purpose: leisure
+quoteWidget: true
+priceTable: true
+answer: "Contrata el seguro en cuanto pagues la **primera reserva no reembolsable** si quieres incluir **cancelación**: varias aseguradoras exigen contratarla en un plazo breve tras reservar y excluyen cualquier suceso o síntoma previo. Si solo necesitas **asistencia médica**, suele poder contratarse hasta el día anterior a la salida."
 sources:
-  - title: "OCU — Seguros de asistencia en viaje"
+  - title: "OCU — Seguros de asistencia en viaje y garantías de anulación"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
+  - title: "UE — Reglamento de Ejecución (UE) 2017/1469: documento de información normalizado (IPID)"
+    url: https://eur-lex.europa.eu/eli/reg_impl/2017/1469/oj
 faqs:
-  - q: ¿Puedo contratar después de reservar los vuelos?
-    a: "Puede ser posible. Algunas garantías de cancelación deben contratarse dentro de un plazo tras la primera reserva; comprueba el requisito antes de pagar."
-  - q: ¿Es tarde la semana antes de salir?
-    a: "Depende del plazo de contratación y de cuándo comienza la cobertura. Los hechos ya conocidos suelen quedar excluidos, y la cancelación solo cubre los motivos previstos."
-  - q: ¿Cambia el precio si contrato pronto?
-    a: "La prima depende de la tarifa vigente y del perfil. Contratar pronto puede permitir activar la garantía de cancelación durante la espera, si se cumplen los requisitos del contrato."
-updatedDate: 2026-12-20
+  - q: "¿Puedo contratar el seguro días después de comprar los vuelos?"
+    a: "Sí, pero revisa la cláusula de cancelación: algunas pólizas exigen contratar dentro de un número determinado de días desde la primera reserva (o aplican una carencia inicial de 24 a 72 horas si contratas más tarde)."
+  - q: "¿Es demasiado tarde contratar la víspera del viaje?"
+    a: "Para gastos médicos, repatriación y equipaje, la mayoría de las pólizas permiten contratar hasta el día antes de salir de tu país de residencia. Para cancelación, cualquier hecho ya conocido antes de emitir la póliza quedará excluido."
+  - q: "¿Sale más caro contratar el seguro con meses de antelación?"
+    a: "En un seguro de viaje temporal, el precio depende de la edad, el destino, los días de viaje y los límites elegidos, no de cuántos meses antes lo compres; en cambio, contratar al reservar te da cobertura de anulación durante toda la espera."
+  - q: "¿Qué ocurre si me cambian la medicación después de contratar el seguro?"
+    a: "Revisa las condiciones sobre agravación o cambios de salud: si un empeoramiento médico documentado te impide viajar y tienes cancelación activa, puede ser motivo cubierto; si viajas igualmente, comprueba cómo afecta a la cláusula de estabilidad."
 ---
 
-Si reservas vuelos o alojamiento no reembolsable, revisa las opciones de seguro cuanto antes. La fecha óptima depende del tipo de protección que necesitas.
+Elegir cuándo contratar el seguro de viaje es tan importante como elegir el límite médico. Mientras que la asistencia sanitaria actúa entre la fecha de salida y la de regreso, la [cobertura de cancelación](key:cancellation) protege tu dinero antes de viajar, siempre que contrates dentro de los plazos que marca cada aseguradora.
 
-## Cancelación: por qué conviene contratar pronto
+## El mejor momento: al abonar el primer pago no reembolsable
 
-- Comprueba desde qué fecha empieza la cobertura y qué motivos de cancelación contempla el contrato.
-- Las circunstancias conocidas o anunciadas antes de contratar, como una huelga o un fenómeno meteorológico, pueden quedar excluidas. Contratar temprano no garantiza que cualquier imprevisto posterior esté cubierto.
-- Algunas pólizas exigen contratar la cancelación dentro de un plazo tras el primer pago de la reserva. Revisa ese requisito antes de abonar más gastos no reembolsables.
+En cuanto pagas un billete aéreo sin reembolso, la señal de un crucero o un hotel con penalización, asumes un riesgo económico real.
 
-## Si solo buscas cobertura durante el viaje
+* **Cumplir la ventana de contratación:** Algunas pólizas con anulación exigen emitirse en el momento de reservar el viaje o dentro de un plazo tasado (por ejemplo, en los 7 días siguientes al primer pago), o aplican un breve periodo de carencia si se contratan después.
+* **Evitar exclusiones por hechos conocidos:** El seguro cubre hechos fortuitos posteriores a la compra. Si contratas tras anunciarse una huelga, tras recibir una citación médica o después de un [cambio reciente de medicación o dosis](key:medication-abroad), ese motivo concreto suele quedar excluido.
+* **Ajustar el capital al riesgo neto:** Asegura únicamente los importes que no podrías recuperar del proveedor en caso de anular.
 
-Podrás contratar más adelante si la póliza lo permite, siempre respetando sus plazos y la fecha real de salida. Si dispones de un [seguro anual](key:annual), confirma que el itinerario, la duración y las actividades están incluidos.
+## Qué cambia según el momento en que contratas
 
-## ¿Qué pasa si ya has salido?
+*Los plazos de emisión y carencias dependen de cada aseguradora; confirma siempre la fecha de efecto de cada garantía en el IPID y en las condiciones generales.*
 
-Algunas pólizas permiten [contratar ya en el extranjero](key:buy-abroad), según residencia y destino. Pueden aplicar carencias y excluir incidentes anteriores. Verifica desde cuándo se activa la cobertura.
+| Cuándo contratas la póliza | Efecto en la cobertura de cancelación | Efecto en gastos médicos y repatriación |
+| --- | --- | --- |
+| El mismo día que reservas | Protección durante toda la espera según la entrada en vigor | Activos en las fechas de viaje indicadas en el certificado |
+| Semanas o meses después | Puede haber vencido el plazo de anulación; hechos previos excluidos | Activos durante el viaje si contratas antes de salir |
+| Tras conocerse una huelga o dolencia | El suceso ya conocido queda excluido de reembolso | Las dolencias inestables suelen excluirse — ver [enfermedades preexistentes](key:pre-existing) |
+| El día antes de viajar | Solo cubre imprevistos nuevos ocurridos tras activarse y sin carencia | Habitualmente disponible para cubrir todo el viaje desde la salida |
+| Cuando ya estás en el extranjero | No disponible para ese viaje | Solo en determinadas pólizas específicas y con periodo de carencia |
 
-## Antes de pagar
+## Cuándo es razonable esperar para contratar
 
-Compara las condiciones generales, las franquicias y las exclusiones. Voyelis facilita la comparación; HelloSafe intermedia en la contratación y la aseguradora define las garantías.
+Posponer la compra tiene sentido únicamente en dos supuestos:
+
+* Todas tus reservas admiten cancelación gratuita al 100 % hasta la salida y solo buscas [cobertura médica en destino](key:medical-cover) (recuerda contratar siempre antes de iniciar el desplazamiento).
+* Ya cuentas con un [seguro multiviaje anual](key:annual) (o una póliza [anual para mayores de 65](key:annual-over-65)) vigente cuyos límites de días por viaje y capital médico cubren tu próximo destino.
+
+## ¿Qué pasa si ya has salido de viaje?
+
+Una vez cruzada la frontera, muchas pólizas estándar dejan de ser válidas si se compran tarde. Existen opciones que permiten [contratar el seguro estando ya en el extranjero](key:buy-abroad), pero suelen imponer carencias de varios días durante las cuales no cubren urgencias médicas. Revisa también qué pruebas conservar ante cualquier incidencia en nuestra guía sobre [cómo reclamar al seguro sin rechazos](key:claims-process) y compara límites por edad en [seguros para viajeros mayores](product:senior).

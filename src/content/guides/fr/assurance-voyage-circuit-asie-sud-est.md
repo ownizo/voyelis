@@ -69,16 +69,16 @@ Pour une protection efficace, votre contrat doit impérativement inclure les poi
 1. **Couverture géographique totale** : listez tous les pays du circuit, y compris les escapades imprévues comme un vol vers Bali ou une semaine au Sri Lanka.
 2. **Durée du séjour** : le contrat doit couvrir l'intégralité du voyage, du jour du départ au retour. Si vous dépassez six mois, orientez-vous vers une [assurance voyage longue durée](product:long-stay).
 3. **Évacuation et rapatriement aux frais réels** : indispensable, car un transfert médicalisé vers un établissement adapté peut être nécessaire selon la situation et la décision des professionnels et de l’assistance. Voir [rapatriement](key:evacuation-repatriation).
-4. **Pratique du deux-roues** : les accidents de scooter sont fréquents. Vérifiez les conditions : permis adapté, port du casque et absence d'alcool sont requis. Voir [accidents de scooter de location](key:rental-car).
-5. **Activités sportives** : la plongée (Koh Tao, Philippines, Bali), le trek ou le kitesurf peuvent nécessiter l'ajout d'une [option sports à risque](product:adventure).
+4. **Pratique du deux-roues** : les accidents de scooter sont fréquents. Vérifiez les conditions : permis adapté, port du casque et absence d'alcool sont requis.
+5. **Activités sportives** : la plongée (Koh Tao, Philippines, Bali), le trek ou le kitesurf peuvent nécessiter l'ajout d'une option sports à risque.
 6. **Maladies tropicales** : vérifiez les exclusions de maladies soudaines, les plafonds et les modalités d’avance ou de paiement direct ; une prise en charge n’est pas automatique.
 7. **Protection électronique** : vérifiez les plafonds d'indemnisation pour vos appareils (téléphones, ordinateurs), souvent limités.
 
 ## Conseils d'itinéraire et points de vigilance
 
 - **Zones à risque** : les avis officiels évoluent. France Diplomatie déconseille formellement les zones frontalières avec le Cambodge à 50 km à la date de cette vérification ; consultez également les avis pour chaque autre région de votre itinéraire et les clauses territoriales du contrat.
-- **Climat** : les typhons et moussons affectent le Vietnam et les Philippines (juin à novembre). Une garantie annulation dépend du motif, de la date de souscription, des exclusions et des frais non récupérables ; voir [catastrophes naturelles](key:unrest-war).
+- **Climat** : les typhons et moussons affectent le Vietnam et les Philippines (juin à novembre). Une garantie annulation dépend du motif, de la date de souscription, des exclusions et des frais non récupérables.
 - **Vie nocturne** : lors d'événements comme la Full Moon Party, les exclusions liées à l'alcool s'appliquent strictement ; voir [alcool et assurance voyage](key:what-it-covers).
 - **Souscription tardive** : si vous avez déjà quitté votre pays de résidence, consultez [souscrire une assurance voyage une fois parti](key:buy-abroad).
 
-Pour approfondir : [Thaïlande](key:thailand) · [Japon](key:japan) · [Assurance voyage backpacker](key:backpackers).
+Pour approfondir : [Thaïlande](key:thailand) · [Japon](key:japan).

@@ -49,7 +49,7 @@ Australia’s geography presents unique risks. If you fall ill or sustain an inj
 | Medical limit | Costs can be substantial outside eligible public healthcare |
 | Ambulance and evacuation | Essential, as these are rarely covered by reciprocal agreements |
 | Diving and snorkelling | Verify depth limits and certification requirements for reef activities |
-| Driving | Check exclusions for campervans and 4x4s on unsealed roads; see [rental car accidents](key:rental-car) |
+| Driving | Check exclusions for campervans and 4x4s on unsealed roads |
 | Trip length | Long-stay policies are necessary for extended travel |
 
 ## Working Holidays and Long-Stay Travel

@@ -1,7 +1,7 @@
 import { LOCALES, type Locale } from '../../../i18n/routes';
 import { VIATOR_LANG, ViatorError } from '../../../lib/viator';
 
-/** Page language (?lang=de) → Viator Accept-Language. */
+/** Page language (?lang=fr) → Viator Accept-Language. */
 export function langOf(p: URLSearchParams): string {
     const l = p.get('lang') ?? 'en';
     return VIATOR_LANG[(LOCALES as readonly string[]).includes(l) ? (l as Locale) : 'en'];

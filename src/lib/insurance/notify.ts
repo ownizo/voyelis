@@ -1,7 +1,7 @@
 import { env } from './env';
 
 function escape(s: string): string {
-    return s.replace(/[&<>"']/g, (c) => ({ '&': '&', '<': '<', '>': '>', '"': '"', "'": '&#39;' })[c]!);
+    return s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 }
 
 /** Sends one email via Resend. `to` may be one address or a list. Returns false when Resend is not configured or the request fails. */

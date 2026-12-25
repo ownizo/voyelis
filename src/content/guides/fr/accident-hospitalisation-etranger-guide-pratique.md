@@ -42,7 +42,7 @@ En cas d'accident ou d'hospitalisation lors d'un séjour à l'étranger, la réa
 
 ## Cas particuliers : accidents et responsabilité
 
-Si vous êtes impliqué dans un accident de la route, contactez systématiquement les autorités locales pour établir un procès-verbal. Prenez des photos de la scène et échangez vos coordonnées avec les autres parties. Rappel important : les dommages liés à un véhicule de location sont régis par le contrat de location lui-même, et non par votre assurance voyage classique — consultez notre guide sur l'[accident avec une voiture de location](key:rental-car).
+Si vous êtes impliqué dans un accident de la route, contactez systématiquement les autorités locales pour établir un procès-verbal. Prenez des photos de la scène et échangez vos coordonnées avec les autres parties. Rappel important : les dommages liés à un véhicule de location sont régis par le contrat de location lui-même, et non par votre assurance voyage classique.
 
 En cas de dommages causés à autrui, votre garantie responsabilité civile peut être sollicitée. Il est crucial de ne jamais reconnaître votre responsabilité par écrit avant d'avoir consulté votre assureur.
 
@@ -69,6 +69,8 @@ Pour faciliter vos démarches de remboursement ou de prise en charge, archivez s
 - Procès-verbaux de police en cas d'accident.
 - Justificatifs de frais de transport et d'hébergement additionnels.
 - Numéro de dossier ouvert auprès de votre assistance.
+
+À votre retour, suivez les étapes pour [déclarer un sinistre assurance voyage sans essuyer de refus](key:claims-process), et vérifiez les règles pour [voyager avec des médicaments sur ordonnance](key:medication-abroad) si un traitement vous est prescrit sur place.
 
 ## Conseils pour les voyageurs seniors
 

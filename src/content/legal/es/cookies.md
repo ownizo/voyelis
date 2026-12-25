@@ -25,7 +25,7 @@ Para saber cuántas personas visitan el sitio y de dónde llegan, cada página v
 
 ## Contenidos y sitios de terceros
 
-El widget de comparación se carga desde servidores de HelloSafe (hellosafe.com y atlas.hellosafe.com), que reciben tu dirección IP y pueden usar las cookies o el almacenamiento local necesarios para la comparación y la contratación, según la política de cookies de HelloSafe.
+Cuando eliges una oferta para contratar, la ventana de contratación se carga desde servidores de HelloSafe (hellosafe.com y atlas.hellosafe.com), que reciben tu dirección IP y pueden usar las cookies o el almacenamiento local necesarios para la contratación y el pago, según la política de cookies de HelloSafe.
 
 ## Cómo gestionarlas
 

@@ -21,7 +21,7 @@ Our guides and other content are general information. They are not advice or a p
 
 The policies shown are sold by **HELLO SAFE SAS** ("HelloSafe"), RCS Rennes 883 069 593, registered office at 5 allée de la Grande Treille, 35200 Rennes, France, an insurance broker registered in France with ORIAS under no. 21008038 (verifiable at [orias.fr](https://www.orias.fr)).
 
-The comparison and the purchase take place in the HelloSafe widget embedded on the site, which runs on the HelloSafe platform. That is where you receive the pre-contractual information, buy and pay for the policy, and where the contractual relationship is governed by the HelloSafe terms and privacy policy. The insurance contract is concluded between you and the insurer named in the offer, with HelloSafe acting as broker. Questions about your purchase, the contract, changes, cancellations or claims must be addressed to HelloSafe or to the insurer.
+Offers are compared in the Voyelis comparison form using real-time quotes from HelloSafe. When you choose an offer, the subscription opens in a HelloSafe checkout window running on the HelloSafe platform: that is where you receive the pre-contractual information, buy and pay for the policy, and where the contractual relationship is governed by the HelloSafe terms and privacy policy. The insurance contract is concluded between you and the insurer named in the offer, with HelloSafe acting as broker. Questions about your purchase, the contract, changes, cancellations or claims must be addressed to HelloSafe or to the insurer.
 
 ## 4. Offers, prices and market coverage
 
@@ -33,7 +33,7 @@ The comparison and the purchase take place in the HelloSafe widget embedded on t
 
 ## 5. How offers are ordered
 
-The comparison is provided by HelloSafe in a widget embedded on the site. Offers are listed by **price** by default and can be sorted by **cover**. Voyelis does not set or influence the order, and the payment we receive has no effect on it.
+The comparison list opens under **Recommended**, which is the exact order returned by HelloSafe. You can re-sort the list at any time by **lowest price** or **highest medical cover**. Voyelis does not change HelloSafe's order, and the commission we receive has no effect on it.
 
 ## 6. How we are paid
 

@@ -74,7 +74,7 @@ En estos presupuestos, los precios eran iguales para Tailandia, Vietnam, Camboya
 | Lesión bajo los efectos del alcohol o drogas | Normalmente excluido: lee [alcohol y seguro de viaje](key:what-it-covers) |
 | Superar límites de profundidad o certificación | Puede quedar excluido |
 
-¿Vas a alquilar coche o moto? Consulta [accidente con coche de alquiler](key:rental-car): el seguro de viaje no cubre el vehículo en sí.
+¿Vas a alquilar coche o moto? Ten en cuenta que el seguro de viaje no cubre los daños al propio vehículo.
 
 ## Consejos prácticos para tu viaje
 

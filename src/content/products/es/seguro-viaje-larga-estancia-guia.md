@@ -10,7 +10,7 @@ order: 5
 ctaLabel: Comparar seguros de larga estancia
 compare:
   purpose: nomad
-related: [backpackers, buy-abroad, annual, medical-cover, pre-existing]
+related: [long-stay-over-65, medication-abroad, buy-abroad, annual, medical-cover, pre-existing]
 sources:
   - title: "OCU — Seguros de asistencia en viajes"
     url: https://www.ocu.org/dinero/seguros/consejos/seguros-de-asistencia-en-viajes
@@ -26,7 +26,7 @@ faqs:
 updatedDate: 2026-12-21
 ---
 
-Para viajes de tres meses o más, es fundamental seleccionar una póliza diseñada específicamente para cubrir todo el periodo de forma ininterrumpida. Las pólizas anuales multiviaje suelen imponer límites de estancia por cada viaje, generalmente situados entre 30 y 90 días, lo cual puede dejarte desprotegido si tu estancia supera estos plazos. Si tu objetivo es trabajar mientras viajas, te recomendamos consultar nuestra guía sobre el [seguro para nómadas digitales](product:digital-nomad). Si tienes más de 65 años y pasas fuera el invierno, compara [precios de 30 y 90 días](key:long-stay-over-65).
+Para viajes de tres meses o más, es fundamental seleccionar una póliza diseñada específicamente para cubrir todo el periodo de forma ininterrumpida. Las pólizas anuales multiviaje suelen imponer límites de estancia por cada viaje, generalmente situados entre 30 y 90 días, lo cual puede dejarte desprotegido si tu estancia supera estos plazos. Si tu objetivo es trabajar en remoto mientras viajas, confirma con la aseguradora que tu póliza cubre esa actividad. Si tienes más de 65 años y pasas fuera el invierno, compara [precios de 30 y 90 días](key:long-stay-over-65).
 
 ## Criterios para elegir tu cobertura de larga estancia
 
@@ -48,7 +48,7 @@ Para entender mejor las diferencias, puedes consultar nuestra guía sobre el [se
 
 ## Consideraciones para años sabáticos y estancias prolongadas
 
-Si estás organizando una ruta de larga duración, revisa nuestra [guía para mochileros](key:backpackers) para consejos específicos. Aquellos que pasan temporadas largas en segundas residencias deben prestar especial atención a las normas de residencia del país de destino. Asimismo, responde con exactitud al cuestionario de riesgo que te presente la aseguradora; consulta cómo gestionar las [enfermedades preexistentes](key:pre-existing) al contratar tu póliza.
+Si tomas medicación habitual en estancias largas, consulta [viajar con medicamentos y receta](key:medication-abroad). Aquellos que pasan temporadas largas en segundas residencias deben prestar especial atención a las normas de residencia del país de destino. Asimismo, responde con exactitud al cuestionario de riesgo que te presente la aseguradora; consulta cómo gestionar las [enfermedades preexistentes](key:pre-existing) al contratar tu póliza.
 
 ## ¿Qué hacer si ya has iniciado tu viaje?
 

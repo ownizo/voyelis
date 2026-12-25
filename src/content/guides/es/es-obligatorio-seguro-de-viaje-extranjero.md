@@ -67,7 +67,7 @@ En el caso de Catar, el Ministerio de Salud Pública exige seguro médico a los 
 
 ## Consideraciones sobre ETIAS y el EES
 
-Es importante aclarar que el ETIAS, la futura autorización de viaje de la Unión Europea para visitantes exentos de visado, no constituye un requisito de seguro. Su implementación está prevista para el segundo trimestre de 2027, según la comunicación de la Comisión Europea del 1 de diciembre de 2026. Del mismo modo, el Sistema de Entradas y Salidas (EES), operativo desde abril de 2026, no realiza comprobaciones sobre el seguro de viaje. Para más información, consulte [colas del EES y ETIAS](key:ees-etias).
+Es importante aclarar que el ETIAS, la futura autorización de viaje de la Unión Europea para visitantes exentos de visado, no constituye un requisito de seguro. Su implementación está prevista para el segundo trimestre de 2027, según la comunicación de la Comisión Europea del 1 de diciembre de 2026. Del mismo modo, el Sistema de Entradas y Salidas (EES), operativo desde abril de 2026, no realiza comprobaciones sobre el seguro de viaje.
 
 ## Asegurados, pero sin cumplir el requisito: ejemplo
 
@@ -81,6 +81,6 @@ La póliza privada sigue siendo útil si cubre cancelación, equipaje o límites
 
 ## ¿Qué ocurre si el seguro no es obligatorio?
 
-En destinos como Estados Unidos, Japón, Tailandia o Australia, la visita turística ordinaria generalmente no exige seguro; pueden existir requisitos diferentes según visado, itinerario o nacionalidad. En Latinoamérica las normas varían por país. No obstante, la ausencia de una póliza puede suponer un riesgo económico elevado ante cualquier imprevisto médico, dado que los costes asistenciales en estos países pueden ser extremadamente altos. Antes de decidir, le recomendamos leer si [merece la pena el seguro de viaje](key:worth-it).
+En destinos como Estados Unidos, Japón, Tailandia o Australia, la visita turística ordinaria generalmente no exige seguro; pueden existir requisitos diferentes según visado, itinerario o nacionalidad. En Latinoamérica las normas varían por país. No obstante, la ausencia de una póliza puede suponer un riesgo económico elevado ante cualquier imprevisto médico, dado que los costes asistenciales en estos países pueden ser extremadamente altos.
 
 Recuerde que, cuando el seguro es obligatorio, el certificado debe reflejar con exactitud los datos exigidos por las autoridades (nombres, fechas, límites de cobertura y repatriación). Verifique siempre las fuentes oficiales de los consulados antes de emprender su viaje.

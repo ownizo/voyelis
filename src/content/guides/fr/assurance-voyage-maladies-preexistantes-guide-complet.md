@@ -119,7 +119,7 @@ Les contrats d'assurance voyage ne sont pas des outils de prise en charge de soi
 2. Vérifiez les restrictions locales : des pays comme le [Japon](key:japan) et Singapour imposent des règles strictes sur l'importation de certains médicaments.
 3. Si utile, préparez un résumé médical avec les professionnels qui vous suivent et gardez-le en sécurité.
 4. Si vous avez plus de 65 ans, consultez notre guide dédié à l'[assurance voyage senior](product:senior).
-5. La grossesse fait l'objet de règles spécifiques ; référez-vous à notre guide sur l'[assurance voyage et grossesse](key:pregnancy).
+5. La grossesse fait l'objet de règles spécifiques ; vérifiez les limites de terme et les exclusions liées aux complications dans le contrat.
 
 ## À retenir
 

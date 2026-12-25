@@ -35,8 +35,6 @@ El marco legal europeo, definido por el Reglamento (CE) 261/2004, protege a los 
 - **Reembolso o transporte alternativo:** Opción de recuperar el dinero o ser reubicado si el vuelo se cancela.
 - **Compensación económica:** Si llegas a tu destino con 3 horas o más de retraso o si la cancelación se comunica con poca antelación, salvo que existan circunstancias extraordinarias como condiciones meteorológicas adversas.
 
-Para más información sobre cómo aplicar estas normas, consulta la guía sobre [nuevas normas de la UE sobre retrasos de vuelos](key:eu-flight-rules-2027).
-
 ## Actualizaciones normativas: Reglamento (UE) 2026/2202
 
 A partir del 23 de octubre de 2027, el nuevo Reglamento (UE) 2026/2202 introducirá cambios relevantes. Es importante notar que las incidencias ocurridas antes de esta fecha, incluyendo la temporada de Navidad de 2026, se rigen por la normativa anterior. Los importes generales de compensación de 250, 400 y 600 € se mantienen; el nuevo texto prevé compensación a solicitud del pasajero cuando la demora en destino excede tres horas, sujeta a las exenciones y reducciones de la norma. Las novedades incluyen:
@@ -46,7 +44,7 @@ A partir del 23 de octubre de 2027, el nuevo Reglamento (UE) 2026/2202 introduci
 - Plazo de 9 meses para presentar reclamaciones de compensación.
 - Posible límite de alojamiento de 3 noches en circunstancias extraordinarias inevitables, salvo las excepciones para pasajeros con necesidades específicas.
 
-Respecto a las huelgas, el Tribunal de Justicia (asunto C-28/20, 23 de marzo de 2021) determinó que las huelgas del personal propio de la aerolínea no suelen considerarse circunstancias extraordinarias. Para detalles sobre situaciones de inestabilidad, revisa [huelgas, disturbios, guerra y terrorismo](key:unrest-war).
+Respecto a las huelgas, el Tribunal de Justicia (asunto C-28/20, 23 de marzo de 2021) determinó que las huelgas del personal propio de la aerolínea no suelen considerarse circunstancias extraordinarias.
 
 ## Cobertura del seguro de viaje: ¿qué añade?
 

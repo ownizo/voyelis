@@ -2,7 +2,7 @@
 lang: en
 translationKey: medical-cover
 title: "Choosing a travel insurance medical limit for your destination"
-seoTitle: "Travel Insurance Medical Cover: Choosing the Right Limit"
+seoTitle: "How Much Travel Medical Cover Do You Need Abroad?"
 description: "Compare €100,000, €500,000 and higher medical limits according to your destination and circumstances. Understand the Schengen visa minimum."
 category: destinations
 pubDate: 2026-11-29
@@ -20,7 +20,8 @@ faqs:
     a: "An actual-cost benefit may have no fixed monetary cap for that benefit, but medical necessity, authorisation, territorial restrictions and exclusions still apply."
   - q: Does a higher limit cost much more?
     a: "Price differences depend on the policy and traveller. Compare actual quotes with equivalent benefits and exclusions."
-updatedDate: 2026-12-21
+updatedDate: 2026-12-25
+answer: "The **€30,000 Schengen visa rule** is a legal minimum, not a safe target. Compare at least **€300,000–€500,000** for Europe and **€1,000,000 to actual costs** for the USA, Canada or Japan—and verify whether **medical evacuation** sits *inside* that medical cap or is paid separately at actual cost."
 ---
 
 The short answer is that the €30,000 minimum required for a Schengen visa is a legal floor, not a recommendation for your actual needs. There is no universal safe medical limit. For UK travellers, [MoneyHelper’s guidance](https://www.moneyhelper.org.uk/en/everyday-money/insurance/a-good-travel-insurance-policy) suggests at least £1 million in Europe and £2 million in the USA. Compare destination costs, separate evacuation limits and the policy’s exclusions rather than treating a lower limit as automatically adequate. You can use our [medical cover calculator](page:simulator) to get an indicative level for your specific journey.
@@ -44,7 +45,7 @@ A medical limit represents the maximum amount your insurer will pay for treatmen
 Several variables will change the level of cover you should consider:
 
 - **Age:** The statistical probability of requiring hospital care increases with age. If you are an older traveller, you may want to look at specific [travel insurance for seniors over 65 and 70](product:senior).
-- **Activities:** Engaging in skiing, scuba diving, or trekking significantly alters your risk profile. Ensure your policy covers your chosen [adventure sports](product:adventure).
+- **Activities and prescriptions:** Skiing, diving or trekking requires explicit activity cover (including search and rescue), while regular daily tablets must meet the policy’s stability rules—see [travelling with prescription medication](key:medication-abroad).
 - **Remoteness:** If you are travelling to islands, remote mountain regions, or going on safaris, your policy must account for high evacuation costs. See [evacuation and repatriation](key:evacuation-repatriation) for more details.
 - **Length of stay:** The longer you are away, the greater your exposure to potential medical events.
 
@@ -67,7 +68,7 @@ The first two policies advertise the same limit, yet the gap between them is £4
 A high medical limit is only as effective as the conditions attached to it. When comparing policies, ensure you check for:
 
 - **Repatriation at actual cost:** Confirm this is included, as it is sometimes subject to a separate, lower limit.
-- **Direct payment:** Look for policies that offer direct payment to the hospital, which may reduce advance payments subject to authorisation and provider arrangements.
+- **Direct payment:** Look for policies that offer direct payment to the hospital once 24/7 assistance approves admission—see [how direct billing and claims work](key:claims-process).
 - **Excess and exclusions:** Always review the policy excess and specific exclusions that apply to your medical history and travel plans.
 
 ## The bottom line

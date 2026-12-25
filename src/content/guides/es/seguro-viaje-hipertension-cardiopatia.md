@@ -103,4 +103,4 @@ También pesa el destino. Antes de cruzar el Atlántico, compara los límites en
 3. Lleva la medicación en el equipaje de mano, en su envase y con la receta.
 4. Ten a mano una hoja con enfermedades, nombres genéricos, dosis y alergias.
 
-Para estancias de varias semanas, prepara las cantidades con tiempo: mira [los medicamentos en una estancia larga](key:long-stay-over-65). Los precios por edad están en [seguro de viaje para mayores](product:senior).
+Para aduanas, cambios de dosis y recetas en DCI, consulta [viajar con medicamentos y receta](key:medication-abroad); para varias semanas, mira [los medicamentos en una estancia larga](key:long-stay-over-65). Los precios por edad están en [seguro de viaje para mayores](product:senior).

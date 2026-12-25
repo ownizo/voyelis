@@ -46,7 +46,7 @@ Las pólizas suelen estructurarse para cubrir los gastos médicos y logísticos 
 
 Si el incidente involucra a terceros o vehículos, la gestión cambia ligeramente:
 
-* **Accidentes de tráfico:** Sigue las obligaciones locales de aviso a la policía, tomar fotografías de los daños y recopilar los datos de los implicados. Ten en cuenta que los daños al vehículo suelen estar cubiertos por el contrato de alquiler, no por el seguro de viaje; infórmate sobre el [accidente con coche de alquiler](key:rental-car).
+* **Accidentes de tráfico:** Sigue las obligaciones locales de aviso a la policía, tomar fotografías de los daños y recopilar los datos de los implicados. Ten en cuenta que los daños al vehículo suelen estar cubiertos por el contrato de alquiler, no por el seguro de viaje.
 * **Daños a terceros:** Si se reclama responsabilidad civil, evita reconocer tu culpa por escrito o verbalmente ante terceros antes de hablar con tu aseguradora, ya que esto podría afectar a la cobertura.
 
 ## Lo que puede cambiar una llamada: ejemplo con cifras
@@ -72,5 +72,7 @@ Para facilitar el reembolso o la gestión de los gastos, recopila y guarda siemp
 * Atestados policiales si hubo intervención de las autoridades.
 * Justificantes de gastos adicionales de transporte y alojamiento.
 * El número de expediente facilitado por la asistencia durante tu llamada inicial.
+
+Al regresar, sigue nuestra guía sobre [cómo reclamar al seguro de viaje sin sufrir rechazos](key:claims-process) y revisa las normas para [viajar con medicamentos y receta](key:medication-abroad) si te prescriben tratamiento al darte el alta.
 
 La asistencia telefónica es el activo más valioso de tu seguro. Antes de iniciar tu viaje, guarda el número de contacto en tu móvil sin necesidad de conexión a internet y asegúrate de que un familiar en casa disponga de esta información. Esta guía es informativa; las condiciones específicas dependen siempre de la póliza contratada a través de HelloSafe.

@@ -1,10 +1,10 @@
 ---
-// Links every guide to the main guide, the other guides and the tools of its topic (src/data/clusters.ts).
+// Links every guide to the main guide, the other active guides and the tools of its topic (src/data/clusters.ts).
 import { CLUSTERS, clusterGuides, clusterOf } from '../data/clusters';
 import { CLUSTER_TEXT, CLUSTER_UI } from '../i18n/clusters';
 import ToolCards from './ToolCards.astro';
 import { guidePath, pagePath, type Locale } from '../i18n/routes';
-import { guidesFor, guideSlug } from '../lib/content';
+import { activeGuidesFor, guideSlug } from '../lib/content';
 
 interface Props {
     locale: Locale;
@@ -13,8 +13,11 @@ interface Props {
 const { locale, guide } = Astro.props;
 const key = clusterOf(guide)!;
 const ui = CLUSTER_UI[locale];
-const all = await guidesFor(locale);
-const items = clusterGuides(key).filter((k) => k !== guide).map((k) => ({ k, post: all.find((p) => p.data.translationKey === k)! }));
+const all = await activeGuidesFor(locale);
+const items = clusterGuides(key)
+    .filter((k) => k !== guide)
+    .map((k) => ({ k, post: all.find((p) => p.data.translationKey === k) }))
+    .filter((x): x is { k: string; post: (typeof all)[number] } => Boolean(x.post));
 ---
 
 <section class="container-vy mt-16 grid gap-10 lg:grid-cols-[1.5fr_1fr]" aria-labelledby="topic">

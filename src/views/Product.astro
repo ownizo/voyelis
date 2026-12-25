@@ -13,7 +13,7 @@ import DirectAnswer from '../components/DirectAnswer.astro';
 import PriceReference from '../components/PriceReference.astro';
 import ExcessNote from '../components/ExcessNote.astro';
 import { t } from '../i18n/ui';
-import { pagePath, productPath, type Locale } from '../i18n/routes';
+import { LOCALE_META, pagePath, productPath, type Locale } from '../i18n/routes';
 import { activeGuidesFor, productSlug } from '../lib/content';
 import { eeat, AUTHOR_NAME, AUTHOR_AVATAR } from '../i18n/eeat';
 import { EDITOR_LABEL } from '../i18n/research';
@@ -67,6 +67,7 @@ const pageLd = {
     title={post.data.seoTitle ?? post.data.title}
     description={post.data.description}
     alternates={{ ...alternates, [locale]: self }}
+    image={image ? { src: image.src, width: image.width, height: image.height, alt: image.alt[locale] ?? image.alt.en } : undefined}
     jsonLd={[pageLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]}
     page={{ type: 'product', slug: post.data.translationKey, category: 'product' }}
 >
@@ -84,6 +85,7 @@ const pageLd = {
             <p class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink-soft">
                 <img src={AUTHOR_AVATAR} alt="" width="28" height="28" class="h-7 w-7 rounded-full object-cover" loading="lazy" />
                 <span>{EDITOR_LABEL[locale]} <a href={authorPath} rel="author" class="font-semibold text-lagoon-deep underline">{AUTHOR_NAME}</a></span>
+                <span>· {post.data.updatedDate ? a.reviewed : a.published} <time datetime={(post.data.updatedDate ?? post.data.pubDate).toISOString()}>{new Intl.DateTimeFormat(LOCALE_META[locale].intl, { day: 'numeric', month: 'long', year: 'numeric' }).format(post.data.updatedDate ?? post.data.pubDate)}</time></span>
                 <span>· <a href={pagePath('methodology',locale)} class="underline">{e.byline.howWeWrite}</a></span>
             </p>
             <div class="mt-8"><ArticleSalesCta locale={locale} href="#compare-form" position="top" /></div>

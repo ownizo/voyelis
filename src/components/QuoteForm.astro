@@ -11,7 +11,7 @@ import type { ComparePrefill } from '../lib/markdown';
  * The form and the offers are drawn by Voyelis; when the traveller chooses an offer, the HelloSafe checkout for that exact quote
  * opens in a window on the same page (iframe, embed=1), where they enter their details and pay. Nothing is bought on Voyelis.
  * Residence follows ?residence=, then the visitor's country (/api/geo), then the site language.
- * ?destinations=, ?ages=, ?purpose=, ?cancellation=1, ?extreme=1 and the page's `defaults` prefill the form.
+ * ?destinations=, ?ages=, ?purpose=, ?cancellation=1, ?extreme=1, ?start=, ?end= and the page's `defaults` prefill the form.
  * After a quote, and only if the visitor has not paid, a single email field offers the comparison link and a 5% promo code by email
  * (src/pages/api/lead.ts), with one reminder 24 hours later and nothing else. Voyelis does not phone and does not handle claims.
  */
@@ -87,7 +87,7 @@ const config = { lang: locale, intl, ui: q };
             </div>
             <label class="flex items-center gap-2"><input id="vq-extreme" type="checkbox" class="h-5 w-5 accent-lagoon" /> {q.extreme}</label>
         </div>
-        <p id="vq-error" class="hidden text-sm font-semibold text-danger" role="alert"></p>
+        <p id="vq-error" class="hidden rounded-xl bg-danger/10 px-3.5 py-2.5 text-sm font-semibold text-danger" role="alert"></p>
         <button type="submit" class="btn-cta w-full py-3.5 text-base">{q.submit}</button>
     </form>
 
@@ -110,6 +110,7 @@ const config = { lang: locale, intl, ui: q };
                 <option value="medical">{q.sortMedical}</option>
             </select>
         </div>
+        <p id="vq-checkout-error" class="mb-3 hidden rounded-xl bg-danger/10 px-3.5 py-2.5 text-sm font-semibold text-danger" role="alert"></p>
         <ol id="vq-list" class="grid gap-3"></ol>
         <button type="button" id="vq-more" class="btn-ghost mt-4 hidden w-full py-3">{q.showMore}</button>
     </section>
@@ -136,8 +137,8 @@ const config = { lang: locale, intl, ui: q };
                 <p class="hidden truncate text-xs text-ink-soft sm:block">{q.checkoutNote}</p>
             </div>
             <div class="flex shrink-0 items-center gap-3">
-                <a id="vq-newtab" href="#" target="_blank" rel="noopener" class="hidden text-xs font-semibold text-lagoon-deep underline sm:inline">{q.newTab}</a>
-                <button type="button" id="vq-close" class="rounded-xl bg-ink px-4 py-3 text-base font-semibold text-paper">{q.close}</button>
+                <a id="vq-newtab" href="#" target="_blank" rel="noopener" class="hidden text-xs font-semibold text-lagoon-deep underline">{q.newTab}</a>
+                <button type="button" id="vq-close" class="rounded-xl bg-ink px-4 py-2.5 text-sm font-semibold text-paper sm:py-3 sm:text-base">{q.close}</button>
             </div>
         </div>
         <iframe id="vq-frame" title={q.checkoutTitle} class="w-full flex-1 border-0" allow="payment *; clipboard-write"></iframe>
@@ -170,6 +171,7 @@ const config = { lang: locale, intl, ui: q };
         const intl: string = cfg.intl;
         const params = new URLSearchParams(location.search);
         const isCode = (c: unknown): c is string => typeof c === 'string' && /^[A-Z]{2}$/.test(c);
+        const isIsoDate = (s: string | null): s is string => !!s && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s));
         const codes = (raw: string) => raw.toUpperCase().split(',').map((s) => s.trim()).filter(isCode);
 
         const form = $<HTMLFormElement>('vq-form');
@@ -185,6 +187,7 @@ const config = { lang: locale, intl, ui: q };
         const costEl = $<HTMLInputElement>('vq-cost');
         const extremeEl = $<HTMLInputElement>('vq-extreme');
         const errorEl = $<HTMLParagraphElement>('vq-error');
+        const checkoutErrEl = $<HTMLParagraphElement>('vq-checkout-error');
         const loading = $<HTMLDivElement>('vq-loading');
         const results = $<HTMLElement>('vq-results');
         const listEl = $<HTMLOListElement>('vq-list');
@@ -222,6 +225,7 @@ const config = { lang: locale, intl, ui: q };
         destEl.addEventListener('change', () => {
             if (destEl.value) addDestination(destEl.value);
             destEl.value = '';
+            errorEl.classList.add('hidden');
         });
         codes(params.get('destinations') || root.dataset.destinations || '').forEach(addDestination);
 
@@ -256,21 +260,50 @@ const config = { lang: locale, intl, ui: q };
         (prefillAges.length ? prefillAges : ['']).slice(0, 10).forEach((a) => addAge(a));
         $('vq-add-age').addEventListener('click', () => addAge()?.focus());
 
-        // ---------- dates, purpose, options ----------
-        const today = new Date().toISOString().slice(0, 10);
+        // ---------- dates (local calendar date, not UTC), purpose, options ----------
+        const nowLocal = new Date();
+        const today = `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, '0')}-${String(nowLocal.getDate()).padStart(2, '0')}`;
         startEl.min = today;
         endEl.min = today;
+
+        function plusOneYearMinusDay(iso: string): string {
+            const d = new Date(`${iso}T00:00:00Z`);
+            d.setUTCFullYear(d.getUTCFullYear() + 1);
+            d.setUTCDate(d.getUTCDate() - 1);
+            return d.toISOString().slice(0, 10);
+        }
+        function syncAnnualEnd() {
+            if (purposeEl.value === 'annual' && startEl.value && (!endEl.value || endEl.value <= startEl.value)) {
+                endEl.value = plusOneYearMinusDay(startEl.value);
+            }
+        }
         startEl.addEventListener('change', () => {
             endEl.min = startEl.value || today;
             if (endEl.value && endEl.value < startEl.value) endEl.value = startEl.value;
+            syncAnnualEnd();
         });
+
         const urlPurpose = params.get('purpose') || (params.get('cancellation') === '1' ? 'cancellation' : '');
         if (urlPurpose && [...purposeEl.options].some((o) => o.value === urlPurpose)) purposeEl.value = urlPurpose;
+        const paramStart = params.get('start');
+        const paramEnd = params.get('end');
+        if (isIsoDate(paramStart) && paramStart >= today) {
+            startEl.value = paramStart;
+            endEl.min = paramStart;
+        }
+        if (isIsoDate(paramEnd) && paramEnd >= (startEl.value || today)) {
+            endEl.value = paramEnd;
+        } else {
+            syncAnnualEnd();
+        }
         cancelEl.checked = params.get('cancellation') === '1' || root.dataset.cancellation === '1' || purposeEl.value === 'cancellation';
         extremeEl.checked = params.get('extreme') === '1' || root.dataset.extreme === '1';
+        const paramCost = Number(params.get('cost'));
+        if (Number.isFinite(paramCost) && paramCost > 0) costEl.value = String(Math.round(paramCost));
         const syncCost = () => {
             if (purposeEl.value === 'cancellation') cancelEl.checked = true;
             costWrap.hidden = !cancelEl.checked;
+            syncAnnualEnd();
         };
         purposeEl.addEventListener('change', syncCost);
         cancelEl.addEventListener('change', syncCost);
@@ -334,7 +367,7 @@ const config = { lang: locale, intl, ui: q };
                 return `${amount} ${currency}`;
             }
         };
-        const coverText = (g: Offer['cover'][string], currency?: string) => {
+        const coverText = (slug: string, g: Offer['cover'][string], currency?: string) => {
             let v: string;
             if (g.state === 'value' && typeof g.value === 'number') v = currency ? money(g.value, currency, 0) : g.value.toLocaleString(intl);
             else if (g.state === 'value' && g.value) v = String(g.value);
@@ -343,6 +376,7 @@ const config = { lang: locale, intl, ui: q };
             else v = ui.included;
             const f = g.franchise;
             if (f !== undefined && f !== null && f !== '' && f !== 0) v += ` (${ui.excess} ${typeof f === 'number' && currency ? money(f, currency, 0) : f})`;
+            else if (f === 0 && slug === 'hospitalFeesAbroad' && ui.noExcess) v += ` (${ui.noExcess})`;
             return v;
         };
         const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]!);
@@ -352,9 +386,13 @@ const config = { lang: locale, intl, ui: q };
         let state: { key: string; offers: Offer[]; shown: number; purpose: string; trip: Record<string, unknown> } | null = null;
         const PAGE = 6;
 
-        function showError(msg: string) {
+        function showError(msg: string, target?: HTMLElement | null) {
             errorEl.textContent = msg;
             errorEl.classList.remove('hidden');
+            if (target) {
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
         }
         function setView(view: 'form' | 'loading' | 'results') {
             form.classList.toggle('hidden', view !== 'form');
@@ -374,7 +412,7 @@ const config = { lang: locale, intl, ui: q };
             listEl.innerHTML = offers
                 .map((o) => {
                     const cover = Object.entries(o.cover)
-                        .map(([slug, g]) => `<li class="flex justify-between gap-3"><span class="text-ink-soft">${esc(ui.cover[slug] ?? slug)}</span><span class="text-right font-semibold text-ink">${esc(coverText(g, o.coverCurrency))}</span></li>`)
+                        .map(([slug, g]) => `<li class="flex justify-between gap-3"><span class="text-ink-soft">${esc(ui.cover[slug] ?? slug)}</span><span class="text-right font-semibold text-ink">${esc(coverText(slug, g, o.coverCurrency))}</span></li>`)
                         .join('');
                     const docs = [safeUrl(o.documents?.ipid) && `<a href="${esc(o.documents!.ipid)}" target="_blank" rel="noopener nofollow" class="underline">${esc(ui.ipid)}</a>`, safeUrl(o.documents?.terms) && `<a href="${esc(o.documents!.terms)}" target="_blank" rel="noopener nofollow" class="underline">${esc(ui.terms)}</a>`]
                         .filter(Boolean)
@@ -404,6 +442,7 @@ const config = { lang: locale, intl, ui: q };
             renderOffers();
         });
         $('vq-edit').addEventListener('click', () => {
+            checkoutErrEl.classList.add('hidden');
             setView('form');
             form.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
@@ -411,8 +450,17 @@ const config = { lang: locale, intl, ui: q };
         form.addEventListener('submit', async (event) => {
             event.preventDefault();
             errorEl.classList.add('hidden');
-            const ages = [...agesEl.querySelectorAll<HTMLInputElement>('input')].map((i) => i.value.trim()).filter((v) => v !== '');
+            checkoutErrEl.classList.add('hidden');
+            if (destEl.value) {
+                addDestination(destEl.value);
+                destEl.value = '';
+            }
+            const ageInputs = [...agesEl.querySelectorAll<HTMLInputElement>('input')];
+            const ages = ageInputs.map((i) => i.value.trim()).filter((v) => v !== '');
             const purpose = purposeEl.value;
+            if (purpose === 'annual' && startEl.value && !endEl.value) {
+                endEl.value = plusOneYearMinusDay(startEl.value);
+            }
             const cancellation = cancelEl.checked || purpose === 'cancellation';
             const body = {
                 residence: residenceEl.value,
@@ -426,11 +474,16 @@ const config = { lang: locale, intl, ui: q };
                 extreme: extremeEl.checked,
                 lang
             };
-            if (!body.destinations.length) return showError(ui.errors.destinations);
-            if (!body.start || body.start < today) return showError(ui.errors.start);
-            if (!body.end || body.end < body.start) return showError(ui.errors.end);
-            if (!ages.length || ages.length !== agesEl.querySelectorAll('input').length || body.ages.some((n) => !Number.isInteger(n) || n < 0 || n > 120)) return showError(ui.errors.ages);
-            if (cancellation && !(Number(costEl.value) > 0)) return showError(ui.errors.tripCost);
+            if (!body.destinations.length) return showError(ui.errors.destinations, destEl);
+            if (!body.start || body.start < today) return showError(ui.errors.start, startEl);
+            if (!body.end || body.end < body.start) return showError(ui.errors.end, endEl);
+            const badAgeEl = ageInputs.find((i) => {
+                const raw = i.value.trim();
+                const n = Number(raw);
+                return raw === '' || !Number.isInteger(n) || n < 0 || n > 120;
+            });
+            if (!ages.length || badAgeEl) return showError(ui.errors.ages, badAgeEl ?? ageInputs[0]);
+            if (cancellation && !(Number(costEl.value) > 0)) return showError(ui.errors.tripCost, costEl);
 
             setView('loading');
             try {
@@ -438,16 +491,17 @@ const config = { lang: locale, intl, ui: q };
                 const data = await res.json().catch(() => ({}));
                 if (res.status === 400) {
                     setView('form');
-                    return showError(ui.errors[data.field] ?? ui.errors.trip);
+                    const fieldEl: Record<string, HTMLElement | undefined> = { residence: residenceEl, destinations: destEl, start: startEl, end: endEl, ages: ageInputs[0], tripCost: costEl };
+                    return showError(ui.errors[data.field] ?? ui.errors.trip, fieldEl[data.field]);
                 }
                 if (!res.ok) throw new Error(data.error || 'unavailable');
                 state = { key: data.key, offers: data.offers ?? [], shown: PAGE, purpose, trip: body };
                 sortEl.value = 'rank';
                 $('vq-count').textContent = state.offers.length ? ui.found.replace('{n}', String(state.offers.length)) : ui.none;
-                const dateFmt = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'short' });
+                const dateFmt = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'short', timeZone: 'UTC' });
                 $('vq-summary').textContent = [
                     `${names.get(body.residence)} → ${body.destinations.map((c) => names.get(c)).join(', ')}`,
-                    `${dateFmt.format(new Date(body.start))} – ${dateFmt.format(new Date(body.end))}`,
+                    `${dateFmt.format(new Date(`${body.start}T00:00:00Z`))} – ${dateFmt.format(new Date(`${body.end}T00:00:00Z`))}`,
                     `${ui.ages}: ${ages.join(', ')}`
                 ].join(' · ');
                 renderOffers();
@@ -508,6 +562,7 @@ const config = { lang: locale, intl, ui: q };
         listEl.addEventListener('click', async (event) => {
             const button = (event.target as HTMLElement).closest<HTMLButtonElement>('button[data-offer]');
             if (!button || !state) return;
+            checkoutErrEl.classList.add('hidden');
             const offerId = Number(button.dataset.offer);
             const offer = state.offers.find((o) => o.id === offerId);
             const label = button.textContent;
@@ -527,7 +582,9 @@ const config = { lang: locale, intl, ui: q };
                 if (!res.ok || !data.embedUrl) throw new Error('checkout');
                 openCheckout(data.embedUrl, data.url);
             } catch {
-                alert(ui.unavailable);
+                checkoutErrEl.textContent = ui.unavailable;
+                checkoutErrEl.classList.remove('hidden');
+                checkoutErrEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
             } finally {
                 button.disabled = false;
                 button.textContent = label;
@@ -607,7 +664,9 @@ const config = { lang: locale, intl, ui: q };
                         residence: residenceEl.value,
                         purpose: state?.purpose ?? purposeEl.value,
                         destinations: (trip.destinations ?? destinations).join(','),
-                        ages: (trip.ages ?? []).join(',')
+                        ages: (trip.ages ?? []).join(','),
+                        start: trip.start ?? startEl.value,
+                        end: trip.end ?? endEl.value
                     })
                 });
                 if (!res.ok) throw new Error('lead');

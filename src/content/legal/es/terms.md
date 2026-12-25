@@ -21,7 +21,7 @@ Nuestras guías y demás contenidos tienen carácter general e informativo. No c
 
 Las pólizas que se muestran las comercializa **HELLO SAFE SAS** («HelloSafe»), RCS Rennes 883 069 593, con domicilio en 5 allée de la Grande Treille, 35200 Rennes, Francia, corredor de seguros inscrito en Francia en el ORIAS con el n.º 21008038 (verificable en [orias.fr](https://www.orias.fr)).
 
-La comparación y la contratación se hacen en el widget de HelloSafe integrado en el sitio, que funciona en la plataforma de HelloSafe. Allí recibes la información precontractual, contratas y pagas, y la relación contractual se rige por las condiciones y la política de privacidad de HelloSafe. El contrato de seguro se celebra entre tú y la aseguradora indicada en la oferta, con la intermediación de HelloSafe. Las dudas sobre la contratación, el contrato, modificaciones, anulaciones o siniestros deben dirigirse a HelloSafe o a la aseguradora.
+La comparación se realiza en el formulario de comparación de Voyelis a partir de ofertas en tiempo real facilitadas por HelloSafe. Cuando eliges una oferta, la contratación se abre en una ventana de HelloSafe que funciona en la plataforma de HelloSafe: allí recibes la información precontractual, contratas y pagas, y la relación contractual se rige por las condiciones y la política de privacidad de HelloSafe. El contrato de seguro se celebra entre tú y la aseguradora indicada en la oferta, con la intermediación de HelloSafe. Las dudas sobre la contratación, el contrato, modificaciones, anulaciones o siniestros deben dirigirse a HelloSafe o a la aseguradora.
 
 ## 4. Ofertas, precios y cobertura del mercado
 
@@ -33,7 +33,7 @@ La comparación y la contratación se hacen en el widget de HelloSafe integrado 
 
 ## 5. Cómo se ordenan las ofertas
 
-El comparador lo ofrece HelloSafe en un widget integrado en el sitio. Por defecto, las ofertas se muestran por **precio** y pueden ordenarse por **coberturas**. Voyelis no fija ni influye en el orden, y la remuneración que recibimos no lo afecta.
+La lista de ofertas se abre en **Recomendadas**, que es el orden exacto devuelto por HelloSafe. Puedes reordenar las ofertas en cualquier momento por **precio más bajo** o por **mayor cobertura médica**. Voyelis no modifica el orden de HelloSafe y la comisión que percibimos no influye en él.
 
 ## 6. Nuestra remuneración
 

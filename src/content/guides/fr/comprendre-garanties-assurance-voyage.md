@@ -8,7 +8,8 @@ pubDate: 2026-11-27
 readingTime: 4
 featured: true
 order: 1
-updatedDate: 2026-12-21
+updatedDate: 2026-12-25
+answer: "Une assurance voyage multirisque réunit **frais médicaux d’urgence**, **rapatriement 24h/24**, **annulation ou interruption**, **bagages** et **responsabilité civile**. Après 65 ans, l’écart entre deux offres au tarif proche se joue surtout sur **les franchises, les sous-plafonds par objet et la stabilité des maladies préexistantes** : lisez toujours l’IPID avant le prix."
 ctaLabel: "Comparer les garanties des assurances voyage"
 sources:
   - title: "UE — Règlement d’exécution (UE) 2017/1469 : le document d’information normalisé (IPID)"
@@ -22,7 +23,7 @@ faqs:
     a: "De nombreux contrats traitent aujourd’hui le COVID-19 comme toute autre maladie pour les frais médicaux à l’étranger, et certains en font un motif d’annulation. Ce n’est pas systématique : vérifiez l’IPID et les motifs d’annulation de chaque offre."
   - q: "Quand souscrire son assurance voyage ?"
     a: "Comparez dès la réservation. La date de début de l’annulation dépend du contrat et des éventuels délais de souscription ; la couverture médicale doit correspondre aux dates du séjour."
-seoTitle: "Assurance voyage : quelles garanties choisir ?"
+seoTitle: "Ce que couvre (et exclut) une assurance voyage"
 ---
 
 L'assurance voyage est un produit modulaire composé de plusieurs briques de protection. Deux contrats portant le même nom peuvent offrir des garanties radicalement différentes : il est essentiel de comprendre le rôle de chaque couverture pour choisir celle qui correspond réellement aux risques spécifiques de votre séjour.
@@ -86,7 +87,7 @@ Vérifiez les coordonnées, la disponibilité et les langues de l'assistance. El
 
 ## Les exclusions fréquentes
 
-- Maladies préexistantes non déclarées ou non acceptées.
+- [Maladies préexistantes](key:pre-existing) non déclarées ou non stabilisées, y compris après un récent [changement de posologie](key:medication-abroad).
 - Sports d'aventure ou extrêmes sans l'option correspondante (hors-piste, plongée au-delà d'une certaine profondeur, trek en altitude).
 - Accidents sous l'emprise de l'alcool ou de drogues.
 - Voyages dans des pays déconseillés par les autorités.
@@ -105,7 +106,7 @@ Pour les produits concernés, demandez l'IPID (document d'information normalisé
 
 ## À lire aussi
 
-Pour aller plus loin : [quel plafond de frais médicaux](key:medical-cover), [rapatriement et évacuation](key:evacuation-repatriation), [l'assurance annulation](key:cancellation) et notre méthode pour [comparer les contrats](key:how-to-compare).
+Pour aller plus loin : [quel plafond de frais médicaux](key:medical-cover), [rapatriement et évacuation](key:evacuation-repatriation), [l'assurance annulation](key:cancellation), [déclarer un sinistre sans refus](key:claims-process) et notre méthode pour [comparer les contrats](key:how-to-compare).
 
 ## Alcool : quand il peut compromettre une prise en charge
 

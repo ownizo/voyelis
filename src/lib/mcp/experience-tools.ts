@@ -56,7 +56,7 @@ const searchExperiences: Tool = {
             max_price: { type: 'number', description: 'Maximum from-price in the chosen currency.' },
             free_cancellation_only: { type: 'boolean', default: false },
             currency: { type: 'string', description: 'ISO 4217 code, default EUR (e.g. GBP, USD, CHF, SEK).' },
-            language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Language of the descriptions (Polish falls back to English).' },
+            language: { type: 'string', enum: [...LOCALES], default: 'en', description: 'Language of the descriptions (en, fr or es).' },
             limit: { type: 'integer', minimum: 1, maximum: 20, default: 8 }
         },
         additionalProperties: false

@@ -54,7 +54,7 @@ En nuestro comparador, puedes añadir **Estados Unidos** como destino para filtr
 - **Enfermedades preexistentes:** Si tienes condiciones crónicas, verifica cómo se cubren. Una dolencia no declarada puede invalidar la cobertura. Consulta nuestra guía sobre [enfermedades preexistentes](key:pre-existing).
 - **Límites de edad:** Algunas pólizas ajustan sus precios o coberturas a partir de los 65 años. Hemos registrado [precios y límites médicos de 65 a 85 años](key:usa-over-65).
 - **Actividades incluidas:** Deportes como el esquí en Colorado, el senderismo en parques nacionales o el buceo pueden requerir una extensión específica.
-- **Vehículos de alquiler:** El seguro de viaje no cubre el coche de alquiler. Revisa siempre el contrato de tu agencia de alquiler para conocer las coberturas de daños a terceros y propios. Más información en nuestra guía sobre [accidentes con coche de alquiler](key:rental-car).
+- **Vehículos de alquiler:** El seguro de viaje no cubre el coche de alquiler. Revisa siempre el contrato de tu agencia de alquiler para conocer las coberturas de daños a terceros y propios.
 
 ## La realidad de las tarjetas de crédito
 

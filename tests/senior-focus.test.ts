@@ -32,7 +32,7 @@ test('MCP registry, discovery, runtime and plugin share version and focus', () =
 });
 
 test('the senior trip and health guides are linked from existing pages, link to each other and leave the head term to the senior page', () => {
-    const NEW = ['cruise-over-65', 'usa-over-65', 'heart-conditions', 'long-stay-over-65', 'parents', 'diabetes', 'cancer', 'joint-replacement', 'partner-condition'];
+    const NEW = ['cruise-over-65', 'usa-over-65', 'heart-conditions', 'long-stay-over-65', 'parents', 'diabetes', 'cancer', 'joint-replacement', 'partner-condition', 'medication-abroad', 'claims-process'];
     const HEAD = /\[(travel insurance (for )?over 65s?|assurance voyage senior|seguro de viaje para mayores)\]\(key:/i;
     for (const locale of LOCALES) {
         const dir = 'src/content/guides/' + locale;

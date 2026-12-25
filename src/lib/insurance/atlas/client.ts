@@ -4,8 +4,8 @@ import { env } from '../env';
 /**
  * HelloSafe Atlas server-side code.
  * - Sales webhook signature check (scheme v1), used by /api/webhooks/hellosafe.
- * - Signed API client (scheme v2), used by the MCP server for AI assistants (/mcp).
- * The website itself uses the embedded HelloSafe widget and needs no API key.
+ * - Signed API client (scheme v2), used by the website comparator (/api/quote, /api/checkout)
+ *   and by the MCP server for AI assistants (/mcp).
  * Docs: https://atlas.hellosafe.com/platform/api/documentation — server to server only:
  * the signing secret must never reach a browser.
  */

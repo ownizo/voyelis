@@ -104,4 +104,4 @@ La destination pèse aussi beaucoup. Avant un voyage outre-Atlantique, comparez 
 3. Gardez vos médicaments en cabine, dans leur emballage, avec l’ordonnance.
 4. Ayez sur vous une page avec vos maladies, les noms génériques, les doses et les allergies.
 
-Pour un séjour de plusieurs semaines, préparez les quantités à l’avance : voir [les médicaments pour un long séjour](key:long-stay-over-65). Les prix par âge sont sur notre page [assurance voyage senior](product:senior).
+Pour les règles douanières, changements de dose et ordonnances en DCI, lisez [voyager avec des médicaments sur ordonnance](key:medication-abroad) ; pour plusieurs semaines, voyez [les médicaments pour un long séjour](key:long-stay-over-65). Les prix par âge sont sur notre page [assurance voyage senior](product:senior).

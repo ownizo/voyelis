@@ -98,7 +98,7 @@ Vérifiez que l’attestation identifie les assurés, le contrat, le territoire,
 
 Le plafond de 30 000 € est un seuil minimal réglementaire. Une hospitalisation prolongée dans certains États membres peut rapidement engendrer des coûts supérieurs. Si la différence de prime est minime, privilégiez des garanties plus élevées, comme des plafonds de 50 000 € ou un rapatriement aux frais réels, pour une sécurité renforcée.
 
-Pour des situations spécifiques, voyez [que faire en cas de refus de visa](key:schengen-refused). Notez que pour les voyageurs seniors, l'offre peut être limitée au-delà de 75 ans.
+Notez que pour les voyageurs seniors, l'offre peut être limitée au-delà de 75 ans.
 
 ## 30 000 € ou 50 000 €, et demandes en famille
 

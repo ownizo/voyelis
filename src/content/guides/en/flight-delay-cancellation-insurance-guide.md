@@ -46,11 +46,9 @@ Regulation (EU) 2026/2202 introduces significant updates to passenger rights, ap
 - Claim Deadlines: A new 9-month deadline for compensation claims.
 - Accommodation: a possible 3-night cap for unavoidable extraordinary circumstances, subject to exceptions for specified passengers with particular needs.
 
-For more details, refer to our guide on [new EU flight delay rules from October 2027](key:eu-flight-rules-2027).
-
 ## Understanding Strike Disruptions
 
-Whether you are entitled to compensation during a strike depends on the nature of the industrial action. According to the Court of Justice of the EU (Case C-28/20, 23 March 2021), strikes by an airline's own staff are generally not considered extraordinary circumstances, meaning you may still be eligible for compensation. External airport or air traffic control strikes may be extraordinary circumstances. Compensation still depends on the cause, its connection to the disruption and the reasonable measures taken. For further guidance, see our resources on [strikes, civil unrest, war and terrorism](key:unrest-war).
+Whether you are entitled to compensation during a strike depends on the nature of the industrial action. According to the Court of Justice of the EU (Case C-28/20, 23 March 2021), strikes by an airline's own staff are generally not considered extraordinary circumstances, meaning you may still be eligible for compensation. External airport or air traffic control strikes may be extraordinary circumstances. Compensation still depends on the cause, its connection to the disruption and the reasonable measures taken.
 
 ## How Travel Insurance Complements Airline Rights
 

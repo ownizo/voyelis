@@ -30,6 +30,7 @@ export interface QuoteUI {
     actualCosts: string;
     unlimited: string;
     excess: string;
+    noExcess: string;
     ipid: string;
     terms: string;
     choose: string;
@@ -83,6 +84,7 @@ const QUOTE: Record<Locale, QuoteUI> = {
         actualCosts: 'Actual costs',
         unlimited: 'Unlimited',
         excess: 'excess',
+        noExcess: 'no excess',
         ipid: 'IPID',
         terms: 'Policy terms',
         choose: 'Choose this policy',
@@ -135,6 +137,7 @@ const QUOTE: Record<Locale, QuoteUI> = {
         actualCosts: 'Frais réels',
         unlimited: 'Illimité',
         excess: 'franchise',
+        noExcess: 'sans franchise',
         ipid: 'IPID',
         terms: 'Conditions générales',
         choose: 'Choisir cette offre',
@@ -187,6 +190,7 @@ const QUOTE: Record<Locale, QuoteUI> = {
         actualCosts: 'Gastos reales',
         unlimited: 'Ilimitado',
         excess: 'franquicia',
+        noExcess: 'sin franquicia',
         ipid: 'IPID',
         terms: 'Condiciones generales',
         choose: 'Elegir esta póliza',
