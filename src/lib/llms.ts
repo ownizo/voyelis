@@ -14,6 +14,22 @@ import { eeat } from '../i18n/eeat';
 import { editorOpinionMarkdown } from './editor-opinion';
 import { EXPERIENCES } from '../i18n/experiences';
 
+/** Labels that exist only in the llms files, in the language of each section. */
+const LLMS_TEXT: Record<Locale, { experiences: string; essentialGuides: string }> = {
+    en: {
+        experiences: 'Complementary Viator catalogue; check each listing for accessibility and booking terms.',
+        essentialGuides: 'Senior travel insurance: essential guides'
+    },
+    fr: {
+        experiences: 'Catalogue Viator complémentaire ; vérifiez l’accessibilité et les conditions de réservation de chaque activité.',
+        essentialGuides: 'Assurance voyage senior : guides essentiels'
+    },
+    es: {
+        experiences: 'Catálogo complementario de Viator; comprueba la accesibilidad y las condiciones de reserva de cada actividad.',
+        essentialGuides: 'Seguro de viaje para mayores: guías esenciales'
+    }
+};
+
 const url = (path: string) => (path === '/' ? `${SITE.url}/` : `${SITE.url}${path}`);
 
 function header(): string[] {
@@ -69,15 +85,16 @@ async function pages(locale: Locale, full: boolean): Promise<string[]> {
     const ee = eeat(locale);
     out.push(`- [${ee.method.h1}](${url(pagePath('methodology', locale))}): ${ee.method.description}`);
     out.push(`- [${ee.author.title}](${url(pagePath('author', locale))}): ${ee.author.description}`);
-    out.push(`- [${EXPERIENCES[locale].meta.title}](${url(pagePath('experiences', locale))}): Complementary Viator catalogue; check each listing for accessibility and booking terms.`);
+    out.push(`- [${EXPERIENCES[locale].meta.title}](${url(pagePath('experiences', locale))}): ${LLMS_TEXT[locale].experiences}`);
     out.push('');
     out.push(`### ${ui.insurance.title}`, '');
     const products = await activeProductsFor(locale);
-    for (const p of products) out.push(`- [${p.data.title}](${url(productPath(locale, productSlug(p)))}): ${p.data.description}`);
+    // The senior guide already opens the section, so it is not listed twice.
+    for (const p of products.filter((p) => p.data.translationKey !== 'senior')) out.push(`- [${p.data.title}](${url(productPath(locale, productSlug(p)))}): ${p.data.description}`);
     out.push('');
     const posts = await activeGuidesFor(locale);
     if (!full) {
-        out.push('### Senior travel insurance: essential guides', '');
+        out.push(`### ${LLMS_TEXT[locale].essentialGuides}`, '');
         for (const key of SENIOR_GUIDES) {
             const g = posts.find(p => p.data.translationKey === key);
             if (g) out.push(`- [${g.data.title}](${url(guidePath(locale, guideSlug(g)))}): ${g.data.description}`);
